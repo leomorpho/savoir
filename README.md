@@ -23,7 +23,7 @@ uv run --with genanki --with markdown python build.py distributed-systems
 
 Then import `build/distributed-systems/distributed-systems.apkg` into Anki.
 
-To update a deck you already have, build it again, keep Anki open with the AnkiConnect add-on and run `python3 push.py distributed-systems`. It updates the text and models, leaves your schedule alone, then syncs. You can move or reorder the cards; updates still reach them.
+To update a deck you already have, build it again, keep Anki open with the AnkiConnect add-on and run `python3 push.py distributed-systems`. It updates the text and models, leaves your schedule alone, then syncs. New concepts are added as new cards in the deck. It stops without changing anything if it cannot tell which note is which. You can move or reorder the cards; updates still reach them.
 
 ## What is where
 

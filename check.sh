@@ -5,6 +5,7 @@ cd "$(dirname "$0")" || exit 1
 deck=$1; dir=$deck
 [ -d "$dir" ] || dir=decks/$deck
 slug=$(basename "$dir"); checks=$dir/checks; logs=build/$slug
+if ! test_output=$(python3 test_push.py 2>&1); then echo "$test_output"; exit 1; fi
 uv run --with genanki --with markdown python build.py "$dir" || exit 1
 [ -d "$checks" ] || { echo "$deck has no checks yet"; exit 1; }
 CARDS="uv run --with genanki --with markdown --with anki==26.9.4 --with playwright==1.65.1 python $checks/cards.py"

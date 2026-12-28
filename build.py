@@ -65,12 +65,13 @@ class Deck:
                         "--legal-comments=eof", f"--outfile={self.out / self.js}"], check=True, cwd=HERE)
         front, back, css = self.templates()
         data = list(self.notes())
+        tags = [self.slug.replace("-", "_")]
         # what push.py needs to update an installed deck in place
-        (self.out / "update.json").write_text(json.dumps({"model": self.note_type, "template": "Play", "front": front, "back": back, "css": css, "media": self.js, "notes": data}, ensure_ascii=False))
+        (self.out / "update.json").write_text(json.dumps({"deck": self.name, "tags": tags, "model": self.note_type, "template": "Play", "front": front, "back": back, "css": css, "media": self.js, "notes": data}, ensure_ascii=False))
         model = genanki.Model(self.note_type_id, self.note_type, fields=[{"name": f} for f in FIELDS], templates=[{"name": "Play", "qfmt": front, "afmt": back}], css=css)
         deck = genanki.Deck(self.deck_id, self.name)
         for n in data:
-            deck.add_note(genanki.Note(model=model, fields=list(n.values()), guid=genanki.guid_for(self.note_type, n["Concept"]), tags=[self.slug.replace("-", "_")]))
+            deck.add_note(genanki.Note(model=model, fields=list(n.values()), guid=genanki.guid_for(self.note_type, n["Concept"]), tags=tags))
         p = genanki.Package(deck)
         p.media_files = [str(self.out / self.js)]
         p.write_to_file(str(self.package))
