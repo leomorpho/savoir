@@ -1,0 +1,57 @@
+{
+ "format": "text/1",
+ "mistake": "A timeout means the operation did not happen.",
+ "animation_todo": "Show a request and a reply travelling between two machines, with the caller's timer. The learner picks where it breaks: the caller sees the same silence every time, while the other side ends in different states.",
+ "exercises": [
+  {
+   "id": "unknown-screen",
+   "type": "mcq",
+   "q": "A customer pays. The payment service does not answer before your timeout. What should the screen say?",
+   "options": [
+    "Payment failed, please try again",
+    "Payment received, thank you",
+    "We are checking your payment",
+    "Payment cancelled, you were not charged"
+   ],
+   "answer": 2,
+   "why": "You do not know whether the money moved. Saying it failed invites a second payment, and saying it worked may be untrue. Say it is unknown, then find out."
+  },
+  {
+   "id": "unknown-could",
+   "type": "multi_select",
+   "q": "Your request to create a server timed out. Which of these can be true?",
+   "options": [
+    "The server exists and is running",
+    "The timeout cancelled the work, so nothing can exist",
+    "The server will appear a few minutes from now",
+    "No server was created and none will be"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "why": "Silence fits a finished job, an unfinished one and one that never started. A timeout is only your own clock: it sends nothing to the other side and cancels nothing."
+  },
+  {
+   "id": "unknown-refund",
+   "type": "find_error",
+   "q": "A transfer of money timed out. A team handles it. One step is wrong. Which?",
+   "steps": [
+    "Give each transfer your own reference before sending it.",
+    "Treat a timeout as an unknown outcome.",
+    "Look the transfer up at the bank by that reference.",
+    "If the bank has no record yet, it can never happen."
+   ],
+   "wrong": 3,
+   "why": "No record now can mean the request is still on its way or waiting in a queue. It may still be carried out after you looked."
+  },
+  {
+   "id": "unknown-longer",
+   "type": "qa",
+   "q": "A team raises a timeout from 5 seconds to 5 minutes, so that \"timed out\" will finally mean \"failed\". Why does it not?",
+   "a": "A lost reply or a dead server never answers, however long you wait, and a slow one may finish just after. A timeout still only means no answer came.",
+   "why": "A longer wait makes wrong guesses rarer and failures slower to notice. To learn the outcome you have to ask the other side."
+  }
+ ]
+}

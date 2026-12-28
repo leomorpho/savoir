@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "When the spike is over, the system recovers by itself.",
+ "animation_todo": "Show requests arriving at a server with a queue, timeouts and retries. The learner sends a short spike, watches useful answers stay near zero afterwards, then tries shedding, stopping retries and dropping stale work.",
+ "exercises": [
+  {
+   "id": "loop-after",
+   "type": "mcq",
+   "q": "A burst of traffic overloads a service for a minute. Callers retry whatever times out. The burst ends and users send as much as before it. What now?",
+   "options": [
+    "It recovers, since traffic is back to normal",
+    "It may stay overloaded because of the retries",
+    "It recovers as soon as the queue has been served",
+    "It recovers, since retries only replace failed calls"
+   ],
+   "answer": 1,
+   "why": "The retries are extra load that the system makes itself. Old queued work is served too late, times out and is retried again, so the loop goes on."
+  },
+  {
+   "id": "loop-out",
+   "type": "multi_select",
+   "q": "A service is stuck in such a loop. Which actions help it get out?",
+   "options": [
+    "Refusing some requests at once",
+    "Making the queue longer so nothing is dropped",
+    "Turning off retries for a while",
+    "Dropping queued requests nobody waits for",
+    "Waiting, now that the burst is over"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "why": "Recovery needs less work than the service can do. A longer queue holds more stale requests, and waiting leaves the loop running."
+  },
+  {
+   "id": "loop-busy",
+   "type": "mcq",
+   "q": "A server is 100% busy, and users get almost no successful answers. How can both be true?",
+   "options": [
+    "It is finishing answers that callers gave up on",
+    "The measure of how busy it is must be wrong",
+    "Its answers are being lost somewhere on the network",
+    "A bug must be making it return errors for everything"
+   ],
+   "answer": 0,
+   "why": "Work that finishes after the caller left counts as busy and helps nobody. What matters is how many answers arrive in time."
+  },
+  {
+   "id": "loop-cache",
+   "type": "find_error",
+   "q": "A cache restarts empty. Someone predicts what follows. One step is wrong. Which?",
+   "steps": [
+    "All reads now go to the database.",
+    "The database slows and many reads time out.",
+    "Callers retry the reads that timed out.",
+    "The cache soon fills anyway, so the load fades."
+   ],
+   "wrong": 3,
+   "why": "A read that times out puts nothing in the cache. The cache stays cold, so the database stays overloaded unless traffic is held back or the cache is filled first."
+  }
+ ]
+}

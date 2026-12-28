@@ -19,14 +19,14 @@ The last column is the example a lesson can end with. The idea has to stand with
 | # | Concept | The idea | The common mistake | Cards | In Temporal |
 |---|---|---|---|---|---|
 | 1 | ✅ Retry storms | Retries in several layers multiply. Retry in one. | Three tries in three layers means nine calls. Or: waiting longer between tries is enough, even if everyone waits equally long. | 2: + Retries that arrive together | Activity retries on top of client library retries |
-| 2 | Errors that never heal | Trying again only helps if something can change. | Every error deserves another try, and trying again never hurts. | 1 | Non-retryable errors |
-| 3 | Unknown outcomes | A timeout does not tell you whether the work was done. | A timeout means it did not happen. | 1 | A timed-out activity may still be running |
-| 4 | Idempotency keys | An ID makes a repeated request safe. | Checking for the ID first is enough, even if the ID and the effect are saved separately. | 2: + A new ID on every try protects nothing | A key built from the run ID and the activity ID |
+| 2 | 📝 Errors that never heal | Trying again only helps if something can change. | Every error deserves another try, and trying again never hurts. | 1 | Non-retryable errors |
+| 3 | 📝 Unknown outcomes | A timeout does not tell you whether the work was done. | A timeout means it did not happen. | 1 | A timed-out activity may still be running |
+| 4 | 📝 Idempotency keys | An ID makes a repeated request safe. | Checking for the ID first is enough, even if the ID and the effect are saved separately. | 2: + A new ID on every try protects nothing | A key built from the run ID and the activity ID |
 | 5 | 📝 The crash window | A crash between doing the work and recording it means doing it again. | With enough care, a step runs exactly once. | 1 | Why an activity can run twice |
-| 6 | Deadlines | Time limits have to shrink as a call goes deeper. | If every call has a time limit, the whole request has one too. | 1 | Limits per attempt and for all attempts |
-| 7 | Heartbeats | Silence is the only sign of a dead worker, and a slow one is silent too. | No heartbeat means the worker is dead, so nobody else is doing the work. | 1 | Heartbeat timeouts, and resuming from the last one |
+| 6 | 📝 Deadlines | Time limits have to shrink as a call goes deeper. | If every call has a time limit, the whole request has one too. | 1 | Limits per attempt and for all attempts |
+| 7 | 📝 Heartbeats | Silence is the only sign of a dead worker, and a slow one is silent too. | No heartbeat means the worker is dead, so nobody else is doing the work. | 1 | Heartbeat timeouts, and resuming from the last one |
 | 8 | 🔧 Bulkheads | Separate pools stop one failure from using up everything. | A slow dependency only hurts the requests that use it. | 1 | Separate task queues and worker slots |
-| 9 | Overload that feeds itself | A short spike can leave a system stuck after the spike is gone. | When the spike is over, the system recovers by itself. | 1 | A retry backlog after an outage |
+| 9 | 📝 Overload that feeds itself | A short spike can leave a system stuck after the spike is gone. | When the spike is over, the system recovers by itself. | 1 | A retry backlog after an outage |
 
 ## Work that survives crashes
 

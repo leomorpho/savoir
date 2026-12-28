@@ -1,0 +1,61 @@
+{
+ "format": "text/1",
+ "mistake": "If every call has a time limit, the whole request has one too.",
+ "animation_todo": "Show a request as nested bars of time across three services. The learner sets per-call limits and retries, or one shared deadline, and watches work continue after the user has left.",
+ "exercises": [
+  {
+   "id": "dead-add",
+   "type": "mcq",
+   "q": "Every call in a system has a 2 second limit and may be retried. A user's request needs several calls in a row. How long can the user wait?",
+   "options": [
+    "At most 2 seconds, as every call is limited",
+    "At most 2 seconds, as the first limit covers the rest",
+    "Far longer than 2 seconds",
+    "As long as the slowest single call, and no more"
+   ],
+   "answer": 2,
+   "why": "Each limit starts its own clock. Calls in a row and their retries add up. Only a deadline for the whole request bounds the wait."
+  },
+  {
+   "id": "dead-after",
+   "type": "multi_select",
+   "q": "A service gives up on a slow call after its limit. No deadline is passed down and nothing is cancelled. What happens?",
+   "options": [
+    "Its own calls further down are stopped too",
+    "The service below carries on working",
+    "Its unfinished changes are undone for it",
+    "It may still save its changes"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "why": "Giving up only stops your own waiting. The work below does not hear of it, holds its connections and may still change data."
+  },
+  {
+   "id": "dead-budget",
+   "type": "find_error",
+   "q": "A request has 3 seconds in total. A team passes time limits down. One step is wrong. Which?",
+   "steps": [
+    "The first service works for a while before calling the next one.",
+    "It gives that call a fresh 3 seconds, so it is not cut short.",
+    "The next service stops when the time it was given runs out."
+   ],
+   "wrong": 1,
+   "why": "A fresh limit lets the lower service work after the whole request is already too late. Pass on only what remains."
+  },
+  {
+   "id": "dead-total",
+   "type": "mcq",
+   "q": "A step has a 10 second limit per try and unlimited retries with growing waits. The other service is down for a day. What ends the step?",
+   "options": [
+    "The 10 second limit ends it",
+    "It ends when the waits grow past 10 seconds",
+    "Only a limit on the whole step would",
+    "It ends after a few tries, once each has timed out"
+   ],
+   "answer": 2,
+   "why": "The limit per try ends one attempt, and then another begins. Waits between tries are not counted by it. The whole job needs its own limit."
+  }
+ ]
+}

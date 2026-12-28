@@ -14,7 +14,14 @@
   "crash-window",
   "code-change",
   "waiting-lines",
+  "unknown-outcome",
+  "never-heal",
+  "idempotency",
+  "deadlines",
+  "heartbeats",
+  "overload-loop",
   "retry-together",
+  "idempotency-new-id",
   "code-change-retire",
   "waiting-lines-workers"
  ]

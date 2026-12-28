@@ -1,0 +1,56 @@
+{
+ "format": "text/1",
+ "mistake": "No heartbeat means the worker is dead, so nobody else is doing the work.",
+ "animation_todo": "Show a worker sending beats to a coordinator with a silence limit. The learner freezes, slows, disconnects or kills the worker and changes the limit, and sees when a second worker starts and whether both write.",
+ "exercises": [
+  {
+   "id": "beat-silent",
+   "type": "mcq",
+   "q": "A worker's heartbeats stop for longer than the limit, and the job is given to a second worker. What can you be sure of?",
+   "options": [
+    "The first worker has crashed",
+    "The first worker has stopped the job",
+    "Only that no message arrived in time",
+    "The first worker can no longer save anything"
+   ],
+   "answer": 2,
+   "why": "A pause or a lost link looks like a crash from outside. The first worker may still be running and may still write."
+  },
+  {
+   "id": "beat-thread",
+   "type": "find_error",
+   "q": "A job sometimes hangs on one call forever. A team adds heartbeats to notice it. One step is wrong. Which?",
+   "steps": [
+    "A separate timer sends a heartbeat every few seconds.",
+    "So when the job hangs, the heartbeats stop.",
+    "After enough silence another worker takes over."
+   ],
+   "wrong": 1,
+   "why": "The timer keeps running while the job waits, so the hang looks healthy. Heartbeats must come from the work as it moves forward."
+  },
+  {
+   "id": "beat-short",
+   "type": "multi_select",
+   "q": "A team makes the allowed silence much shorter. Which of these become more likely?",
+   "options": [
+    "The old worker is stopped before the new one starts",
+    "A healthy but slow worker is replaced",
+    "Two workers run the same job",
+    "A worker that was about to finish is given up on"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "why": "A short limit treats slowness as death. Replacing a living worker means two may run, including one that was nearly done. Nothing stops the old worker just because it was replaced."
+  },
+  {
+   "id": "beat-resume",
+   "type": "qa",
+   "q": "A worker copies 1,000 files and reports \"done up to file 400\" in a heartbeat, then dies at file 450. What does the next worker do, and what must be true of copying?",
+   "a": "It resumes after file 400, so files 401 to 450 are copied again. Copying a file twice must therefore be harmless.",
+   "why": "Progress is only as fresh as the last heartbeat that arrived. It shrinks the repeated work but cannot remove it."
+  }
+ ]
+}

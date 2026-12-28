@@ -1,0 +1,58 @@
+{
+ "format": "text/1",
+ "mistake": "Every error deserves another try, and trying again never hurts.",
+ "animation_todo": "Show requests that fail for different causes, with a retry loop. The learner chooses which causes to retry and sees useless calls pile up, a queue blocked behind a bad message, and recoverable requests lost.",
+ "exercises": [
+  {
+   "id": "never-kind",
+   "type": "mcq",
+   "q": "A service calls a paid translation service and gets \"your account has no credit left\". The service keeps retrying, with growing waits. What happens?",
+   "options": [
+    "It succeeds once the waits are long enough",
+    "It fails each time until somebody adds credit",
+    "It succeeds once the other service has less traffic",
+    "It works once the service resets its limit"
+   ],
+   "answer": 1,
+   "why": "Longer waits help with things that pass by themselves. Credit comes back only when a person acts, so the retries just hide the problem from that person."
+  },
+  {
+   "id": "never-retry",
+   "type": "multi_select",
+   "q": "Which failures are worth retrying unchanged after a short wait?",
+   "options": [
+    "The request lacks a required field",
+    "The connection was reset",
+    "The server says it is too busy",
+    "You are not allowed to see this file",
+    "The server is restarting"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "why": "These can be different a moment later. A missing field and a missing permission come from the request or the setup, which a retry leaves as they were."
+  },
+  {
+   "id": "never-poison",
+   "type": "find_error",
+   "q": "Messages for each customer must be handled in order. A team plans for failures. One step is wrong. Which?",
+   "steps": [
+    "A handler takes the next message and fails on it.",
+    "It retries, because the failure may be transient.",
+    "If it keeps failing, it retries forever, so that nothing is lost.",
+    "Messages moved to a separate queue are checked by a person."
+   ],
+   "wrong": 2,
+   "why": "A message that can never succeed blocks every message behind it. Move it aside after a few tries: it is still kept, and the line moves."
+  },
+  {
+   "id": "never-changed",
+   "type": "qa",
+   "q": "A save fails with \"this record changed since you read it\". Why is sending the same save again wrong, and what should happen?",
+   "a": "The same save is still based on the old copy, so it fails again. Read the record again, decide again from the new values, and send a new save.",
+   "why": "Something can be different here, but only if the request changes. Repeating it unchanged repeats the conflict, and forcing it through would undo the other change."
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "format": "text/1",
+ "mistake": "Checking for the ID first is enough, even if the ID and the effect are saved separately.",
+ "animation_todo": "Show two copies of a request reaching a service with a key table and an orders table. The learner switches between check-then-write and a unique key, saved together or apart, and drops a crash or a second copy in between.",
+ "exercises": [
+  {
+   "id": "idem-race",
+   "type": "mcq",
+   "q": "A service looks up the key, finds nothing, creates the order, then saves the key. Two copies of one request arrive at the same moment. What can happen?",
+   "options": [
+    "The second waits, since the first is using the key",
+    "Both find nothing and two orders are created",
+    "The database notices they are alike and keeps one",
+    "The second finds the key and returns the first order"
+   ],
+   "answer": 1,
+   "why": "Looking does not reserve anything. Until a key is written, both see an empty table. A unique key, written in the same transaction as the order, lets only one through."
+  },
+  {
+   "id": "idem-separate",
+   "type": "find_error",
+   "q": "A team designs a safe payment record. One step is wrong. Which?",
+   "steps": [
+    "The service saves the key in one transaction and adds the money in a second one.",
+    "This is safe, because the key is written first.",
+    "A repeat that finds the key is answered without adding money."
+   ],
+   "wrong": 1,
+   "why": "A crash between the two leaves a key with no money added, and every repeat is told it is done. Both changes belong in one transaction."
+  },
+  {
+   "id": "idem-repeat",
+   "type": "multi_select",
+   "q": "A request with a known key arrives again. Which answers are right?",
+   "options": [
+    "If the contents match: return the saved result",
+    "If the contents differ: run it as a new request",
+    "If the contents differ: reject it",
+    "If the first copy is still running: start a second run",
+    "If the first copy is still running: say it is in progress"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "why": "The key promises \"the same request\". Different contents mean a caller's bug, and a second run while the first is unfinished is exactly the double effect to avoid."
+  },
+  {
+   "id": "idem-cache",
+   "type": "mcq",
+   "q": "A service keeps handled keys in a fast in-memory store, and the orders in its database. Why can an order still be made twice?",
+   "options": [
+    "A crash can fall between the two writes",
+    "The memory store is too slow to stop a repeat",
+    "The keys are not long or random enough",
+    "The database did not lock the new order's row"
+   ],
+   "answer": 0,
+   "why": "Two stores cannot be updated in one all-or-nothing step. If the order is saved and the key is not, the repeat looks new."
+  }
+ ]
+}

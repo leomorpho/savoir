@@ -1,0 +1,57 @@
+{
+ "format": "text/1",
+ "mistake": "Putting an ID on every request is what protects against repeats.",
+ "animation_todo": "Show a caller retrying a charge, with the place where the ID is made as a setting: inside the loop, before it in memory, saved first, or built from the order. The learner crashes the caller and counts charges.",
+ "exercises": [
+  {
+   "id": "newid-loop",
+   "type": "mcq",
+   "q": "A retry loop creates a random ID just before each try and sends it with the charge. The first reply is lost. What does the service do on the second try?",
+   "options": [
+    "Charges again, as it looks like a new request",
+    "Spots the repeat, since the amount and card match",
+    "Spots the repeat, since the network marks retries",
+    "Rejects it, since that order already has an ID"
+   ],
+   "answer": 0,
+   "why": "The service compares IDs, not intentions. Two equal amounts on one card may be two real purchases, so only the ID can say \"same request\"."
+  },
+  {
+   "id": "newid-good",
+   "type": "multi_select",
+   "q": "A program sends a charge for one order and may crash and restart. Which keys are safe?",
+   "options": [
+    "A random ID made at each start of the program",
+    "The order number plus \"charge\"",
+    "The order number plus the time of the try",
+    "The customer's number",
+    "A random ID saved with the order before the first try"
+   ],
+   "answers": [
+    1,
+    4
+   ],
+   "why": "A safe key is the same after a restart and different for another purchase. A fresh or timed ID changes, and the customer's number is the same for every order."
+  },
+  {
+   "id": "newid-same",
+   "type": "find_error",
+   "q": "A shop wants to stop double orders without asking the app to store anything. One step is wrong. Which?",
+   "steps": [
+    "The server builds a key from the customer, item and price.",
+    "A network retry of one order gets the same key.",
+    "The retry is recognised and ignored.",
+    "So any request with a known key is a duplicate that is safe to ignore."
+   ],
+   "wrong": 3,
+   "why": "A customer who really wants the same item again gets the same key and loses the order. The key must name one intention, such as one press of \"buy\" on one basket."
+  },
+  {
+   "id": "newid-memory",
+   "type": "qa",
+   "q": "A program makes one random ID, keeps it in memory, and reuses it for every retry. When does this still charge twice?",
+   "a": "When the program crashes or restarts after sending. The new process has lost the ID, makes another, and the service sees a new request. The ID must be saved first or rebuilt from stored facts.",
+   "why": "Reusing an ID helps only as long as you can still produce it. A crash is exactly when the retry is needed."
+  }
+ ]
+}
