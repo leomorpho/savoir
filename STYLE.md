@@ -12,22 +12,29 @@ A concept is one idea. If it does not teach, leave it out.
 6. **About 30 seconds per exercise**, 60 at most.
 7. **Every exercise works as plain text.** AI tutors and reviewers read the text and never see the model.
 
-## Steps
+## The common mistake
 
-A concept is taught in one to three steps, and each step is its own Anki card. Anki schedules a whole card, so a card should have one difficulty.
+Every concept is built around the thing people usually get wrong. Name that wrong belief before you write anything.
 
-- **One new thing per step.** Everything else in it was taught in an earlier card or is common knowledge. If a question needs two new ideas, it is two steps.
-- A usual order: see what happens, then choose the right setup, then recognise the problem in an unfamiliar case.
-- **Exercises that rotate on one card are equally hard** and test the same thing. A harder one belongs to the next step.
-- A step comes after everything it builds on, in its concept and in the deck.
-- The first review should feel doable right after the lesson, and still take some thought. If the answer can be read off the question, the step is too small.
+- Set up a situation where the wrong belief gives a tempting answer, and let the learner fall for it. Then show why it fails.
+- The trap is in the idea, never in the wording. A learner who understands the idea must not be caught by a clever sentence.
+- A wrong choice in a question is something people really believe. Say why it is wrong.
+- If nobody gets the idea wrong, it probably does not need a card.
 
-Nobody can judge the size of a step in advance. Make a good guess, then let the ratings decide:
+## How many cards
+
+**One card per concept.** Add a second only for a separate mistake that the first card does not touch. It is easier to add a card later than to remove one. A second card is its own folder in `concepts/`.
+
+- Exercises that rotate on one card test the same idea from different sides, and are about equally hard.
+- A card comes after everything it builds on.
+- The first review should feel doable right after the lesson, and still take some thought. If the answer can be read off the question, it is too easy.
+
+Nobody can judge the size of a card in advance. Make a good guess, then let the ratings decide:
 
 | What the ratings show | What to do |
 |---|---|
 | "Again" twice in the first three reviews | too big: split it, or teach the missing piece first |
-| "Easy" in the first two reviews | too small: merge it with the next step |
+| "Easy" in the first two reviews | too small: merge it with another card |
 | Missed only after a long gap | fine, that is ordinary forgetting |
 
 ## On the board
