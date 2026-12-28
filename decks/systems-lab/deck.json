@@ -1,0 +1,14 @@
+{
+ "name": "Systems Lab",
+ "version": 6,
+ "note_type": "Systems Lab v1",
+ "note_type_id": 1942106191,
+ "deck_id": 1942106192,
+ "concepts": [
+  "retry",
+  "fence",
+  "bulk",
+  "stamp",
+  "skew"
+ ]
+}

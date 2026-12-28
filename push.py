@@ -1,14 +1,17 @@
-"""python3 push.py : update the installed deck in place through AnkiConnect (Anki open), then sync. Card history is kept.
+"""python3 push.py <deck> : update the installed deck in place through AnkiConnect (Anki open), then sync. Card history is kept.
 Run build.py first. It syncs before touching anything, so reviews made on the phone come in first."""
 import base64
 import hashlib
 import json
+import re
 import sys
 import urllib.request
 from pathlib import Path
 
-OUT = Path(__file__).resolve().parent / "build"
-OLD_MEDIA = ("_systems_lab.js", "_systems_lab.woff2", "_systems_lab_v3.js", "_systems_lab_v4.js", "_systems_lab_v5.js")   # earlier versions
+if len(sys.argv) != 2:
+    sys.exit(__doc__)
+OUT = Path(__file__).resolve().parent / "build" / sys.argv[1]
+u = json.loads((OUT / "update.json").read_text())
 
 
 def call(action, **params):
@@ -21,10 +24,9 @@ def call(action, **params):
 
 def schedule():
     keys = ("cardId", "reps", "lapses", "interval", "due", "queue", "type")
-    return [[c[k] for k in keys] for c in sorted(call("cardsInfo", cards=call("findCards", query='"deck:Systems Lab"')), key=lambda c: c["cardId"])]
+    return [[c[k] for k in keys] for c in sorted(call("cardsInfo", cards=call("findCards", query='"note:%s"' % u["model"])), key=lambda c: c["cardId"])]
 
 
-u = json.loads((OUT / "update.json").read_text())
 call("sync")
 before, total = schedule(), len(call("findCards", query="deck:*"))
 ids = {n["fields"]["Concept"]["value"]: n["noteId"] for n in call("notesInfo", notes=call("findNotes", query='"note:%s"' % u["model"]))}
@@ -43,7 +45,8 @@ assert t["Front"].strip() == u["front"].strip() and t["Back"].strip() == u["back
 assert call("modelStyling", modelName=u["model"])["css"].strip() == u["css"].strip(), "styling differs"
 for n in call("notesInfo", notes=list(ids.values())):
     assert len(json.loads(n["fields"]["Items"]["value"])) >= 3, n["noteId"]
-for f in OLD_MEDIA:
+stem, version = re.fullmatch(r"(.*_v)(\d+)\.js", u["media"]).groups()
+for f in [f"{stem}{n}.js" for n in range(1, int(version))]:   # earlier versions
     call("deleteMediaFile", filename=f)
 after = schedule()
 assert after == before, ("schedule changed", before, after)

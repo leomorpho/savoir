@@ -1,6 +1,6 @@
 """The versioned concept formats (STYLE.md) and their checks. A concept without a "format" is classic/1.
 
-python3 formats.py   which format each concept uses"""
+python3 formats.py   which format each concept uses, per deck"""
 import json
 import re
 from pathlib import Path
@@ -54,6 +54,6 @@ def check(cid, concept, lesson):
 
 
 if __name__ == "__main__":
-    for f in sorted((Path(__file__).resolve().parent / "concepts").glob("*/exercises.json")):
+    for f in sorted((Path(__file__).resolve().parent / "decks").glob("*/concepts/*/exercises.json")):
         c = json.loads(f.read_text())
-        print(f"{f.parent.name:12}{c.get('format', CLASSIC):16}{len(c['exercises'])} exercises")
+        print(f"{f.parts[-4]:16}{f.parent.name:16}{c.get('format', CLASSIC):16}{len(c['exercises'])} exercises")

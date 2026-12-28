@@ -1,70 +1,81 @@
-"""pnpm install && uv run --with genanki --with markdown python build.py   ->   build/systems-lab.apkg"""
+"""uv run --with genanki --with markdown python build.py <deck>   ->   build/<deck>/<deck>.apkg   (run `pnpm install` once first)"""
 import json
 import re
 import subprocess
+import sys
 from pathlib import Path
 
-import genanki
-import markdown
-
-import formats
-
 HERE = Path(__file__).resolve().parent
-OUT = HERE / "build"
 CARDS = HERE / "cards"
-DECK, MODEL, TEMPLATE = "Systems Lab", "Systems Lab v1", "Play"
 FIELDS = ("Concept", "Title", "Items", "Lesson")
-ORDER = ("retry", "fence", "bulk", "stamp", "skew")   # the order new cards are learned in
-VERSION = re.search(r"^export const version=(\d+);", (CARDS / "card.js").read_text(), re.M)[1]
-JS = f"_systems_lab_v{VERSION}.js"   # a new name per version: a running Anki keeps the script it has loaded
 
 
-def templates():
-    core = (CARDS / "template/core.js").read_text().replace("/*@@SCENE@@*/", (CARDS / "scene.js").read_text())
-    out = []
-    for side in ("front", "back"):
-        html = (CARDS / f"template/{side}.html").read_text().replace("@@VERSION@@", VERSION).replace("@@JS@@", JS).replace("/*@@CORE@@*/", core)
-        assert "@@" not in html and not set(re.findall(r"\{\{[#/]?(\w+)\}\}", html)) - set(FIELDS)
-        out.append(html)
-    return (*out, (CARDS / "template/style.css").read_text() + "\n" + (CARDS / "style.css").read_text())
+class Deck:
+    """decks/<slug>/deck.json and the names that follow from the slug."""
 
+    def __init__(self, slug):
+        self.slug, self.dir, self.out = slug, HERE / "decks" / slug, HERE / "build" / slug
+        self.__dict__.update(json.loads((self.dir / "deck.json").read_text()))   # name, version, note_type, note_type_id, deck_id, concepts
+        self.lab = "".join(w.capitalize() for w in slug.split("-"))   # one global per deck: Anki shows cards of several decks in one page
+        self.js = f"_{slug.replace('-', '_')}_v{self.version}.js"   # a new name per version: a running Anki keeps the script it has loaded
+        self.package = self.out / f"{slug}.apkg"
 
-def notes():
-    """One Anki note per folder in concepts/."""
-    folders = {d.name for d in (HERE / "concepts").iterdir() if d.is_dir()}
-    assert folders == set(ORDER), f"concepts/ and ORDER differ: {folders ^ set(ORDER)}"
-    for cid in ORDER:
-        title, lesson = (HERE / "concepts" / cid / "lesson.md").read_text().removeprefix("# ").split("\n", 1)
-        lesson = lesson.strip()
-        c = json.loads((HERE / "concepts" / cid / "exercises.json").read_text())
-        problems = formats.check(cid, c, lesson)
-        assert not problems, "\n".join(problems)
-        # a model in the lesson: its description is what shows without 3D, and what "Copy lesson" and an AI tutor read
-        lesson = formats.FIGURE.sub(lambda m: f'<div class="labfig" data-lab="{cid}:{m[2]}">{m[1]}</div>', lesson)
-        lesson = markdown.markdown(lesson, extensions=["md_in_html"])
-        items = [{**x, "format": c["format"], "model": cid} if "task" in x else x for x in c["exercises"]]
-        # "<" is escaped so that neither the page nor Anki takes the text for a tag
-        items = json.dumps(items, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
-        yield dict(zip(FIELDS, (cid, title, items, lesson)))
+    def templates(self):
+        core = (CARDS / "template/core.js").read_text().replace("/*@@SCENE@@*/", (CARDS / "scene.js").read_text())
+        out = []
+        for side in ("front", "back"):
+            html = (CARDS / f"template/{side}.html").read_text().replace("/*@@CORE@@*/", core)
+            for key, value in (("LAB", self.lab), ("DECK", self.name), ("VERSION", str(self.version)), ("JS", self.js)):
+                html = html.replace(f"@@{key}@@", value)
+            assert "@@" not in html and not set(re.findall(r"\{\{[#/]?(\w+)\}\}", html)) - set(FIELDS)
+            out.append(html)
+        return (*out, (CARDS / "template/style.css").read_text() + "\n" + (CARDS / "style.css").read_text())
 
+    def notes(self):
+        """One Anki note per folder in concepts/."""
+        import markdown
 
-def main():
-    OUT.mkdir(exist_ok=True)
-    subprocess.run([HERE / "node_modules/.bin/esbuild", "cards/card.js", "--minify", "--target=safari15,chrome87", "--log-level=warning",
-                    "--bundle", "--format=iife", "--global-name=SystemsLab", "--legal-comments=eof", f"--outfile={OUT / JS}"], check=True, cwd=HERE)
-    front, back, css = templates()
-    data = list(notes())
-    # what push.py needs to update an installed deck in place
-    (OUT / "update.json").write_text(json.dumps({"model": MODEL, "template": TEMPLATE, "front": front, "back": back, "css": css, "media": JS, "notes": data}, ensure_ascii=False))
-    model = genanki.Model(1942106191, MODEL, fields=[{"name": f} for f in FIELDS], templates=[{"name": TEMPLATE, "qfmt": front, "afmt": back}], css=css)
-    deck = genanki.Deck(1942106192, DECK)
-    for n in data:
-        deck.add_note(genanki.Note(model=model, fields=list(n.values()), guid=genanki.guid_for(MODEL, n["Concept"]), tags=["systems_lab"]))
-    p = genanki.Package(deck)
-    p.media_files = [str(OUT / JS)]
-    p.write_to_file(str(OUT / "systems-lab.apkg"))
-    print(len(data), "concepts -> build/systems-lab.apkg")
+        import formats
+        folders = {d.name for d in (self.dir / "concepts").iterdir() if d.is_dir()}
+        assert folders == set(self.concepts), f"concepts/ and deck.json differ: {folders ^ set(self.concepts)}"
+        # the card remembers what a learner has seen by concept name, across decks
+        others = {d.name for d in HERE.glob("decks/*/concepts/*") if d.is_dir() and d.parts[-3] != self.slug}
+        assert not folders & others, f"another deck already has a concept called {folders & others}"
+        for cid in self.concepts:
+            title, lesson = (self.dir / "concepts" / cid / "lesson.md").read_text().removeprefix("# ").split("\n", 1)
+            lesson = lesson.strip()
+            c = json.loads((self.dir / "concepts" / cid / "exercises.json").read_text())
+            problems = formats.check(cid, c, lesson)
+            assert not problems, "\n".join(problems)
+            # a model in the lesson: its description is what shows without 3D, and what "Copy lesson" and an AI tutor read
+            lesson = formats.FIGURE.sub(lambda m: f'<div class="labfig" data-lab="{cid}:{m[2]}">{m[1]}</div>', lesson)
+            lesson = markdown.markdown(lesson, extensions=["md_in_html"])
+            items = [{**x, "format": c["format"], "model": cid} if "task" in x else x for x in c["exercises"]]
+            # "<" is escaped so that neither the page nor Anki takes the text for a tag
+            items = json.dumps(items, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
+            yield dict(zip(FIELDS, (cid, title, items, lesson)))
+
+    def build(self):
+        import genanki
+        self.out.mkdir(parents=True, exist_ok=True)
+        subprocess.run([HERE / "node_modules/.bin/esbuild", "cards/card.js", f"--alias:#deck=./decks/{self.slug}/deck.js", f"--define:VERSION={self.version}",
+                        "--minify", "--target=safari15,chrome87", "--log-level=warning", "--bundle", "--format=iife", f"--global-name={self.lab}",
+                        "--legal-comments=eof", f"--outfile={self.out / self.js}"], check=True, cwd=HERE)
+        front, back, css = self.templates()
+        data = list(self.notes())
+        # what push.py needs to update an installed deck in place
+        (self.out / "update.json").write_text(json.dumps({"model": self.note_type, "template": "Play", "front": front, "back": back, "css": css, "media": self.js, "notes": data}, ensure_ascii=False))
+        model = genanki.Model(self.note_type_id, self.note_type, fields=[{"name": f} for f in FIELDS], templates=[{"name": "Play", "qfmt": front, "afmt": back}], css=css)
+        deck = genanki.Deck(self.deck_id, self.name)
+        for n in data:
+            deck.add_note(genanki.Note(model=model, fields=list(n.values()), guid=genanki.guid_for(self.note_type, n["Concept"]), tags=[self.slug.replace("-", "_")]))
+        p = genanki.Package(deck)
+        p.media_files = [str(self.out / self.js)]
+        p.write_to_file(str(self.package))
+        print(f"{self.name}: {len(data)} concepts -> {self.package.relative_to(HERE)}")
 
 
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) != 2 or not (HERE / "decks" / sys.argv[1] / "deck.json").exists():
+        sys.exit(f"{__doc__}\ndecks: {', '.join(sorted(p.parent.name for p in HERE.glob('decks/*/deck.json')))}")
+    Deck(sys.argv[1]).build()

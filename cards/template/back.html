@@ -1,5 +1,5 @@
 <div class="mx">
-<div id="mcat-topic" hidden>Systems Lab</div>
+<div id="mcat-topic" hidden>@@DECK@@</div>
 <div id="mcat-root" data-concept="{{Concept}}">Loading&hellip;</div>
 <div id="mcat-title" style="display:none">{{Title}}</div>
 <div id="mcat-summary" style="display:none"></div>
@@ -21,7 +21,7 @@
 var MCAT_MODE = "back";
 /*@@CORE@@*/
 }
-if (window.SystemsLab && window.SystemsLab.version === @@VERSION@@) { card(); return; }
+if (window.@@LAB@@ && window.@@LAB@@.version === @@VERSION@@) { card(); return; }
 var s = document.createElement("script"); s.src = "@@JS@@"; s.onload = card; s.onerror = card; document.head.appendChild(s); })();
 </script>
 </div>

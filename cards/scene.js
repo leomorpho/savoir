@@ -1,4 +1,4 @@
-  /* Systems Lab: build.py puts this into template/core.js (ES5 like the rest).
+  /* Interactive scenes and models: build.py puts this into template/core.js (ES5 like the rest).
      item.scene: the question itself is generated and shown with a 3D scene; the back acts out your answer, then the right one.
      item.demo:  an ordinary exercise whose back ends with a 3D demonstration. */
   function labSlot(box) { var s = el('div', 'labslot'); box.appendChild(s); return s; }
@@ -11,7 +11,7 @@
     var d = el('div', 'why'); d.appendChild(el('span', 'labpart', title)); rich(d, text); box.appendChild(d);
   }
   function rScene(box, item, st) {
-    var L = window.SystemsLab;
+    var L = window.@@LAB@@;
     if (!L) { addHead(box, item); box.appendChild(el('div', 'hint', 'The 3D scene could not be loaded.')); return; }
     if (typeof st.seed !== 'number') { st.seed = Math.floor(Math.random() * 1e9); save(st); }
     var r = L.ask(item.scene, st.seed), k = concept + ':' + item.id + ':' + st.seed;
@@ -28,7 +28,7 @@
     if (back) { labPart(box, 'Why', r.idea); labPart(box, 'In practice', r.real); }
   }
   function addDemo(box, item) {
-    var L = window.SystemsLab, d = item.demo, k = concept + ':' + item.id;
+    var L = window.@@LAB@@, d = item.demo, k = concept + ':' + item.id;
     if (!L) { return; }
     var slot = labSlot(box);
     L.mount(slot, k + ':demo:' + Date.now(), d.scene, d.round, [{ a: d.play, lead: '' }]);
@@ -38,7 +38,7 @@
      The back sets it up right, says why, and stays touchable. */
   function copyOf(c) { return JSON.parse(JSON.stringify(c)); }
   function rTask(box, item, st) {
-    var L = window.SystemsLab;
+    var L = window.@@LAB@@;
     addHead(box, item);
     if (!L) { box.appendChild(el('div', 'q', item.q)); if (back) { box.appendChild(rel('div', 'ans', item.a)); } return; }
     if (typeof st.seed !== 'number') { st.seed = Math.floor(Math.random() * 1e9); save(st); }
@@ -71,14 +71,14 @@
     labPart(box, 'In practice', t.real);
   }
   function addLab(box, item) {
-    var L = window.SystemsLab, a;
+    var L = window.@@LAB@@, a;
     if (!L) { return; }
     a = L.lab(labSlot(box), concept + ':' + item.id, item.lab.model, copyOf(item.lab.cfg), { open: true });
     if (a) { a.run(); }
   }
   /* The models inside a lesson (first time, and in the Lesson panel on the back). Their text stays when 3D is missing. */
   function labFigures(box) {
-    var L = window.SystemsLab, figs = L ? box.querySelectorAll('.labfig') : [], i, p, api;
+    var L = window.@@LAB@@, figs = L ? box.querySelectorAll('.labfig') : [], i, p, api;
     for (i = 0; i < figs.length; i++) {
       p = figs[i].getAttribute('data-lab').split(':');
       figs[i].textContent = '';

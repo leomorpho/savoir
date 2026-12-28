@@ -1,8 +1,10 @@
-# Concepts
+# Systems Lab
 
-The whole deck on one page. It stays short: a new idea has to earn its place, or replace one.
+How distributed systems fail, and what keeps them working. The deck teaches ideas, not products: a lesson can end by showing the idea in one real tool, such as Temporal.
 
-Each concept becomes one to three cards, from easier to harder (see Steps in [STYLE.md](STYLE.md)). The five in the deck today are still one card each.
+This is the whole deck on one page. It stays short: a new idea has to earn its place, or replace one.
+
+Each concept becomes one to three cards, from easier to harder (see Steps in [STYLE.md](../../STYLE.md)). The five in the deck today are still one card each.
 
 The last column is the example a lesson can end with. The idea has to stand without it.
 

@@ -1,5 +1,5 @@
 // The retry model. Pure rules first (check.js brute-forces them), then the board you play with.
-import {C} from '../../cards/stage.js';
+import {C} from '../../../../cards/stage.js';
 export const names=['Website','Orders','Billing','Database'];
 // att = tries per service, db = up | blip (drops one call) | down, charge = the service that charges the card (-1: nobody)
 export function send({att,db,charge}){
@@ -48,6 +48,14 @@ export const figures={
  twice:{att:[3,1,1],db:'blip',charge:2},
 };
 const states=['up','blip','down'];
+// The one button, and the line above it. r = null: nothing sent yet.
+export const button='Send an order';
+export function result(r,s,opts,span){
+ if(!r)return span('dim',s.hidden&&!opts.open?'Send an order and watch the calls':'Tap a service or the database to change it');
+ return span(r.calls>3?'many':'','<b>'+r.calls+'</b> database call'+(r.calls===1?'':'s'))
+  +(r.charges===null?'':span(r.charges>1?'many':'','Charged <b>'+r.charges+'×</b>'))
+  +(r.ok===undefined?'':span(r.ok?'good':'bad',(r.ok?'✓ Order placed':'✗ Order lost')));
+}
 export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
  const X=[-3.9,-1.3,1.3,3.9],BZ=-2.5,TZ=1.75,who=s.names||names,cfg={att:[...s.att],db:s.db,charge:s.charge,pick:s.pick},hidden=s.hidden&&!open;
  let id=0,cubes=[];

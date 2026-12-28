@@ -1,6 +1,7 @@
 // Every round of every scene question: exactly one right choice, distinct texts, a reason per choice, no fixed answer that wins.
-import {rules,rng,pairs,outcome} from '../cards/classic/logic.js';
-import {questions} from '../cards/classic/questions.js';
+import {rng} from '../../../cards/rng.js';
+import {rules,pairs,outcome} from '../classic/logic.js';
+import {questions} from '../classic/questions.js';
 let bad=0;const fail=(...a)=>{if(bad++<20)console.log('BAD',...a)};
 for(const [id,Q] of Object.entries(questions)){
  const N=3000,wins={},seen=new Set(),count=new Set();let longest=0;

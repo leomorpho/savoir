@@ -1,11 +1,10 @@
 // The 3D side of a card. The card template (template/) owns the question, choices, answer and rating flow.
 import {stage,Abort} from './stage.js';
-import {games} from './classic/games.js';
-import {rules,rng} from './classic/logic.js';
-import {questions} from './classic/questions.js';
+import {games,rules,questions} from '#deck';   // decks/<deck>/deck.js, chosen by build.py
+import {rng} from './rng.js';
 import {open,task,figure} from './lab.js';
 export {task,figure};
-export const version=6;
+export const version=VERSION;   // deck.json
 let host,cap,g,key='',run=0,ticking=false,state={},ui;
 window.addEventListener('unhandledrejection',e=>{if(e.reason instanceof Abort)e.preventDefault()});
 const round=(id,seed)=>typeof seed==='number'?rules[id].make(rng(seed)):seed;   // a demo passes its exact situation instead of a seed

@@ -1,5 +1,5 @@
 import {rules,pairs} from './logic.js';
-import {C} from '../stage.js';
+import {C} from '../../../cards/stage.js';
 const COL=[C.blue,C.red,C.gold],all=a=>Promise.all(a);
 // Each scene: setup(g,s,ui) draws the situation, play(s,answer) lists the taps that act an answer out.
 // ui: say(text) narrates, go/alt(fn) are the non-scene actions, end(text,good) finishes.

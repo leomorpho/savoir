@@ -1,5 +1,5 @@
 """Import into a throwaway collection, then review the Anki-rendered cards in a browser.
-uv run --with genanki --with markdown --with anki==26.9.4 --with playwright==1.65.1 python checks/cards.py [day|night|model1|model2|scenes1|scenes2]   (no argument: all; they can run side by side)
+uv run --with genanki --with markdown --with anki==26.9.4 --with playwright==1.65.1 python decks/systems-lab/checks/cards.py [day|night|model1|model2|scenes1|scenes2]   (no argument: all; they can run side by side)
 day, night:  lesson first, every exercise, picks kept from front to back, no dead ends, screenshots in build/
 model1, model2: the hands-on card (light, dark), played with real taps: lesson, right and wrong setups, front to back, both themes
 scenes1, scenes2: every choice of many rounds acted out; the scene must end the way the answer key says"""
@@ -10,9 +10,13 @@ from pathlib import Path
 from anki.collection import Collection, ImportAnkiPackageRequest
 from playwright.sync_api import sync_playwright
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import build  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
+import build as builder  # noqa: E402
 
+build = builder.Deck("systems-lab")
+
+# check.sh runs these side by side
+PARTS = ("model1", "model2", "day", "night", "scenes1", "scenes2")
 PART = sys.argv[1] if len(sys.argv) > 1 else ""
 EXE = str(next(Path.home().glob("Library/Caches/ms-playwright/**/chrome-headless-shell")))
 SHOW = """h=>{const q=document.querySelector('#qa');q.innerHTML=h;q.querySelectorAll('script:not([type])').forEach(o=>{const n=document.createElement('script');n.textContent=o.textContent;o.replaceWith(n)})}"""
@@ -34,7 +38,7 @@ def cards_test(new_page, cards, themes):
             p.get_by_text("Start exercise").first.wait_for()
             assert p.locator(".lbody h2").count() >= 2 and p.locator("canvas").count() == 0, "the lesson comes first"
             if concept == "fence":
-                p.screenshot(path=str(build.OUT / f"lesson-{tag}.png"))
+                p.screenshot(path=str(build.out / f"lesson-{tag}.png"))
             p.get_by_text("Start exercise").first.click()
             seen = set()
             for turn in range(6):   # the bag shows all three before repeating: twice through
@@ -58,7 +62,7 @@ def cards_test(new_page, cards, themes):
                         assert p.locator(".opt.sel").count() == 1
                     p.wait_for_timeout(250)
                     if turn < 3:
-                        p.screenshot(path=str(build.OUT / f"{item}-front-{tag}.png"), full_page=True)
+                        p.screenshot(path=str(build.out / f"{item}-front-{tag}.png"), full_page=True)
                 if turn == 2:   # AnkiMobile can open the back as a fresh page
                     p.evaluate("window.__mcatState=null")
                 p.evaluate(SHOW, a)
@@ -81,7 +85,7 @@ def cards_test(new_page, cards, themes):
                 assert p.evaluate("document.documentElement.scrollWidth<=innerWidth"), item
                 assert "undefined" not in p.locator("#qa .mx").inner_text()
                 if turn < 3:
-                    p.screenshot(path=str(build.OUT / f"{item}-back-{tag}.png"), full_page=True)
+                    p.screenshot(path=str(build.out / f"{item}-back-{tag}.png"), full_page=True)
                 if turn < 3:
                     seen.add(item)
                 n += 1
@@ -98,7 +102,7 @@ def model_test(new_page, cards, themes):
             p.evaluate("document.body.classList.add('nightMode','night_mode');document.documentElement.classList.add('night-mode')")
 
         def shot(name):
-            p.screenshot(path=str(build.OUT / f"retry-{name}-{tag}.png"), full_page=True)
+            p.screenshot(path=str(build.out / f"retry-{name}-{tag}.png"), full_page=True)
 
         def tap(name):
             p.locator(f'.labhit[aria-label="{name}"]').tap()
@@ -234,7 +238,7 @@ def model_test(new_page, cards, themes):
 
 def scenes_test(new_page, half):
     p = new_page(375, 667, 40)
-    p.add_script_tag(url=build.JS)
+    p.add_script_tag(url=build.js)
     n = p.evaluate("""async half=>{const slot=document.createElement('div');document.body.appendChild(slot);let n=0;
       const ids=['fenceBreak','fenceGate','bulkFix','bulkFind','stampPredict','stampFix','skewOrder','skewSpot'].filter((_,i)=>half===null||i%2===half);
       for(const id of ids)for(let seed=1;seed<=14;seed++){const r=SystemsLab.ask(id,seed);
@@ -249,10 +253,10 @@ with tempfile.TemporaryDirectory() as t:
     t = Path(t)
     col = Collection(str(t / "c.anki2"))
     for _ in range(2):
-        col.import_anki_package(ImportAnkiPackageRequest(package_path=str(build.OUT / "systems-lab.apkg")))
-    assert col.card_count() == len(build.ORDER), col.card_count()
+        col.import_anki_package(ImportAnkiPackageRequest(package_path=str(build.package)))
+    assert col.card_count() == len(build.concepts), col.card_count()
     media = Path(col.media.dir())
-    assert (media / build.JS).exists()
+    assert (media / build.js).exists()
     cards = [(c.note()["Concept"], c.question(), c.answer()) for c in map(col.get_card, col.find_cards(""))]
     (media / "r.html").write_text('<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><body class="card"><div id="qa"></div>')
     errs = []

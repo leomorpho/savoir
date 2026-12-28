@@ -54,4 +54,3 @@ export const pairs={skew:{start:[1,1],acts:[[0,0],[1,0]]},same:{start:[1,1],acts
 export function outcome(k){const {start,acts}=pairs[k],b=[...start],used=new Set();
  for(const a of acts){if(!a||used.has(a[0]))continue;const [i,v]=a;if(!v&&!start[1-i])continue;b[i]=v;used.add(i)}return b}
 export function solve(id,s,rnd=()=>0){const w=rules[id].answers(s).filter(a=>rules[id].judge(s,a).win);return w[Math.floor(rnd()*w.length)]}
-export function rng(n){return()=>{n|=0;n=n+0x6D2B79F5|0;let t=Math.imul(n^n>>>15,1|n);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
