@@ -1,0 +1,27 @@
+<div class="mx">
+<div id="mcat-topic" hidden>Systems Lab</div>
+<div id="mcat-root" data-concept="{{Concept}}">Loading&hellip;</div>
+<div id="mcat-title" style="display:none">{{Title}}</div>
+<div id="mcat-summary" style="display:none"></div>
+<div class="lrow">
+{{#Lesson}}
+<details class="lesson" id="mcat-lesson">
+<summary class="tappable"><span class="lbtn">Lesson</span></summary>
+<div class="lbody">{{Lesson}}</div>
+</details>
+<details class="lesson mnem" id="mcat-mnem" hidden>
+<summary class="tappable"><span class="lbtn">Mnemonics</span></summary>
+<div class="lbody"></div>
+</details>
+{{/Lesson}}
+</div>
+<script type="application/json" id="mcat-items">{{Items}}</script>
+<script>
+(function () { function card() {
+var MCAT_MODE = "back";
+/*@@CORE@@*/
+}
+if (window.SystemsLab && window.SystemsLab.version === @@VERSION@@) { card(); return; }
+var s = document.createElement("script"); s.src = "@@JS@@"; s.onload = card; s.onerror = card; document.head.appendChild(s); })();
+</script>
+</div>

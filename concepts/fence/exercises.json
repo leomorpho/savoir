@@ -1,0 +1,51 @@
+{
+ "exercises": [
+  {
+   "id": "fence-pause",
+   "type": "qa",
+   "scene": "fenceBreak",
+   "q": "A worker holds a lock that can expire. When can a long pause make it overwrite another worker's newer work, and what prevents that?",
+   "a": "A pause after its last lock check and before its save. Storage prevents it by rejecting any token older than the newest it has seen."
+  },
+  {
+   "id": "fence-storage",
+   "type": "qa",
+   "scene": "fenceGate",
+   "q": "Saves arrive at storage with fencing tokens. Which should it reject, and what does it need to remember?",
+   "a": "It rejects any token lower than the highest it has accepted. That highest number is all it needs to remember. Equal and skipped numbers are fine."
+  },
+  {
+   "id": "fence-requirements",
+   "type": "multi_select",
+   "q": "Which of these are needed for fencing tokens to work?",
+   "options": [
+    "The token source never reuses a number",
+    "Each client picks its own token from its local clock",
+    "The resource checks the token atomically with the write",
+    "The resource remembers the highest token it has seen",
+    "The lock service that arbitrates the lock also issues the tokens",
+    "A longer lease makes the token check unnecessary"
+   ],
+   "answers": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "why": "A client clock can repeat or run backwards, and a check made apart from the write can interleave with another holder's write. A longer lease only makes a stale writer rarer, not impossible.",
+   "demo": {
+    "scene": "fenceBreak",
+    "round": {
+     "steps": [
+      "lock",
+      "work",
+      "save"
+     ],
+     "guard": true,
+     "forever": false
+    },
+    "play": "safe"
+   }
+  }
+ ]
+}

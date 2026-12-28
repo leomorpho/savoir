@@ -1,0 +1,42 @@
+{
+ "exercises": [
+  {
+   "id": "skew-order",
+   "type": "qa",
+   "scene": "skewOrder",
+   "q": "Two doctors each check that someone else is on call, then leave. How can nobody end up on call, and what prevents it?",
+   "a": "If both check before either leaves, both checks pass. Serializable isolation prevents it, or locking the rows that were read."
+  },
+  {
+   "id": "skew-pair",
+   "type": "qa",
+   "scene": "skewSpot",
+   "q": "When can two transactions together break a rule that each of them checked, without the database noticing a conflict?",
+   "a": "When each relies on a row the other changes and they write different rows. The database only compares written rows."
+  },
+  {
+   "id": "write-skew-undetected",
+   "type": "mcq",
+   "q": "Why does a first-writer-wins check on a row not catch write skew?",
+   "options": [
+    "Snapshots are not taken until the transaction commits",
+    "They write different rows, so no write-write conflict arises",
+    "The check runs only to prevent dirty reads of data",
+    "Both transactions read uncommitted data from each other"
+   ],
+   "answer": 1,
+   "why": "Each transaction writes its own row. The conflict is a read in one and a write in the other, which this check does not see.",
+   "demo": {
+    "scene": "skewSpot",
+    "round": {
+     "pairs": [
+      "skew",
+      "same",
+      "look"
+     ]
+    },
+    "play": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "exercises": [
+  {
+   "id": "bulk-where",
+   "type": "qa",
+   "scene": "bulkFix",
+   "q": "You can give one service its own pool of workers. How do you choose when one dependency may hang, and when several may?",
+   "a": "With one risk, isolate the risky service. With several, isolate the service that must survive."
+  },
+  {
+   "id": "bulk-cause",
+   "type": "qa",
+   "scene": "bulkFind",
+   "q": "Customers cannot check out because all workers are taken. How do you find the dependency that causes it?",
+   "a": "Look for calls that never return. A busy dependency still answers and frees its workers."
+  },
+  {
+   "id": "shared-pool-chain",
+   "type": "find_error",
+   "q": "A service uses one shared thread pool for all dependencies. One step of what follows is wrong. Which?",
+   "steps": [
+    "A payment provider becomes slow.",
+    "Calls to it occupy a fixed share of the threads and no more.",
+    "Pages that never call payments need a thread from the same pool too.",
+    "Eventually the shared pool is exhausted and those pages hang as well."
+   ],
+   "wrong": 1,
+   "why": "With one shared pool nothing caps the slow dependency's share, so it can take every thread and unrelated pages hang. A bulkhead gives each dependency its own bounded pool.",
+   "demo": {
+    "scene": "bulkFix",
+    "round": {
+     "risky": [
+      0
+     ],
+     "vital": [
+      1,
+      2
+     ]
+    },
+    "play": 2
+   }
+  }
+ ]
+}

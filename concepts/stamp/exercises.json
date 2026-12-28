@@ -1,0 +1,51 @@
+{
+ "exercises": [
+  {
+   "id": "stamp-predict",
+   "type": "qa",
+   "scene": "stampPredict",
+   "q": "A popular cached page expires and many requests arrive at once. What happens, and what are two ways to prevent it?",
+   "a": "All of them miss and run the same query. Let one request rebuild the copy while the others wait, or serve the old copy during the refresh."
+  },
+  {
+   "id": "stamp-which",
+   "type": "qa",
+   "scene": "stampFix",
+   "q": "Which cache entries need protection against a stampede?",
+   "a": "Those that are popular and can expire. A popular entry that never expires is safe, and so is a quiet one that does."
+  },
+  {
+   "id": "stampede-defence-match",
+   "type": "match",
+   "q": "Match each stampede defence with what it does.",
+   "pairs": [
+    [
+     "Request coalescing",
+     "One request recomputes while the others wait"
+    ],
+    [
+     "Probabilistic early refresh",
+     "A reader recomputes before the entry expires"
+    ],
+    [
+     "Serve stale while revalidating",
+     "The old value is returned during the refresh"
+    ],
+    [
+     "TTL jitter",
+     "Keys loaded together expire at different times"
+    ]
+   ],
+   "why": "The first three protect a single hot key; jitter only spreads many keys that would expire together.",
+   "demo": {
+    "scene": "stampPredict",
+    "round": {
+     "expired": true,
+     "gate": true,
+     "stale": false
+    },
+    "play": "wait"
+   }
+  }
+ ]
+}

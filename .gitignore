@@ -1,0 +1,14 @@
+node_modules/
+build/
+__pycache__/
+.DS_Store
+
+# decks and media are built locally, never committed
+*.apkg
+*.colpkg
+*.anki2
+*.png
+*.jpg
+*.gif
+*.svg
+*.mp4
