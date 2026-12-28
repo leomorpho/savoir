@@ -1,4 +1,4 @@
-# Interactive Anki decks
+# Savoir
 
 Anki decks you learn by doing. Instead of only reading about an idea, you change a small 3D model and watch what happens.
 
