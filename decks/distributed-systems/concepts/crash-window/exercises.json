@@ -1,0 +1,57 @@
+{
+ "format": "text/1",
+ "mistake": "With enough care, a step runs exactly once.",
+ "animation_todo": "Show a step as two actions, do and record, with a crash that the learner can drop before, between or after them, and a switch for which comes first. A counter shows how often the outside effect happened.",
+ "exercises": [
+  {
+   "id": "crash-order",
+   "type": "mcq",
+   "q": "A program emails a receipt and then marks the order \"sent\". It sometimes crashes between the two, and customers get two receipts. A developer marks first and sends second. What changes?",
+   "options": [
+    "Each customer now gets exactly one receipt",
+    "Some customers now get no receipt at all",
+    "The gap closes, since the mark is now safe",
+    "Nothing, because a crash is just as harmful"
+   ],
+   "answer": 1,
+   "why": "A crash after the mark and before the email leaves an order marked sent that never was. The order of actions chooses between repeating and losing."
+  },
+  {
+   "id": "crash-fixes",
+   "type": "multi_select",
+   "q": "A step charges a card, then records it. Which of these, on its own, stops a crash in between from charging the customer twice?",
+   "options": [
+    "Sending the same request ID on each try, to a service that runs each ID only once",
+    "Checking your own database just before charging",
+    "Writing the record immediately, on the very next line",
+    "Waiting much longer before trying the step again",
+    "Having the payment service refuse a second charge for the same order"
+   ],
+   "answers": [
+    0,
+    4
+   ],
+   "why": "After the crash your database has no record, so checking it helps nothing. A shorter gap or a later retry still leaves the gap. Only the side that makes the charge can recognise the repeat."
+  },
+  {
+   "id": "crash-argument",
+   "type": "find_error",
+   "q": "A team argues that their job runs exactly once. Which step is wrong?",
+   "steps": [
+    "A queue hands the job to a worker.",
+    "The worker does the job, then confirms it to the queue.",
+    "If the worker dies before confirming, the queue hands the job out again.",
+    "So a missing confirmation proves the job was not done."
+   ],
+   "wrong": 3,
+   "why": "The worker may have finished and died before confirming. The queue cannot tell the two cases apart, so it repeats the job rather than lose it."
+  },
+  {
+   "id": "crash-atomic",
+   "type": "qa",
+   "q": "A step writes a row in your database and then tells another company's service to ship the parcel. Why can't a crash-proof \"exactly once\" be coded on your side alone?",
+   "a": "The two changes are in different systems and cannot happen as one all-or-nothing action. After a crash in between, your side cannot know whether the other effect happened, unless the other side helps.",
+   "why": "Any record you keep is written either before or after the effect. In both orders a crash can fall between them. The other service must recognise repeats or answer what it has done."
+  }
+ ]
+}

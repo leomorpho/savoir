@@ -1,0 +1,57 @@
+{
+ "format": "text/1",
+ "mistake": "Once new runs take the new path, the old path is dead code.",
+ "animation_todo": "Show a timeline of runs, some long, with the old path, the marker and the retention period. The learner picks the day to delete each piece and sees which runs fail when they wake or are replayed.",
+ "exercises": [
+  {
+   "id": "retire-when",
+   "type": "mcq",
+   "q": "A change went out a month ago. Most runs finish within a day, but some wait up to ninety days for a customer. When can the old path be deleted?",
+   "options": [
+    "When no older run can be replayed any more",
+    "Now, since every run started lately uses the new path",
+    "After a day, since that is how long most runs take",
+    "As soon as the new path has worked without errors"
+   ],
+   "answer": 0,
+   "why": "The longest run decides, not the usual one. Success of new runs says nothing about runs that still depend on the old path."
+  },
+  {
+   "id": "retire-stages",
+   "type": "find_error",
+   "q": "A team plans the clean-up after a change. One step is wrong. Which?",
+   "steps": [
+    "Keep both paths while runs from before the change remain.",
+    "When those are gone, delete the old path.",
+    "In the same release, delete all handling of the marker, since both paths were one change.",
+    "When no history with the marker can be replayed, the code can forget the change."
+   ],
+   "wrong": 2,
+   "why": "Runs that took the new path still carry the marker. Code must accept it until they, too, can no longer be replayed."
+  },
+  {
+   "id": "retire-needs",
+   "type": "multi_select",
+   "q": "Which of these can still need the old path?",
+   "options": [
+    "A run started before the change and still waiting",
+    "A run started today",
+    "A finished old run that people can still ask about, by replaying it",
+    "A run started after the change, still waiting",
+    "An old run whose history has been deleted"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "why": "Only histories made under the old code and still replayable need it. Newer runs took the new path, and a deleted history can no longer be replayed."
+  },
+  {
+   "id": "retire-check",
+   "type": "qa",
+   "q": "Your logs show that no run has taken the old path for two weeks. Why is that not enough to delete it?",
+   "a": "A run that still needs it may simply not have woken. A sleeping run is not replayed, so it leaves nothing in the logs. Check which runs from before the change still exist.",
+   "why": "Silence shows what ran, not what could still run. The histories that are still open or kept are the thing to count."
+  }
+ ]
+}

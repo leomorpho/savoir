@@ -1,0 +1,63 @@
+{
+ "format": "text/1",
+ "mistake": "Workers that are 95% busy are well used, and a slow job always needs more workers.",
+ "animation_todo": "Show jobs arriving in uneven bunches at a few workers. The learner changes the arrival rate and the number of workers and watches the line, with each job's waiting and working time drawn apart.",
+ "exercises": [
+  {
+   "id": "line-ninety",
+   "type": "mcq",
+   "q": "A team keeps its workers 95% busy and calls that efficient. Traffic then rises slightly, still below what they can handle. What happens to waiting?",
+   "options": [
+    "It stays low, since capacity is not yet exceeded",
+    "It rises a lot, well before the workers are full",
+    "It rises only slightly, in step with the small rise in traffic",
+    "It stays low until the workers are busy all the time"
+   ],
+   "answer": 1,
+   "why": "Delay does not grow in step with load, and it does not wait for 100%. Near full, the spare capacity that clears bunches is tiny, so a small change takes much of it away."
+  },
+  {
+   "id": "line-slow",
+   "type": "mcq",
+   "q": "Jobs now take twice as long from arrival to finish. No line forms, and some workers are always free. What helps?",
+   "options": [
+    "Adding workers until the slow jobs speed up",
+    "Making the queue longer so none are turned away",
+    "Finding what the job itself now spends time on",
+    "Giving jobs that arrived first a higher priority"
+   ],
+   "answer": 2,
+   "why": "Extra workers shorten waiting, and there is none. A job that is slow while being worked on needs its own cause fixed: a slow database, a slow service, bigger inputs."
+  },
+  {
+   "id": "line-same",
+   "type": "multi_select",
+   "q": "Two services have equally busy workers on average, but one has much longer waits. Which could explain it?",
+   "options": [
+    "Its jobs arrive evenly spaced, one after another",
+    "Its jobs arrive in bursts",
+    "Its job lengths vary widely",
+    "A few very long jobs hold up those behind them"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "why": "An average hides unevenness. Bursts and long jobs make lines that a steady flow of similar jobs would not."
+  },
+  {
+   "id": "line-drain",
+   "type": "find_error",
+   "q": "An outage left a large pile of waiting jobs, and workers are back. One step of the reasoning is wrong. Which?",
+   "steps": [
+    "Workers clear the pile and serve new jobs at the same time.",
+    "New jobs keep arriving while they do.",
+    "So the pile shrinks at the workers' full speed.",
+    "A group of workers that was nearly full before the outage will take a long time to catch up."
+   ],
+   "wrong": 2,
+   "why": "Full speed is shared with new arrivals. Only what is left over works down the pile."
+  }
+ ]
+}

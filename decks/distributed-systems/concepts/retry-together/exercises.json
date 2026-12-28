@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "Waiting longer after each failure spreads the retries out.",
+ "animation_todo": "Show twelve clients that failed together retrying a service that takes few calls at a time, one column of calls per moment, with a setting for the same wait, a longer wait and a longer random wait: the first two arrive in waves, the third spreads out. A second setting for what seeds the random numbers (time of failure, app version, each client's own ID) would show that a shared seed brings the waves back.",
+ "exercises": [
+  {
+   "id": "together-waves",
+   "type": "mcq",
+   "q": "A service restarts, and all its clients fail at the same moment. Each client doubles its wait after every failed try, with nothing random. What does the service see?",
+   "options": [
+    "Waves of retries, further and further apart",
+    "Retries that thin out into a steady trickle",
+    "One wave, then retries spread over time",
+    "The same calls, spread evenly across each wait"
+   ],
+   "answer": 0,
+   "why": "The clients share a starting moment and a schedule, so they stay together. Longer waits widen the gaps, not the waves. Nothing makes them drift apart later, or fill a wait evenly: only picking different moments does that."
+  },
+  {
+   "id": "together-seed",
+   "type": "find_error",
+   "q": "Many clients lose their connection at the same moment, and a team explains why their retries will be fine. One step is wrong. Which?",
+   "steps": [
+    "Every client notices the failure at the same moment.",
+    "Each one seeds its random numbers with the time of that failure.",
+    "Each one then draws a random wait before trying again.",
+    "The waits are random, so the retries are spread out."
+   ],
+   "wrong": 3,
+   "why": "The same seed gives the same numbers. All clients failed at the same time, so they draw identical waits and come back together. Each needs a seed of its own."
+  },
+  {
+   "id": "together-stop",
+   "type": "multi_select",
+   "q": "Many clients fail at the same moment and return in waves. Which changes would spread them out?",
+   "options": [
+    "Double the wait after each failed try",
+    "Make the first wait much longer",
+    "Let each client pick its own random wait",
+    "Add each client's own random delay to its wait",
+    "Allow each client fewer tries",
+    "Draw one random wait and send it to all clients"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "why": "Only waits that differ between clients spread them. A longer or doubling wait is still the same for all, and so is one shared random number. Fewer tries means smaller totals, but those left still arrive together."
+  },
+  {
+   "id": "together-limit",
+   "type": "mcq",
+   "q": "A service goes down, and every request to it fails. Each request may be tried at most 3 times. What happens to the load on the service?",
+   "options": [
+    "It stays near normal, as 3 tries is a small limit",
+    "It grows to several times normal while the outage lasts",
+    "It stays normal if the waits grow and are random",
+    "It rises briefly, then the limit brings it back down"
+   ],
+   "answer": 1,
+   "why": "Every request now uses all its tries. Random waits change when they arrive, not how many, and new requests keep coming. Only a cap on retries as a share of all traffic, a retry budget, keeps the load near normal."
+  }
+ ]
+}

@@ -66,6 +66,17 @@ Nobody can judge the size of a card in advance. Make a good guess, then let the 
 - The rules come first, as pure functions, so that `checks/content.js` can try every setting. Then the questions, then the drawing, and the text of its one button.
 - What the lesson says must be what the model does. Add a check for each claim.
 
+## Format `text/1`
+
+A card without a model yet. The lesson follows the same length and opening rules. `exercises.json` has at least three ordinary exercises, and two extra keys:
+
+| Key | What it holds |
+|---|---|
+| `mistake` | the wrong belief the card is built around |
+| `animation_todo` | what a later model would show, and what the learner could change |
+
+When the model is written, the concept moves to `interactive/1` and keeps its exercise ids.
+
 `classic/1` is the older format. It stays valid, so concepts can move one at a time. `python3 formats.py` shows which concept uses which. A change to a format that existing concepts would fail gets a new version number.
 
 ## Adding or changing a concept

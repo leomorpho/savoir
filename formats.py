@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 CLASSIC = "classic/1"
-LATEST = {"classic": 1, "interactive": 1}
+LATEST = {"classic": 1, "interactive": 1, "text": 1}
 FIGURE = re.compile(r"^!\[([^\]]+)\]\(lab:([a-z0-9-]+)\)$", re.M)   # an interactive model inside a lesson
 SEE_WORDS, LESSON_WORDS, OPENING_WORDS, WHY_WORDS = (25, 90), 320, 45, 45
 PRODUCTS = re.compile(r"\b(Temporal|Kafka|RabbitMQ|SQS|Redis|Postgres(?:QL)?|MySQL|DynamoDB|Kubernetes|AWS|etcd|ZooKeeper|LangGraph)\b")
@@ -29,7 +29,15 @@ def check(cid, concept, lesson):
     if family == "classic":
         return out
     figures, prose = FIGURE.findall(lesson), FIGURE.sub("", lesson)
-    say(figures, "the lesson needs at least one interactive model: ![description](lab:name)")
+    if family == "text":
+        for key in ("mistake", "animation_todo"):
+            say(str(concept.get(key, "")).strip(), f'"{key}" is required')
+        say(not figures and not any("task" in x for x in exercises), "text/1 has no model: use interactive/1")
+        say(len(exercises) >= 3, "at least three exercises")
+        for x in exercises:
+            say(not PRODUCTS.search(json.dumps(x)), f'{x["id"]}: test the idea, not a product')
+    else:
+        say(figures, "the lesson needs at least one interactive model: ![description](lab:name)")
     for text, name in figures:
         say(words(text) >= 15, f"the description of lab:{name} must say what it shows and what can be changed (15 words or more)")
     say(words(prose) <= LESSON_WORDS, f"the lesson has {words(prose)} words, the limit is {LESSON_WORDS}")
@@ -39,6 +47,8 @@ def check(cid, concept, lesson):
     idea, *product = re.split(r"^## In ", lesson, flags=re.M)
     say(not PRODUCTS.search(idea), 'the idea comes first: name a product only in the last section, "## In <product>"')
     say(len(product) <= 1 and "\n## " not in "".join(product), 'only one "## In <product>" section, and it comes last')
+    if family == "text":
+        return out
     hands_on = [x for x in exercises if "task" in x]
     say(len(hands_on) >= 2, "at least two hands-on exercises")
     for x in hands_on:

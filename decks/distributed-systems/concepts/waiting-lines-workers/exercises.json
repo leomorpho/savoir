@@ -1,0 +1,70 @@
+{
+ "format": "text/1",
+ "mistake": "More workers always mean more work done.",
+ "animation_todo": "Show workers sharing one service that takes only a few calls at once. The learner changes the number of workers and sees finished jobs per minute rise, level off, then fall as calls time out and are retried.",
+ "exercises": [
+  {
+   "id": "pool-double",
+   "type": "mcq",
+   "q": "Jobs pile up. Each job spends most of its time in one database that is already at its limit. The team doubles the workers. What is the likely result?",
+   "options": [
+    "No more jobs finish, and possibly fewer",
+    "About twice as many jobs finish in the same time",
+    "The same jobs finish, with half the waiting",
+    "Each job takes longer, but more of them finish in total"
+   ],
+   "answer": 0,
+   "why": "The database sets the pace. More callers only wait longer for it, and time-outs and retries can waste part of what it does."
+  },
+  {
+   "id": "pool-retries",
+   "type": "find_error",
+   "q": "Someone traces how adding workers lowered output. One step is wrong. Which?",
+   "steps": [
+    "More workers call a shared service at once.",
+    "The service slows down and some calls time out.",
+    "A call that times out costs the service nothing, so it is free to retry.",
+    "Retried calls add to the demand, and fewer jobs finish."
+   ],
+   "wrong": 2,
+   "why": "The service may still be working on a call its caller gave up on. That effort is wasted, and the retry asks for it again."
+  },
+  {
+   "id": "pool-match",
+   "type": "match",
+   "q": "Match what you see with the next step.",
+   "pairs": [
+    [
+     "The line grows, workers are all computing, and the database is idle",
+     "Add workers, or computers to run them on"
+    ],
+    [
+     "The line grows while workers wait on a full database",
+     "Limit the calls and make the database work cheaper"
+    ],
+    [
+     "An outside service answers many calls with \"too many requests\"",
+     "Send fewer calls at once to that service"
+    ],
+    [
+     "Workers sit idle and no line forms",
+     "Leave it alone, or remove some workers"
+    ]
+   ],
+   "why": "Workers help when work waits for workers. When they wait on something else, that thing is the limit."
+  },
+  {
+   "id": "pool-less",
+   "type": "mcq",
+   "q": "A group of workers finishes more jobs after some are removed. How can that be?",
+   "options": [
+    "The workers that were removed must have been the slow ones",
+    "It cannot happen, so the measurement must be wrong somewhere",
+    "Something they share is less crowded",
+    "The line gets shorter when fewer workers are reading from it"
+   ],
+   "answer": 2,
+   "why": "Past the limit of something shared, extra workers add waiting, time-outs and coordination. Removing them removes that waste."
+  }
+ ]
+}

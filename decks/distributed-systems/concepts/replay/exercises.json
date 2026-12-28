@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "Replay does the finished work again, or continues from a saved copy of memory.",
+ "animation_todo": "Show a run as a list of steps beside a history that fills up. The learner kills the machine at a chosen step and a second machine starts from the top: recorded results are read back instantly, and only unrecorded steps reach the outside world.",
+ "exercises": [
+  {
+   "id": "replay-email",
+   "type": "mcq",
+   "q": "A run sent a welcome email, recorded that it was sent, then began a long wait. Its machine dies. Another machine rebuilds the run. What happens to the email?",
+   "options": [
+    "The code reaches that line and reads the recorded result",
+    "It is sent again, since the code runs from the start",
+    "It is skipped, since the code resumes at the waiting line",
+    "The new machine asks the mail server whether it arrived"
+   ],
+   "answer": 0,
+   "why": "The code does start from the top, but a recorded step is not performed again: its result is handed back. Nothing saved the line the code had reached, and replay needs no one outside to confirm it."
+  },
+  {
+   "id": "replay-variables",
+   "type": "find_error",
+   "q": "A machine holding a half-finished run dies, and someone explains how another machine picks it up. One step is wrong. Which?",
+   "steps": [
+    "The history lists the outside steps and what each returned.",
+    "The new machine loads the variables as they were saved in the history.",
+    "It runs the code from the first line.",
+    "Recorded results are handed to the code instead of repeating the steps."
+   ],
+   "wrong": 1,
+   "why": "Variables are never saved. The new machine gets them back by running the same code over the same recorded results."
+  },
+  {
+   "id": "replay-again",
+   "type": "multi_select",
+   "q": "A run is rebuilt on a new machine. Which of these happen a second time?",
+   "options": [
+    "Adding up the order total in the code",
+    "Charging the card, after its receipt was recorded",
+    "The code's decision that large orders need approval",
+    "Fetching a price, after the price was recorded",
+    "The loop that goes over the items"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "why": "Replay runs the code itself again: sums, decisions and loops. It does not repeat outside steps whose results are in the history."
+  },
+  {
+   "id": "replay-unrecorded",
+   "type": "mcq",
+   "q": "A machine dies after calling a shipping company but before the reply was recorded. What does replay do at that step?",
+   "options": [
+    "Skips it, because the call had already left the machine",
+    "Finds the reply in the rebuilt memory and carries on",
+    "Stops for good, because the history is incomplete",
+    "Finds no result, so the call may be made again"
+   ],
+   "answer": 3,
+   "why": "Only the history counts. A call that left but has no recorded reply looks the same as one never made, and the dead machine's memory is gone."
+  }
+ ]
+}

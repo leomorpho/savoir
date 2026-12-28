@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "New code only affects new runs.",
+ "animation_todo": "Show a history of recorded steps beside the code's steps. The learner inserts, removes or swaps a step and replays an old run and a new one: the first mismatch turns red. A patch switch adds a branch that lets both pass.",
+ "exercises": [
+  {
+   "id": "change-waiting",
+   "type": "mcq",
+   "q": "A run has been waiting a week for a signature. Today you deploy code with a new step before an earlier, already finished step. The run looks healthy. What is true?",
+   "options": [
+    "It is safe, because it began before the deploy",
+    "It is safe: the new step is skipped as too late",
+    "It will fail when it is next replayed",
+    "It already failed, at the moment you deployed"
+   ],
+   "answer": 2,
+   "why": "Nothing is checked at deploy time. When the signature arrives and the run is rebuilt, the new code meets the old history and they disagree. Starting before the deploy gives no protection."
+  },
+  {
+   "id": "change-unsafe",
+   "type": "multi_select",
+   "q": "A run is rebuilt by replaying its code against its history. Which changes can break runs that have already passed the changed place?",
+   "options": [
+    "Adding a recorded step between two others",
+    "Swapping the order of two recorded steps",
+    "Renaming a local variable",
+    "Removing a recorded step",
+    "Rewording a comment"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "why": "The history is compared with the steps the code asks for, and their order. Names inside the code and comments leave those untouched."
+  },
+  {
+   "id": "change-patch",
+   "type": "find_error",
+   "q": "A team explains how they made a change safe for runs already started. One step is wrong. Which?",
+   "steps": [
+    "The code keeps both the old path and the new path.",
+    "A replayed history without the marker is sent down the new path.",
+    "A run that reaches the change for the first time records a marker.",
+    "The old path stays while old runs may need it."
+   ],
+   "wrong": 1,
+   "why": "No marker means that run went past this point under the old code. It must take the old path, or the steps will not match its history."
+  },
+  {
+   "id": "change-rollback",
+   "type": "mcq",
+   "q": "New code adds a step, and many runs record it. A bug appears, so you roll back to the old code. What about those runs?",
+   "options": [
+    "They return to the state they had before the deploy",
+    "They are unaffected, since the old code was tested",
+    "They drop the new step from their own histories",
+    "Their histories and the code now disagree"
+   ],
+   "answer": 3,
+   "why": "A rollback changes the code, not what was recorded. Runs that took the new step now disagree with the old code, just as old runs did with the new."
+  }
+ ]
+}

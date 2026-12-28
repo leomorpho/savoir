@@ -9,6 +9,13 @@
   "fence",
   "bulk",
   "stamp",
-  "skew"
+  "skew",
+  "replay",
+  "crash-window",
+  "code-change",
+  "waiting-lines",
+  "retry-together",
+  "code-change-retire",
+  "waiting-lines-workers"
  ]
 }

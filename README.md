@@ -8,7 +8,7 @@ They still work like Anki. The first time you see a card, it shows a one-page le
 
 | Deck | What you learn | State |
 |---|---|---|
-| [Distributed Systems](decks/distributed-systems) | how distributed systems fail, and what keeps them working | early: 5 concepts, 1 of them fully hands-on |
+| [Distributed Systems](decks/distributed-systems) | how distributed systems fail, and what keeps them working | early: 12 cards, 1 of them fully hands-on, 7 text only for now |
 
 More will follow. Every deck uses the same card and the same style.
 
