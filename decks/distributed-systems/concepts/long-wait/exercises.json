@@ -1,0 +1,58 @@
+{
+ "format": "text/1",
+ "mistake": "A job that waits three days needs a process that runs for three days.",
+ "animation_todo": "Show many jobs waiting for approval on a few machines. The learner switches between sleeping in memory and saving a record, restarts the machines and sees which waits survive and how many places are free.",
+ "exercises": [
+  {
+   "id": "wait-deploy",
+   "type": "mcq",
+   "q": "A job sleeps inside a running program for two days before sending a reminder. The team deploys a new version on day one. What happens to the reminder?",
+   "options": [
+    "It is lost unless the wait was saved elsewhere",
+    "It is sent on time, as the sleep carries over",
+    "It is sent at once when the new version starts",
+    "It waits for the old program to finish its sleep"
+   ],
+   "answer": 0,
+   "why": "A sleep in memory ends with the program. Nothing else knows that someone was waiting, unless the deadline was written down and something watches it."
+  },
+  {
+   "id": "wait-record",
+   "type": "multi_select",
+   "q": "An order waits for a manager's approval, with no program running for it. What must be saved?",
+   "options": [
+    "What has already been done",
+    "What it is waiting for",
+    "A memory image of the program",
+    "When to stop waiting",
+    "A connection held open to the manager"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "why": "The next machine needs to know the state, the awaited answer and the deadline. It needs no memory copy and no open connection."
+  },
+  {
+   "id": "wait-approve",
+   "type": "find_error",
+   "q": "A team designs a week-long approval. One step is wrong. Which?",
+   "steps": [
+    "Save the request and its deadline, then stop.",
+    "Keep one program blocked until the manager replies.",
+    "When a reply or the deadline arrives, load the saved state.",
+    "Record which of the two came first, and act on it."
+   ],
+   "wrong": 1,
+   "why": "A blocked program holds a place for a week and loses the wait if it dies. The saved request is enough to start again when something happens."
+  },
+  {
+   "id": "wait-race",
+   "type": "qa",
+   "q": "An approval arrives at almost the same moment the deadline expires. Why must one saved record decide, rather than each handler for itself?",
+   "a": "Otherwise both can act: the order is approved and also cancelled. One change to the record must win, and the other must see that the wait is already over.",
+   "why": "Waking a job by message or by timer gives two ways in. The state has to let only one of them through."
+  }
+ ]
+}

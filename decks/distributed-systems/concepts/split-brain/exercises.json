@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "If a node cannot see the others, the others are down.",
+ "animation_todo": "Show five nodes and a network the learner can cut anywhere. Each side counts whom it can hear; the learner switches between the majority rule and taking over on silence, and sees when two leaders appear.",
+ "exercises": [
+  {
+   "id": "split-pair",
+   "type": "mcq",
+   "q": "Two database servers: a main one and a spare that takes over when it stops hearing the main one. The link between them breaks, and both stay up. What happens?",
+   "options": [
+    "The spare notices that only the link failed and keeps waiting",
+    "The main server notices the silence and stops, so the spare is alone",
+    "Both accept changes, and the data drifts apart",
+    "The spare takes over, which makes the main server step down"
+   ],
+   "answer": 2,
+   "why": "From the spare's side a cut link and a dead server look the same. Nothing tells the main server to stop, and no message can reach it."
+  },
+  {
+   "id": "split-halves",
+   "type": "mcq",
+   "q": "A network break cuts a group of four nodes into two halves of two. The group decides only by majority. What happens?",
+   "options": [
+    "Neither half can decide until the link returns",
+    "The half with the old leader carries on",
+    "Both halves carry on and merge their changes later",
+    "The half that notices the break first takes charge"
+   ],
+   "answer": 0,
+   "why": "Two of four is not more than half. Holding the old leader or being quick earns nothing, so the whole group stops deciding rather than risk two answers."
+  },
+  {
+   "id": "split-shrink",
+   "type": "find_error",
+   "q": "Five nodes split into a group of three and a group of two. The two reason as follows. One step is wrong. Which?",
+   "steps": [
+    "We hear nothing from the other three.",
+    "So they are down, and the group now has two members.",
+    "Two out of two is a majority.",
+    "So we may elect a leader."
+   ],
+   "wrong": 1,
+   "why": "Silence does not show the three are down, and they are in fact working. The majority is counted over all five members, so two can never have one."
+  },
+  {
+   "id": "split-old",
+   "type": "multi_select",
+   "q": "A leader is cut off alone, and the others elect a new one. Changes count only once a majority stores them. What can happen to the old leader?",
+   "options": [
+    "It still believes it is the leader",
+    "It gets a new change confirmed",
+    "It answers a read with old data",
+    "It learns at once that it was replaced",
+    "Its clients' changes hang or fail"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "why": "Nothing can tell it about the new leader. The majority rule stops its changes, but not an answer it gives alone from its own copy."
+  }
+ ]
+}

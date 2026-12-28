@@ -1,0 +1,61 @@
+{
+ "format": "text/1",
+ "mistake": "Async code never blocks.",
+ "animation_todo": "Show a loop with several tasks as lanes on one timeline. The learner gives one task an awaited wait, a blocking wait or a long computation, moves it to a thread or process, and watches the others and a timeout.",
+ "exercises": [
+  {
+   "id": "block-call",
+   "type": "mcq",
+   "q": "A server handles many requests on one event loop. One handler uses an ordinary, non-async database call that takes 5 seconds. What do the other requests do?",
+   "options": [
+    "Carry on, because only the calling request waits",
+    "Carry on until they need the database themselves",
+    "Carry on, as the loop moves the slow call to a thread",
+    "Stop until the call returns"
+   ],
+   "answer": 3,
+   "why": "The call never hands the turn back, so the one thread sits inside it. The loop cannot interrupt it or move it elsewhere."
+  },
+  {
+   "id": "block-async",
+   "type": "find_error",
+   "q": "A developer explains why a new function is harmless to others. One step is wrong. Which?",
+   "steps": [
+    "The function is declared async and awaited by its caller.",
+    "It computes over a huge list for several seconds, with no await inside.",
+    "Because it is async, other tasks take turns while it computes."
+   ],
+   "wrong": 2,
+   "why": "Only a pause hands over the turn. With no await inside, the whole computation is one uninterrupted turn."
+  },
+  {
+   "id": "block-timeout",
+   "type": "mcq",
+   "q": "A task puts a 1-second timeout around a step that blocks the event loop for 10 seconds. When does the timeout act?",
+   "options": [
+    "Only after the step lets go of the loop",
+    "After 1 second, cutting the step off",
+    "After 1 second, while the step runs on",
+    "Never, since blocking calls disable timeouts"
+   ],
+   "answer": 0,
+   "why": "The timeout is handled by the same loop that is stuck. It cannot run until the blocking step ends, long after its limit."
+  },
+  {
+   "id": "block-fix",
+   "type": "multi_select",
+   "q": "A several-second Python computation freezes the event loop. Which of these let other tasks run?",
+   "options": [
+    "Running it in another process and awaiting the result",
+    "Declaring the function async and awaiting it",
+    "Starting it as a separate task on the same loop",
+    "Cutting it into small pieces with a pause between them"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "why": "Either the work leaves the loop's thread, or it keeps giving the turn back. A new task or an async label still runs the same unbroken computation on the loop."
+  }
+ ]
+}

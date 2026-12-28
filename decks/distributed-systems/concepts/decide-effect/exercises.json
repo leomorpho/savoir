@@ -1,0 +1,58 @@
+{
+ "format": "text/1",
+ "mistake": "Code without random numbers always decides the same way.",
+ "animation_todo": "Show a run's code with a few decisions, each fed by a source: clock, setting, database, set order. The learner replays it later on another machine and sees which branch changes, then moves the source into a recorded step.",
+ "exercises": [
+  {
+   "id": "decide-noon",
+   "type": "mcq",
+   "q": "Workflow-like code gives a discount if the order is handled before noon, reading the machine's clock. No random numbers are used. What can happen?",
+   "options": [
+    "Nothing: the same order always gets the same branch",
+    "A replay in the afternoon takes the other branch",
+    "The discount is applied a second time on replay",
+    "The clock is restored along with the run's state"
+   ],
+   "answer": 1,
+   "why": "The clock is read again on every replay. It was before noon the first time and is not now, so the code no longer matches what was recorded."
+  },
+  {
+   "id": "decide-unsafe",
+   "type": "multi_select",
+   "q": "Which of these can make replayed code decide differently?",
+   "options": [
+    "Using a result that an earlier step recorded",
+    "Reading a feature setting from a file",
+    "Looping over an unordered set and starting a step for each",
+    "Adding two numbers taken from the input",
+    "Asking a database how much stock is left"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "why": "A file, a database and the order of a set can all differ next time. Recorded results and the input stay as they were."
+  },
+  {
+   "id": "decide-rate",
+   "type": "find_error",
+   "q": "A team makes a price calculation safe for replay. One step is wrong. Which?",
+   "steps": [
+    "A recorded step fetches the exchange rate.",
+    "The decision code uses the recorded rate.",
+    "A tiny setting is read directly in the decision code, as it rarely changes.",
+    "The next step is chosen from those two values."
+   ],
+   "wrong": 2,
+   "why": "Rarely is not never. A replay after the setting changes, or on a machine with another value, can choose a different step."
+  },
+  {
+   "id": "decide-months",
+   "type": "qa",
+   "q": "A run's code has branched on the clock for months and never failed. Why is that no proof it is safe?",
+   "a": "It is only replayed after a crash, a restart or a long wait. Until then the clock is read once. The first replay at a different time can take the other branch.",
+   "why": "The fault is there from the first day but shows only when the code runs a second time over the same record."
+  }
+ ]
+}

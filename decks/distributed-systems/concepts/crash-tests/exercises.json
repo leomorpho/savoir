@@ -1,0 +1,57 @@
+{
+ "format": "text/1",
+ "mistake": "The tests pass, so it survives a crash.",
+ "animation_todo": "Show a three-step job with a crash marker the learner can drop between any two actions, plus duplicate and freeze switches. A rule such as one charge per order turns red when broken.",
+ "exercises": [
+  {
+   "id": "test-green",
+   "type": "mcq",
+   "q": "A payment service has many tests, all passing. None stops the program midway. What do they say about a crash after charging the card?",
+   "options": [
+    "Nothing: that case was never tried",
+    "It is handled, since every line has run",
+    "It is handled, since retries are tested",
+    "It cannot happen if each step works"
+   ],
+   "answer": 0,
+   "why": "Running every line once in order says nothing about stopping between two lines. The only way to know is to stop it there and look."
+  },
+  {
+   "id": "test-crash",
+   "type": "multi_select",
+   "q": "A test crashes a worker around \"charge the card, then record it\". Which moments must be tried?",
+   "options": [
+    "Before the charge is sent",
+    "After the charge, before the record",
+    "After the record is saved",
+    "None, because retries cover every crash"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Each moment leaves a different state behind. Crashing only between orders never meets the half-done cases."
+  },
+  {
+   "id": "test-replay",
+   "type": "find_error",
+   "q": "A team checks a code change before deploying it. One step is wrong. Which?",
+   "steps": [
+    "Save histories from real runs.",
+    "Leave out unfinished runs, as they have no result to compare.",
+    "Replay the saved histories with the new code.",
+    "Stop the deploy if any replay fails."
+   ],
+   "wrong": 1,
+   "why": "Unfinished runs are the ones that will meet the new code. A replay checks the decisions made so far, so it needs no final result."
+  },
+  {
+   "id": "test-rare",
+   "type": "qa",
+   "q": "Every saved history replays without error, yet after the deploy a run waiting on a refund fails. How is that possible?",
+   "a": "No saved history had gone down the refund path as far as that run had, so the changed part was never replayed.",
+   "why": "A replay test vouches for the histories it replays. Rare paths need their own samples, or tests that create them."
+  }
+ ]
+}

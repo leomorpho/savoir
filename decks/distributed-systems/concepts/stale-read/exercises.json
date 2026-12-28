@@ -1,0 +1,63 @@
+{
+ "format": "text/1",
+ "mistake": "Once a change is saved, everyone can read it.",
+ "animation_todo": "Show a leader and two followers with adjustable lag. The learner saves a value, then reads it from chosen copies or applies a routing rule, and sees which reads return old data or go back in time.",
+ "exercises": [
+  {
+   "id": "stale-reload",
+   "type": "mcq",
+   "q": "A user changes their display name, gets \"saved\", reloads and sees the old name. A minute later it is right. What is the likely cause?",
+   "options": [
+    "The page was read from a copy that lagged behind",
+    "The first save failed and was silently retried later",
+    "Replication broke and then had to be repaired",
+    "The leader confirmed the change before storing it"
+   ],
+   "answer": 0,
+   "why": "A short delay between leader and follower is normal in a healthy system. The change was stored; that copy had not received it yet."
+  },
+  {
+   "id": "stale-back",
+   "type": "mcq",
+   "q": "A user sees a new comment. They reload and it has vanished. Another reload and it is back. Nobody edited it. What explains this?",
+   "options": [
+    "The comment was rolled back and then saved again",
+    "All copies lag by the same amount, but that amount changes between reloads",
+    "The reloads hit copies that lag differently",
+    "A follower dropped the change and fetched it again"
+   ],
+   "answer": 2,
+   "why": "Each reload may reach a different follower. A fresh one followed by a lagging one looks like time running backwards, though no data was lost."
+  },
+  {
+   "id": "stale-own",
+   "type": "multi_select",
+   "q": "Followers lag behind the leader. Which of these make sure users see their own change right after saving it?",
+   "options": [
+    "For a while after they write, read their data from the leader",
+    "Use a follower only once it has reached their change",
+    "Always send each user to the same follower",
+    "Add more followers to take the load off",
+    "Show the page only after the leader confirms the save"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Only a copy known to hold the change will do. One fixed follower may still lag, and the leader's confirmation says nothing about followers that copy afterwards."
+  },
+  {
+   "id": "stale-check",
+   "type": "find_error",
+   "q": "A team plans to speed up reading. One step is wrong. Which?",
+   "steps": [
+    "Followers are added to share the reads.",
+    "The leader confirms a change, and followers receive it within milliseconds.",
+    "So a read made after the confirmation returns the change.",
+    "Reads that must be fresh can still go to the leader."
+   ],
+   "wrong": 2,
+   "why": "\"Within milliseconds\" is usual, not promised. A read can arrive inside that window, and under load the window grows."
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "format": "text/1",
+ "mistake": "When the last branch reports, everything is finished, even if one branch reported twice.",
+ "animation_todo": "Show a graph with one step fanning out to three and joining again. The learner delivers reports twice or out of order and switches between a counter and a list of names, and sees when the join starts.",
+ "exercises": [
+  {
+   "id": "graph-twice",
+   "type": "mcq",
+   "q": "A join waits for branches A, B and C by counting reports. A's report is delivered twice, then B's arrives. What happens?",
+   "options": [
+    "It waits, since C has not reported",
+    "The second report from A is dropped by the network",
+    "It fails, since A reported twice",
+    "The join starts before C has finished"
+   ],
+   "answer": 3,
+   "why": "A counter cannot tell a new report from a repeated one. Nothing removes the duplicate unless the receiver remembers which branches it has heard from."
+  },
+  {
+   "id": "graph-ready",
+   "type": "mcq",
+   "q": "A report step needs the results of a sales step, a stock step and a tax step. When is it safe to start it?",
+   "options": [
+    "Once three finish messages have arrived",
+    "Once the step started last has finished",
+    "Once all three are named as done",
+    "Once enough time has passed for all three"
+   ],
+   "answer": 2,
+   "why": "Only the names show which work is done. Messages can repeat, the last one started need not finish last, and time proves nothing."
+  },
+  {
+   "id": "graph-skip",
+   "type": "find_error",
+   "q": "A graph has an optional translation step before publishing. One step of the design is wrong. Which?",
+   "steps": [
+    "Publishing waits for the text and the translation.",
+    "If no translation is needed, that step is simply never run or marked.",
+    "If it is needed and succeeds, publishing may start.",
+    "If it fails, a rule says whether to publish anyway."
+   ],
+   "wrong": 1,
+   "why": "Without a mark, publishing cannot tell \"not needed\" from \"not done yet\" and waits forever. Record it as skipped."
+  },
+  {
+   "id": "graph-crash",
+   "type": "qa",
+   "q": "The program running a graph dies while some branches are done and others are running. What must be saved so another can continue?",
+   "a": "The graph and the state of each step: finished with what result, running or waiting. From that the next program knows what may start, without redoing finished steps.",
+   "why": "A bare count of finished steps would not say which ones, and their results would be missing."
+  }
+ ]
+}

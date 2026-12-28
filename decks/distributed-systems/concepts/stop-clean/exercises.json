@@ -1,0 +1,57 @@
+{
+ "format": "text/1",
+ "mistake": "Cancelled means stopped.",
+ "animation_todo": "Show a job with steps, a cancel button and a kill button. The learner presses at different moments and sees what still finishes, what cleanup runs and what is left behind.",
+ "exercises": [
+  {
+   "id": "stop-after",
+   "type": "mcq",
+   "q": "A user cancels an export while it is uploading to another company's storage. The cancel is accepted. What can the user be sure of?",
+   "options": [
+    "No file will appear in the storage",
+    "The upload stopped at the moment of the click",
+    "Only that the job has been asked to stop",
+    "The storage service will delete what it received"
+   ],
+   "answer": 2,
+   "why": "The request still has to be noticed, and the other service was told nothing. The upload may finish. Check, and clean up if it did."
+  },
+  {
+   "id": "stop-swallow",
+   "type": "find_error",
+   "q": "A job is made to handle cancellation. One step is wrong. Which?",
+   "steps": [
+    "It catches the cancel request.",
+    "It releases the lock it holds.",
+    "It logs the request and carries on with the next item.",
+    "It passes the request on to the steps it started."
+   ],
+   "wrong": 2,
+   "why": "Carrying on refuses the cancellation. The caller, a time limit or a shutdown that depends on it now waits for nothing."
+  },
+  {
+   "id": "stop-kill",
+   "type": "multi_select",
+   "q": "A process is killed outright instead of cancelled. Which can result?",
+   "options": [
+    "A lock or reservation is never released by it",
+    "Its cleanup code still runs before it dies",
+    "A half-written file is left behind",
+    "A step it sent elsewhere still takes effect"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "why": "A killed process runs nothing more, so it cannot tidy up. Work it already asked others to do is not touched by its death."
+  },
+  {
+   "id": "stop-deploy",
+   "type": "qa",
+   "q": "Workers get 30 seconds before the machine switches them off. Some jobs take ten minutes. What should a worker do on shutdown, and what must those jobs survive?",
+   "a": "Stop taking new jobs, finish what it can, and cancel or hand back the rest within the time. The long jobs must survive being started again, ideally resuming from saved progress.",
+   "why": "Waiting ten minutes is not an option the machine offers. Planning for the interruption is."
+  }
+ ]
+}

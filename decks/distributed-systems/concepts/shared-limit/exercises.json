@@ -1,0 +1,59 @@
+{
+ "format": "text/1",
+ "mistake": "If each worker stays under the limit, so do all of them together.",
+ "animation_todo": "Show several workers calling one provider with a limit. The learner adds workers, skews the traffic and switches between local limits, fixed shares and a shared token bucket, and sees refused and unused calls.",
+ "exercises": [
+  {
+   "id": "limit-scale",
+   "type": "mcq",
+   "q": "A provider's limit was split between four workers, and each limits itself to its quarter. Load rises and more copies of the worker start. What happens?",
+   "options": [
+    "The provider divides the limit among all the callers",
+    "Each worker slows down as new ones join",
+    "Together they go over the limit",
+    "The new workers wait until a share is free"
+   ],
+   "answer": 2,
+   "why": "Each new copy brings its own quarter. A local limiter knows nothing of the others, and the provider only counts the total and refuses the rest."
+  },
+  {
+   "id": "limit-split",
+   "type": "mcq",
+   "q": "A limit is split equally among several workers. Nearly all the traffic goes to one of them. What happens?",
+   "options": [
+    "The busy worker automatically borrows the share that the others leave unused",
+    "It is held back while much of the limit goes unused",
+    "The total goes over the limit because of the busy worker",
+    "The idle workers' shares pass to it within a second"
+   ],
+   "answer": 1,
+   "why": "Fixed shares do not move by themselves. Only a shared counter, or something that reassigns shares, lets unused allowance reach the worker that needs it."
+  },
+  {
+   "id": "limit-bucket",
+   "type": "mcq",
+   "q": "A token bucket gains 10 tokens a second and holds up to 600. After a quiet night, thousands of calls are ready. How do they leave?",
+   "options": [
+    "Ten a second from the very first second",
+    "All at once, since the quiet night earned them",
+    "Six hundred every second until none are left",
+    "Many at once, then about ten a second"
+   ],
+   "answer": 3,
+   "why": "The saved tokens allow one burst, at most a full bucket. After that each call waits for a new token. The maximum caps what a quiet night can save."
+  },
+  {
+   "id": "limit-retry",
+   "type": "find_error",
+   "q": "Workers share a counter that enforces a provider's limit. One step is wrong. Which?",
+   "steps": [
+    "A worker takes a token and makes a call.",
+    "The provider refuses it with \"too many requests\".",
+    "The worker waits as long as the provider asked.",
+    "It retries without a new token, since that call was already counted."
+   ],
+   "wrong": 3,
+   "why": "A retry reaches the provider as one more call. Uncounted retries push the total over the limit exactly when it is already under strain."
+  }
+ ]
+}

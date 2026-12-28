@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "A longer queue makes the system more reliable.",
+ "animation_todo": "Show a sender, a queue and some workers. The learner changes the arrival rate, switches push and pull, sets how many jobs a worker grabs ahead and bounds the queue, and watches waiting time and refusals.",
+ "exercises": [
+  {
+   "id": "pull-longer",
+   "type": "mcq",
+   "q": "Jobs arrive faster than they are done, all day, and the queue is often full. The team makes it a hundred times longer. What is the result?",
+   "options": [
+    "Workers get through more jobs each hour",
+    "No jobs are lost, so the trouble is solved",
+    "Fewer refusals for a time, but longer waits",
+    "Waits stay the same as before, and no job is refused any more"
+   ],
+   "answer": 2,
+   "why": "A longer queue adds room to wait, not the ability to work. It keeps filling, and jobs spend longer in it before anyone starts them."
+  },
+  {
+   "id": "pull-hoard",
+   "type": "mcq",
+   "q": "Each worker may take 50 jobs ahead of time. Job lengths vary a lot. Some jobs wait long although other workers are idle. Why?",
+   "options": [
+    "They were taken by a worker that is stuck on a long job",
+    "The idle workers ask for work less often than the busy ones",
+    "The queue hands jobs out in the wrong order",
+    "Taking jobs ahead makes each job run more slowly"
+   ],
+   "answer": 0,
+   "why": "Once a worker holds a job, others cannot pick it up. Taking a few ahead saves trips; taking many ties jobs to whoever happens to be slow."
+  },
+  {
+   "id": "pull-full",
+   "type": "multi_select",
+   "q": "A bounded queue is full. Which statements are right?",
+   "options": [
+    "Making the sender wait slows it down",
+    "Refusing the job lets the sender know at once",
+    "A bound means jobs vanish without anyone knowing",
+    "With workers that pull, no bound is needed",
+    "Dropping old jobs can be right if their results are useless by now"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "why": "A full queue forces an open choice. Nothing has to vanish silently. Pulling protects the workers, but the line still grows without a bound."
+  },
+  {
+   "id": "pull-memory",
+   "type": "find_error",
+   "q": "A service wants to survive floods of requests. One step is wrong. Which?",
+   "steps": [
+    "It starts a task for every request as soon as it arrives.",
+    "Only 10 tasks at a time may call the database.",
+    "So the database is protected from the flood.",
+    "So the service's memory is protected too."
+   ],
+   "wrong": 3,
+   "why": "The limit holds back database calls, not task creation. Thousands of waiting tasks still fill memory. Limit how many requests are accepted."
+  }
+ ]
+}

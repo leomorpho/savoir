@@ -1,0 +1,58 @@
+{
+ "format": "text/1",
+ "mistake": "Starting a new record loses the state, or a longer record only costs storage.",
+ "animation_todo": "Show a looping run with its history growing and the time to rebuild it. The learner triggers a fresh start and picks which items to hand over, and sees what the new run remembers.",
+ "exercises": [
+  {
+   "id": "hist-cost",
+   "type": "mcq",
+   "q": "A run has been looping for months and its history is very long, but still under the limit. What else does its length cost?",
+   "options": [
+    "Nothing until the limit is reached",
+    "Only the price of keeping it stored",
+    "Slower rebuilding after a restart",
+    "Slower steps while it runs from memory"
+   ],
+   "answer": 2,
+   "why": "A machine that no longer holds the run in memory must replay the whole record before doing anything new. The cost shows up long before the limit."
+  },
+  {
+   "id": "hist-carry",
+   "type": "multi_select",
+   "q": "A subscription run charges monthly and is about to start a new record. What must it hand over?",
+   "options": [
+    "Which month was charged last",
+    "Every past reply from the payment service",
+    "Requests that arrived and are not yet handled",
+    "The amount and the customer",
+    "The order in which old steps ran"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "why": "The new run starts with only what it is given: where things stand and what is still to do. The past stays in the old record."
+  },
+  {
+   "id": "hist-loop",
+   "type": "find_error",
+   "q": "A team plans a fresh start for a run that handles messages. One step is wrong. Which?",
+   "steps": [
+    "Watch the size of the history.",
+    "When it gets large, start the new run at once, even mid-message.",
+    "Pass the current state to the new run.",
+    "Let the new run continue from that state."
+   ],
+   "wrong": 1,
+   "why": "Ending in the middle of handling a message can lose it or leave its work half done. Finish what is in hand, then switch."
+  },
+  {
+   "id": "hist-forgot",
+   "type": "qa",
+   "q": "After a fresh start, a run greets every customer as new and sends the welcome email again. What went wrong?",
+   "a": "The state handed to the new run did not say who had already been welcomed. Nothing carries over unless it is passed on.",
+   "why": "The old history still exists, but the new run does not replay it."
+  }
+ ]
+}

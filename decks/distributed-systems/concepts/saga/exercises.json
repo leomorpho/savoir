@@ -1,0 +1,66 @@
+{
+ "format": "text/1",
+ "mistake": "Compensating is the same as rolling back.",
+ "animation_todo": "Show a chain of bookings, each with its counter-action, and a customer watching. The learner makes a chosen step fail, reorders steps and crashes during the undo, and sees what stays visible.",
+ "exercises": [
+  {
+   "id": "saga-email",
+   "type": "mcq",
+   "q": "A sign-up creates an account, emails \"welcome\", then charges the card. The charge fails. What is the best change for next time?",
+   "options": [
+    "Roll back the email together with the account",
+    "Recall the email if the charge fails",
+    "Run all three steps in one database transaction",
+    "Send the email after the charge has succeeded"
+   ],
+   "answer": 3,
+   "why": "A sent email cannot be taken back, and a mail service is not part of your database's transaction. Put the step you cannot counter after those that can fail."
+  },
+  {
+   "id": "saga-after",
+   "type": "multi_select",
+   "q": "A hotel booking fails after the flight was booked and paid. The flight is then cancelled and refunded. Which remain possible?",
+   "options": [
+    "The statement shows a charge and a refund",
+    "The airline keeps a cancellation fee",
+    "It is as if the flight was never booked",
+    "Someone saw the seat as taken and chose another flight",
+    "The refund fails and must be tried again",
+    "The refund cannot fail, as it only reverses"
+   ],
+   "answers": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "why": "A compensation is a new action on top of the old one. It can cost something, come too late for others, and fail like any other step."
+  },
+  {
+   "id": "saga-crash",
+   "type": "find_error",
+   "q": "A booking program compensates on failure. One step of its design is wrong. Which?",
+   "steps": [
+    "After each booking, it notes how to cancel it, only in memory.",
+    "If a later step fails, it runs the noted cancellations.",
+    "It runs them newest first.",
+    "It retries each until it succeeds."
+   ],
+   "wrong": 0,
+   "why": "A crash empties memory, and the bookings stay with nobody knowing to cancel them. The list must be saved, or rebuilt by replay."
+  },
+  {
+   "id": "saga-unknown",
+   "type": "mcq",
+   "q": "A car booking timed out, and the saga now gives up. What should happen to the car?",
+   "options": [
+    "Nothing, since a timed-out step never happened",
+    "Treat it as booked and leave it for the customer",
+    "Check or cancel it too, as it may be booked",
+    "Restart the whole saga to get a clear answer"
+   ],
+   "answer": 2,
+   "why": "A timeout leaves the result unknown. Skipping it can leave a paid car on a trip that was cancelled."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "format": "text/1",
+ "mistake": "One failed branch means the whole job failed, and the others stop by themselves.",
+ "animation_todo": "Show a fan-out of branches of which one fails. The learner picks fail fast or carry on, and whether siblings are cancelled, and sees which work keeps running and which results are kept.",
+ "exercises": [
+  {
+   "id": "branch-gather",
+   "type": "mcq",
+   "q": "A program waits for three parallel uploads. One fails, and the wait raises an error right away. Nothing is cancelled. What about the other two?",
+   "options": [
+    "They are stopped by the error",
+    "They may still be running and finish",
+    "They are undone, as the whole group failed",
+    "They pause until the failed one is retried"
+   ],
+   "answer": 1,
+   "why": "The error only ends your waiting. The other uploads were started and nothing told them to stop."
+  },
+  {
+   "id": "branch-policy",
+   "type": "match",
+   "q": "Which choice fits each job?",
+   "pairs": [
+    [
+     "Reserving two seats that are only useful together",
+     "Fail fast and release what was reserved"
+    ],
+    [
+     "Emailing ten thousand customers",
+     "Carry on and collect the failures"
+    ],
+    [
+     "Asking three shops for a price, any one is enough",
+     "Take the first success and cancel the others"
+    ]
+   ],
+   "why": "The choice depends on what a partial result is worth. No single policy fits all jobs."
+  },
+  {
+   "id": "branch-redo",
+   "type": "multi_select",
+   "q": "Ninety of a hundred branches succeeded, seven failed and three are unknown. Which are sensible?",
+   "options": [
+    "Run all hundred again to be safe",
+    "Retry the seven that failed",
+    "Count the three unknown as failed and undo them",
+    "Find out what happened to the three",
+    "Keep the ninety results if the input is unchanged"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "why": "Redoing successes wastes work and may repeat effects. Unknown is neither success nor failure until you check."
+  },
+  {
+   "id": "branch-blocked",
+   "type": "find_error",
+   "q": "Step B needs step A, and A fails. Someone designs the report. One step is wrong. Which?",
+   "steps": [
+    "A is recorded as failed.",
+    "B is not started.",
+    "B is recorded as failed too, so it counts as two errors to fix.",
+    "Branches that do not need A may continue."
+   ],
+   "wrong": 2,
+   "why": "Nothing went wrong in B. Counting it as a failure hides the one real cause among its consequences."
+  }
+ ]
+}

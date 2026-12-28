@@ -1,0 +1,63 @@
+{
+ "format": "text/1",
+ "mistake": "First come, first served is fair.",
+ "animation_todo": "Show a few workers and jobs from two customers, some long. The learner switches between one line, lines taken in turn, a cap and reserved workers, sends a burst and watches each customer's wait.",
+ "exercises": [
+  {
+   "id": "fair-burst",
+   "type": "mcq",
+   "q": "One customer submits 10,000 jobs, and then another submits one. All share one line and one set of workers. Which change best spares the second customer?",
+   "options": [
+    "A few more workers on the same single line",
+    "A longer line, so that no job is refused",
+    "A retry for any job that waits too long",
+    "A line per customer, served in turn"
+   ],
+   "answer": 3,
+   "why": "Taking turns lets the single job go next, however long the other line is. More workers only shrink the same wait a little, and a retry joins the back."
+  },
+  {
+   "id": "fair-long",
+   "type": "mcq",
+   "q": "Every worker is busy with an hour-long export. A one-second job arrives with the highest priority. When does it start?",
+   "options": [
+    "At once, because a worker sets an export aside",
+    "When one of the exports finishes",
+    "After all the exports ahead of it in the line finish",
+    "Within seconds, as priority jobs are checked often"
+   ],
+   "answer": 1,
+   "why": "Priority chooses the next job when a worker becomes free. It frees nobody. Workers kept for short jobs would let it start at once."
+  },
+  {
+   "id": "fair-cap",
+   "type": "find_error",
+   "q": "A team has 20 workers and argues that its queue is now fair. One step is wrong. Which?",
+   "steps": [
+    "Each customer may run at most 5 jobs at once.",
+    "So one customer can never occupy all 20 workers.",
+    "So a free worker goes to whichever customer has had the least."
+   ],
+   "wrong": 2,
+   "why": "A cap only rules customers out. Among those still allowed, the order is unchanged: with a single line, a large backlog is still taken first."
+  },
+  {
+   "id": "fair-starve",
+   "type": "multi_select",
+   "q": "Urgent jobs always go first, and they never stop arriving. Which statements about the normal jobs are true?",
+   "options": [
+    "They may never run at all",
+    "They run eventually, since each urgent job finishes",
+    "Keeping a few workers for them lets them progress",
+    "Letting a long-waiting job move up lets it run",
+    "A longer queue gets them served"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "why": "Finishing one urgent job only frees a worker for the next urgent one. Normal jobs need a share of their own or a way to move up."
+  }
+ ]
+}

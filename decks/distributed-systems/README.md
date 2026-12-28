@@ -33,38 +33,38 @@ The last column is the example a lesson can end with. The idea has to stand with
 | # | Concept | The idea | The common mistake | Cards | In Temporal |
 |---|---|---|---|---|---|
 | 10 | 📝 Replay | Record what happened, and any machine can rebuild the state. | Replay does the work again. Or: it continues from a snapshot of memory. | 1 | Rebuilding a workflow from its event history |
-| 11 | Decisions and effects | Code that is replayed must decide the same way every time. | Code without random numbers always decides the same way. | 1 | Workflow code decides, activities act |
-| 12 | Answers you cannot repeat | A model's answer is an outside result. Record it, never ask again. | Asking the model again with the same prompt gives the same answer. | 1 | Model calls as activities |
+| 11 | 📝 Decisions and effects | Code that is replayed must decide the same way every time. | Code without random numbers always decides the same way. | 1 | Workflow code decides, activities act |
+| 12 | 📝 Answers you cannot repeat | A model's answer is an outside result. Record it, never ask again. | Asking the model again with the same prompt gives the same answer. | 1 | Model calls as activities |
 | 13 | 📝 Changing code under running work | Old runs still need the old decisions. | New code only affects new runs. | 2: + When the old path can go | Patching and worker versioning |
-| 14 | Waiting without holding anything | A wait can be a saved record instead of a busy process. | A job that waits three days needs a process that runs for three days. | 1 | Durable timers and signals |
-| 15 | Histories that grow | Carry a summary forward and start a new record. | Starting a new record loses the state, or a longer record only costs storage. | 1 | Continue-As-New |
-| 16 | Undoing with sagas | You cannot roll back an email. You can only compensate. | Compensating is the same as rolling back. | 1 | Compensations kept in workflow state |
-| 17 | Running a graph | A step may start when everything it needs is finished, and it must be counted once. | When the last branch reports, everything is finished, even if one reported twice. | 1 | Fan-out and fan-in in workflow code |
-| 18 | When one branch fails | Decide what to keep and what to stop. | One failed branch means the whole job failed, and the others stop by themselves. | 1 | Parallel activities and child workflows |
-| 19 | Stopping cleanly | Stopping is a request, and cleanup needs time. | Cancelled means stopped. | 1 | Cancel compared with terminate, and worker shutdown |
-| 20 | Crash it on purpose | A system is only as safe as the crashes you have tried. | The tests pass, so it survives a crash. | 1 | Replay tests against old histories |
+| 14 | 📝 Waiting without holding anything | A wait can be a saved record instead of a busy process. | A job that waits three days needs a process that runs for three days. | 1 | Durable timers and signals |
+| 15 | 📝 Histories that grow | Carry a summary forward and start a new record. | Starting a new record loses the state, or a longer record only costs storage. | 1 | Continue-As-New |
+| 16 | 📝 Undoing with sagas | You cannot roll back an email. You can only compensate. | Compensating is the same as rolling back. | 1 | Compensations kept in workflow state |
+| 17 | 📝 Running a graph | A step may start when everything it needs is finished, and it must be counted once. | When the last branch reports, everything is finished, even if one reported twice. | 1 | Fan-out and fan-in in workflow code |
+| 18 | 📝 When one branch fails | Decide what to keep and what to stop. | One failed branch means the whole job failed, and the others stop by themselves. | 1 | Parallel activities and child workflows |
+| 19 | 📝 Stopping cleanly | Stopping is a request, and cleanup needs time. | Cancelled means stopped. | 1 | Cancel compared with terminate, and worker shutdown |
+| 20 | 📝 Crash it on purpose | A system is only as safe as the crashes you have tried. | The tests pass, so it survives a crash. | 1 | Replay tests against old histories |
 
 ## Who is right
 
 | # | Concept | The idea | The common mistake | Cards | In Temporal |
 |---|---|---|---|---|---|
 | 21 | 🔧 Fencing tokens | Storage has to reject saves from an old lock holder. | Holding the lock means you are still the owner when you save. | 1 | A late result from an old attempt |
-| 22 | Leases | Ownership with an end time depends on clocks that disagree. | The holder knows when its lease has run out. | 1 | How a history shard changes owner |
-| 23 | Split brain | Only a majority can safely decide. | If a node cannot see the others, the others are down. | 1 |  |
+| 22 | 📝 Leases | Ownership with an end time depends on clocks that disagree. | The holder knows when its lease has run out. | 1 | How a history shard changes owner |
+| 23 | 📝 Split brain | Only a majority can safely decide. | If a node cannot see the others, the others are down. | 1 |  |
 | 24 | 🔧 Write skew | Two correct checks can break a rule together. | Each transaction checked the rule, so the rule holds. | 1 |  |
-| 25 | Saving in two places | Two systems cannot commit together. Save the intent first. | Send the message right after saving, and both will happen. | 1 | Starting a workflow and saving a row |
-| 26 | Stale reads | A copy can be behind what you just wrote. | Saved means everyone can read it. | 1 | Search results that lag behind a workflow |
+| 25 | 📝 Saving in two places | Two systems cannot commit together. Save the intent first. | Send the message right after saving, and both will happen. | 1 | Starting a workflow and saving a row |
+| 26 | 📝 Stale reads | A copy can be behind what you just wrote. | Saved means everyone can read it. | 1 | Search results that lag behind a workflow |
 
 ## Too much work
 
 | # | Concept | The idea | The common mistake | Cards | In Temporal |
 |---|---|---|---|---|---|
 | 27 | 📝 Waiting lines | Waiting time explodes shortly before the workers are full. | Workers that are 95% busy are well used. Or: a slow job always needs more workers. | 2: + When more workers make it worse | Time from scheduled to started |
-| 28 | Pull and backpressure | Workers that ask for work cannot be flooded. | A longer queue makes the system more reliable. | 1 | Task queue polling and slots |
-| 29 | Sharing a line fairly | One customer's burst, or a few long jobs, must not block everyone. | First come, first served is fair. | 1 | Fairness, and separate queues for long activities |
-| 30 | Shared rate limits | Many workers have to respect one limit together. | If each worker stays under the limit, so do all of them together. | 1 | Limiting a task queue |
+| 28 | 📝 Pull and backpressure | Workers that ask for work cannot be flooded. | A longer queue makes the system more reliable. | 1 | Task queue polling and slots |
+| 29 | 📝 Sharing a line fairly | One customer's burst, or a few long jobs, must not block everyone. | First come, first served is fair. | 1 | Fairness, and separate queues for long activities |
+| 30 | 📝 Shared rate limits | Many workers have to respect one limit together. | If each worker stays under the limit, so do all of them together. | 1 | Limiting a task queue |
 | 31 | 🔧 Cache stampedes | When a popular copy expires, one request should rebuild it. | A cache protects the database, also at the moment a popular copy expires. | 1 |  |
-| 32 | Blocking the event loop | One slow step stops every task that shares the loop. | Async code never blocks. | 1 | A blocking call in an async activity |
+| 32 | 📝 Blocking the event loop | One slow step stops every task that shares the loop. | Async code never blocks. | 1 | A blocking call in an async activity |
 
 ## Many machines, one truth
 
