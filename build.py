@@ -11,14 +11,16 @@ FIELDS = ("Concept", "Title", "Items", "Lesson")
 
 
 class Deck:
-    """decks/<slug>/deck.json and the names that follow from the slug."""
+    """A public deck slug or a deck folder; names follow from its folder name."""
 
     def __init__(self, slug):
-        self.slug, self.dir, self.out = slug, HERE / "decks" / slug, HERE / "build" / slug
+        self.dir = Path(slug)
+        if not self.dir.is_dir(): self.dir = HERE / "decks" / slug
+        self.slug, self.out = self.dir.name, HERE / "build" / self.dir.name
         self.__dict__.update(json.loads((self.dir / "deck.json").read_text()))   # name, version, note_type, note_type_id, deck_id, concepts
-        self.lab = "".join(w.capitalize() for w in slug.split("-"))   # one global per deck: Anki shows cards of several decks in one page
-        self.js = f"_{slug.replace('-', '_')}_v{self.version}.js"   # a new name per version: a running Anki keeps the script it has loaded
-        self.package = self.out / f"{slug}.apkg"
+        self.lab = "".join(w.capitalize() for w in self.slug.split("-"))   # one global per deck: Anki shows cards of several decks in one page
+        self.js = f"_{self.slug.replace('-', '_')}_v{self.version}.js"   # a new name per version: a running Anki keeps the script it has loaded
+        self.package = self.out / f"{self.slug}.apkg"
 
     def templates(self):
         core = (CARDS / "template/core.js").read_text().replace("/*@@SCENE@@*/", (CARDS / "scene.js").read_text())
@@ -39,7 +41,7 @@ class Deck:
         folders = {d.name for d in (self.dir / "concepts").iterdir() if d.is_dir()}
         assert folders == set(self.concepts), f"concepts/ and deck.json differ: {folders ^ set(self.concepts)}"
         # the card remembers what a learner has seen by concept name, across decks
-        others = {d.name for d in HERE.glob("decks/*/concepts/*") if d.is_dir() and d.parts[-3] != self.slug}
+        others = {d.name for d in HERE.glob("decks/*/concepts/*") if d.is_dir() and d.parent.parent.resolve() != self.dir.resolve()}
         assert not folders & others, f"another deck already has a concept called {folders & others}"
         for cid in self.concepts:
             title, lesson = (self.dir / "concepts" / cid / "lesson.md").read_text().removeprefix("# ").split("\n", 1)
@@ -58,7 +60,7 @@ class Deck:
     def build(self):
         import genanki
         self.out.mkdir(parents=True, exist_ok=True)
-        subprocess.run([HERE / "node_modules/.bin/esbuild", "cards/card.js", f"--alias:#deck=./decks/{self.slug}/deck.js", f"--define:VERSION={self.version}",
+        subprocess.run([HERE / "node_modules/.bin/esbuild", "cards/card.js", f"--alias:#deck={self.dir.resolve() / 'deck.js'}", f"--define:VERSION={self.version}",
                         "--minify", "--target=safari15,chrome87", "--log-level=warning", "--bundle", "--format=iife", f"--global-name={self.lab}",
                         "--legal-comments=eof", f"--outfile={self.out / self.js}"], check=True, cwd=HERE)
         front, back, css = self.templates()
@@ -76,6 +78,10 @@ class Deck:
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2 or not (HERE / "decks" / sys.argv[1] / "deck.json").exists():
+    if len(sys.argv) != 2:
         sys.exit(f"{__doc__}\ndecks: {', '.join(sorted(p.parent.name for p in HERE.glob('decks/*/deck.json')))}")
-    Deck(sys.argv[1]).build()
+    deck = Path(sys.argv[1])
+    if not deck.is_dir(): deck = HERE / "decks" / sys.argv[1]
+    if not (deck / "deck.json").is_file():
+        sys.exit(f"{__doc__}\ndecks: {', '.join(sorted(p.parent.name for p in HERE.glob('decks/*/deck.json')))}")
+    Deck(deck).build()

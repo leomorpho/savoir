@@ -10,7 +10,10 @@ from pathlib import Path
 
 if len(sys.argv) != 2:
     sys.exit(__doc__)
-OUT = Path(__file__).resolve().parent / "build" / sys.argv[1]
+HERE = Path(__file__).resolve().parent
+deck = Path(sys.argv[1])
+if not deck.is_dir(): deck = HERE / "decks" / sys.argv[1]
+OUT = HERE / "build" / deck.name
 u = json.loads((OUT / "update.json").read_text())
 
 

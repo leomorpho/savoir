@@ -2,8 +2,10 @@
 # ./check.sh <deck>: build the deck, then run its checks side by side (about 30 seconds). Screenshots land in build/<deck>/.
 # Once, for the browser: pnpm dlx playwright@1.65.1 install chromium-headless-shell
 cd "$(dirname "$0")" || exit 1
-deck=$1; checks=decks/$deck/checks; logs=build/$deck
-uv run --with genanki --with markdown python build.py "$deck" || exit 1
+deck=$1; dir=$deck
+[ -d "$dir" ] || dir=decks/$deck
+slug=$(basename "$dir"); checks=$dir/checks; logs=build/$slug
+uv run --with genanki --with markdown python build.py "$dir" || exit 1
 [ -d "$checks" ] || { echo "$deck has no checks yet"; exit 1; }
 CARDS="uv run --with genanki --with markdown --with anki==26.9.4 --with playwright==1.65.1 python $checks/cards.py"
 names=(content $(sed -n 's/^PARTS = //p' "$checks/cards.py" | tr -d '(",)'))
