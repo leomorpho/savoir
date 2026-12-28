@@ -1,0 +1,63 @@
+{
+ "format": "text/1",
+ "mistake": "Valid output from a completed run means success.",
+ "animation_todo": "Show a refund run ending with a green status and a filled form. The learner introduces a wrong order, a swallowed error or an oversized amount, switches checks on and sees which are caught.",
+ "exercises": [
+  {
+   "id": "done-refund",
+   "type": "mcq",
+   "q": "A refund run completes. Every field is present and well formed, but it names the wrong order. What would catch this?",
+   "options": [
+    "Requiring a much stricter output format",
+    "Alerting on runs that do not finish",
+    "Checking the order against the request",
+    "Asking for every field to be filled in"
+   ],
+   "answer": 2,
+   "why": "Format, completion and filled fields were all fine. Only comparing the content with what was asked can show the mistake."
+  },
+  {
+   "id": "done-format",
+   "type": "multi_select",
+   "q": "A check looks only at the format: which fields exist and what type each is. What can it catch?",
+   "options": [
+    "A word sits where a number belongs",
+    "The order belongs to another customer",
+    "The amount is more than was paid",
+    "The date is well written but is the wrong day",
+    "The amount is missing"
+   ],
+   "answers": [
+    0,
+    4
+   ],
+   "why": "Shape checks see what is there and its type. Whether a value is the true one needs the records."
+  },
+  {
+   "id": "done-empty",
+   "type": "find_error",
+   "q": "Someone traces a bad answer. One step is wrong. Which?",
+   "steps": [
+    "The order look-up failed.",
+    "The program passed on an empty list instead of an error.",
+    "The model answered that there are no orders.",
+    "The run completed, so the answer had been checked."
+   ],
+   "wrong": 3,
+   "why": "Completion only means nothing stopped the run. The failure had been disguised as a normal result."
+  },
+  {
+   "id": "done-reject",
+   "type": "mcq",
+   "q": "A proposed refund passes the format check but exceeds what the customer paid. What should the program do?",
+   "options": [
+    "Run it anyway, since the format of the output is valid",
+    "Reject it and say why, with limited retries",
+    "Lower it to the amount paid and run it",
+    "Retry without limit until one passes"
+   ],
+   "answer": 1,
+   "why": "The model can correct itself if told the problem, but may not. Silently changing the amount hides that something went wrong."
+  }
+ ]
+}

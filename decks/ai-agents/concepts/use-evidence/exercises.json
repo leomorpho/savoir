@@ -1,0 +1,66 @@
+{
+ "format": "text/1",
+ "mistake": "More passages always make an answer better supported.",
+ "animation_todo": "Show search results entering a model's context. The learner changes passage size, how many are kept, their order and a second ranking step, and sees whether the right passage is present and used.",
+ "exercises": [
+  {
+   "id": "pick-more",
+   "type": "mcq",
+   "q": "The right passage is usually among the first 5 results. A team now sends the first 50 to be safe. What should they expect?",
+   "options": [
+    "Answers cannot get worse, as it is still there",
+    "No change, as a model reads it all equally",
+    "Answers can get worse, as distractions grow",
+    "Better answers, as more passages agree"
+   ],
+   "answer": 2,
+   "why": "Having the passage is not the same as using it. The 45 extra ones compete with it, and some may mislead."
+  },
+  {
+   "id": "pick-rank",
+   "type": "mcq",
+   "q": "A first search returns 40 loose matches, and the right one is often around 20th. What helps most?",
+   "options": [
+    "Rank the 40 more carefully and keep the best",
+    "Send all 40 to the model and leave it to find the right one",
+    "Keep the first 3 in the search's own order",
+    "Ask the model to read the middle with care"
+   ],
+   "answer": 0,
+   "why": "A closer second ranking moves the right passage up, so a few can be sent. Cutting first would throw it away."
+  },
+  {
+   "id": "pick-size",
+   "type": "match",
+   "q": "Match each choice with its typical harm.",
+   "pairs": [
+    [
+     "Very large passages",
+     "The useful line drowns in other text"
+    ],
+    [
+     "Very small passages",
+     "A rule is parted from its exception"
+    ],
+    [
+     "Keeping very few results",
+     "The right passage may be left out"
+    ]
+   ],
+   "why": "Each extreme fails in its own way, which is why the settings are tried against real questions."
+  },
+  {
+   "id": "pick-blame",
+   "type": "find_error",
+   "q": "A team studies a wrong answer. One step is wrong. Which?",
+   "steps": [
+    "The answer to a question was wrong.",
+    "The right passage exists in our documents.",
+    "So the model had it and misread it.",
+    "We check what was actually sent to the model."
+   ],
+   "wrong": 2,
+   "why": "A passage in the documents may never have been retrieved or kept. Only the text sent shows what the model had."
+  }
+ ]
+}

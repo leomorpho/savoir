@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "Showing the model others' records is fine if we tell it to keep them private.",
+ "animation_todo": "Show two customers sharing a search and a cache. The learner moves the filter before or after the model, lets the model or the login set the customer, and sees what each user can obtain.",
+ "exercises": [
+  {
+   "id": "apart-told",
+   "type": "mcq",
+   "q": "A shared search puts another customer's record into the prompt. The instructions say never to reveal others' data. What is the risk?",
+   "options": [
+    "None, as the model obeys instructions",
+    "None, unless the user knows the record",
+    "Only that the answer becomes slower",
+    "It may still show up in an answer"
+   ],
+   "answer": 3,
+   "why": "The record is now in the model's reach. An instruction makes leaking less likely, not impossible."
+  },
+  {
+   "id": "apart-where",
+   "type": "mcq",
+   "q": "Where should a support assistant enforce that users see only their own records?",
+   "options": [
+    "In the model's instructions",
+    "In the search, using the login",
+    "In a check of the finished answer",
+    "In a customer ID the model fills in"
+   ],
+   "answer": 1,
+   "why": "Data that is never fetched cannot leak. Checking answers misses reworded details, and the model's choice of ID can be steered."
+  },
+  {
+   "id": "apart-id",
+   "type": "find_error",
+   "q": "A team describes its record search. One step is wrong. Which?",
+   "steps": [
+    "The search takes a customer ID.",
+    "The model fills in the ID from what the user says.",
+    "The search returns only that customer's records.",
+    "So each user sees only their own."
+   ],
+   "wrong": 3,
+   "why": "The filter works, but the user controls which ID it gets. The program must take it from the login."
+  },
+  {
+   "id": "apart-shared",
+   "type": "multi_select",
+   "q": "Which of these can carry one customer's data to another?",
+   "options": [
+    "One memory of past chats used for everyone",
+    "A search limited to the logged-in customer",
+    "A store of answers looked up by question alone",
+    "A public help page shown to everybody",
+    "A working folder reused without being cleared"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "why": "Anything shared that holds private data and does not check the owner is a path. Public text holds nothing to leak."
+  }
+ ]
+}

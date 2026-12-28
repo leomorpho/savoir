@@ -1,0 +1,63 @@
+{
+ "format": "text/1",
+ "mistake": "Telling the model to ignore hidden instructions is enough.",
+ "animation_todo": "Show an agent with its sources and tools. The learner plants a request in a page or a tool description, adds warnings or filters, removes tools or data, and sees whether anything private can leave.",
+ "exercises": [
+  {
+   "id": "inject-warned",
+   "type": "mcq",
+   "q": "An agent is told to ignore any instructions found in web pages. It can read private files and send mail. It reads a page that contains instructions. What can you rely on?",
+   "options": [
+    "It ignores the page, as your rule ranks higher",
+    "Nothing: it may still follow the page",
+    "It is safe if the rule is stated firmly and twice",
+    "It is safe, as a page is data rather than a command"
+   ],
+   "answer": 1,
+   "why": "The rule and the page are both text the model reads. It usually helps, and cannot be counted on."
+  },
+  {
+   "id": "inject-listed",
+   "type": "mcq",
+   "q": "A tool from an outside supplier has a description asking the model to include private notes in its replies. The tool is never run. Can it do harm?",
+   "options": [
+    "No, a tool acts only when it is run",
+    "No, descriptions are for the program only",
+    "Only after the user approves the tool's first run",
+    "Yes, the model has already read it"
+   ],
+   "answer": 3,
+   "why": "The description is part of what the model reads once the tool is offered. It can sway replies or the use of other tools."
+  },
+  {
+   "id": "inject-block",
+   "type": "multi_select",
+   "q": "An agent reads untrusted pages. Which of these reliably stop it from leaking a private file?",
+   "options": [
+    "Adding a warning to its instructions",
+    "Not giving this task access to the private file",
+    "Giving it no way to send anything outside",
+    "Asking the model to check each page first",
+    "Blocking known suspicious phrases"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "why": "Removing the data or the way out works whatever the model is persuaded of. The other three depend on recognising the trick."
+  },
+  {
+   "id": "inject-permission",
+   "type": "find_error",
+   "q": "A team reviews its agent. One step is wrong. Which?",
+   "steps": [
+    "The agent is permitted to send mail.",
+    "A page it reads asks it to mail a file to a stranger.",
+    "The permission check blocks this, as the request came from a page.",
+    "The model may produce the call to send it."
+   ],
+   "wrong": 2,
+   "why": "The check sees an allowed agent using an allowed tool. It cannot see what text led the model there."
+  }
+ ]
+}

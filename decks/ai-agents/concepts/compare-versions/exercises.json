@@ -1,0 +1,63 @@
+{
+ "format": "text/1",
+ "mistake": "Two fixed demos prove the new version is better.",
+ "animation_todo": "Show a grid of saved cases marked pass or fail for two versions. The learner tunes the prompt on a few cases and sees others flip, then compares tuned and held-out scores.",
+ "exercises": [
+  {
+   "id": "compare-demos",
+   "type": "mcq",
+   "q": "A new prompt fixes both examples that failed in a demo. What has been shown?",
+   "options": [
+    "That the new version is better overall",
+    "That the old failures cannot come back",
+    "That other requests behave as before",
+    "That those two examples now work"
+   ],
+   "answer": 3,
+   "why": "Only two inputs were tried. The change may have broken any number of requests nobody ran."
+  },
+  {
+   "id": "compare-average",
+   "type": "mcq",
+   "q": "Old and new versions both pass 90 of 100 saved cases. What should you conclude?",
+   "options": [
+    "The two behave the same on these cases",
+    "Which cases pass may still have changed",
+    "The change had no effect worth noting",
+    "The new one is just as safe to release as the old one was"
+   ],
+   "answer": 1,
+   "why": "The same count can come from different cases. Ten may have broken while ten others were fixed, so compare them one by one."
+  },
+  {
+   "id": "compare-tuned",
+   "type": "find_error",
+   "q": "A team measures its prompt. One step is wrong. Which?",
+   "steps": [
+    "We edited the prompt until all 100 saved requests passed.",
+    "So about all new requests will pass too.",
+    "We will keep the old version in case we need it."
+   ],
+   "wrong": 1,
+   "why": "The prompt was shaped to these cases. Its score on them flatters it and says little about ones it has not met."
+  },
+  {
+   "id": "compare-habits",
+   "type": "multi_select",
+   "q": "Which habits help catch a change that makes things worse?",
+   "options": [
+    "Dropping saved cases that the new version fails",
+    "Listing cases that passed before and fail now",
+    "Adding real failures to the saved cases",
+    "Running the cases again when the model is replaced",
+    "Testing only the kind of request you meant to fix"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "why": "Damage tends to show where you were not looking, and can come from a change you did not write."
+  }
+ ]
+}

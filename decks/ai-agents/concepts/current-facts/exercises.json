@@ -1,0 +1,62 @@
+{
+ "format": "text/1",
+ "mistake": "When facts change, the model has to be trained again.",
+ "animation_todo": "Show a question going to a model alone or through a search over a catalogue. The learner changes a price, the age of the copy and the kind of search, and sees which answers are right.",
+ "exercises": [
+  {
+   "id": "fact-price",
+   "type": "mcq",
+   "q": "A part's price changed this morning. An assistant must quote today's price. What is the right approach?",
+   "options": [
+    "Look it up in the live catalogue when asked",
+    "Train the model further on the new price list",
+    "Tell the model to allow for recent changes",
+    "Move to the newest model available"
+   ],
+   "answer": 0,
+   "why": "Even a new model was built from older text. A look-up at question time reads the price as it is now."
+  },
+  {
+   "id": "fact-part",
+   "type": "mcq",
+   "q": "A user asks about part AX-410. A search by meaning puts AX-410B first. What is the best safeguard?",
+   "options": [
+    "Retrieve many more close matches and let the model choose",
+    "Trust the first result, as the most similar",
+    "Also require the exact part number to match",
+    "Train the model further on part numbers"
+   ],
+   "answer": 2,
+   "why": "Similarity is the problem here, not the cure. The two codes look alike and name different parts."
+  },
+  {
+   "id": "fact-which",
+   "type": "multi_select",
+   "q": "Which of these needs call for looking things up rather than training the model further?",
+   "options": [
+    "Stating today's stock level",
+    "Always answering in the company's tone",
+    "Always laying out replies the same way",
+    "Quoting a policy that changes every week"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "why": "Changing facts should be read from their source. A tone or layout is a habit, which training can teach and a look-up cannot."
+  },
+  {
+   "id": "fact-copy",
+   "type": "find_error",
+   "q": "A team checks its price assistant. One step is wrong. Which?",
+   "steps": [
+    "The search runs over a catalogue copy made once a month.",
+    "It matches the exact part number.",
+    "The record found is put into the prompt.",
+    "So the price quoted is today's price."
+   ],
+   "wrong": 3,
+   "why": "Looking up only brings the source as it was copied. A price changed since then is still the old one there."
+  }
+ ]
+}

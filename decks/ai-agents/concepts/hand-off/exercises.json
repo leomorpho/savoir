@@ -1,0 +1,60 @@
+{
+ "format": "text/1",
+ "mistake": "Giving work to a helper means it takes over the task.",
+ "animation_todo": "Show a caller and a helper, each with its own context and tools. The learner switches between calling and handing over, chooses what goes in the task, and sees who acts next and what the helper missed.",
+ "exercises": [
+  {
+   "id": "help-fares",
+   "type": "mcq",
+   "q": "An agent asks a read-only helper to find fares. The helper returns three. Who books one?",
+   "options": [
+    "The helper, since it found the fares",
+    "Whichever of the two replies to the user first",
+    "The caller, after choosing among them",
+    "Nobody, since the caller gave the task away"
+   ],
+   "answer": 2,
+   "why": "A called helper only reports. The decision and the booking stay with the caller, which also holds the permission."
+  },
+  {
+   "id": "help-brief",
+   "type": "mcq",
+   "q": "A user says they cannot use stairs. Later their agent asks a helper to \"find a hotel\", and gets one with stairs only. Why?",
+   "options": [
+    "The helper was not told about the stairs",
+    "The helper read the whole chat but skimmed it",
+    "The helper shares the caller's memory with a delay",
+    "The helper's model is too weak to care"
+   ],
+   "answer": 0,
+   "why": "A helper with its own context knows what the task message says. Constraints have to travel with the task."
+  },
+  {
+   "id": "help-shapes",
+   "type": "match",
+   "q": "Match each arrangement with what follows.",
+   "pairs": [
+    [
+     "The helper is called like a tool",
+     "Its findings return and the caller decides"
+    ],
+    [
+     "The conversation is handed over",
+     "The other agent now answers the user"
+    ],
+    [
+     "The helper gets read-only tools",
+     "It can look things up but change nothing"
+    ]
+   ],
+   "why": "Who speaks and who may act are set by how the agents are wired, not by how the task is worded."
+  },
+  {
+   "id": "help-why",
+   "type": "qa",
+   "q": "Why give a helper its own context and its own small set of tools, instead of doing everything in one agent?",
+   "a": "The caller's context stays small, since only the findings return. And the helper can be given only the access its task needs.",
+   "why": "It isolates both text and power. The price is that the task and the report have to carry what matters."
+  }
+ ]
+}

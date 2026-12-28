@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "If the model says it did something, it happened.",
+ "animation_todo": "Show the model's messages, the program and a mail system side by side. The learner makes the program run, refuse or fail a call, or lets the model claim success without one, and sees what really happened.",
+ "exercises": [
+  {
+   "id": "act-claim",
+   "type": "mcq",
+   "q": "A model replies \"I have emailed the client.\" The program's record shows that it ran no tool. What happened?",
+   "options": [
+    "The model sent it directly, past the program",
+    "No email was sent",
+    "It was sent, but the record missed it",
+    "It will be sent when the conversation ends"
+   ],
+   "answer": 1,
+   "why": "The model can only produce text. With no tool run, nothing reached a mail system, whatever the sentence says."
+  },
+  {
+   "id": "act-when",
+   "type": "find_error",
+   "q": "Someone explains how an agent deletes files. One step is wrong. Which?",
+   "steps": [
+    "The program offers the model a delete tool.",
+    "The user asks for a file to be removed.",
+    "The model writes a request to delete it.",
+    "The file is gone as soon as the request is written.",
+    "The program sends the model the outcome."
+   ],
+   "wrong": 3,
+   "why": "The request is only text until the program acts on it. The program can check, refuse or delay it first."
+  },
+  {
+   "id": "act-limit",
+   "type": "mcq",
+   "q": "An agent may issue refunds. Large ones must never go through without a manager. What guarantees this?",
+   "options": [
+    "A clear rule in the model's instructions",
+    "A warning in the description of the refund tool",
+    "A model trained to be careful with money",
+    "A check in the program before it runs the call"
+   ],
+   "answer": 3,
+   "why": "Instructions, descriptions and training shape what the model is likely to write. Only the program decides what actually runs."
+  },
+  {
+   "id": "act-proof",
+   "type": "multi_select",
+   "q": "Which of these show that a message really was sent?",
+   "options": [
+    "A tool call for sending in the model's reply",
+    "A success result from the code that sent it",
+    "The mail system's record of the message leaving",
+    "The model confirming it when asked again",
+    "The model's reply saying it is done"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "why": "A call is a request, and a claim or a second claim is text. Evidence comes from whatever performed the action."
+  }
+ ]
+}

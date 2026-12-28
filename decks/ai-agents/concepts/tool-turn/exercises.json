@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "One tool result is enough to ask the model to continue.",
+ "animation_todo": "Show a reply with several tool requests and a tray of results. The learner makes tools succeed, fail or hang, chooses when to call the model again, and sees what it believes happened.",
+ "exercises": [
+  {
+   "id": "turn-wait",
+   "type": "mcq",
+   "q": "A reply asks for two tools. One has already failed and the other is still running. When should the model be called again?",
+   "options": [
+    "Now, so the model can react to the failure",
+    "When the second ends, leaving out the failed one",
+    "When both have a result, one of them an error",
+    "Now, with an empty result for the running one"
+   ],
+   "answer": 2,
+   "why": "Each request needs its own answer. Calling early leaves one open or invents a result, and dropping the failure hides what happened."
+  },
+  {
+   "id": "turn-missing",
+   "type": "mcq",
+   "q": "A tool cannot read a file because it does not exist. What should the program send the model?",
+   "options": [
+    "A result saying the file was not found",
+    "An empty result marked as success",
+    "Nothing, while it retries until the file appears",
+    "The text of the most similar file"
+   ],
+   "answer": 0,
+   "why": "The model can act on a clear error, perhaps by correcting the name. An empty success suggests the file is empty, and a substitute misleads."
+  },
+  {
+   "id": "turn-refused",
+   "type": "find_error",
+   "q": "A program handles three tool requests. One step is wrong. Which?",
+   "steps": [
+    "The model asks for three tools.",
+    "The program runs two, and a rule stops it running the third.",
+    "It sends back the two results and says nothing about the third.",
+    "It waits for the model's next reply."
+   ],
+   "wrong": 2,
+   "why": "A request that was refused still needs an answer. Saying it was not allowed lets the model choose another route."
+  },
+  {
+   "id": "turn-next",
+   "type": "multi_select",
+   "q": "Which of these should a program that runs an agent do?",
+   "options": [
+    "End the turn as soon as a reply contains text",
+    "Send only new results, since the model remembers the rest",
+    "Run tools when the reply asks for them",
+    "Treat a reply cut off at the length limit as unfinished",
+    "End the turn when the model stops without asking for tools"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "why": "Text can come along with tool requests, so the stop reason matters. And every call starts blank unless the conversation is sent again."
+  }
+ ]
+}

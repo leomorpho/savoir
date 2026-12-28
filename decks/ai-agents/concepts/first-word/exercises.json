@@ -1,0 +1,69 @@
+{
+ "format": "text/1",
+ "mistake": "A slow first word means the model itself is slow.",
+ "animation_todo": "Show a request as a bar split into waiting, reading and writing. The learner changes load, prompt length, answer length and streaming, and watches when the first and last words appear.",
+ "exercises": [
+  {
+   "id": "word-queue",
+   "type": "mcq",
+   "q": "The first word takes five seconds. For four of them the request waited for a free worker. What helps most?",
+   "options": [
+    "Reducing the wait for a worker",
+    "Switching to a model that writes faster",
+    "Turning on streaming of the answer",
+    "Asking for much shorter answers"
+   ],
+   "answer": 0,
+   "why": "Most of the delay happens before the model starts. Writing speed, streaming and answer length all act after it."
+  },
+  {
+   "id": "word-prompt",
+   "type": "mcq",
+   "q": "There is no queue and answers are short, but the first word is slow. Each request carries a very long document. What helps most?",
+   "options": [
+    "Asking the model for a much shorter answer",
+    "Turning on streaming",
+    "Sending or reprocessing less of it",
+    "Adding more machines"
+   ],
+   "answer": 2,
+   "why": "The model must read the input before writing. Trimming it, or reusing work on an unchanged start, cuts that part."
+  },
+  {
+   "id": "word-stream",
+   "type": "multi_select",
+   "q": "A team turns on streaming for long answers. Which are true?",
+   "options": [
+    "Time spent waiting for a worker is unchanged",
+    "The model reads the prompt faster",
+    "Users see text well before the answer is finished",
+    "The full answer arrives much sooner"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "why": "Streaming changes when finished chunks are shown, not the work done before or while making them."
+  },
+  {
+   "id": "word-parts",
+   "type": "match",
+   "q": "Match each symptom with the likely slow part.",
+   "pairs": [
+    [
+     "Every request starts late, but only at busy hours",
+     "Waiting for a free machine"
+    ],
+    [
+     "The start is late only when the input is huge",
+     "Reading the prompt"
+    ],
+    [
+     "It starts quickly but long answers drag on",
+     "Writing the answer"
+    ]
+   ],
+   "why": "Each part grows with something different: load, input length or output length."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "format": "text/1",
+ "mistake": "Giving the agent my permissions is safe, because I already have them.",
+ "animation_todo": "Show an agent with a set of keys and tools against a task. The learner adds or removes access, feeds it a misleading document, and sees how far the damage can reach.",
+ "exercises": [
+  {
+   "id": "scope-review",
+   "type": "mcq",
+   "q": "An agent reviews a document you received from outside. It also has your send-mail tool, which the review does not need. What should you do?",
+   "options": [
+    "Keep it, since you may send mail anyway",
+    "Keep it and tell the agent not to use it",
+    "Keep it, as a review will never call it",
+    "Take the tool away for this task"
+   ],
+   "answer": 3,
+   "why": "An unused tool is still available to text that steers the model. Your right to send mail is not a reason to lend it."
+  },
+  {
+   "id": "scope-key",
+   "type": "mcq",
+   "q": "A tool needs a secret key to reach your database. Where should the key be?",
+   "options": [
+    "In the program that runs the tool",
+    "In the instructions, marked as secret",
+    "In the first message, deleted later",
+    "In the model's context, for use as needed"
+   ],
+   "answer": 0,
+   "why": "Whatever the model reads can end up in a reply or a tool call. The program can use the key without ever showing it."
+  },
+  {
+   "id": "scope-fit",
+   "type": "match",
+   "q": "Match each task with the access that fits it.",
+   "pairs": [
+    [
+     "Summarise the files in one folder",
+     "Read that folder"
+    ],
+    [
+     "Fix a fault in one project",
+     "Read and write that project"
+    ],
+    [
+     "Answer a customer about an order",
+     "Look up that customer's orders"
+    ]
+   ],
+   "why": "Each grant covers what the task touches and the kind of action it needs, and stops there."
+  },
+  {
+   "id": "scope-why",
+   "type": "multi_select",
+   "q": "Why is \"the agent only has my permissions\" not enough?",
+   "options": [
+    "The task usually needs far less than you can do",
+    "It can act on a misunderstanding without pausing",
+    "Its permissions grow each time it runs",
+    "The model keeps your password after the chat",
+    "Text it reads can steer it into using them"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "why": "The danger is who is now deciding how your rights are used, and how much more it holds than the job needs."
+  }
+ ]
+}

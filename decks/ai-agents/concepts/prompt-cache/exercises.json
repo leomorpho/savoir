@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "Identical instructions anywhere in a prompt will be reused.",
+ "animation_todo": "Show two prompts as rows of blocks, with the reused start highlighted. The learner moves a timestamp, a user name or a tool list around and watches how much is reused and what it costs.",
+ "exercises": [
+  {
+   "id": "prefix-time",
+   "type": "mcq",
+   "q": "Each request starts with the current time to the second, followed by the same long instructions. How much is reused?",
+   "options": [
+    "All the instructions, since they are identical",
+    "Little or nothing",
+    "Everything except the time itself",
+    "All of it, when requests are seconds apart"
+   ],
+   "answer": 1,
+   "why": "The prompts differ near the start, so what follows no longer shares a beginning. Being identical further down does not help."
+  },
+  {
+   "id": "prefix-order",
+   "type": "mcq",
+   "q": "Which order lets the most be reused across many users asking about one manual?",
+   "options": [
+    "User's name first, then instructions, manual, question",
+    "Question, instructions, manual, user's name",
+    "Instructions, manual, user's name, question",
+    "Instructions, user's name, manual, question"
+   ],
+   "answer": 2,
+   "why": "Reuse runs from the start up to the first difference. Everything shared has to come before anything personal."
+  },
+  {
+   "id": "prefix-breaks",
+   "type": "multi_select",
+   "q": "A prompt is: tool list, instructions, manual, conversation. Which changes stop the manual from being reused?",
+   "options": [
+    "Listing the tools in a new order each time",
+    "Fixing a typing mistake in the instructions",
+    "Adding a new reply to the conversation",
+    "Asking a different question at the end",
+    "Adding the date to the first line of the instructions"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "why": "Anything that changes before the manual breaks the shared start. Changes after it leave the earlier text as it was."
+  },
+  {
+   "id": "prefix-answer",
+   "type": "find_error",
+   "q": "Someone explains caching. One step is wrong. Which?",
+   "steps": [
+    "Two requests start with the same long text.",
+    "They end with different questions.",
+    "The service reuses its work on the shared start.",
+    "So the second request gets the first one's answer."
+   ],
+   "wrong": 3,
+   "why": "What is kept is the processing of input. The reply is still written fresh for the whole prompt."
+  }
+ ]
+}

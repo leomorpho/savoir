@@ -1,0 +1,62 @@
+{
+ "format": "text/1",
+ "mistake": "Adding a stronger backup model automatically catches wrong answers.",
+ "animation_todo": "Show requests going to a small model with a stronger one behind it. The learner picks the trigger, call failure or a check or self-rated confidence, and sees which wrong answers slip through and the cost.",
+ "exercises": [
+  {
+   "id": "route-silent",
+   "type": "mcq",
+   "q": "A cheap model returns a plausible but wrong total. A stronger model is called only when a call fails. What happens?",
+   "options": [
+    "The stronger model notices and corrects it",
+    "The call counts as failed and is retried",
+    "The wrong total is used as it is",
+    "Both models answer and the better one wins"
+   ],
+   "answer": 2,
+   "why": "The call succeeded. Nothing looked at the number, so nothing sends it anywhere else."
+  },
+  {
+   "id": "route-check",
+   "type": "mcq",
+   "q": "Which trigger best catches wrong invoice totals before passing a request to a stronger model?",
+   "options": [
+    "Code that adds the lines and compares",
+    "A time limit on the first model's call",
+    "The first model reporting low confidence",
+    "An error returned by the model service"
+   ],
+   "answer": 0,
+   "why": "The sum can be checked directly. A model may be sure and wrong, and errors or timeouts say nothing about the number."
+  },
+  {
+   "id": "route-errors",
+   "type": "multi_select",
+   "q": "A backup model is used only when the call to the main one returns an error. Which problems does it help with?",
+   "options": [
+    "A request is so badly formed that any model would reject it",
+    "The main model's service is down",
+    "A fluent answer gives the wrong date",
+    "A well-formed reply names the wrong product",
+    "The main model's service is refusing calls as too busy"
+   ],
+   "answers": [
+    1,
+    4
+   ],
+   "why": "A backup helps when it avoids the cause of the error. Wrong content raises none, and a broken request fails there too."
+  },
+  {
+   "id": "route-plan",
+   "type": "find_error",
+   "q": "A team plans its routing. One step is wrong. Which?",
+   "steps": [
+    "Most requests are easy, so a cheaper model answers first.",
+    "With a stronger model behind it, hard cases will now reach that one.",
+    "We will test both on real requests."
+   ],
+   "wrong": 1,
+   "why": "Nothing in the plan says how a hard case is recognised. Without a trigger the stronger model is never asked."
+  }
+ ]
+}

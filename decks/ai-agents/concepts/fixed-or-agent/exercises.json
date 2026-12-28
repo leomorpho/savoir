@@ -1,0 +1,57 @@
+{
+ "format": "text/1",
+ "mistake": "Giving the model more freedom always improves the result.",
+ "animation_todo": "Show one task run as a fixed path and as an agent choosing steps. The learner changes how predictable the task is and how many steps it takes, and sees skipped steps, cost and success.",
+ "exercises": [
+  {
+   "id": "choose-invoice",
+   "type": "mcq",
+   "q": "Every invoice needs the same three checks. An agent with a tool for each check sometimes skips one. What is the best fix?",
+   "options": [
+    "Tell the agent firmly, more than once, never to skip a check",
+    "Use a stronger model so that it remembers",
+    "Have the program run all three checks itself",
+    "Let the agent review its own work afterwards"
+   ],
+   "answer": 2,
+   "why": "The steps are known, so nothing needs choosing. Instructions, stronger models and self-review lower the chance of a skip. Code that always runs the checks removes it."
+  },
+  {
+   "id": "choose-which",
+   "type": "multi_select",
+   "q": "Which tasks give a good reason to let a model choose the steps?",
+   "options": [
+    "Finding why a program crashes, by reading whatever the clues point to",
+    "Converting every uploaded file to one format",
+    "Creating an account and sending the same welcome mail to each new user",
+    "Translating each document and saving the result",
+    "Researching a question where each finding decides the next search"
+   ],
+   "answers": [
+    0,
+    4
+   ],
+   "why": "Choosing pays when the next step depends on what was just found. The other tasks follow one path every time, however many times they run."
+  },
+  {
+   "id": "choose-long",
+   "type": "find_error",
+   "q": "A team judges its agent. One step is wrong. Which?",
+   "steps": [
+    "We tested each step alone, and it was almost always right.",
+    "A real run chains forty steps, each using the last result.",
+    "So a whole run is almost always right too.",
+    "We should also test complete runs."
+   ],
+   "wrong": 2,
+   "why": "Each step brings another small chance of error, and later steps build on earlier ones. Over forty steps those chances add up to something large."
+  },
+  {
+   "id": "choose-mix",
+   "type": "qa",
+   "q": "A support reply must always look up the order and apply the refund rule. Customers describe their problems in countless ways. How would you split the work between code and model?",
+   "a": "Code always does the look-up and applies the refund rule. The model does the open part: understanding the message and wording the reply.",
+   "why": "What must happen every time belongs in code. The model is useful where the input cannot be predicted."
+  }
+ ]
+}

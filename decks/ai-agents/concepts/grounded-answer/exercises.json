@@ -1,0 +1,70 @@
+{
+ "format": "text/1",
+ "mistake": "If it cites the right document, the claim is proven.",
+ "animation_todo": "Show a question, a search result and an answer with a citation. The learner removes the key passage, adds an exception or lets the model ignore the source, and judges whether the citation holds.",
+ "exercises": [
+  {
+   "id": "cite-refund",
+   "type": "mcq",
+   "q": "A refund answer says \"yes\" and cites the correct policy. That policy excludes sale items, and this item was on sale. How should the answer be judged?",
+   "options": [
+    "Right, since it rests on the correct policy",
+    "Wrong, although it cites the right policy",
+    "Unproven, until a second model agrees with it",
+    "Wrong, because the search found the wrong file"
+   ],
+   "answer": 1,
+   "why": "The source was found but does not support the claim. A correct citation says nothing about whether the text was read properly."
+  },
+  {
+   "id": "cite-missing",
+   "type": "mcq",
+   "q": "An answer is wrong. The passage with the rule was never in the prompt. What should be fixed first?",
+   "options": [
+    "The instruction that asks for citations",
+    "The model, by switching to a stronger one",
+    "The answer, by asking the model to check itself again",
+    "The search that picks the passages"
+   ],
+   "answer": 3,
+   "why": "No model can use text it was not given. Instructions, strength and self-checking leave the passage just as absent."
+  },
+  {
+   "id": "cite-kinds",
+   "type": "match",
+   "q": "Match each finding with the sensible repair.",
+   "pairs": [
+    [
+     "The rule was never retrieved",
+     "Improve the search"
+    ],
+    [
+     "The rule was retrieved but the answer says otherwise",
+     "Check claims against the passage"
+    ],
+    [
+     "No document covers the question",
+     "Let the answer say it does not know"
+    ]
+   ],
+   "why": "The same wrong answer can come from different places, and each needs a different repair."
+  },
+  {
+   "id": "cite-support",
+   "type": "multi_select",
+   "q": "Which of these show that a cited passage supports a claim?",
+   "options": [
+    "The cited document really exists",
+    "The passage states what is claimed",
+    "Its title matches the topic of the question",
+    "The model says it relied on that source",
+    "No condition or exception there rules out this case"
+   ],
+   "answers": [
+    1,
+    4
+   ],
+   "why": "A real, related source can still say something else. Only its words, read with their limits, settle it."
+  }
+ ]
+}

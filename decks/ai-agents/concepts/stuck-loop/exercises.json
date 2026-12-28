@@ -1,0 +1,63 @@
+{
+ "format": "text/1",
+ "mistake": "While calls succeed, the run is making progress.",
+ "animation_todo": "Show an agent's steps on a timeline with a budget meter. The learner sets limits on calls and on the run, gives a tool an empty or rejecting answer, and sees when the run stops and what it cost.",
+ "exercises": [
+  {
+   "id": "stuck-search",
+   "type": "mcq",
+   "q": "An agent runs the same search five times. Each call succeeds and returns the same empty list. What is the state of the run?",
+   "options": [
+    "It is making progress, since each of the five calls succeeded",
+    "The search tool is broken and needs a retry",
+    "It will stop by itself once the model notices",
+    "It is making no progress, though nothing failed"
+   ],
+   "answer": 3,
+   "why": "Success only means the call worked. Nothing new was learned, and nothing makes a model certain to notice."
+  },
+  {
+   "id": "stuck-night",
+   "type": "mcq",
+   "q": "Every call had a 30-second time limit, yet an agent ran all night. What was missing?",
+   "options": [
+    "A shorter time limit on each call",
+    "A limit on the whole run",
+    "More retries for calls that fail",
+    "A model able to read a longer history"
+   ],
+   "answer": 1,
+   "why": "Each call ended in time, so no call limit could fire. Only a count, a budget or a deadline for the run bounds the number of calls."
+  },
+  {
+   "id": "stuck-signs",
+   "type": "multi_select",
+   "q": "Which of these suggest an agent is stuck?",
+   "options": [
+    "A rejected input is sent again unchanged",
+    "One call takes much longer than usual",
+    "The run has already taken many steps",
+    "A search tool is used several times with different words",
+    "The same tool is called again with the same inputs, and nothing has changed"
+   ],
+   "answers": [
+    0,
+    4
+   ],
+   "why": "Repetition without change is the sign. A long run, new searches or a slow call can all be honest work."
+  },
+  {
+   "id": "stuck-reset",
+   "type": "find_error",
+   "q": "A team designs a guard against endless runs. One step is wrong. Which?",
+   "steps": [
+    "The program counts the steps of the run.",
+    "The count goes back to zero after each successful call.",
+    "The run stops when the count reaches the limit.",
+    "It reports what was done so far."
+   ],
+   "wrong": 1,
+   "why": "A loop of successful calls would reset the count for ever. The limit must cover the whole run."
+  }
+ ]
+}

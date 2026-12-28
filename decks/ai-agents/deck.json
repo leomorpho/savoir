@@ -1,0 +1,28 @@
+{
+ "name": "Software::AI Agents",
+ "version": 1,
+ "note_type": "AI Agents v1",
+ "note_type_id": 1157257071,
+ "deck_id": 1574127449,
+ "concepts": [
+  "tool-call",
+  "call-cost",
+  "prompt-injection",
+  "grounded-answer",
+  "fixed-or-agent",
+  "current-facts",
+  "tool-permission",
+  "finished-wrong",
+  "tool-turn",
+  "prompt-cache",
+  "approve-action",
+  "first-word",
+  "stuck-loop",
+  "use-evidence",
+  "keep-apart",
+  "model-choice",
+  "hand-off",
+  "compare-versions",
+  "model-judge"
+ ]
+}

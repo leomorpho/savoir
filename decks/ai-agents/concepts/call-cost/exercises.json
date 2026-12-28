@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "A short answer means a cheap call.",
+ "animation_todo": "Show a meter split into instructions, tools, history, reasoning and answer. The learner adds turns and tools or turns reasoning on, and watches the cost of each call and the total.",
+ "exercises": [
+  {
+   "id": "cost-short",
+   "type": "mcq",
+   "q": "A call returns a two-line answer, but the bill shows thousands of output tokens. What most likely explains it?",
+   "options": [
+    "The long history, counted as output",
+    "Hidden reasoning, billed as output",
+    "The tool descriptions, counted as output",
+    "A minimum output charge on each call"
+   ],
+   "answer": 1,
+   "why": "History and tool descriptions are input. Text the model writes before its answer is output, whether or not it is shown."
+  },
+  {
+   "id": "cost-history",
+   "type": "mcq",
+   "q": "In a chat, every message is about the same length. How does the cost of the fortieth exchange compare with the first?",
+   "options": [
+    "About the same, as the model remembers the earlier ones itself",
+    "The same, as only the new message is sent",
+    "Lower, as the model has learned the topic",
+    "Much higher, as earlier messages are sent again"
+   ],
+   "answer": 3,
+   "why": "The model remembers nothing between calls. The fortieth call carries the thirty-nine exchanges before it."
+  },
+  {
+   "id": "cost-parts",
+   "type": "multi_select",
+   "q": "Which of these add to the price of a model call?",
+   "options": [
+    "Earlier messages sent again",
+    "Descriptions of tools that go unused",
+    "Reasoning that is never displayed",
+    "A log you keep but never send to the model",
+    "Your program's own code that carries out a tool"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "The bill follows what the model reads and writes. Work that stays inside your program costs no tokens."
+  },
+  {
+   "id": "cost-diagnose",
+   "type": "find_error",
+   "q": "A team looks into a high bill. One step is wrong. Which?",
+   "steps": [
+    "The bill for our assistant is high.",
+    "The answers users see are short.",
+    "The instructions and history we send are short too.",
+    "So what the model writes cannot be the cause."
+   ],
+   "wrong": 3,
+   "why": "Visible length says little about billed output when the model reasons first. The usage figures show it."
+  }
+ ]
+}

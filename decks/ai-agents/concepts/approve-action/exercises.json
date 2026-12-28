@@ -1,0 +1,63 @@
+{
+ "format": "text/1",
+ "mistake": "The summary tells me who will get the email.",
+ "animation_todo": "Show a proposed call beside the model's summary of it. The learner lets the two differ, edits the call after approval or raises how often approval is asked, and sees what gets through.",
+ "exercises": [
+  {
+   "id": "ok-summary",
+   "type": "mcq",
+   "q": "A screen says \"Send the report to your manager?\" The call behind it holds a different address. What should the screen have shown?",
+   "options": [
+    "A longer summary written by the same model",
+    "The summary, plus the model's reason for it",
+    "The address and content that will be sent",
+    "The summary, plus how sure the model is"
+   ],
+   "answer": 2,
+   "why": "The person can only catch the wrong address by seeing it. More words from the model are still its account, not the action."
+  },
+  {
+   "id": "ok-changed",
+   "type": "mcq",
+   "q": "A person approves a refund of 20. Before it runs, the model proposes the refund again, now 200. What should happen?",
+   "options": [
+    "Ask again for the new amount",
+    "Run it, as refunds were just approved",
+    "Run it if the reason given is the same",
+    "Run the 200, then report the change"
+   ],
+   "answer": 0,
+   "why": "The approval covered one call with those inputs. A different amount is a different action."
+  },
+  {
+   "id": "ok-flow",
+   "type": "find_error",
+   "q": "A team designs approvals. One step is wrong. Which?",
+   "steps": [
+    "The model proposes a payment and writes a one-line summary.",
+    "Showing the approver that summary is enough.",
+    "On approval, the program runs the proposed call."
+   ],
+   "wrong": 1,
+   "why": "The approver never sees what will run. The screen has to show the call's own inputs."
+  },
+  {
+   "id": "ok-useful",
+   "type": "multi_select",
+   "q": "Which of these help approvals stay meaningful?",
+   "options": [
+    "Asking again if an input changes",
+    "Showing the inputs taken from the call itself",
+    "Asking before every step, including reading",
+    "Asking only for costly or hard-to-undo actions",
+    "Approving a goal and running whatever calls follow"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "why": "A person needs the real action, few enough requests to read them, and a yes that cannot be stretched."
+  }
+ ]
+}

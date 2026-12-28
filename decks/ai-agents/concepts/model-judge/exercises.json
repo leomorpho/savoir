@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "A judge's verdict is reliable if it repeats.",
+ "animation_todo": "Show two answers and a judge with adjustable leanings. The learner swaps their order, pads one with extra words and compares the judge's picks with a person's.",
+ "exercises": [
+  {
+   "id": "judge-first",
+   "type": "mcq",
+   "q": "A judge picks answer A when A is shown first, and answer B when B is shown first. What does this show?",
+   "options": [
+    "The two answers are equally good",
+    "It reads more carefully the second time",
+    "It is choosing by position",
+    "It needs to be asked more times"
+   ],
+   "answer": 2,
+   "why": "The content did not change, only the order, and the verdict followed the order. It says nothing about which answer is better."
+  },
+  {
+   "id": "judge-repeat",
+   "type": "find_error",
+   "q": "A team checks its judge. One step is wrong. Which?",
+   "steps": [
+    "We asked it ten times with the same two answers in the same order.",
+    "It chose the same answer all ten times.",
+    "So we can rely on its choice.",
+    "We will use it to compare versions."
+   ],
+   "wrong": 2,
+   "why": "Repeating shows only that it is steady. A judge that always likes the first answer would pass this."
+  },
+  {
+   "id": "judge-swapped",
+   "type": "mcq",
+   "q": "After the order is swapped, a judge still picks the same answer. What can you say?",
+   "options": [
+    "Position did not decide this one",
+    "The judge is now proven accurate",
+    "That answer is certainly the better one",
+    "The judge has no other leanings"
+   ],
+   "answer": 0,
+   "why": "One cause has been ruled out for one pair. It could still prefer length or style, or simply be mistaken."
+  },
+  {
+   "id": "judge-trust",
+   "type": "multi_select",
+   "q": "Which of these help decide how far to trust a judge?",
+   "options": [
+    "Asking it how confident it is",
+    "Repeating a question until the verdicts agree",
+    "Judging pairs in both orders",
+    "Testing pairs that differ only in length",
+    "Comparing its verdicts with people's on a sample"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "why": "Trust comes from testing it against something outside itself. Its own confidence and its repeats are not that."
+  }
+ ]
+}
