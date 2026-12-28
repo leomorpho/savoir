@@ -1,5 +1,7 @@
 # For AI contributors
 
+If a file `PRIVATE.md` exists here, read it first. It is the maintainer's own notes and not part of the repository: never quote it in a commit, an issue or a file.
+
 Read `STYLE.md` before writing anything, and `concepts/retry` as the example. `CONCEPTS.md` says what exists and what is next.
 
 - Work on one concept per change. Teach the idea with neutral names; a product appears only in a last `## In <product>` section.

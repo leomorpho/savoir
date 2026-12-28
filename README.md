@@ -2,7 +2,7 @@
 
 An Anki deck about how distributed systems fail, and what keeps them working. You learn by changing a small 3D model and watching what happens: set how often each service retries, take the database down, send an order, count the calls.
 
-Each card is one idea. The first time, it shows a one-page lesson. After that, each review asks one question, you press **Show answer**, and you rate yourself as usual.
+Each card is one small step. The first time, it shows a one-page lesson. After that, each review asks one question, you press **Show answer**, and you rate yourself as usual.
 
 The deck teaches ideas, not products. Each lesson can end by showing the idea in one real tool, such as Temporal.
 

@@ -2,6 +2,8 @@
 
 The whole deck on one page. It stays short: a new idea has to earn its place, or replace one.
 
+Each concept becomes one to three cards, from easier to harder (see Steps in [STYLE.md](STYLE.md)). The five in the deck today are still one card each.
+
 The last column is the example a lesson can end with. The idea has to stand without it.
 
 **Status:** ✅ hands-on · 🔧 in the deck, older format · blank: not written yet. **Next up:** 9, 4, 11, 23.

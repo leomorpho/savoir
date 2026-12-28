@@ -1,6 +1,6 @@
 # How to write a concept
 
-A concept is one idea and one Anki card. If it does not teach, leave it out.
+A concept is one idea. If it does not teach, leave it out.
 
 ## Rules
 
@@ -11,6 +11,24 @@ A concept is one idea and one Anki card. If it does not teach, leave it out.
 5. **One question per review.** The learner answers, presses Show answer, and rates. No scores, no "play again", no way to get stuck.
 6. **About 30 seconds per exercise**, 60 at most.
 7. **Every exercise works as plain text.** AI tutors and reviewers read the text and never see the model.
+
+## Steps
+
+A concept is taught in one to three steps, and each step is its own Anki card. Anki schedules a whole card, so a card should have one difficulty.
+
+- **One new thing per step.** Everything else in it was taught in an earlier card or is common knowledge. If a question needs two new ideas, it is two steps.
+- A usual order: see what happens, then choose the right setup, then recognise the problem in an unfamiliar case.
+- **Exercises that rotate on one card are equally hard** and test the same thing. A harder one belongs to the next step.
+- A step comes after everything it builds on, in its concept and in the deck.
+- The first review should feel doable right after the lesson, and still take some thought. If the answer can be read off the question, the step is too small.
+
+Nobody can judge the size of a step in advance. Make a good guess, then let the ratings decide:
+
+| What the ratings show | What to do |
+|---|---|
+| "Again" twice in the first three reviews | too big: split it, or teach the missing piece first |
+| "Easy" in the first two reviews | too small: merge it with the next step |
+| Missed only after a long gap | fine, that is ordinary forgetting |
 
 ## On the board
 
