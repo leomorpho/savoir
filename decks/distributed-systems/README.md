@@ -1,4 +1,6 @@
-# Systems Lab
+# Distributed Systems
+
+The Software subdeck for distributed systems.
 
 How distributed systems fail, and what keeps them working. The deck teaches ideas, not products: a lesson can end by showing the idea in one real tool, such as Temporal.
 

@@ -8,7 +8,7 @@ They still work like Anki. The first time you see a card, it shows a one-page le
 
 | Deck | What you learn | State |
 |---|---|---|
-| [Systems Lab](decks/systems-lab) | how distributed systems fail, and what keeps them working | early: 5 concepts, 1 of them fully hands-on |
+| [Distributed Systems](decks/distributed-systems) | how distributed systems fail, and what keeps them working | early: 5 concepts, 1 of them fully hands-on |
 
 More will follow. Every deck uses the same card and the same style.
 
@@ -18,12 +18,12 @@ You need [uv](https://docs.astral.sh/uv/), Node and pnpm.
 
 ```bash
 pnpm install
-uv run --with genanki --with markdown python build.py systems-lab
+uv run --with genanki --with markdown python build.py distributed-systems
 ```
 
-Then import `build/systems-lab/systems-lab.apkg` into Anki.
+Then import `build/distributed-systems/distributed-systems.apkg` into Anki.
 
-To update a deck you already have, build it again, keep Anki open with the AnkiConnect add-on and run `python3 push.py systems-lab`. It updates the text and models, leaves your schedule alone, then syncs. You can move or reorder the cards; updates still reach them.
+To update a deck you already have, build it again, keep Anki open with the AnkiConnect add-on and run `python3 push.py distributed-systems`. It updates the text and models, leaves your schedule alone, then syncs. You can move or reorder the cards; updates still reach them.
 
 ## What is where
 
@@ -35,7 +35,7 @@ To update a deck you already have, build it again, keep Anki open with the AnkiC
 | `cards/` | the Anki card and the 3D board that all decks share |
 | `STYLE.md` | how to write a concept or start a deck |
 
-`decks/systems-lab/concepts/retry` is the example to copy.
+`decks/distributed-systems/concepts/retry` is the example to copy.
 
 ## Improve it
 

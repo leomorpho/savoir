@@ -4,7 +4,7 @@ This repository is Savoir, the shared home for interactive study decks.
 
 If a file `PRIVATE.md` exists here, read it first. It is the maintainer's own notes and not part of the repository: never quote it in a commit, an issue or a file.
 
-Read `STYLE.md` before writing anything, and `decks/systems-lab/concepts/retry` as the example. Each deck's `README.md` says what exists and what is next.
+Read `STYLE.md` before writing anything, and `decks/distributed-systems/concepts/retry` as the example. Each deck's `README.md` says what exists and what is next.
 
 - Work on one concept per change. Teach the idea with neutral terms; a product appears only in a last `## In <product>` section.
 - Check product facts against the product's own documentation. Do not write them from memory.

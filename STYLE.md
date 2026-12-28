@@ -64,7 +64,7 @@ Nobody can judge the size of a step in advance. Make a good guess, then let the 
 ## Adding or changing a concept
 
 1. Write `lesson.md` and `exercises.json`. Read them without a model: if they make no sense, the concept is not ready.
-2. Write `model.js`. Copy `decks/systems-lab/concepts/retry`.
+2. Write `model.js`. Copy `decks/distributed-systems/concepts/retry`.
 3. Add the model to the deck's `deck.js`, and the concept to `concepts` in its `deck.json`, in the order it should be learned.
 4. After any change to JavaScript, raise `version` in the `deck.json` of every deck it affects. A change in `cards/` affects all of them. A running Anki keeps the script it already loaded.
 5. Run `./check.sh <deck>`, then look at the screenshots in `build/<deck>/`, light and dark. The checks do not see an ugly or confusing card.

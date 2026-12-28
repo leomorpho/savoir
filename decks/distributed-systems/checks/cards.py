@@ -1,5 +1,5 @@
 """Import into a throwaway collection, then review the Anki-rendered cards in a browser.
-uv run --with genanki --with markdown --with anki==26.9.4 --with playwright==1.65.1 python decks/systems-lab/checks/cards.py [day|night|model1|model2|scenes1|scenes2]   (no argument: all; they can run side by side)
+uv run --with genanki --with markdown --with anki==26.9.4 --with playwright==1.65.1 python decks/distributed-systems/checks/cards.py [day|night|model1|model2|scenes1|scenes2]   (no argument: all; they can run side by side)
 day, night:  lesson first, every exercise, picks kept from front to back, no dead ends, screenshots in build/
 model1, model2: the hands-on card (light, dark), played with real taps: lesson, right and wrong setups, front to back, both themes
 scenes1, scenes2: every choice of many rounds acted out; the scene must end the way the answer key says"""
@@ -13,7 +13,7 @@ from playwright.sync_api import sync_playwright
 sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
 import build as builder  # noqa: E402
 
-build = builder.Deck("systems-lab")
+build = builder.Deck("distributed-systems")
 
 # check.sh runs these side by side
 PARTS = ("model1", "model2", "day", "night", "scenes1", "scenes2")
@@ -21,7 +21,7 @@ PART = sys.argv[1] if len(sys.argv) > 1 else ""
 EXE = str(next(Path.home().glob("Library/Caches/ms-playwright/**/chrome-headless-shell")))
 SHOW = """h=>{const q=document.querySelector('#qa');q.innerHTML=h;q.querySelectorAll('script:not([type])').forEach(o=>{const n=document.createElement('script');n.textContent=o.textContent;o.replaceWith(n)})}"""
 FAST = "{const r=requestAnimationFrame.bind(window);window.requestAnimationFrame=f=>r(t=>f(t*%d))}"
-DONE = "()=>{const s=window.SystemsLab.status();return s.of&&s.played===s.of}"
+DONE = "()=>{const s=window.DistributedSystems.status();return s.of&&s.played===s.of}"
 
 
 def cards_test(new_page, cards, themes):
@@ -51,7 +51,7 @@ def cards_test(new_page, cards, themes):
                 front = p.locator(".q").first.inner_text()
                 right = None
                 if scene:
-                    st = p.evaluate("(()=>{const s=window.__mcatState,i=JSON.parse(document.querySelector('#mcat-items').textContent).find(x=>x.id===s.id),r=SystemsLab.ask(i.scene,s.seed);return {order:r.order,key:r.key}})()")
+                    st = p.evaluate("(()=>{const s=window.__mcatState,i=JSON.parse(document.querySelector('#mcat-items').textContent).find(x=>x.id===s.id),r=DistributedSystems.ask(i.scene,s.seed);return {order:r.order,key:r.key}})()")
                     assert p.locator(".labstage canvas").count() == 1
                     assert p.locator(".verdict,.why,.labbtns").count() == 0, "the front gives nothing away"
                     pos = st["order"].index(st["key"])
@@ -69,7 +69,7 @@ def cards_test(new_page, cards, themes):
                 assert p.locator(".q").first.inner_text() == front, "same round on the back"
                 p.locator(".labstage canvas").wait_for()
                 p.wait_for_function(DONE, timeout=30000)
-                s = p.evaluate("SystemsLab.status()")
+                s = p.evaluate("DistributedSystems.status()")
                 assert s["text"] and "undefined" not in s["text"], s
                 if scene:
                     want = "Not answered" if right is None else "Correct" if right else "Not quite"
@@ -80,7 +80,7 @@ def cards_test(new_page, cards, themes):
                     if right is False:
                         p.locator(".labbtns .btn-quiet").first.click()
                         p.wait_for_function(DONE, timeout=30000)
-                        assert not p.evaluate("SystemsLab.status().good") and "Your answer" in p.locator(".labcap").inner_text()
+                        assert not p.evaluate("DistributedSystems.status().good") and "Your answer" in p.locator(".labcap").inner_text()
                 assert p.locator("#mcat-lesson summary").count() == 1
                 assert p.evaluate("document.documentElement.scrollWidth<=innerWidth"), item
                 assert "undefined" not in p.locator("#qa .mx").inner_text()
@@ -173,7 +173,7 @@ def model_test(new_page, cards, themes):
                 if turn < 4:
                     shot(item + "-back")
                 continue
-            t = p.evaluate("(()=>{const s=window.__mcatState,i=JSON.parse(document.querySelector('#mcat-items').textContent).find(x=>x.id===s.id),t=SystemsLab.task(i.model,i.task,s.seed);return {s:t.s,answer:t.answer}})()")
+            t = p.evaluate("(()=>{const s=window.__mcatState,i=JSON.parse(document.querySelector('#mcat-items').textContent).find(x=>x.id===s.id),t=DistributedSystems.task(i.model,i.task,s.seed);return {s:t.s,answer:t.answer}})()")
             assert p.locator(".verdict,.labwhy,.opt").count() == 0
             names = ["Website", "Orders", "Billing"]
             if mode != "untouched":
@@ -241,10 +241,10 @@ def scenes_test(new_page, half):
     p.add_script_tag(url=build.js)
     n = p.evaluate("""async half=>{const slot=document.createElement('div');document.body.appendChild(slot);let n=0;
       const ids=['fenceBreak','fenceGate','bulkFix','bulkFind','stampPredict','stampFix','skewOrder','skewSpot'].filter((_,i)=>half===null||i%2===half);
-      for(const id of ids)for(let seed=1;seed<=14;seed++){const r=SystemsLab.ask(id,seed);
-       for(let i=0;i<r.answers.length;i++){SystemsLab.mount(slot,id+seed+i,id,seed,[{a:r.answers[i],lead:''}]);
-        const t=performance.now();while(SystemsLab.status().played<1){if(performance.now()-t>15000)throw Error('stuck '+id+' '+seed+' '+i);await new Promise(f=>setTimeout(f,15))}
-        const s=SystemsLab.status();if(s.good!==(i===r.key))throw Error('scene and key disagree: '+id+' '+seed+' '+r.texts[i]+' -> '+s.text);n++}}
+      for(const id of ids)for(let seed=1;seed<=14;seed++){const r=DistributedSystems.ask(id,seed);
+       for(let i=0;i<r.answers.length;i++){DistributedSystems.mount(slot,id+seed+i,id,seed,[{a:r.answers[i],lead:''}]);
+        const t=performance.now();while(DistributedSystems.status().played<1){if(performance.now()-t>15000)throw Error('stuck '+id+' '+seed+' '+i);await new Promise(f=>setTimeout(f,15))}
+        const s=DistributedSystems.status();if(s.good!==(i===r.key))throw Error('scene and key disagree: '+id+' '+seed+' '+r.texts[i]+' -> '+s.text);n++}}
       return n}""", half)
     print(n, "choices acted out, every ending matches its answer key")
 
