@@ -1,0 +1,54 @@
+{
+ "format": "text/1",
+ "mistake": "Events remove the dependencies between services.",
+ "animation_todo": "Show order, payment and shipping services wired by events or by one coordinator. The learner drops a message or changes an event's fields and sees who breaks and who notices.",
+ "exercises": [
+  {
+   "id": "event-disguise",
+   "type": "mcq",
+   "q": "Checkout publishes \"customer needs a receipt\". Only the email service listens, and a sale is not allowed to end without a receipt. What is this message really?",
+   "options": [
+    "An event, because it is published to whoever listens",
+    "An event, because checkout does not name the email service",
+    "A command in the form of an event",
+    "Neither, because only one service listens"
+   ],
+   "answer": 2,
+   "why": "Checkout counts on a particular action being done. Publishing it does not remove that need; it only hides who must act and whether they did."
+  },
+  {
+   "id": "event-stuck",
+   "type": "mcq",
+   "q": "Orders, payment and shipping react to each other's events. Some paid orders have not shipped for a day, and no alarm went off. Why?",
+   "options": [
+    "Events are usually lost when services are busy, and no retry can bring them back",
+    "Shipping refused the command that payment sent",
+    "No part is in charge of checking that the order completes",
+    "The broker delivers events only after a day's delay"
+   ],
+   "answer": 2,
+   "why": "Each service did its own part or never heard. Nothing holds the expectation \"paid means shipped within an hour\", so nothing can notice it failing."
+  },
+  {
+   "id": "event-change",
+   "type": "find_error",
+   "q": "A team argues that its services are independent. One step is wrong. Which?",
+   "steps": [
+    "Orders publishes \"order placed\" and calls nobody.",
+    "Email, stock and billing each react to it.",
+    "A new listener can be added without changing Orders.",
+    "So Orders can rename the event's fields as it likes.",
+    "A listener that is down can catch up afterwards."
+   ],
+   "wrong": 3,
+   "why": "The listeners read those fields. Not calling them hides the dependency from Orders' code without removing it."
+  },
+  {
+   "id": "event-checkout",
+   "type": "qa",
+   "q": "A checkout must take payment, reserve stock and ship, and refund if stock runs out. Services only react to each other's events. What is missing, and what would you add?",
+   "a": "Nothing owns the whole process: no part knows which step an order is at, notices a silent one or starts the refund. Add one part that asks for each step, records progress, sets time limits and undoes.",
+   "why": "The steps have an order, a failure path and an end. Events can still tell others what happened, but someone has to be responsible for reaching the end."
+  }
+ ]
+}

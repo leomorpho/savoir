@@ -10,7 +10,7 @@ Most concepts are one card, built around the mistake people usually make (see [S
 
 The last column is the example a lesson can end with. The idea has to stand without it.
 
-**Status:** ✅ hands-on · 📝 text only, its animation comes later · 🔧 in the deck, older format · blank: not written yet. **Next up:** the rest of the plan as text, one group at a time.
+**Status:** ✅ hands-on · 📝 text only, its animation comes later · 🔧 in the deck, older format · blank: not written yet. **Next up:** animations, a few cards at a time.
 
 **Order:** the first card of every concept comes before the second card of any, and the groups take turns. You meet the whole field early, and come back to each idea when it has had time to settle. Within a group, concepts keep the order below.
 
@@ -70,14 +70,14 @@ The last column is the example a lesson can end with. The idea has to stand with
 
 | # | Concept | The idea | The common mistake | Cards | In Temporal |
 |---|---|---|---|---|---|
-| 33 | Splitting data | The key you split by decides which machine gets the load. | Hashing the key spreads the load, so there are no hot spots. | 1 |  |
-| 34 | Adding a machine | Adding a machine should move a small share of the data, not almost all of it. | Key modulo the number of machines is fine, just change the number. | 1 | A fixed number of history shards |
-| 35 | Copies and lost writes | A write is only as safe as the copies that had it when the leader died. | There are three copies, so a confirmed write cannot be lost. | 1 |  |
-| 36 | Conflicting writes | If two places accept writes, somebody has to decide how to merge them. | The latest write wins, so nothing is lost. | 1 |  |
-| 37 | Choosing a leader | A new leader must already have everything that was confirmed. | Any machine that gets a majority of votes can lead. | 1 |  |
-| 38 | What happened first | Clocks on different machines cannot order events. Cause and effect can. | The event with the earlier timestamp happened first. | 1 |  |
-| 39 | Order in a log | Messages keep their order only within one partition, and only if one consumer handles them in turn. | The broker keeps the order, so messages are handled in order. | 1 |  |
-| 40 | Correct or available | When the network splits, a system must refuse some requests or give answers that may be wrong. | CAP means picking two of three. | 1 |  |
-| 41 | The slowest call decides | A page that waits for many calls is as slow as the slowest one. | If 99% of calls are fast, 99% of pages are fast. | 1 |  |
-| 42 | Copies that fail together | Spare copies only help if they do not share the thing that breaks. | Two copies make failure at the same time almost impossible. | 1 |  |
-| 43 | Events or commands | An event says what happened. A command asks for something. Someone still has to own the whole process. | Events remove the dependencies between services. | 1 | A workflow owns the whole process |
+| 33 | 📝 Splitting data | The key you split by decides which machine gets the load. | Hashing the key spreads the load, so there are no hot spots. | 1 |  |
+| 34 | 📝 Adding a machine | Adding a machine should move a small share of the data, not almost all of it. | Key modulo the number of machines is fine, just change the number. | 1 | A fixed number of history shards |
+| 35 | 📝 Copies and lost writes | A write is only as safe as the copies that had it when the leader died. | There are three copies, so a confirmed write cannot be lost. | 1 |  |
+| 36 | 📝 Conflicting writes | If two places accept writes, somebody has to decide how to merge them. | The latest write wins, so nothing is lost. | 1 |  |
+| 37 | 📝 Choosing a leader | A new leader must already have everything that was confirmed. | Any machine that gets a majority of votes can lead. | 1 |  |
+| 38 | 📝 What happened first | Clocks on different machines cannot order events. Cause and effect can. | The event with the earlier timestamp happened first. | 1 |  |
+| 39 | 📝 Order in a log | Messages keep their order only within one partition, and only if one consumer handles them in turn. | The broker keeps the order, so messages are handled in order. | 1 |  |
+| 40 | 📝 Correct or available | When the network splits, a system must refuse some requests or give answers that may be wrong. | CAP means picking two of three. | 1 |  |
+| 41 | 📝 The slowest call decides | A page that waits for many calls is as slow as the slowest one. | If 99% of calls are fast, 99% of pages are fast. | 1 |  |
+| 42 | 📝 Copies that fail together | Spare copies only help if they do not share the thing that breaks. | Two copies make failure at the same time almost impossible. | 1 |  |
+| 43 | 📝 Events or commands | An event says what happened. A command asks for something. Someone still has to own the whole process. | Events remove the dependencies between services. | 1 | A workflow owns the whole process |

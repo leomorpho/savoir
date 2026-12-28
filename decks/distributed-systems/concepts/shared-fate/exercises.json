@@ -1,0 +1,57 @@
+{
+ "format": "text/1",
+ "mistake": "Two copies make failure at the same time almost impossible.",
+ "animation_todo": "Show copies placed on racks and sites with shared parts. The learner places copies, triggers a power cut, a bad setting or a bad request, sets how busy each copy is, and sees what stays up.",
+ "exercises": [
+  {
+   "id": "fate-config",
+   "type": "mcq",
+   "q": "A service runs in two far-apart data centres. A wrong setting is sent to all servers at once, and both sites fail. What would best have prevented this?",
+   "options": [
+    "Changing one site first and watching it",
+    "Putting the two sites even farther apart",
+    "Adding a third site with the same setup",
+    "Giving each server a backup power supply"
+   ],
+   "answer": 0,
+   "why": "Distance separates places, not changes. A setting sent everywhere reaches every copy, however many there are."
+  },
+  {
+   "id": "fate-both",
+   "type": "multi_select",
+   "q": "Which of these can take down two copies of a service together?",
+   "options": [
+    "A disk wearing out in one of the servers",
+    "A software bug triggered by a certain date",
+    "A login service that both depend on",
+    "A request that crashes whoever handles it, then is retried"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "why": "The bug, the login service and the request reach both copies through something shared: code, a dependency, the traffic. A worn disk is a fault of one machine, which spares exist for."
+  },
+  {
+   "id": "fate-room",
+   "type": "find_error",
+   "q": "Two copies share the traffic, and each is using most of its capacity. One step is wrong. Which?",
+   "steps": [
+    "The copies are in separate data centres with separate power.",
+    "One data centre fails.",
+    "Its traffic moves to the other copy.",
+    "So the other copy carries on and users notice nothing."
+   ],
+   "wrong": 3,
+   "why": "The survivor gets both loads and cannot do them. Independent places are not enough without spare room."
+  },
+  {
+   "id": "fate-login",
+   "type": "qa",
+   "q": "A service runs in two regions, and both ask one login service before every request. What is the weakness, and what would reduce it?",
+   "a": "If the login service fails, both regions fail. Let each region check logins itself or keep recent results, or give each its own login service.",
+   "why": "Anything every copy must have is a single point of failure. The copies only protect against what is not shared."
+  }
+ ]
+}

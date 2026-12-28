@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "The latest write wins, so nothing is lost.",
+ "animation_todo": "Show two regions editing the same record while their link is delayed. The learner picks a merge rule, skews one clock or deletes a row, then syncs and sees which changes survive.",
+ "exercises": [
+  {
+   "id": "conf-profile",
+   "type": "mcq",
+   "q": "Two regions accept writes. At about the same time one changes a user's phone number and the other changes their address, both on one profile record. The latest whole record wins. What results?",
+   "options": [
+    "Both changes are kept, as they touch different fields",
+    "The second region's write is rejected with an error",
+    "The record holds both versions until someone picks",
+    "One of the two changes disappears"
+   ],
+   "answer": 3,
+   "why": "The rule compares whole records and keeps one. The losing record still has the old value of the field the winner changed."
+  },
+  {
+   "id": "conf-likes",
+   "type": "mcq",
+   "q": "Two regions both count likes and sync now and then. Which rule keeps every like?",
+   "options": [
+    "Keep the total that was written last",
+    "Keep whichever of the two totals is the larger",
+    "Keep a count per region and add them",
+    "Average the two totals after each sync"
+   ],
+   "answer": 2,
+   "why": "Each region only raises its own count, so nothing overwrites anything. A single total, latest or largest, drops likes counted on the other side."
+  },
+  {
+   "id": "conf-delete",
+   "type": "find_error",
+   "q": "A note is deleted while one copy is offline. One step of this story is wrong. Which?",
+   "steps": [
+    "One copy deletes the note by removing its row.",
+    "The offline copy still has the note.",
+    "When it reconnects, each copy fills in rows the other lacks.",
+    "The note stays gone, because the delete happened later."
+   ],
+   "wrong": 3,
+   "why": "A removed row leaves nothing to compare. The missing row looks like one not yet received, so it is copied back. A deletion marker prevents this."
+  },
+  {
+   "id": "conf-safe",
+   "type": "multi_select",
+   "q": "Which of these avoid silently losing a change?",
+   "options": [
+    "Keeping the write with the later time",
+    "Sending all writes for one record to the same region",
+    "Using well-synced clocks to keep the newest",
+    "Storing each added item separately",
+    "Keeping both versions and having the program merge them"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "why": "Either there is no conflict, or both changes are kept. Better clocks only pick the winner more faithfully. The loser is still discarded."
+  }
+ ]
+}

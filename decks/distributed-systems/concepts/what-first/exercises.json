@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "The event with the earlier timestamp happened first.",
+ "animation_todo": "Show two or three machines with clocks that can be set wrong, exchanging messages. The learner changes clock errors and message paths, then compares order by timestamp, by counter and by cause.",
+ "exercises": [
+  {
+   "id": "order-reply",
+   "type": "mcq",
+   "q": "A server logs sending a reply at 10:00:01. The client logs sending the request it answers at 10:00:03, on its own clock. What can you say?",
+   "options": [
+    "The reply was sent before the request, two seconds earlier",
+    "Nothing, since the two logs contradict each other",
+    "The two were sent at nearly the same moment",
+    "The request came first: the clocks disagree"
+   ],
+   "answer": 3,
+   "why": "A reply cannot come before its request. Cause settles the order, and the times only show that at least one clock is off."
+  },
+  {
+   "id": "order-apart",
+   "type": "mcq",
+   "q": "Two machines never exchange messages, directly or through others. One logs an event at 10:00:01, the other at 10:00:05. What follows?",
+   "options": [
+    "Neither can have caused the other",
+    "The first may have caused the second",
+    "The first happened before the second",
+    "They happened at the same instant"
+   ],
+   "answer": 0,
+   "why": "With no path for information, neither event could affect the other. The four seconds between stamps may be real or may be clock error."
+  },
+  {
+   "id": "order-counter",
+   "type": "find_error",
+   "q": "Each machine counts its events, sends the count with messages, and a receiver jumps past it. One step of this reasoning is wrong. Which?",
+   "steps": [
+    "A receive gets a larger number than its send.",
+    "So along any chain of cause, numbers only rise.",
+    "So a cause always has a smaller number than its effect.",
+    "So a smaller number means that event caused the other."
+   ],
+   "wrong": 3,
+   "why": "Two unrelated machines also have numbers, and one is often smaller. The rule runs one way: cause gives smaller, but smaller does not give cause."
+  },
+  {
+   "id": "order-sure",
+   "type": "multi_select",
+   "q": "In which cases did A certainly happen before B?",
+   "options": [
+    "A is stamped a second before B by another machine",
+    "One program did A, then later did B",
+    "A is sending a message, and B is receiving it",
+    "A's log line reached the central log before B's",
+    "A sent a message, and its receiver then did B"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "why": "Order follows from one program's own sequence and from messages. Another clock's stamp, or the order in which logs arrived, proves nothing."
+  }
+ ]
+}

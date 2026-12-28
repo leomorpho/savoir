@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "Hashing the key spreads the load, so there are no hot spots.",
+ "animation_todo": "Show a stream of writes landing on several machines. The learner picks the key and range or hash, adds a popular customer or more machines, splits a hot key, and sees each machine's load and what a query must ask.",
+ "exercises": [
+  {
+   "id": "part-hot",
+   "type": "mcq",
+   "q": "Orders are split across 10 machines by a hash of the customer ID. One customer sends half of all orders, and their machine struggles. The team doubles the machines. What happens to that customer's orders?",
+   "options": [
+    "They still all land on one machine",
+    "The new machines take over half of that customer's orders",
+    "The better spread of hashes evens them out",
+    "They are divided once enough machines exist"
+   ],
+   "answer": 0,
+   "why": "One key has one hash and one home. More machines move other keys away, which may help a little, but this customer's orders are never divided."
+  },
+  {
+   "id": "part-time",
+   "type": "mcq",
+   "q": "Sensor readings are split into ranges by time, one machine per range. The writing machine is overloaded, so more machines are added. What happens to new writes?",
+   "options": [
+    "They spread evenly across all of the machines, both old and new",
+    "They still go to the one machine with the latest times",
+    "They go to whichever machine holds the least data",
+    "They are shared between the two newest machines"
+   ],
+   "answer": 1,
+   "why": "New readings all have the latest times, so they belong to one range. Extra machines hold other ranges and receive none of these writes."
+  },
+  {
+   "id": "part-order",
+   "type": "multi_select",
+   "q": "Orders are split by a hash of the order ID, which is different for every order. Which are true?",
+   "options": [
+    "Orders with neighbouring IDs are stored together",
+    "Writes spread evenly",
+    "Listing one customer's orders means asking every machine",
+    "Finding an order by its ID asks one machine"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "why": "A unique ID spreads well and finds one order directly. It says nothing about the customer, and hashing scatters neighbouring IDs."
+  },
+  {
+   "id": "part-salt",
+   "type": "find_error",
+   "q": "A popular video's view counter overloads its machine. One step of the plan is wrong. Which?",
+   "steps": [
+    "All views of this video update one key, on one machine.",
+    "Instead, write each view under one of 20 keys: video ID plus a random number.",
+    "Those keys can live on different machines, so the writes spread.",
+    "Showing the total stays as cheap as before.",
+    "Views of other videos are counted as before."
+   ],
+   "wrong": 3,
+   "why": "The total is now spread over 20 keys. A read has to fetch and add them all, so splitting trades cheaper writes for dearer reads."
+  }
+ ]
+}

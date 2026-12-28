@@ -1,0 +1,62 @@
+{
+ "format": "text/1",
+ "mistake": "The broker keeps the order, so messages are handled in order.",
+ "animation_todo": "Show keyed messages entering several partitions read by a group. The learner changes keys, readers, threads inside a reader and what happens on failure, and watches the order in which each account's messages finish.",
+ "exercises": [
+  {
+   "id": "log-nokey",
+   "type": "mcq",
+   "q": "A log has four partitions. Messages are sent without a key and spread across them. \"Account opened\" is sent, then \"account closed\". In what order are they handled?",
+   "options": [
+    "Opened first, since it was sent first",
+    "Opened first, since a log keeps order",
+    "At the same time, on the same reader",
+    "Either order"
+   ],
+   "answer": 3,
+   "why": "They can land in different partitions, read at different speeds. Sharing a key would put them in one partition."
+  },
+  {
+   "id": "log-threads",
+   "type": "mcq",
+   "q": "A log has one partition and one reader. To go faster, the reader passes each message to a pool of 10 threads. What happens to the order?",
+   "options": [
+    "It holds, as there is only one partition",
+    "It holds, because the messages are still taken from the log in order",
+    "Later messages can finish before earlier ones",
+    "It holds for messages with the same key"
+   ],
+   "answer": 2,
+   "why": "Taking them in order does not finish them in order. Threads run at different speeds, whatever the keys."
+  },
+  {
+   "id": "log-retry",
+   "type": "find_error",
+   "q": "A team relies on order for each account. One step is wrong. Which?",
+   "steps": [
+    "Every message of an account uses its number as the key.",
+    "One reader handles that partition, one message at a time.",
+    "A failed message is set aside for later, and the reader moves on.",
+    "So each account's messages are still handled in order."
+   ],
+   "wrong": 3,
+   "why": "Later messages of that account now overtake the failed one. Order needs them held back until it succeeds."
+  },
+  {
+   "id": "log-more",
+   "type": "multi_select",
+   "q": "Four readers in a group read a log with four partitions. Four more readers join the group. Which are true?",
+   "options": [
+    "The new readers sit idle",
+    "Each partition is now shared by two readers",
+    "Each key is still handled by one reader at a time",
+    "The work per partition is halved"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "why": "A partition goes to only one reader in a group. That keeps its order, and caps how many readers can help."
+  }
+ ]
+}

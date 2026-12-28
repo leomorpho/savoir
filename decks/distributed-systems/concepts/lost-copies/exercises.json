@@ -1,0 +1,65 @@
+{
+ "format": "text/1",
+ "mistake": "There are three copies, so a confirmed write cannot be lost.",
+ "animation_todo": "Show a leader and two followers receiving writes at different speeds. The learner sets how many copies must confirm, then kills the leader or a follower, and sees which confirmed writes survive and whether writes still work.",
+ "exercises": [
+  {
+   "id": "copy-async",
+   "type": "mcq",
+   "q": "A store keeps three copies. The leader confirms a write once it has saved it, and sends it on afterwards. Its disk is destroyed right after a confirmation. What can happen to the write?",
+   "options": [
+    "It is lost, though it was confirmed",
+    "It survives, since there are two other copies",
+    "It is rebuilt from the writer's confirmation",
+    "It waits and reappears once a follower takes over"
+   ],
+   "answer": 0,
+   "why": "The other copies may not have received it yet. Three copies of the data does not mean three copies of the newest write."
+  },
+  {
+   "id": "copy-all",
+   "type": "mcq",
+   "q": "A leader confirms a write only when both followers have it. One follower's machine dies. What happens to new writes?",
+   "options": [
+    "They are confirmed by the two copies that remain",
+    "They are confirmed now and sent to the third later",
+    "They wait until it returns or is taken out of the set",
+    "They move to the healthy follower, which leads instead"
+   ],
+   "answer": 2,
+   "why": "The rule asks for every follower, so none can be confirmed while one is silent. Carrying on needs a change to the rule or the set."
+  },
+  {
+   "id": "copy-one",
+   "type": "multi_select",
+   "q": "A leader confirms once it and at least one of two followers have saved a write. Which are true?",
+   "options": [
+    "Both followers hold every confirmed write",
+    "A confirmed write survives the loss of the leader's disk",
+    "Whichever follower takes over will have every confirmed write",
+    "With both followers down, writes cannot be confirmed",
+    "Writes can go on with one follower down"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "why": "Some copy besides the leader has each write, but not always the same one. The right follower has to take over."
+  },
+  {
+   "id": "copy-return",
+   "type": "find_error",
+   "q": "A leader confirms writes before followers have them. One step of this story is wrong. Which?",
+   "steps": [
+    "The leader confirms a write and then loses power.",
+    "A follower that never received it takes over.",
+    "New writes are accepted by the new leader.",
+    "The old write is safe, as it will be merged in when the old leader returns.",
+    "Waiting for that follower before confirming would have kept the write."
+   ],
+   "wrong": 3,
+   "why": "The group has moved on without it, and newer writes may conflict with it. Such leftover writes are usually thrown away."
+  }
+ ]
+}

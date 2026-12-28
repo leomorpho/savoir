@@ -47,16 +47,16 @@
    "type": "multi_select",
    "q": "A team changes its leases from 10 seconds to 10 minutes. Which of these are true?",
    "options": [
-    "A dead owner's work waits longer for a new one",
-    "A short freeze is less likely to outlast the lease",
     "The owner now knows for sure when the lease ends",
-    "A long enough freeze can still outlast it",
-    "Differences between clocks no longer matter"
+    "A dead owner's work waits longer for a new one",
+    "Differences between clocks no longer matter",
+    "A short freeze is less likely to outlast the lease",
+    "A long enough freeze can still outlast it"
    ],
    "answers": [
-    0,
     1,
-    3
+    3,
+    4
    ],
    "why": "A longer lease trades slow recovery for fewer surprises. The owner still estimates the end on its own clock, and no length covers every freeze."
   }

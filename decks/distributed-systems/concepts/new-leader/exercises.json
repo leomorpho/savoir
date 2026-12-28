@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "Any machine that gets a majority of votes can lead.",
+ "animation_todo": "Show five members with write records of different lengths. The learner kills the leader, chooses who stands first and turns the comparison rule or random waits off, and sees who wins and which writes survive.",
+ "exercises": [
+  {
+   "id": "lead-behind",
+   "type": "mcq",
+   "q": "In a group of five, one member was offline for an hour and missed confirmed writes. The leader dies, and this member asks for votes first. What happens?",
+   "options": [
+    "Members with newer writes refuse it, so it cannot win",
+    "It wins, because it asked before anyone else",
+    "It wins, then copies the writes it missed from the others",
+    "It wins if its machine is the healthiest of the five"
+   ],
+   "answer": 0,
+   "why": "A confirmed write is on at least three of the five. Those three refuse a candidate without it, leaving too few votes."
+  },
+  {
+   "id": "lead-overlap",
+   "type": "mcq",
+   "q": "Why does asking a majority protect confirmed writes?",
+   "options": [
+    "Each member of a majority holds every confirmed write",
+    "The old leader is always among the voters",
+    "The winner collects all missing writes from its voters",
+    "At least one voter holds each one and can refuse"
+   ],
+   "answer": 3,
+   "why": "The majority that stored a write and the majority that elects share a member. No single voter need hold everything, but the refusal rule uses that shared one."
+  },
+  {
+   "id": "lead-rounds",
+   "type": "multi_select",
+   "q": "Which statements about leader elections are true?",
+   "options": [
+    "A member votes at most once in a round",
+    "Two candidates can split the votes so nobody wins",
+    "Random waits make a repeated split less likely",
+    "The first member to ask is sure to win",
+    "A quick enough pair can both win one round"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "One vote each means two majorities cannot form in a round. Asking first helps, but refusal or a split can still stop a candidate."
+  },
+  {
+   "id": "lead-fair",
+   "type": "find_error",
+   "q": "A team designs its own election. One step is wrong. Which?",
+   "steps": [
+    "A member that stops hearing the leader waits a random time.",
+    "It starts a new round and asks for votes.",
+    "Each member votes for the first to ask, whatever that one has stored.",
+    "A candidate with a majority becomes leader."
+   ],
+   "wrong": 2,
+   "why": "A candidate that missed confirmed writes could then win and erase them. A voter has to refuse anyone whose record is behind its own."
+  }
+ ]
+}

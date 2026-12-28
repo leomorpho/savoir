@@ -1,0 +1,63 @@
+{
+ "format": "text/1",
+ "mistake": "Taking the key modulo the number of machines is fine: just change the number.",
+ "animation_todo": "Show keys on several machines. The learner adds a machine under the remainder rule or with fixed partitions, watches which keys move, and changes the number of partitions.",
+ "exercises": [
+  {
+   "id": "grow-mod",
+   "type": "mcq",
+   "q": "A key's machine is the remainder of its hash divided by the number of machines. A fifth machine joins four. What moves?",
+   "options": [
+    "About a fifth of the keys, all to the new machine",
+    "Nothing old: only new keys use the new machine",
+    "Half the keys of the busiest machine",
+    "Most keys, many of them between old machines"
+   ],
+   "answer": 3,
+   "why": "Dividing by 5 instead of 4 changes the remainder for most keys, so they belong elsewhere, including on other old machines."
+  },
+  {
+   "id": "grow-fixed",
+   "type": "mcq",
+   "q": "Data is cut into 1,000 fixed partitions on four machines. A fifth joins. What happens?",
+   "options": [
+    "Every partition is split again across five machines",
+    "Each key is hashed again to find its new partition",
+    "Some whole partitions move to the new machine",
+    "Only partitions made from now on go to the new machine"
+   ],
+   "answer": 2,
+   "why": "Keys stay in their partitions. Only the table of which machine holds which partition changes, and only the moved partitions are copied."
+  },
+  {
+   "id": "grow-limit",
+   "type": "multi_select",
+   "q": "A store has 10 fixed partitions. Which statements are true?",
+   "options": [
+    "A key stays in the same partition as machines are added",
+    "An eleventh machine gets no partition of its own",
+    "Adding partitions later is as easy as adding machines",
+    "A record of which machine holds which partition must be kept",
+    "One very popular key is cured by adding machines"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "why": "The count of partitions caps the spread. Changing it moves keys between partitions, and no placement rule divides a single key."
+  },
+  {
+   "id": "grow-late",
+   "type": "find_error",
+   "q": "A team waits until its machines are nearly full. One step of the plan is wrong. Which?",
+   "steps": [
+    "Add a machine and pick partitions for it.",
+    "Copy those partitions from the old machines while they keep serving.",
+    "So the old machines are relieved as soon as copying starts."
+   ],
+   "wrong": 2,
+   "why": "Copying is extra work for machines that are already nearly full. Relief comes only after partitions have moved, and the copying can make things worse first."
+  }
+ ]
+}

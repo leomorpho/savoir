@@ -50,7 +50,8 @@
     "A worker takes a token and makes a call.",
     "The provider refuses it with \"too many requests\".",
     "The worker waits as long as the provider asked.",
-    "It retries without a new token, since that call was already counted."
+    "It retries without a new token, since that call was already counted.",
+    "If that is refused too, it waits again, for longer."
    ],
    "wrong": 3,
    "why": "A retry reaches the provider as one more call. Uncounted retries push the total over the limit exactly when it is already under strain."

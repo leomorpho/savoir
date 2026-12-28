@@ -1,0 +1,65 @@
+{
+ "format": "text/1",
+ "mistake": "CAP means picking two of three.",
+ "animation_todo": "Show two sites with a link the learner can cut or slow. For each kind of request the learner picks refuse or answer, and sees errors, wrong answers and delays.",
+ "exercises": [
+  {
+   "id": "avail-pick",
+   "type": "find_error",
+   "q": "A team plans a database across two buildings. One step is wrong. Which?",
+   "steps": [
+    "The database will run in two buildings.",
+    "We want correct answers and no refusals, so we choose those and give up surviving splits.",
+    "The link between the buildings can still fail."
+   ],
+   "wrong": 1,
+   "why": "Surviving a split is not something you can decline. When the link fails, you must still choose between refusing and possibly wrong answers."
+  },
+  {
+   "id": "avail-cut",
+   "type": "mcq",
+   "q": "The link between two sites fails. A customer asks one site for their balance, and the other site may have changed it. What can this site do?",
+   "options": [
+    "Answer correctly from its own copy",
+    "Answer correctly if its copy was updated lately",
+    "Refuse, or give a balance that may be old",
+    "It must refuse, since no other choice is safe or even allowed"
+   ],
+   "answer": 2,
+   "why": "It cannot learn what happened on the other side. A recent update proves nothing about later ones. Showing a possibly old balance may be acceptable, but that is a choice."
+  },
+  {
+   "id": "avail-choose",
+   "type": "match",
+   "q": "During a network split, match each operation with a sensible behaviour.",
+   "pairs": [
+    [
+     "Selling the last seat on a flight",
+     "Refuse when unsure"
+    ],
+    [
+     "Showing how many likes a post has",
+     "Answer with the last known value"
+    ],
+    [
+     "Adding an item to a shopping cart",
+     "Accept now and merge later"
+    ]
+   ],
+   "why": "It depends on what a wrong answer costs. A double-sold seat is costly, an old count is harmless, and two carts can be combined."
+  },
+  {
+   "id": "avail-calm",
+   "type": "mcq",
+   "q": "A database spans two continents and must always return the latest value. The network is working perfectly. What does this cost?",
+   "options": [
+    "Nothing, since the trade-off only applies during a split",
+    "Some requests are refused to stay correct",
+    "Extra delay, since places must check with each other",
+    "Some reads return old values from time to time"
+   ],
+   "answer": 2,
+   "why": "Being sure a value is the latest takes a message to other places and back. A healthy network still has distance."
+  }
+ ]
+}

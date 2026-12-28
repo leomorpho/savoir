@@ -1,0 +1,63 @@
+{
+ "format": "text/1",
+ "mistake": "If 99% of calls are fast, 99% of pages are fast.",
+ "animation_todo": "Show a page fanning out to many services, each sometimes slow. The learner changes the number of calls, parallel or in turn, adds time limits or backup requests, and watches the share of slow pages.",
+ "exercises": [
+  {
+   "id": "tail-many",
+   "type": "mcq",
+   "q": "A page calls 100 services at once and waits for all of them. Each answers quickly 99 times in 100. How often is the page slow?",
+   "options": [
+    "About 1 page in 100",
+    "Less than 1 page in 100, as the calls run together",
+    "Never, unless one of the services is broken",
+    "Most of the time"
+   ],
+   "answer": 3,
+   "why": "Each call is another chance to be unlucky, and one is enough. Across 100 calls, getting none of the slow ones is the less likely case."
+  },
+  {
+   "id": "tail-parallel",
+   "type": "find_error",
+   "q": "A team reasons about a page that needs 50 lookups. One step is wrong. Which?",
+   "steps": [
+    "Doing the lookups one after another adds up their times.",
+    "Doing them all at once means waiting only for the last to finish.",
+    "So the page takes about as long as a typical lookup."
+   ],
+   "wrong": 2,
+   "why": "The last of 50 is usually far from typical: it is the unlucky one. Running at once removes the sum, not the slow tail."
+  },
+  {
+   "id": "tail-backup",
+   "type": "multi_select",
+   "q": "A service sends a backup request to a second copy when a call is unusually slow. Which are true?",
+   "options": [
+    "It helps when one copy is slow and another is not",
+    "Sending two of every request at once is just as cheap",
+    "It is safe for any kind of request",
+    "Waiting before sending it keeps the extra load small",
+    "It can make things worse when all copies are overloaded"
+   ],
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "why": "Only the few slow calls get a second try. A payment could happen twice, and doubling everything doubles the load."
+  },
+  {
+   "id": "tail-average",
+   "type": "mcq",
+   "q": "The average time of a service looks fine, yet users complain that pages built from it are slow. What should the team look at?",
+   "options": [
+    "The same average, taken over a much longer period",
+    "The time of the middle request",
+    "The time that 99 in 100 requests stay under",
+    "The number of requests served each second"
+   ],
+   "answer": 2,
+   "why": "Both the average and the middle can look good while a few calls take very long. A page with many calls meets those few often."
+  }
+ ]
+}

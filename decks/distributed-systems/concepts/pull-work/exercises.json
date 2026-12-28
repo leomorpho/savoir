@@ -34,15 +34,15 @@
    "type": "multi_select",
    "q": "A bounded queue is full. Which statements are right?",
    "options": [
-    "Making the sender wait slows it down",
-    "Refusing the job lets the sender know at once",
     "A bound means jobs vanish without anyone knowing",
+    "Making the sender wait slows it down",
     "With workers that pull, no bound is needed",
+    "Refusing the job lets the sender know at once",
     "Dropping old jobs can be right if their results are useless by now"
    ],
    "answers": [
-    0,
     1,
+    3,
     4
    ],
    "why": "A full queue forces an open choice. Nothing has to vanish silently. Pulling protects the workers, but the line still grows without a bound."
@@ -55,7 +55,8 @@
     "It starts a task for every request as soon as it arrives.",
     "Only 10 tasks at a time may call the database.",
     "So the database is protected from the flood.",
-    "So the service's memory is protected too."
+    "So the service's memory is protected too.",
+    "Each task frees its memory once it has finished."
    ],
    "wrong": 3,
    "why": "The limit holds back database calls, not task creation. Thousands of waiting tasks still fill memory. Limit how many requests are accepted."

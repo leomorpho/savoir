@@ -37,7 +37,8 @@
     "One transaction saves the order and an outbox row.",
     "A relay reads unsent rows and sends them.",
     "It marks a row as sent once the broker confirms.",
-    "So each message is delivered exactly once."
+    "So each message is delivered exactly once.",
+    "A relay that restarts carries on with the unmarked rows."
    ],
    "wrong": 3,
    "why": "A crash between the broker's confirmation and the mark makes the relay send that row again."
@@ -47,15 +48,15 @@
    "type": "multi_select",
    "q": "A service uses an outbox and keeps its relay running. Which promises can it make?",
    "options": [
+    "Receivers have the message as soon as the order is saved",
     "A saved order's message is sent sooner or later",
     "No message goes out for an order that was rolled back",
-    "Receivers have the message as soon as the order is saved",
     "No message is ever sent twice",
     "A restarted relay can find what is still unsent"
    ],
    "answers": [
-    0,
     1,
+    2,
     4
    ],
    "why": "The row exists exactly when the order does, and stays until marked. Sending happens later, and a crash before marking repeats it."
