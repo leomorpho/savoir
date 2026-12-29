@@ -4,7 +4,8 @@ Keep this current: update it in the same change as the work. Finished things mov
 
 ## Next
 
-- [ ] **Choose a style.** One animation is made in four looks to compare. The winner goes into `cards/theme.js`.
+- [ ] **Choose a style.** Compare Current, Line, Sticker and Ink across three exercises before changing the shared theme.
+- [ ] **Review the [six learning prototypes](prototypes/README.md).** Test transfer before selecting a pilot.
 - [ ] **Models for the cards that have none yet.** Each has its idea in `animation_todo` in its `exercises.json`. `python3 formats.py` lists them (`text/1`).
 
 | Deck | Cards without a model |

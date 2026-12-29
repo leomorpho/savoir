@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Savoir: six ways to show an idea</title>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#1a1e29;--soft:#566074;--edge:#262b36;--faint:#c2cad8;--pale:#e4eafb;--blue:#1f4fe0;--green:#0b8a57;--red:#d3331a;--purple:#8a3ffc;--land:#c9d6fb;--on:#fff;color-scheme:light}
+:root.dark{--bg:#0d0f14;--card:#171b24;--ink:#eef1f7;--soft:#a5afc2;--edge:#aab5c8;--faint:#465066;--pale:#232b40;--blue:#6f95ff;--green:#35d392;--red:#ff7a63;--purple:#bd8cff;--land:#40507f;--on:#0d0f14;color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:430px;margin:auto;padding:12px 14px 48px}
+button{font:inherit;font-weight:650;color:var(--ink);background:var(--card);border:2px solid var(--edge);border-radius:12px;box-shadow:0 3px 0 var(--edge);min-height:44px;padding:6px 12px;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:active:not(:disabled){transform:translateY(3px);box-shadow:none}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+nav{display:flex;gap:6px;align-items:stretch;margin-bottom:16px}
+#tabs{display:grid;grid-template-columns:repeat(6,1fr);flex:1;gap:4px}
+#tabs button,#dark{border:0;box-shadow:none;background:none;padding:0 2px;font-size:13px;color:var(--soft);border-bottom:3px solid var(--faint);border-radius:0}
+#tabs button.done{border-color:var(--green)}#tabs button[aria-current=true]{color:var(--ink);border-color:var(--blue)}
+#dark{width:44px;font-size:18px;border:0}
+#kind{color:var(--soft);font-size:13px;font-weight:650;margin:0}
+#q{font-size:18px;font-weight:650;line-height:1.35;margin:4px 0 14px;text-wrap:pretty}
+#stage svg{display:block;width:100%;height:auto;overflow:visible;user-select:none;-webkit-user-select:none}
+#out{min-height:28px;margin:12px 0 8px;text-align:center;font-weight:700}#out.good{color:var(--green)}#out.bad{color:var(--red)}
+#go{display:block;margin:0 auto;min-width:160px;min-height:50px;background:var(--blue);color:var(--on)}
+#go:disabled{background:var(--faint);color:var(--soft);border-color:var(--faint);box-shadow:none}
+#why{margin:18px 0;padding:0 0 0 2px;font-size:17px}
+#ask{font-weight:650;margin:22px 0 8px}
+#verdicts{display:grid;grid-template-columns:1fr 1fr;gap:9px}#verdicts [aria-pressed=true],.picks [aria-pressed=true]{background:var(--blue);color:var(--on)}
+#note{width:100%;margin:12px 0;padding:10px 12px;min-height:46px;font:inherit;color:inherit;background:var(--card);border:2px solid var(--faint);border-radius:12px;resize:vertical}
+#copy{width:100%}#dump{width:100%;height:130px;margin-top:10px}
+details{margin-top:22px;color:var(--soft);font-size:15px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:650}
+dt{font-weight:700;color:var(--ink)}dd{margin:0 0 10px}
+.picks{display:flex;gap:9px;margin-top:12px}.picks button{flex:1;padding:6px 4px;font-size:15px}.p-alarm .picks{margin:0 0 14px}
+.picks button:disabled:not(.right):not(.wrong){opacity:.45}
+button.right{background:var(--green)!important;color:var(--on)!important;opacity:1}button.wrong{background:var(--red)!important;color:var(--on)!important;opacity:1}
+svg text{fill:var(--ink);font-size:15px;font-weight:650}svg text.small{font-size:13px;fill:var(--soft)}svg .faintword{opacity:.4}
+svg .line,svg .axis{fill:none;stroke:var(--edge);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}svg .axis{stroke-width:2.5}svg .grid{stroke:var(--faint);stroke-width:1;stroke-dasharray:3 5}
+.person{fill:var(--soft)}.person.faint{fill:var(--faint)}.person.flag{fill:var(--red)}svg .person.thief{fill:var(--purple)}svg text.thiefword{fill:var(--purple)}.person.writer,.person.reader{fill:var(--card);stroke:var(--edge);stroke-width:2}
+.file path{fill:var(--card);stroke:var(--edge);stroke-width:2.2;stroke-linejoin:round}.file.secret path:first-child{fill:var(--purple)}.file .lock{fill:var(--card)}.file .line{fill:none}
+.tag path:first-child{fill:var(--pale);stroke:var(--edge);stroke-width:2.2;stroke-linejoin:round}
+.prog rect{fill:var(--card);stroke:var(--edge);stroke-width:2}.prog.ask{cursor:pointer}.prog.ask rect{stroke-width:3;stroke:var(--blue)}.prog.on rect{fill:var(--blue)}.prog.on text{fill:var(--on)}.prog.leak rect{fill:var(--red);stroke:var(--edge)}.prog.safe rect{fill:var(--green);stroke:var(--edge)}.prog.leak text,.prog.safe text{fill:var(--on)}
+.rope{fill:none;stroke:var(--blue);stroke-width:4;stroke-linecap:round}.rope.bad{stroke:var(--red)}.rope.good{stroke:var(--green)}
+.steps{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:8px}.steps button{width:56px;font-size:24px;line-height:1;padding:0 0 4px}.steps button:disabled{opacity:.35}.steps span{display:flex;gap:7px}.steps i{width:9px;height:9px;border-radius:9px;background:var(--faint)}.steps i.on{background:var(--blue)}
+.dot{cursor:grab;fill:var(--card);stroke:var(--edge);stroke-width:2.5}.dot .hit{fill:transparent;stroke:none}.dot.out{fill:var(--purple)}.dot.small{fill:var(--blue);stroke:var(--card)}.dot:focus-visible{outline:none;stroke:var(--blue);stroke-width:4}
+.fit{fill:none;stroke-width:4;stroke-linecap:round}.fit.a{stroke:var(--edge)}.fit.b{stroke:var(--blue);stroke-dasharray:9 8}svg text.b{fill:var(--blue)}
+.squares rect{fill:var(--blue);fill-opacity:.2;stroke:var(--blue);stroke-width:1.5}
+.draw{fill:var(--pale);cursor:crosshair}.known,.truth{fill:none;stroke:var(--edge);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.truth{stroke:var(--green)}.mine{fill:none;stroke:var(--blue);stroke-width:4;stroke-dasharray:2 8;stroke-linecap:round;stroke-linejoin:round}.hint{pointer-events:none}.hint text{fill:var(--soft)}
+.col{fill:var(--card);stroke:var(--edge);stroke-width:2}.col.gone{fill:none;stroke:var(--faint);stroke-dasharray:5 5}.cell{fill:var(--green)}.cell.hole{fill:none;stroke:var(--faint);stroke-width:1.5;stroke-dasharray:3 3}.cell.hole.bad{fill:var(--red);stroke:none}svg .line.dash{stroke-dasharray:2 6}svg .line.bad{stroke:var(--red)}
+.order{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}.order button{display:flex;align-items:center;gap:8px;text-align:left;font-size:15px;line-height:1.2;padding:5px 8px}.order b{flex:none;width:26px;height:26px;border-radius:8px;border:2px dashed var(--faint);display:grid;place-items:center}.order .in b{border:0;background:var(--blue);color:var(--on)}.order .right b,.order .wrong b{background:var(--on);color:var(--ink)}:root.dark .order .right b,:root.dark .order .wrong b{color:var(--ink)}
+.three{position:relative}.three canvas{display:block;width:100%!important;cursor:grab;border-radius:14px}.views{position:absolute;right:0;top:0;display:flex;gap:6px}.views button{font-size:13px;padding:2px 10px}
+.slide{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--soft);font-weight:650;margin-top:6px}.slide input{flex:1;height:44px;accent-color:var(--blue)}
+#reset{display:block;margin:8px auto;border:none;box-shadow:none;background:transparent;color:var(--soft);font-size:14px}
+.slide input{min-width:0}
+@media(max-width:365px){#tabs{grid-template-columns:repeat(3,1fr)}}
+</style></head><body><main>
+<nav><div id="tabs"></div><button id="dark" aria-label="Light or dark">◐</button></nav>
+<p id="kind"></p><h1 id="q"></h1>
+<div id="stage"></div><p id="out" role="status"></p><button id="go">Check</button><button id="reset">Reset</button>
+<section id="after" hidden><p id="why"></p>
+<p id="ask">Did the picture earn its place?</p><div id="verdicts"></div><textarea id="note" rows="1" placeholder="Anything to change?" aria-label="Anything to change?"></textarea><button id="copy">Copy all verdicts</button><textarea id="dump" hidden aria-label="Your verdicts"></textarea></section>
+<details id="notes"><summary>Why it is built this way</summary><dl id="about"></dl></details>
+</main><script src="main.js"></script></body></html>

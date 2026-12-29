@@ -21,6 +21,12 @@ Every concept is built around the thing people usually get wrong. Name that wron
 - A wrong choice in a question is something people really believe. Say why it is wrong.
 - If nobody gets the idea wrong, it probably does not need a card.
 
+## When a picture helps
+
+Name what the learner can see or try that the words leave hidden. If nothing comes to mind, keep the text. Use a still for structure, steps for changes over time, controls for cause and effect, and depth only when changing the view teaches something.
+
+In a lesson, let the learner explore. In recall, hide revealing pictures until the answer. In application, try a new case where the same mistake has a visible consequence. Give the reason for the first failure. Test later with the picture removed. See the [prototype guide](prototypes/README.md) for examples and how to use feedback.
+
 ## How many cards
 
 **One card per concept.** Add a second only for a separate mistake that the first card does not touch. It is easier to add a card later than to remove one. A second card is its own folder in `concepts/`.
