@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A public-looking URL proves the connection is safe.",
+  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "exercises": [
+    {
+      "id": "outbound-boundary-choose",
+      "type": "mcq",
+      "q": "A URL passes a public-address check, then the client follows a redirect. What must happen next?",
+      "options": [
+        "Trust the redirect because the first URL passed",
+        "Apply destination policy to the redirect and actual connection",
+        "Disable certificate checks to keep the fetch reliable"
+      ],
+      "answer": 1,
+      "why": "Each connection must satisfy policy; the initial name is not a lasting guarantee."
+    },
+    {
+      "id": "outbound-boundary-explain",
+      "type": "qa",
+      "q": "Why isolate a public-URL preview service from internal networks?",
+      "a": "It reduces the authority lent to user-selected requests and prevents the feature from reaching internal services.",
+      "why": "An outbound feature should have only the network authority required by its purpose."
+    },
+    {
+      "id": "outbound-boundary-review",
+      "type": "find_error",
+      "q": "Which fetch review step is wrong?",
+      "steps": [
+        "Restrict reachable destinations",
+        "Assume input validation alone makes unrestricted network access safe",
+        "Limit response size and time"
+      ],
+      "wrong": 1,
+      "why": "Network enforcement and checks at connection time are needed to preserve the boundary."
+    }
+  ]
+}

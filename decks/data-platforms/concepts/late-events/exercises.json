@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "mistake": "The arrival clock tells us when a sale happened.",
+  "animation_todo": "Delay receipts from one shop, let a second shop go quiet, then adjust how long the hourly total waits.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A receipt from 10:58 arrives at 11:04. Which bucket should a report of actual sales times update?",
+      "options": [
+        "The hour starting at 10:00",
+        "The hour starting at 11:00",
+        "Both hours"
+      ],
+      "answer": 0,
+      "why": "Only the event time describes when the purchase happened.",
+      "id": "late-events-1"
+    },
+    {
+      "type": "qa",
+      "q": "Why might one quiet input hold back every shop’s hourly result?",
+      "a": "The job may use the minimum progress reported by all inputs. Silence gives that input no new evidence of progress.",
+      "id": "late-events-2",
+      "why": "The slowest input limits progress when every input must advance."
+    },
+    {
+      "type": "qa",
+      "q": "What must the report handle after a shop marked idle reconnects?",
+      "a": "Old receipts may belong to published hours. Correct those totals or apply an explicit late-data policy.",
+      "id": "late-events-3",
+      "why": "Treating silence as idleness trades completeness now for faster publication."
+    }
+  ]
+}

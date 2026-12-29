@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Escaping once makes input safe in every interpreter.",
+  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "exercises": [
+    {
+      "id": "data-not-instructions-choose",
+      "type": "mcq",
+      "q": "A report takes a search term. Which design preserves the database instruction boundary?",
+      "options": [
+        "Bind the term as a parameter to a fixed query",
+        "Remove quotation marks from the term",
+        "Concatenate an escaped term into query source"
+      ],
+      "answer": 0,
+      "why": "Parameters preserve the distinction between syntax and values."
+    },
+    {
+      "id": "data-not-instructions-explain",
+      "type": "qa",
+      "q": "Why is passing a name into a fixed template different from compiling the name as template source?",
+      "a": "A variable supplies data. Template source supplies instructions the engine is allowed to interpret.",
+      "why": "The interpreter treats source as instructions. Encoding the final output cannot undo earlier interpretation."
+    },
+    {
+      "id": "data-not-instructions-review",
+      "type": "find_error",
+      "q": "Find the unsafe output assumption.",
+      "steps": [
+        "Reuse an HTML text encoder inside script source because both appear on a web page",
+        "Determine where the value appears",
+        "Use context-aware rendering"
+      ],
+      "wrong": 0,
+      "why": "Different parsing contexts require different handling; avoid executable contexts for untrusted values."
+    }
+  ]
+}

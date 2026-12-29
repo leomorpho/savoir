@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Choosing a sound algorithm completes cryptographic engineering.",
+  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "exercises": [
+    {
+      "id": "crypto-operations-choose",
+      "type": "mcq",
+      "q": "A server works in a browser but fails in fresh strict clients because the chain is incomplete. What is the appropriate fix?",
+      "options": [
+        "Deploy the required intermediate chain and retest real clients",
+        "Assume browser success proves correct configuration",
+        "Disable verification in strict clients"
+      ],
+      "answer": 0,
+      "why": "Browser caches can mask an incomplete chain."
+    },
+    {
+      "id": "crypto-operations-explain",
+      "type": "qa",
+      "q": "Why does algorithm configuration alone not establish upgrade readiness?",
+      "a": "Stored formats, old keys, readers and protocol peers need a compatible migration and tested rollback plan.",
+      "why": "Changing a setting does not migrate existing records or upgrade independent clients."
+    },
+    {
+      "id": "crypto-operations-review",
+      "type": "find_error",
+      "q": "Which certificate-monitoring claim is wrong?",
+      "steps": [
+        "Assume public transparency records prevent all unauthorised issuance",
+        "Track expiry and renewal",
+        "Monitor public issuance records"
+      ],
+      "wrong": 0,
+      "why": "Monitoring provides visibility and detection, not an issuance veto."
+    }
+  ]
+}

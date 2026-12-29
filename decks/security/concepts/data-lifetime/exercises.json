@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Replacing names makes retained records anonymous.",
+  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "exercises": [
+    {
+      "id": "data-lifetime-choose",
+      "type": "mcq",
+      "q": "A dataset replaces names with codes, but another table maps codes back to people. What follows?",
+      "options": [
+        "The linkage and records still need protection",
+        "The mapping can be published safely",
+        "The dataset is necessarily anonymous"
+      ],
+      "answer": 0,
+      "why": "Reidentification remains possible through the mapping."
+    },
+    {
+      "id": "data-lifetime-explain",
+      "type": "qa",
+      "q": "Why keep deletion records outside the backup being restored?",
+      "a": "They let the restore process reapply later deletions before making old data available again.",
+      "why": "A restored snapshot predates later deletion requests, so restoration needs newer lifecycle information."
+    },
+    {
+      "id": "data-lifetime-review",
+      "type": "find_error",
+      "q": "Which retention plan assumption is wrong?",
+      "steps": [
+        "Assume deleting the primary row removes all retained copies",
+        "Track copies in logs and derived stores",
+        "Define backup expiry and restore handling"
+      ],
+      "wrong": 0,
+      "why": "Secondary stores and backups have their own lifetimes and restoration paths."
+    }
+  ]
+}

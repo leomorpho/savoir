@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A once-correct cached permission remains correct for new content.",
+  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "exercises": [
+    {
+      "id": "authorization-freshness-choose",
+      "type": "mcq",
+      "q": "A removed folder member can read a document created after removal because the app cached an allow. What failed?",
+      "options": [
+        "The permission decision was too old for the content",
+        "The document ID was not random enough",
+        "The role names were too short"
+      ],
+      "answer": 0,
+      "why": "A formerly correct allow can be wrong after membership changes."
+    },
+    {
+      "id": "authorization-freshness-explain",
+      "type": "qa",
+      "q": "What does a minimum permission-version requirement on new content accomplish?",
+      "a": "It prevents an older permission snapshot from authorising access to that content.",
+      "why": "New content must not be protected using membership information from before a relevant revocation."
+    },
+    {
+      "id": "authorization-freshness-review",
+      "type": "find_error",
+      "q": "Find the policy-cache mistake.",
+      "steps": [
+        "Cache decisions for performance",
+        "Treat cached allow decisions as valid indefinitely because the user previously had access",
+        "Identify which relationships permit access"
+      ],
+      "wrong": 1,
+      "why": "Revocation requires a freshness and invalidation contract."
+    }
+  ]
+}

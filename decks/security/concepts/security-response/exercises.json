@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Removing a leaked credential from source removes its authority.",
+  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "exercises": [
+    {
+      "id": "security-response-choose",
+      "type": "mcq",
+      "q": "A live service secret is found in a public repository. What comes first?",
+      "options": [
+        "Rename the file",
+        "Rewrite history and assume safety",
+        "Revoke or rotate the authority, then investigate and clean up"
+      ],
+      "answer": 2,
+      "why": "Removing text does not invalidate copies."
+    },
+    {
+      "id": "security-response-explain",
+      "type": "qa",
+      "q": "Why might a lower-severity reachable issue deserve attention before an unreachable higher-severity one?",
+      "a": "Patch priority depends on actual exposure, active use, asset impact and mitigations as well as potential severity.",
+      "why": "Potential impact and practical exposure are separate inputs to a remediation decision."
+    },
+    {
+      "id": "security-response-review",
+      "type": "find_error",
+      "q": "Which response claim is wrong?",
+      "steps": [
+        "Verify that the fix reached deployment",
+        "Track affected assets",
+        "Assume a request filter enforces every business authorisation rule"
+      ],
+      "wrong": 2,
+      "why": "Legitimate-looking requests can still violate object permissions or business rules."
+    }
+  ]
+}

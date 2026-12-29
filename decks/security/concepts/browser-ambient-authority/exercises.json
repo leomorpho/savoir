@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Blocking cross-origin reads blocks cross-origin actions.",
+  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "exercises": [
+    {
+      "id": "browser-ambient-authority-choose",
+      "type": "mcq",
+      "q": "A cross-origin form submits a state-changing request with a session cookie. The other site cannot read the response. Is the action necessarily blocked?",
+      "options": [
+        "Yes, cookies never accompany forms",
+        "Yes, unreadable responses imply no action",
+        "No, response-reading restrictions do not necessarily prevent processing"
+      ],
+      "answer": 2,
+      "why": "Sending a request and reading its result are different browser decisions."
+    },
+    {
+      "id": "browser-ambient-authority-explain",
+      "type": "qa",
+      "q": "Why must a safe navigation method avoid changing account settings?",
+      "a": "Some cross-site navigations can carry cookies. State changes need explicit request-forgery protection rather than reliance on navigation alone.",
+      "why": "Automatic credential attachment means a navigation is not evidence of a deliberate account change."
+    },
+    {
+      "id": "browser-ambient-authority-review",
+      "type": "find_error",
+      "q": "Which browser-security conclusion is wrong?",
+      "steps": [
+        "Protect state-changing endpoints",
+        "Restrict framing of sensitive pages",
+        "Treat a strict response-reading policy as sufficient request-forgery protection"
+      ],
+      "wrong": 2,
+      "why": "The server may process a request whose response the initiating site cannot read."
+    }
+  ]
+}

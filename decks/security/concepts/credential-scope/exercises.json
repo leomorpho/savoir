@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A shared permanent credential is operationally simpler and equally safe.",
+  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "exercises": [
+    {
+      "id": "credential-scope-choose",
+      "type": "mcq",
+      "q": "One consumer leaks a credential shared by twelve services. Which design would make containment more precise?",
+      "options": [
+        "Issue a distinct expiring credential to each service",
+        "Hide the shared secret in a different file",
+        "Rotate the shared secret more often"
+      ],
+      "answer": 0,
+      "why": "Distinct credentials allow targeted revocation and attribution."
+    },
+    {
+      "id": "credential-scope-explain",
+      "type": "qa",
+      "q": "Why can a short observation window produce a permission set that breaks recovery?",
+      "a": "Recovery operations may not occur during that window. Review rare legitimate paths before removing their permissions.",
+      "why": "Observed activity is evidence about normal operation, not an exhaustive specification of legitimate behaviour."
+    },
+    {
+      "id": "credential-scope-review",
+      "type": "find_error",
+      "q": "Which identity plan contains a wrong assumption?",
+      "steps": [
+        "Assume expiration prevents a compromised workload from renewing forever",
+        "Attest the workload identity",
+        "Exchange attestation for an expiring credential"
+      ],
+      "wrong": 0,
+      "why": "Containment must disable renewal or remove the workload authority as well."
+    }
+  ]
+}

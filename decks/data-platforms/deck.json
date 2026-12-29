@@ -1,0 +1,16 @@
+{
+  "name": "Software::Data Platforms",
+  "version": 1,
+  "note_type": "Data Platforms v1",
+  "note_type_id": 1789210601,
+  "deck_id": 1789210602,
+  "concepts": [
+    "report-isolation",
+    "freshness-budget",
+    "late-events",
+    "table-snapshot",
+    "skip-files",
+    "data-contract",
+    "return-results"
+  ]
+}

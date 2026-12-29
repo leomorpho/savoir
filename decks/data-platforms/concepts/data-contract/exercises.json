@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "mistake": "A change is safe if the producer can still write its own records.",
+  "animation_todo": "Change a field name or unit and compare a producer-only check with a consumer contract check.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A field stays numeric but switches from dollars to cents. Which check exposes the change?",
+      "options": [
+        "Compare a known sale with its expected value in dollars",
+        "Confirm the field is numeric",
+        "Count the number of records"
+      ],
+      "answer": 0,
+      "why": "Both versions pass a numeric check and have the same record count.",
+      "id": "data-contract-1"
+    },
+    {
+      "type": "qa",
+      "q": "What makes a rename risky even if the service that writes the records works?",
+      "a": "A downstream reader may still ask for the old field and fail or quietly substitute a default.",
+      "id": "data-contract-2",
+      "why": "The producer and consumer can be released at different times."
+    },
+    {
+      "type": "qa",
+      "q": "When can the old field be removed during a migration?",
+      "a": "After readers have switched, the replacement has been checked and usage confirms the old field is no longer needed.",
+      "id": "data-contract-3",
+      "why": "A working new field does not show that old readers have migrated."
+    }
+  ]
+}

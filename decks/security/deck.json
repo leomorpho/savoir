@@ -1,0 +1,61 @@
+{
+  "name": "Software::Security",
+  "version": 1,
+  "note_type": "Security v1",
+  "note_type_id": 1789210301,
+  "deck_id": 1789210302,
+  "concepts": [
+    "permission-ceilings",
+    "credential-scope",
+    "token-purpose",
+    "token-lifecycle",
+    "tenant-authority",
+    "authorization-freshness",
+    "data-not-instructions",
+    "outbound-boundary",
+    "browser-ambient-authority",
+    "login-resilience",
+    "threat-boundaries",
+    "release-trust",
+    "security-response",
+    "data-lifetime",
+    "key-custody",
+    "crypto-operations",
+    "detection-evidence",
+    "workload-boundaries",
+    "file-capabilities",
+    "input-work-budgets"
+  ],
+  "subjects": {
+    "1 Identity and Authority": [
+      "permission-ceilings",
+      "credential-scope",
+      "token-purpose",
+      "token-lifecycle",
+      "tenant-authority",
+      "authorization-freshness"
+    ],
+    "2 Application Boundaries": [
+      "data-not-instructions",
+      "outbound-boundary",
+      "browser-ambient-authority",
+      "login-resilience"
+    ],
+    "3 Risk and Data": [
+      "threat-boundaries",
+      "release-trust",
+      "security-response",
+      "data-lifetime"
+    ],
+    "4 Cryptographic Operations": [
+      "key-custody",
+      "crypto-operations"
+    ],
+    "5 Detection and Hardening": [
+      "detection-evidence",
+      "workload-boundaries",
+      "file-capabilities",
+      "input-work-budgets"
+    ]
+  }
+}

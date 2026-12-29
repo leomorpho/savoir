@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Being logged in authorises any object reachable by ID.",
+  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "exercises": [
+    {
+      "id": "tenant-authority-choose",
+      "type": "mcq",
+      "q": "A signed-in user requests an invoice belonging to another tenant. What decides whether it may be returned?",
+      "options": [
+        "Whether the invoice ID exists",
+        "Whether the caller may read that particular invoice",
+        "Whether the request passed the edge firewall"
+      ],
+      "answer": 1,
+      "why": "Authentication and network filtering do not grant object access."
+    },
+    {
+      "id": "tenant-authority-explain",
+      "type": "qa",
+      "q": "Why use an allowlist of editable profile fields?",
+      "a": "A caller must not turn input fields into authority to modify internal properties such as roles or tenant ownership.",
+      "why": "Input controls must preserve the distinction between ordinary user data and server-owned security state."
+    },
+    {
+      "id": "tenant-authority-review",
+      "type": "find_error",
+      "q": "Which helper-service step is unsafe?",
+      "steps": [
+        "Accept a caller-chosen resource identifier",
+        "Use administrator authority without checking the caller against that resource",
+        "Authenticate the caller"
+      ],
+      "wrong": 1,
+      "why": "The helper must not lend its own privileges to an unauthorised caller."
+    }
+  ]
+}

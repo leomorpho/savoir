@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "mistake": "Read-only queries cannot interfere with sales.",
+  "animation_todo": "Route reports to the checkout server or a delayed copy. Watch the checkout queue and the age of the report.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Checkouts slow every time a read-only annual report starts. What should you check first?",
+      "options": [
+        "Whether the report has permission to edit orders",
+        "Whether scans use the storage capacity that checkouts need",
+        "Whether the report displays too many decimal places"
+      ],
+      "answer": 1,
+      "why": "Even a read can keep the storage device busy while checkout waits.",
+      "id": "report-isolation-1"
+    },
+    {
+      "type": "qa",
+      "q": "A reporting copy trails sales by ten minutes. Can it safely decide whether to charge an order again?",
+      "a": "No. An earlier charge may be missing. Check the current payment record and protect the charge against duplicates.",
+      "id": "report-isolation-2",
+      "why": "A reporting copy can lag even when its data is otherwise correct."
+    },
+    {
+      "type": "qa",
+      "q": "What distinguishes a sales dashboard that fetches a saved total from the job that computes it?",
+      "a": "The dashboard may read one record. Computing that total may scan millions. Classify the actual work each request does.",
+      "id": "report-isolation-3",
+      "why": "A small result can require a large scan to produce."
+    }
+  ]
+}

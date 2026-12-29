@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A container boundary makes broad runtime permissions harmless.",
+  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "exercises": [
+    {
+      "id": "workload-boundaries-choose",
+      "type": "mcq",
+      "q": "A developer may deploy a workload that can choose a privileged service identity. What authority must the permission review include?",
+      "options": [
+        "Only its image name",
+        "Only the source repository permission",
+        "The authority of identities and secrets the workload may select"
+      ],
+      "answer": 2,
+      "why": "Indirectly reachable authority belongs in the deployment boundary."
+    },
+    {
+      "id": "workload-boundaries-explain",
+      "type": "qa",
+      "q": "Why must runtime restrictions be enforced outside the workload’s control?",
+      "a": "A compromised workload should not be able to grant itself privileges or remove the restrictions intended to contain it.",
+      "why": "A restriction that the contained process can remove does not provide reliable containment."
+    },
+    {
+      "id": "workload-boundaries-review",
+      "type": "find_error",
+      "q": "Which sandbox assumption is wrong?",
+      "steps": [
+        "Restrict identities and host mounts",
+        "Drop unnecessary capabilities",
+        "Treat any container with broad host privileges as equivalent to a restricted container"
+      ],
+      "wrong": 2,
+      "why": "The effective privileges determine containment, not the container label."
+    }
+  ]
+}

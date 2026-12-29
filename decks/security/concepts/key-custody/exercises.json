@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Encrypting a database protects it even when every reader can obtain its keys.",
+  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "exercises": [
+    {
+      "id": "key-custody-choose",
+      "type": "mcq",
+      "q": "Who can recover encrypted records if the same identity can read ciphertext and request every unwrap operation?",
+      "options": [
+        "Nobody, because the database is encrypted",
+        "That identity, so its authority remains part of the security boundary",
+        "Only the database vendor"
+      ],
+      "answer": 1,
+      "why": "Key-service access is recovery authority."
+    },
+    {
+      "id": "key-custody-explain",
+      "type": "qa",
+      "q": "What is protected by the higher-level key in envelope encryption?",
+      "a": "The data key. The data key protects the bulk payload; the higher-level key need not process the entire payload.",
+      "why": "Separating bulk encryption from key protection permits distinct custody and access policies."
+    },
+    {
+      "id": "key-custody-review",
+      "type": "find_error",
+      "q": "Find the rotation mistake.",
+      "steps": [
+        "Switch and verify consumers during overlap",
+        "Leave the old secret valid indefinitely to avoid checking migration completion",
+        "Introduce a replacement secret"
+      ],
+      "wrong": 1,
+      "why": "Overlap is temporary; finish by revoking the obsolete authority."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Locking each account after failures defeats distributed login abuse.",
+  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "exercises": [
+    {
+      "id": "login-resilience-choose",
+      "type": "mcq",
+      "q": "A system locks an account only after repeated failures. Attempts try one compromised password against each of many accounts. Which response fits?",
+      "options": [
+        "Remove recovery to hide the accounts",
+        "Only increase the account lockout threshold",
+        "Combine compromised-password screening, stronger sign-in and aggregate rate controls"
+      ],
+      "answer": 2,
+      "why": "Distributed attempts need controls beyond one account counter."
+    },
+    {
+      "id": "login-resilience-explain",
+      "type": "qa",
+      "q": "Why does an origin-bound sign-in credential resist a lookalike login page better than a relayed code?",
+      "a": "Its authentication proof is bound to the genuine site rather than being a portable code the user can give another site.",
+      "why": "A portable code and an origin-bound proof provide different guarantees about the recipient."
+    },
+    {
+      "id": "login-resilience-review",
+      "type": "find_error",
+      "q": "Which account-recovery assumption is wrong?",
+      "steps": [
+        "Use a generic visible response",
+        "Review status codes and timing too",
+        "Assume generic wording alone hides whether an account exists"
+      ],
+      "wrong": 2,
+      "why": "Other observable differences can disclose existence."
+    }
+  ]
+}

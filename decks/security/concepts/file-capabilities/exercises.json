@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A safe-looking path remains safe until it is opened.",
+  "animation_todo": "Change when a directory entry moves between validation and opening. Compare resolving the name twice with operating on an already opened object.",
+  "exercises": [
+    {
+      "id": "file-capabilities-choose",
+      "type": "mcq",
+      "q": "A process validates a pathname, then opens it later. What can invalidate the check?",
+      "options": [
+        "The named object can change between the two operations",
+        "A validated string freezes directory entries",
+        "Opening always repeats the application policy check"
+      ],
+      "answer": 0,
+      "why": "Names resolve through mutable filesystem state."
+    },
+    {
+      "id": "file-capabilities-explain",
+      "type": "qa",
+      "q": "Why check properties on an opened handle when possible?",
+      "a": "The check and later operation refer to the same opened object instead of resolving a mutable name twice.",
+      "why": "A handle identifies the opened object while a path may resolve to a different object later."
+    },
+    {
+      "id": "file-capabilities-review",
+      "type": "find_error",
+      "q": "Which file-safety conclusion is wrong?",
+      "steps": [
+        "Restrict worker filesystem permissions",
+        "Assume string-prefix validation alone guarantees containment during concurrent path changes",
+        "Use maintained directory-scoped operations"
+      ],
+      "wrong": 1,
+      "why": "Containment needs enforcement during resolution, not merely a string comparison."
+    }
+  ]
+}

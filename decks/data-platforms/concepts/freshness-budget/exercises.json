@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "mistake": "Every report gets better if it runs continuously.",
+  "animation_todo": "Change the reporting deadline and replay a corrected sale through one calculation or separate live and nightly paths.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A warehouse makes one staffing decision at dawn using yesterday’s complete orders. What is the simplest adequate approach?",
+      "options": [
+        "Recalculate staffing for every order",
+        "Keep two independent live estimates",
+        "Finish a checked nightly batch before dawn"
+      ],
+      "answer": 2,
+      "why": "No decision uses an earlier result. Leave enough time to rerun a failed batch.",
+      "id": "freshness-budget-1"
+    },
+    {
+      "type": "qa",
+      "q": "The live and nightly totals disagree even after all events arrive. What would you compare?",
+      "a": "Replay identical inputs and compare the rules, especially corrections, duplicates and time boundaries.",
+      "id": "freshness-budget-2",
+      "why": "A second code path gives business rules a second place to drift."
+    },
+    {
+      "type": "qa",
+      "q": "A warning about a stopped train arrives in tomorrow’s report. Why does a correct total fail here?",
+      "a": "The chance to reroute passengers has passed. Process disruptions as they arrive and set a delivery deadline.",
+      "id": "freshness-budget-3",
+      "why": "The deadline comes from the action a result should change."
+    }
+  ]
+}

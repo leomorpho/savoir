@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Adding controls without a system model guarantees depth.",
+  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "exercises": [
+    {
+      "id": "threat-boundaries-choose",
+      "type": "mcq",
+      "q": "Two access checks both trust the same identity provider. Why might they fail together?",
+      "options": [
+        "Two controls always multiply protection",
+        "Their screens use the same wording",
+        "They share a critical trust dependency"
+      ],
+      "answer": 2,
+      "why": "Counting controls hides correlated failures."
+    },
+    {
+      "id": "threat-boundaries-explain",
+      "type": "qa",
+      "q": "What should a team do after identifying an important risk besides writing it down?",
+      "a": "Choose and own a response, implement it or explicitly accept it, and verify whether the response addresses the risk.",
+      "why": "A risk register becomes useful when decisions have owners and evidence of effectiveness."
+    },
+    {
+      "id": "threat-boundaries-review",
+      "type": "find_error",
+      "q": "Find the weak threat-model step.",
+      "steps": [
+        "Count controls without examining shared failure dependencies",
+        "Describe assets and flows",
+        "Examine trust boundaries"
+      ],
+      "wrong": 0,
+      "why": "Independent constraints matter more than the number of checks."
+    }
+  ]
+}

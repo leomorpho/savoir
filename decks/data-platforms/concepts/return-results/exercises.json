@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "mistake": "A value in a warehouse is available wherever someone makes a decision.",
+  "animation_todo": "Send two versions of a score to a support tool, repeat one delivery and reverse their order.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Two customers share a name. How should the score job pick the right ticket account?",
+      "options": [
+        "Update the account most recently opened",
+        "Use a verified customer identifier shared by both systems",
+        "Copy the score to both accounts"
+      ],
+      "answer": 1,
+      "why": "Activity and display names do not establish identity.",
+      "id": "return-results-1"
+    },
+    {
+      "type": "qa",
+      "q": "A delayed Monday score arrives after Tuesday’s. Which should be shown?",
+      "a": "Keep Tuesday’s score. Compare calculation versions before writing rather than trusting arrival order.",
+      "id": "return-results-2",
+      "why": "Network delays can change delivery order without changing the age of a prediction."
+    },
+    {
+      "type": "qa",
+      "q": "A job retries after losing its connection during an update. How can it avoid duplicate notes?",
+      "a": "Update a dedicated score field by customer and version instead of appending a note on every attempt.",
+      "id": "return-results-3",
+      "why": "Writing the same value to the same field twice leaves the same state."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A detector with few false positives makes every alert credible.",
+  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "exercises": [
+    {
+      "id": "detection-evidence-choose",
+      "type": "mcq",
+      "q": "A very rare incident detector has a small false-alarm rate but a noisy queue. What can explain this?",
+      "options": [
+        "Many ordinary events collectively produce many false alarms",
+        "The detector must miss every incident",
+        "False alarms cannot occur with good recall"
+      ],
+      "answer": 0,
+      "why": "The population of benign events matters as well as the rate."
+    },
+    {
+      "id": "detection-evidence-explain",
+      "type": "qa",
+      "q": "Why document a detection rule’s blind spots?",
+      "a": "Investigators need to know what missing telemetry or assumptions can make the detector silent; no alert is not proof of no incident.",
+      "why": "A detector can only speak about events its telemetry and assumptions let it observe."
+    },
+    {
+      "id": "detection-evidence-review",
+      "type": "find_error",
+      "q": "Find the unsafe detection practice.",
+      "steps": [
+        "Test representative benign events",
+        "Interpret a broken telemetry feed as evidence that incidents stopped",
+        "Version and review rule changes"
+      ],
+      "wrong": 1,
+      "why": "Lost visibility must be detected separately."
+    }
+  ]
+}

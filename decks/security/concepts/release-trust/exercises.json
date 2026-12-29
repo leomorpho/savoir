@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Any valid artifact signature proves an approved release.",
+  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "exercises": [
+    {
+      "id": "release-trust-choose",
+      "type": "mcq",
+      "q": "An artifact has a valid signature from an unknown build identity. Is it ready for production?",
+      "options": [
+        "Yes, if its filename matches",
+        "Yes, any valid signature is enough",
+        "No, the signer and build provenance must match release policy"
+      ],
+      "answer": 2,
+      "why": "Authenticity from an arbitrary signer is not release approval."
+    },
+    {
+      "id": "release-trust-explain",
+      "type": "qa",
+      "q": "Why maintain a deployed component inventory rather than only a dependency manifest?",
+      "a": "It identifies which deployed artifacts actually contain a newly affected component and version.",
+      "why": "Source dependencies can differ from the components in the artifact actually running."
+    },
+    {
+      "id": "release-trust-review",
+      "type": "find_error",
+      "q": "Which build-trust step is unsafe?",
+      "steps": [
+        "Run untrusted proposed changes without release secrets",
+        "Restrict federated identity to the intended repository and workflow",
+        "Trust every job from a shared CI issuer as the same workload"
+      ],
+      "wrong": 2,
+      "why": "A shared issuer serves many unrelated jobs; workload-specific claims must be constrained."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A small request always creates a small amount of work.",
+  "animation_todo": "Change compressed size, expansion and concurrency. Show output allocations filling a finite worker budget, and which independent limits stop them.",
+  "exercises": [
+    {
+      "id": "input-work-budgets-choose",
+      "type": "mcq",
+      "q": "An upload limit caps compressed bytes. Which extra budget is essential when expanding the upload?",
+      "options": [
+        "The actual decompressed output size",
+        "Only its declared content type",
+        "Only its filename length"
+      ],
+      "answer": 0,
+      "why": "Compressed size does not bound expanded output."
+    },
+    {
+      "id": "input-work-budgets-explain",
+      "type": "qa",
+      "q": "Why check a declared record length before allocating storage for it?",
+      "a": "The sender chooses the declaration; a size field does not prove bytes exist or that the allocation fits the service budget.",
+      "why": "Allocating on an unchecked declaration gives an untrusted sender control over resource commitment."
+    },
+    {
+      "id": "input-work-budgets-review",
+      "type": "find_error",
+      "q": "Find the incorrect resource-safety assumption.",
+      "steps": [
+        "Assume a precompiled regular expression has bounded matching cost for every input",
+        "Cap nesting and output size",
+        "Bound total active requests"
+      ],
+      "wrong": 0,
+      "why": "Compilation does not change the matching algorithm’s worst-case work."
+    }
+  ]
+}

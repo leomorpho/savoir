@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Any allow overrides a restriction.",
+  "animation_todo": "Change grants, ceilings and explicit prohibitions. Show a requested operation passing or stopping at each applicable policy layer.",
+  "exercises": [
+    {
+      "id": "permission-ceilings-choose",
+      "type": "mcq",
+      "q": "A service has a grant to delete an archive, but an applicable explicit-deny rule forbids deletion. This system gives deny precedence. What changes the outcome?",
+      "options": [
+        "Remove or narrow the matching prohibition through its owner",
+        "Attach the grant first",
+        "Add a second grant"
+      ],
+      "answer": 0,
+      "why": "A grant cannot cancel an explicit prohibition."
+    },
+    {
+      "id": "permission-ceilings-explain",
+      "type": "qa",
+      "q": "A boundary permits reads and writes. The identity has only a read grant. Does the boundary grant writes?",
+      "a": "No. It limits possible grants; it does not supply the missing write grant.",
+      "why": "A ceiling constrains a grant; confusing the two can silently expand the intended authority."
+    },
+    {
+      "id": "permission-ceilings-review",
+      "type": "find_error",
+      "q": "Review this access investigation. Which step is wrong?",
+      "steps": [
+        "Add an unrestricted grant to override the prohibition",
+        "Identify caller, action and resource",
+        "Find the matching explicit prohibition"
+      ],
+      "wrong": 0,
+      "why": "The prohibition itself must be addressed under the documented evaluation rules."
+    }
+  ]
+}

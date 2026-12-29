@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "mistake": "Finishing each file separately makes a whole update appear at once.",
+  "animation_todo": "Pause a writer between files and switch a reader from listing files to following a committed snapshot.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A writer fails after creating new files but before publishing their list. What should a reader following the committed list see?",
+      "options": [
+        "A mixture of whichever files are newest",
+        "The previous complete version",
+        "An empty table"
+      ],
+      "answer": 1,
+      "why": "The reference still selects the previous list.",
+      "id": "table-snapshot-1"
+    },
+    {
+      "type": "qa",
+      "q": "Why might yesterday’s saved file list fail to reproduce a report?",
+      "a": "Cleanup may have removed files it references. Keep both the list and its data for the promised retention period.",
+      "id": "table-snapshot-2",
+      "why": "A snapshot describes data but does not by itself preserve the bytes."
+    },
+    {
+      "type": "qa",
+      "q": "A deleted field name returns with a different meaning. What distinguishes it from a rename?",
+      "a": "Give the new field a new identity. A rename preserves the existing identity.",
+      "id": "table-snapshot-3",
+      "why": "Readers need an identity that survives a rename without conflating unrelated fields."
+    }
+  ]
+}

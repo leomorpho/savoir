@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Locally verified tokens can always be revoked immediately.",
+  "animation_todo": "Change token lifetime, lookup policy and key overlap. Show which tokens verifiers can still accept after an account or signing-key change.",
+  "exercises": [
+    {
+      "id": "token-lifecycle-choose",
+      "type": "mcq",
+      "q": "An API verifies tokens offline and has no revocation channel. A user is disabled just after receiving a token. What bounds remaining access?",
+      "options": [
+        "Removing the user name from the directory immediately invalidates the signature",
+        "The token expiry, unless another control blocks access",
+        "The next refresh automatically cancels all old tokens"
+      ],
+      "answer": 1,
+      "why": "Offline verification does not observe account changes by itself."
+    },
+    {
+      "id": "token-lifecycle-explain",
+      "type": "qa",
+      "q": "Why publish a new verification key before issuing tokens signed with it?",
+      "a": "Verifiers need time to obtain it. Keeping old verification keys during the overlap also preserves legitimate unexpired tokens.",
+      "why": "Key publication and token issuance happen at different times across distributed verifiers."
+    },
+    {
+      "id": "token-lifecycle-review",
+      "type": "find_error",
+      "q": "Which session design assumption is wrong?",
+      "steps": [
+        "Keep refresh credentials protected",
+        "Rotate them with a defined reuse policy",
+        "Assume refresh-token rotation instantly revokes every issued access token"
+      ],
+      "wrong": 2,
+      "why": "Already issued access tokens follow their own expiry and revocation rules."
+    }
+  ]
+}

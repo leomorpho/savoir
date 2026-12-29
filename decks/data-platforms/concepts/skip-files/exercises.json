@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "mistake": "Any way of splitting files makes a date filter cheaper.",
+  "animation_todo": "Compare random and date-grouped files for a one-day filter, then switch to a customer lookup.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A day filter reads all files because each contains dates from the whole year. Which change helps?",
+      "options": [
+        "Split each file randomly into two",
+        "Sort the displayed results by day",
+        "Group nearby dates and record file date ranges"
+      ],
+      "answer": 2,
+      "why": "A file with a range outside the requested day can be skipped.",
+      "id": "skip-files-1"
+    },
+    {
+      "type": "qa",
+      "q": "Why might a lookup by customer still open every daily file?",
+      "a": "A customer can have orders on every date. The date ranges alone cannot exclude any day.",
+      "id": "skip-files-2",
+      "why": "A filter helps only when the file metadata excludes some candidates."
+    },
+    {
+      "type": "qa",
+      "q": "Why avoid a separate file for each customer each minute?",
+      "a": "Many files may contain almost nothing. Listing and opening them can cost more than reading the records.",
+      "id": "skip-files-3",
+      "why": "Each file has a fixed overhead even when its contents are tiny."
+    }
+  ]
+}

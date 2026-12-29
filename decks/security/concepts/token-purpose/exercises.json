@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A valid signed token is acceptable to every service.",
+  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "exercises": [
+    {
+      "id": "token-purpose-choose",
+      "type": "mcq",
+      "q": "An API receives a correctly signed login token addressed to a web client. Should it accept it as API authority?",
+      "options": [
+        "Yes, the signature establishes authority",
+        "No, its purpose and audience do not match",
+        "Yes, if it contains a user name"
+      ],
+      "answer": 1,
+      "why": "Authenticity does not establish the intended recipient or permission."
+    },
+    {
+      "id": "token-purpose-explain",
+      "type": "qa",
+      "q": "A service needs to call another API for a user. Why should it obtain a downstream-scoped token?",
+      "a": "The downstream API needs authority intended for its own audience and limited to the delegated operation.",
+      "why": "Authority must match the receiving API; a user identity alone does not establish delegated scope."
+    },
+    {
+      "id": "token-purpose-review",
+      "type": "find_error",
+      "q": "Find the mistake in this verifier review.",
+      "steps": [
+        "Use a maintained signature-verification library",
+        "Skip audience checking because the signature passed",
+        "Configure the trusted issuer"
+      ],
+      "wrong": 1,
+      "why": "An authentic token issued for a different recipient must still be rejected."
+    }
+  ]
+}
