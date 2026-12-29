@@ -1,0 +1,73 @@
+{
+ "format": "text/1",
+ "mistake": "The write call succeeded, so it is on the disk.",
+ "animation_todo": "Show data moving through program, operating system, drive cache and disk. The learner chooses when to flush, then kills the program or cuts power, and sees what survives.",
+ "exercises": [
+  {
+   "id": "saved-write",
+   "type": "mcq",
+   "q": "A program writes a record to a file, the call returns success, and it tells the user \"saved\" without flushing. The power then fails. What can you say about the record?",
+   "options": [
+    "It is safe, since the call succeeded",
+    "It may be lost",
+    "It is safe, since the program had not crashed",
+    "It is safe once the file has been closed"
+   ],
+   "answer": 1,
+   "why": "Success meant the data was accepted into memory. Closing a file does not by itself promise a flush, and memory is lost with the power."
+  },
+  {
+   "id": "saved-match",
+   "type": "match",
+   "q": "A database's recovery works as designed and the hardware keeps its promises. Match each setup to the worst outcome of a power cut.",
+   "pairs": [
+    [
+     "Commit waits until the log is flushed",
+     "Confirmed changes survive"
+    ],
+    [
+     "Commit confirms before the log is flushed, flushing still happens soon after",
+     "The latest confirmed changes are missing, the rest is consistent"
+    ],
+    [
+     "All flushing is switched off",
+     "The database may be corrupted"
+    ]
+   ],
+   "extra": [
+    "Confirmed changes survive, but in the wrong order"
+   ],
+   "why": "Delaying the flush costs recent work. Removing flushes loses the ordering that recovery depends on."
+  },
+  {
+   "id": "saved-events",
+   "type": "find_error",
+   "q": "A team chooses early confirmation for click tracking, on a database whose recovery works as designed. One step is wrong. Which?",
+   "steps": [
+    "Commits will be confirmed before the log is flushed.",
+    "The log is still flushed shortly afterwards, in the right order.",
+    "A power cut can therefore lose some recently confirmed clicks.",
+    "A power cut can therefore also leave half of one click's transaction behind."
+   ],
+   "wrong": 3,
+   "why": "A transaction whose record did not reach disk is missing as a whole. Losing recent commits is not the same as corrupting data."
+  },
+  {
+   "id": "saved-crash",
+   "type": "multi_select",
+   "q": "A program hands data to the operating system without flushing. In which cases can that data be lost before it reaches disk on its own?",
+   "options": [
+    "The program crashes, the machine keeps running",
+    "The power fails",
+    "The operating system crashes",
+    "The program exits normally, the machine keeps running",
+    "The program is killed by force, the machine keeps running"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "why": "The operating system still holds the data when only the program stops. Losing power or the operating system loses what was only in memory."
+  }
+ ]
+}

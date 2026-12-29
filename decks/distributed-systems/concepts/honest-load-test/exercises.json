@@ -1,0 +1,63 @@
+{
+ "format": "text/1",
+ "mistake": "A load test with good percentiles shows what users will feel.",
+ "animation_todo": "Show requests on a timeline against a server that freezes once. The learner switches between a waiting client and a fixed schedule, and between timing from send and from due time, and sees the percentiles change.",
+ "exercises": [
+  {
+   "id": "load-stall",
+   "type": "mcq",
+   "q": "A test uses one client that waits for each answer before sending again. The system freezes once for a long moment. What does the test record?",
+   "options": [
+    "A slow result for each user who would have come",
+    "One very slow result among many quick ones",
+    "No slow result, as nothing is sent while frozen",
+    "Only errors for as long as the freeze lasts"
+   ],
+   "answer": 1,
+   "why": "The client has one request out during the freeze and sends no others. The many users who would have met it never appear in the results."
+  },
+  {
+   "id": "load-late",
+   "type": "mcq",
+   "q": "A test plans one request each second. After a freeze, a request that was due during it is sent late and answered at once. What time should it count?",
+   "options": [
+    "Almost none, since it was answered at once",
+    "Nothing, since it was not sent when planned",
+    "The wait since it was due, plus the answer",
+    "The whole length of the freeze, start to end"
+   ],
+   "answer": 2,
+   "why": "A user who wanted it then would have waited from that moment. Timing from the late send hides the wait; charging the whole freeze overstates it."
+  },
+  {
+   "id": "load-fifty",
+   "type": "find_error",
+   "q": "Fifty test clients each wait for an answer before sending again. One step is wrong. Which?",
+   "steps": [
+    "The system stalls, and soon all fifty are waiting.",
+    "Almost nothing new is sent until answers come back.",
+    "This matches public users, who also stop arriving during a stall.",
+    "So the test records few slow requests for the stall."
+   ],
+   "wrong": 2,
+   "why": "Strangers visiting a site do not know others are stuck, so they keep arriving. Only the waiting test stops."
+  },
+  {
+   "id": "load-honest",
+   "type": "multi_select",
+   "q": "A public website is to be load tested. Which choices make the results closer to what visitors would meet?",
+   "options": [
+    "Starting requests on schedule, even with others unanswered",
+    "Timing each request from when it was due to start",
+    "Reporting the average in place of the slowest percentiles",
+    "Running the same waiting clients for much longer",
+    "Removing the slowest results as probable flukes"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Visitors arrive regardless and wait from that moment. A longer run repeats the same blind spot, and averages or trimming hide the slow ones."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "format": "text/1",
+ "mistake": "Reading a message uses it up for everyone, or a log and a queue are interchangeable.",
+ "animation_todo": "Show the same messages sent to a queue and to a log, with two groups of readers. The learner reads, crashes a worker, adds a new group, rewinds a position and sets how long the log keeps messages.",
+ "exercises": [
+  {
+   "id": "queue-two",
+   "type": "mcq",
+   "q": "Billing and shipping must each handle every order. Both are connected as workers to the same plain queue. What happens?",
+   "options": [
+    "Each gets every order, one after the other",
+    "Each order goes to only one of the two",
+    "Billing gets every order, having joined first",
+    "Each order stays until both have handled it"
+   ],
+   "answer": 1,
+   "why": "Workers on one queue share the work between them. To give both every order, each needs its own queue, or they read a log as separate groups."
+  },
+  {
+   "id": "queue-late",
+   "type": "mcq",
+   "q": "A new fraud checker, added today, must also study last week's orders, which other services have already handled. Which setup makes that possible?",
+   "options": [
+    "A queue, asked again for the orders workers finished",
+    "A queue, with the checker added as one more worker",
+    "A log that keeps orders longer than a week",
+    "A log, if the checker had been reading last week"
+   ],
+   "answer": 2,
+   "why": "A queue has deleted finished orders. A log keeps them for its set time whoever read them, so a reader that did not exist then can still start there."
+  },
+  {
+   "id": "queue-events",
+   "type": "match",
+   "q": "Match each event to what follows.",
+   "pairs": [
+    [
+     "A queue worker confirms it finished a message",
+     "The message is removed"
+    ],
+    [
+     "A group reading a log finishes a message",
+     "Only that group's position moves on"
+    ],
+    [
+     "A log group moves its position back",
+     "It reads kept messages again"
+    ],
+    [
+     "A queue worker dies before confirming",
+     "Another worker can be given the message"
+    ]
+   ],
+   "extra": [
+    "The message is removed for all log groups",
+    "The message is lost for good"
+   ],
+   "why": "Finishing removes a message from a queue, never from a log. An unconfirmed message is not treated as done."
+  },
+  {
+   "id": "queue-replay",
+   "type": "find_error",
+   "q": "A team keeps order events in a log for seven days. One step is wrong. Which?",
+   "steps": [
+    "The email service reads events and moves its position on.",
+    "So the reporting service can no longer read those events.",
+    "After a bug, the email service moves back a day and reads again.",
+    "Events older than seven days may be gone for every reader."
+   ],
+   "wrong": 1,
+   "why": "Reading only moves the reader's own position. The events stay for other groups until the log's time limit removes them."
+  }
+ ]
+}

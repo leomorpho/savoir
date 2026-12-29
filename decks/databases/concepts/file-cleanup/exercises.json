@@ -1,0 +1,58 @@
+{
+ "format": "text/1",
+ "mistake": "Deleting frees space at once; or writes stay cheap for ever because they only append.",
+ "animation_todo": "Show a stack of sorted files. The learner writes, deletes and sets the merge speed, and watches disk space, files per read and writes being slowed.",
+ "exercises": [
+  {
+   "id": "cleanup-full",
+   "type": "mcq",
+   "q": "The disk of a store that only adds files is nearly full. An operator deletes a third of the records. What happens to disk use right away?",
+   "options": [
+    "It drops by about a third",
+    "It stays the same or rises slightly",
+    "It drops only for the newest records",
+    "It doubles while each record is copied"
+   ],
+   "answer": 1,
+   "why": "Each delete writes a marker. The old values remain until merges remove them, and merging itself needs free space."
+  },
+  {
+   "id": "cleanup-behind",
+   "type": "multi_select",
+   "q": "Writes arrive faster than such a store can merge files, for hours. Which effects should you expect?",
+   "options": [
+    "Reads get slower",
+    "Disk use grows beyond the live data",
+    "Incoming writes may be slowed or stopped",
+    "Writes stay fast, since they only add to files",
+    "Old values vanish by themselves as they age"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Appending is cheap only while the tidying keeps pace. The store may hold writers back, and dead values leave only through merging."
+  },
+  {
+   "id": "cleanup-story",
+   "type": "find_error",
+   "q": "A developer explains a delete. One step is wrong. Which?",
+   "steps": [
+    "The key's value sits in an old file.",
+    "A delete writes a marker in a newer file.",
+    "Reads now report the key as absent.",
+    "The next merge of any files removes both value and marker."
+   ],
+   "wrong": 3,
+   "why": "Only a merge involving the right files can drop the old value, and the marker must stay while an older copy might survive."
+  },
+  {
+   "id": "cleanup-queue",
+   "type": "qa",
+   "q": "A team uses such a store as a work queue: add a job, process it, delete it. Few jobs are waiting, yet fetching the next one gets slower and slower. Why?",
+   "a": "Deleted jobs remain as old values plus markers until merged away. A scan for the next job must step over all of them before reaching a live one.",
+   "why": "The number of live items does not tell you what a read has to walk through."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "format": "text/1",
+ "mistake": "One of the two is simply faster.",
+ "animation_todo": "Show keys being written to one layout with in-place updates and another with sorted files. The learner sets the write and read mix and how eagerly files merge, and watches reads, writes and space.",
+ "exercises": [
+  {
+   "id": "sorted-bench",
+   "type": "mcq",
+   "q": "A store that writes new sorted files beats one that updates in place in a short test of pure inserts. A manager concludes it is the faster store. What is the best reply?",
+   "options": [
+    "Correct, since appending always beats overwriting",
+    "Wrong, since updating in place is always the faster one in real use",
+    "It shows insert speed; reads and merging still count",
+    "Wrong, since a short test of pure inserts cannot measure speed at all"
+   ],
+   "answer": 2,
+   "why": "Cheap writes are paid for by later merging and by reads that may check several files. A short insert test may see neither."
+  },
+  {
+   "id": "sorted-lazy",
+   "type": "multi_select",
+   "q": "A store of sorted files is changed to merge far less often. The workload has many updates of the same keys. What should you expect?",
+   "options": [
+    "Less rewriting of data by merges",
+    "More old values taking up disk space",
+    "Faster reads of single keys",
+    "More files that a read may need to check",
+    "No effect until the disk is full"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "why": "Lazy merging moves the cost from writing to reading and space. It starts to show as files accumulate, long before the disk fills."
+  },
+  {
+   "id": "sorted-match",
+   "type": "match",
+   "q": "Match each need to the choice that leans towards it.",
+   "pairs": [
+    [
+     "A torrent of new sensor readings, rarely read",
+     "Sorted files, merged lazily"
+    ],
+    [
+     "A store of sorted files is short of disk space and can afford more rewriting",
+     "Merge eagerly"
+    ],
+    [
+     "Mostly lookups of single records, very few changes",
+     "Updating in place"
+    ]
+   ],
+   "extra": [
+    "Any layout, since they cost the same"
+   ],
+   "why": "Each choice puts the cost somewhere: rewriting, extra files and space, or scattered writes."
+  },
+  {
+   "id": "sorted-plan",
+   "type": "find_error",
+   "q": "A team describes a move to sorted files. One step is wrong. Which?",
+   "steps": [
+    "Changes will be gathered in memory and written out in sorted files.",
+    "An update writes a newer value and leaves the old one for later merging.",
+    "A read may have to look in several files.",
+    "Merging only removes data, so it adds no writing."
+   ],
+   "wrong": 3,
+   "why": "Merging reads files and writes the surviving data into new ones. The same data can be rewritten several times."
+  }
+ ]
+}

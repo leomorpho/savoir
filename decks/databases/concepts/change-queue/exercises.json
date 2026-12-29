@@ -1,0 +1,58 @@
+{
+ "format": "text/1",
+ "mistake": "The change takes a millisecond, so it is harmless on a busy table.",
+ "animation_todo": "Show a table's lock queue with a long report, a table change and a stream of small queries. The learner sets a give-up time for the change and sees how long the small queries stall.",
+ "exercises": [
+  {
+   "id": "alter-stall",
+   "type": "mcq",
+   "q": "A long report is reading a table. A change needing an exclusive lock, itself done in milliseconds once started, is launched with no time limit. Lock requests are served in the order they arrive. What happens to new simple reads of that table?",
+   "options": [
+    "They run beside the report until the change starts",
+    "They wait behind the change until the report ends",
+    "They wait a few milliseconds while the change runs",
+    "They fail at once because the table is being changed"
+   ],
+   "answer": 1,
+   "why": "The change cannot start while the report runs, and new reads queue behind the waiting change. Its own short running time says nothing about its wait."
+  },
+  {
+   "id": "alter-safer",
+   "type": "multi_select",
+   "q": "A small change needing an exclusive lock must be made on a busy table. Which steps reduce the risk of stalling other queries?",
+   "options": [
+    "Give the change a short limit on waiting for the lock",
+    "Retry the change if it gives up",
+    "Check for long-running transactions before starting",
+    "Test that the change is fast on an empty copy",
+    "Run other statements in the same transaction first, then keep it open"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "An empty copy shows running time, not waiting time behind real traffic. A transaction kept open holds its locks longer."
+  },
+  {
+   "id": "alter-plan",
+   "type": "find_error",
+   "q": "A developer reviews a deployment on a database that serves lock requests in the order they arrive. One step is wrong. Which?",
+   "steps": [
+    "The change needs an exclusive lock and runs in milliseconds.",
+    "A long query is currently reading the table.",
+    "The change must wait for that query to finish.",
+    "While it waits, other queries are unaffected, since it holds nothing yet."
+   ],
+   "wrong": 3,
+   "why": "A waiting request can block newcomers that conflict with it, even before it is granted. The queue, not the lock itself, causes the outage."
+  },
+  {
+   "id": "alter-timeout",
+   "type": "qa",
+   "q": "A table change with a two-second lock limit keeps giving up. A colleague says to remove the limit so it finally gets through. What would that risk, and what else can you do?",
+   "a": "Without a limit, every new query on the table queues behind the change for as long as the blocking transaction lasts. Instead find and end or reschedule the long transactions, retry at quieter times, and keep the limit.",
+   "why": "Giving up is the protection working. Removing the limit trades a delayed change for a possible outage."
+  }
+ ]
+}

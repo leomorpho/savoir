@@ -1,0 +1,62 @@
+{
+ "format": "text/1",
+ "mistake": "A copy that has not expired is up to date; two one-minute layers mean at most one minute.",
+ "animation_todo": "Show a source and two caches, each with a countdown. The learner changes the source at any moment, toggles passing the age along, and sees how long the old answer survives.",
+ "exercises": [
+  {
+   "id": "cacheage-price",
+   "type": "mcq",
+   "q": "A price is cached for ten minutes. A second after the copy is made, the price changes at the source. Nothing else removes the copy. What do readers of the cache get?",
+   "options": [
+    "The new price, as the copy is so recent",
+    "The old price for nearly ten more minutes",
+    "The old price once, then the new one",
+    "The new price after a second or so"
+   ],
+   "answer": 1,
+   "why": "The cache does not hear about changes. The age of the copy says nothing about whether the source has moved on."
+  },
+  {
+   "id": "cacheage-layers",
+   "type": "mcq",
+   "q": "A server's cache keeps answers for one minute. Browsers keep what they get from it for one minute, counting from arrival. How old can data in a browser be?",
+   "options": [
+    "About one minute, the setting used in both places",
+    "About two minutes, as the two times can add up",
+    "Under one minute, as two caches refresh it sooner",
+    "Any age, as expiry times are only suggestions"
+   ],
+   "answer": 1,
+   "why": "The browser can receive a copy that is about to expire and give it a fresh minute. The layers do not share a clock."
+  },
+  {
+   "id": "cacheage-holds",
+   "type": "multi_select",
+   "q": "A copy has a one-hour expiry and nothing else removes it. Which statements hold?",
+   "options": [
+    "It may be outdated moments after being made",
+    "It may still be served after the source changes",
+    "While unexpired, it matches what the source holds",
+    "The source waits until expiry before changing"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Expiry is a rule for the cache alone. It places no hold on the source and checks nothing against it."
+  },
+  {
+   "id": "cacheage-chain",
+   "type": "find_error",
+   "q": "A nearby cache copies from a central one, and both use five minutes. Someone traces one answer. One step is wrong. Which?",
+   "steps": [
+    "The central cache takes an answer from the source.",
+    "Four minutes later the nearby cache copies it from the central one.",
+    "Told only the content, it starts five minutes of its own.",
+    "So no user can get this answer more than five minutes after step one."
+   ],
+   "wrong": 3,
+   "why": "Four minutes had already passed when the second clock started, so the answer can be served for about nine."
+  }
+ ]
+}

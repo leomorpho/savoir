@@ -4,7 +4,7 @@ The Software subdeck for distributed systems.
 
 How distributed systems fail, and what keeps them working. The deck teaches ideas, not products: a lesson can end by showing the idea in one real tool, such as Temporal.
 
-This is the whole deck on one page: 43 concepts in 47 cards. It stays short: a new idea has to earn its place, or replace one.
+This is the whole deck on one page: 52 concepts in 56 cards. It stays short: a new idea has to earn its place, or replace one.
 
 Most concepts are one card, built around the mistake people usually make (see [STYLE.md](../../STYLE.md)). A few have a second card for a separate mistake.
 
@@ -81,3 +81,17 @@ The last column is the example a lesson can end with. The idea has to stand with
 | 41 | 📝 The slowest call decides | A page that waits for many calls is as slow as the slowest one. | If 99% of calls are fast, 99% of pages are fast. | 1 |  |
 | 42 | 📝 Copies that fail together | Spare copies only help if they do not share the thing that breaks. | Two copies make failure at the same time almost impossible. | 1 |  |
 | 43 | 📝 Events or commands | An event says what happened. A command asks for something. Someone still has to own the whole process. | Events remove the dependencies between services. | 1 | A workflow owns the whole process |
+
+## Easy to get wrong in practice
+
+| # | Concept | The idea | The common mistake | Cards | In a real tool |
+|---|---|---|---|---|---|
+| 44 | 📝 Stop calling what is down | After repeated failures, refuse calls at once for a while, then test with a few. | Limiting retries is enough when a service is down. | 1 | Envoy: outlier detection |
+| 45 | 📝 When the backup plan fails too | A backup plan helps only if it does not need the thing that broke, and its answer is safe. | Any fallback makes a system safer. | 1 |  |
+| 46 | 📝 A healthy server that fails | A check that includes a shared dependency removes every server at once. | The more a health check tests, the safer. | 1 | Kubernetes: liveness and readiness probes |
+| 47 | 📝 Reading enough copies | A read meets the latest confirmed write only if the copies read and the copies written share one. | A write went to most copies, so any copy can be read. | 1 | Cassandra: consistency levels |
+| 48 | 📝 Slower means fuller | The slower each request is, the more are in progress at once. | The connections ran out, so traffic must have grown. | 1 | Temporal: worker slots held by slow activities |
+| 49 | 📝 Queue or log | A queue hands a message out and deletes it. A log keeps it, and each reader has its own place. | Reading a message uses it up. | 1 | Kafka: retention and consumer offsets |
+| 50 | 📝 The load test that waits | A test that waits for each answer sends less exactly when the system stalls. | Good numbers in a test show what users will feel. | 1 | k6: arrival-rate executors |
+| 51 | 📝 Searching by something else | An index on another field makes either the search or the write touch many partitions. | An index makes any search on split data cheap. | 1 | DynamoDB: global and local secondary indexes |
+| 52 | 📝 Everyone votes, then waits | After promising, a participant may not decide alone. All-or-nothing is paid for with waiting. | A participant that hears nothing can safely cancel. | 1 | PostgreSQL: prepared transactions |

@@ -1,0 +1,69 @@
+{
+ "format": "text/1",
+ "mistake": "A slow report on a big table just needs an index or a bigger machine; or, column storage is simply faster.",
+ "animation_todo": "Show the same table laid out on disk by rows and by columns. The learner runs a one-record change or a one-column total and sees which blocks are touched.",
+ "exercises": [
+  {
+   "id": "rows-report",
+   "type": "mcq",
+   "q": "A report totals the amounts of nearly every sale in a table with 80 columns, stored row by row. There is an index on the sale date. Why is it still slow?",
+   "options": [
+    "The date index needs rebuilding as the table grows",
+    "It reads whole rows, though it needs very little of each",
+    "Adding numbers is slow work for any kind of database",
+    "The index should have been on the sale's ID instead"
+   ],
+   "answer": 1,
+   "why": "Nearly every row is wanted, so no index can narrow the work. The waste is reading dozens of columns that the total never uses."
+  },
+  {
+   "id": "rows-match",
+   "type": "match",
+   "q": "Match each job on a huge table to what happens.",
+   "pairs": [
+    [
+     "Averaging one column over every row",
+     "Column layout can skip all other columns"
+    ],
+    [
+     "Changing one customer's whole address",
+     "Row layout has the record in one spot"
+    ],
+    [
+     "Storing a column with five possible values",
+     "Column layout packs the repeats tightly"
+    ]
+   ],
+   "extra": [
+    "Either layout does the same, given an index"
+   ],
+   "why": "What sits together decides what gets read and how well it shrinks. An index does not turn one layout into the other."
+  },
+  {
+   "id": "rows-move",
+   "type": "mcq",
+   "q": "A shop's order system saves and changes thousands of single orders a minute. Someone moves it to column storage because \"it is faster\". What is likely?",
+   "options": [
+    "All work speeds up, since less data is read",
+    "Handling single orders gets slower and costlier",
+    "Only disk use changes, while speed stays the same",
+    "Changes get faster, since one column is touched"
+   ],
+   "answer": 1,
+   "why": "The speed of column storage is for reading few columns of many rows. Saving or changing one order means visiting many separate places."
+  },
+  {
+   "id": "rows-copy",
+   "type": "find_error",
+   "q": "Reports are slowing a shop's database, so a team plans a change. One step is wrong. Which?",
+   "steps": [
+    "Sales are copied regularly into a column store for reports.",
+    "The reports then no longer run on the main database.",
+    "The reports read only the columns that they ask for.",
+    "Since the data is copied, reports include even this second's sales."
+   ],
+   "wrong": 3,
+   "why": "A copy made after the fact lags behind. That is usually fine for reports, but it must be expected."
+  }
+ ]
+}

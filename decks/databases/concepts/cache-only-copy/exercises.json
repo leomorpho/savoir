@@ -1,0 +1,56 @@
+{
+ "format": "text/1",
+ "mistake": "The cache has always had it, so it is stored.",
+ "animation_todo": "Show an app, a cache and a database. The learner chooses where each write goes, then fills the memory or restarts the cache and sees what is gone and how hard the database is hit.",
+ "exercises": [
+  {
+   "id": "cacheonly-carts",
+   "type": "mcq",
+   "q": "A shop keeps shopping carts only in a cache, and nothing writes them anywhere else. In a year, no cart has gone missing. Is this safe?",
+   "options": [
+    "Yes, a year of use shows the carts are kept",
+    "No, a full memory or a restart can drop them",
+    "Yes, as long as the carts are never set to expire",
+    "No, but only because old carts would pile up"
+   ],
+   "answer": 1,
+   "why": "A quiet year shows only that the bad event has not happened. Removing expiry does not stop loss through restarts, failures or lack of room."
+  },
+  {
+   "id": "cacheonly-safe",
+   "type": "multi_select",
+   "q": "Which of these can be lost from a cache at the cost of only some time and load?",
+   "options": [
+    "A product page built from the database",
+    "A new order not yet written anywhere else",
+    "The result of a search that can be run again",
+    "A running vote count kept nowhere else"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "why": "These two can be made again from their source. The order and the count have no source, so losing them loses facts."
+  },
+  {
+   "id": "cacheonly-later",
+   "type": "find_error",
+   "q": "An app stores each comment in a cache, replies \"saved\", and writes it to the database a minute later. One step is wrong. Which?",
+   "steps": [
+    "The user gets a quick reply.",
+    "Readers served from the cache can see the comment at once.",
+    "Since \"saved\" was sent, the comment is sure to reach the database.",
+    "Writing to the database before replying would protect the comment."
+   ],
+   "wrong": 2,
+   "why": "The reply is only a message to the user. If the cache dies within that minute, the sole copy goes with it."
+  },
+  {
+   "id": "cacheonly-restart",
+   "type": "qa",
+   "q": "Everything in a cache also exists in the database. The team restarts the cache for an upgrade at the busiest hour. What could still go wrong?",
+   "a": "No data is lost, but every read now misses and hits the database at once. It may be unable to cope. Warm the cache first, admit traffic gradually, or do it at a quiet time.",
+   "why": "Being able to rebuild the data does not mean the source can bear the whole load while rebuilding."
+  }
+ ]
+}

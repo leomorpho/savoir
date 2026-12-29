@@ -1,0 +1,57 @@
+{
+ "format": "text/1",
+ "mistake": "When the filter says yes, the key is there.",
+ "animation_todo": "Show a bit array in front of a file. The learner adds keys, asks about present and absent ones, changes the number of bits and counts saved and wasted reads.",
+ "exercises": [
+  {
+   "id": "maybe-yes",
+   "type": "mcq",
+   "q": "A Bloom filter for a file answers \"maybe\" for a user's key. The program reports that the user exists, without reading the file. What is wrong?",
+   "options": [
+    "Nothing, since the filter never misses a stored key",
+    "The key may be absent, so the file must be checked",
+    "The key is absent, since \"maybe\" means unsure",
+    "Nothing, as long as the filter is large enough"
+   ],
+   "answer": 1,
+   "why": "Other keys can set the same bits. A larger filter makes this rarer, not impossible."
+  },
+  {
+   "id": "maybe-help",
+   "type": "multi_select",
+   "q": "A store keeps a filter for each sorted file, over whole keys. Which requests can the filters make cheaper?",
+   "options": [
+    "Looking up a key that exists nowhere",
+    "Listing all keys between two values",
+    "Skipping files that lack a wanted key",
+    "Reading a key from the one file that holds it",
+    "Counting all the keys in a file exactly"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "why": "A filter only rules out exact keys. In the file that does hold the key the read still happens, and it cannot list or count."
+  },
+  {
+   "id": "maybe-logic",
+   "type": "find_error",
+   "q": "A developer reasons about a filter that has only had keys added. One step is wrong. Which?",
+   "steps": [
+    "Adding a key sets several bits.",
+    "If one of a key's bits is unset, the key was never added.",
+    "If all of a key's bits are set, that key was added.",
+    "So a maybe is followed by a real lookup."
+   ],
+   "wrong": 2,
+   "why": "Different keys can together set all the bits of a key that was never added."
+  },
+  {
+   "id": "maybe-same",
+   "type": "qa",
+   "q": "After adding filters, a team sees no drop in disk reads. Their data is in one file, and almost every lookup is for a key that exists. Why is that expected?",
+   "a": "The filter saves reads only when it can say no. For keys that are in the file it says maybe, and the file is read as before.",
+   "why": "A filter does not find data faster. It only avoids looking where the data is surely not."
+  }
+ ]
+}

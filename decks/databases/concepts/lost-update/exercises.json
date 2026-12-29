@@ -1,0 +1,58 @@
+{
+ "format": "text/1",
+ "mistake": "Each save succeeded, so both changes are in; or putting it in a transaction is always enough.",
+ "animation_todo": "Show two users reading and saving one row. The learner reorders their steps, then switches on a one-step change, a lock at read time or a version check, and sees which changes survive.",
+ "exercises": [
+  {
+   "id": "lost-stock",
+   "type": "mcq",
+   "q": "A shop's stock shows 5. Two tills each read 5, each sell one item, and each save 4. Both saves report success. What is the stock record now?",
+   "options": [
+    "3, because both saves were carried out",
+    "4, and one sale is missing from it",
+    "5, because the two saves cancel out",
+    "4, until the database merges the two"
+   ],
+   "answer": 1,
+   "why": "A save that writes a ready-made number replaces what is there. Success means it was written, not that it included the other sale. Nothing merges them later."
+  },
+  {
+   "id": "lost-fixes",
+   "type": "multi_select",
+   "q": "Two requests can add credit to one balance at the same moment. The database's default setting does not detect lost updates. Which changes, each on its own, prevent one?",
+   "options": [
+    "Tell the database to add the amount to the stored balance",
+    "Read and then save inside one ordinary transaction",
+    "Lock the row when reading it, and save in the same transaction",
+    "Read the balance again after saving to confirm it",
+    "Save only if the row's version is unchanged, else start over"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "why": "An ordinary transaction at this setting lets both read the old balance. Reading afterwards shows a plausible number and cannot tell you which change vanished."
+  },
+  {
+   "id": "lost-edit",
+   "type": "qa",
+   "q": "Two editors open the same product description, each edits for ten minutes, and each presses Save. How can the app stop one edit silently replacing the other, without blocking anyone while they type?",
+   "a": "Store a version number with the description. A save succeeds only if the version is still the one the editor started from, and raises it. Otherwise tell the editor it changed, and let them merge or redo.",
+   "why": "A transaction around the final save alone cannot help: it does not know the text was read ten minutes ago. A lock would block the other editor."
+  },
+  {
+   "id": "lost-seats",
+   "type": "find_error",
+   "q": "A developer explains a fix. Each save writes a number worked out in the program. The database is at a default that does not detect lost updates. One step is wrong. Which?",
+   "steps": [
+    "The program reads the free seats with a plain read, then saves that number minus one.",
+    "Both steps are now put inside one transaction.",
+    "The transaction makes a second buyer's plain read wait until the first has saved.",
+    "If every buyer read with a lock instead, a second buyer would wait."
+   ],
+   "wrong": 2,
+   "why": "Being in a transaction does not lock what is merely read. Both buyers can read the same number. A read that asks for a lock is what makes the second wait."
+  }
+ ]
+}

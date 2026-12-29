@@ -1,0 +1,53 @@
+{
+ "format": "text/1",
+ "mistake": "An index on two columns helps a search on either of them equally.",
+ "animation_todo": "Show a sorted list of pairs. The learner picks a search and a column order and sees which stretch must be read, contiguous for a left-hand match and scattered or whole otherwise.",
+ "exercises": [
+  {
+   "id": "idxorder-narrow",
+   "type": "mcq",
+   "q": "An index is on (customer, order date). There are thousands of customers, each with many orders. For which search does it narrow the work least?",
+   "options": [
+    "All orders of one given customer",
+    "One customer's orders from last week",
+    "Every customer's orders from last week",
+    "One customer's orders between two dates"
+   ],
+   "answer": 2,
+   "why": "Dates are sorted only inside each customer. Last week's orders are spread across all of them, even though the date is in the index."
+  },
+  {
+   "id": "idxorder-choose",
+   "type": "mcq",
+   "q": "A common search asks for jobs with status \"failed\" created in the last month. Jobs of many statuses are created all the time. Which index narrows it best?",
+   "options": [
+    "Creation time first, then status",
+    "Status first, then creation time",
+    "Either one, since both hold the same columns",
+    "Either one, if the query names status first"
+   ],
+   "answer": 1,
+   "why": "With status first, the wanted entries sit in one block. With time first, the last month mixes every status. The order in which the query is written changes nothing."
+  },
+  {
+   "id": "idxorder-city",
+   "type": "find_error",
+   "q": "An index is on (city, surname, first name), with very many different surnames. Someone explains it. One step is wrong. Which?",
+   "steps": [
+    "It is sorted by city, then surname, then first name.",
+    "A search for one city and surname can go straight to those entries.",
+    "A search for one city and first name can also go straight to them.",
+    "A search for one city alone can use it to narrow to that city."
+   ],
+   "wrong": 2,
+   "why": "First names are sorted only within one surname. Without the surname, they are scattered all through the city's entries."
+  },
+  {
+   "id": "idxorder-login",
+   "type": "qa",
+   "q": "A table has one index, on (country, email), with about two hundred countries. Login searches by email alone and is slow. Why, and what would you change?",
+   "a": "Emails are sorted only within each country, so there is no single place to jump to. Add an index that starts with email, or reorder this one if nothing needs country first.",
+   "why": "The column being in the index is not enough. What matters is whether the search gives the leading column."
+  }
+ ]
+}

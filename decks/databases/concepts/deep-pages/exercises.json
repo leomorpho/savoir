@@ -1,0 +1,62 @@
+{
+ "format": "text/1",
+ "mistake": "It returns only 20 rows, so it reads about 20 rows.",
+ "animation_todo": "Show a long sorted list with a window of one page. The learner compares skipping with continuing from the last row, goes deeper, and inserts rows between two pages.",
+ "exercises": [
+  {
+   "id": "deep-slow",
+   "type": "mcq",
+   "q": "A list shows 20 rows a page, newest first, by skipping and taking, with an index on time. Page 1 is instant and page 5,000 takes seconds. Why?",
+   "options": [
+    "Older rows are bigger, so they take longer to send",
+    "It works through all the earlier rows to return twenty",
+    "The index only covers the first few thousand rows",
+    "Each page view sorts the returned twenty rows again"
+   ],
+   "answer": 1,
+   "why": "An index gives the order, but not the position of row number 100,000. The database walks up to it and throws everything before it away."
+  },
+  {
+   "id": "deep-shift",
+   "type": "mcq",
+   "q": "A user reads page 1 of a newest-first feed that pages by skipping rows. Three new posts arrive. They then open page 2. What do they see at its top?",
+   "options": [
+    "The first post they have not seen yet",
+    "Three posts they already saw on page 1",
+    "A gap, with three unseen posts passed over",
+    "The three posts that have just arrived"
+   ],
+   "answer": 1,
+   "why": "Page 2 means \"skip the first 20\". The new posts pushed everything down three places, so the end of page 1 is now past position 20."
+  },
+  {
+   "id": "deep-switch",
+   "type": "multi_select",
+   "q": "A newest-first feed switches to \"posts after the last one seen\", with a fitting index. Post times never change. Which become true?",
+   "options": [
+    "A deep page costs about the same as the first",
+    "Users can jump straight to page 300",
+    "New posts no longer cause repeats on the next page",
+    "No index is needed for deep pages any more"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "why": "The place is now a value, not a count. That loses numbered jumps, and the jump to the value still depends on the index."
+  },
+  {
+   "id": "deep-ties",
+   "type": "find_error",
+   "q": "Posts are sorted by a time stored to the second, and many share a second. The next page asks for posts older than the last one shown. One statement about this is wrong. Which?",
+   "steps": [
+    "The app has to remember the time of the last post shown.",
+    "Posts newer than that time are not returned again.",
+    "Every post not yet shown will appear on a later page.",
+    "Sorting by time and then ID would give each post its own place."
+   ],
+   "wrong": 2,
+   "why": "Unshown posts from that same second are not older, so they are skipped for good. Time and ID must both be remembered."
+  }
+ ]
+}

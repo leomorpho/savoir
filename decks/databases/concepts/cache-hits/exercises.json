@@ -1,0 +1,62 @@
+{
+ "format": "text/1",
+ "mistake": "A cache that answers 95% of reads is nearly as good as one that answers 98%.",
+ "animation_todo": "Show a stream of reads splitting at a cache. The learner nudges the hit share, adds lookups for missing things and toggles remembering \"not found\", watching database load and average time.",
+ "exercises": [
+  {
+   "id": "cachehits-drop",
+   "type": "mcq",
+   "q": "A cache's share of hits falls from 99 in 100 to 97 in 100. Traffic is unchanged. How does the database's reading compare with before?",
+   "options": [
+    "It is about two percent more than before",
+    "It stays very close to what it was",
+    "It is about three times as much",
+    "It is slightly less, as hits have fallen"
+   ],
+   "answer": 2,
+   "why": "The database gets the misses, which went from 1 in 100 to 3 in 100. Compared with its own earlier load, that is triple."
+  },
+  {
+   "id": "cachehits-missing",
+   "type": "mcq",
+   "q": "A script looks up thousands of different user names that do not exist. The cache stores only users it finds. What happens?",
+   "options": [
+    "The cache absorbs most of them, as usual",
+    "Each name reaches the database once, then is cached",
+    "The cache fills up with the made-up names",
+    "Every one of these lookups reaches the database"
+   ],
+   "answer": 3,
+   "why": "With nothing found, nothing is stored. A high share of hits for real users does not protect against these."
+  },
+  {
+   "id": "cachehits-negative",
+   "type": "multi_select",
+   "q": "One missing page is requested thousands of times a minute. It might be created later. Which are sensible?",
+   "options": [
+    "Cache \"not found\" for a short time",
+    "Cache \"not found\" with no expiry and no removal",
+    "Remove that cached note when the page is created",
+    "Enlarge the cache so more real pages fit"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "why": "The note stops the repeats and must not outlive the truth. More room does not help when nothing is being stored for this page."
+  },
+  {
+   "id": "cachehits-average",
+   "type": "find_error",
+   "q": "After a release, hits fell from 99 to 98 in 100. A team reviews the dashboard. One step is wrong. Which?",
+   "steps": [
+    "The average response time rose only a little.",
+    "Most requests are still hits, which keeps the average low.",
+    "So the database is doing only a little more work than before.",
+    "Tracking the number and time of misses would show more."
+   ],
+   "wrong": 2,
+   "why": "The misses have doubled, and each goes to the database. The average is dominated by hits and barely reflects that."
+  }
+ ]
+}

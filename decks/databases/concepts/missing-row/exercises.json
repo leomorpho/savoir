@@ -1,0 +1,57 @@
+{
+ "format": "text/1",
+ "mistake": "I locked every row I checked, so nobody can break the rule.",
+ "animation_todo": "Show a room calendar and two people booking. The learner chooses what each one locks before inserting, or adds a database rule, and sees when both bookings get in.",
+ "exercises": [
+  {
+   "id": "gap-room",
+   "type": "mcq",
+   "q": "Two requests each search for bookings of room 7 at noon, asking to lock every row found. None exist. Each then inserts a booking. The database locks only rows that exist, has no rule about overlaps, and each search sees only saved data. What happens?",
+   "options": [
+    "The second search waits for the first to finish",
+    "Both bookings are saved",
+    "The second insert fails because the search was locked",
+    "The database merges the two into one booking"
+   ],
+   "answer": 1,
+   "why": "A lock on the found rows locks nothing when none are found. Neither request sees the other's unsaved booking, and nothing forbids two rows."
+  },
+  {
+   "id": "gap-name",
+   "type": "multi_select",
+   "q": "Each user name must be unique. Sign-ups arrive at the same moment, at a default setting where each query sees only saved data and locks cover only existing rows. Which, each on its own, guarantees it?",
+   "options": [
+    "Search for the name first, and lock whatever rows come back",
+    "Declare the name column unique in the database",
+    "Search and insert inside one transaction",
+    "Have every sign-up lock one shared row before searching",
+    "Search again just before the insert"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "why": "A free name has no row to lock. A transaction or a second search leaves a gap before the insert. One shared row works, but makes all sign-ups queue."
+  },
+  {
+   "id": "gap-doctor",
+   "type": "find_error",
+   "q": "A clinic allows at most five appointments per doctor per day. Each query sees the latest saved data, and locks cover only existing rows. One step of this design is wrong. Which?",
+   "steps": [
+    "The request locks the existing appointments of that doctor and day.",
+    "This stops other requests from adding an appointment while it counts.",
+    "It counts the appointments, and inserts one if there are fewer than five.",
+    "Locking the doctor's own row first would make such requests take turns."
+   ],
+   "wrong": 1,
+   "why": "Row locks cover rows that exist. Another request can still insert. Locking one row that every booking for this doctor must take closes the hole."
+  },
+  {
+   "id": "gap-lock",
+   "type": "qa",
+   "q": "A team stops double bookings by having the booking page lock the room's row before searching and inserting. A week later an import script, which only inserts, creates a double booking. Why, and what protects against every writer?",
+   "a": "A lock only holds back code that asks for it. The script never locked the room. A constraint in the database, here one forbidding overlapping bookings per room, is checked for every writer.",
+   "why": "The lock is an agreement between programs. It is easy to believe the data is protected, when only the code that follows the agreement is."
+  }
+ ]
+}

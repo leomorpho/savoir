@@ -1,0 +1,73 @@
+{
+ "format": "text/1",
+ "mistake": "Adding an index makes any search on split data cheap.",
+ "animation_todo": "Show orders split by customer across several partitions, with an index either beside each partition or split by product. The learner searches and saves, and sees which machines are touched and when the index lags.",
+ "exercises": [
+  {
+   "id": "other-local",
+   "type": "mcq",
+   "q": "Orders are split by customer. Each partition has its own index on product, covering only its own orders. Someone asks for all orders of one product. What happens?",
+   "options": [
+    "One partition is asked, as product is now indexed",
+    "Every partition is asked, each using its own index",
+    "Every order is read, since these indexes cannot help",
+    "The product's partition is found by hashing its name"
+   ],
+   "answer": 1,
+   "why": "The index speeds the search inside each partition. It does not say which partitions hold that product, since the orders were placed by customer."
+  },
+  {
+   "id": "other-lag",
+   "type": "find_error",
+   "q": "Orders are split by customer. An index on product is split by product and updated just after each save. One step is wrong. Which?",
+   "steps": [
+    "A search by product asks the index partition for that product.",
+    "A new order is stored in its customer's partition.",
+    "Once that save is confirmed, a search by product must find it.",
+    "The index partition for that product receives the entry shortly after."
+   ],
+   "wrong": 2,
+   "why": "The confirmation covers the order, not the index entry kept elsewhere. Until that arrives, a search through the index misses a safely stored order."
+  },
+  {
+   "id": "other-match",
+   "type": "match",
+   "q": "Orders are split by customer. Match each case to what it involves.",
+   "pairs": [
+    [
+     "Product search, index beside the data",
+     "Ask every data partition"
+    ],
+    [
+     "Product search, index split by product",
+     "Ask the index partition for that product"
+    ],
+    [
+     "New order, index beside the data",
+     "Data and index change on one machine"
+    ],
+    [
+     "New order, index split by product",
+     "A second partition's data may change"
+    ]
+   ],
+   "extra": [
+    "No partition has to be asked or changed"
+   ],
+   "why": "An index moves cost around rather than removing it: it lands on searches when kept beside the data, and on writes when split by the searched field."
+  },
+  {
+   "id": "other-choose",
+   "type": "mcq",
+   "q": "Orders arrive constantly and writing them must be as cheap as possible. Once a week, someone searches by product and can wait. Which index on product fits better?",
+   "options": [
+    "Split by product, so the weekly search is fast",
+    "Beside the data, so each write stays in one place",
+    "Either one, as indexes add no cost to writing",
+    "Split by product, so each write stays in one place"
+   ],
+   "answer": 1,
+   "why": "Writes are frequent and must be cheap, the search is rare and patient. So pay on the search, by asking every partition once a week."
+  }
+ ]
+}

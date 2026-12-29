@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "A participant that hears nothing can safely cancel, or two-phase commit removes the trouble with failures.",
+ "animation_todo": "Show a coordinator and two participants with locks. The learner steps through prepare and decide, crashes the coordinator or cuts a link at chosen moments, and lets a participant decide alone to see the results split.",
+ "exercises": [
+  {
+   "id": "phase-silent",
+   "type": "mcq",
+   "q": "A stock database voted yes, then heard nothing for an hour. It can reach neither the coordinator nor the others. What may it safely do?",
+   "options": [
+    "Cancel, as such a long silence means failure",
+    "Commit, as its yes vote means the change goes ahead",
+    "Cancel now, and redo the work if told to commit",
+    "Keep waiting and go on holding its locks"
+   ],
+   "answer": 3,
+   "why": "It cannot see the decision. Others may already have committed, or a cancel may have been decided. Time passing tells it neither."
+  },
+  {
+   "id": "phase-before",
+   "type": "mcq",
+   "q": "A participant has done its part of the work but has not voted yet. The coordinator goes silent. May it cancel on its own?",
+   "options": [
+    "Yes, since it has not promised anything yet",
+    "No, since only the coordinator may cancel",
+    "No, since the others may have committed already",
+    "Yes, but only once all the others agree to it"
+   ],
+   "answer": 0,
+   "why": "A commit needs every yes. Without this one, nobody can have committed, so giving up is safe; it votes no if asked."
+  },
+  {
+   "id": "phase-crash",
+   "type": "find_error",
+   "q": "Two databases use two-phase commit. One step is wrong. Which?",
+   "steps": [
+    "Both save their work and vote yes.",
+    "The coordinator records \"commit\" and tells the first, which commits.",
+    "The coordinator crashes before telling the second.",
+    "The second hears nothing, so after a time limit it safely cancels."
+   ],
+   "wrong": 3,
+   "why": "The first has committed. If the second cancels, half the change exists, which is exactly what the protocol is meant to prevent."
+  },
+  {
+   "id": "phase-expect",
+   "type": "multi_select",
+   "q": "A team adopts two-phase commit across three databases, with a coordinator that always restarts with its records intact. What should they expect?",
+   "options": [
+    "All three end up committing, or all three cancelling",
+    "A crashed coordinator can leave data locked for a while",
+    "Every change finishes on time even if machines fail",
+    "One slow database delays the change on all of them",
+    "A database that voted yes may decide after a time limit"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "why": "The protocol buys one shared outcome, not speed or freedom from failures. A yes voter has given up the right to decide by itself."
+  }
+ ]
+}

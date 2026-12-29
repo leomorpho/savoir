@@ -1,0 +1,62 @@
+{
+ "format": "text/1",
+ "mistake": "Update the database, delete the cached copy, and the next read is always right.",
+ "animation_todo": "Show a reader, a writer, a database and a cache on a timeline. The learner drags the steps into different orders and switches on fill refusal, versions or expiry.",
+ "exercises": [
+  {
+   "id": "cacherace-stuck",
+   "type": "mcq",
+   "q": "Code updates a database and then deletes the cached copy. There is one database, no replicas and no expiry. Both steps succeeded, yet the cache still holds the old value days later. How?",
+   "options": [
+    "A reader stored a value it had read before the change",
+    "The delete ran too fast for the cache to register it",
+    "The database kept serving the old value to new readers",
+    "The cache restored the deleted entry after a while"
+   ],
+   "answer": 0,
+   "why": "A delete only removes what is there at that moment. A reader already holding the old value can write it afterwards, and nothing removes it again."
+  },
+  {
+   "id": "cacherace-trace",
+   "type": "find_error",
+   "q": "Someone traces a reader and a writer acting on one price. One step is wrong. Which?",
+   "steps": [
+    "The reader finds no cached price and reads the old one from the database.",
+    "The writer saves the new price and deletes the cache entry.",
+    "The reader then stores the old price it is holding.",
+    "The next read finds no entry and fetches the new price."
+   ],
+   "wrong": 3,
+   "why": "The entry was filled after the delete, so the next read finds it and gets the old price."
+  },
+  {
+   "id": "cacherace-swap",
+   "type": "mcq",
+   "q": "To fix such stale entries, a developer deletes the cached copy before updating the database, not after. Does this solve it?",
+   "options": [
+    "Yes, the old copy is gone before anything changes",
+    "No, a reader can refill it before the change is saved",
+    "Yes, provided the update follows without any delay",
+    "No, a cache ignores deletes until data has changed"
+   ],
+   "answer": 1,
+   "why": "Between the delete and the save, the database still holds the old value, and any reader that misses will cache it."
+  },
+  {
+   "id": "cacherace-defend",
+   "type": "multi_select",
+   "q": "A slow reader may try to cache an old value after a change. Which measures stop it from being stored?",
+   "options": [
+    "Refuse fills for entries deleted since that reader's miss",
+    "Have each change leave its version number, and refuse older fills",
+    "Send the delete a second time immediately afterwards",
+    "Retry each delete until the cache confirms it worked"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "The delete was never lost, it just came before the fill. The cache must be able to reject the late fill; repeating a delete right away can also run too early."
+  }
+ ]
+}

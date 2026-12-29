@@ -1,0 +1,57 @@
+{
+ "format": "text/1",
+ "mistake": "A disk that works would tell us if data went bad.",
+ "animation_todo": "Show two mirrored disks with blocks that silently go bad. The learner sets how often a scrub runs, then fails one disk and sees which blocks can still be recovered.",
+ "exercises": [
+  {
+   "id": "damage-rebuild",
+   "type": "mcq",
+   "q": "One disk of a mirrored pair dies. While copying the survivor to a new disk, a block on the survivor cannot be read. That block was not touched for a year and no full check was ever run. What is the lesson?",
+   "options": [
+    "The rebuild itself damaged the block",
+    "Damage can sit unseen; scan while both copies exist",
+    "Mirroring warns when a block goes bad, so someone ignored it",
+    "The second disk was about to die anyway, so nothing could help"
+   ],
+   "answer": 1,
+   "why": "Nothing reports a block nobody reads. An earlier full check could have repaired it from the other disk."
+  },
+  {
+   "id": "damage-sum",
+   "type": "multi_select",
+   "q": "A system stores a checksum for every block but keeps only one copy of the data. What can the checksums do?",
+   "options": [
+    "Reveal that a block has changed when it is read",
+    "Restore the block's original contents",
+    "Stop damaged data being passed on as good, if checked on read",
+    "Find damage in blocks that nobody reads or scans",
+    "Tell the disk to stop making errors"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "why": "A checksum is evidence, not a spare. It works only when the block is read and compared."
+  },
+  {
+   "id": "damage-backup",
+   "type": "find_error",
+   "q": "A team reasons about safety. No checksums are used. One step is wrong. Which?",
+   "steps": [
+    "A block on the main disk silently changes.",
+    "The nightly backup copies the block as it now reads.",
+    "The backup system reports that the copy succeeded.",
+    "So the backup now holds a correct copy of the original block."
+   ],
+   "wrong": 3,
+   "why": "A copy job moves what it reads. Success means it copied, not that the source was right."
+  },
+  {
+   "id": "damage-keep",
+   "type": "qa",
+   "q": "A company keeps only last night's backup, made by copying whatever the disk returns. Why can this fail to save them from silent damage, and what would improve it?",
+   "a": "Damage may go unnoticed for weeks, and each night the bad data replaces the last good copy. Verify data with checksums, scan regularly, keep older backups and test restores.",
+   "why": "A recent backup of damaged data is still damaged. Age and verification matter, not only freshness."
+  }
+ ]
+}

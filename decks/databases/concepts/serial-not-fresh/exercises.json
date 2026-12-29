@@ -1,0 +1,63 @@
+{
+ "format": "text/1",
+ "mistake": "The strongest isolation level always returns the latest data.",
+ "animation_todo": "Show a timeline of finished writes and later reads. The learner drags the order in which the database pretends they ran and switches a real-time requirement on, seeing which answers are still allowed.",
+ "exercises": [
+  {
+   "id": "fresh-password",
+   "type": "mcq",
+   "q": "A database promises serializable transactions and nothing about real time. A password change commits. A second later, a new read-only transaction returns the old password record. What can you conclude?",
+   "options": [
+    "The isolation promise was broken",
+    "The password change was not really committed",
+    "Nothing is wrong with the isolation promise",
+    "The read saw a half-finished change"
+   ],
+   "answer": 2,
+   "why": "The read may be ordered before the change, and the results still match taking turns. The old record is complete and was once correct."
+  },
+  {
+   "id": "fresh-match",
+   "type": "match",
+   "q": "Match each observation to what it shows. Each transaction touches the two accounts together.",
+   "pairs": [
+    [
+     "A report sees money gone from one account and not yet in the other",
+     "Not serializable: no turn-taking order gives this"
+    ],
+    [
+     "A report begun after a finished transfer shows both balances from before it",
+     "Possibly serializable, but certainly not fresh"
+    ],
+    [
+     "A report begun after a finished transfer shows both balances after it",
+     "Consistent with both isolation and freshness"
+    ]
+   ],
+   "extra": [
+    "Fresh, but the data has been lost"
+   ],
+   "why": "An old, complete picture fits some order. A mixed picture fits none, because the transfer must come wholly before or after the report."
+  },
+  {
+   "id": "fresh-replica",
+   "type": "find_error",
+   "q": "A team reasons about speeding up reads. One step is wrong. Which?",
+   "steps": [
+    "Our database promises serializable transactions and nothing about real time.",
+    "Under that promise, a read-only transaction may be answered from an older consistent snapshot.",
+    "A read that starts after a write finished is still sure to include it.",
+    "So reads that must be current need an extra guarantee."
+   ],
+   "wrong": 2,
+   "why": "Serializable alone does not tie the order to the clock. A later read may be placed before the finished write."
+  },
+  {
+   "id": "fresh-block",
+   "type": "qa",
+   "q": "A bank blocks a stolen card, and the block commits. Card checks run in serializable transactions but may be served from a copy that lags. Why is this not enough, and what is needed?",
+   "a": "Serializable only says the check fits some order, which may place it before the block. The check needs a freshness guarantee: ask the server holding the latest writes, or make sure the copy has caught up past the block.",
+   "why": "Choosing a stronger isolation name does not fix it. The missing promise is about real time."
+  }
+ ]
+}

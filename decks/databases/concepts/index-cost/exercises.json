@@ -1,0 +1,56 @@
+{
+ "format": "text/1",
+ "mistake": "An extra index can only help, or at worst does nothing.",
+ "animation_todo": "Show a table with a row of indexes. Each insert or update lights up every structure it has to change. The learner adds and removes indexes, or limits one to a few rows, and watches write work and space.",
+ "exercises": [
+  {
+   "id": "idxcost-unused",
+   "type": "mcq",
+   "q": "A team adds five indexes to a busy events table \"just in case\". No query ever uses them. What is the effect?",
+   "options": [
+    "Nothing, since an unused index just sits idle",
+    "Inserts get slower and storage use grows",
+    "Searches get slower, since each checks all five",
+    "Nothing, until existing rows are updated"
+   ],
+   "answer": 1,
+   "why": "Unused by queries is not unused by writes: every new row must be entered in all five, and they take space."
+  },
+  {
+   "id": "idxcost-partial",
+   "type": "multi_select",
+   "q": "A jobs table has millions of finished jobs and a few hundred waiting. An index covers only the waiting ones, by age. Which statements are right?",
+   "options": [
+    "It is far smaller than an index of all jobs",
+    "Inserting an already finished job adds no entry to it",
+    "It can also serve searches among finished jobs",
+    "Jobs stay listed in it after they have finished for good"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Only waiting jobs are listed. So finished ones cannot be found through it, and a finished job drops out of it, at the latest when cleanup runs."
+  },
+  {
+   "id": "idxcost-cleanup",
+   "type": "find_error",
+   "q": "Loading rows into a table with nine indexes has become slow. Some reports run only once a month. A team makes a plan. One step is wrong. Which?",
+   "steps": [
+    "Each new row currently adds an entry to all nine indexes.",
+    "Indexes not searched since yesterday are therefore safe to drop.",
+    "Each index that does get dropped means less work per new row.",
+    "Indexes that enforce unique values are kept even if never searched."
+   ],
+   "wrong": 1,
+   "why": "One day of figures misses the monthly reports. Usage has to be watched over a period that includes the rare jobs."
+  },
+  {
+   "id": "idxcost-lastseen",
+   "type": "qa",
+   "q": "A user's \"last seen\" time is updated on every click. Someone proposes an index on it for an admin report run once a week. What would you weigh?",
+   "a": "Every click would then also have to update the index, and it takes space. That is a constant cost for a rare gain. Unless the report must be quick, let it read the table, perhaps at a quiet hour or on a copy.",
+   "why": "The index does make the report faster, which makes it tempting. The price is paid on the busiest write, all week long."
+  }
+ ]
+}

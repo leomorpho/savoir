@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "The more a health check tests, the safer.",
+ "animation_todo": "Show a load balancer, several servers and a shared database. The learner sets what the health check tests, then breaks one server's disk or the database, and sees which servers are removed and which requests succeed.",
+ "exercises": [
+  {
+   "id": "health-db",
+   "type": "mcq",
+   "q": "Each server's health check queries the shared database. The balancer removes every server that fails, with no exception. The database stalls for a minute. Many pages need no database. What happens?",
+   "options": [
+    "Traffic moves to the servers that can still query it",
+    "Only the pages that need the database stop working",
+    "All servers are removed, so all pages fail",
+    "The other pages keep working, since servers still run"
+   ],
+   "answer": 2,
+   "why": "All servers share the database, so all fail the check together. Pages that could have been served are lost because nothing is left to send them to."
+  },
+  {
+   "id": "health-shallow",
+   "type": "mcq",
+   "q": "A balancer's only check asks each server to reply \"alive\". One server's disk fills, so every upload it receives fails. It still replies. What happens?",
+   "options": [
+    "It keeps receiving uploads and failing them",
+    "It is removed once its uploads begin to fail",
+    "It gets only requests that need no free disk",
+    "It is removed, as a full disk stops the replies"
+   ],
+   "answer": 0,
+   "why": "The balancer knows only what the check asks. A small reply needs no disk space, so the server looks fine while its real work fails."
+  },
+  {
+   "id": "health-own",
+   "type": "multi_select",
+   "q": "Servers also serve pages that need neither payments nor the database. Which problems should make a server fail its health check?",
+   "options": [
+    "Its own disk is full, so it cannot save uploads",
+    "All of its worker threads are stuck for good",
+    "The payment company is down for everyone",
+    "It has not yet loaded the data it needs to answer",
+    "The shared database is slow for all servers"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "why": "These three are this server's own, so another server does better. Trouble shared by all servers is not cured by removing them."
+  },
+  {
+   "id": "health-deeper",
+   "type": "find_error",
+   "q": "A team changes its health checks. One statement is false. Which?",
+   "steps": [
+    "The old check only asked whether the process was running.",
+    "A server with a broken local setting passed it and failed requests.",
+    "The new check also calls every shared service and fails if one fails.",
+    "So when one shared service breaks, only faulty servers are removed."
+   ],
+   "wrong": 3,
+   "why": "A broken shared service fails the check on every server, though none of them is at fault. Healthy servers are removed with the rest."
+  }
+ ]
+}

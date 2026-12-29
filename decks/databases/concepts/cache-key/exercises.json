@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "The same address gives the same answer.",
+ "animation_todo": "Show requests from different users and languages passing through a cache. The learner ticks the parts that make up the key and sees wrong answers or lost hits.",
+ "exercises": [
+  {
+   "id": "cachekey-orders",
+   "type": "mcq",
+   "q": "A team caches the page at /account/orders under its address. Who you are comes from the sign-in cookie. Testing with one account works. What happens with real users?",
+   "options": [
+    "Each gets their own orders, thanks to the cookie",
+    "Some are shown another user's list of orders",
+    "The cache never hits, since every cookie differs",
+    "Users are signed out when a cached page is served"
+   ],
+   "answer": 1,
+   "why": "The cookie steers how the page is built but not which stored page is returned. The first user's page is reused for the next."
+  },
+  {
+   "id": "cachekey-price",
+   "type": "multi_select",
+   "q": "A product page shows prices in the visitor's currency. All members get the same discount. Which belong in the cache key?",
+   "options": [
+    "Which product is shown",
+    "The visitor's currency",
+    "Whether the visitor is a member",
+    "The exact time of the request",
+    "An ad click code added to the address"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "The first three change what is displayed. Time and click codes change nothing on the page and would make each request look new."
+  },
+  {
+   "id": "cachekey-tracking",
+   "type": "mcq",
+   "q": "A cache key is the full address. Ad links add a code to it that differs on every click and does not affect the page. What follows for those visits?",
+   "options": [
+    "Visitors are shown each other's private pages",
+    "Stored pages are almost never used again",
+    "Stored pages stay valid for longer than usual",
+    "Nothing, as a cache skips unused address parts"
+   ],
+   "answer": 1,
+   "why": "The cache cannot know the code is irrelevant. Each new code is a new key, so it misses and stores yet another copy."
+  },
+  {
+   "id": "cachekey-language",
+   "type": "find_error",
+   "q": "A help page is translated, and the server picks the language from a browser setting. It is cached by address alone. One step is wrong. Which?",
+   "steps": [
+    "A visitor set to French asks first and gets a French page.",
+    "The French page is stored under that address.",
+    "A visitor set to German then gets a German page from the cache.",
+    "Adding the chosen language to the key would keep the copies apart."
+   ],
+   "wrong": 2,
+   "why": "The cache finds a page under that address and returns it. The server that would have chosen German is never asked."
+  }
+ ]
+}

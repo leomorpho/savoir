@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "Inside a transaction the data holds still.",
+ "animation_todo": "Show a transfer running while a report reads two accounts. The learner slides the transfer between the two reads and switches the isolation setting, and watches the total.",
+ "exercises": [
+  {
+   "id": "all-report",
+   "type": "mcq",
+   "q": "A report runs in one transaction and reads account A, then account B. Between the two reads, a transfer of money from A to B commits. Each read sees the latest committed data. What total does the report show?",
+   "options": [
+    "The correct total, since both reads share a transaction",
+    "Too little, since the money has left A but not reached B",
+    "Too much, since the money is counted in A and again in B",
+    "An error, since the database notices the data changed during the transaction"
+   ],
+   "answer": 2,
+   "why": "A was read before the money left, B after it arrived. Sharing a transaction does not freeze the data at this setting, and nothing raises an error."
+  },
+  {
+   "id": "all-promises",
+   "type": "multi_select",
+   "q": "A database uses a default where each query sees the latest committed data. A transaction runs the same count twice, a moment apart. Others are busy changing the table. What can be true?",
+   "options": [
+    "The two counts differ",
+    "The second count includes rows others committed in between",
+    "The counts must match, since it is one transaction",
+    "The second count includes rows others have not committed",
+    "The second count can be lower than the first"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "why": "Committed inserts and deletes show up between queries. Uncommitted work stays hidden. One transaction does not mean one view."
+  },
+  {
+   "id": "all-export",
+   "type": "find_error",
+   "q": "A team exports orders and their order lines with two queries in one transaction. Each query sees the latest committed data. One step of their reasoning is wrong. Which?",
+   "steps": [
+    "New orders are saved together with their lines in one transaction.",
+    "So no single query can see a new order without also being able to see its lines.",
+    "So our two queries will agree with each other.",
+    "A single view held for the whole transaction would make them agree."
+   ],
+   "wrong": 2,
+   "why": "Each query is consistent by itself, but an order committed between them appears in the second query only. All-or-nothing writing does not give the reader one moment."
+  },
+  {
+   "id": "all-nightly",
+   "type": "mcq",
+   "q": "A nightly check adds up all account balances with one query per branch, while transfers between branches go on. At the default setting, each query sees the latest committed data. The check sometimes reports missing money that later turns out to be there. What fixes the check without stopping transfers?",
+   "options": [
+    "Run all the queries against one fixed snapshot",
+    "Make each transfer a single transaction",
+    "Put the queries into one ordinary transaction at the default setting",
+    "Run the queries twice and keep the later result"
+   ],
+   "answer": 0,
+   "why": "The transfers may already be all or nothing. The check needs one moment to look at. A default transaction around the queries, or running again, still mixes moments."
+  }
+ ]
+}

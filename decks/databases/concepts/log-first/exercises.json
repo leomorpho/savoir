@@ -1,0 +1,58 @@
+{
+ "format": "text/1",
+ "mistake": "Confirmed means the table's file has been updated; or the log is only for debugging and doubles the work for nothing.",
+ "animation_todo": "Show memory, a log and table files. The learner commits changes, takes checkpoints and pulls the plug at chosen moments, then watches recovery replay the log.",
+ "exercises": [
+  {
+   "id": "logfirst-crash",
+   "type": "mcq",
+   "q": "A database has confirmed a change. The log reached the disk, but the changed table page was still only in memory when the power failed. What happens after restart, if the disk is intact?",
+   "options": [
+    "The change is gone, since the table file lacks it",
+    "The change is restored by replaying the log",
+    "The change is restored only if a user sends it again",
+    "The database must be restored from a backup"
+   ],
+   "answer": 1,
+   "why": "The table file is allowed to lag. The log was made safe before the confirmation, so recovery can redo the change."
+  },
+  {
+   "id": "logfirst-check",
+   "type": "multi_select",
+   "q": "A database takes checkpoints much more often than before. Nothing else changes. What should you expect?",
+   "options": [
+    "Recovery after a crash has less log to replay",
+    "Commits stop needing the log",
+    "More writing to the table files during normal work",
+    "Fewer changes can be lost after being confirmed",
+    "A page changed again and again is written out more times"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "why": "Checkpoints affect recovery time and write load. Confirmed changes were already safe in the log, so their safety does not depend on checkpoint frequency."
+  },
+  {
+   "id": "logfirst-save",
+   "type": "find_error",
+   "q": "A colleague suggests saving disk work. One step is wrong. Which?",
+   "steps": [
+    "A commit currently waits for the log to reach the disk.",
+    "Table pages are written out later.",
+    "So the log is a second copy, and can be deleted right after each commit.",
+    "After a crash, recovery relies on log records not yet reflected in the table files."
+   ],
+   "wrong": 2,
+   "why": "Until the table pages are safely written, the log may be the only durable record of the change."
+  },
+  {
+   "id": "logfirst-twice",
+   "type": "qa",
+   "q": "Every change is written to a log and later to the table files too. Why can this still make commits faster than writing the table files directly at each commit?",
+   "a": "A commit only has to make a sequential addition to one log safe, not many scattered pages. The pages are written later, and several changes to one page can be written out together.",
+   "why": "Counting copies misses the point: what a commit waits for, and how scattered the writes are, matter more."
+  }
+ ]
+}

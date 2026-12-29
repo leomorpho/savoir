@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "A limit on retries is enough when a service is down, and after the wait the breaker can let everything back.",
+ "animation_todo": "Show a caller with a limited set of workers calling a service that hangs. The learner adds a retry limit or a breaker, then sets how it reopens, and watches busy workers and whether the returning service survives.",
+ "exercises": [
+  {
+   "id": "circuit-limit",
+   "type": "mcq",
+   "q": "All pages of a shop share one pool of workers. A delivery-price service hangs, so each call to it lasts until its timeout. Each request retries only once. Why do pages that never show delivery prices start failing?",
+   "options": [
+    "The retry limit does not apply to calls that hang",
+    "New requests keep calling it, and their workers wait",
+    "Those pages receive bad data from the hanging service",
+    "The failed calls are saved up and sent again later"
+   ],
+   "answer": 1,
+   "why": "The limit caps tries per request, not how many requests try. Each new one still ties up a worker for the full wait, until none are left."
+  },
+  {
+   "id": "circuit-reopen",
+   "type": "mcq",
+   "q": "A breaker has refused calls for its full pause. The caller has no news about the service, which may have only just restarted. What should the breaker do next?",
+   "options": [
+    "Send all calls again, since the pause is over",
+    "Count failures from zero with all calls allowed",
+    "Let a few calls through and judge by how they go",
+    "Wait as long again before sending any call at all"
+   ],
+   "answer": 2,
+   "why": "The end of a pause says nothing about the service. A few calls find out at little risk. All calls at once may knock it over again."
+  },
+  {
+   "id": "circuit-open",
+   "type": "multi_select",
+   "q": "A breaker in front of a payment provider is open. Which statements are true?",
+   "options": [
+    "Refused calls end without waiting on the provider",
+    "The provider is spared this caller's usual load",
+    "The provider recovers because the breaker fixes it",
+    "Refused payments still go through, only later",
+    "The caller must still decide what to tell the buyer"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "why": "A breaker only stops sending. It neither repairs the provider nor keeps refused work to do later, unless something else is built for that."
+  },
+  {
+   "id": "circuit-search",
+   "type": "find_error",
+   "q": "A team puts a breaker in front of a failing search service. One step is wrong. Which?",
+   "steps": [
+    "After repeated failures, the breaker opens.",
+    "While open, it holds each search until the service answers again.",
+    "After a pause, it lets a few trial searches through.",
+    "If those succeed, it lets all searches through again."
+   ],
+   "wrong": 1,
+   "why": "An open breaker refuses at once. Holding searches keeps workers waiting, which is what the breaker is there to stop."
+  }
+ ]
+}

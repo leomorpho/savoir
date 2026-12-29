@@ -1,0 +1,53 @@
+{
+ "format": "text/1",
+ "mistake": "A query that suddenly got slow needs a new index.",
+ "animation_todo": "Show a two-step plan with an estimate beside the real row count. The learner loads more data or refreshes statistics and watches the estimate, the chosen method and the work change.",
+ "exercises": [
+  {
+   "id": "wrong-import",
+   "type": "mcq",
+   "q": "A report took seconds for months. Just after a huge import it takes twenty minutes. Query and indexes are unchanged. What is the most useful first check?",
+   "options": [
+    "Which new index could cover the columns it filters",
+    "How estimated row counts compare with actual ones",
+    "Whether the query could be written more cleverly",
+    "Whether the server needs more memory than before"
+   ],
+   "answer": 1,
+   "why": "The data changed, so the plan may rest on an outdated picture. Comparing the counts tests that before anything is added or rebuilt."
+  },
+  {
+   "id": "wrong-plan",
+   "type": "mcq",
+   "q": "In a slow query's plan, one step expected 5 rows and produced 800,000. The next step searches another table once for each of them. What best explains the slowness?",
+   "options": [
+    "The method chosen suits a handful of rows, not this many",
+    "The index on the other table is damaged and needs rebuilding",
+    "The database ignored its own estimate while running the plan",
+    "The other table is being read into memory for the first time"
+   ],
+   "answer": 0,
+   "why": "One search per row is sensible for 5 rows. The guess was wrong, so the sensible method was repeated 800,000 times."
+  },
+  {
+   "id": "wrong-pair",
+   "type": "find_error",
+   "q": "A query filtering on city and postcode is slow. Statistics on each column were just refreshed. One step of the reasoning is wrong. Which?",
+   "steps": [
+    "The plan was built from an estimate of how many rows match.",
+    "As statistics are fresh, that estimate must be close to the truth.",
+    "The team compares the estimated row count with the actual one.",
+    "Statistics describing the two columns together could improve it."
+   ],
+   "wrong": 1,
+   "why": "Fresh is not the same as detailed. City and postcode go together, and statistics on each alone can badly misjudge the two combined."
+  },
+  {
+   "id": "wrong-bigcustomer",
+   "type": "qa",
+   "q": "A search for a customer's orders is quick for most customers but very slow for one with millions. The slow case's plan expects a few dozen rows. What is going on?",
+   "a": "The guess reflects a typical customer, so the plan suits a few dozen rows and collapses on millions. Check the statistics, refresh them or make them more detailed for that column, and compare again.",
+   "why": "An index may well exist and be in use. The trouble is a method chosen for the wrong size."
+  }
+ ]
+}

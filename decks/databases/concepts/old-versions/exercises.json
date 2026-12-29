@@ -1,0 +1,57 @@
+{
+ "format": "text/1",
+ "mistake": "A transaction that only reads harms nobody.",
+ "animation_todo": "Show a table filling with row versions while updates run. The learner opens a reader, leaves it idle or closes it, runs cleanup, and watches which versions can go.",
+ "exercises": [
+  {
+   "id": "old-lunch",
+   "type": "mcq",
+   "q": "An analyst opens a transaction that keeps one view throughout, reads a small settings table, and leaves it open overnight. Another, heavily updated table grows far beyond normal, though cleanup runs. What is the likely link?",
+   "options": [
+    "None, since the analyst never read the busy table",
+    "The analyst holds a lock that blocks the updates",
+    "The old view forces old row versions to be kept",
+    "The updates are waiting and piling up in a queue"
+   ],
+   "answer": 2,
+   "why": "Cleanup cannot know what the open transaction will read next. Updates proceed normally, which is exactly why old versions keep piling up."
+  },
+  {
+   "id": "old-help",
+   "type": "multi_select",
+   "q": "A table bloats because report transactions, each keeping one view, stay open for hours, mostly idle while a person reads the screen. Updates cannot be reduced. Which changes help stop further bloat?",
+   "options": [
+    "Run the cleanup process far more often",
+    "Split the report into short transactions",
+    "End sessions left idle inside a transaction",
+    "Make the reports read-only so they cannot interfere",
+    "Add an index to the bloated table"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "why": "Cleaning more often cannot remove what an old view may need. The reports harm by staying open, whether or not they write."
+  },
+  {
+   "id": "old-after",
+   "type": "find_error",
+   "q": "A team reasons about an incident. A long transaction with a fixed view was blocking cleanup. One step is wrong. Which?",
+   "steps": [
+    "Updates kept creating new row versions while the transaction was open.",
+    "Cleanup had to keep the versions the old view might need.",
+    "Readers and writers were not blocked by this.",
+    "So nobody else was affected until the transaction ended."
+   ],
+   "wrong": 3,
+   "why": "Nobody waits on a lock, but everyone pays: larger tables, more data to read and more disk used."
+  },
+  {
+   "id": "old-export",
+   "type": "qa",
+   "q": "A job starts a transaction with a fixed view, reads orders, then calls a slow outside service for each order before committing. The database gets steadily slower while the job runs, although the job writes nothing. Why, and what would you change?",
+   "a": "The open view stops cleanup of every version made old since it was taken, so dead data piles up. Read what is needed, end the transaction, then call the service. Or process small batches, each in its own transaction.",
+   "why": "Writing nothing is not the same as costing nothing. What counts is how long the old view stays open."
+  }
+ ]
+}

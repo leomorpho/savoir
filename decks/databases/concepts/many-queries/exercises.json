@@ -1,0 +1,62 @@
+{
+ "format": "text/1",
+ "mistake": "Every query is fast, so the database is not the problem.",
+ "animation_todo": "Show a page asking for a list and then one item at a time, with a bar of round trips. The learner changes the list length and switches to fetching together.",
+ "exercises": [
+  {
+   "id": "many-diagnose",
+   "type": "mcq",
+   "q": "A page lists 200 posts with their authors. It spends two seconds waiting for the database, yet no single query takes more than a few milliseconds. What is the likely cause?",
+   "options": [
+    "It sends a separate query for each post's author",
+    "One missing index is slowing down one of the queries",
+    "The posts table has grown too large to read quickly",
+    "The database cannot return 200 rows in one answer"
+   ],
+   "answer": 0,
+   "why": "The time is the sum of many small trips. One bad index or one big read would show up as one slow query."
+  },
+  {
+   "id": "many-fix",
+   "type": "mcq",
+   "q": "A page runs one query for 500 orders, then one quick indexed query per order for its customer. Which change helps most?",
+   "options": [
+    "Add a second index to make each customer lookup faster",
+    "Fetch all the needed customers in a single query",
+    "Move the database to a machine with faster disks",
+    "Keep one connection open for all the lookups"
+   ],
+   "answer": 1,
+   "why": "Each lookup is already quick. The waste is making hundreds of trips, which only asking for many at once removes."
+  },
+  {
+   "id": "many-laptop",
+   "type": "find_error",
+   "q": "A developer tests a page of orders and their items on a laptop with 5 orders. One step of the reasoning is wrong. Which?",
+   "steps": [
+    "The page sends one query for orders, then one per order for items.",
+    "With 5 orders that is 6 queries, and the page feels instant.",
+    "With 500 orders it stays instant, since each query is still fast.",
+    "Fetching the items of all listed orders together keeps the count low."
+   ],
+   "wrong": 2,
+   "why": "Speed of one query says nothing about the total. The count grows with the list, so 500 orders mean 501 trips."
+  },
+  {
+   "id": "many-options",
+   "type": "multi_select",
+   "q": "A page shows orders with their customers, one customer lookup per order. Which changes reduce the number of round trips?",
+   "options": [
+    "Join the customers into the query for the orders",
+    "Load the orders, then all their customers in one query",
+    "Index the column that each customer lookup searches",
+    "Reuse one open connection for all the lookups"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "An index shortens the work of a trip, and reusing a connection avoids setup, but there are still as many trips as orders."
+  }
+ ]
+}

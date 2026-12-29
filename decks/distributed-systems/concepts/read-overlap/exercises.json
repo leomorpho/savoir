@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "Writing to most copies means any copy can be read, and overlapping reads and writes always give the same latest answer.",
+ "animation_todo": "Show several copies with version numbers. The learner sets how many a write needs and a read asks, picks which copies answer, and pauses a write halfway to see a new value appear and vanish.",
+ "exercises": [
+  {
+   "id": "read-single",
+   "type": "mcq",
+   "q": "Data has three copies and no leader. A write is confirmed once two have it; the third has not yet received it. A later read asks any one copy. What can it return?",
+   "options": [
+    "Only the new value, since most copies hold it",
+    "The old or new value, depending on the copy asked",
+    "Only the new value, since the write was confirmed",
+    "An error, because the copies do not all agree"
+   ],
+   "answer": 1,
+   "why": "A majority having the value does not help a reader who asks one copy and happens to pick the other one. A single copy has nothing to compare with."
+  },
+  {
+   "id": "read-sure",
+   "type": "multi_select",
+   "q": "Of copies A, B, C, D and E, a write was confirmed by A, B and C only. No stand-ins or other writes occur. Which reads are sure to see it?",
+   "options": [
+    "A read of D and E",
+    "A read of C and D",
+    "A read of B, D and E",
+    "A read of E alone",
+    "A read of any three copies"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "why": "A read sees it if it includes A, B or C. Only D and E lack it, so any three copies must include one that has it."
+  },
+  {
+   "id": "read-flicker",
+   "type": "mcq",
+   "q": "Writes need two of three copies, reads ask two, and reads change nothing. A slow write has so far reached only A. One read asks A and B; then another asks B and C. What do they return?",
+   "options": [
+    "Both return the new value, as the reads overlap",
+    "Both return the old value, as it is not confirmed",
+    "First the new value, then the old one",
+    "First the old value, then the new one"
+   ],
+   "answer": 2,
+   "why": "The overlap rule covers confirmed writes. This one is not confirmed, so one read can meet it and the next one miss it."
+  },
+  {
+   "id": "read-repair",
+   "type": "find_error",
+   "q": "Three copies, each value carrying a version number. One step is wrong. Which?",
+   "steps": [
+    "A write is confirmed by copies A and B.",
+    "Copy C was unreachable and still holds the old value.",
+    "A read of B and C sees two values and cannot tell which is newer.",
+    "The older copy can then be brought up to date."
+   ],
+   "wrong": 2,
+   "why": "The version numbers show which value is newer, so the reader takes B's. Needing a majority to pick the value is not how it works."
+  }
+ ]
+}

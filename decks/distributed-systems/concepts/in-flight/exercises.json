@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "We ran out of connections, so traffic must have grown.",
+ "animation_todo": "Show requests arriving at a steady rate, a pool of slots and a dependency with adjustable speed. The learner slows the dependency, watches the pool fill, then tries a time limit, a bigger pool or refusing requests.",
+ "exercises": [
+  {
+   "id": "flight-pool",
+   "type": "mcq",
+   "q": "A service runs out of database connections. Requests per second have not changed all day, and each request runs one query. What is the likeliest cause?",
+   "options": [
+    "Traffic did grow, and the graph must be mistaken",
+    "Queries got slower, so connections are held longer",
+    "Queries got faster, so connections are taken more often",
+    "The database now closes unused connections sooner"
+   ],
+   "answer": 1,
+   "why": "A full pool does not need more arrivals. The same arrivals, each holding a connection longer, keep more connections busy at once."
+  },
+  {
+   "id": "flight-double",
+   "type": "mcq",
+   "q": "After a change, twice as many requests arrive each second, but each is finished in half the time. Both rates stay steady. How many are in progress?",
+   "options": [
+    "About twice as many, since traffic doubled",
+    "About half as many, since each is quicker",
+    "About as many as before the change",
+    "Far more, since arrivals now crowd together"
+   ],
+   "answer": 2,
+   "why": "Twice as many come in and each stays half as long, so the two cancel. Traffic alone does not tell you how full the system is."
+  },
+  {
+   "id": "flight-fewer",
+   "type": "multi_select",
+   "q": "A payment company slows down and calls to it pile up, though traffic is normal. Failed calls are not retried. Which changes reduce the calls in progress?",
+   "options": [
+    "Giving up on a call after a shorter wait",
+    "Enlarging the pool of connections to the company",
+    "Refusing some purchases before they call it",
+    "Adding memory to the servers that make the calls",
+    "The company returning to its usual speed"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "why": "Fewer are in progress if fewer start or each ends sooner. A bigger pool or more memory only makes room for more of them."
+  },
+  {
+   "id": "flight-story",
+   "type": "find_error",
+   "q": "A team reviews an outage. One step is wrong. Which?",
+   "steps": [
+    "A partner service started answering much more slowly.",
+    "Requests to our service arrived at the usual rate.",
+    "With arrivals unchanged, the number in progress could not change.",
+    "Some requests were then turned away because no worker was free."
+   ],
+   "wrong": 2,
+   "why": "Each request waiting on the partner stayed longer while new ones kept coming at the same rate, so more and more were in progress together."
+  }
+ ]
+}

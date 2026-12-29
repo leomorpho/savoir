@@ -1,0 +1,77 @@
+{
+ "format": "text/1",
+ "mistake": "Any fallback makes a system safer.",
+ "animation_todo": "Show a request with a main path and a backup path, each using some shared parts. The learner breaks a part, lets the backup go untested over time, and chooses fail open or closed, then sees what users and attackers get.",
+ "exercises": [
+  {
+   "id": "fallback-needs",
+   "type": "multi_select",
+   "q": "A shop's product database stops answering. Which backups can still show product pages?",
+   "options": [
+    "A copy on each web server, refreshed hourly and used daily",
+    "A simpler query sent to the same product database",
+    "A cache that looks up in that database who may see each page",
+    "A second database, kept up to date, on separate machines",
+    "A retry that waits longer before asking that database"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "why": "A backup must not pass through what broke. A simpler query, a lookup in the same database and a patient retry all still need it."
+  },
+  {
+   "id": "fallback-rare",
+   "type": "mcq",
+   "q": "A backup way of sending email passed its test two years ago and has not run since. The main way fails today. What can be said about the backup?",
+   "options": [
+    "It should work, since its code has not been touched",
+    "It should work, since it passed a proper test then",
+    "Nobody knows whether it works until it is tried now",
+    "It should work, since it has never reported an error"
+   ],
+   "answer": 2,
+   "why": "Things around unchanged code change: passwords, addresses, limits, traffic. A path that never runs reports no errors, broken or not."
+  },
+  {
+   "id": "fallback-door",
+   "type": "mcq",
+   "q": "A server room door asks a central service whether a badge may enter. The service does not answer. A guard can let people in by hand. The door always opens from inside. What should the door do for a badge?",
+   "options": [
+    "Open, so that staff are not kept from their work",
+    "Stay locked, as it cannot tell who is allowed",
+    "Open for any badge that the reader can read",
+    "Open, and record the entry to be checked later"
+   ],
+   "answer": 1,
+   "why": "The check guards access, so no answer must mean no. A record made afterwards does not undo an entry, and any old badge can be read."
+  },
+  {
+   "id": "fallback-match",
+   "type": "match",
+   "q": "Match each backup plan to the verdict on it.",
+   "pairs": [
+    [
+     "If the main database is down, read a report table inside it",
+     "Breaks along with what it backs up"
+    ],
+    [
+     "A spare power line that has not been switched on for years",
+     "May already be broken, unnoticed"
+    ],
+    [
+     "If the fraud check is down, accept transfers of any size",
+     "Runs, but its answer is unsafe"
+    ],
+    [
+     "If suggestions fail, show a list kept on the server and used daily",
+     "A sound backup"
+    ]
+   ],
+   "extra": [
+    "Makes the main way less likely to fail"
+   ],
+   "why": "Ask three things: does it need the broken part, has it run lately, and is its answer safe. No backup plan repairs the main way."
+  }
+ ]
+}

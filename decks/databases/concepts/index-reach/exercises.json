@@ -1,0 +1,56 @@
+{
+ "format": "text/1",
+ "mistake": "If there is an index, the query should use it and be fast.",
+ "animation_todo": "Show a table as blocks beside a sorted index. The learner sets what share of rows match and watches the jumps of an index search against one pass through the table, until the cheaper way changes.",
+ "exercises": [
+  {
+   "id": "idxreach-forced",
+   "type": "mcq",
+   "q": "A query returns every column for most of a very large table. The database reads the whole table. Someone forces it to use the index on the filtered column instead. What is the likely result?",
+   "options": [
+    "It gets faster, since an index finds rows in a few steps",
+    "It gets slower, since rows are fetched in many scattered visits",
+    "It gets faster, since the rows that do not match are skipped",
+    "It stays the same, since it returns the same rows either way"
+   ],
+   "answer": 1,
+   "why": "Finding one entry is quick, but this asks for millions. Each may need its own visit to the table, which costs far more than one pass in order."
+  },
+  {
+   "id": "idxreach-which",
+   "type": "multi_select",
+   "q": "A table holds ten million users. Each column searched has its own index, and every column of each match is returned. Which searches are likely to gain much from the index?",
+   "options": [
+    "The one user with a given email address",
+    "All users with a confirmed email, nine in ten",
+    "The few accounts now locked for abuse",
+    "All users in the home country, six in ten"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "why": "Both winners lead to a tiny share of the table. The others return most of it, so visiting match by match costs more than reading it all."
+  },
+  {
+   "id": "idxreach-report",
+   "type": "find_error",
+   "q": "A team reasons about a slow report that needs every column of last year's orders, which is most of a large table. One step is wrong. Which?",
+   "steps": [
+    "There is an index on the order date that can locate those orders.",
+    "Using it must beat reading the whole table, since older orders are skipped.",
+    "The database may still choose to read the whole table.",
+    "The team can time both ways on realistic data to compare them."
+   ],
+   "wrong": 1,
+   "why": "Skipping a small part saves little, while fetching most of the table one match at a time adds a lot. \"Uses less of the table\" does not mean faster."
+  },
+  {
+   "id": "idxreach-tiny",
+   "type": "qa",
+   "q": "A new table has 30 short rows and an index on the code column. The database reads the whole table when searching by code. Should the team be worried?",
+   "a": "No. So small a table fits in one or very few blocks of disk, so reading it directly is as cheap as anything. The choice can change as the table grows.",
+   "why": "The index exists to avoid reading much data, and here there is hardly any to avoid. Test with realistic sizes before judging a plan."
+  }
+ ]
+}
