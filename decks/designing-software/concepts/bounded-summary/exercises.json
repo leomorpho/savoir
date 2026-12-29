@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "An approximate summary is a smaller exact database.",
+ "animation_todo": "Change memory and input skew and compare approximate count or rank with exact values and the information no longer recoverable.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A compact sketch estimates distinct visitors. Can it supply the list of visitor IDs for a privacy deletion request?",
+   "options": [
+    "Yes, estimates always contain the raw IDs",
+    "No, the sketch does not retain that list",
+    "Only if the estimate is rounded",
+    "Yes, by sorting the estimate"
+   ],
+   "answer": 1,
+   "why": "A distinct-count summary answers a count question and intentionally discards identity information.",
+   "id": "bounded-summary-1"
+  },
+  {
+   "type": "qa",
+   "q": "A leaderboard stores counts per score bucket. Why is its rank within a bucket approximate?",
+   "a": "It knows how many players occupy higher buckets but lacks the exact order among players in the same bucket.",
+   "why": "Grouping saves space by discarding detail that exact rank would require.",
+   "id": "bounded-summary-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A viral counter is split across workers. Which conclusion is unjustified?",
+   "steps": [
+    "Sharding the counter automatically preserves an exact up-to-the-instant count without coordination.",
+    "Workers can reduce contention on one hot row.",
+    "A combined public count may lag.",
+    "The design needs a rule for combining increments and handling repeats."
+   ],
+   "wrong": 0,
+   "why": "Distribution changes contention, freshness and correctness obligations; it does not remove them.",
+   "id": "bounded-summary-3"
+  }
+ ]
+}

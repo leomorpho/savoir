@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "Rerunning until green is a harmless way to handle flaky tests.",
+ "animation_todo": "Add independently flaky tests to a suite and compare noise, then replace fixed sleeps with controlled conditions.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A test passes by itself but fails only after another test in the same process. What should be checked first?",
+   "options": [
+    "Whether earlier work leaves shared state behind",
+    "Whether the assertion should be deleted",
+    "Whether retries should be unlimited",
+    "Whether more wall-clock sleep always fixes it"
+   ],
+   "answer": 0,
+   "why": "Order dependence is evidence of leaked or shared state, not proof that the product is correct.",
+   "id": "trustworthy-test-1"
+  },
+  {
+   "type": "qa",
+   "q": "A known flaky test blocks all merges. How can the team restore a useful gate without pretending the coverage still exists?",
+   "a": "Quarantine it visibly with an owner and repair deadline, retain diagnostic results, and investigate the underlying nondeterminism.",
+   "why": "Removing a false alarm from the gate is a temporary tradeoff that must be explicit and repaired.",
+   "id": "trustworthy-test-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A test waits for asynchronous work. Which repair is weakest?",
+   "steps": [
+    "Increase a fixed sleep and declare the race impossible.",
+    "Wait on the actual completion condition with a timeout.",
+    "Control time where the test depends on a clock.",
+    "Capture the seed for randomized failure reproduction."
+   ],
+   "wrong": 0,
+   "why": "A longer guessed delay can still fail under load and slows every run without establishing completion.",
+   "id": "trustworthy-test-3"
+  }
+ ]
+}

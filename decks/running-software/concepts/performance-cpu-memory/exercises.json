@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A headline CPU or memory number directly identifies the bottleneck.",
+  "animation_todo": "Move threads across cores and sockets while changing memory limits and cache-line placement. Show remote-access delay, shared-line contention and reclaim stalls despite misleading totals.",
+  "exercises": [
+    {
+      "id": "performance-cpu-memory-choose",
+      "type": "mcq",
+      "q": "Load is high but CPU is mostly idle and tasks wait for storage. What follows?",
+      "options": [
+        "More CPU is not yet justified by load alone",
+        "Load counts only executing instructions",
+        "The machine must have a broken CPU meter"
+      ],
+      "answer": 0,
+      "why": "Some load measures include tasks blocked in uninterruptible I/O waits."
+    },
+    {
+      "id": "performance-cpu-memory-explain",
+      "type": "qa",
+      "q": "Why can two threads updating separate variables slow each other down?",
+      "a": "If the variables share a cache line, each write can force ownership transfers between cores. Separate logical variables do not guarantee independent cache traffic.",
+      "why": "Interpret each operating-system measure by what it counts and what it can reclaim."
+    },
+    {
+      "id": "performance-cpu-memory-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Observe a successful virtual-memory allocation.",
+        "Assume all later physical memory needs are guaranteed.",
+        "Touch the allocated pages under memory pressure."
+      ],
+      "wrong": 1,
+      "why": "Virtual allocation does not reserve every future physical page under all policies."
+    }
+  ]
+}

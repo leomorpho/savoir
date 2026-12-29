@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A discount is savings even when the purchased capacity goes unused.",
+  "animation_todo": "Plot steady demand and bursts against purchased commitments. Change committed baseline and machine memory; show unused paid capacity or memory failures after CPU-only downsizing.",
+  "exercises": [
+    {
+      "id": "commitments-choose",
+      "type": "mcq",
+      "q": "A team commits to more hourly usage than it normally needs. Why can its bill rise despite the discount?",
+      "options": [
+        "It pays for unused committed demand",
+        "Discounts prevent idle resources",
+        "Usage automatically expands to match the commitment"
+      ],
+      "answer": 0,
+      "why": "A lower rate does not cancel a payment obligation for unused capacity."
+    },
+    {
+      "id": "commitments-explain",
+      "type": "qa",
+      "q": "CPU is usually low but memory is close to its limit. Why is CPU alone an unsafe right-sizing guide?",
+      "a": "A smaller instance may have too little memory, causing reclaim, latency or termination even though its CPU would suffice.",
+      "why": "Commit only to demand you can keep using."
+    },
+    {
+      "id": "commitments-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Buy a large commitment.",
+        "Discover idle resources and remove them.",
+        "Assume all removed usage still produces the expected commitment savings."
+      ],
+      "wrong": 2,
+      "why": "Unused committed usage remains an obligation after the resources disappear."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "Once the weights fit in memory, context length cannot limit concurrency.",
+ "animation_todo": "Increase sequence lengths under a fixed memory ceiling; show request slots disappearing, then replace maximum reservations with on-demand blocks.",
+ "exercises": [
+  {
+   "id": "generation-cache-budget-choose",
+   "type": "mcq",
+   "q": "Weights and memory stay fixed while every conversation becomes much longer. What can happen?",
+   "options": [
+    "More requests fit because weights are shared",
+    "Fewer concurrent requests fit because caches grow",
+    "Cache memory is independent of token count"
+   ],
+   "answer": 1,
+   "why": "Each request stores more per-token keys and values even though the weights remain shared."
+  },
+  {
+   "id": "generation-cache-budget-explain",
+   "type": "qa",
+   "q": "Why does a batch share weight-reading cost more easily than key-value cache-reading cost?",
+   "a": "Every sequence uses the same model weights, but it attends to its own distinct history and cache. Those histories cannot generally be treated as one shared cache.",
+   "why": "Common parameters and per-request state are different kinds of memory."
+  },
+  {
+   "id": "generation-cache-budget-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "Each sequence has its own cache.",
+    "Paging removes the need to store vectors for actual tokens.",
+    "Longer contexts can reduce the number of concurrent requests that fit."
+   ],
+   "wrong": 1,
+   "why": "Paging reduces unused allocation; it does not remove the cached vectors required by real tokens."
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "A small request always creates a small amount of work.",
-  "animation_todo": "Change compressed size, expansion and concurrency. Show output allocations filling a finite worker budget, and which independent limits stop them.",
+  "animation_todo": "Show compressed input expanding into memory blocks shared by concurrent workers. Change declared size, actual expansion, nesting and active-request count. Separate input, output and concurrency limits stop different growth paths before the shared budget fills.",
   "exercises": [
     {
       "id": "input-work-budgets-choose",

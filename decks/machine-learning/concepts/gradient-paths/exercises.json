@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "A correct downhill direction guarantees a useful weight update.",
+ "animation_todo": "Change the learning rate and the factors along a gradient path; show overshooting and a shrinking signal, then switch training and inference modes.",
+ "exercises": [
+  {
+   "id": "gradient-paths-choose",
+   "type": "mcq",
+   "q": "Gradient descent repeatedly jumps across a narrow minimum and the loss grows. What should be checked first?",
+   "options": [
+    "Whether the step size is too large for the curvature",
+    "Whether all gradients must be exactly zero",
+    "Whether a larger step always helps escape"
+   ],
+   "answer": 0,
+   "why": "The direction can be correct locally while the finite step overshoots into a worse region."
+  },
+  {
+   "id": "gradient-paths-explain",
+   "type": "qa",
+   "q": "A gradient passes through many layers, each multiplying it by a small factor. Why might the earliest layers learn very slowly?",
+   "a": "The factors multiply, leaving a tiny signal by the time it reaches the earliest layers. More layers can make this attenuation severe.",
+   "why": "Backpropagation transports a signal through the chain rule; it does not reset the signal size at every layer."
+  },
+  {
+   "id": "gradient-paths-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "A gradient gives a local direction.",
+    "Serving a dropout network requires leaving random dropout enabled.",
+    "A large step can overshoot even with a correct gradient."
+   ],
+   "wrong": 1,
+   "why": "Serving usually disables dropout and uses stored normalization statistics. Weights alone do not set the operating mode."
+  }
+ ]
+}

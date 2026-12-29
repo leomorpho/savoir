@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "A clean rewrite is safer because the old system is messy.",
+ "animation_todo": "Route stable user groups to a replacement, compare shadow outputs, and expose duplicated effects when both paths are allowed to act.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A new billing engine runs beside the old one to compare calculations. How should real card charging work during the comparison?",
+   "options": [
+    "Both engines should charge and compare receipts",
+    "Only the authoritative path should charge",
+    "Neither engine may compute a total",
+    "Randomly discard half the charges"
+   ],
+   "answer": 1,
+   "why": "Shadow comparison must not duplicate external effects.",
+   "id": "migration-path-1"
+  },
+  {
+   "type": "qa",
+   "q": "A library must be replaced inside one process, but traffic cannot be routed to a separate service. What seam supports incremental replacement?",
+   "a": "Put an interface around the dependency, route calls through it, and replace the implementation in stages.",
+   "why": "Branch by abstraction separates the callers from the implementation while the change is in progress.",
+   "id": "migration-path-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A workflow spans several requests during a migration. Which rollout choice can make one user switch back and forth between incompatible implementations?",
+   "steps": [
+    "Choose the old or new path independently for every request.",
+    "Assign a stable tenant cohort.",
+    "Track failures separately for the migrated group.",
+    "Keep a defined stopping threshold."
+   ],
+   "wrong": 0,
+   "why": "Per-request randomness can split one workflow across versions. Stable cohorts preserve its chosen path.",
+   "id": "migration-path-3"
+  }
+ ]
+}

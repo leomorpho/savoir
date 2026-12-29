@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "Precomputing a result is always faster overall.",
+ "animation_todo": "Change reader frequency and follower skew to compare prepared feeds with read-time merging and hybrid delivery.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A feed copies each post into every follower’s list. A few authors have millions of followers. Which pressure grows most directly?",
+   "options": [
+    "The need to eliminate all stored feeds",
+    "Work done when those authors post",
+    "The number of characters in a user ID",
+    "Only the reader’s screen size"
+   ],
+   "answer": 1,
+   "why": "Write-time fan-out depends on follower count; extreme producers dominate even if the average is modest.",
+   "id": "materialize-read-1"
+  },
+  {
+   "type": "qa",
+   "q": "A materialized report is very quick to read. What correctness question remains besides speed?",
+   "a": "How its updates are propagated, how stale it may be, and how it is rebuilt or repaired after missed work.",
+   "why": "A prepared answer is another derived copy with a maintenance and recovery obligation.",
+   "id": "materialize-read-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A notification system is redesigned. Which claim is wrong?",
+   "steps": [
+    "Separate channels can have independent queues.",
+    "Email failure need not block push workers.",
+    "Retries still need duplicate handling for each channel.",
+    "Separate queues guarantee every notification reaches its recipient."
+   ],
+   "wrong": 3,
+   "why": "Isolation prevents one channel from monopolizing another; it does not guarantee external delivery.",
+   "id": "materialize-read-3"
+  }
+ ]
+}

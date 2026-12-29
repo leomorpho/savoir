@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "An index bucket is the same thing as the exact result.",
+ "animation_todo": "Move a query across a cell boundary and vary index update delay, observing candidates, verified matches and temporarily absent records.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A café is metres from a user but has a different location-cell prefix. What prevents it from being missed?",
+   "options": [
+    "Search overlapping neighbouring cells and verify actual distance",
+    "Treat all prefixes as equally distant",
+    "Round the café away from the boundary",
+    "Search only the user’s exact prefix"
+   ],
+   "answer": 0,
+   "why": "Cell membership is a candidate grouping, not an exact distance test.",
+   "id": "search-candidates-1"
+  },
+  {
+   "type": "qa",
+   "q": "A record was committed successfully but is absent from full-text search for a moment. Why might both observations be correct?",
+   "a": "The search index is a derived copy whose ingestion or refresh has not yet included the committed record.",
+   "why": "Commit durability and search visibility can have separate timing guarantees.",
+   "id": "search-candidates-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A multi-word search is implemented. Which step misunderstands the index?",
+   "steps": [
+    "Get the document lists for the requested terms.",
+    "Assume a document matching any one term must satisfy the AND query.",
+    "Intersect the lists for an AND query.",
+    "Apply the final ranking rules to candidates."
+   ],
+   "wrong": 1,
+   "why": "Candidate membership must preserve the actual predicate: AND requires every requested term.",
+   "id": "search-candidates-3"
+  }
+ ]
+}

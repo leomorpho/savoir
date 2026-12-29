@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "Any allow overrides a restriction.",
-  "animation_todo": "Change grants, ceilings and explicit prohibitions. Show a requested operation passing or stopping at each applicable policy layer.",
+  "animation_todo": "Move a request ticket through a grant gate, boundary gate and prohibition gate. Toggle each matching rule. A grant alone opens only its gate; an explicit prohibition stops the ticket despite other open gates.",
   "exercises": [
     {
       "id": "permission-ceilings-choose",

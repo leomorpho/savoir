@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "A calibrated probability always implies a decision threshold of one half.",
+ "animation_todo": "Keep a probability fixed while changing false-alarm and missed-event costs; show the preferred action flip without changing the forecast.",
+ "exercises": [
+  {
+   "id": "probabilities-are-not-decisions-choose",
+   "type": "mcq",
+   "q": "The probabilities remain calibrated, but missing an event becomes far more costly than raising a false alarm. Which change fits the new costs?",
+   "options": [
+    "Raise the flagging threshold",
+    "Lower the flagging threshold",
+    "Always keep a threshold of one half"
+   ],
+   "answer": 1,
+   "why": "A lower threshold accepts more false alarms to prevent the now more expensive misses."
+  },
+  {
+   "id": "probabilities-are-not-decisions-explain",
+   "type": "qa",
+   "q": "Training kept every positive but only a small random fraction of negatives. Why can a well-fitted training probability be too high for production?",
+   "a": "The training population makes positives artificially common. Correct for that sampling or calibrate on representative production-like data.",
+   "why": "A probability is tied to a population, even when ordering examples remains useful."
+  },
+  {
+   "id": "probabilities-are-not-decisions-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "A calibrated probability always requires a decision threshold of one half.",
+    "Different error costs can justify different actions from the same probability.",
+    "Class resampling can change raw probability calibration."
+   ],
+   "wrong": 0,
+   "why": "Calibration describes forecast frequencies; unequal decision costs can require a different threshold."
+  }
+ ]
+}

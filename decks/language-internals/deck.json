@@ -1,0 +1,49 @@
+{
+ "name": "Software::Python and Go Internals",
+ "version": 1,
+ "note_type": "Language Internals v1",
+ "note_type_id": 1789210401,
+ "deck_id": 1789210402,
+ "concepts": [
+  "li-real-pause",
+  "li-bound-created-work",
+  "li-cancel-boundary",
+  "li-context-lifetime",
+  "li-loop-evidence",
+  "li-go-publication",
+  "li-go-worker-exit",
+  "li-go-gc-budget",
+  "li-go-retained-array",
+  "li-go-runtime-capacity",
+  "li-python-lookup",
+  "li-python-cooperative-bases",
+  "li-python-memory",
+  "li-python-isolation",
+  "li-python-type-promises",
+  "li-deferred-meaning"
+ ],
+ "subjects": {
+  "1 Async Runtime": [
+   "li-real-pause",
+   "li-bound-created-work",
+   "li-cancel-boundary",
+   "li-context-lifetime",
+   "li-loop-evidence"
+  ],
+  "2 Go Runtime": [
+   "li-go-publication",
+   "li-go-worker-exit",
+   "li-go-gc-budget",
+   "li-go-retained-array",
+   "li-go-runtime-capacity"
+  ],
+  "3 Python Objects and Types": [
+   "li-python-lookup",
+   "li-python-cooperative-bases",
+   "li-python-memory",
+   "li-python-isolation",
+   "li-python-type-promises",
+   "li-deferred-meaning"
+  ]
+ }
+}

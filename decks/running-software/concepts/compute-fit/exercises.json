@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "More managed compute is always cheaper and removes workload constraints.",
+  "animation_todo": "Compare event workers on warm, cold and interruptible capacity. Change startup readiness and checkpoint intervals; show tail delay or repeated lost work after eviction.",
+  "exercises": [
+    {
+      "id": "compute-fit-choose",
+      "type": "mcq",
+      "q": "An event worker is cheap when running but loses hours of progress on eviction. What is missing?",
+      "options": [
+        "More interruption tolerance through checkpoints or restartable work",
+        "A longer network timeout only",
+        "A claim that discounted capacity cannot fail"
+      ],
+      "answer": 0,
+      "why": "Savings depend on the cost of interrupted progress as well as the hourly rate."
+    },
+    {
+      "id": "compute-fit-explain",
+      "type": "qa",
+      "q": "A service keeps the same request rate but downstream calls get slower. Why might it need more execution slots?",
+      "a": "Each request holds its slot longer, so more requests overlap even without an arrival increase.",
+      "why": "Choose compute by its execution and ownership contract."
+    },
+    {
+      "id": "compute-fit-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Reduce package size to shorten startup.",
+        "Observe fewer startup delays.",
+        "Claim this guarantees every request avoids startup."
+      ],
+      "wrong": 2,
+      "why": "Shorter startup reduces a delay but does not remove startup from every request path."
+    }
+  ]
+}

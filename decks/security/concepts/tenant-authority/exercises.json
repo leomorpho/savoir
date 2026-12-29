@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "Being logged in authorises any object reachable by ID.",
-  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "animation_todo": "Show two tenants’ invoice cabinets and a helper holding a master key. Change the caller identity, requested invoice and object-check setting. With the check enabled the helper opens only permitted drawers; an unchecked request exposes the other tenant’s invoice.",
   "exercises": [
     {
       "id": "tenant-authority-choose",

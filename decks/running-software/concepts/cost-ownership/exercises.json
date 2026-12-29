@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A monthly bill and a tagging report are sufficient cost control.",
+  "animation_todo": "Show teams creating resources and a runaway job accumulating cost. Toggle creation-time ownership requirements, shared allocation and detection interval; show prevented unowned spend and delayed budget response.",
+  "exercises": [
+    {
+      "id": "cost-ownership-choose",
+      "type": "mcq",
+      "q": "A runaway job can spend the monthly budget in hours. Which control is most directly timely?",
+      "options": [
+        "A monthly report alone",
+        "Short-interval anomaly signals and execution limits",
+        "A yearly savings review"
+      ],
+      "answer": 1,
+      "why": "A control must react on the timescale of the damage."
+    },
+    {
+      "id": "cost-ownership-explain",
+      "type": "qa",
+      "q": "How should a shared network bill be assigned when no packet-level ownership tags exist?",
+      "a": "Use an explicit allocation rule, document its limitations and give teams a consistent view of their share.",
+      "why": "Give each cost an owner, a useful unit and a timely feedback loop."
+    },
+    {
+      "id": "cost-ownership-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Require ownership tags only in a monthly report.",
+        "Find untagged resources after spending occurs.",
+        "Claim this prevents untagged resource creation."
+      ],
+      "wrong": 2,
+      "why": "After-the-fact detection does not prevent creation."
+    }
+  ]
+}

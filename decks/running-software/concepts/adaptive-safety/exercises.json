@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "If each component meets its specification, the overall operation must be safe.",
+  "animation_todo": "Show a controller acting from delayed feedback while workers compensate for a weakened defense. Change feedback delay, safety margin and authority; show locally valid actions causing an unsafe interaction.",
+  "exercises": [
+    {
+      "id": "adaptive-safety-choose",
+      "type": "mcq",
+      "q": "Every component followed its specification, but a controller used stale feedback and caused harm. What deserves analysis?",
+      "options": [
+        "The control model and interaction constraints",
+        "Only which person to punish",
+        "Only component replacement intervals"
+      ],
+      "answer": 0,
+      "why": "Correct local behavior can combine into an unsafe system action."
+    },
+    {
+      "id": "adaptive-safety-explain",
+      "type": "qa",
+      "q": "How can a known defect become accepted without an explicit decision?",
+      "a": "Repeated uneventful operation makes the deviation seem normal, while compensating work and shrinking margins become less visible.",
+      "why": "Safety depends on interactions, feedback and operating margins as well as component correctness."
+    },
+    {
+      "id": "adaptive-safety-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Notice workers repeatedly compensate for a weak defense.",
+        "Treat continued success as proof the defense is adequate.",
+        "Reduce the remaining safety margin."
+      ],
+      "wrong": 1,
+      "why": "Compensating work can hide a degraded defense while margins erode."
+    }
+  ]
+}

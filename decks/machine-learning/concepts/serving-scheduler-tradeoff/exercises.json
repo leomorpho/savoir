@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "A batch should wait for its longest request before admitting new work.",
+ "animation_todo": "Change request lengths, refill policy and prompt chunk size; show idle slots, delayed decode tokens and the first-token delay of a long new prompt.",
+ "exercises": [
+  {
+   "id": "serving-scheduler-tradeoff-choose",
+   "type": "mcq",
+   "q": "Three requests finish quickly while one continues generating. What is a benefit of iteration-level admission?",
+   "options": [
+    "It lets new requests use the freed slots",
+    "It guarantees every user’s answer finishes at once",
+    "It makes per-request histories identical"
+   ],
+   "answer": 0,
+   "why": "Refilling at iteration boundaries avoids leaving finished slots idle until the longest request completes."
+  },
+  {
+   "id": "serving-scheduler-tradeoff-explain",
+   "type": "qa",
+   "q": "Why might lowering the prefill chunk budget help current users but hurt a newly arrived long prompt?",
+   "a": "Each iteration spends less time on the new prompt, reducing decode interruptions. But processing that prompt now needs more iterations before its first output.",
+   "why": "Scheduling trades the new request’s startup delay against ongoing users’ token gaps."
+  },
+  {
+   "id": "serving-scheduler-tradeoff-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "Iteration-level admission can refill finished slots.",
+    "Separating prefill and decode eliminates all cache transfer.",
+    "Smaller prefill chunks can trade long-prompt startup for smoother ongoing decode."
+   ],
+   "wrong": 1,
+   "why": "The generated prefix cache must reach the decode workers, adding transfer and coordination cost."
+  }
+ ]
+}

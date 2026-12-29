@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A requested device change or authenticated device response proves healthy execution.",
+  "animation_todo": "Request an update while reports lag. Change report freshness, trial health and boot confirmation; show unconfirmed intent, autonomous rollback and key authentication without software-integrity proof.",
+  "exercises": [
+    {
+      "id": "fleet-state-choose",
+      "type": "mcq",
+      "q": "The last device report shows the old version after an upgrade request. What can you conclude?",
+      "options": [
+        "The upgrade is unconfirmed until a fresh report arrives",
+        "The update definitely failed",
+        "The device definitely rolled back"
+      ],
+      "answer": 0,
+      "why": "The last report may precede the requested change."
+    },
+    {
+      "id": "fleet-state-explain",
+      "type": "qa",
+      "q": "How can a device recover from a broken update when it cannot reach its operator?",
+      "a": "A bootloader can use a bounded trial and return to a preserved known-good image unless essential local checks confirm the candidate.",
+      "why": "Keep requested state separate from fresh evidence of achieved state."
+    },
+    {
+      "id": "fleet-state-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Verify a fresh signed challenge response from a device key.",
+        "Conclude the application code is uncompromised.",
+        "Consider separate software-integrity evidence."
+      ],
+      "wrong": 1,
+      "why": "Key use does not establish which application code is running."
+    }
+  ]
+}

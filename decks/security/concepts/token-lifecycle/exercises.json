@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "Locally verified tokens can always be revoked immediately.",
-  "animation_todo": "Change token lifetime, lookup policy and key overlap. Show which tokens verifiers can still accept after an account or signing-key change.",
+  "animation_todo": "Move issued tokens along a timeline toward expiry while verifiers hold cached key sets. Change token lifetime, account-disable time and key-publication overlap. Show which requests still pass offline verification and which fail after a lookup or expiry.",
   "exercises": [
     {
       "id": "token-lifecycle-choose",

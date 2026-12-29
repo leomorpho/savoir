@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "Exhaustive exploration can find a race even if the model makes it atomic.",
+ "animation_todo": "Split one atomic increment into separate read and write actions, then explore schedules to reveal a lost update.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A checker explores every state of a counter model and finds no lost update. Its increment reads and writes in one atomic action. What should be questioned first?",
+   "options": [
+    "Whether more comments change the result",
+    "Whether the model hides an implementation interleaving",
+    "Whether exhaustive checks are always useless",
+    "Whether the counter begins at zero"
+   ],
+   "answer": 1,
+   "why": "The race requires a gap between read and write; an atomic action removes that gap from the model.",
+   "id": "model-interleaving-1"
+  },
+  {
+   "type": "qa",
+   "q": "A concurrency search allows only a few preemptions and reports no failure. What can be concluded?",
+   "a": "No failure was found in the explored bound and model; schedules outside that bound remain unverified.",
+   "why": "Bounding reduces the search space and can find bugs without proving all schedules safe.",
+   "id": "model-interleaving-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A model checker returns a short data-loss trace. Which response misuses the result?",
+   "steps": [
+    "Read the precise ordering of writes and crashes.",
+    "Check whether the implementation permits that ordering.",
+    "Create a regression test from the trace where possible.",
+    "Dismiss the trace because ordinary tests have not produced it."
+   ],
+   "wrong": 3,
+   "why": "A permitted counterexample matters even if its schedule is rare in ordinary testing.",
+   "id": "model-interleaving-3"
+  }
+ ]
+}

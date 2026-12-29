@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "Fewer client requests automatically mean less server work.",
+ "animation_todo": "Change list size and nested depth to compare visible request count with database calls and downstream work.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A client is limited to one query per second, but that query can request every account and all nested orders. What protection is missing?",
+   "options": [
+    "A second global counter only",
+    "A smaller JSON indentation",
+    "A longer endpoint name",
+    "A bound on the work and result size of each query"
+   ],
+   "answer": 3,
+   "why": "Request rate alone does not bound the amount of work hidden within a request.",
+   "id": "remote-shape-1"
+  },
+  {
+   "type": "qa",
+   "q": "An export takes ten minutes. What should the initial response promise, and how can the client learn the final outcome?",
+   "a": "Promise that the job was accepted, return a stable operation identifier and status location, and expose completion or failure separately.",
+   "why": "Acceptance is not completion. A durable status resource avoids holding one connection for the entire job.",
+   "id": "remote-shape-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A screen displays fifty orders. Which claim about batching is wrong?",
+   "steps": [
+    "One customer lookup per order can create many remote trips.",
+    "Collecting customer keys can let one request fetch them together.",
+    "Sending all fifty lookups concurrently eliminates their downstream work.",
+    "The batch still needs size limits and error semantics."
+   ],
+   "wrong": 2,
+   "why": "Concurrency can overlap waiting; it does not remove calls or the load they create.",
+   "id": "remote-shape-3"
+  }
+ ]
+}

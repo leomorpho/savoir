@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A running process should receive traffic until it exits.",
+  "animation_todo": "Move instances through starting, ready and draining states. Toggle readiness and shutdown deadline; show early traffic failing and unfinished requests killed when the deadline expires.",
+  "exercises": [
+    {
+      "id": "lifecycle-probes-choose",
+      "type": "mcq",
+      "q": "A process is alive but still loading its serving data. Which decision fits?",
+      "options": [
+        "Keep it out of traffic without restarting merely for startup",
+        "Send production traffic because the process exists",
+        "Kill it on every readiness failure"
+      ],
+      "answer": 0,
+      "why": "Readiness is the contract for serving, not simply process existence."
+    },
+    {
+      "id": "lifecycle-probes-explain",
+      "type": "qa",
+      "q": "What should a worker do first when graceful termination begins?",
+      "a": "Stop accepting new work and arrange endpoint withdrawal, then finish or safely release in-flight work within the remaining deadline.",
+      "why": "Readiness controls traffic; liveness controls restart; draining controls departure."
+    },
+    {
+      "id": "lifecycle-probes-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Start a replacement instance.",
+        "Count it as serving before its readiness check passes.",
+        "Remove an old serving instance."
+      ],
+      "wrong": 1,
+      "why": "An instance is serving capacity only when it can actually serve."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "A live connection tells you which events a client received.",
+ "animation_todo": "Drop a device connection, route it to another gateway, and resume from an acknowledged sequence with duplicates and expired history.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A device reconnects to a different gateway after missing messages. Which information most directly identifies where replay should start?",
+   "options": [
+    "The device’s current wall-clock time alone",
+    "The number of gateway processes",
+    "The old socket’s port number",
+    "The last durably applied sequence in that conversation"
+   ],
+   "answer": 3,
+   "why": "A durable ordered cursor survives connections and expresses the receiver’s actual progress.",
+   "id": "resumable-stream-1"
+  },
+  {
+   "type": "qa",
+   "q": "A client acknowledges a message before saving its effect, then crashes. What can go wrong on resume?",
+   "a": "The server may resume after that message even though its effect was lost. Acknowledge at the durability point promised by the protocol.",
+   "why": "Transport arrival and durable application are different milestones.",
+   "id": "resumable-stream-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A stream retains only seven days of history. Which promise is invalid?",
+   "steps": [
+    "Clients can resume from a retained position.",
+    "Repeated delivery needs safe duplicate handling.",
+    "Every disconnected client can replay from any past position forever.",
+    "Older clients may need a fresh snapshot."
+   ],
+   "wrong": 2,
+   "why": "A cursor does not recreate history that retention has already removed.",
+   "id": "resumable-stream-3"
+  }
+ ]
+}

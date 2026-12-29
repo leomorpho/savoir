@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "Publishing a replacement makes the old contract safe to remove.",
+ "animation_todo": "Roll reader and writer versions independently and observe failures when a field is removed before its last consumer migrates.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A field is deprecated and the replacement has shipped. A monthly client still reads the old field. What blocks removal?",
+   "options": [
+    "The field name is too short",
+    "Nothing, deprecation ends compatibility",
+    "The remaining caller still depends on the old contract",
+    "Only the server version number"
+   ],
+   "answer": 2,
+   "why": "A published replacement does not move existing consumers.",
+   "id": "api-evolution-1"
+  },
+  {
+   "type": "qa",
+   "q": "An old field must disappear from responses. Which side changes first, and what evidence should precede final removal?",
+   "a": "Migrate consumers so they no longer require the field, verify their expectations and usage, then stop supplying it.",
+   "why": "Removing a producer field while consumers still need it creates a rollout incompatibility.",
+   "id": "api-evolution-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A team evaluates a new enum value. Which statement is unsafe?",
+   "steps": [
+    "Some clients reject values they do not recognize.",
+    "Consumer tests can expose assumptions about the old set.",
+    "The rollout must account for old clients.",
+    "Adding a value is always compatible because no old value was deleted."
+   ],
+   "wrong": 3,
+   "why": "Clients can exhaustively match or strictly validate the old set; additive syntax does not guarantee compatible behaviour.",
+   "id": "api-evolution-3"
+  }
+ ]
+}

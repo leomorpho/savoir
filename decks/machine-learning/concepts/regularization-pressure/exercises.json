@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "Regularization only speeds training and leaves the learned rule unchanged.",
+ "animation_todo": "Change penalty type and strength; show coefficients shrinking or disappearing, training fit worsening, and validation error first improving then worsening.",
+ "exercises": [
+  {
+   "id": "regularization-pressure-choose",
+   "type": "mcq",
+   "q": "A team wants some weak linear-model coefficients to become exactly zero. Which penalty is more suited to that aim?",
+   "options": [
+    "L1",
+    "L2",
+    "No penalty, because it always removes weak inputs"
+   ],
+   "answer": 0,
+   "why": "L1 can set weights exactly to zero. L2 generally shrinks them continuously."
+  },
+  {
+   "id": "regularization-pressure-explain",
+   "type": "qa",
+   "q": "A linear model uses meters for one measurement, then is refit using kilometers with the same unadjusted penalty. Why might its predictions change?",
+   "a": "The same effect now needs a differently sized coefficient, changing its penalty. Standardizing features or adjusting the penalty avoids penalizing equivalent effects differently.",
+   "why": "A penalty acts on numerical coefficients, whose sizes depend on units."
+  },
+  {
+   "id": "regularization-pressure-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "L1 can set some coefficients to zero.",
+    "L2 typically shrinks rather than deletes coefficients.",
+    "Increasing regularization always improves validation performance."
+   ],
+   "wrong": 2,
+   "why": "Excessive regularization suppresses real patterns and causes underfitting."
+  }
+ ]
+}

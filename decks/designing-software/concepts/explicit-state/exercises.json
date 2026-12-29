@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "A status field documents a lifecycle even if any caller can assign it.",
+ "animation_todo": "Choose competing transitions from one order state and compare unguarded setters with conditional transitions.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A five-state object has one simple allowed-transition table and little state-specific behaviour. Which representation is the clearest starting point?",
+   "options": [
+    "Five elaborate class hierarchies automatically",
+    "An enum with explicit guarded transitions",
+    "A freely writable string",
+    "A separate remote service for each state"
+   ],
+   "answer": 1,
+   "why": "A small transition table can enforce the lifecycle without adding unnecessary structure.",
+   "id": "explicit-state-1"
+  },
+  {
+   "type": "qa",
+   "q": "Payment and cancellation both read an order as open. Why is checking the status in application memory before each save insufficient?",
+   "a": "Both checks can pass before either save. Validate and change the current state atomically, rejecting the stale competing transition.",
+   "why": "A transition rule must survive concurrent callers, not just one sequential execution.",
+   "id": "explicit-state-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A cancellation endpoint is designed. Which step loses business meaning?",
+   "steps": [
+    "Expose unrestricted status assignment so callers can bypass these rules.",
+    "Check whether the current state permits cancellation.",
+    "Determine whether a refund is required.",
+    "Record the transition and required work reliably."
+   ],
+   "wrong": 0,
+   "why": "Lifecycle operations protect rules that a raw field update does not express.",
+   "id": "explicit-state-3"
+  }
+ ]
+}

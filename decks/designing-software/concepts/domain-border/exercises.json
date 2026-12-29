@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "Every team should share one universal business entity.",
+ "animation_todo": "Change what billing and support mean by customer and observe whether one shared model accumulates incompatible rules.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Billing and support disagree about which fields make a customer valid. What is the best first conclusion?",
+   "options": [
+    "Create a global singleton customer",
+    "One team must accept the other model everywhere",
+    "The meanings may belong to separate contexts with translation",
+    "Add every field to a single required record"
+   ],
+   "answer": 2,
+   "why": "Different invariants suggest distinct meanings, even when the word is the same.",
+   "id": "domain-border-1"
+  },
+  {
+   "type": "qa",
+   "q": "A legacy partner sends status codes with inconsistent meanings. How can a new service avoid spreading those meanings through its domain code?",
+   "a": "Translate and validate the partner representation at an adapter boundary, exposing the new service’s own model inward.",
+   "why": "The translation localizes the external quirks and makes their handling explicit.",
+   "id": "domain-border-2"
+  },
+  {
+   "type": "find_error",
+   "q": "Two teams share a small pricing library. Which inference is wrong?",
+   "steps": [
+    "Both rely on the library’s meanings.",
+    "A change to a shared rule may affect both teams.",
+    "Compatible changes still need verification with both uses.",
+    "Putting the rule in shared code removes the need to coordinate changes."
+   ],
+   "wrong": 3,
+   "why": "Shared policy creates shared obligations. Code reuse does not provide independent ownership.",
+   "id": "domain-border-3"
+  }
+ ]
+}

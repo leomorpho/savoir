@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "Shielding or finally makes cleanup immune to cancellation.",
+ "animation_todo": "Choose a shared deadline, shield scope and repeated cancellation; show which work survives and who still waits.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A caller awaits shield(inner_task) and is cancelled. What is the intended effect?",
+   "options": [
+    "Both tasks become immune to cancellation",
+    "The caller gets cancellation while inner_task can continue",
+    "The caller waits normally until inner_task ends"
+   ],
+   "answer": 1,
+   "why": "Shield blocks forwarding that cancellation into the inner task. It does not suppress cancellation in the caller.",
+   "id": "li-cancel-boundary-1"
+  },
+  {
+   "type": "find_error",
+   "q": "A shutdown routine handles cancellation. Which claim fails?",
+   "steps": [
+    "It asks owned tasks to cancel.",
+    "It awaits those tasks to finish cleanup.",
+    "Once cleanup starts, a second cancellation cannot interrupt an await inside it."
+   ],
+   "wrong": 2,
+   "why": "Cleanup can suspend too. Repeated cancellation can reach those waits, so cleanup needs an explicit bounded policy.",
+   "id": "li-cancel-boundary-2"
+  },
+  {
+   "type": "qa",
+   "q": "Two TaskGroup children fail with different ordinary errors. A handler uses except* ValueError. Is every failure necessarily handled?",
+   "a": "No. It handles the ValueError subgroup; failures of other types continue propagating.",
+   "why": "Exception groups retain separate failures. Matching one kind does not erase unrelated failures.",
+   "id": "li-cancel-boundary-3"
+  }
+ ]
+}

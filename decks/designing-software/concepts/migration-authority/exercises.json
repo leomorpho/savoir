@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "Rollback means flipping the read flag back.",
+ "animation_todo": "Switch write authority between two stores and attempt rollback with and without propagation of post-cutover writes.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Reads and writes moved to a new store yesterday. No writes have returned to the old store. What happens if reads flip back now?",
+   "options": [
+    "The old store becomes newer by being selected",
+    "Only latency changes",
+    "All accepted writes remain visible automatically",
+    "Yesterday’s new writes may disappear from view"
+   ],
+   "answer": 3,
+   "why": "The old store cannot serve writes it never received.",
+   "id": "migration-authority-1"
+  },
+  {
+   "type": "qa",
+   "q": "What must be established when write authority moves between stores so that both do not accept conflicting independent writes?",
+   "a": "An explicit handover barrier or ownership rule, including how in-flight writes are drained or accounted for.",
+   "why": "A single source of truth is a rule about accepted writes, not a name given to one database.",
+   "id": "migration-authority-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A migration advertises immediate rollback. Which step contradicts that promise?",
+   "steps": [
+    "Keep a verified replay path for accepted writes.",
+    "Check that old code understands the new data.",
+    "Stop all synchronization to the old store while continuing new-only writes.",
+    "Define a rollback decision window."
+   ],
+   "wrong": 2,
+   "why": "Without a return path for new writes, the old system becomes stale and cannot be selected safely.",
+   "id": "migration-authority-3"
+  }
+ ]
+}

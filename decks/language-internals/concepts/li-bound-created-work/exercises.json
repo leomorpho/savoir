@@ -1,0 +1,43 @@
+{
+ "format": "text/1",
+ "mistake": "A semaphore inside every task bounds memory as well as concurrency.",
+ "animation_todo": "Change creation limits, queue capacity and pool size; show tasks piling up before the resource.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A million tasks are created. Each first acquires Semaphore(10). What has been bounded?",
+   "options": [
+    "The number inside the protected section",
+    "The total number of task objects",
+    "The total bytes of all inputs"
+   ],
+   "answer": 0,
+   "why": "Waiting tasks still exist. The semaphore limits entry to a section, not task creation or queued input memory.",
+   "id": "li-bound-created-work-1"
+  },
+  {
+   "type": "multi_select",
+   "q": "A small database pool has thousands of waiting requests. Which changes address the cause?",
+   "options": [
+    "Bound admission before spawning work",
+    "Put a deadline on acquiring a connection",
+    "Create more tasks to improve scheduling",
+    "Use a bounded queue whose producer waits when full"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "why": "Admission and queue bounds prevent unlimited waiters. An acquisition deadline prevents spending the whole request lifetime waiting for a slot.",
+   "id": "li-bound-created-work-2"
+  },
+  {
+   "type": "qa",
+   "q": "Every permit holder awaits a helper that also needs a permit from the exhausted same semaphore. Why is progress impossible?",
+   "a": "Each holder waits for a resource that only a holder can release. Remove the nested acquisition or restructure ownership.",
+   "why": "A limit can create a deadlock if work holding capacity depends on work waiting for that same capacity.",
+   "id": "li-bound-created-work-3"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A flame graph or safe tracing hook explains all elapsed time.",
+  "animation_todo": "Run periodic CPU work followed by blocking waits. Change sampling interval and choose CPU versus off-CPU views; show missing phases and wall-clock delay absent from CPU width.",
+  "exercises": [
+    {
+      "id": "profiling-evidence-choose",
+      "type": "mcq",
+      "q": "A request is slow but its CPU samples show little activity. What is a useful next measurement?",
+      "options": [
+        "Blocked-time and wait-path analysis",
+        "Only a higher CPU quota",
+        "Assume the request was fast"
+      ],
+      "answer": 0,
+      "why": "Elapsed time can be spent waiting rather than executing."
+    },
+    {
+      "id": "profiling-evidence-explain",
+      "type": "qa",
+      "q": "What does a wide box in a CPU flame graph mean?",
+      "a": "Many sampled execution stacks include that frame, weighted by the collection method. It does not show the duration of a single invocation.",
+      "why": "Match the measurement to the time you want to explain."
+    },
+    {
+      "id": "profiling-evidence-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Sample a periodic task at exactly its own period.",
+        "Always observe the same phase.",
+        "Conclude unobserved phases consume no resources."
+      ],
+      "wrong": 2,
+      "why": "Periodic sampling can systematically miss phases of a periodic workload."
+    }
+  ]
+}

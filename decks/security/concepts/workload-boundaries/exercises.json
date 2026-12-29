@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "A container boundary makes broad runtime permissions harmless.",
-  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "animation_todo": "Show a deployer creating a worker with selectable identity badges, secret mounts and host doors. Toggle permitted selections and administration capabilities. The worker reaches every resource its effective identity and mounts permit; external admission restrictions keep forbidden options unavailable.",
   "exercises": [
     {
       "id": "workload-boundaries-choose",

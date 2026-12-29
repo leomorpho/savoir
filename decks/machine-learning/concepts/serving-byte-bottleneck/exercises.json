@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "Fewer arithmetic operations always means faster inference.",
+ "animation_todo": "Change batch size and memory bandwidth independently of arithmetic speed; show which resource determines the step and where the bottleneck changes.",
+ "exercises": [
+  {
+   "id": "serving-byte-bottleneck-choose",
+   "type": "mcq",
+   "q": "Small-batch decoding is limited by reading weights. Arithmetic becomes twice as fast, but bandwidth stays fixed. What should be expected?",
+   "options": [
+    "Nearly twice the token rate automatically",
+    "Little gain if weight traffic remains the bottleneck",
+    "The weights need no memory reads"
+   ],
+   "answer": 1,
+   "why": "Faster arithmetic cannot remove a wait for the same bytes."
+  },
+  {
+   "id": "serving-byte-bottleneck-explain",
+   "type": "qa",
+   "q": "Why can batching improve generated tokens per second without reducing the model size?",
+   "a": "Several requests reuse each loaded set of weights, doing more useful computation per weight byte. The model itself need not shrink.",
+   "why": "Weight traffic is shared across the batch, unlike each sequence’s own attention cache."
+  },
+  {
+   "id": "serving-byte-bottleneck-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "Peak arithmetic alone determines a bandwidth-bound decoder’s speed.",
+    "Batching can reuse loaded weights across requests.",
+    "Prompt processing and small-batch decode can have different bottlenecks."
+   ],
+   "wrong": 0,
+   "why": "Low arithmetic intensity can make bandwidth the limit instead of compute."
+  }
+ ]
+}

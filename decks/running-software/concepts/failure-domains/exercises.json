@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "More replicas automatically multiply reliability.",
+  "animation_todo": "Place replicas across zones and cells with a shared dependency. Fail a zone or common service and change survivor headroom; show local containment versus correlated total failure.",
+  "exercises": [
+    {
+      "id": "failure-domains-choose",
+      "type": "mcq",
+      "q": "Two replicas share one failing identity dependency. What does adding a third replica solve?",
+      "options": [
+        "Not that shared failure",
+        "Every identity outage",
+        "The need for spare capacity"
+      ],
+      "answer": 0,
+      "why": "All replicas still require the same unavailable component."
+    },
+    {
+      "id": "failure-domains-explain",
+      "type": "qa",
+      "q": "Why may two-zone service placement still fail when one zone is lost?",
+      "a": "The surviving zone may lack spare capacity or depend on supporting services and outbound paths located only in the lost zone.",
+      "why": "Redundancy protects only against failures that do not remove all alternatives."
+    },
+    {
+      "id": "failure-domains-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Place customers in independent cells.",
+        "Deploy the same broken configuration to every cell at once.",
+        "Claim cell count alone limits this failure to one cell."
+      ],
+      "wrong": 2,
+      "why": "A simultaneous common change crosses the cell boundary."
+    }
+  ]
+}

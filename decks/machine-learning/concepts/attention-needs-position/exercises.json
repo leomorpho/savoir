@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "Attention automatically knows word order because it reads the whole sentence.",
+ "animation_todo": "Swap the order of the same tokens and switch position information on or off; show attention routing and the triangular causal mask.",
+ "exercises": [
+  {
+   "id": "attention-needs-position-choose",
+   "type": "mcq",
+   "q": "A model has content-only self-attention with no position signal. What is missing for distinguishing reversed word order?",
+   "options": [
+    "More copies of identical content vectors",
+    "Information about positions",
+    "A guarantee that every high-weight token is true"
+   ],
+   "answer": 1,
+   "why": "Content similarity alone does not encode order."
+  },
+  {
+   "id": "attention-needs-position-explain",
+   "type": "qa",
+   "q": "Why can doubling a dense-attention context increase its attention work much faster than its stored key-value cache?",
+   "a": "Attention compares pairs of positions, while the cache stores a fixed set of vectors per token. Pair counts grow quadratically; cached vectors grow roughly linearly.",
+   "why": "Compute complexity and memory growth refer to different quantities."
+  },
+  {
+   "id": "attention-needs-position-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "A high attention weight proves the attended statement is true.",
+    "Queries are compared with keys to weight values.",
+    "Position information and causal masking serve different purposes."
+   ],
+   "wrong": 0,
+   "why": "Attention routes information inside the model; it is not a fact-checking guarantee."
+  }
+ ]
+}

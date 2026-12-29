@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "A runtime protocol match proves method signatures and all annotated behavior.",
+ "animation_todo": "Toggle structural presence checks, full validation and truthful or false narrowing predicates; show what each proves.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "An object passes isinstance(obj, P) for a runtime-checkable Protocol. What has that alone established?",
+   "options": [
+    "Every future return value satisfies its annotation",
+    "Every method accepts exactly the annotated arguments",
+    "The required members are present"
+   ],
+   "answer": 2,
+   "why": "Runtime protocol checks are structural presence checks. They do not replace static checking or boundary validation.",
+   "id": "li-python-type-promises-1"
+  },
+  {
+   "type": "qa",
+   "q": "Why is passing list[Manager] to code allowed to append any Employee unsafe?",
+   "a": "The code could insert a non-manager into the caller’s manager list. Use a read-only interface when mutation is unnecessary.",
+   "why": "Reading managers as employees is safe; allowing broader writes breaks the narrower list’s contract.",
+   "id": "li-python-type-promises-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A TypeIs[str] predicate receives int | str. Which implementation violates its narrowing promise?",
+   "steps": [
+    "It returns true for every string.",
+    "It returns false for every integer.",
+    "It also returns false for empty strings and lets the else branch treat them as integers."
+   ],
+   "wrong": 2,
+   "why": "TypeIs narrows both branches. Excluding valid strings from the positive classification makes the negative branch unsound.",
+   "id": "li-python-type-promises-3"
+  }
+ ]
+}

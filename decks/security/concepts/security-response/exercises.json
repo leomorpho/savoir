@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "Removing a leaked credential from source removes its authority.",
-  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "animation_todo": "Show a leaked credential copied outside a repository and an active service door. Choose revocation, history cleanup or investigation first. Cleanup removes repository text but the copied credential still opens the door until its authority is revoked.",
   "exercises": [
     {
       "id": "security-response-choose",

@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "A decision must call live dependencies to be realistic.",
+ "animation_todo": "Change input facts and run a decision without external services, then introduce an effect failure in the surrounding shell.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A tax rule receives an amount but reads the current time and customer database internally. What change best isolates its decision?",
+   "options": [
+    "Pass the relevant time and customer facts as values",
+    "Pass a database callback instead of a session",
+    "Put the same calls in a global helper",
+    "Mock every private function forever"
+   ],
+   "answer": 0,
+   "why": "Explicit facts expose the decision’s inputs and allow deterministic tests without hidden effects.",
+   "id": "pure-decision-1"
+  },
+  {
+   "type": "qa",
+   "q": "A pure rule correctly decides to charge a customer. Does this make retrying the surrounding payment operation safe? Why?",
+   "a": "No. The shell still performs a side effect and must handle ambiguous outcomes and duplicate attempts safely.",
+   "why": "Purity describes the decision, not the payment provider’s execution or the durability of its result.",
+   "id": "pure-decision-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A deletion API promises to ensure a name is absent. Which implementation violates that promise?",
+   "steps": [
+    "Return success if the name is already absent.",
+    "Catch every storage error and report success regardless of the resulting state.",
+    "Remove the name if it exists.",
+    "Preserve failures that leave the name present."
+   ],
+   "wrong": 1,
+   "why": "Defining an absent case as success is valid only when the promised state holds. Hiding an actual failed deletion is different.",
+   "id": "pure-decision-3"
+  }
+ ]
+}

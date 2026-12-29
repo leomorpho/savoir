@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "A passing model check proves the intended system and implementation are correct.",
+ "animation_todo": "Disable the trigger of a conditional property to show a vacuous pass, then enable it and validate an implementation trace.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The property says every approved transfer has sufficient funds. The model accidentally forbids approval entirely. Why is a pass weak evidence?",
+   "options": [
+    "Funds must therefore be unlimited",
+    "The triggering case never occurs, making the property vacuous",
+    "Approval is mathematically impossible in all systems",
+    "The property needs a longer name"
+   ],
+   "answer": 1,
+   "why": "The model must be able to exercise the situation whose correctness it claims.",
+   "id": "meaningful-model-1"
+  },
+  {
+   "type": "qa",
+   "q": "A verified model uses one atomic commit, but the implementation writes two files separately. What must be established before applying the model’s guarantee to the code?",
+   "a": "A valid correspondence between implementation steps and model behaviour, including the intermediate states and crash points.",
+   "why": "The implementation is not justified merely by resembling the model’s final happy-path state.",
+   "id": "meaningful-model-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A production log is checked against a specification. Which conclusion goes too far?",
+   "steps": [
+    "One accepted trace proves all future code executions satisfy the specification.",
+    "The mapping must capture the relevant implementation state changes.",
+    "A rejected trace can reveal a code or mapping defect.",
+    "An accepted trace is evidence about that observed run."
+   ],
+   "wrong": 0,
+   "why": "Trace validation covers observed behaviour; it does not exhaust every execution or compensate for missing observations.",
+   "id": "meaningful-model-3"
+  }
+ ]
+}

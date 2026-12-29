@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "Locking each account after failures defeats distributed login abuse.",
-  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "animation_todo": "Show legitimate users and many distributed sign-in attempts feeding account counters and an aggregate limiter. Change attempt distribution, compromised-password screening and sign-in method. Watch which requests are stopped and whether legitimate users become locked out.",
   "exercises": [
     {
       "id": "login-resilience-choose",

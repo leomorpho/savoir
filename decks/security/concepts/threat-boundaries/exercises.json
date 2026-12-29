@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "Adding controls without a system model guarantees depth.",
-  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "animation_todo": "Draw a data flow through two access gates sharing one identity source, beside gates with independent constraints. Change which trust dependency fails. Highlight both shared gates opening together, then show the surviving independent gate containing the request.",
   "exercises": [
     {
       "id": "threat-boundaries-choose",

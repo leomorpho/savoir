@@ -1,0 +1,75 @@
+{
+ "name": "Software::Designing Software",
+ "version": 1,
+ "note_type": "Designing Software v1",
+ "note_type_id": 1789210201,
+ "deck_id": 1789210202,
+ "concepts": [
+  "design-driver",
+  "deploy-boundary",
+  "hide-decision",
+  "domain-border",
+  "invariant-boundary",
+  "pure-decision",
+  "dependency-lifetime",
+  "wrapper-order",
+  "explicit-state",
+  "api-contract",
+  "remote-shape",
+  "api-evolution",
+  "migration-path",
+  "migration-copy",
+  "migration-authority",
+  "materialize-read",
+  "bounded-summary",
+  "search-candidates",
+  "resumable-stream",
+  "test-boundary",
+  "trustworthy-test",
+  "small-change",
+  "safety-progress",
+  "model-interleaving",
+  "meaningful-model"
+ ],
+ "subjects": {
+  "1 Boundaries": [
+   "design-driver",
+   "deploy-boundary",
+   "hide-decision",
+   "domain-border",
+   "invariant-boundary"
+  ],
+  "2 Code and Contracts": [
+   "pure-decision",
+   "dependency-lifetime",
+   "wrapper-order",
+   "explicit-state"
+  ],
+  "3 APIs": [
+   "api-contract",
+   "remote-shape",
+   "api-evolution"
+  ],
+  "4 Migrations": [
+   "migration-path",
+   "migration-copy",
+   "migration-authority"
+  ],
+  "5 Design Building Blocks": [
+   "materialize-read",
+   "bounded-summary",
+   "search-candidates",
+   "resumable-stream"
+  ],
+  "6 Delivery and Tests": [
+   "test-boundary",
+   "trustworthy-test",
+   "small-change"
+  ],
+  "7 Correctness": [
+   "safety-progress",
+   "model-interleaving",
+   "meaningful-model"
+  ]
+ }
+}

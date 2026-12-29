@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Spare compute guarantees that another workload can start.",
+  "animation_todo": "Show tasks awaiting CPU and addresses. Change subnet capacity and CPU independently; spare CPU leaves tasks waiting until addresses become available. Toggle overlapping ranges before joining networks to expose ambiguous destinations.",
+  "exercises": [
+    {
+      "id": "network-plan-choose",
+      "type": "mcq",
+      "q": "A cluster has spare CPU but cannot assign addresses to new tasks. What addresses the limit?",
+      "options": [
+        "Larger machines",
+        "More address capacity in the workload network",
+        "Longer request timeouts"
+      ],
+      "answer": 1,
+      "why": "Every task needs an address independently of its compute needs."
+    },
+    {
+      "id": "network-plan-explain",
+      "type": "qa",
+      "q": "Two disconnected networks use the same address range. Why is this a future integration risk?",
+      "a": "Routing between them cannot distinguish two destinations with the same address. Allocate disjoint ranges or use a deliberately narrower connectivity design.",
+      "why": "Plan addresses as both unique names and a finite resource."
+    },
+    {
+      "id": "network-plan-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Check CPU capacity.",
+        "Conclude spare CPU proves tasks can start.",
+        "Check available workload addresses."
+      ],
+      "wrong": 1,
+      "why": "Spare CPU does not supply a missing workload address."
+    }
+  ]
+}

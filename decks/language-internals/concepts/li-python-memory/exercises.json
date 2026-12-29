@@ -1,0 +1,43 @@
+{
+ "format": "text/1",
+ "mistake": "Deleting a Python name immediately returns its memory to the operating system.",
+ "animation_todo": "Remove names, break cycles and vary allocator occupancy; compare live objects, traced allocation and resident memory.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "del buffer runs, but another cache still refers to the same object. What happened?",
+   "options": [
+    "The object must be destroyed immediately",
+    "One reference was removed; the object remains reachable",
+    "Only its cached copy survives as independent storage"
+   ],
+   "answer": 1,
+   "why": "Names and objects are different. Another reference keeps the same object alive.",
+   "id": "li-python-memory-1"
+  },
+  {
+   "type": "multi_select",
+   "q": "Python traced allocations stay nearly flat while process RSS rises. Which remain plausible?",
+   "options": [
+    "Native extension allocations outside the traced domain",
+    "Allocator retention or fragmentation",
+    "Proof that every Python object is leaking",
+    "Memory retained by another unmeasured allocator"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "why": "RSS includes more than currently traced Python allocations. Compare the domains measured before drawing a leak conclusion.",
+   "id": "li-python-memory-2"
+  },
+  {
+   "type": "qa",
+   "q": "Why can storing an exception object retain a large request payload?",
+   "a": "Its traceback can retain frames whose local variables still reference that payload.",
+   "why": "The exception reaches more than its message: traceback and frame references can extend the lifetime of application data.",
+   "id": "li-python-memory-3"
+  }
+ ]
+}

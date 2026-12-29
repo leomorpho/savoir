@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "Fine-tuning adds a skill without affecting existing behavior.",
+ "animation_todo": "Tune a narrow task while watching both new-task and retained-task results; change replay data, update size and adapter rank.",
+ "exercises": [
+  {
+   "id": "tuning-can-forget-choose",
+   "type": "mcq",
+   "q": "A summary model is fine-tuned only on contract examples and becomes worse at code. What best explains this?",
+   "options": [
+    "Shared behavior moved toward the narrow training objective",
+    "Its context limit necessarily shrank",
+    "Its old abilities were guaranteed to be stored separately"
+   ],
+   "answer": 0,
+   "why": "A narrow loss supplies no automatic protection for unrelated abilities in shared weights."
+  },
+  {
+   "id": "tuning-can-forget-explain",
+   "type": "qa",
+   "q": "Why can freezing a large base model still leave training memory high?",
+   "a": "The frozen weights still need storage and forward computation. Activations, adapters and their training state also use memory; freezing only avoids updating the base weights.",
+   "why": "No gradient updates to a weight does not mean the weight disappears."
+  },
+  {
+   "id": "tuning-can-forget-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "A frozen base model still occupies memory.",
+    "A low-rank adapter limits the allowed update.",
+    "Freezing the base guarantees every old behavior remains unchanged."
+   ],
+   "wrong": 2,
+   "why": "An adapter changes the effective computation and can alter earlier behavior even though the base values remain frozen."
+  }
+ ]
+}

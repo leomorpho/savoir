@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Healthy infrastructure or successful status codes prove a correct user experience.",
+  "animation_todo": "Send user requests through a proxy and backend. Change wrong answers, dropped responses and denominator choice; show a healthy backend dashboard disagreeing with user outcomes.",
+  "exercises": [
+    {
+      "id": "user-slo-choose",
+      "type": "mcq",
+      "q": "An API returns successful status codes with incorrect totals. Which indicator is missing?",
+      "options": [
+        "A correctness measure for user outcomes",
+        "A CPU average only",
+        "A longer reporting interval"
+      ],
+      "answer": 0,
+      "why": "Transport success does not establish that the answer is right."
+    },
+    {
+      "id": "user-slo-explain",
+      "type": "qa",
+      "q": "Why can a backend-only availability measure miss user-visible failures?",
+      "a": "Failures can occur before or after the backend, including routing, proxies and response delivery. Observe at a boundary representing the user path.",
+      "why": "Measure the outcome users need at the boundary where they experience it."
+    },
+    {
+      "id": "user-slo-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Set a target for customer-visible successful requests.",
+        "Use CPU utilization as the only success indicator.",
+        "Conclude spare CPU proves the target is met."
+      ],
+      "wrong": 1,
+      "why": "CPU utilization is a resource signal, not an outcome measure."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "New production data are an unbiased sample just because they are recent.",
+ "animation_todo": "Change which applicants receive approval; hide rejected outcomes and compare naive retraining with logged action probabilities and limited exploration.",
+ "exercises": [
+  {
+   "id": "learning-feedback-loop-choose",
+   "type": "mcq",
+   "q": "A lender trains on repayment records only from approved applicants. What is the central limitation?",
+   "options": [
+    "Rejected applicants are known defaulters",
+    "Outcomes are observed only under the earlier approval decisions",
+    "Recent records cannot contain bias"
+   ],
+   "answer": 1,
+   "why": "The old policy selects which labels exist; repayment for rejected applicants is unobserved."
+  },
+  {
+   "id": "learning-feedback-loop-explain",
+   "type": "qa",
+   "q": "Why cannot inverse-propensity weighting evaluate an action the logging policy never took?",
+   "a": "There are no observed outcomes for that action and its logging probability is zero. Reweighting existing observations cannot invent the missing evidence.",
+   "why": "Overlap is an identification requirement, not just a way to improve precision."
+  },
+  {
+   "id": "learning-feedback-loop-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "Rejected applicants’ outcomes can be unobserved rather than negative.",
+    "Off-policy evaluation requires overlap.",
+    "Large importance weights guarantee a low-variance estimate."
+   ],
+   "wrong": 2,
+   "why": "A few heavily weighted observations can dominate the estimate and increase variance."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "Objects belong in one transaction because they are related.",
+ "animation_todo": "Move objects into or out of a versioned aggregate and compare rule violations with unrelated-edit conflicts.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Two people edit different tasks, but all thousand tasks share one version check. One save fails. What does this suggest?",
+   "options": [
+    "The tasks are not stored on disk",
+    "The consistency boundary may be broader than the invariant needs",
+    "Version checks should always be removed",
+    "Every task edit must use a separate database"
+   ],
+   "answer": 1,
+   "why": "A broad version serializes unrelated work. Split only after identifying which rules truly need atomic protection.",
+   "id": "invariant-boundary-1"
+  },
+  {
+   "type": "qa",
+   "q": "An order must never commit lines whose total exceeds approval. Why is a service that checks the total before calling public field setters insufficient on its own?",
+   "a": "Other callers can bypass the service or change the lines between checks. Enforce the invariant through the domain operation and its transactional protection.",
+   "why": "A rule enforced only by caller convention is easy to violate.",
+   "id": "invariant-boundary-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A shipping preference may catch up after an account changes. Which plan is unsound?",
+   "steps": [
+    "Assume two separate commits become atomic because an event connects them.",
+    "Commit the account change and a durable event together.",
+    "Deliver the event to the preference owner.",
+    "Make handling a repeated event safe."
+   ],
+   "wrong": 0,
+   "why": "Events coordinate separate transactions over time; they do not turn them into one transaction.",
+   "id": "invariant-boundary-3"
+  }
+ ]
+}

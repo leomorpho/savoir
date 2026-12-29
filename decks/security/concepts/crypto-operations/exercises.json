@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "Choosing a sound algorithm completes cryptographic engineering.",
-  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "animation_todo": "Show old and new record formats moving toward readers with different supported versions, alongside a server certificate chain. Change migration order, reader upgrades and missing intermediates. Compatible readers open records; fresh strict clients stop at incomplete certificate chains.",
   "exercises": [
     {
       "id": "crypto-operations-choose",

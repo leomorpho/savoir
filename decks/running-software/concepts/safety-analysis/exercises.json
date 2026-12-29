@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A single risk score or more redundancy proves a system is safe.",
+  "animation_todo": "Combine component failures in a fault tree. Toggle a shared cause, sensor voting rule and dormant-test interval; show common failure, false trips and longer hidden exposure.",
+  "exercises": [
+    {
+      "id": "safety-analysis-choose",
+      "type": "mcq",
+      "q": "A fault tree has a minimal cut set containing one valve. What does that reveal?",
+      "options": [
+        "That valve alone can produce the modeled loss",
+        "All other failures are impossible",
+        "The overall failure rate is known exactly"
+      ],
+      "answer": 0,
+      "why": "A single-event cut set identifies a single-point path to loss."
+    },
+    {
+      "id": "safety-analysis-explain",
+      "type": "qa",
+      "q": "Why may two independently implemented programs still fail together?",
+      "a": "They can share requirements, assumptions, algorithms or difficult input conditions. Separate code authorship does not establish independent failures.",
+      "why": "Examine failure structure and consequences before reducing risk to a score."
+    },
+    {
+      "id": "safety-analysis-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Multiply severity, likelihood and detectability ratings.",
+        "Place a catastrophic hazard below a minor one.",
+        "Conclude the ranking removes the need to review catastrophic outcomes."
+      ],
+      "wrong": 2,
+      "why": "A score can hide catastrophic consequences and cannot replace explicit hazard review."
+    }
+  ]
+}

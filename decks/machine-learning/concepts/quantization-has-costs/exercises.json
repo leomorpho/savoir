@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "Quarter-sized weights guarantee four times the inference speed.",
+ "animation_todo": "Change precision, outlier size and whether execution is bandwidth- or compute-limited; show rounded values merging and time remaining in other stages.",
+ "exercises": [
+  {
+   "id": "quantization-has-costs-choose",
+   "type": "mcq",
+   "q": "Only weights are quantized. Which claim follows without another change?",
+   "options": [
+    "The attention cache also shrinks proportionally",
+    "Stored weight bytes decrease",
+    "Every matrix multiplication becomes four times faster"
+   ],
+   "answer": 1,
+   "why": "Weight-only quantization changes weight representation; other tensors and arithmetic may remain at higher precision."
+  },
+  {
+   "id": "quantization-has-costs-explain",
+   "type": "qa",
+   "q": "Why can one extreme activation damage the precision of ordinary small activations?",
+   "a": "If they share a scale, covering the extreme range spreads the limited quantization levels far apart. Distinct small values can then round to the same level.",
+   "why": "A shared numerical range determines resolution for every value using that scale."
+  },
+  {
+   "id": "quantization-has-costs-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "Weight-only quantization need not shrink the cache.",
+    "A shared outlier scale can collapse nearby small values.",
+    "A fourfold reduction in weight bytes guarantees fourfold end-to-end speedup."
+   ],
+   "wrong": 2,
+   "why": "Only part of the execution cost changed, so other costs limit end-to-end speedup."
+  }
+ ]
+}

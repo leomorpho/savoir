@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "A public-looking URL proves the connection is safe.",
-  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "animation_todo": "Show a preview worker connecting to a public site, a redirect and an internal service. Change redirect destination, connection-time validation and egress permissions. The connection either stops at the network boundary or reaches an unintended internal destination.",
   "exercises": [
     {
       "id": "outbound-boundary-choose",

@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "Splitting code into services automatically creates independence.",
+ "animation_todo": "Toggle a shared table and required remote call, then change one service and watch which others must release or remain available.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Three services deploy separately, but each writes the same table and assumes its columns. A column must be renamed. What most limits independent deployment?",
+   "options": [
+    "The shared schema is an unversioned contract",
+    "There are too few service names",
+    "Their repositories need separate owners",
+    "The processes use different languages"
+   ],
+   "answer": 0,
+   "why": "Deployment packaging does not remove data-contract coupling.",
+   "id": "deploy-boundary-1"
+  },
+  {
+   "type": "qa",
+   "q": "A small team is still discovering its domain and has no need to scale parts separately. Why can enforced modules in one deployment be a better start than many services?",
+   "a": "They preserve clear boundaries while keeping local calls, easier transactions and fewer operating responsibilities.",
+   "why": "Distribution has a cost. Uncertain boundaries are cheaper to change before every boundary becomes a network contract.",
+   "id": "deploy-boundary-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A team evaluates an asynchronous boundary. Which claim fails?",
+   "steps": [
+    "A consumer can process work after the producer has finished.",
+    "Using events makes end-to-end failure handling disappear.",
+    "The producer need not wait for the consumer on every request.",
+    "Workflow completion and recovery still need explicit ownership."
+   ],
+   "wrong": 1,
+   "why": "Events move coordination across time; they do not remove business steps or failures.",
+   "id": "deploy-boundary-3"
+  }
+ ]
+}

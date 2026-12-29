@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "Blocking cross-origin reads blocks cross-origin actions.",
-  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "animation_todo": "Show a browser with a session-cookie jar, an unrelated page and an account server. Toggle automatic cookie attachment, request-forgery checks and response-reading permission. Requests can reach the server without readable responses; the action gate shows which changes actually execute.",
   "exercises": [
     {
       "id": "browser-ambient-authority-choose",

@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Pre-aggregated dashboards can answer every future incident question.",
+  "animation_todo": "Generate successful, failed and unfinished requests with contextual events. Toggle discarded dimensions, completion-only logging and high-cardinality labels; show lost diagnostic distinctions and growing series count.",
+  "exercises": [
+    {
+      "id": "diagnostic-evidence-choose",
+      "type": "mcq",
+      "q": "A latency dashboard worsens only for a subset whose identity was discarded. What would help future investigations?",
+      "options": [
+        "Bounded structured events carrying relevant context",
+        "More copies of the same aggregate",
+        "Removing failure records"
+      ],
+      "answer": 0,
+      "why": "Aggregation cannot recover dimensions it discarded."
+    },
+    {
+      "id": "diagnostic-evidence-explain",
+      "type": "qa",
+      "q": "Why can adding a customer identifier as a metric label be expensive?",
+      "a": "Each distinct label combination can create a separate series, multiplying storage and processing even when the number of metric names stays small.",
+      "why": "Retain enough contextual evidence to connect symptoms to causes."
+    },
+    {
+      "id": "diagnostic-evidence-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Collect events only after successful completion.",
+        "Investigate requests that never completed.",
+        "Assume the event set includes every attempted request."
+      ],
+      "wrong": 2,
+      "why": "Completion-only events omit attempted work that never completed."
+    }
+  ]
+}

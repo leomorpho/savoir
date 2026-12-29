@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "A shared permanent credential is operationally simpler and equally safe.",
-  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "animation_todo": "Show three workers holding distinct expiring badges beside a shared-badge alternative. Change badge lifetime, granted doors and which badge leaks. Revoke the leaked badge and watch which workers retain access and whether the leaked badge can renew.",
   "exercises": [
     {
       "id": "credential-scope-choose",

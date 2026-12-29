@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "An API is just a convenient view of internal fields.",
+ "animation_todo": "Change a retry, stale version or malformed input and see the contractually promised effect and error response.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Deleting an existing resource returns success; an identical retry reports that it is absent. Does the different response prove the operation is not idempotent?",
+   "options": [
+    "No, the intended effect can still be the same",
+    "Yes, absence must recreate it",
+    "Only if the resource had a numeric ID",
+    "Yes, every byte must match"
+   ],
+   "answer": 0,
+   "why": "Idempotence concerns the repeated effect, not identical response text or status.",
+   "id": "api-contract-1"
+  },
+  {
+   "type": "qa",
+   "q": "Two clients edit version 8. One saves first. What should the other send, and what should happen when it is stale?",
+   "a": "Make its write conditional on version 8. Reject the stale update so the client can reread and resolve the conflict.",
+   "why": "A version condition prevents a stale replacement from silently erasing the first change.",
+   "id": "api-contract-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A client handles failures. Which design creates an unstable dependency?",
+   "steps": [
+    "Branch on a documented machine-readable error code.",
+    "Parse the exact English description to decide whether to retry.",
+    "Show a human description for diagnosis.",
+    "Respect a server’s retry timing guidance."
+   ],
+   "wrong": 1,
+   "why": "Human wording is not a stable protocol field and may change without changing the error meaning.",
+   "id": "api-contract-3"
+  }
+ ]
+}

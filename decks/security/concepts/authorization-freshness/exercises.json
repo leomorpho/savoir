@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "A once-correct cached permission remains correct for new content.",
-  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "animation_todo": "Place membership snapshots and documents on a shared timeline. Remove one viewer, then publish a document. Change cache age and minimum policy version. A stale allow exposes the new document unless the version gate waits for a sufficiently fresh decision.",
   "exercises": [
     {
       "id": "authorization-freshness-choose",

@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "A better offline score is enough to release a model everywhere.",
+ "animation_todo": "Choose offline replay, shadow or canary; show which observations become available and a subgroup regression hidden by the overall score.",
+ "exercises": [
+  {
+   "id": "ml-release-evidence-choose",
+   "type": "mcq",
+   "q": "A shadow model runs on live requests but users never see its recommendations. What cannot this establish?",
+   "options": [
+    "Its runtime on live-shaped inputs",
+    "How users respond to its recommendations",
+    "How its outputs differ from the current model"
+   ],
+   "answer": 1,
+   "why": "User response requires exposing outputs; shadow execution deliberately avoids that effect."
+  },
+  {
+   "id": "ml-release-evidence-explain",
+   "type": "qa",
+   "q": "A model improves overall accuracy but harms a small, expensive failure category. What evidence should guide release?",
+   "a": "Inspect that category’s impact and uncertainty, the intended use and live outcomes, rather than accepting the average alone. A limited monitored exposure may provide additional evidence.",
+   "why": "An average does not express the cost or acceptability of every slice’s failures."
+  },
+  {
+   "id": "ml-release-evidence-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "Improving the producer model’s ranking makes downstream score contracts irrelevant.",
+    "Shadow outputs cannot measure user response when they are never shown.",
+    "Averages can hide important subgroup regressions."
+   ],
+   "wrong": 0,
+   "why": "An undeclared or ignored consumer can break when the score meaning shifts, even if the producer improves its own metric."
+  }
+ ]
+}

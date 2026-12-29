@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A device may safely perform any previously authorized action while disconnected.",
+  "animation_todo": "Disconnect a device collecting samples and executing commands. Change permission expiry, alarm reserve and overflow policy; show stale actions refused and critical events preserved or lost.",
+  "exercises": [
+    {
+      "id": "edge-autonomy-choose",
+      "type": "mcq",
+      "q": "A disconnected device has a cached grant with no expiry. May it assume permission is still current forever?",
+      "options": [
+        "No; revocation and shared state need a defined bounded offline policy",
+        "Yes; signatures prevent all later revocation",
+        "Yes if it uploads an audit log later"
+      ],
+      "answer": 0,
+      "why": "Past authorization does not establish present permission."
+    },
+    {
+      "id": "edge-autonomy-explain",
+      "type": "qa",
+      "q": "A device buffer has a size limit. What else must be defined for a long outage?",
+      "a": "Retention, durability and overflow behavior, including how important events are protected when routine data fills storage.",
+      "why": "Define which decisions remain valid without fresh shared state."
+    },
+    {
+      "id": "edge-autonomy-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Require raw camera frames to stay on site.",
+        "Send them to a remote model through encryption.",
+        "Claim encryption satisfies the on-site placement rule."
+      ],
+      "wrong": 2,
+      "why": "Encryption protects transport confidentiality, not the geographic location of processing."
+    }
+  ]
+}

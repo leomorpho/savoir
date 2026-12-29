@@ -1,0 +1,63 @@
+{
+ "name": "Software::Machine Learning",
+ "version": 1,
+ "note_type": "Machine Learning v1",
+ "note_type_id": 1789210501,
+ "deck_id": 1789210502,
+ "concepts": [
+  "loss-is-a-choice",
+  "training-is-not-generalization",
+  "regularization-pressure",
+  "feature-space-distance",
+  "evaluation-selection",
+  "prediction-time-data",
+  "rare-positive-alerts",
+  "probabilities-are-not-decisions",
+  "gradient-paths",
+  "ensemble-shared-error",
+  "tokens-are-pieces",
+  "attention-needs-position",
+  "next-token-not-truth",
+  "model-scale-budget",
+  "tuning-can-forget",
+  "serving-byte-bottleneck",
+  "generation-cache-budget",
+  "serving-scheduler-tradeoff",
+  "quantization-has-costs",
+  "ml-release-evidence",
+  "ml-drift-is-a-signal",
+  "learning-feedback-loop"
+ ],
+ "subjects": {
+  "1 Learning from data": [
+   "loss-is-a-choice",
+   "training-is-not-generalization",
+   "regularization-pressure",
+   "feature-space-distance",
+   "evaluation-selection",
+   "prediction-time-data",
+   "rare-positive-alerts",
+   "probabilities-are-not-decisions"
+  ],
+  "2 Models and language": [
+   "gradient-paths",
+   "ensemble-shared-error",
+   "tokens-are-pieces",
+   "attention-needs-position",
+   "next-token-not-truth",
+   "model-scale-budget",
+   "tuning-can-forget"
+  ],
+  "3 Serving models": [
+   "serving-byte-bottleneck",
+   "generation-cache-budget",
+   "serving-scheduler-tradeoff",
+   "quantization-has-costs"
+  ],
+  "4 Production learning": [
+   "ml-release-evidence",
+   "ml-drift-is-a-signal",
+   "learning-feedback-loop"
+  ]
+ }
+}

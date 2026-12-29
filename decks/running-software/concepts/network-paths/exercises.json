@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A public address or an inbound rule alone makes a service reachable.",
+  "animation_todo": "Send a request and reply across routes and stateless rules. Toggle each direction and outbound translation; show replies blocked by a missing return rule and unsolicited inbound traffic rejected.",
+  "exercises": [
+    {
+      "id": "network-paths-choose",
+      "type": "mcq",
+      "q": "A stateless filter admits a request but blocks the response port. What happens?",
+      "options": [
+        "The request always succeeds because inbound was allowed",
+        "The response is blocked",
+        "Translation bypasses the filter"
+      ],
+      "answer": 1,
+      "why": "Each direction is independently checked by a stateless filter."
+    },
+    {
+      "id": "network-paths-explain",
+      "type": "qa",
+      "q": "A private worker can download updates through outbound translation. Can an unrelated internet client initiate a connection to it?",
+      "a": "Not merely because translation exists. Inbound service access needs an explicit supported path and rules.",
+      "why": "Reachability requires routing, addressing and permission in both directions."
+    },
+    {
+      "id": "network-paths-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Observe spare bandwidth.",
+        "Rule out translation exhaustion because bandwidth is spare.",
+        "Inspect connection and source-port pressure."
+      ],
+      "wrong": 1,
+      "why": "Translation can exhaust connection mappings without exhausting bandwidth."
+    }
+  ]
+}

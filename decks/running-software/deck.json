@@ -1,0 +1,81 @@
+{
+  "name": "Software::Running Software",
+  "version": 1,
+  "note_type": "Running Software v1",
+  "note_type_id": 1789210101,
+  "deck_id": 1789210102,
+  "concepts": [
+    "network-plan",
+    "network-paths",
+    "network-boundaries",
+    "connection-routing",
+    "name-and-edge",
+    "compute-fit",
+    "capacity-delay",
+    "lifecycle-probes",
+    "release-safety",
+    "cost-units",
+    "commitments",
+    "cost-ownership",
+    "user-slo",
+    "budget-action",
+    "red-use",
+    "diagnostic-evidence",
+    "failure-domains",
+    "recovery-targets",
+    "recovery-copies",
+    "recovery-chain",
+    "performance-cpu-memory",
+    "performance-io",
+    "performance-network",
+    "profiling-evidence",
+    "safety-analysis",
+    "adaptive-safety",
+    "edge-autonomy",
+    "fleet-state"
+  ],
+  "subjects": {
+    "1 Networks": [
+      "network-plan",
+      "network-paths",
+      "network-boundaries",
+      "connection-routing",
+      "name-and-edge"
+    ],
+    "2 Compute and Delivery": [
+      "compute-fit",
+      "capacity-delay",
+      "lifecycle-probes",
+      "release-safety"
+    ],
+    "3 Costs": [
+      "cost-units",
+      "commitments",
+      "cost-ownership"
+    ],
+    "4 Observability": [
+      "user-slo",
+      "budget-action",
+      "red-use",
+      "diagnostic-evidence"
+    ],
+    "5 Reliability and Recovery": [
+      "failure-domains",
+      "recovery-targets",
+      "recovery-copies",
+      "recovery-chain"
+    ],
+    "6 Systems Performance": [
+      "performance-cpu-memory",
+      "performance-io",
+      "performance-network",
+      "profiling-evidence"
+    ],
+    "7 Safety and Fleets": [
+      "safety-analysis",
+      "adaptive-safety",
+      "edge-autonomy",
+      "fleet-state"
+    ]
+  }
+}

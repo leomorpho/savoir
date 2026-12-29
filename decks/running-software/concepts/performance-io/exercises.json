@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A completed write or direct I/O guarantees safely stored data.",
+  "animation_todo": "Write into a dirty-page buffer and storage. Change writeback capacity, direct I/O and synchronization results; show blocking at the dirty limit and acceptance without guaranteed durability.",
+  "exercises": [
+    {
+      "id": "performance-io-choose",
+      "type": "mcq",
+      "q": "A direct I/O write completes. What can you infer about crash durability?",
+      "options": [
+        "Only what the actual synchronization and device contract guarantees",
+        "It is always durable because caching was bypassed",
+        "Every previous write is durable too"
+      ],
+      "answer": 0,
+      "why": "Cache bypass and stable-storage persistence are distinct."
+    },
+    {
+      "id": "performance-io-explain",
+      "type": "qa",
+      "q": "Why can buffered writes suddenly block after running quickly?",
+      "a": "Dirty data has accumulated until writeback limits make writers wait for storage to catch up.",
+      "why": "Separate accepting a write, completing an I/O and making data durable."
+    },
+    {
+      "id": "performance-io-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Observe a failed file synchronization.",
+        "Retry and receive success.",
+        "Assume this proves every previously failed byte was safely rewritten."
+      ],
+      "wrong": 2,
+      "why": "A successful retry does not necessarily repair data lost during a previous synchronization failure."
+    }
+  ]
+}

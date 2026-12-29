@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "Encrypting a database protects it even when every reader can obtain its keys.",
-  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "animation_todo": "Show a payload locked by a data key, that key inside a wrapping-key vault, and readers with separate storage and unwrap badges. Toggle each badge and key version. Ciphertext access alone reveals nothing; combined access recovers the payload, while rotation leaves old records tied to their versions.",
   "exercises": [
     {
       "id": "key-custody-choose",

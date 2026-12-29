@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "Every await gives the event loop a turn.",
+ "animation_todo": "Change cache hits to pending reads and choose default or eager task start; show exactly when the caller yields.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "An async cache lookup always returns immediately. A task awaits it repeatedly while processing a large list. Why is the heartbeat task late?",
+   "options": [
+    "The word await does not force a suspension",
+    "The heartbeat must be on another process",
+    "Cache hits cancel timers"
+   ],
+   "answer": 0,
+   "why": "An immediate result lets the current task continue. The event loop gets control only at a real suspension or completion.",
+   "id": "li-real-pause-1"
+  },
+  {
+   "type": "find_error",
+   "q": "An eager task factory is enabled. Which claim is wrong?",
+   "steps": [
+    "The new coroutine can run inside create_task.",
+    "It can finish before create_task returns.",
+    "This makes its initial computation run on a second thread."
+   ],
+   "wrong": 2,
+   "why": "Eager start changes when the same loop thread runs the coroutine, not how many threads execute it.",
+   "id": "li-real-pause-2"
+  },
+  {
+   "type": "qa",
+   "q": "A loop of tiny cache-only operations needs to let other ready tasks run. What change helps, and what would you do for heavy CPU work?",
+   "a": "Yield periodically, for example with asyncio.sleep(0). Move heavy CPU work off the loop, often to a process pool.",
+   "why": "A deliberate suspension helps responsiveness; it does not add computing capacity.",
+   "id": "li-real-pause-3"
+  }
+ ]
+}

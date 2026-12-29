@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A synchronous replica or a successful snapshot proves recoverability.",
+  "animation_todo": "Create a backup while data and log volumes change. Toggle coordinated capture, protected history and key availability; show valid restores, copied deletes and unreadable encrypted copies.",
+  "exercises": [
+    {
+      "id": "recovery-copies-choose",
+      "type": "mcq",
+      "q": "An operator deletes data and the synchronous replica immediately matches. What protection was absent?",
+      "options": [
+        "An earlier protected recovery point",
+        "A faster replication link",
+        "A larger connection pool"
+      ],
+      "answer": 0,
+      "why": "Replication preserves current state, including destructive mistakes."
+    },
+    {
+      "id": "recovery-copies-explain",
+      "type": "qa",
+      "q": "All backups use one encryption key that is destroyed. What does the number of backup copies change?",
+      "a": "It does not restore decryptability. Key availability and independent recovery access limit every encrypted copy.",
+      "why": "A recovery copy must survive the failure, remain internally consistent and be usable with available keys."
+    },
+    {
+      "id": "recovery-copies-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Snapshot data and log volumes independently while writes continue.",
+        "Observe both snapshots completed.",
+        "Conclude their combined database state must be recoverable."
+      ],
+      "wrong": 2,
+      "why": "Independent snapshots can capture data and log states that never formed a valid recovery point."
+    }
+  ]
+}

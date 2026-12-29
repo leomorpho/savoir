@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "A low false-positive rate means almost every alert is correct.",
+ "animation_todo": "Change how common the event is while keeping detection rates fixed; show the true and false alerts entering the same review queue.",
+ "exercises": [
+  {
+   "id": "rare-positive-alerts-choose",
+   "type": "mcq",
+   "q": "A detector has unchanged recall and false-positive rate, but the event becomes much rarer. What normally happens to precision?",
+   "options": [
+    "It improves automatically",
+    "It falls",
+    "It must stay fixed"
+   ],
+   "answer": 1,
+   "why": "Fewer true positives compete with false alarms from a larger negative population."
+  },
+  {
+   "id": "rare-positive-alerts-explain",
+   "type": "qa",
+   "q": "Why can a high ROC ranking score fail to tell an operations team whether its alerts are useful?",
+   "a": "It does not establish precision at the chosen threshold and real event prevalence. Many false alerts can arise from a very large negative population.",
+   "why": "Ranking quality and the composition of an actual alert queue are different properties."
+  },
+  {
+   "id": "rare-positive-alerts-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "Recall counts caught events among actual positives.",
+    "Precision measures true events among alerts.",
+    "Precision on an artificially enriched positive set transfers unchanged to production."
+   ],
+   "wrong": 2,
+   "why": "Artificially common positives inflate the share of alerts that are true positives."
+  }
+ ]
+}

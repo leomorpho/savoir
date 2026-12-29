@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Equal numbers of connections or requests mean equal backend load.",
+  "animation_todo": "Keep old client connections attached to backends while adding a new backend. Switch from connection to request routing and vary request costs; show skewed queues despite equal counts.",
+  "exercises": [
+    {
+      "id": "connection-routing-choose",
+      "type": "mcq",
+      "q": "New backends receive little work while old clients keep multiplexed connections open. Why?",
+      "options": [
+        "Old connections remain assigned to old backends",
+        "The new backends must be out of addresses",
+        "Round robin always balances work"
+      ],
+      "answer": 0,
+      "why": "Connection assignment can outlive many requests."
+    },
+    {
+      "id": "connection-routing-explain",
+      "type": "qa",
+      "q": "Two backends receive equal request counts, but one queues badly. What should you investigate before adding another balancer?",
+      "a": "Compare request cost, active work and backend capacity. Equal counts do not show equal load.",
+      "why": "A balancing unit is useful only when it tracks the work that consumes capacity."
+    },
+    {
+      "id": "connection-routing-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Check a shared database from every backend health probe.",
+        "Remove every backend when that database stalls.",
+        "Conclude the remaining pool will serve unaffected requests normally."
+      ],
+      "wrong": 2,
+      "why": "An empty pool cannot serve even requests that do not need the failed shared dependency."
+    }
+  ]
+}

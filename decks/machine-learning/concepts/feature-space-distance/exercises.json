@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "Extra input columns can only help because the model can ignore them.",
+ "animation_todo": "Change a feature unit or add irrelevant dimensions; show nearest neighbors move while an order-based tree split stays put.",
+ "exercises": [
+  {
+   "id": "feature-space-distance-choose",
+   "type": "mcq",
+   "q": "A nearest-neighbor predictor changes after dollars become cents in one unscaled column. What happened?",
+   "options": [
+    "The labels became invalid",
+    "That column now dominates the distance more strongly",
+    "Nearest-neighbor models are invariant to every unit change"
+   ],
+   "answer": 1,
+   "why": "Distance depends on relative numerical scales. A unit change can change which examples count as nearest."
+  },
+  {
+   "id": "feature-space-distance-explain",
+   "type": "qa",
+   "q": "Why can many irrelevant input dimensions hurt a neighborhood-based predictor even though none carries false labels?",
+   "a": "They alter distances and make samples sparse in the enlarged space. Nearby cases become harder to find without widening the neighborhood.",
+   "why": "Irrelevance does not mean geometrical harmlessness."
+  },
+  {
+   "id": "feature-space-distance-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "Feature units can change Euclidean nearest neighbors.",
+    "A kernel avoids explicitly listing lifted-space coordinates.",
+    "An implicit feature space makes training cost independent of sample count."
+   ],
+   "wrong": 2,
+   "why": "Implicit features save one kind of work, but pairwise matrices can still grow quadratically in the number of examples."
+  }
+ ]
+}

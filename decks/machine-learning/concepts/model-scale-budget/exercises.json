@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "The largest affordable model is always the most economical choice.",
+ "animation_todo": "Allocate a fixed training budget between model size and data, then increase expected serving demand to show a smaller, longer-trained model becoming cheaper overall.",
+ "exercises": [
+  {
+   "id": "model-scale-budget-choose",
+   "type": "mcq",
+   "q": "Two models meet the same quality target. The smaller cost more to train but costs less per request. When can it be cheaper overall?",
+   "options": [
+    "When enough future requests repay the extra training",
+    "Never, training cost decides everything",
+    "Only when it uses no inference compute"
+   ],
+   "answer": 0,
+   "why": "Training is paid up front, whereas per-request savings accumulate over serving demand."
+  },
+  {
+   "id": "model-scale-budget-explain",
+   "type": "qa",
+   "q": "Why is adding repeated low-quality text not guaranteed to produce the gain suggested by a data scaling trend?",
+   "a": "The trend depends on the quality and distribution of the measured data. Duplicates and poor examples can add little useful signal or amplify bad patterns.",
+   "why": "Token count is an incomplete description of training evidence."
+  },
+  {
+   "id": "model-scale-budget-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "Training and inference both contribute to lifetime cost.",
+    "A scaling trend measured in one range determines every deployment’s optimum.",
+    "Duplicate low-quality tokens need not match the value of new evidence."
+   ],
+   "wrong": 1,
+   "why": "Empirical loss trends do not fix the optimum for all datasets or account for repeated serving cost."
+  }
+ ]
+}

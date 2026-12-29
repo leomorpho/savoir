@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "A caller timing out automatically stops the goroutine it started.",
+ "animation_todo": "Let the receiver leave early; compare unbuffered sends, a one-result buffer and cancellation-aware worker exit.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A caller times out and leaves. Its worker later sends one result on an unbuffered channel. What can happen?",
+   "options": [
+    "The runtime cancels the worker automatically",
+    "The caller receives it after returning",
+    "The worker blocks forever with no receiver"
+   ],
+   "answer": 2,
+   "why": "Goroutine lifetimes are independent. Returning from the receiver does not unblock a send that now has no partner.",
+   "id": "li-go-worker-exit-1"
+  },
+  {
+   "type": "qa",
+   "q": "Why can a one-element result buffer solve the abandoned-send problem without solving the abandoned-work problem?",
+   "a": "It lets one send finish without a receiver. The worker still runs its computation unless that computation cooperates with cancellation.",
+   "why": "Communication capacity and the lifetime of the underlying work are different controls.",
+   "id": "li-go-worker-exit-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A server begins graceful shutdown. Which inference is wrong?",
+   "steps": [
+    "The listener closes.",
+    "The serve call returns.",
+    "Therefore all active handlers have completed and main can immediately return."
+   ],
+   "wrong": 2,
+   "why": "The shutdown operation may still be waiting for handlers. Main must wait for that completion explicitly.",
+   "id": "li-go-worker-exit-3"
+  }
+ ]
+}

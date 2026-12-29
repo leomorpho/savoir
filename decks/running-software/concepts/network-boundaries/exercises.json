@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Connecting networks automatically provides every desired route without new risks.",
+  "animation_todo": "Draw three networks with peering links. Switch to a transit hub or one-service endpoint; show which destinations become reachable and which shared dependency or per-byte charge appears.",
+  "exercises": [
+    {
+      "id": "network-boundaries-choose",
+      "type": "mcq",
+      "q": "A can reach B through peering; B can reach C through peering. What can A assume?",
+      "options": [
+        "It can automatically reach C",
+        "It needs a supported forwarding design to reach C",
+        "C becomes publicly reachable"
+      ],
+      "answer": 1,
+      "why": "Pairwise reachability does not establish transit forwarding."
+    },
+    {
+      "id": "network-boundaries-explain",
+      "type": "qa",
+      "q": "A vendor needs to expose one API to customers whose private ranges overlap. Why consider service endpoints?",
+      "a": "They expose the required service without demanding broad, unambiguous routing among all customer networks.",
+      "why": "Choose the smallest connectivity boundary that serves the need."
+    },
+    {
+      "id": "network-boundaries-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Use a dedicated circuit.",
+        "Treat its private path as proof of encryption.",
+        "Check confidentiality requirements separately."
+      ],
+      "wrong": 1,
+      "why": "Private transport does not by itself provide encryption."
+    }
+  ]
+}

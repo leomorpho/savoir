@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "A small atomic-looking field is safe to share without synchronization.",
+ "animation_todo": "Toggle a plain flag, atomic flag and channel handshake; show ordering edges between writes and reads.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "One goroutine fills a result then atomically stores ready=true. Another observes that store with an atomic load and reads the result. No later writes occur. Why can this be safe?",
+   "options": [
+    "A boolean always synchronizes ordinary memory",
+    "All fields become atomic after one atomic store",
+    "The observing atomic operation publishes the earlier writes"
+   ],
+   "answer": 2,
+   "why": "The synchronization orders prior writes before the observing reader. It does not turn every ordinary access into an atomic operation.",
+   "id": "li-go-publication-1"
+  },
+  {
+   "type": "find_error",
+   "q": "A shared configuration is changed concurrently. Which claim is wrong?",
+   "steps": [
+    "It fits in machine-word fields.",
+    "So ordinary reads need no synchronization.",
+    "A lock can order a complete update and read."
+   ],
+   "wrong": 1,
+   "why": "Word-sized access does not establish a happens-before relationship or make multiple fields a consistent snapshot.",
+   "id": "li-go-publication-2"
+  },
+  {
+   "type": "qa",
+   "q": "An atomic flag publishes a result. The writer then continues modifying that result while readers use it. Does the initial publication protect those later writes?",
+   "a": "No. Freeze the result after publication or synchronize subsequent mutations too.",
+   "why": "Publication orders what happened before it; it does not grant perpetual protection to future changes.",
+   "id": "li-go-publication-3"
+  }
+ ]
+}

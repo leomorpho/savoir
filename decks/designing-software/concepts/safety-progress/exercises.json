@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "A system is correct if it never reaches a bad state.",
+ "animation_todo": "Change scheduling fairness and recurring failures, comparing safety preservation with completion and permanent recovery.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A queue never delivers a job twice because it never delivers any job. Which conclusion is correct?",
+   "options": [
+    "Liveness and safety mean the same thing",
+    "No property can be checked",
+    "It satisfies every correctness requirement",
+    "A safety claim may hold while progress fails"
+   ],
+   "answer": 3,
+   "why": "Avoiding duplicate delivery does not imply eventual delivery.",
+   "id": "safety-progress-1"
+  },
+  {
+   "type": "qa",
+   "q": "A loop returns the right result whenever it returns, but can run forever for a permitted input. What is missing from a total-correctness argument?",
+   "a": "A termination argument for every input satisfying the precondition.",
+   "why": "Partial correctness makes a conditional claim about the result; total correctness also requires completion.",
+   "id": "safety-progress-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A service repeatedly recovers and then fails again. Which statement is unjustified?",
+   "steps": [
+    "It becomes healthy again and again.",
+    "Its healthy periods may all be temporary.",
+    "Recurring health proves that eventually it stays healthy forever.",
+    "A stronger promise could require permanent health after some point."
+   ],
+   "wrong": 2,
+   "why": "Repeated recurrence does not imply eventual stability.",
+   "id": "safety-progress-3"
+  }
+ ]
+}

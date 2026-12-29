@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "An error budget is just a report and short-window threshold alerts are enough.",
+  "animation_todo": "Run a traffic timeline through an error budget. Change peak traffic, incident duration and short/long alert windows; show fast consumption and noisy versus sustained pages.",
+  "exercises": [
+    {
+      "id": "budget-action-choose",
+      "type": "mcq",
+      "q": "A short peak-hour failure spends much of a request-based monthly budget. Why?",
+      "options": [
+        "It affected a large share of requests",
+        "Every failure always costs the same number of minutes",
+        "Budgets only count quiet hours"
+      ],
+      "answer": 0,
+      "why": "A request-based denominator weights traffic, so busy outages can dominate."
+    },
+    {
+      "id": "budget-action-explain",
+      "type": "qa",
+      "q": "What should happen when an agreed error-budget policy is exhausted?",
+      "a": "Apply the pre-agreed reliability actions and constrain optional risk; a chart alone does not change the system.",
+      "why": "Use the error budget to govern risk, and alert on actionable consumption."
+    },
+    {
+      "id": "budget-action-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Page for every noisy short-window crossing.",
+        "Discover most pages require no immediate action.",
+        "Keep the same policy because all diagnostic signals need a pager."
+      ],
+      "wrong": 2,
+      "why": "A pager needs a timely action; nonurgent diagnosis belongs elsewhere."
+    }
+  ]
+}

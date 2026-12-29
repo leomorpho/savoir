@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "A garbage-collector memory limit is a hard cap on resident memory.",
+ "animation_todo": "Change live heap, allocation rate and soft limit; show collection frequency and a live set that cannot fit.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A Go service retains more live data than its soft memory target allows. What should you expect?",
+   "options": [
+    "Collection guarantees the target can never be exceeded",
+    "More collection may recover little, and memory may exceed the target",
+    "The collector deletes the oldest reachable objects"
+   ],
+   "answer": 1,
+   "why": "Live objects cannot be reclaimed. The soft limit must allow useful execution rather than spend all CPU repeatedly rediscovering the same live set.",
+   "id": "li-go-gc-budget-1"
+  },
+  {
+   "type": "find_error",
+   "q": "A developer reasons about Go allocation. Which step is wrong?",
+   "steps": [
+    "A reference may outlive its creating function.",
+    "The compiler performs escape analysis.",
+    "Returning that reference must point into an expired stack frame."
+   ],
+   "wrong": 2,
+   "why": "Go can move escaping storage to the heap. A reference escaping a call is safe, though it may add allocation and collection cost.",
+   "id": "li-go-gc-budget-2"
+  },
+  {
+   "type": "qa",
+   "q": "Why does a concurrent collector need a write barrier while the application changes pointers?",
+   "a": "To preserve the marking rules when references change, preventing a reachable object from being missed.",
+   "why": "Application mutation and collector scanning overlap; the collector must account for edges changed after part of the heap was scanned.",
+   "id": "li-go-gc-budget-3"
+  }
+ ]
+}

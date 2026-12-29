@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "A random train/test split prevents every kind of leakage.",
+ "animation_todo": "Move the prediction date and split boundary; reveal features from the future and repeated entities crossing from training to evaluation.",
+ "exercises": [
+  {
+   "id": "prediction-time-data-choose",
+   "type": "mcq",
+   "q": "A predictor will diagnose patients never seen during training. Each patient has many scans. Which split best tests that use?",
+   "options": [
+    "Randomly assign scans independently",
+    "Keep every patient entirely in one split",
+    "Put later scans from each patient in training"
+   ],
+   "answer": 1,
+   "why": "A patient-level split prevents recognizing the same person across training and test."
+  },
+  {
+   "id": "prediction-time-data-explain",
+   "type": "qa",
+   "q": "A cancellation model is used at signup. Why is number of support tickets during the following month an invalid feature, even if the evaluation rows are held out?",
+   "a": "Those tickets do not exist yet at prediction time. A held-out row cannot make future information available at signup.",
+   "why": "Leakage concerns information timing as well as overlap between rows."
+  },
+  {
+   "id": "prediction-time-data-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "Group splits can keep a patient out of both training and test.",
+    "Exact text deduplication rules out every form of benchmark contamination.",
+    "A feature must exist when the prediction is made."
+   ],
+   "wrong": 1,
+   "why": "A paraphrase or translation can expose the same task without sharing exact word sequences."
+  }
+ ]
+}

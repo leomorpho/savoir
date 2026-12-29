@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "Deferred interpretation means all expressions run later and safety happens automatically.",
+ "animation_todo": "Choose eager strings, structured templates and deferred annotations; show expression evaluation and rendering as separate events.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A template string contains a call that fetches a value. Is that call delayed until a renderer consumes the template?",
+   "options": [
+    "No; creating the template evaluates its interpolation expressions",
+    "Yes; every expression is stored as unevaluated code",
+    "Only if the renderer asks for the expression text"
+   ],
+   "answer": 0,
+   "why": "Structured templates defer combination and interpretation, not the normal evaluation of interpolation values.",
+   "id": "li-deferred-meaning-1"
+  },
+  {
+   "type": "qa",
+   "q": "Why can a structured template support safer query construction than an already formatted string?",
+   "a": "It keeps query text separate from values, allowing a processor to bind values as parameters instead of merging them into syntax.",
+   "why": "The processor still has to respect the boundary. Structure supplies the information needed; it does not enforce correct handling by itself.",
+   "id": "li-deferred-meaning-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A tool reads deferred annotations while a module is still defining classes. Which claim fails?",
+   "steps": [
+    "Function definition can succeed before a referenced class exists.",
+    "Reading the annotation can trigger name resolution.",
+    "Deferral guarantees that looking up a missing name will succeed."
+   ],
+   "wrong": 2,
+   "why": "Deferred evaluation changes when names are resolved. A reader can still request resolution too early.",
+   "id": "li-deferred-meaning-3"
+  }
+ ]
+}

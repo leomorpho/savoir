@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "A safe-looking path remains safe until it is opened.",
-  "animation_todo": "Change when a directory entry moves between validation and opening. Compare resolving the name twice with operating on an already opened object.",
+  "animation_todo": "Show a directory name pointing to a file while validation and opening occur on a timeline. Move the directory entry between those events. Compare resolving the name twice with using an already opened handle; the latter keeps the operation attached to its original object.",
   "exercises": [
     {
       "id": "file-capabilities-choose",

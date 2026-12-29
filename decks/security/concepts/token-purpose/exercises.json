@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "A valid signed token is acceptable to every service.",
-  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "animation_todo": "Show a client, front API and downstream API with addressed token envelopes. Change token audience, purpose and delegated scope. Each recipient opens only matching envelopes; forwarding the front API envelope leaves the downstream gate closed.",
   "exercises": [
     {
       "id": "token-purpose-choose",

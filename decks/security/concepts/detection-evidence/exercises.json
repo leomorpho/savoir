@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "A detector with few false positives makes every alert credible.",
-  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "animation_todo": "Feed ordinary and incident event tokens into a detector and its investigation queue. Change incident rarity, false-alarm rate and telemetry availability. Display the mix of benign and incident alerts, and show a broken feed as lost visibility rather than an empty safe queue.",
   "exercises": [
     {
       "id": "detection-evidence-choose",

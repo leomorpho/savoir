@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "Escaping once makes input safe in every interpreter.",
-  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "animation_todo": "Show user text arriving at separate instruction and value slots in a query or template machine. Switch where the text enters and choose the output context. Values emerge as text; source insertion changes the machine’s instructions, while mismatched output handling marks an unsafe boundary.",
   "exercises": [
     {
       "id": "data-not-instructions-choose",

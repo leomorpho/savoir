@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "A model that fits training perfectly must perform best on new data.",
+ "animation_todo": "Change sample size and model flexibility; compare training and untouched validation curves, including a possible second decline beyond exact training fit.",
+ "exercises": [
+  {
+   "id": "training-is-not-generalization-choose",
+   "type": "mcq",
+   "q": "Training and validation errors are both high and barely improve as more similar examples arrive. What is the best next investigation?",
+   "options": [
+    "Collect unlimited copies of similar data",
+    "Check whether the representation or model can express the pattern",
+    "Pick the model with the lowest training error regardless of validation"
+   ],
+   "answer": 1,
+   "why": "A shared high plateau points toward underfitting, optimization trouble or noise, rather than a shortage of otherwise useful examples alone."
+  },
+  {
+   "id": "training-is-not-generalization-explain",
+   "type": "qa",
+   "q": "Two models fit training perfectly. Must their error on new cases be equal? Explain.",
+   "a": "No. They can learn different rules away from the training examples. Untouched evaluation cases are needed to compare generalization.",
+   "why": "Exact training fit does not determine behavior on unseen inputs."
+  },
+  {
+   "id": "training-is-not-generalization-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "A perfect training fit guarantees equally good performance on new cases.",
+    "A training-validation gap can suggest overfitting.",
+    "Noise can remain even when model bias and variance are reduced."
+   ],
+   "wrong": 0,
+   "why": "Double descent is a counterexample to a universal increase after exact fit; actual validation behavior must decide."
+  }
+ ]
+}

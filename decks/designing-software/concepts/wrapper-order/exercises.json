@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "Middleware order changes organization but not behaviour.",
+ "animation_todo": "Reorder cache, authorization and retry wrappers, then trace a hit and a failed attempt to see which steps run.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A shared response cache wraps an authorization function. An unauthorized caller hits an existing entry. What can happen?",
+   "options": [
+    "Only the cache’s expiry changes",
+    "The cached response can bypass authorization",
+    "Every cache automatically rechecks permissions",
+    "Authorization runs twice"
+   ],
+   "answer": 1,
+   "why": "An outer cache can return before invoking the inner access check.",
+   "id": "wrapper-order-1"
+  },
+  {
+   "type": "qa",
+   "q": "A retry wrapper encloses an audit write and a remote update. The update times out. What must the designer examine before enabling retries?",
+   "a": "Whether both effects may already have occurred, which repeat, and how duplicate attempts are recognized or safely handled.",
+   "why": "Retrying reruns everything inside the wrapper; a timeout does not prove the first attempt had no effect.",
+   "id": "wrapper-order-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A developer reasons about a timeout wrapper. Which step is wrong?",
+   "steps": [
+    "The caller stops waiting at its deadline.",
+    "The inner operation may have started already.",
+    "The inner operation may finish after the caller times out.",
+    "The timeout proves every inner effect was cancelled."
+   ],
+   "wrong": 3,
+   "why": "A timeout limits waiting unless the underlying operation also provides and honours cancellation.",
+   "id": "wrapper-order-3"
+  }
+ ]
+}

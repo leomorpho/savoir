@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Changing a name or edge setting instantly changes every client path.",
+  "animation_todo": "Change a name record while clients retain cached answers and open connections. Adjust record lifetime, connection duration and cache-key tracking values; show delayed migration and reduced cache reuse.",
+  "exercises": [
+    {
+      "id": "name-and-edge-choose",
+      "type": "mcq",
+      "q": "A name record changes after failover, yet old clients still call the previous server. Which explanation fits?",
+      "options": [
+        "Existing connections and application caches outlive the change",
+        "The new record cannot be valid",
+        "A short lifetime closes all sockets"
+      ],
+      "answer": 0,
+      "why": "Name refresh and connection lifetime are separate."
+    },
+    {
+      "id": "name-and-edge-explain",
+      "type": "qa",
+      "q": "A tracking identifier enters a cache key and origin traffic rises. Explain the link.",
+      "a": "Previously identical requests now occupy separate cache entries, so fewer requests reuse each stored response.",
+      "why": "A routing change takes effect only where cached state and existing connections let it."
+    },
+    {
+      "id": "name-and-edge-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Lower the name-record lifetime.",
+        "Expect more frequent lookups.",
+        "Conclude resolver capacity is now less important."
+      ],
+      "wrong": 2,
+      "why": "More frequent refresh makes resolver availability and capacity more important."
+    }
+  ]
+}

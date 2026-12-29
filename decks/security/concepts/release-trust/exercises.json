@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "Any valid artifact signature proves an approved release.",
-  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "animation_todo": "Move a release artifact through source, builder and deployment checkpoints with evidence tags. Change signer identity, source revision and build workflow. A valid signature passes only its authenticity checkpoint; deployment opens only when every tag matches release policy.",
   "exercises": [
     {
       "id": "release-trust-choose",

@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "Removing the GIL makes compound shared operations safe.",
+ "animation_todo": "Choose threads, subinterpreters or processes and show shared state and transfer boundaries separately.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Two free-threaded Python workers each check whether a key is missing, then insert a value. Individual dictionary operations are protected. Is the pair automatically atomic?",
+   "options": [
+    "Yes, if each worker uses a different temporary variable",
+    "Yes; container protection covers any sequence",
+    "No; both checks can pass before either insertion"
+   ],
+   "answer": 2,
+   "why": "Protecting the container’s internal structure does not combine multiple calls into one indivisible application operation.",
+   "id": "li-python-isolation-1"
+  },
+  {
+   "type": "qa",
+   "q": "Why might subinterpreter workers fail to see a module variable changed by the parent interpreter?",
+   "a": "They have their own module instances and interpreter state. Communicate explicitly through the supported transfer mechanism.",
+   "why": "Parallel workers with separate interpreter state do not behave like threads sharing one module object.",
+   "id": "li-python-isolation-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A multithreaded service starts a worker by fork. Which assumption is unsafe?",
+   "steps": [
+    "The child receives a snapshot of process memory.",
+    "Every inherited lock must have a live owning thread in the child.",
+    "A safer start strategy can avoid copying the application parent’s thread state."
+   ],
+   "wrong": 1,
+   "why": "Only the forking thread survives in the child. A lock held by another parent thread can remain held with no child thread able to release it.",
+   "id": "li-python-isolation-3"
+  }
+ ]
+}

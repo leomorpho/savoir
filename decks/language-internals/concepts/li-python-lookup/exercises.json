@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "The instance dictionary always wins over the class.",
+ "animation_todo": "Change data and non-data descriptors and instance entries; trace which source wins each read.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "An object has a class property named total and an instance dictionary entry also named total. With normal lookup, which controls obj.total?",
+   "options": [
+    "The property, because it is a data descriptor",
+    "The instance entry always wins",
+    "The most recently created of the two"
+   ],
+   "answer": 0,
+   "why": "Data descriptors take priority over instance dictionary entries. The result does not depend on creation order.",
+   "id": "li-python-lookup-1"
+  },
+  {
+   "type": "qa",
+   "q": "Why can a cached property avoid running its computation on later reads after storing a same-named instance entry?",
+   "a": "It is a non-data descriptor, so the instance dictionary entry wins on later normal reads.",
+   "why": "This lookup priority makes the stored value replace the descriptor-based computation for that instance.",
+   "id": "li-python-lookup-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A developer customizes length. Which inference fails?",
+   "steps": [
+    "The class defines __len__.",
+    "One instance receives its own __len__ attribute.",
+    "len(instance) must now use the instance attribute."
+   ],
+   "wrong": 2,
+   "why": "Implicit special-method lookup normally consults the type, bypassing that instance entry.",
+   "id": "li-python-lookup-3"
+  }
+ ]
+}

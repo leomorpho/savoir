@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "Copying history and mirroring new writes will eventually sort themselves out.",
+ "animation_todo": "Race a historical copy against a newer update and deletion, then enable version-aware writes and inspect the destination.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A backfill reads version 4. A live stream writes version 5 to the destination first. What prevents the delayed backfill from undoing that update?",
+   "options": [
+    "Rejecting destination writes older than the stored version",
+    "Running the backfill faster on average",
+    "Comparing only total row counts",
+    "Copying the row twice"
+   ],
+   "answer": 0,
+   "why": "The destination must preserve source ordering even when delivery order differs.",
+   "id": "migration-copy-1"
+  },
+  {
+   "type": "qa",
+   "q": "Why should durable capture of ongoing changes start before the history backfill, with an explicit position boundary?",
+   "a": "It closes the gap where a write could be absent from both copied history and captured changes.",
+   "why": "A safe migration accounts for every change exactly once logically, even if delivery repeats.",
+   "id": "migration-copy-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A team verifies a copied data set. Which conclusion is unsupported?",
+   "steps": [
+    "Check progress and replication lag.",
+    "Equal row counts prove every row is correct.",
+    "Compare keys and values at an agreed boundary.",
+    "Investigate deleted rows that reappear."
+   ],
+   "wrong": 1,
+   "why": "Different records or values can produce the same count. Verification needs more than cardinality.",
+   "id": "migration-copy-3"
+  }
+ ]
+}

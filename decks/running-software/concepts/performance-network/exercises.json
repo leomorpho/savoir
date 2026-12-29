@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Spare bandwidth means a networked process has no networking limit.",
+  "animation_todo": "Feed connection arrivals into an accept queue. Change accept rate, reuse and connection lifetime; show queue overflow or local port pressure with low bandwidth.",
+  "exercises": [
+    {
+      "id": "performance-network-choose",
+      "type": "mcq",
+      "q": "A server has spare bandwidth but established clients wait before the application accepts them. What should you inspect?",
+      "options": [
+        "The established-connection accept queue and application accept rate",
+        "Only the disk capacity",
+        "Only the address-record lifetime"
+      ],
+      "answer": 0,
+      "why": "Connection admission can bottleneck independently of link throughput."
+    },
+    {
+      "id": "performance-network-explain",
+      "type": "qa",
+      "q": "Why may pooling connections help a client that repeatedly runs out of local port combinations?",
+      "a": "It avoids creating and actively closing so many short-lived connections, reducing state held during the safe-reuse waiting period.",
+      "why": "Network capacity includes connection state and application queues, not just bytes per second."
+    },
+    {
+      "id": "performance-network-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Use readiness notification for idle sockets.",
+        "Open an ordinary disk file.",
+        "Assume all disk reads are now nonblocking."
+      ],
+      "wrong": 2,
+      "why": "Socket readiness does not provide asynchronous ordinary-file reads."
+    }
+  ]
+}

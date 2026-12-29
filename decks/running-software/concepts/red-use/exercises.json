@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "One set of host metrics is enough to explain user-visible service health.",
+  "animation_todo": "Send requests through CPU and storage queues. Change request rate and storage concurrency; display RED boundary outcomes beside USE resource evidence and expose low-CPU storage saturation.",
+  "exercises": [
+    {
+      "id": "red-use-choose",
+      "type": "mcq",
+      "q": "Request duration rises while CPU stays low. Which investigation follows USE?",
+      "options": [
+        "Check waiting and errors in storage and connection resources",
+        "Conclude the service is healthy",
+        "Count only incoming requests again"
+      ],
+      "answer": 0,
+      "why": "Low CPU leaves other resources and queues unresolved."
+    },
+    {
+      "id": "red-use-explain",
+      "type": "qa",
+      "q": "How do RED and USE differ when diagnosing a slow service?",
+      "a": "RED establishes request rate, failures and duration at the boundary. USE checks resource utilization, saturation and errors to locate a limiting resource.",
+      "why": "Use RED to see request outcomes and USE to investigate resource limits."
+    },
+    {
+      "id": "red-use-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Observe a resource is busy all the time.",
+        "Conclude busy time alone proves its maximum throughput is reached.",
+        "Inspect queueing, latency and completed work."
+      ],
+      "wrong": 1,
+      "why": "Busy time alone does not measure queueing or remaining parallel capacity."
+    }
+  ]
+}

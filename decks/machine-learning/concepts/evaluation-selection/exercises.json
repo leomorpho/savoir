@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "The winning validation score is an unbiased report of the selected model.",
+ "animation_todo": "Try more candidate models on a noisy validation sample; show the winning validation score rising while an untouched estimate stays level.",
+ "exercises": [
+  {
+   "id": "evaluation-selection-choose",
+   "type": "mcq",
+   "q": "A team tries hundreds of prompts and reports the best validation score as expected real-world performance. What is the main problem?",
+   "options": [
+    "The winner can have benefited from validation noise",
+    "Validation is useless for choosing models",
+    "Trying more candidates always makes the actual model worse"
+   ],
+   "answer": 0,
+   "why": "Selection favors fortunate estimates as well as better models; a separate final test measures the selected system."
+  },
+  {
+   "id": "evaluation-selection-explain",
+   "type": "qa",
+   "q": "Two models have nearly equal average scores on the same questions. What should be examined before declaring a winner?",
+   "a": "Compare item-by-item changes, uncertainty and important slices. Check label quality and use cases untouched by tuning.",
+   "why": "Shared cases allow a paired comparison, while averages hide where the models differ."
+  },
+  {
+   "id": "evaluation-selection-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "Tuning repeatedly on a final test leaves it untouched for reporting.",
+    "Validation selection can favor fortunate noise.",
+    "Item-by-item differences help compare models evaluated on the same cases."
+   ],
+   "wrong": 0,
+   "why": "Inspecting failures to choose changes turns the test into development data; another untouched evaluation is then needed."
+  }
+ ]
+}

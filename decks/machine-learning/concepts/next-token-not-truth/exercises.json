@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "The most likely continuation must be the most correct answer.",
+ "animation_todo": "Choose greedy or sampled continuations on a branching token tree; show a locally likely branch losing to another complete sequence and a fluent factual error.",
+ "exercises": [
+  {
+   "id": "next-token-not-truth-choose",
+   "type": "mcq",
+   "q": "A greedy decoder picks the most likely next token at each step. What does that guarantee?",
+   "options": [
+    "The most truthful whole answer",
+    "The most probable whole sequence",
+    "Only a locally most likely choice at each step"
+   ],
+   "answer": 2,
+   "why": "Later conditional probabilities can make another complete sequence more likely; probability also differs from truth."
+  },
+  {
+   "id": "next-token-not-truth-explain",
+   "type": "qa",
+   "q": "A model changes its response style after seeing examples in the prompt. Must its weights have changed?",
+   "a": "No. It can condition on those examples during this call. In-context learning changes the available context without updating the trained weights.",
+   "why": "Conditioning on text and training are distinct mechanisms."
+  },
+  {
+   "id": "next-token-not-truth-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "A greedy choice is locally most likely.",
+    "A fluent rare-fact answer requires no evidence check.",
+    "In-context examples can change behavior without weight updates."
+   ],
+   "wrong": 1,
+   "why": "Fluency and confidence can persist when factual evidence is weak."
+  }
+ ]
+}

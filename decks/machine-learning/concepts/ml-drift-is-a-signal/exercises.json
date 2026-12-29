@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "Unchanged input distributions prove production accuracy has not changed.",
+ "animation_todo": "Change input distributions and input-to-label relationships independently; hide labels initially, then reveal which signals warned and which accuracy changes stayed invisible.",
+ "exercises": [
+  {
+   "id": "ml-drift-is-a-signal-choose",
+   "type": "mcq",
+   "q": "Labels arrive next month, but the share of missing inputs doubles today. What can the team conclude?",
+   "options": [
+    "Accuracy has certainly halved",
+    "There is a change worth investigating, not yet a measured accuracy loss",
+    "No useful monitoring is possible without labels"
+   ],
+   "answer": 1,
+   "why": "Missingness is available without outcomes. It is an early signal, while correctness still needs labels."
+  },
+  {
+   "id": "ml-drift-is-a-signal-explain",
+   "type": "qa",
+   "q": "How can accuracy deteriorate while the input histogram looks unchanged?",
+   "a": "The relationship between those inputs and the true outcome can change. Similar inputs may now imply different labels, which an input-only monitor cannot establish.",
+   "why": "Concept drift concerns the input-to-outcome relationship, not merely input frequency."
+  },
+  {
+   "id": "ml-drift-is-a-signal-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "Missing-value changes can warn before labels arrive.",
+    "Stable unlabeled distributions prove accuracy is unchanged.",
+    "Concept drift can change the relationship between inputs and labels."
+   ],
+   "wrong": 1,
+   "why": "Unlabeled stability cannot rule out a changed relationship to the target."
+  }
+ ]
+}

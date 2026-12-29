@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "Enough models make prediction error disappear.",
+ "animation_todo": "Change the share of shared versus independent errors; show independent deviations cancel while all models miss the same subgroup.",
+ "exercises": [
+  {
+   "id": "ensemble-shared-error-choose",
+   "type": "mcq",
+   "q": "An ensemble grows from many nearly identical models to many more. Why might its error barely change?",
+   "options": [
+    "Averaging always increases error",
+    "The models share the same mistakes",
+    "New models cannot be evaluated on the same cases"
+   ],
+   "answer": 1,
+   "why": "Additional copies of a shared error do not cancel it."
+  },
+  {
+   "id": "ensemble-shared-error-explain",
+   "type": "qa",
+   "q": "Why is agreement among several models not enough evidence that a rare-case answer is correct?",
+   "a": "They may share training data, blind spots or misleading features. Their mistakes can be correlated, so consensus is not independent confirmation.",
+   "why": "Agreement measures consistency among the members, not correspondence with reality."
+  },
+  {
+   "id": "ensemble-shared-error-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "Averaging can reduce independent fluctuations.",
+    "More copies of a shared bias eventually cancel that bias.",
+    "Model agreement alone does not establish truth."
+   ],
+   "wrong": 1,
+   "why": "Averaging does not remove an error common to every member."
+  }
+ ]
+}

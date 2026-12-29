@@ -1,0 +1,42 @@
+{
+ "format": "text/1",
+ "mistake": "Slow async requests always mean the loop is blocked.",
+ "animation_todo": "Change blocking work, pool queues and remote latency; compare loop lag and request latency, then stall the probe itself.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Requests are slow, but a loop-lag probe fires on time. What should be checked first?",
+   "options": [
+    "Connection acquisition and remote waits",
+    "Only CPU instructions in the loop scheduler",
+    "Whether every async function has a yield added"
+   ],
+   "answer": 0,
+   "why": "Low loop lag suggests the scheduler is getting turns. Requests can still spend their time queued for a scarce resource or remote result.",
+   "id": "li-loop-evidence-1"
+  },
+  {
+   "type": "multi_select",
+   "q": "One call never returns and holds the asyncio thread. Which observations can still help during the stall?",
+   "options": [
+    "An external watchdog notices missed progress",
+    "A separate observer samples the loop thread stack",
+    "A coroutine on the stalled loop prints its next heartbeat",
+    "The same loop serves a diagnostic request normally"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Observers that do not require the stalled loop can still run. Coroutines and endpoints on that loop cannot.",
+   "id": "li-loop-evidence-2"
+  },
+  {
+   "type": "qa",
+   "q": "Loop lag jumps while every request pauses together. What evidence distinguishes a synchronous client call from heavy computation?",
+   "a": "A stack sample or profile of the loop thread showing where it is spending time.",
+   "why": "Lag shows scheduling delay. The stack supplies the code location causing it.",
+   "id": "li-loop-evidence-3"
+  }
+ ]
+}

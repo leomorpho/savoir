@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "super always calls the method in the textual parent class.",
+ "animation_todo": "Change a diamond hierarchy and show the resulting method-resolution chain and cooperative calls.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "For an instance of D, the MRO is D, A, B, Root. A.method calls super().method(). Where does lookup continue?",
+   "options": [
+    "Root, because it is A’s written parent",
+    "B",
+    "D, restarting lookup"
+   ],
+   "answer": 1,
+   "why": "The call continues after A in the actual instance type’s MRO. It does not independently recompute A’s parent chain.",
+   "id": "li-python-cooperative-bases-1"
+  },
+  {
+   "type": "find_error",
+   "q": "Two mixins participate in cooperative initialization. Which change risks skipping one?",
+   "steps": [
+    "Both accept the arguments needed by the chain.",
+    "One calls a named shared base directly instead of continuing with super.",
+    "Both leave remaining arguments for the next participant."
+   ],
+   "wrong": 1,
+   "why": "A direct base call jumps out of the cooperative MRO route and can skip siblings or duplicate common-base initialization.",
+   "id": "li-python-cooperative-bases-2"
+  },
+  {
+   "type": "qa",
+   "q": "A library only needs to validate newly declared subclasses. Why start with __init_subclass__ rather than a metaclass?",
+   "a": "The subclass hook handles validation without controlling namespace preparation or the behavior of the class object itself.",
+   "why": "Choose the hook whose scope matches the need; namespace construction is an earlier and broader responsibility.",
+   "id": "li-python-cooperative-bases-3"
+  }
+ ]
+}

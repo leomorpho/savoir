@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "Many goroutines mean unlimited parallel execution and no OS-thread cost.",
+ "animation_todo": "Change CPU work, socket waits and blocking file calls; compare runnable goroutines, OS threads and idle connections.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A Go service has many goroutines blocked in ordinary file reads. Why can OS-thread count grow?",
+   "options": [
+    "Each goroutine always permanently owns a thread",
+    "Those reads may occupy threads while blocked",
+    "GOMAXPROCS forbids the runtime from creating another thread"
+   ],
+   "answer": 1,
+   "why": "Some blocking system calls tie up threads. The runtime may create or use others so runnable goroutines can continue.",
+   "id": "li-go-runtime-capacity-1"
+  },
+  {
+   "type": "find_error",
+   "q": "A team increases GOMAXPROCS. Which claim is false?",
+   "steps": [
+    "More Go code may execute simultaneously if CPU is available.",
+    "This is a hard ceiling on every OS thread the process can create.",
+    "Blocked system calls still need observation."
+   ],
+   "wrong": 1,
+   "why": "GOMAXPROCS governs simultaneous execution of Go code. It is not a total thread-count limit.",
+   "id": "li-go-runtime-capacity-2"
+  },
+  {
+   "type": "qa",
+   "q": "HTTP traffic comes in bursts. Connections are opened during each burst and closed before the next. How might a small per-host idle pool cause repeated dialing?",
+   "a": "Only a few idle connections are retained; excess connections are discarded after a burst, so the next burst needs replacements.",
+   "why": "Active connection capacity and idle reuse capacity are separate settings with different effects.",
+   "id": "li-go-runtime-capacity-3"
+  }
+ ]
+}

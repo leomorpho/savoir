@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "A large number of isolated unit tests proves the integrated system works.",
+ "animation_todo": "Replace a real dependency with a stub and introduce a schema mismatch to show which test boundaries can detect it.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A service has little algorithmic logic but translates requests into SQL. Its unit tests stub all database calls. What important confidence is missing?",
+   "options": [
+    "Whether every class has a mock",
+    "Whether a helper function can be renamed",
+    "Whether the actual queries and database behaviour work together",
+    "Whether test files contain enough assertions"
+   ],
+   "answer": 2,
+   "why": "The tests replace the boundary where the likely integration mistake occurs.",
+   "id": "test-boundary-1"
+  },
+  {
+   "type": "qa",
+   "q": "A refactor preserves output and side effects but changes the sequence of private helper calls. Hundreds of tests break. What may those tests be over-specifying?",
+   "a": "Internal implementation rather than the observable contract. Keep call assertions where the interaction itself is a requirement.",
+   "why": "A test should distinguish wrong behaviour from harmless internal change.",
+   "id": "test-boundary-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A fake database is used in tests. Which inference is unsafe?",
+   "steps": [
+    "It can make local tests quick and deterministic.",
+    "It may implement only a subset of real behaviour.",
+    "Critical assumptions should also be checked against the real database.",
+    "Passing against the fake proves identical transaction semantics in production."
+   ],
+   "wrong": 3,
+   "why": "A simplified implementation can differ precisely where isolation, constraints or failure semantics matter.",
+   "id": "test-boundary-3"
+  }
+ ]
+}

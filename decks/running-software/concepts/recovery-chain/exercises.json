@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A documented restore command is runnable during the outage it addresses.",
+  "animation_todo": "Draw pipeline, identity and secret prerequisites. Remove one independent bootstrap path and schedule parallel tasks; show a deadlocked cycle or the longest chain setting recovery time.",
+  "exercises": [
+    {
+      "id": "recovery-chain-choose",
+      "type": "mcq",
+      "q": "A restore pipeline needs a secret service that only that pipeline can rebuild. What is the central flaw?",
+      "options": [
+        "A recovery dependency cycle",
+        "Too many independent tools",
+        "An overly short data-retention period"
+      ],
+      "answer": 0,
+      "why": "No task in the cycle can begin without an independent bootstrap route."
+    },
+    {
+      "id": "recovery-chain-explain",
+      "type": "qa",
+      "q": "Why is emergency access stored only behind ordinary single sign-on inadequate for a sign-in outage?",
+      "a": "It depends on the failed authority. Recovery access needs an independently available, controlled path.",
+      "why": "Break recovery dependency cycles before an incident."
+    },
+    {
+      "id": "recovery-chain-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Draw parallel recovery tasks and prerequisites.",
+        "Add every task duration as if all were sequential.",
+        "Call that sum the minimum possible elapsed time."
+      ],
+      "wrong": 1,
+      "why": "Parallel tasks overlap; the prerequisite chain determines the earliest possible completion."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "Passing request context gives background work the right lifetime automatically.",
+ "animation_todo": "Change task creation time and cancellation inheritance; show request values and lifetime as separate lanes.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A Python task is created when a ContextVar holds request A. The parent then binds request B before the child reads it. With the normal copied context, what does the child see?",
+   "options": [
+    "No value because the parent changed it",
+    "Request B",
+    "Request A"
+   ],
+   "answer": 2,
+   "why": "Task creation copies the bindings at that time. Later parent rebinding does not update the child context.",
+   "id": "li-context-lifetime-1"
+  },
+  {
+   "type": "qa",
+   "q": "A Go job must survive a client disconnect but carry the trace ID. What lifetime should it receive?",
+   "a": "An independently owned, bounded context carrying the needed values, with cancellation and failure handling arranged for that job.",
+   "why": "Keeping metadata does not require inheriting the disconnected request lifetime, and independence does not justify running forever.",
+   "id": "li-context-lifetime-2"
+  },
+  {
+   "type": "find_error",
+   "q": "An errgroup finishes successfully. Which step is unsafe?",
+   "steps": [
+    "Wait returns without an error.",
+    "New work reuses the group context expecting it to remain active.",
+    "The new work sees cancellation immediately."
+   ],
+   "wrong": 1,
+   "why": "The group context is cancelled when Wait returns, including successful completion.",
+   "id": "li-context-lifetime-3"
+  }
+ ]
+}

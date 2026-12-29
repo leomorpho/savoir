@@ -1,0 +1,42 @@
+{
+ "format": "text/1",
+ "mistake": "A tiny slice owns only the bytes visible through it.",
+ "animation_todo": "Trim a view and then copy it; show the original backing array remaining live until all views disappear.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A long-lived cache stores 16 bytes as a subslice of a huge buffer. What releases the huge buffer when no other owner needs it?",
+   "options": [
+    "Copy the field into independent storage and drop the original view",
+    "Reslice the field to length 16 again",
+    "Give the subslice capacity 16 without copying"
+   ],
+   "answer": 0,
+   "why": "The view keeps the backing array reachable. A smaller visible range does not give the allocation a smaller lifetime.",
+   "id": "li-go-retained-array-1"
+  },
+  {
+   "type": "multi_select",
+   "q": "Which uses fit sync.Pool?",
+   "options": [
+    "Disposable scratch buffers recreated when absent",
+    "The only copy of a required customer record",
+    "Temporary objects reset before reuse",
+    "State that must survive every garbage collection"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "why": "Pool entries are optional. Correctness must survive an empty pool, and reused objects need clear ownership and reset rules.",
+   "id": "li-go-retained-array-2"
+  },
+  {
+   "type": "qa",
+   "q": "A service allocates little per request but memory stays high after a burst. What retention mistake should you look for before blaming allocation rate?",
+   "a": "Small cached views or long-lived references retaining large backing arrays, and caches or pools retaining oversized buffers.",
+   "why": "Memory in use depends on what remains reachable, not only on the rate of new allocation.",
+   "id": "li-go-retained-array-3"
+  }
+ ]
+}

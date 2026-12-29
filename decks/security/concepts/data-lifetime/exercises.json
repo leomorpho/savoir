@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "Replacing names makes retained records anonymous.",
-  "animation_todo": "Show the scenario from the first exercise. Let the learner remove one stated protection or change the authority available to the actor, then show which operation becomes possible and which boundary still holds.",
+  "animation_todo": "Show personal records branching into a primary store, logs, derived tables and backups. Trigger deletion, backup expiry and restore in different orders. Restored copies reappear unless deletion records are reapplied before access opens.",
   "exercises": [
     {
       "id": "data-lifetime-choose",

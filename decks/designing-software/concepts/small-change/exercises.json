@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "Rare large releases are safer because production changes less often.",
+ "animation_todo": "Vary branch lifetime and batch size, showing accumulated overlapping edits, review wait and rollback scope.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A change updates source for two services in one repository commit. What is still required before production rollout?",
+   "options": [
+    "Compatibility while old and new deployed versions coexist",
+    "Separate programming languages",
+    "A larger branch",
+    "Nothing; the commit deploys both atomically"
+   ],
+   "answer": 0,
+   "why": "Repository atomicity concerns source history; deployment and data compatibility are separate.",
+   "id": "small-change-1"
+  },
+  {
+   "type": "qa",
+   "q": "A feature cannot be exposed yet. How can its development avoid a month-long branch?",
+   "a": "Integrate small working slices behind an inactive, controlled path or feature switch, with tests and a plan to remove the switch.",
+   "why": "Code integration and user exposure can be separated while keeping each intermediate state safe.",
+   "id": "small-change-2"
+  },
+  {
+   "type": "find_error",
+   "q": "An application depends on two libraries. Which step ignores a dependency conflict?",
+   "steps": [
+    "Discover the versions each library requires.",
+    "Select either incompatible version and assume both libraries will work.",
+    "Check whether the requirements overlap.",
+    "Upgrade or adapt a library when necessary."
+   ],
+   "wrong": 1,
+   "why": "A dependency graph can demand mutually incompatible behaviour. A lock file cannot make that behaviour compatible.",
+   "id": "small-change-3"
+  }
+ ]
+}

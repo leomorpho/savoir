@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "Every desirable quality can be the top priority.",
+ "animation_todo": "Change the workload or quality threshold and see which of two designs still meets the agreed limits.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A team promises minimum latency, minimum cost and immediate worldwide consistency. No workload or budget is stated. What should happen before choosing a database?",
+   "options": [
+    "Pick the newest database",
+    "Agree concrete priorities and minimum acceptable limits",
+    "Give each requirement equal weight forever",
+    "Start with storage and infer the requirements"
+   ],
+   "answer": 1,
+   "why": "Without an explicit tradeoff, a technology choice cannot be judged against the actual need.",
+   "id": "design-driver-1"
+  },
+  {
+   "type": "qa",
+   "q": "An architecture diagram forbids the billing core from importing web handlers. Reviews keep missing violations. What makes the rule durable?",
+   "a": "Add an automated dependency check that fails when this import appears.",
+   "why": "A cheap objective check catches repeated erosion. Reviews still judge whether the rule and exceptions make sense.",
+   "id": "design-driver-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A designer chooses storage for an event service. Which step is unsound?",
+   "steps": [
+    "Choose storage before estimating volume because all stores scale the same way.",
+    "List the reads and writes the service must support.",
+    "State which answers may lag and which enforce a rule immediately.",
+    "Test the largest uncertainty using realistic data."
+   ],
+   "wrong": 0,
+   "why": "Access patterns, growth and consistency requirements determine whether a storage choice fits.",
+   "id": "design-driver-3"
+  }
+ ]
+}

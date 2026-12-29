@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "A short-lived dependency stays short-lived when a singleton stores it.",
+ "animation_todo": "Change the lifetime of a handler and its session, then run overlapping requests to reveal accidental sharing.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A singleton keeps the first request’s user object in a field. Later requests reuse the singleton. What is the risk?",
+   "options": [
+    "All users must become immutable",
+    "Only startup gets slower",
+    "The user object is automatically reconstructed for every call",
+    "Later requests may inherit the first caller’s identity"
+   ],
+   "answer": 3,
+   "why": "The singleton retains the request-specific object across calls.",
+   "id": "dependency-lifetime-1"
+  },
+  {
+   "type": "qa",
+   "q": "A long-lived service needs a new database session per operation. What ownership arrangement avoids capturing one session forever?",
+   "a": "Acquire a session per operation through a factory or explicit argument, and close it when that operation’s work finishes.",
+   "why": "The short-lived object must be created and released at the scope that actually uses it.",
+   "id": "dependency-lifetime-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A service receives a session factory. Which step recreates the lifetime bug?",
+   "steps": [
+    "Call the factory at the start of each operation.",
+    "Close that operation’s session after its work.",
+    "Call the factory once at startup and keep its result for all requests.",
+    "Handle failure without leaking the session."
+   ],
+   "wrong": 2,
+   "why": "A factory is not a lifetime guarantee. Retaining its result creates the same sharing as direct injection.",
+   "id": "dependency-lifetime-3"
+  }
+ ]
+}

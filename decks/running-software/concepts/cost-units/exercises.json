@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "Low utilization or a lower unit price guarantees a lower total bill.",
+  "animation_todo": "Compare resource timelines and billing meters. Change allocated hours, cold-object count and transfer path; show charges continuing while idle and transition costs offsetting storage savings.",
+  "exercises": [
+    {
+      "id": "cost-units-choose",
+      "type": "mcq",
+      "q": "A development machine is idle overnight but remains allocated. What most directly cuts its allocated-time charge?",
+      "options": [
+        "Stop it during unused periods where safe",
+        "Reduce its request count to zero while it keeps running",
+        "Add more monitoring labels"
+      ],
+      "answer": 0,
+      "why": "Allocated-time billing continues while an idle resource remains allocated."
+    },
+    {
+      "id": "cost-units-explain",
+      "type": "qa",
+      "q": "Why might moving millions of tiny objects to cold storage increase cost?",
+      "a": "Transition requests, per-object overhead, minimum retention and later retrieval charges may outweigh the saved capacity charge.",
+      "why": "Trace the quantity charged before changing the resource."
+    },
+    {
+      "id": "cost-units-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Observe a lower price per stored byte.",
+        "Ignore transition and retrieval charges.",
+        "Estimate the total storage bill."
+      ],
+      "wrong": 1,
+      "why": "The total bill includes transition operations and retrieval, not just capacity."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "format": "text/1",
+  "mistake": "A successful deploy command proves a release is safe.",
+  "animation_todo": "Roll out two versions across a small cohort. Change health gates and shared-field compatibility; show a rollout pause on missing reports and old-version failures after early field removal.",
+  "exercises": [
+    {
+      "id": "release-safety-choose",
+      "type": "mcq",
+      "q": "A canary has no reported failures because half its devices stopped reporting. Should it expand?",
+      "options": [
+        "Yes: no failures were reported",
+        "No: missing outcomes are adverse evidence to investigate",
+        "Yes if the deploy command succeeded"
+      ],
+      "answer": 1,
+      "why": "Loss of observation may hide failed devices."
+    },
+    {
+      "id": "release-safety-explain",
+      "type": "qa",
+      "q": "Why is renaming a shared data field in one step dangerous during a rolling release?",
+      "a": "Old and new binaries coexist. One version may require the old field while the other expects the new one; use a compatibility period before removal.",
+      "why": "Limit exposure and require evidence before expanding a release."
+    },
+    {
+      "id": "release-safety-repair",
+      "type": "find_error",
+      "q": "One step in this reasoning is wrong. Which?",
+      "steps": [
+        "Keep the previous application image.",
+        "Perform an irreversible incompatible data change.",
+        "Promise immediate rollback because the image remains available."
+      ],
+      "wrong": 2,
+      "why": "Old executables cannot necessarily use incompatible persistent state."
+    }
+  ]
+}

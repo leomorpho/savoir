@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "A language model sees the same words and letters that a human sees.",
+ "animation_todo": "Change a word, spelling or language and show its token pieces; compare counting tokens, characters and visible words.",
+ "exercises": [
+  {
+   "id": "tokens-are-pieces-choose",
+   "type": "mcq",
+   "q": "Two texts have the same number of visible words. Must they occupy the same number of model tokens?",
+   "options": [
+    "Yes, every word is one token",
+    "No, words can split into different numbers of pieces",
+    "Yes, unless punctuation appears"
+   ],
+   "answer": 1,
+   "why": "Token boundaries depend on the tokenizer and text, not just spaces."
+  },
+  {
+   "id": "tokens-are-pieces-explain",
+   "type": "qa",
+   "q": "Why can a model write a convincing paragraph about a word yet miscount its letters?",
+   "a": "Its input is token pieces rather than one independent item per letter. Fluency does not guarantee exact character manipulation, so count explicitly or verify with code.",
+   "why": "The task asks about a representation the model may not directly operate over."
+  },
+  {
+   "id": "tokens-are-pieces-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "Tokenizer pieces may include several characters.",
+    "Visible word count need not equal token count.",
+    "Embedding lookup turns each token into a separately represented list of letters."
+   ],
+   "wrong": 2,
+   "why": "Embedding lookup preserves the tokenizer units; it does not turn each token into separately presented characters."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "format": "text/1",
+ "mistake": "The loss is just a convenient way to count mistakes.",
+ "animation_todo": "Change the error sizes and the loss; show which examples pull the fitted prediction and where a flat mistake count gives no learning signal.",
+ "exercises": [
+  {
+   "id": "loss-is-a-choice-choose",
+   "type": "mcq",
+   "q": "Two numerical predictors make similar small errors, but one makes a huge error on an outlier. Which objective gives that outlier more influence?",
+   "options": [
+    "Squared error",
+    "Absolute error",
+    "A count of correct class labels"
+   ],
+   "answer": 0,
+   "why": "Squaring makes a very large residual disproportionately costly. Absolute error grows only in proportion to its size."
+  },
+  {
+   "id": "loss-is-a-choice-explain",
+   "type": "qa",
+   "q": "A classifier changes a true class probability from very unlikely to moderately unlikely. Its right/wrong count is unchanged. Why can training still make progress?",
+   "a": "A probability loss can fall before the predicted class changes. Its gradient gives a learning direction that the right/wrong count does not.",
+   "why": "A flat count hides useful intermediate improvements."
+  },
+  {
+   "id": "loss-is-a-choice-repair",
+   "type": "find_error",
+   "q": "A design review contains three claims. Which is wrong?",
+   "steps": [
+    "A training loss can give a slope before the predicted class changes.",
+    "Squared and absolute error give extreme residuals equal influence.",
+    "Evaluation should reflect the real task as well as training convenience."
+   ],
+   "wrong": 1,
+   "why": "Different losses give different influence to extreme errors and can favor different fitted predictions."
+  }
+ ]
+}

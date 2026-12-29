@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "More small wrappers always mean better modularity.",
+ "animation_todo": "Change an internal data format and compare how many callers break with an exposed layout versus a hidden one.",
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "A storage wrapper exposes its driver configuration and driver exception types to every caller. What is the main weakness?",
+   "options": [
+    "It has too few source files",
+    "It should return no errors",
+    "It hides too much functionality",
+    "Its interface preserves dependence on the driver"
+   ],
+   "answer": 3,
+   "why": "Callers still need driver-specific knowledge, so replacing the driver becomes a contract change.",
+   "id": "hide-decision-1"
+  },
+  {
+   "type": "qa",
+   "q": "A shared formatter has acquired many flags because invoices and chat messages now follow different rules. What is a reasonable first repair?",
+   "a": "Separate the callers, inline the relevant behaviour into each, remove unused cases, then extract only a real stable commonality.",
+   "why": "A forced abstraction can hide unrelated policies. Temporary duplication can expose where the behaviours actually differ.",
+   "id": "hide-decision-2"
+  },
+  {
+   "type": "find_error",
+   "q": "A team isolates domain policy from storage. Which step breaks the boundary?",
+   "steps": [
+    "The core defines the small storage interface it needs.",
+    "A database adapter implements that interface.",
+    "The core imports the concrete database driver to inspect its exceptions.",
+    "Construction code connects the adapter to the core."
+   ],
+   "wrong": 2,
+   "why": "The concrete driver has leaked inward. Translate the failure at the adapter boundary.",
+   "id": "hide-decision-3"
+  }
+ ]
+}
