@@ -4,13 +4,11 @@
 
 ## What can be known
 
-A **timestamp** is the time a machine's clock showed. Two clocks can be off by more than the gap between two events.
+A **timestamp** is the time a machine's clock showed. Two clocks can be off by more than the gap between two events. Here B replies to A, and its clock runs behind. Write the log, then change what it sorts by.
 
-Event A surely came before event B if:
+![Interactive model: A asks, B replies, and a log lists both. You set the clock of B, the message and what the log sorts by.](lab:stamp)
 
-- both happened on one machine, A first
-- A sent a message and B received it
-- there is a chain of such steps from A to B
+Event A surely came before event B if both happened on one machine, A first, if A sent a message that B received, or if a chain of such steps leads from A to B.
 
 If there is no chain either way, the events are **concurrent**: neither could have known of the other. That does not mean they happened at the same instant.
 
@@ -18,4 +16,6 @@ If there is no chain either way, the events are **concurrent**: neither could ha
 
 Each machine can keep a counter. It adds one for each event and sends the number with each message. The receiver jumps past that number.
 
-A cause then always has a smaller number than its effect. The reverse does not hold: a smaller number does not show that one event caused the other. Telling those apart takes more, such as a counter for every machine.
+A cause then always has a smaller number than its effect. The reverse does not hold: a smaller number does not show that one event caused the other. Here no message is sent. Write the log, then give every machine its own counter.
+
+![Interactive model: two unrelated events. One counter still lists one first, while a counter for every machine shows that neither came first.](lab:apart)

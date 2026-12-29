@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "More workers always mean more work done.",
- "animation_todo": "Show workers sharing one service that takes only a few calls at once. The learner changes the number of workers and sees finished jobs per minute rise, level off, then fall as calls time out and are retried.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "pool-double",
@@ -65,6 +63,24 @@
    ],
    "answer": 2,
    "why": "Past the limit of something shared, extra workers add waiting, time-outs and coordination. Removing them removes that waste."
+  },
+  {
+   "id": "waiting-lines-workers-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "The shared database is full and cannot be upgraded; stay at its current capacity. Choose enough workers without a retry flood.",
+   "a": "Use workers at the shared service’s current capacity without extra retry load.",
+   "why": "Stop at the useful concurrency limit. More workers cannot increase the fixed dependency's capacity and can amplify timeouts.",
+   "see": "Workers send jobs to a shared service with a fixed number of doors, and useful answers pile up at the exit. Change the worker count and the service. Too few leave doors unused, too many crowd them, a retry flood fills them with red calls, and a faster service has more doors."
+  },
+  {
+   "id": "waiting-lines-workers-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "The workload must grow for imports. Increase the shared dependency's capacity and avoid excessive concurrency.",
+   "a": "Increase the shared service’s capacity and keep workers at the useful concurrency limit.",
+   "why": "Raise the actual bottleneck's capacity. Worker count helps only while workers, rather than the shared service, are missing.",
+   "see": "Workers send jobs to a shared service with a fixed number of doors, and useful answers pile up at the exit. Change the worker count and the service. Too few leave doors unused, too many crowd them, a retry flood fills them with red calls, and a faster service has more doors."
   }
  ]
 }

@@ -2,6 +2,8 @@
 
 **In two-phase commit, a participant that has voted yes may neither commit nor cancel on its own.** All-or-nothing across several systems is bought with waiting.
 
+![A coordinator and two participants whose rows are locked in cages. Change what one participant does alone and whether the decision can be read, then watch how both end.](lab:flow)
+
 ## The two phases
 
 Several **participants**, say two databases, must all apply a change or none. A **coordinator** runs the vote.

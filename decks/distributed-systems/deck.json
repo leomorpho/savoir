@@ -1,6 +1,6 @@
 {
  "name": "Software::Distributed Systems",
- "version": 6,
+ "version": 7,
  "note_type": "Systems Lab v1",
  "note_type_id": 1942106191,
  "deck_id": 1942106192,
@@ -67,5 +67,83 @@
   "idempotency-new-id",
   "code-change-retire",
   "waiting-lines-workers"
- ]
+ ],
+ "subjects": {
+  "1 Calls That Fail": [
+   "retry",
+   "retry-together",
+   "never-heal",
+   "unknown-outcome",
+   "idempotency",
+   "idempotency-new-id",
+   "deadlines",
+   "circuit-breaker",
+   "fallback"
+  ],
+  "2 Durable Execution": [
+   "crash-window",
+   "replay",
+   "decide-effect",
+   "record-answer",
+   "code-change",
+   "code-change-retire",
+   "long-wait",
+   "long-history",
+   "crash-tests",
+   "who-runs-code"
+  ],
+  "3 Work in Many Steps": [
+   "two-saves",
+   "saga",
+   "two-phase",
+   "run-graph",
+   "branch-fails",
+   "stop-clean",
+   "events-commands"
+  ],
+  "4 Load and Queues": [
+   "waiting-lines",
+   "waiting-lines-workers",
+   "in-flight",
+   "pull-work",
+   "fair-line",
+   "shared-limit",
+   "bulk",
+   "overload-loop",
+   "stamp",
+   "block-loop",
+   "slowest-call",
+   "honest-load-test"
+  ],
+  "5 Failures and Leaders": [
+   "heartbeats",
+   "ask-around",
+   "health-check",
+   "lease",
+   "fence",
+   "split-brain",
+   "new-leader",
+   "lying-nodes",
+   "shared-fate"
+  ],
+  "6 Copies and Splits": [
+   "lost-copies",
+   "stale-read",
+   "read-overlap",
+   "write-conflict",
+   "correct-or-up",
+   "skew",
+   "split-data",
+   "add-machine",
+   "other-key"
+  ],
+  "7 Time and Order": [
+   "what-first",
+   "clock-bounds",
+   "who-knew-what",
+   "cause-first",
+   "log-order",
+   "queue-or-log"
+  ]
+ }
 }

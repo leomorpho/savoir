@@ -20,6 +20,8 @@ It is weaker than "always see the latest". A copy may be behind, as long as what
 
 That weakness helps. A site cut off from the others can keep serving its users and still keep the promise: it shows what it has, in a sensible order. Waiting for the latest would mean stopping.
 
+![Numbered event blocks show the order in which a question and reply arrive, what the reader can see immediately, and the final matching copy. A waiting slot hides a reply whose cause is missing. Changing arrival order, dependency context, or hold-back policy reveals how eventual agreement can coexist with an earlier orphan reply.](lab:trace)
+
 ## In MongoDB
 
 In a **causally consistent client session**, MongoDB runs causally related operations in an order that respects that relationship, even across members of a replica set. For the full guarantees in all situations, including network partitions, use read concern `majority` and write concern `majority`.

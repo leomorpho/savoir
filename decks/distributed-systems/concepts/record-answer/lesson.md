@@ -2,6 +2,8 @@
 
 A **model** is an AI program that writes an answer to a prompt. **Ask it again with the same prompt and you may get a different answer. So record the answer, and read the record instead of asking again.**
 
+![A model, a plan of two actions and a worker that crashes halfway. Change what is saved and how actions are identified, then run.](lab:flow)
+
 ## Why "the same question" is not enough
 
 Models usually choose words with some chance. Setting that chance to zero narrows the variation but does not promise identical text. The provider can also change the model behind the same name.

@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Checking for the ID first is enough, even if the ID and the effect are saved separately.",
- "animation_todo": "Show two copies of a request reaching a service with a key table and an orders table. The learner switches between check-then-write and a unique key, saved together or apart, and drops a crash or a second copy in between.",
  "exercises": [
+  {
+   "id": "idem-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A shop retries a payment when it hears no answer. The reply can get lost, and the bank can crash while working. What makes sure the customer is charged exactly once?",
+   "a": "Every try carries the same ID, and the bank saves that ID and the charge in one transaction. A repeat is then recognised, and a crash keeps both or neither.",
+   "why": "A fresh ID makes a repeat look new. Separate saves let a crash keep the charge without the ID, or the ID without the charge.",
+   "see": "A shop sends a payment to a bank, twice if it hears no answer. The bank keeps a list of noted IDs and a pile of charges. The learner sets which ID the shop sends, how the bank saves the two, and whether the reply is lost or the bank crashes."
+  },
+  {
+   "id": "idem-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A shop repeats a payment with the same ID. The bank notes the ID in one step and charges in a second one, and crashes between them. How does this go wrong, in either order of the two steps?",
+   "a": "Charge first: no ID is noted, so the repeat is charged again. ID first: the repeat is told the work is done, and nobody is ever charged.",
+   "why": "The ID is only true if it is there exactly when the work was done. Two separate saves cannot promise that.",
+   "see": "A shop sends a payment to a bank, twice if it hears no answer. The bank keeps a list of noted IDs and a pile of charges. The learner sets which ID the shop sends, how the bank saves the two, and whether the reply is lost or the bank crashes."
+  },
   {
    "id": "idem-race",
    "type": "mcq",
@@ -26,7 +43,15 @@
     "A repeat that finds the key is answered without adding money."
    ],
    "wrong": 1,
-   "why": "A crash between the two leaves a key with no money added, and every repeat is told it is done. Both changes belong in one transaction."
+   "why": "A crash between the two leaves a key with no money added, and every repeat is told it is done. Both changes belong in one transaction.",
+   "lab": {
+    "model": "idempotency",
+    "cfg": {
+     "id": "same",
+     "save": "note",
+     "fault": "crash"
+    }
+   }
   },
   {
    "id": "idem-repeat",
@@ -57,7 +82,15 @@
     "The database did not lock the new order's row"
    ],
    "answer": 0,
-   "why": "Two stores cannot be updated in one all-or-nothing step. If the order is saved and the key is not, the repeat looks new."
+   "why": "Two stores cannot be updated in one all-or-nothing step. If the order is saved and the key is not, the repeat looks new.",
+   "lab": {
+    "model": "idempotency",
+    "cfg": {
+     "id": "same",
+     "save": "charge",
+     "fault": "crash"
+    }
+   }
   }
  ]
 }

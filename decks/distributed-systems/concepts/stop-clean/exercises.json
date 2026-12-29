@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "Cancelled means stopped.",
- "animation_todo": "Show a job with steps, a cancel button and a kill button. The learner presses at different moments and sees what still finishes, what cleanup runs and what is left behind.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "stop-after",
@@ -52,6 +50,24 @@
    "q": "Workers get 30 seconds before the machine switches them off. Some jobs take ten minutes. What should a worker do on shutdown, and what must those jobs survive?",
    "a": "Stop taking new jobs, finish what it can, and cancel or hand back the rest within the time. The long jobs must survive being started again, ideally resuming from saved progress.",
    "why": "Waiting ten minutes is not an option the machine offers. Planning for the interruption is."
+  },
+  {
+   "id": "stop-clean-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "An outside call was already sent. Stop future steps cooperatively. The worker owns no resources; use a checkpoint without a cleanup phase.",
+   "a": "Request cancellation and use a checkpoint without cleanup; this worker owns no resources.",
+   "why": "Cancellation must be observed at a checkpoint. Owned resources also require cleanup; a worker with none needs no cleanup phase. Already sent outside calls continue.",
+   "see": "A worker walks through steps while a call it already sent reaches another service. A stop request arrives; a check post may let it in, and cleanup returns the gold lock. Change the stop method and the check. Unnoticed, later steps turn red; a kill or a check without cleanup leaves the lock behind."
+  },
+  {
+   "id": "stop-clean-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "A worker owns temporary resources when its host crashes. Reproduce a forced stop that prevents cleanup while the already sent outside call finishes.",
+   "a": "Kill the worker even though a cleanup checkpoint is configured.",
+   "why": "Cleanup code only helps if it gets execution time. A forced stop prevents even a configured cleanup handler from running and cannot recall the outside call.",
+   "see": "A worker walks through steps while a call it already sent reaches another service. A stop request arrives; a check post may let it in, and cleanup returns the gold lock. Change the stop method and the check. Unnoticed, later steps turn red; a kill or a check without cleanup leaves the lock behind."
   }
  ]
 }

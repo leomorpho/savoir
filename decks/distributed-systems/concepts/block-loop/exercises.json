@@ -1,5 +1,5 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Async code never blocks.",
  "animation_todo": "Show a loop with several tasks as lanes on one timeline. The learner gives one task an awaited wait, a blocking wait or a long computation, moves it to a thread or process, and watches the others and a timeout.",
  "exercises": [
@@ -56,6 +56,24 @@
     3
    ],
    "why": "Either the work leaves the loop's thread, or it keeps giving the turn back. A new task or an async label still runs the same unbroken computation on the loop."
+  },
+  {
+   "id": "block-loop-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Choose execution placement for blocking I/O and CPU-heavy work so timers stay responsive.",
+   "a": "Use a thread for blocking I/O and a process for CPU-heavy work; async alone does not yield.",
+   "why": "Move blocking I/O to a thread; move CPU-heavy work to a process. An async declaration alone creates no yielding point.",
+   "see": "One runner circles the event loop with a timer on the track. On the loop, a blocking call or computation sits on the track, the runner stops and the timer rings late. A thread or an own process takes the job aside and the runner keeps turning. The async label changes nothing."
+  },
+  {
+   "id": "block-loop-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "An async function performs a blocking database call directly on the event loop. A timer is due meanwhile. Does async let the timer run?",
+   "a": "No. The timer runs late because the blocking call never yields.",
+   "why": "The event loop switches only at a real suspension point. Declaring a function async does not turn a blocking call into one.",
+   "see": "One runner circles the event loop with a timer on the track. On the loop, a blocking call or computation sits on the track, the runner stops and the timer rings late. A thread or an own process takes the job aside and the runner keeps turning. The async label changes nothing."
   }
  ]
 }

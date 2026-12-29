@@ -1,5 +1,5 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "If every call has a time limit, the whole request has one too.",
  "animation_todo": "Show a request as nested bars of time across three services. The learner sets per-call limits and retries, or one shared deadline, and watches work continue after the user has left.",
  "exercises": [
@@ -56,6 +56,24 @@
    ],
    "answer": 2,
    "why": "The limit per try ends one attempt, and then another begins. Waits between tries are not counted by it. The whole job needs its own limit."
+  },
+  {
+   "id": "deadlines-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "How do you bound an entire nested request, including retries and child work after the user gives up?",
+   "a": "Share a deadline, check the remaining budget before each retry, and cancel work below when it expires.",
+   "why": "Pass one deadline down, check remaining time before starting a retry, and propagate cancellation at expiry. Per-try limits remain useful but do not bound the whole request.",
+   "see": "Nested call bars, a retry bar, and a child-work bar share a caller cutoff. Fresh per-call limits extend beyond that boundary; a shared deadline shortens them. Checking remaining time removes a retry that cannot fit. Propagating cancellation stops the final bar when the caller’s useful budget ends."
+  },
+  {
+   "id": "deadlines-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A caller’s shared deadline expires. Its children check retry budgets but do not receive cancellation. Can downstream work continue after the caller leaves?",
+   "a": "Yes. The children can keep running unless they enforce expiry and cancel their work.",
+   "why": "A deadline is information that each layer must enforce. It neither interrupts existing work nor propagates cancellation by itself.",
+   "see": "Nested call bars, a retry bar, and a child-work bar share a caller cutoff. Fresh per-call limits extend beyond that boundary; a shared deadline shortens them. Checking remaining time removes a retry that cannot fit. Propagating cancellation stops the final bar when the caller’s useful budget ends."
   }
  ]
 }

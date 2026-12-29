@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "New code only affects new runs.",
- "animation_todo": "Show a history of recorded steps beside the code's steps. The learner inserts, removes or swaps a step and replays an old run and a new one: the first mismatch turns red. A patch switch adds a branch that lets both pass.",
  "exercises": [
+  {
+   "id": "change-protect",
+   "type": "qa",
+   "task": "fix",
+   "q": "A run is already waiting, and the code must gain a step before one the run has finished. How can you deploy without breaking it?",
+   "a": "Keep both paths behind a guard, so that old runs take the old one, or keep the old version of the code running until those runs finish.",
+   "why": "Replay compares the code's steps with the recorded ones. An old run must be given the old decisions, by its path or by its version.",
+   "see": "The history of one waiting run beside the steps of the new code, compared one by one until the first mismatch. The learner sets the change (a step added in the middle, two steps swapped, a step added after the wait), the protection (none, a guard with both paths, the old version kept running) and whether the run began before."
+  },
+  {
+   "id": "change-where",
+   "type": "qa",
+   "task": "break",
+   "q": "A run is waiting. Which code changes make it fail when it is replayed, and which change further on would not?",
+   "a": "Adding, removing or reordering steps in the part it has already passed makes it fail. A change in a part it has not reached yet does not.",
+   "why": "Replay checks only what was recorded, in order. Nothing is recorded yet for the part the run has not reached.",
+   "see": "The history of one waiting run beside the steps of the new code, compared one by one until the first mismatch. The learner sets the change (a step added in the middle, two steps swapped, a step added after the wait), the protection (none, a guard with both paths, the old version kept running) and whether the run began before."
+  },
   {
    "id": "change-waiting",
    "type": "mcq",
@@ -14,7 +31,15 @@
     "It already failed, at the moment you deployed"
    ],
    "answer": 2,
-   "why": "Nothing is checked at deploy time. When the signature arrives and the run is rebuilt, the new code meets the old history and they disagree. Starting before the deploy gives no protection."
+   "why": "Nothing is checked at deploy time. When the signature arrives and the run is rebuilt, the new code meets the old history and they disagree. Starting before the deploy gives no protection.",
+   "lab": {
+    "model": "code-change",
+    "cfg": {
+     "change": "mid",
+     "protect": "none",
+     "run": "before"
+    }
+   }
   },
   {
    "id": "change-unsafe",
@@ -45,7 +70,15 @@
     "The old path stays while old runs may need it."
    ],
    "wrong": 1,
-   "why": "No marker means that run went past this point under the old code. It must take the old path, or the steps will not match its history."
+   "why": "No marker means that run went past this point under the old code. It must take the old path, or the steps will not match its history.",
+   "lab": {
+    "model": "code-change",
+    "cfg": {
+     "change": "mid",
+     "protect": "guard",
+     "run": "before"
+    }
+   }
   },
   {
    "id": "change-rollback",

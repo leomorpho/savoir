@@ -18,6 +18,8 @@ Anything that starts after the confirmation now gets a later stamp. Better clock
 
 Some systems instead pair the clock with a counter, so that a cause never gets a later stamp than its effect.
 
+![Two clock ranges share one horizontal time scale and grid. Their red overlap marks times compatible with either event order. Narrower error or a larger event gap can separate them. A third bar shows whether confirmation waits until the uncertainty bound has passed instead of confirming while its timestamp might still be future.](lab:trace)
+
 ## In Google Cloud Spanner
 
 Spanner's clock, **TrueTime**, reports time with a small, bounded uncertainty. Before a transaction's commit becomes visible, Spanner waits until that uncertainty has passed, so its timestamp is in the past on every server. This **commit wait** typically takes a few milliseconds.

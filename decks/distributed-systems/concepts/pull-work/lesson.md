@@ -2,6 +2,8 @@
 
 **Let workers take a job only when they have room, and give the waiting line a limit.** A **worker** does jobs; jobs wait in a **queue** until one takes them.
 
+![Trace Sender, Worker, Waiting. Change dispatch and queue; run to see how the resulting states change.](lab:flow)
+
 ## Push or pull
 
 If jobs are **pushed** to workers, the sender decides the pace, and a busy worker can be buried. If workers **pull**, each asks for the next job when it is free.

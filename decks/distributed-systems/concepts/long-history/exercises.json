@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Starting a new record loses the state, or a longer record only costs storage.",
- "animation_todo": "Show a looping run with its history growing and the time to rebuild it. The learner triggers a fresh start and picks which items to hand over, and sees what the new run remembers.",
  "exercises": [
+  {
+   "id": "hist-fresh",
+   "type": "qa",
+   "task": "fix",
+   "q": "A run loops for a very long time and keeps a total and unhandled orders. How do you keep it quick to rebuild without losing anything?",
+   "a": "Now and then start a new record, and hand over only where things stand and what is still to do, such as the total and the unhandled orders.",
+   "why": "Rebuilding reads the whole current record. A new record is short, but knows only what it was given.",
+   "see": "A looping run adds one page of history per round, with a limit of 12 pages, and then its machine crashes and rereads the pages. The learner sets how often the run starts fresh and whether the total, a waiting order and the old pages are handed to the new record. What is left behind is gone."
+  },
+  {
+   "id": "hist-wrong",
+   "type": "qa",
+   "task": "break",
+   "q": "A run starts a new record now and then. What can still go wrong?",
+   "a": "Something that was not handed over is lost, such as a total or an unhandled request. Or so much is handed over that the new record is long again.",
+   "why": "The new run does not read the old record. Whatever it needs must be passed on, and whatever is passed on adds to its size.",
+   "see": "A looping run adds one page of history per round, with a limit of 12 pages, and then its machine crashes and rereads the pages. The learner sets how often the run starts fresh and whether the total, a waiting order and the old pages are handed to the new record. What is left behind is gone."
+  },
   {
    "id": "hist-cost",
    "type": "mcq",
@@ -52,7 +69,17 @@
    "type": "qa",
    "q": "After a fresh start, a run greets every customer as new and sends the welcome email again. What went wrong?",
    "a": "The state handed to the new run did not say who had already been welcomed. Nothing carries over unless it is passed on.",
-   "why": "The old history still exists, but the new run does not replay it."
+   "why": "The old history still exists, but the new run does not replay it.",
+   "lab": {
+    "model": "long-history",
+    "cfg": {
+     "every": 4,
+     "total": true,
+     "order": false,
+     "past": false,
+     "rounds": 11
+    }
+   }
   }
  ]
 }

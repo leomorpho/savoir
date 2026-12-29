@@ -14,6 +14,10 @@ Checking the lock again just before saving makes the gap smaller but does not cl
 
 A **fencing token** closes it. Each time the lock is granted, the lock service hands out a higher number. The worker sends that number with every save. Storage remembers the highest number it has accepted and **rejects anything lower**.
 
+Delay grant 7 until after 8. Predict which value survives. Deliver the saves, then change the storage rule and replay the same delay.
+
+![Three packets start in grant order. Delay one and switch the store between accepting every save and rejecting older grants. Watch the stored number after each delivery.](lab:delay)
+
 ## What to remember
 
 - An equal token is fine: the same holder is saving again.

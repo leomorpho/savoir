@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "Waiting longer after each failure spreads the retries out.",
- "animation_todo": "Show twelve clients that failed together retrying a service that takes few calls at a time, one column of calls per moment, with a setting for the same wait, a longer wait and a longer random wait: the first two arrive in waves, the third spreads out. A second setting for what seeds the random numbers (time of failure, app version, each client's own ID) would show that a shared seed brings the waves back.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "together-waves",
@@ -59,6 +57,24 @@
    ],
    "answer": 1,
    "why": "Every request now uses all its tries. Random waits change when they arrive, not how many, and new requests keep coming. Only a cap on retries as a share of all traffic, a retry budget, keeps the load near normal."
+  },
+  {
+   "id": "retry-together-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "Clients fail together. The seed file is shared, but OS entropy is independent. Spread the retries.",
+   "a": "Choose random waits using independent OS entropy.",
+   "why": "Random waits need independent random sequences. A seed shared by every client can recreate the wave.",
+   "see": "Six clients that failed together each send a retry onto a time line, where the service has room for two at once. Change the wait and the random seed. The same wait or a shared seed piles all six onto one moment, four of them turning red; independent random waits land one by one, green."
+  },
+  {
+   "id": "retry-together-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Reproduce a synchronized retry spike despite random delay selection. Clients share one seed file after the outage.",
+   "a": "Choose random waits from the shared seed file.",
+   "why": "Random delays do not help when every client uses the same random sequence. Shared seed material recreates synchronized spikes.",
+   "see": "Six clients that failed together each send a retry onto a time line, where the service has room for two at once. Change the wait and the random seed. The same wait or a shared seed piles all six onto one moment, four of them turning red; independent random waits land one by one, green."
   }
  ]
 }

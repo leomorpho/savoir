@@ -16,6 +16,8 @@ If payment waits for "order placed", shipping for "payment taken", and so on, th
 
 Use events for "others may care". Where steps **must** all happen, or be undone, give one part the job: it sends commands, tracks which are done, sets time limits and handles failures. That part is one more thing to build, and it knows the whole flow.
 
+![A chain of desks passing events across a gap, with or without an owner and a deadline. Change the three settings, then run.](lab:trace)
+
 ## In Temporal
 
 A **workflow** is that part: the sequence of steps is written as code in one place.

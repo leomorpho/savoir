@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "Hashing the key spreads the load, so there are no hot spots.",
- "animation_todo": "Show a stream of writes landing on several machines. The learner picks the key and range or hash, adds a popular customer or more machines, splits a hot key, and sees each machine's load and what a query must ask.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "part-hot",
@@ -59,6 +57,24 @@
    ],
    "wrong": 3,
    "why": "The total is now spread over 20 keys. A read has to fetch and add them all, so splitting trades cheaper writes for dearer reads."
+  },
+  {
+   "id": "split-data-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "One customer dominates writes. Spread that single hot key and still retrieve all its records.",
+   "a": "Split the customer key into shards and query all of that customer’s shards.",
+   "why": "Hashing an unchanged customer key cannot split one customer. Add a shard suffix and read all of that customer's shards.",
+   "see": "Records, most from one violet customer, drop into three shards according to the partition key. A crowded shard turns red. Then the query visits shards, and found records turn green while missed ones turn red. Change the key and the query to see both the pile and the gaps."
+  },
+  {
+   "id": "split-data-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Reproduce a hot spot despite hashing a popular customer key. Keep the query complete so the failure is load placement, not missing records.",
+   "a": "Hash the unchanged customer key and read that customer from its one partition.",
+   "why": "Hashing distributes distinct keys. Every request for one unchanged hot key still goes to one partition, even when more machines exist.",
+   "see": "Records, most from one violet customer, drop into three shards according to the partition key. A crowded shard turns red. Then the query visits shards, and found records turn green while missed ones turn red. Change the key and the query to see both the pile and the gaps."
   }
  ]
 }

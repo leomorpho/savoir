@@ -18,6 +18,8 @@ Record each branch's outcome: succeeded, failed or **unknown**. Retry only what 
 
 A step that could not run because an earlier one failed is **blocked**, not failed. Mark it so the real cause stands out.
 
+![Four branches at their desks and what each has sent. Change the policy and the recovery settings, then run.](lab:trace)
+
 ## In Temporal
 
 A **child workflow** is a run started by another. When its parent closes, the default **Parent Close Policy** is to terminate it. It can instead be left running, or asked to cancel.

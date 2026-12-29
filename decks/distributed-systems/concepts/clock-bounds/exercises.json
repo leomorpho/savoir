@@ -1,5 +1,5 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Clocks synchronised to within milliseconds are good enough to order events.",
  "animation_todo": "Show two servers whose clocks each draw a range around the true time. The learner changes the clock error and the gap between two events, switches waiting on and off, and sees when the stamps give the wrong order or no order.",
  "exercises": [
@@ -59,6 +59,24 @@
     4
    ],
    "why": "Only ranges that do not touch settle order. An earlier start says where the doubt begins, not when the event happened, and overlap is doubt rather than a tie."
+  },
+  {
+   "id": "clock-bounds-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "What does overlapping clock uncertainty mean, and when can a timestamped write safely be confirmed?",
+   "a": "Overlapping ranges cannot establish order. Confirm only after the assigned timestamp is certainly in the past.",
+   "why": "Only disjoint ranges establish real-time order. Waiting until the assigned timestamp is certainly past makes confirmation safe for later starts.",
+   "see": "Two clock ranges share one horizontal time scale and grid. Their red overlap marks times compatible with either event order. Narrower error or a larger event gap can separate them. A third bar shows whether confirmation waits until the uncertainty bound has passed instead of confirming while its timestamp might still be future."
+  },
+  {
+   "id": "clock-bounds-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Clock A places an event in [9, 11] and clock B places another in [10, 12]. Can those ranges prove which event happened first?",
+   "a": "No. The ranges overlap, so either real order remains possible.",
+   "why": "Each timestamp names a range of possible real times. Sorting the displayed center values discards the uncertainty that makes the order ambiguous.",
+   "see": "Two clock ranges share one horizontal time scale and grid. Their red overlap marks times compatible with either event order. Narrower error or a larger event gap can separate them. A third bar shows whether confirmation waits until the uncertainty bound has passed instead of confirming while its timestamp might still be future."
   }
  ]
 }

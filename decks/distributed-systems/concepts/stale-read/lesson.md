@@ -2,6 +2,8 @@
 
 **A change can be saved and confirmed while some copies of the data still lack it. Decide which reads must be fresh, and send those where the change already is.**
 
+![A leader, a lagging follower whose copy is still on the way, and a caught-up follower. Change which one the reader asks and the freshness rule, then watch which version comes back.](lab:flow)
+
 ## Why copies lag
 
 Often one server, the **leader**, takes all changes, and other copies, **followers**, receive them afterwards. Followers share the reading. The delay is called **lag**. It is usually tiny, grows under load, and exists even when nothing is broken. A read from a follower that is behind is a **stale read**.

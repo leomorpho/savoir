@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "If a node cannot see the others, the others are down.",
- "animation_todo": "Show five nodes and a network the learner can cut anywhere. Each side counts whom it can hear; the learner switches between the majority rule and taking over on silence, and sees when two leaders appear.",
  "exercises": [
+  {
+   "id": "split-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A group of five nodes has a leader. How can a network break leave that old leader unable to save, while the group still saves changes without two versions?",
+   "a": "Require a majority, and let the break leave the leader with at most one other node. The other side has at least three, so it elects a new leader and only it can save.",
+   "why": "Only one side of a break can hold more than half of all members, so only one side decides.",
+   "see": "Four or five nodes stand in a row, joined by cables, with a customer at each end. The learner cuts a cable, sets whether a node takes over on silence or needs a majority, and picks the group size. Each side counts whom it hears, picks a leader or not, and saves or waits."
+  },
+  {
+   "id": "split-stuck",
+   "type": "qa",
+   "task": "stuck",
+   "q": "A group decides only by majority. When can a single network break leave nobody able to decide?",
+   "a": "When it cuts an even group into two halves, such as two and two. Neither half is more than half.",
+   "why": "A majority is counted over all members. An odd group always has a larger side when it splits in two.",
+   "see": "Four or five nodes stand in a row, joined by cables, with a customer at each end. The learner cuts a cable, sets whether a node takes over on silence or needs a majority, and picks the group size. Each side counts whom it hears, picks a leader or not, and saves or waits."
+  },
   {
    "id": "split-pair",
    "type": "mcq",
@@ -14,7 +31,16 @@
     "The spare takes over, which makes the main server step down"
    ],
    "answer": 2,
-   "why": "From the spare's side a cut link and a dead server look the same. Nothing tells the main server to stop, and no message can reach it."
+   "why": "From the spare's side a cut link and a dead server look the same. Nothing tells the main server to stop, and no message can reach it.",
+   "lab": {
+    "model": "split-brain",
+    "cfg": {
+     "n": 4,
+     "cut": 2,
+     "rule": "silence",
+     "lead": 0
+    }
+   }
   },
   {
    "id": "split-halves",
@@ -27,7 +53,16 @@
     "The half that notices the break first takes charge"
    ],
    "answer": 0,
-   "why": "Two of four is not more than half. Holding the old leader or being quick earns nothing, so the whole group stops deciding rather than risk two answers."
+   "why": "Two of four is not more than half. Holding the old leader or being quick earns nothing, so the whole group stops deciding rather than risk two answers.",
+   "lab": {
+    "model": "split-brain",
+    "cfg": {
+     "n": 4,
+     "cut": 2,
+     "rule": "majority",
+     "lead": 0
+    }
+   }
   },
   {
    "id": "split-shrink",

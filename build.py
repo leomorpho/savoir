@@ -18,6 +18,9 @@ class Deck:
         if not self.dir.is_dir(): self.dir = HERE / "decks" / slug
         self.slug, self.out = self.dir.name, HERE / "build" / self.dir.name
         self.__dict__.update(json.loads((self.dir / "deck.json").read_text()))   # name, version, note_type, note_type_id, deck_id, concepts
+        subjects = getattr(self, "subjects", {})   # one Anki subdeck each; "concepts" keeps the order to learn them in
+        self.home = {c: f"{self.name}::{s}" for s, cs in subjects.items() for c in cs} or dict.fromkeys(self.concepts, self.name)
+        assert sorted(self.home) == sorted(self.concepts) and sum(map(len, subjects.values())) in (0, len(self.concepts)), "every concept needs exactly one subject"
         self.lab = "".join(w.capitalize() for w in self.slug.split("-"))   # one global per deck: Anki shows cards of several decks in one page
         self.js = f"_{self.slug.replace('-', '_')}_v{self.version}.js"   # a new name per version: a running Anki keeps the script it has loaded
         self.package = self.out / f"{self.slug}.apkg"
@@ -67,12 +70,13 @@ class Deck:
         data = list(self.notes())
         tags = [self.slug.replace("-", "_")]
         # what push.py needs to update an installed deck in place
-        (self.out / "update.json").write_text(json.dumps({"deck": self.name, "tags": tags, "model": self.note_type, "template": "Play", "front": front, "back": back, "css": css, "media": self.js, "notes": data}, ensure_ascii=False))
+        (self.out / "update.json").write_text(json.dumps({"deck": self.name, "tags": tags, "model": self.note_type, "template": "Play", "front": front, "back": back, "css": css, "media": self.js, "home": self.home, "notes": data}, ensure_ascii=False))
         model = genanki.Model(self.note_type_id, self.note_type, fields=[{"name": f} for f in FIELDS], templates=[{"name": "Play", "qfmt": front, "afmt": back}], css=css)
-        deck = genanki.Deck(self.deck_id, self.name)
-        for n in data:
-            deck.add_note(genanki.Note(model=model, fields=list(n.values()), guid=genanki.guid_for(self.note_type, n["Concept"]), tags=tags))
-        p = genanki.Package(deck)
+        names = list(dict.fromkeys(self.home.values()))
+        decks = {name: genanki.Deck(self.deck_id if name == self.name else self.deck_id + 1 + i, name) for i, name in enumerate(names)}
+        for i, n in enumerate(data):   # "due" is the place in the queue of new cards
+            decks[self.home[n["Concept"]]].add_note(genanki.Note(model=model, fields=list(n.values()), guid=genanki.guid_for(self.note_type, n["Concept"]), tags=tags, due=i + 1))
+        p = genanki.Package(list(decks.values()))
         p.media_files = [str(self.out / self.js)]
         p.write_to_file(str(self.package))
         print(f"{self.name}: {len(data)} concepts -> {self.package.relative_to(HERE)}")

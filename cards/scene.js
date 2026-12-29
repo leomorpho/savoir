@@ -58,7 +58,7 @@
     var ok = t.solved(st.cfg), slot, api = null;
     verdictOne(box, !!st.cfg, ok);
     slot = labSlot(box);
-    api = L.lab(slot, k + ':back', item.model, t.s, { cfg: t.answer, open: true, note: 'This is the answer. You can keep changing it.' });
+    api = L.lab(slot, k + ':back', item.model, t.s, { cfg: t.answer, attempt: st.cfg ? copyOf(st.cfg) : null, open: true, note: 'This is the answer. You can keep changing it.' });
     if (api) { api.run(); }
     if (st.cfg && !ok && !t.s.hidden) {
       labButtons(box, [{ name: 'Your setup', c: st.cfg }, { name: 'Answer', c: t.answer }], function (x) {

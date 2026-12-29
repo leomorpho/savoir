@@ -18,6 +18,8 @@ The number of partitions then limits how far you can grow, so choose it with roo
 
 Copying data loads the machines doing the copying. Add machines before they are nearly full.
 
+![Rows show key blocks grouped into machine bins A–D before and after adding a server. Remainder mapping scatters ownership changes; stable partitions move only the newcomer’s share. The final row shows whether the new owner actually has those copies. Copying and available headroom affect whether migration disrupts reads.](lab:trace)
+
 ## In Temporal
 
 Workflows are spread over **history shards** by hashing their IDs. The number of shards is set when the service is first configured and cannot be changed, while the number of servers that run them can.

@@ -1,12 +1,12 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "With three copies voting, one broken machine is always outvoted.",
  "animation_todo": "Show three or more voting machines. The learner makes one crash, lag, restart or lie, telling different things to different peers, and sees when two sides both collect a majority.",
  "exercises": [
   {
    "id": "lying-votes",
    "type": "mcq",
-   "q": "A, B and C pick a leader by majority. A and B both stand and vote for themselves. C is faulty and tells each of them \"you have my vote\". What happens?",
+   "q": "A, B and C pick a leader by majority in one election round. A and B both stand and vote for themselves. C is faulty and tells each of them \"you have my vote\". What happens?",
    "options": [
     "C is outvoted, being one machine against two",
     "Neither wins, since C's two votes cancel out",
@@ -39,7 +39,7 @@
    "type": "find_error",
    "q": "Machines A, B and C count a change as confirmed when two have saved it. One step is wrong. Which?",
    "steps": [
-    "C is unreachable, so A sends a change to B only.",
+    "A saves a change locally. C is unreachable, so A sends it to B only.",
     "B answers \"saved\" but has not saved anything.",
     "A counts its own save and B's \"saved\", and confirms.",
     "The change now survives the loss of A, as two machines saved it."
@@ -59,6 +59,24 @@
    ],
    "answer": 2,
    "why": "Rivals cannot assume each other's machines are honest. Damage is caught by checksums, and restarts and slowness fit the simple assumption."
+  },
+  {
+   "id": "lying-nodes-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Why can two overlapping local majorities disagree when their shared member lies?",
+   "a": "The shared voter can approve both choices. Each side sees a majority, but the overlap contains no honest voter to prevent disagreement.",
+   "why": "Counting assumes voters follow the rules. Comparing reports can expose this lie, and stopping avoids accepting both choices in this illustration. That alone is not a complete protocol for surviving lying machines.",
+   "see": "Two candidates each start with their own vote and need one more. Change the shared voter to honest, silent or lying, compare the vote reports, and choose whether to stop on a conflict. A liar can give both candidates a majority. Comparing reports and stopping removes both leaders in this illustration; it is not a complete protocol for surviving liars."
+  },
+  {
+   "id": "lying-nodes-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Two observers each see two approvals among three voters. Their shared voter approved one value to the first and a conflicting value to the second. Does overlap ensure agreement?",
+   "a": "No. The shared voter lied, so both observers can accept conflicting values.",
+   "why": "The ordinary overlap argument depends on the shared voter answering honestly. Equivocation gives each observer a convincing but inconsistent local vote receipt.",
+   "see": "Two candidates each start with their own vote and need one more. Change the shared voter to honest, silent or lying, compare the vote reports, and choose whether to stop on a conflict. A liar can give both candidates a majority. Comparing reports and stopping removes both leaders in this illustration; it is not a complete protocol for surviving liars."
   }
  ]
 }

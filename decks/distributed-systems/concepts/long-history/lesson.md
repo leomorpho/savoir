@@ -4,19 +4,19 @@ A long run keeps a **history**: the record of every step, used to rebuild it by 
 
 ## Why size matters
 
-A longer history is not only more storage. Rebuilding the run means reading and replaying all of it, so every restart gets slower. Systems also set a hard limit and end a run that passes it.
+A longer history is not only more storage. Rebuilding the run means reading all of it, so every restart gets slower. Systems also set a hard limit and end a run that passes it. Watch a loop that never starts fresh, then tap the pages and run it again.
 
-A job that loops forever, checking an inbox each hour, grows without end.
+![Interactive model: a looping run adds a page per round, then its machine crashes and rereads them. You set how often it starts fresh and what it hands over.](lab:grow)
 
 ## Start fresh, keep what matters
 
-The run ends itself on purpose and starts a new one with an empty history. The new run knows **only what you hand it**.
+The run ends itself on purpose and starts a new record. The new run knows **only what you hand it**. This one leaves the total behind. Run it, then hand the total over.
 
-So decide what the next run needs: the current position, running totals, work still waiting. Leave out the story of how you got there.
+![Interactive model: the same loop, starting fresh every 4 rounds without handing over the total. Change what is handed to the new record.](lab:forget)
 
-Choose a safe moment, when no step is half done and no message is half handled. Do it well before the limit.
+Hand over where things stand and what is still to do, such as totals and unhandled requests. Leave out the story of how you got there, and pass a large file as a reference.
 
-A large item, such as a file, is better stored elsewhere and passed as a reference to it.
+Switch at a safe moment, when no step or message is half done, well before the limit.
 
 ## In Temporal
 

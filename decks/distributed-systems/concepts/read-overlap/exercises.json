@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "Writing to most copies means any copy can be read, and overlapping reads and writes always give the same latest answer.",
- "animation_todo": "Show several copies with version numbers. The learner sets how many a write needs and a read asks, picks which copies answer, and pauses a write halfway to see a new value appear and vanish.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "read-single",
@@ -59,6 +57,24 @@
    ],
    "wrong": 2,
    "why": "The version numbers show which value is newer, so the reader takes B's. Needing a majority to pick the value is not how it works."
+  },
+  {
+   "id": "read-overlap-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "One of three replicas is unavailable after writing a new address. Guarantee overlap while reads and writes can still finish.",
+   "a": "Write two copies and read two copies.",
+   "why": "Two writes and two reads must share a replica. Requiring all three loses availability when one is down.",
+   "see": "Three copies stand in a row. A dark strip marks those written from the left, a blue strip those asked from the right. Change both sizes: a shared copy turns green and hands over the new value; without one the reader gets an old value. Asking a lost copy brings no answer."
+  },
+  {
+   "id": "read-overlap-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Every write to item B must finish on just one replica. Choose the only read size that guarantees seeing a confirmed write.",
+   "a": "Write one copy and read all three.",
+   "why": "If only one replica stores the write, a guaranteed intersecting read must ask all three. This guarantee does not make concurrent partial writes atomic.",
+   "see": "Three copies stand in a row. A dark strip marks those written from the left, a blue strip those asked from the right. Change both sizes: a shared copy turns green and hands over the new value; without one the reader gets an old value. Asking a lost copy brings no answer."
   }
  ]
 }

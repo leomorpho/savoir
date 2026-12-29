@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Send the message right after saving, and both will happen.",
- "animation_todo": "Show a service, its database, a broker and an outbox. The learner chooses the order of the two saves or the outbox, then places a crash between any two steps and sees what each side believes.",
  "exercises": [
+  {
+   "id": "outbox-safe",
+   "type": "qa",
+   "task": "safe",
+   "q": "A program saves an order and tells a warehouse by message. It can crash at any point. How do you make sure every saved order ships exactly once, and nothing ships without an order?",
+   "a": "Save the order and an outbox row in one transaction, let a relay send it afterwards, and have the warehouse skip repeats.",
+   "why": "The outbox ties the message to the order. The relay may send twice after a crash, so the receiver has to recognise the repeat.",
+   "see": "A program saves an order in its database and sends a message through a queue to a warehouse, which packs parcels. The learner sets whether it saves first, sends first or uses an outbox, where one crash happens, and whether the warehouse skips repeats."
+  },
+  {
+   "id": "outbox-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A program saves an order, then sends a message. In another version it sends first. What does one crash between the two steps do in each?",
+   "a": "Saving first: the order exists and nobody hears of it. Sending first: others act on an order that was never saved.",
+   "why": "No ordinary step writes to both systems or neither, so a crash can always fall between the two.",
+   "see": "A program saves an order in its database and sends a message through a queue to a warehouse, which packs parcels. The learner sets whether it saves first, sends first or uses an outbox, where one crash happens, and whether the warehouse skips repeats."
+  },
   {
    "id": "outbox-retry",
    "type": "mcq",
@@ -14,7 +31,15 @@
     "The order cannot be saved while the broker is down"
    ],
    "answer": 0,
-   "why": "The retry loop lives in the process. If that dies, nothing remembers that a message was due. The database commit is already done and is not undone."
+   "why": "The retry loop lives in the process. If that dies, nothing remembers that a message was due. The database commit is already done and is not undone.",
+   "lab": {
+    "model": "two-saves",
+    "cfg": {
+     "order": "db",
+     "crash": "first",
+     "recv": "every"
+    }
+   }
   },
   {
    "id": "outbox-first",
@@ -27,7 +52,15 @@
     "Others act on an order that never gets saved"
    ],
    "answer": 3,
-   "why": "A sent message cannot be taken back. If the save then fails or the process dies, receivers have news of something that does not exist."
+   "why": "A sent message cannot be taken back. If the save then fails or the process dies, receivers have news of something that does not exist.",
+   "lab": {
+    "model": "two-saves",
+    "cfg": {
+     "order": "msg",
+     "crash": "first",
+     "recv": "every"
+    }
+   }
   },
   {
    "id": "outbox-once",
@@ -41,7 +74,15 @@
     "A relay that restarts carries on with the unmarked rows."
    ],
    "wrong": 3,
-   "why": "A crash between the broker's confirmation and the mark makes the relay send that row again."
+   "why": "A crash between the broker's confirmation and the mark makes the relay send that row again.",
+   "lab": {
+    "model": "two-saves",
+    "cfg": {
+     "order": "outbox",
+     "crash": "sent",
+     "recv": "every"
+    }
+   }
   },
   {
    "id": "outbox-promise",

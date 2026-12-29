@@ -2,6 +2,8 @@
 
 A **durable execution** system makes long runs of a program survive crashes. **The service keeps the record. Your own machines run the code. If none are running, nothing advances.**
 
+![The service with its saved steps, and the place for your worker. Change workers and service, then run.](lab:flow)
+
 ## Two sides
 
 The **service** keeps each run's record, its timers and a list of waiting work. It does not run your program.

@@ -18,6 +18,8 @@ A run that took the new path has a **marker** in its history: a note saying "thi
 2. Once no old run is left: delete the old path, but still accept the marker.
 3. Once no history with the marker is left: delete that too.
 
+![A sleeping run, its saved history and two pieces of old code. Change the run, the history and what you remove, then run.](lab:trace)
+
 ## In Temporal
 
 Temporal's Python guide follows these stages with `patched()`, then `deprecate_patch()`, then neither. It waits for runs from before the patch to **leave retention**, the period a finished run's history is kept.

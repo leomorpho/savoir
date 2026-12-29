@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "A participant that hears nothing can safely cancel, or two-phase commit removes the trouble with failures.",
- "animation_todo": "Show a coordinator and two participants with locks. The learner steps through prepare and decide, crashes the coordinator or cuts a link at chosen moments, and lets a participant decide alone to see the results split.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "phase-silent",
@@ -59,6 +57,24 @@
     3
    ],
    "why": "The protocol buys one shared outcome, not speed or freedom from failures. A yes voter has given up the right to decide by itself."
+  },
+  {
+   "id": "two-phase-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "After voting yes, a participant loses the coordinator for one minute. Preserve atomicity while the decision is unavailable.",
+   "a": "Keep the participant waiting while the coordinator decision is unavailable.",
+   "why": "After preparing, silence grants no right to choose. Waiting preserves the possibility that another participant already received a commit decision.",
+   "see": "A coordinator stands behind two participants whose rows are locked in cages. Change whether the left one waits or acts alone, and what the coordinator's record says. A decision ball opens both cages alike; acting alone can leave them in different states; waiting keeps both cages shut."
+  },
+  {
+   "id": "two-phase-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "The coordinator recovers its durable commit decision. Finish consistently by following that recovered decision.",
+   "a": "Recover the durable commit decision and have the participant follow it.",
+   "why": "Recovery reads the durable global decision. Prepared participants follow it; they do not independently guess from elapsed time.",
+   "see": "A coordinator stands behind two participants whose rows are locked in cages. Change whether the left one waits or acts alone, and what the coordinator's record says. A decision ball opens both cages alike; acting alone can leave them in different states; waiting keeps both cages shut."
   }
  ]
 }

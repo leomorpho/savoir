@@ -2,6 +2,8 @@
 
 **Without a leader, a read surely meets the latest confirmed write only if the copies written plus the copies read outnumber all copies.** A **leader** would be one copy in charge of all changes.
 
+![Three copies of the data, with a strip showing which ones the write reaches and which ones the read asks. Change both sizes and watch whether the reader gets the new value.](lab:flow)
+
 ## Why they must share a copy
 
 Here a write goes to the copies and is confirmed once enough of them answer. A read asks several copies and takes the newest value, told apart by a **version number**.

@@ -4,15 +4,23 @@ When a popular cached copy expires, every request misses at the same moment and 
 
 ## How it works
 
-A **cache** keeps a ready-made copy, so the database does less work. When a popular copy expires, every request that arrives before the refill misses. Each one runs the same query. That is a **cache stampede**.
+A **cache** keeps a ready-made copy, so the database does less work. Eight visitors are about to ask for a page whose copy expires. Let it expire, then add a defence.
 
-It can feed itself. The burst slows the database, so the refill takes longer, so more requests miss.
+![Interactive model: a cached page, a database and visitors. With no defence, every visitor queries the database. You choose the defence, the page and the traffic.](lab:rush)
+
+That is a **cache stampede**. It can feed itself: the burst slows the database, the refill takes longer, and more requests miss.
 
 The usual defences:
 
 - **Request coalescing**: one request rebuilds the copy while the others wait for its result.
-- **Serving the old copy**: everyone gets the expired copy while one request refreshes it. This works when slightly old data is acceptable.
+- **Serving the old copy**: everyone gets the expired copy while one request refreshes it.
 - **Early refresh**: a request renews the copy shortly before it expires.
+
+## Old is not always fine
+
+This page shows a price that must be current. Try the old copy on it.
+
+![Interactive model: a price page whose old copy is served while it is rebuilt. The database is fine, but visitors see an old price.](lab:price)
 
 ## Which entries need it
 

@@ -2,6 +2,9 @@
 
 **A system can stay overloaded after the thing that overloaded it is gone.** A short spike starts a loop, and the loop then makes its own load.
 
+
+![Requests arrive and wait before workers can serve them. Change the blue controls for arrivals, queue policy or workers, then run to compare waiting work, abandoned requests and useful completions over time.](lab:loop)
+
 ## The loop
 
 Requests slow down. Callers give up and try again. The server still works on the abandoned requests, and now on the retries too. More requests miss their time limit, so there are more retries.

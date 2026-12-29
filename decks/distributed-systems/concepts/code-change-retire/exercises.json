@@ -1,5 +1,5 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Once new runs take the new path, the old path is dead code.",
  "animation_todo": "Show a timeline of runs, some long, with the old path, the marker and the retention period. The learner picks the day to delete each piece and sees which runs fail when they wake or are replayed.",
  "exercises": [
@@ -52,6 +52,24 @@
    "q": "Your logs show that no run has taken the old path for two weeks. Why is that not enough to delete it?",
    "a": "A run that still needs it may simply not have woken. A sleeping run is not replayed, so it leaves nothing in the logs. Check which runs from before the change still exist.",
    "why": "Silence shows what ran, not what could still run. The histories that are still open or kept are the thing to count."
+  },
+  {
+   "id": "code-change-retire-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "What evidence permits removing compatibility paths and change markers from replayed code?",
+   "a": "Wait until no open or retained history needs the old path, then retire compatibility in stages.",
+   "why": "The deployment date is irrelevant. Retire code only after histories that need it cannot be replayed; remove marker support last.",
+   "see": "A run sleeps in bed or has finished, beside its saved history, which shows the shape of code it needs: the old path or the marker. Change the run, the history and what you remove. A run that wakes or replays without its code falls and turns red."
+  },
+  {
+   "id": "code-change-retire-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Every new run uses the new path, but a pre-change run is still waiting. May the old path be deleted now?",
+   "a": "No. Keep the code needed to replay that waiting run.",
+   "why": "A deployment changes new runs, not old recorded decisions. Waiting runs and retained closed histories can still require earlier code.",
+   "see": "A run sleeps in bed or has finished, beside its saved history, which shows the shape of code it needs: the old path or the marker. Change the run, the history and what you remove. A run that wakes or replays without its code falls and turns red."
   }
  ]
 }

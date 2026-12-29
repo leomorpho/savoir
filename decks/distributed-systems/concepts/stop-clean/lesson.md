@@ -2,6 +2,8 @@
 
 **Cancelling is a request, not a switch. The work stops when it notices, and it needs time to clean up.**
 
+![A worker on its steps, a stop request and a call already sent. Change how you stop it and whether it checks, then run.](lab:flow)
+
 ## What happens after "cancel"
 
 The request has to reach the running code. That code sees it only at certain points, such as when it next waits or checks. A long calculation may not look for a while. A call already sent to another service carries on there.

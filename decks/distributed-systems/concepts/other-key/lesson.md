@@ -2,6 +2,8 @@
 
 **When data is split by one field, an index on another field makes you choose: keep it beside the data and ask every part when searching, or split it by that field and update several places when writing.**
 
+![Three shards of orders with a local index in each, or one shared index. Change the index and the search route, then watch which matching orders are found.](lab:flow)
+
 ## The problem
 
 Large data is cut into **partitions**, slices on different machines. The **partition key**, say the customer, decides where a record goes. A search by customer goes to one partition. A search by product does not know where to look.

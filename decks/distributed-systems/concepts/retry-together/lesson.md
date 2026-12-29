@@ -2,6 +2,8 @@
 
 Clients that fail together and wait by the same rule come back together. Waiting longer only moves the crowd. **Make every wait random**, so each client returns at its own moment. This is called **jitter**.
 
+![Six failed clients retry onto a time line with room for two at once. Change the wait and the random seed, then run.](lab:flow)
+
 ## Waiting longer moves the wave
 
 A service restarts, and all its clients fail at once. It can take only a few calls at a time. If each client waits one second, they all return one second later. Most fail again, and wait the same time again.

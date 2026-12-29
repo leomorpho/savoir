@@ -20,6 +20,8 @@ It repairs nothing. The caller must still decide what to tell the user while it 
 
 Letting everyone back the moment the pause ends can knock over a service that has only just returned.
 
+![Six workers, a hung service and a drawbridge between them. Change what happens while it is down, how calls return and what the probe finds, then run.](lab:trace)
+
 ## In Envoy
 
 **Outlier detection** removes a server that keeps failing, for example with consecutive 5xx errors, from load balancing. It returns by itself after a time that grows with repeated removals. This acts on single servers, and a setting limits what share of them can be removed.

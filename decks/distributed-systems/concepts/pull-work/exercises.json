@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "A longer queue makes the system more reliable.",
- "animation_todo": "Show a sender, a queue and some workers. The learner changes the arrival rate, switches push and pull, sets how many jobs a worker grabs ahead and bounds the queue, and watches waiting time and refusals.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "pull-longer",
@@ -60,6 +58,24 @@
    ],
    "wrong": 3,
    "why": "The limit holds back database calls, not task creation. Thousands of waiting tasks still fill memory. Limit how many requests are accepted."
+  },
+  {
+   "id": "pull-work-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "A long report occupies one worker. Keep new jobs available to free workers and bound the waiting line.",
+   "a": "Pull one job when free and bound the shared queue.",
+   "why": "Pull one job only when free. A bounded shared queue absorbs a short burst and refuses excess work.",
+   "see": "One row contains the shared waiting jobs. Another contains the blocked worker and any jobs it grabbed ahead; the final row shows whether a free worker gets work. Change dispatch and queue policy. Prefetch can leave a free worker idle while jobs wait privately behind the blocked one."
+  },
+  {
+   "id": "pull-work-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "A worker is blocked on a remote call. Reproduce jobs hidden behind it while another worker is idle, even though the shared queue is bounded.",
+   "a": "Prefetch many jobs into the blocked worker while keeping the shared queue bounded.",
+   "why": "Large prefetch removes jobs from the shared queue before a worker can run them. A free worker cannot steal these privately held jobs.",
+   "see": "One row contains the shared waiting jobs. Another contains the blocked worker and any jobs it grabbed ahead; the final row shows whether a free worker gets work. Change dispatch and queue policy. Prefetch can leave a free worker idle while jobs wait privately behind the blocked one."
   }
  ]
 }

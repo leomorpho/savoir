@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "Any machine that gets a majority of votes can lead.",
- "animation_todo": "Show five members with write records of different lengths. The learner kills the leader, chooses who stands first and turns the comparison rule or random waits off, and sees who wins and which writes survive.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "lead-behind",
@@ -59,6 +57,24 @@
    ],
    "wrong": 2,
    "why": "A candidate that missed confirmed writes could then win and erase them. A voter has to refuse anyone whose record is behind its own."
+  },
+  {
+   "id": "new-leader-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "The confirmed write is on candidate A and its voters. Elect safely after the leader crashes; require log comparison.",
+   "a": "Choose candidate A and compare logs before granting votes.",
+   "why": "Choose the reachable candidate that has the confirmed write, and compare logs. Asking first cannot make a missing write safe.",
+   "see": "Five servers show their logs in front; three end with the confirmed write in gold. Vote balls fly to the chosen candidate, green for yes and red for refused. Change the candidate and the voting rule. A winner copies its log to everyone, so a stale leader makes the gold blocks fall away in red."
+  },
+  {
+   "id": "new-leader-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Only candidate A has the confirmed write. Demonstrate how first-reply voting elects a stale reachable candidate.",
+   "a": "Choose stale candidate B and grant votes to the first reply.",
+   "why": "First-reply voting lets a stale candidate win. The majority alone is insufficient when voters do not reject missing history.",
+   "see": "Five servers show their logs in front; three end with the confirmed write in gold. Vote balls fly to the chosen candidate, green for yes and red for refused. Change the candidate and the voting rule. A winner copies its log to everyone, so a stale leader makes the gold blocks fall away in red."
   }
  ]
 }

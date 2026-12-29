@@ -1,5 +1,5 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Taking the key modulo the number of machines is fine: just change the number.",
  "animation_todo": "Show keys on several machines. The learner adds a machine under the remainder rule or with fixed partitions, watches which keys move, and changes the number of partitions.",
  "exercises": [
@@ -58,6 +58,24 @@
    ],
    "wrong": 2,
    "why": "Copying is extra work for machines that are already nearly full. Relief comes only after partitions have moved, and the copying can make things worse first."
+  },
+  {
+   "id": "add-machine-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A new machine joins a full cluster. How do you limit movement and avoid missing reads during migration?",
+   "a": "Use stable partitions, copy before routing, and keep capacity for migration work.",
+   "why": "Keep key-to-partition mapping stable, copy the reassigned partitions before routing to their new owner, and leave capacity for copying.",
+   "see": "Rows show key blocks grouped into machine bins A–D before and after adding a server. Remainder mapping scatters ownership changes; stable partitions move only the newcomer’s share. The final row shows whether the new owner actually has those copies. Copying and available headroom affect whether migration disrupts reads."
+  },
+  {
+   "id": "add-machine-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Three machines own fixed key partitions. A fourth joins, and the cluster has copying headroom. Which routing mistake can still make reads fail?",
+   "a": "Routing a reassigned partition to the new owner before its data has been copied.",
+   "why": "A stable partition map limits movement, but it cannot make data appear at the new owner. Copy first, then change routing.",
+   "see": "Rows show key blocks grouped into machine bins A–D before and after adding a server. Remainder mapping scatters ownership changes; stable partitions move only the newcomer’s share. The final row shows whether the new owner actually has those copies. Copying and available headroom affect whether migration disrupts reads."
   }
  ]
 }

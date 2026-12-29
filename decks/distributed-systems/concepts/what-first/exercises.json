@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The event with the earlier timestamp happened first.",
- "animation_todo": "Show two or three machines with clocks that can be set wrong, exchanging messages. The learner changes clock errors and message paths, then compares order by timestamp, by counter and by cause.",
  "exercises": [
+  {
+   "id": "order-build",
+   "type": "qa",
+   "task": "fix",
+   "q": "Machines log events, and their clocks disagree. What should the log sort by so that a cause comes before its effect, and what more is needed to tell that two events are unrelated?",
+   "a": "A counter passed along with messages keeps causes before effects. To tell that two events are unrelated, keep a counter for every machine.",
+   "why": "A receiver counts on from the number it got, so effects get larger numbers. One number cannot show whether a smaller one was ever heard of.",
+   "see": "Two machines, A and B, each with one event, and a log that lists both. The learner sets the clock of B (right, behind, ahead), whether A sends B a message, and what the log sorts by: timestamps, one counter, or a counter for every machine. The log then shows its order, green if true and red if not."
+  },
+  {
+   "id": "order-fool",
+   "type": "qa",
+   "task": "break",
+   "q": "Name two ways a log that orders events by number or time can mislead.",
+   "a": "A slow clock can stamp a reply before its question. And two unrelated events are still listed one first, as if the order meant something.",
+   "why": "Clocks disagree, and a single timestamp or counter always yields an order, whether or not one event could have affected the other.",
+   "see": "Two machines, A and B, each with one event, and a log that lists both. The learner sets the clock of B (right, behind, ahead), whether A sends B a message, and what the log sorts by: timestamps, one counter, or a counter for every machine. The log then shows its order, green if true and red if not."
+  },
   {
    "id": "order-reply",
    "type": "mcq",
@@ -14,7 +31,15 @@
     "The request came first: the clocks disagree"
    ],
    "answer": 3,
-   "why": "A reply cannot come before its request. Cause settles the order, and the times only show that at least one clock is off."
+   "why": "A reply cannot come before its request. Cause settles the order, and the times only show that at least one clock is off.",
+   "lab": {
+    "model": "what-first",
+    "cfg": {
+     "clock": "behind",
+     "message": true,
+     "order": "time"
+    }
+   }
   },
   {
    "id": "order-apart",
@@ -27,7 +52,15 @@
     "They happened at the same instant"
    ],
    "answer": 0,
-   "why": "With no path for information, neither event could affect the other. The four seconds between stamps may be real or may be clock error."
+   "why": "With no path for information, neither event could affect the other. The four seconds between stamps may be real or may be clock error.",
+   "lab": {
+    "model": "what-first",
+    "cfg": {
+     "clock": "ahead",
+     "message": false,
+     "order": "each"
+    }
+   }
   },
   {
    "id": "order-counter",
@@ -40,7 +73,15 @@
     "So a smaller number means that event caused the other."
    ],
    "wrong": 3,
-   "why": "Two unrelated machines also have numbers, and one is often smaller. The rule runs one way: cause gives smaller, but smaller does not give cause."
+   "why": "Two unrelated machines also have numbers, and one is often smaller. The rule runs one way: cause gives smaller, but smaller does not give cause.",
+   "lab": {
+    "model": "what-first",
+    "cfg": {
+     "clock": "right",
+     "message": false,
+     "order": "one"
+    }
+   }
   },
   {
    "id": "order-sure",

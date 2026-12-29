@@ -18,6 +18,8 @@ So either save the ID before the first try, or build it from things that will be
 
 Two different intentions need two different IDs. A customer may really buy the same thing twice. An ID made from the contents alone, item and price, would drop the second purchase. A customer number alone would allow only one, ever.
 
+![Numbered blocks show whether successive attempts carry equal or different IDs. The charge ledger counts effects when the service recognizes a repeat or treats it as new. A final purchase row distinguishes a genuinely new order: an overly broad customer ID suppresses it, while an order-and-step ID permits it.](lab:trace)
+
 ## In Temporal
 
 Temporal's docs suggest the **Workflow Run ID** plus the **Activity ID** (one run of a program, and one step in it). It stays the same across retries of that step, and differs between runs.

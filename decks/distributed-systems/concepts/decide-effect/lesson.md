@@ -22,6 +22,8 @@ Put **effects**, everything that touches the outside world, in separate steps wh
 
 For time and random numbers, use a replay-safe version that returns the recorded value.
 
+![Numbered blocks compare original input with the value supplied during replay, then show iteration order and emitted commands. A live changed value changes its block; an unordered collection permutes the command sequence. Recording the input and using stable order make both sides agree despite a later outside-world change.](lab:trace)
+
 ## In Temporal
 
 **Workflow** code decides and **activities** act: calls to the outside world go in activities, outside replay. For time and chance, the Python kit offers `workflow.now()` and `workflow.random()`.

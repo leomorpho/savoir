@@ -1,5 +1,5 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "There are three copies, so a confirmed write cannot be lost.",
  "animation_todo": "Show a leader and two followers receiving writes at different speeds. The learner sets how many copies must confirm, then kills the leader or a follower, and sees which confirmed writes survive and whether writes still work.",
  "exercises": [
@@ -60,6 +60,24 @@
    ],
    "wrong": 3,
    "why": "The group has moved on without it, and newer writes may conflict with it. Such leftover writes are usually thrown away."
+  },
+  {
+   "id": "lost-copies-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A leader has two followers, one too slow to reply. How can it confirm a write without waiting for the slow follower, and preserve the write when the leader fails?",
+   "a": "Wait until the leader and the responsive follower have saved it. If the leader fails, the follower holding the write must take over, or transfer it before another follower leads.",
+   "why": "Wait for enough durable copies before acknowledging, and promote a copy that contains the write. Waiting for all copies blocks on a slow follower.",
+   "see": "A leader sends a write to two followers, raises a confirmation flag, then fails. Change how many copies must save before confirmation, whether one follower is slow, and which follower takes over. The write survives only if the new leader has it. Waiting for all copies blocks confirmation when one follower is slow."
+  },
+  {
+   "id": "lost-copies-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A leader confirms after saving locally. Before either follower receives the write, the leader is lost. Can promoting a follower recover that confirmed write?",
+   "a": "No. Neither follower has the write that was acknowledged.",
+   "why": "Three eventual copies do not imply three copies existed at confirmation. Acknowledging before replication exposes confirmed data to leader loss.",
+   "see": "A leader sends a write to two followers, raises a confirmation flag, then fails. Change how many copies must save before confirmation, whether one follower is slow, and which follower takes over. The write survives only if the new leader has it. Waiting for all copies blocks confirmation when one follower is slow."
   }
  ]
 }

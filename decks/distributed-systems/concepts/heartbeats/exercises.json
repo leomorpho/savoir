@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "No heartbeat means the worker is dead, so nobody else is doing the work.",
- "animation_todo": "Show a worker sending beats to a coordinator with a silence limit. The learner freezes, slows, disconnects or kills the worker and changes the limit, and sees when a second worker starts and whether both write.",
  "exercises": [
+  {
+   "id": "beat-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A monitor gives a job to a second worker after a silence. The first worker may die, or only pause. How long should the monitor wait, when the job is due within a set number of minutes?",
+   "a": "Longer than the pauses that happen, but short enough that a dead worker's job can still finish in time. Resuming from the last report leaves more room.",
+   "why": "Waiting less than a pause replaces a living worker. Waiting very long leaves a dead worker's job untouched.",
+   "see": "A timeline in minutes shows worker A doing a job and reporting to a monitor, which counts the silent minutes. A dies or pauses; after its limit the monitor starts worker B. The learner sets the limit, what happens to A, and where B starts."
+  },
+  {
+   "id": "beat-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A worker never dies and has no bug in its code. How can two workers still end up doing its job?",
+   "a": "It pauses for longer than the monitor waits. The monitor starts a second worker, then the first one wakes and carries on.",
+   "why": "Silence only says that no report arrived. It does not stop the silent worker.",
+   "see": "A timeline in minutes shows worker A doing a job and reporting to a monitor, which counts the silent minutes. A dies or pauses; after its limit the monitor starts worker B. The learner sets the limit, what happens to A, and where B starts."
+  },
   {
    "id": "beat-silent",
    "type": "mcq",
@@ -14,7 +31,17 @@
     "The first worker can no longer save anything"
    ],
    "answer": 2,
-   "why": "A pause or a lost link looks like a crash from outside. The first worker may still be running and may still write."
+   "why": "A pause or a lost link looks like a crash from outside. The first worker may still be running and may still write.",
+   "lab": {
+    "model": "heartbeats",
+    "cfg": {
+     "limit": "short",
+     "fate": "pause",
+     "resume": "start",
+     "pause": 4,
+     "due": 16
+    }
+   }
   },
   {
    "id": "beat-thread",
@@ -50,7 +77,17 @@
    "type": "qa",
    "q": "A worker copies 1,000 files and reports \"done up to file 400\" in a heartbeat, then dies at file 450. What does the next worker do, and what must be true of copying?",
    "a": "It resumes after file 400, so files 401 to 450 are copied again. Copying a file twice must therefore be harmless.",
-   "why": "Progress is only as fresh as the last heartbeat that arrived. It shrinks the repeated work but cannot remove it."
+   "why": "Progress is only as fresh as the last heartbeat that arrived. It shrinks the repeated work but cannot remove it.",
+   "lab": {
+    "model": "heartbeats",
+    "cfg": {
+     "limit": "short",
+     "fate": "die",
+     "resume": "report",
+     "pause": 4,
+     "due": 16
+    }
+   }
   }
  ]
 }

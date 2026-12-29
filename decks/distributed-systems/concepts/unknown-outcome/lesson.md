@@ -2,6 +2,8 @@
 
 **A timeout tells you that no answer came, not that nothing happened.** The work may be done, not started, or still going on. Find out which before you repair anything.
 
+![A caller, a service and its ledger, joined by a request road and a reply road. Change where the message is lost and how the caller recovers, then run.](lab:flow)
+
 ## Four stories, one silence
 
 A **timeout** is the moment you stop waiting. From your side these look the same:

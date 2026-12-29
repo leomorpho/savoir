@@ -2,6 +2,8 @@
 
 A provider may allow only so many calls a second. **Workers that each behave can still break a shared limit, so count it in one place or give out shares that add up to it.**
 
+![Workers and a provider that takes four calls. Change how the budget is split and the traffic, then run.](lab:flow)
+
 ## Local limits add up
 
 Each worker limits itself to 10 calls a second. Ten workers make 100. Start more workers and the total rises, though no setting changed.

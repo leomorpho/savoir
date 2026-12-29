@@ -16,6 +16,8 @@ Each service must check it: stop when it runs out, cancel its own calls, and not
 
 So there are two limits: one for **each try**, so a stuck try can be abandoned, and one for **the whole job**, so retries end.
 
+![Nested call bars, a retry bar, and a child-work bar share a caller cutoff. Fresh per-call limits extend beyond that boundary; a shared deadline shortens them. Checking remaining time removes a retry that cannot fit. Propagating cancellation stops the final bar when the caller’s useful budget ends.](lab:trace)
+
 ## In Temporal
 
 For an **activity** (a step doing outside work), **Start-To-Close** limits one attempt and **Schedule-To-Close** limits the whole activity, retries included. At least one must be set, and the docs strongly recommend Start-To-Close.

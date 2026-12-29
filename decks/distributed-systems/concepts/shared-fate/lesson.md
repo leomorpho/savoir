@@ -2,6 +2,8 @@
 
 **A spare copy only helps if whatever breaks one does not also break the other.**
 
+![Two copies on their racks and ground. Change where they are placed and how an update rolls out, then watch a bad update and a power cut hit them.](lab:flow)
+
 ## The false sum
 
 If one server is down 1 day in 100, two seem to be both down 1 day in 10,000. That holds only if their failures have nothing to do with each other.

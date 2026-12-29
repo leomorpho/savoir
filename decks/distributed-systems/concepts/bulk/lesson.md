@@ -6,9 +6,13 @@ When services share one pool of workers, a single hanging dependency can take ev
 
 A server has a limited number of **workers**, such as threads or connections. A worker that calls another service waits until the answer arrives. If that service hangs, the worker is stuck.
 
-With one shared pool, the stuck calls slowly take every worker. Features that never touch the broken service then fail as well, because no worker is left for them.
+Payments hangs. All six workers are shared. Start the traffic and watch Search and Reviews.
 
-A **bulkhead** gives some work its own limited pool. A hanging service can then only use up that pool. There are two ways to use it:
+![Interactive model: six workers call Payments, Search and Reviews, and one of them hangs. Its own pool, the timeout and the broken service can be changed.](lab:pool)
+
+The stuck calls take every worker, so features that never touch the broken service fail too.
+
+A **bulkhead** gives some work its own limited pool. A hanging service can then only use up that pool. Give Payments one and start again. There are two ways to use it:
 
 - **Isolate the risk.** Put the one call that may hang in its own pool.
 - **Isolate what matters.** When several calls may hang, give the critical feature its own pool instead.

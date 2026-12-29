@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "Asking the model again with the same prompt gives the same answer.",
- "animation_todo": "Show a run that asks a model for a plan and carries out its steps. The learner crashes it halfway, with the answer either recorded or asked again, and sees the plans differ.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "answer-zero",
@@ -52,6 +50,24 @@
    "q": "A long job summarises a chat with a model, then continues working from the summary. It crashes. Why load the saved summary instead of summarising again?",
    "a": "A new summary would differ, so the rest of the job would rest on different facts than the work already done. The saved one is what that work was based on.",
    "why": "A summary is a model answer like any other: it cannot be recreated, only kept."
+  },
+  {
+   "id": "record-answer-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "A generated plan crashed halfway. Its actions are naturally idempotent and need no IDs. Recover the saved plan and use only the identity mechanism needed.",
+   "a": "Record the actual plan; these naturally idempotent actions need no extra stable IDs.",
+   "why": "Record the actual answer. Non-idempotent effects need stable identities; naturally idempotent effects do not need extra deduplication. Saving only the prompt cannot reproduce the plan.",
+   "see": "A model writes a two-action plan; the worker does the first action and crashes. A new worker reads the saved plan or asks again, then sends the actions. Change what is saved and how actions are identified. A new answer brings different red actions; a fresh ID repeats the first one; a stable ID is turned away."
+  },
+  {
+   "id": "record-answer-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "The original generated plan is saved. Its non-idempotent actions may have completed before a crash. Reproduce duplicate effects without changing the saved plan.",
+   "a": "Keep the saved plan but use fresh IDs for its non-idempotent actions.",
+   "why": "Saving the plan preserves decisions, but does not deduplicate its actions. A fresh action ID can repeat an effect that happened before the result was recorded.",
+   "see": "A model writes a two-action plan; the worker does the first action and crashes. A new worker reads the saved plan or asks again, then sends the actions. Change what is saved and how actions are identified. A new answer brings different red actions; a fresh ID repeats the first one; a stable ID is turned away."
   }
  ]
 }

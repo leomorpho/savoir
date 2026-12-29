@@ -1,5 +1,5 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "CAP means picking two of three.",
  "animation_todo": "Show two sites with a link the learner can cut or slow. For each kind of request the learner picks refuse or answer, and sees errors, wrong answers and delays.",
  "exercises": [
@@ -51,15 +51,33 @@
   {
    "id": "avail-calm",
    "type": "mcq",
-   "q": "A database spans two continents and must always return the latest value. The network is working perfectly. What does this cost?",
+   "q": "A database lets clients in either of two continents update a value and requires reads to reflect completed writes. Even with a healthy network, what does this cost?",
    "options": [
     "Nothing, since the trade-off only applies during a split",
     "Some requests are refused to stay correct",
-    "Extra delay, since places must check with each other",
+    "Extra delay for coordination on reads, writes or both",
     "Some reads return old values from time to time"
    ],
    "answer": 2,
-   "why": "Being sure a value is the latest takes a message to other places and back. A healthy network still has distance."
+   "why": "Distant sites must communicate to preserve that promise. The write can pay the coordination cost before it is confirmed, so not every read needs a remote round trip."
+  },
+  {
+   "id": "correct-or-up-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Choose partition and connected-read policies for last-seat stock and a like count.",
+   "a": "Refuse uncertain seat sales. A stale like count can stay available. Fresh connected reads require coordination.",
+   "why": "Refuse an uncertain seat sale; a stale like count can remain useful. In this model, a fresh connected read waits for coordination. Other designs may coordinate when writing instead.",
+   "see": "Two shops lose their connecting link after one sells the last seat or changes a like count. Choose refusal or a local answer: the other shop either turns a customer away, sells the seat twice, or shows an old count. After the link returns, choose a freshness check or a local answer and watch the extra trip needed for the check."
+  },
+  {
+   "id": "correct-or-up-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "An isolated site confirms a seat sale from stock that another site already sold. What fails? For a like count, what cost remains if connected reads wait for freshness?",
+   "a": "The seat can be sold twice. A stale like count may be acceptable during a split, but waiting for freshness when connected adds network delay.",
+   "why": "The isolated site cannot distinguish its old copy from the latest state. A connected-path freshness check cannot cross a broken link.",
+   "see": "Two shops lose their connecting link after one sells the last seat or changes a like count. Choose refusal or a local answer: the other shop either turns a customer away, sells the seat twice, or shows an old count. After the link returns, choose a freshness check or a local answer and watch the extra trip needed for the check."
   }
  ]
 }

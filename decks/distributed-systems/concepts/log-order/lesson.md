@@ -15,3 +15,5 @@ Readers form a group, and each partition goes to **one** reader in it. More read
 - The number of partitions changes, so a key moves while older messages still wait elsewhere.
 
 If order matters, either handle one key strictly in turn, holding back what follows a failure, or make the handler cope with any order, for example by ignoring an older version.
+
+![Numbered event blocks show stored partition order, handler completion order, and what follows a failed first event. Stable keys keep related events together; serial handling preserves completion order. Parallel handlers swap the completion sequence, while moving failures to a retry side path lets following events pass the failed one.](lab:trace)

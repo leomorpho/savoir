@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "Once a change is saved, everyone can read it.",
- "animation_todo": "Show a leader and two followers with adjustable lag. The learner saves a value, then reads it from chosen copies or applies a routing rule, and sees which reads return old data or go back in time.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "stale-reload",
@@ -58,6 +56,24 @@
    ],
    "wrong": 2,
    "why": "\"Within milliseconds\" is usual, not promised. A read can arrive inside that window, and under load the window grows."
+  },
+  {
+   "id": "stale-read-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "Read your new value with a minimum-version gate. A follower is caught up; offload the read there. Avoid waiting for every copy.",
+   "a": "Use the caught-up follower with a minimum-version gate.",
+   "why": "Route to a caught-up follower and require at least the saved version. A version gate makes the freshness requirement explicit.",
+   "see": "A leader and two followers each show their version; the copy to the lagging follower is still on the road. The reader walks the blue route and returns holding the old version in red, or the new one in green. A dark follower is down and gives no answer. Change the route and the freshness rule: a minimum version gate holds the reader until the copy arrives; waiting for every copy leaves it stuck."
+  },
+  {
+   "id": "stale-read-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "A profile write was confirmed. Reproduce a read returning the older value while all servers are healthy.",
+   "a": "Read the lagging follower without a freshness gate.",
+   "why": "A healthy follower can still lag. Reading it without a freshness gate returns old data after the leader confirmed the write.",
+   "see": "A leader and two followers each show their version; the copy to the lagging follower is still on the road. The reader walks the blue route and returns holding the old version in red, or the new one in green. A dark follower is down and gives no answer. Change the route and the freshness rule: a minimum version gate holds the reader until the copy arrives; waiting for every copy leaves it stuck."
   }
  ]
 }

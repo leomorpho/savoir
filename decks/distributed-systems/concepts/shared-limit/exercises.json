@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "If each worker stays under the limit, so do all of them together.",
- "animation_todo": "Show several workers calling one provider with a limit. The learner adds workers, skews the traffic and switches between local limits, fixed shares and a shared token bucket, and sees refused and unused calls.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "limit-scale",
@@ -55,6 +53,24 @@
    ],
    "wrong": 3,
    "why": "A retry reaches the provider as one more call. Uncounted retries push the total over the limit exactly when it is already under strain."
+  },
+  {
+   "id": "shared-limit-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "Two fixed workers have equal traffic; use the simpler fixed shares. Use the whole provider budget without exceeding it.",
+   "a": "Use fixed half-shares for the two equally busy workers.",
+   "why": "A shared bucket lets the busy worker use spare quota. Fixed halves stay safe but strand the idle worker's share.",
+   "see": "Workers throw calls at a provider that takes four. Change the budget rule and the traffic. Full limits for each worker overflow and calls bounce back red; fixed halves can leave a place empty while another worker waits; one shared budget lets any worker fill any place."
+  },
+  {
+   "id": "shared-limit-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "A third worker starts during a batch run. Keep the provider limit and let all workers use available quota.",
+   "a": "Use a shared bucket when a third worker starts.",
+   "why": "A shared total remains valid when worker count changes. Per-worker full limits multiply; fixed allocations need redistribution.",
+   "see": "Workers throw calls at a provider that takes four. Change the budget rule and the traffic. Full limits for each worker overflow and calls bounce back red; fixed halves can leave a place empty while another worker waits; one shared budget lets any worker fill any place."
   }
  ]
 }

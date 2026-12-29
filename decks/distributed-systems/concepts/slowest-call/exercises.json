@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "If 99% of calls are fast, 99% of pages are fast.",
- "animation_todo": "Show a page fanning out to many services, each sometimes slow. The learner changes the number of calls, parallel or in turn, adds time limits or backup requests, and watches the share of slow pages.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "tail-many",
@@ -58,6 +56,24 @@
    ],
    "answer": 2,
    "why": "Both the average and the middle can look good while a few calls take very long. A page with many calls meets those few often."
+  },
+  {
+   "id": "slowest-call-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "One stalled call is critical; preserve correctness by waiting for it in parallel with the others. Configure the dependency and page policy.",
+   "a": "Keep the critical call required and wait for all parallel results.",
+   "why": "A deadline plus fallback can remove an optional branch from the page's critical path. Waiting for all makes that branch decisive.",
+   "see": "Three services answer one page; the right one is optional. Requests leave together or one after another, and a stalled one crawls back in amber. Change the waiting rule and which call stalls: the page leaves green and early, with a grey gap where a fallback was used, or amber and late."
+  },
+  {
+   "id": "slowest-call-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Demonstrate that parallel fan-out still produces a slow page when one critical branch stalls on login.",
+   "a": "Make the slow call critical and wait for all parallel results.",
+   "why": "Parallel execution removes serial sums, but a page that needs every result still waits for the slowest required call.",
+   "see": "Three services answer one page; the right one is optional. Requests leave together or one after another, and a stalled one crawls back in amber. Change the waiting rule and which call stalls: the page leaves green and early, with a grey gap where a fallback was used, or amber and late."
   }
  ]
 }

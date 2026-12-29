@@ -1,5 +1,5 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A limit on retries is enough when a service is down, and after the wait the breaker can let everything back.",
  "animation_todo": "Show a caller with a limited set of workers calling a service that hangs. The learner adds a retry limit or a breaker, then sets how it reopens, and watches busy workers and whether the returning service survives.",
  "exercises": [
@@ -59,6 +59,24 @@
    ],
    "wrong": 1,
    "why": "An open breaker refuses at once. Holding searches keeps workers waiting, which is what the breaker is there to stop."
+  },
+  {
+   "id": "circuit-breaker-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "How should calls be stopped during an outage and restored during recovery?",
+   "a": "Open the breaker, permit a few probes, and restore full traffic only after successful probes.",
+   "why": "Open the breaker after repeated failures. Allow a small probe and restore full traffic only after it succeeds.",
+   "see": "Six workers call a hung service across a gap. Without a breaker they all walk over and get stuck; with one, a drawbridge lifts and they turn back free. After the pause, one worker tries first or everyone rushes. Change what happens while down, the recovery and the probe result."
+  },
+  {
+   "id": "circuit-breaker-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A breaker protected callers during an outage. When its pause ends, it admits every caller to a service that has only just recovered. What can go wrong?",
+   "a": "The returning wave can overload the service again.",
+   "why": "The pause does not prove recovery or provide spare capacity. A few successful probes should precede restoring full traffic.",
+   "see": "Six workers call a hung service across a gap. Without a breaker they all walk over and get stuck; with one, a drawbridge lifts and they turn back free. After the pause, one worker tries first or everyone rushes. Change what happens while down, the recovery and the probe result."
   }
  ]
 }

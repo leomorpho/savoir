@@ -2,6 +2,8 @@
 
 A job can be a **graph**: steps with arrows saying which needs which. **A step may start when everything it needs has finished, so track which steps have finished, not how many reports arrived.**
 
+![Three branches, the join that keeps their reports and the gate to the next step. Change what the join keeps and the reports, then run.](lab:flow)
+
 ## Fan out, fan in
 
 Several steps can start from one and run at the same time. That is **fan-out**. A later step that needs all of them is the **fan-in**: it waits for every one.

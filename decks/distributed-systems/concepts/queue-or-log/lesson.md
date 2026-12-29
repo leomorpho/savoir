@@ -2,6 +2,8 @@
 
 **A queue hands each message to one worker and removes it once done. A log keeps messages, and each group of readers only moves its own position.** Choose by whether someone must read them again later.
 
+![Six past events on a belt and the billing reader. Change how events are stored and who reads again, then watch which of them are still there.](lab:flow)
+
 ## A queue: work to be done
 
 Several **workers** (programs doing jobs) take from one queue. Each message goes to one of them. When the worker confirms it is done, the message is deleted. If it dies first, another gets it.

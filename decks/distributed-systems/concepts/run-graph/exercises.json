@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "When the last branch reports, everything is finished, even if one branch reported twice.",
- "animation_todo": "Show a graph with one step fanning out to three and joining again. The learner delivers reports twice or out of order and switches between a counter and a list of names, and sees when the join starts.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "graph-twice",
@@ -48,6 +46,24 @@
    "q": "The program running a graph dies while some branches are done and others are running. What must be saved so another can continue?",
    "a": "The graph and the state of each step: finished with what result, running or waiting. From that the next program knows what may start, without redoing finished steps.",
    "why": "A bare count of finished steps would not say which ones, and their results would be missing."
+  },
+  {
+   "id": "run-graph-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "Branches A, B and C feed a join. C is still running; A may report twice. Deliver a duplicate without opening the join.",
+   "a": "Deliver A, A, B and track distinct finished branch names.",
+   "why": "Store finished branch identities. Three reports can represent only two completed branches.",
+   "see": "Three branches, shaped as a cube, a ball and a cylinder, send reports to a join in front of the next step. Change what the join keeps and which reports arrive. A counter takes the same shape twice and opens while a branch still spins; named slots turn the repeat away and the gate stays shut."
+  },
+  {
+   "id": "run-graph-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Branches may retry reports for a shipment. Configure a join that starts once all three distinct branches report.",
+   "a": "Deliver A, B, C and track distinct finished branch names.",
+   "why": "A set of completed names ignores duplicates but still opens the join when every dependency is present.",
+   "see": "Three branches, shaped as a cube, a ball and a cylinder, send reports to a join in front of the next step. Change what the join keeps and which reports arrive. A counter takes the same shape twice and opens while a branch still spins; named slots turn the repeat away and the gate stays shut."
   }
  ]
 }

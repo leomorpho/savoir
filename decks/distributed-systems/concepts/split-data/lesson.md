@@ -2,6 +2,8 @@
 
 When data outgrows one machine, it is cut into **partitions**, slices held on different machines. **The key you split by decides which machine gets the load, and all traffic for one key lands in one place.**
 
+![Three shards and a line of new records, most from one big customer. Change the partition key and the query, then watch where records pile up and which are found.](lab:flow)
+
 ## Two ways to split
 
 - **By range:** neighbouring keys stay together, so "all of Monday's orders" is cheap. But if the key is the time, every new write goes to the last partition.

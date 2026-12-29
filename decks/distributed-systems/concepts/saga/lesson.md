@@ -2,6 +2,8 @@
 
 **You cannot roll back what others have already seen. You can only do something new that makes up for it.**
 
+![A customer, a flight, a hotel and the list of steps to undo. Change the repair and how the undo is delivered, then run.](lab:flow)
+
 ## Why there is no rollback
 
 A database can cancel its own unfinished change, and nobody ever sees it. A trip booking is different: the flight, the hotel and the car belong to different services. Each step is final at once.

@@ -21,6 +21,8 @@ While the loop is stuck, timers, timeouts and "still alive" messages that run on
 - For waiting: use an async library, or hand the call to another **thread**, a second line of execution.
 - For heavy computing: use another **process**, a separate program with its own processor time. In standard Python, threads mostly cannot compute at the same time.
 
+![A runner circling the event loop, a job and a timer. Change the work, where it runs and its declaration, then run.](lab:trace)
+
 ## In Temporal
 
 In the Python SDK, blocking code inside an `async def` **activity** (a step doing outside work) freezes the worker's event loop. The documentation says to write activities as ordinary functions unless you are sure they never block.

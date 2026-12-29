@@ -1,18 +1,74 @@
 {
+ "format": "interactive/1",
+ "mistake": "A slow or hanging dependency only hurts the features that call it.",
  "exercises": [
+  {
+   "id": "bulk-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Three services share six workers, and some of them may hang. How do you keep the important ones working, and let a hung one come back later?",
+   "a": "Give a pool of its own to the one risky service, or to the one that must survive when several are risky. Give every call a timeout.",
+   "why": "A separate pool limits how many workers a failure can hold. A timeout frees the held workers, so the service can be used again.",
+   "see": "Six workers call Payments, Search and Reviews. One service hangs for seven seconds. The learner changes which one hangs, which gets two workers of its own, and whether calls time out. Rows of green and red show each service's answers."
+  },
+  {
+   "id": "bulk-hands-find",
+   "type": "qa",
+   "task": "find",
+   "q": "All workers are taken and requests are lost. One dependency gets the most calls, another never answers. Which is the cause, and how can you tell?",
+   "a": "The one that never answers. Each call to it keeps its worker, while the busy one gives its workers back.",
+   "why": "What fills a pool is how long calls hold workers, not only how many calls there are.",
+   "see": "Six workers call Payments, Search and Reviews. One gets twice the calls, one never answers, and which is which is hidden. The learner starts the traffic, watches which workers never come back, and picks the service."
+  },
   {
    "id": "bulk-where",
    "type": "qa",
-   "scene": "bulkFix",
    "q": "You can give one service its own pool of workers. How do you choose when one dependency may hang, and when several may?",
-   "a": "With one risk, isolate the risky service. With several, isolate the service that must survive."
+   "a": "With one risk, isolate the risky service. With several, isolate the service that must survive.",
+   "lab": {
+    "model": "bulk",
+    "cfg": {
+     "own": 0,
+     "timeout": true,
+     "hang": 0,
+     "busy": -1,
+     "risky": [
+      0,
+      1,
+      2
+     ],
+     "vital": [
+      0,
+      1,
+      2
+     ]
+    }
+   }
   },
   {
    "id": "bulk-cause",
    "type": "qa",
-   "scene": "bulkFind",
    "q": "Customers cannot check out because all workers are taken. How do you find the dependency that causes it?",
-   "a": "Look for calls that never return. A busy dependency still answers and frees its workers."
+   "a": "Look for calls that never return. A busy dependency still answers and frees its workers.",
+   "lab": {
+    "model": "bulk",
+    "cfg": {
+     "own": -1,
+     "timeout": false,
+     "hang": 1,
+     "busy": 0,
+     "risky": [
+      0,
+      1,
+      2
+     ],
+     "vital": [
+      0,
+      1,
+      2
+     ]
+    }
+   }
   },
   {
    "id": "shared-pool-chain",
@@ -26,18 +82,24 @@
    ],
    "wrong": 1,
    "why": "With one shared pool nothing caps the slow dependency's share, so it can take every thread and unrelated pages hang. A bulkhead gives each dependency its own bounded pool.",
-   "demo": {
-    "scene": "bulkFix",
-    "round": {
+   "lab": {
+    "model": "bulk",
+    "cfg": {
+     "own": -1,
+     "timeout": false,
+     "hang": 0,
+     "busy": -1,
      "risky": [
-      0
+      0,
+      1,
+      2
      ],
      "vital": [
+      0,
       1,
       2
      ]
-    },
-    "play": 2
+    }
    }
   }
  ]

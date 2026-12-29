@@ -130,6 +130,8 @@ def text_cards_test(build, new_page, cards, themes):
         tag = "night" if night else "day"
         for concept, q, a in cards:
             data = json.loads((build.dir / "concepts" / concept / "exercises.json").read_text())
+            if data.get("format", "").startswith("interactive/"):
+                continue   # cards/play.py
             assert data.get("format") == "text/1", (concept, data.get("format"))
             text_card_test(p, build.out, concept, q, a, data, tag)
             n += len(data["exercises"]) + 1

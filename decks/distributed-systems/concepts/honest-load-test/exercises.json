@@ -1,5 +1,5 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A load test with good percentiles shows what users will feel.",
  "animation_todo": "Show requests on a timeline against a server that freezes once. The learner switches between a waiting client and a fixed schedule, and between timing from send and from due time, and sees the percentiles change.",
  "exercises": [
@@ -58,6 +58,24 @@
     1
    ],
    "why": "Visitors arrive regardless and wait from that moment. A longer run repeats the same blind spot, and averages or trimming hide the slow ones."
+  },
+  {
+   "id": "honest-load-test-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "How should a load test reveal a server stall and late request starts?",
+   "a": "Use scheduled arrivals, measure from due time, and verify the generator actually sustains the intended load.",
+   "why": "Send on a fixed schedule, time from planned arrival, and verify the generator keeps up. Otherwise the test quietly backs off or omits user waiting.",
+   "see": "Eight requests are planned across a server freeze. Choose reply-driven or scheduled arrivals, a capable or overloaded generator, and timing from due time or send time. Requests that never start are marked missing. Bars show recorded waits, exposing how missing arrivals and omitted delay before late sends make the freeze look less severe."
+  },
+  {
+   "id": "honest-load-test-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can waiting for each reply hide a server freeze? With scheduled arrivals, how can timing only from a late send still understate the wait?",
+   "a": "Waiting clients omit arrivals during the freeze. Timing from a late send omits the delay between the planned arrival and that send.",
+   "why": "Keep arrivals independent of replies and count delay from the planned start. Otherwise requests are missing, or waiting before a late send is missing.",
+   "see": "Eight requests are planned across a server freeze. Choose reply-driven or scheduled arrivals, a capable or overloaded generator, and timing from due time or send time. Requests that never start are marked missing. Bars show recorded waits, exposing how missing arrivals and omitted delay before late sends make the freeze look less severe."
   }
  ]
 }

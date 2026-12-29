@@ -2,6 +2,8 @@
 
 **Adding workers helps only while workers are what is missing.** If they all depend on something shared and full, more workers crowd it, and the total finished per minute can go **down**.
 
+![Workers, the doors of a shared service and the pile of useful answers. Change the workers and the service, then run.](lab:flow)
+
 ## The shared thing sets the limit
 
 A **worker** does one job at a time. Most jobs need something all workers share: a database, another company's service, a lock (a gate that lets one in at a time).

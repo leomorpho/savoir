@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "The change with the higher number has seen the lower one, so it may replace it.",
- "animation_todo": "Show two or three writers editing one item, each version carrying a small note of counters. The learner decides who syncs before writing, compares the notes, and contrasts this with a single number that overwrites.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "knew-higher",
@@ -52,6 +50,24 @@
    "q": "A team notes, on each version, a counter for every writer. Each browser visit counts as a new writer. Conflicts are detected correctly. What problem will grow, and why?",
    "a": "The notes keep growing, because each new writer that changes an item adds an entry, and every version carries the whole note.",
    "why": "Telling apart who saw what needs memory of each writer. Fewer, longer-lived writers keep the note small; one single number would lose the ability to detect conflicts."
+  },
+  {
+   "id": "who-knew-what-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "A laptop and phone edited version 4 independently. Keep their conflict instead of letting the larger number erase an unseen edit.",
+   "a": "Keep the edits concurrent and track which versions each writer has seen.",
+   "why": "Neither edit saw the other. Version metadata that records what was seen identifies concurrency; a single larger number cannot.",
+   "see": "A laptop and a phone each hold two piles of blocks, one per writer. A road shows who received the other's change before editing. Change that and the conflict rule, then run: copies are kept in green, an older one is set aside in grey, or an edit is lost in red."
+  },
+  {
+   "id": "who-knew-what-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "The phone must replace the laptop safely. Establish the needed knowledge before editing, and choose a rule that checks it.",
+   "a": "Let the phone see the laptop edit before writing, and track seen versions.",
+   "why": "A later edit may replace an earlier one when it actually saw it. The direction of knowledge, rather than numeric order, establishes that relation.",
+   "see": "A laptop and a phone each hold two piles of blocks, one per writer. A road shows who received the other's change before editing. Change that and the conflict rule, then run: copies are kept in green, an older one is set aside in grey, or an edit is lost in red."
   }
  ]
 }

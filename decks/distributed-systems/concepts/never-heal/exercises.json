@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Every error deserves another try, and trying again never hurts.",
- "animation_todo": "Show requests that fail for different causes, with a retry loop. The learner chooses which causes to retry and sees useless calls pile up, a queue blocked behind a bad message, and recoverable requests lost.",
  "exercises": [
+  {
+   "id": "never-sort",
+   "type": "qa",
+   "task": "sort",
+   "q": "A worker handles requests in order. One failed because the server is busy, one because the address is wrong, one for lack of permission. Which should be retried, so nothing is given up needlessly and the line keeps moving?",
+   "a": "Retry only the busy server. Set the wrong address and the missing permission aside for a person.",
+   "why": "A busy server can answer a moment later. A wrong address and a missing permission stay until someone changes them, and retrying them blocks the line.",
+   "see": "A worker handles a line in order: three failing requests, each with its cause, then three good orders. The learner sets each failing request to be retried or set aside for a person, then runs the line. A request that never heals, retried, blocks everything behind it."
+  },
+  {
+   "id": "never-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Requests are handled in order. How can one retry setting per request both give up work that would have succeeded and stop all the work behind it?",
+   "a": "Set aside a request with a passing fault, and retry forever a later one with a permanent fault.",
+   "why": "Giving up loses what a short wait would have fixed. Endless retries of what cannot work block everything behind.",
+   "see": "A worker handles a line in order: three failing requests, each with its cause, then three good orders. The learner sets each failing request to be retried or set aside for a person, then runs the line. A request that never heals, retried, blocks everything behind it."
+  },
   {
    "id": "never-kind",
    "type": "mcq",
@@ -14,7 +31,22 @@
     "It works once the service resets its limit"
    ],
    "answer": 1,
-   "why": "Longer waits help with things that pass by themselves. Credit comes back only when a person acts, so the retries just hide the problem from that person."
+   "why": "Longer waits help with things that pass by themselves. Credit comes back only when a person acts, so the retries just hide the problem from that person.",
+   "lab": {
+    "model": "never-heal",
+    "cfg": {
+     "kinds": [
+      "credit",
+      "busy",
+      "reset"
+     ],
+     "r": [
+      1,
+      1,
+      1
+     ]
+    }
+   }
   },
   {
    "id": "never-retry",
@@ -45,7 +77,22 @@
     "Messages moved to a separate queue are checked by a person."
    ],
    "wrong": 2,
-   "why": "A message that can never succeed blocks every message behind it. Move it aside after a few tries: it is still kept, and the line moves."
+   "why": "A message that can never succeed blocks every message behind it. Move it aside after a few tries: it is still kept, and the line moves.",
+   "lab": {
+    "model": "never-heal",
+    "cfg": {
+     "kinds": [
+      "address",
+      "busy",
+      "down"
+     ],
+     "r": [
+      1,
+      1,
+      1
+     ]
+    }
+   }
   },
   {
    "id": "never-changed",

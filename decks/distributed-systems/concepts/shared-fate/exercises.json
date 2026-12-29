@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "Two copies make failure at the same time almost impossible.",
- "animation_todo": "Show copies placed on racks and sites with shared parts. The learner places copies, triggers a power cut, a bad setting or a bad request, sets how busy each copy is, and sees what stays up.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "fate-config",
@@ -52,6 +50,24 @@
    "q": "A service runs in two regions, and both ask one login service before every request. What is the weakness, and what would reduce it?",
    "a": "If the login service fails, both regions fail. Let each region check logins itself or keep recent results, or give each its own login service.",
    "why": "Anything every copy must have is a single point of failure. The copies only protect against what is not shared."
+  },
+  {
+   "id": "shared-fate-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "Survive both a site outage and a bad setting during the morning rollout. Keep one capable copy outside each failure.",
+   "a": "Place copies in separate sites and stage the rollout.",
+   "why": "Separate sites address physical failures. Staged rollout addresses shared configuration failures. The survivor also needs capacity.",
+   "see": "Two server copies stand on one rack or two sites, with places for requests in front. A red bad update drops on them, then a power cut darkens a slab. Change placement and rollout: copies go down together, or one survives, takes the other's requests and keeps serving."
+  },
+  {
+   "id": "shared-fate-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Two copies exist. Reproduce both failing together through a shared rack despite a staged rollout.",
+   "a": "Keep both copies in one rack, even with a staged rollout.",
+   "why": "Separating one failure domain leaves others. Separate sites can share a broken rollout, while staged updates cannot protect two copies on a failed rack.",
+   "see": "Two server copies stand on one rack or two sites, with places for requests in front. A red bad update drops on them, then a power cut darkens a slab. Change placement and rollout: copies go down together, or one survives, takes the other's requests and keeps serving."
   }
  ]
 }

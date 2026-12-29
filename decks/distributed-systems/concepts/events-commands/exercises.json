@@ -1,5 +1,5 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Events remove the dependencies between services.",
  "animation_todo": "Show order, payment and shipping services wired by events or by one coordinator. The learner drops a message or changes an event's fields and sees who breaks and who notices.",
  "exercises": [
@@ -49,6 +49,24 @@
    "q": "A checkout must take payment, reserve stock and ship, and refund if stock runs out. Services only react to each other's events. What is missing, and what would you add?",
    "a": "Nothing owns the whole process: no part knows which step an order is at, notices a silent one or starts the refund. Add one part that asks for each step, records progress, sets time limits and undoes.",
    "why": "The steps have an order, a failure path and an end. Events can still tell others what happened, but someone has to be responsible for reaching the end."
+  },
+  {
+   "id": "events-commands-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A required payment-to-shipping process uses events. How can it detect missing steps and avoid hidden contract failures?",
+   "a": "Use one process owner with completion tracking and deadlines, and preserve event contracts for listeners.",
+   "why": "Give required steps an owner that tracks completion and deadlines, while keeping event contracts compatible. Publishing events alone does not own the whole process.",
+   "see": "Desks for order, payment, shipping and customer pass events along, and one falls into a gap. An owner with a checklist and a deadline can notice and send it again. Change the owner, the event shape and the deadline. A missing field turns the first listener red."
+  },
+  {
+   "id": "events-commands-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Listeners understand an event’s schema, but one payment notification is lost in a reaction chain with no process owner. Who notices the missing shipping step?",
+   "a": "Nobody is guaranteed to notice it; the chain can remain incomplete silently.",
+   "why": "Publishing a fact does not create an obligation tracker. Required completion needs an owner with a record of pending work and a deadline.",
+   "see": "Desks for order, payment, shipping and customer pass events along, and one falls into a gap. An owner with a checklist and a deadline can notice and send it again. Change the owner, the event shape and the deadline. A missing field turns the first listener red."
   }
  ]
 }

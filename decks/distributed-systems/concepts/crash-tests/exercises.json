@@ -1,5 +1,5 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The tests pass, so it survives a crash.",
  "animation_todo": "Show a three-step job with a crash marker the learner can drop between any two actions, plus duplicate and freeze switches. A rule such as one charge per order turns red when broken.",
  "exercises": [
@@ -52,6 +52,24 @@
    "q": "Every saved history replays without error, yet after the deploy a run waiting on a refund fails. How is that possible?",
    "a": "No saved history had gone down the refund path as far as that run had, so the changed part was never replayed.",
    "why": "A replay test vouches for the histories it replays. Rare paths need their own samples, or tests that create them."
+  },
+  {
+   "id": "crash-tests-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "What failure injection and replay checks expose bugs hidden by ordinary successful runs?",
+   "a": "Crash in the effect-record gap, test retries with stable IDs, and replay saved histories through new code.",
+   "why": "Crash between effect and record, retry with a stable ID, and replay saved histories. Fresh success-path runs do not cover either failure mode.",
+   "see": "A run crosses an effect stone and a record stone, and a gold wedge crashes it at the chosen point before it restarts. Parcels collect outside. An old saved history goes over the new code, or lies unused. Change the crash point, the repeat ID and the replay test."
+  },
+  {
+   "id": "crash-tests-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A payment runs, then its completion record is saved. Tests crash only after both finish. Which untested crash point can expose duplicate charging?",
+   "a": "Crash after the payment succeeds but before completion is recorded, then retry with a fresh ID.",
+   "why": "That crash leaves the outside effect present and the local completion record absent. Restart cannot infer the success, so an unprotected retry repeats it.",
+   "see": "A run crosses an effect stone and a record stone, and a gold wedge crashes it at the chosen point before it restarts. Parcels collect outside. An old saved history goes over the new code, or lies unused. Change the crash point, the repeat ID and the replay test."
   }
  ]
 }

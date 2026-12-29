@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "The workflow engine runs my code, so as long as it is up, my workflow moves.",
- "animation_todo": "Show a service holding a record and a work list, and some workers. The learner stops or crashes workers or the service at different moments and sees which steps wait, which are redone and what stays recorded.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "runs-noworkers",
@@ -58,6 +56,24 @@
    ],
    "answer": 3,
    "why": "The record looks as if work is under way, so nothing asks again, and the list never got it. Saving both in one go removes this state."
+  },
+  {
+   "id": "who-runs-code-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "A healthy durable service has queued reports, but none advance. Resume user-code execution without losing history.",
+   "a": "Run a worker with the durable service healthy.",
+   "why": "A healthy service stores records and queues work. A running worker is still required to execute the program.",
+   "see": "A service holds a tray of saved steps, and in front is the place for your own worker. Change the workers and the service. A running worker takes each step and returns it green; with no worker the steps wait; a crashed one puts its step back; lost history empties the tray."
+  },
+  {
+   "id": "who-runs-code-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Show reports waiting safely in a healthy durable service while no process executes user code. Preserve the record.",
+   "a": "Keep the service healthy but stop all user-code workers.",
+   "why": "The durable service can keep queued jobs and history without any active executor. Service health alone cannot advance user code.",
+   "see": "A service holds a tray of saved steps, and in front is the place for your own worker. Change the workers and the service. A running worker takes each step and returns it green; with no worker the steps wait; a crashed one puts its step back; lost history empties the tray."
   }
  ]
 }

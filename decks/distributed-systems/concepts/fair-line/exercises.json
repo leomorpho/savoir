@@ -1,5 +1,5 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "First come, first served is fair.",
  "animation_todo": "Show a few workers and jobs from two customers, some long. The learner switches between one line, lines taken in turn, a cap and reserved workers, sends a burst and watches each customer's wait.",
  "exercises": [
@@ -58,6 +58,24 @@
     3
    ],
    "why": "Finishing one urgent job only frees a worker for the next urgent one. Normal jobs need a share of their own or a way to move up."
+  },
+  {
+   "id": "fair-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "One customer sends a burst, sometimes very many short jobs, sometimes long ones. What lets another customer's short job start soon in both cases?",
+   "a": "A line per customer served in turn, and some workers kept for short jobs. Turns decide who is next; kept workers make sure someone is free.",
+   "why": "Turns skip the big pile but cannot free a busy worker. A kept worker is free, but in one shared line it still takes the pile first.",
+   "see": "Customer A sends a burst and customer B one short job, to three workers. A chart shows what each worker does over time. The learner changes the burst, one line or turns, and whether worker 3 takes only short jobs."
+  },
+  {
+   "id": "fair-hands-starve",
+   "type": "qa",
+   "task": "starve",
+   "q": "A queue already has one fairness measure. How can one customer still keep another's short job waiting?",
+   "a": "With turns only, long jobs can hold every worker. With a kept worker only, a pile of short jobs in one line is still served first.",
+   "why": "Each measure covers one kind of burst: turns the long pile, kept workers the long jobs.",
+   "see": "Customer A sends a burst and customer B one short job, to three workers. One measure is fixed, turns or a kept worker. The learner changes the rest until B's job waits long."
   }
  ]
 }

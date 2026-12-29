@@ -1,16 +1,41 @@
 {
+ "format": "interactive/1",
  "exercises": [
+  {
+   "id": "skew-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Two doctors on ward A each check that the other is on call, then leave. How do you keep one on call even if both ask at once, without making other wards start over?",
+   "a": "Make just these two collide: lock the ward A rows they read, or have both write a shared row that belongs to ward A. One row for the whole hospital also catches other wards.",
+   "why": "The doctors change different rows, so nothing collides by itself. The guard must cover exactly the rows the rule is about.",
+   "see": "Ann and Ben on ward A, Cal on ward B with a colleague. The learner sets the timing, which rows are locked, and whether there is a shared row per ward or for all. Padlocks appear, each doctor looks, and goes home, waits or is rejected and retries. A setting may be fixed."
+  },
+  {
+   "id": "skew-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Two doctors may each leave only if the other stays on call. How can both end up gone, even though each one checked?",
+   "a": "Both check before either has left, and nothing makes them collide. A lock on your own row is not enough, because each changes a different row.",
+   "why": "Each check is true when it is made. The other's change makes it false, and the database sees no two writes to one row.",
+   "see": "Ann and Ben on ward A, Cal on ward B. The learner changes the timing, the locks and the shared row. When both look at once with nothing to make them collide, both go home and ward A turns red. A setting may be fixed."
+  },
   {
    "id": "skew-order",
    "type": "qa",
-   "scene": "skewOrder",
    "q": "Two doctors each check that someone else is on call, then leave. How can nobody end up on call, and what prevents it?",
-   "a": "If both check before either leaves, both checks pass. Serializable isolation prevents it, or locking the rows that were read."
+   "a": "If both check before either leaves, both checks pass. Serializable isolation prevents it, or locking the rows that were read.",
+   "lab": {
+    "model": "skew",
+    "cfg": {
+     "order": "together",
+     "lock": "none",
+     "row": "none"
+    }
+   }
   },
   {
    "id": "skew-pair",
    "type": "qa",
-   "scene": "skewSpot",
    "q": "When can two transactions together break a rule that each of them checked, without the database noticing a conflict?",
    "a": "When each relies on a row the other changes and they write different rows. The database only compares written rows."
   },
@@ -26,16 +51,13 @@
    ],
    "answer": 1,
    "why": "Each transaction writes its own row. The conflict is a read in one and a write in the other, which this check does not see.",
-   "demo": {
-    "scene": "skewSpot",
-    "round": {
-     "pairs": [
-      "skew",
-      "same",
-      "look"
-     ]
-    },
-    "play": 0
+   "lab": {
+    "model": "skew",
+    "cfg": {
+     "order": "together",
+     "lock": "own",
+     "row": "none"
+    }
    }
   }
  ]

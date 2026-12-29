@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "Reading a message uses it up for everyone, or a log and a queue are interchangeable.",
- "animation_todo": "Show the same messages sent to a queue and to a log, with two groups of readers. The learner reads, crashes a worker, adds a new group, rewinds a position and sets how long the log keeps messages.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "queue-two",
@@ -69,6 +67,24 @@
    ],
    "wrong": 1,
    "why": "Reading only moves the reader's own position. The events stay for other groups until the log's time limit removes them."
+  },
+  {
+   "id": "queue-or-log-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "Billing already processed yesterday's events. Let a new analytics reader independently process that entire history.",
+   "a": "Retain the log and create a new reader group.",
+   "why": "Keep events in a retained log and give analytics a new group with its own position.",
+   "see": "Six events sit on a queue, a short log or a kept log, and billing reads them all. Then the same group, a new one or a rewound one tries again. Events that can still be read turn green; removed ones leave red gaps. A queue drops each one into the bin."
+  },
+  {
+   "id": "queue-or-log-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "An existing reader had a bug in yesterday's processing. Let that same group process the earlier events again.",
+   "a": "Retain the log and rewind the existing group.",
+   "why": "Rewind the existing group's position while the log still retains its events. A queue cannot restore acknowledged messages.",
+   "see": "Six events sit on a queue, a short log or a kept log, and billing reads them all. Then the same group, a new one or a rewound one tries again. Events that can still be read turn green; removed ones leave red gaps. A queue drops each one into the bin."
   }
  ]
 }

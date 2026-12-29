@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "When the spike is over, the system recovers by itself.",
- "animation_todo": "Show requests arriving at a server with a queue, timeouts and retries. The learner sends a short spike, watches useful answers stay near zero afterwards, then tries shedding, stopping retries and dropping stale work.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "loop-after",
@@ -59,6 +57,24 @@
    ],
    "wrong": 3,
    "why": "A read that times out puts nothing in the cache. The cache stays cold, so the database stays overloaded unless traffic is held back or the cache is filled first."
+  },
+  {
+   "id": "overload-loop-hands-1",
+   "type": "qa",
+   "task": "fix",
+   "q": "Recover after a traffic spike, keep retrying a lost reply, and avoid refusing the ordinary small burst.",
+   "a": "Keep retries but skip abandoned work, or bound the queue to work that can finish before the caller leaves.",
+   "why": "Keep retries but skip abandoned work, or bound the queue to work that can finish before the caller leaves.",
+   "see": "Jobs arrive in bursts, wait in a visible queue, and move to workers. Change the blue settings and run to see useful completions, waiting work and missed deadlines. The displayed state follows the actual simulated arrivals and service times; changing a setting clears the previous run."
+  },
+  {
+   "id": "overload-loop-hands-2",
+   "type": "qa",
+   "task": "stuck",
+   "q": "Make the server keep returning useless late answers long after a spike ends.",
+   "a": "Keep old work in an unbounded queue. Retried requests can keep the server working on abandoned requests.",
+   "why": "Keep old work in an unbounded queue. Retried requests can keep the server working on abandoned requests.",
+   "see": "Jobs arrive in bursts, wait in a visible queue, and move to workers. Change the blue settings and run to see useful completions, waiting work and missed deadlines. The displayed state follows the actual simulated arrivals and service times; changing a setting clears the previous run."
   }
  ]
 }

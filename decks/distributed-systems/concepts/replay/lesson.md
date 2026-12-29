@@ -2,6 +2,8 @@
 
 A **run** is one execution of a program. **Record the result of every outside step, and any machine can rebuild the run's state** by running the code again and reading those results back. This is called **replay**.
 
+![A new worker, the history of finished steps and the bank. Change how recorded and unrecorded steps are handled, then run.](lab:flow)
+
 ## The record is not a photo of memory
 
 The **history** is a list, kept outside the machine, of what has happened: "payment asked for", "payment returned receipt 7". It holds no variables and no copy of memory.

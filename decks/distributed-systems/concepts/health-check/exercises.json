@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The more a health check tests, the safer.",
- "animation_todo": "Show a load balancer, several servers and a shared database. The learner sets what the health check tests, then breaks one server's disk or the database, and sees which servers are removed and which requests succeed.",
  "exercises": [
+  {
+   "id": "health-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Servers share one database, and some pages need no database. What should a health check ask, so that a stuck server is removed but a database outage does not remove everything?",
+   "a": "Whether this server can do its own work. Leave the shared database out of the check, and watch it with alerts instead.",
+   "why": "Another server helps with a fault of one server only. A shared fault fails every server at once, so removing them helps nobody.",
+   "see": "Three servers share one database, behind a door that sends six visitors to them. Half want pages that need the database. The learner chooses what the health check asks and can jam a server or stop the database. Failing servers are cut off, and each page turns green or red."
+  },
+  {
+   "id": "health-wrong",
+   "type": "qa",
+   "task": "wrong",
+   "q": "How can a health check turn a database outage into an outage of every page, and how can one leave a broken server in use?",
+   "a": "A check that also tests the database fails all servers together. A check that only asks for a reply lets a stuck server pass.",
+   "why": "Too deep a check removes healthy servers, and too shallow a check keeps faulty ones.",
+   "see": "Three servers share one database, behind a door that sends six visitors to them. Half want pages that need the database. The learner chooses what the health check asks and can jam a server or stop the database. Failing servers are cut off, and each page turns green or red."
+  },
   {
    "id": "health-db",
    "type": "mcq",
@@ -14,7 +31,15 @@
     "The other pages keep working, since servers still run"
    ],
    "answer": 2,
-   "why": "All servers share the database, so all fail the check together. Pages that could have been served are lost because nothing is left to send them to."
+   "why": "All servers share the database, so all fail the check together. Pages that could have been served are lost because nothing is left to send them to.",
+   "lab": {
+    "model": "health-check",
+    "cfg": {
+     "check": "db",
+     "broken": 3,
+     "stuck": 0
+    }
+   }
   },
   {
    "id": "health-shallow",
@@ -27,7 +52,15 @@
     "It is removed, as a full disk stops the replies"
    ],
    "answer": 0,
-   "why": "The balancer knows only what the check asks. A small reply needs no disk space, so the server looks fine while its real work fails."
+   "why": "The balancer knows only what the check asks. A small reply needs no disk space, so the server looks fine while its real work fails.",
+   "lab": {
+    "model": "health-check",
+    "cfg": {
+     "check": "on",
+     "broken": 1,
+     "stuck": 1
+    }
+   }
   },
   {
    "id": "health-own",

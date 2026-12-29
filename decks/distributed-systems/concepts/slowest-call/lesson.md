@@ -2,6 +2,8 @@
 
 A page often makes many calls and waits for all of them. **It is then as slow as the slowest one, so calls that are rarely slow make pages that are often slow.**
 
+![A page waiting for three calls, one of them optional. Change how the page waits and which call stalls, then watch when the page leaves.](lab:flow)
+
 ## Rare becomes common
 
 Say a call is fast 99 times in 100. One page making one call is nearly always fine. A page that waits for 100 such calls will, more often than not, hit at least one slow one.

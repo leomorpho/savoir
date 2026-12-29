@@ -3,16 +3,20 @@
   {
    "id": "fence-pause",
    "type": "qa",
-   "scene": "fenceBreak",
    "q": "A worker holds a lock that can expire. When can a long pause make it overwrite another worker's newer work, and what prevents that?",
-   "a": "A pause after its last lock check and before its save. Storage prevents it by rejecting any token older than the newest it has seen."
+   "a": "A pause after its last lock check and before its save. Storage prevents it by rejecting any token older than the newest it has seen.",
+   "task": "race",
+   "why": "Delivery order can differ from grant order. A sender can stall after checking the lock.",
+   "see": "Three packets carry increasing grants. Delay one packet until its successor lands, and watch the stored value fall when the delayed write arrives. Then turn on the storage check and compare."
   },
   {
    "id": "fence-storage",
    "type": "qa",
-   "scene": "fenceGate",
    "q": "Saves arrive at storage with fencing tokens. Which should it reject, and what does it need to remember?",
-   "a": "It rejects any token lower than the highest it has accepted. That highest number is all it needs to remember. Equal and skipped numbers are fine."
+   "a": "It rejects any token lower than the highest it has accepted. That highest number is all it needs to remember. Equal and skipped numbers are fine.",
+   "task": "gate",
+   "why": "An old request may arrive after a new one. Refusing it must leave the high mark unchanged.",
+   "see": "Three saves arrive in order from left to right. Predict which the store will accept. As each packet arrives the store displays the grant it kept, including after a rejection."
   },
   {
    "id": "fence-requirements",
@@ -32,20 +36,8 @@
     3,
     4
    ],
-   "why": "A client clock can repeat or run backwards, and a check made apart from the write can interleave with another holder's write. A longer lease only makes a stale writer rarer, not impossible.",
-   "demo": {
-    "scene": "fenceBreak",
-    "round": {
-     "steps": [
-      "lock",
-      "work",
-      "save"
-     ],
-     "guard": true,
-     "forever": false
-    },
-    "play": "safe"
-   }
+   "why": "A client clock can repeat or run backwards, and a check made apart from the write can interleave with another holder's write. A longer lease only makes a stale writer rarer, not impossible."
   }
- ]
+ ],
+ "format": "interactive/1"
 }

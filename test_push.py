@@ -20,7 +20,7 @@ class FakeAnki:
         self.media = {}
         self.templates = {"Play": {"Front": "front", "Back": "back"}}
         self.css = "css"
-        self.deck = deck
+        self.deck, self.subdecks = deck, []
         self.actions = []
         self.cards_info_ids = []
         self.next_note, self.next_card = 100, 200
@@ -54,7 +54,7 @@ class FakeAnki:
         self.actions.append((action, p))
         if action == "sync": return None
         if action == "modelNames": return ["Test Model", "Other Model"]
-        if action == "deckNames": return [self.deck]
+        if action == "deckNames": return [self.deck, *self.subdecks]
         if action == "findNotes":
             query = p["query"]
             if query.startswith('"note:') and query.endswith('"'):
@@ -129,11 +129,11 @@ class PushTests(unittest.TestCase):
         push.HERE = self.old_here
         self.temp.cleanup()
 
-    def build(self, concepts, media="_deck_v1.js"):
+    def build(self, concepts, media="_deck_v1.js", home=None):
         (self.out / media).write_bytes(b"media")
         notes = [{"Concept": c, "Title": c, "Items": "[1,2,3]", "Lesson": "lesson"} for c in concepts]
         u = {"deck": "Distributed Systems", "tags": ["distributed_systems"], "model": "Test Model", "template": "Play",
-             "front": "front", "back": "back", "css": "css", "media": media, "notes": notes}
+             "front": "front", "back": "back", "css": "css", "media": media, "notes": notes, **({"home": home} if home else {})}
         (self.out / "update.json").write_text(json.dumps(u))
 
     def run_push(self):
@@ -162,6 +162,15 @@ class PushTests(unittest.TestCase):
         self.assertNotIn(900, self.fake.cards_info_ids)
         self.assertEqual(self.fake.cards[201]["deckName"], "Distributed Systems")
         self.assertEqual((self.fake.cards[201]["type"], self.fake.cards[201]["reps"]), (0, 0))
+
+    def test_new_card_goes_to_its_subject_and_old_ones_stay(self):
+        self.build(["Retry", "Timeout"], home={"Retry": "Distributed Systems::1 Calls", "Timeout": "Distributed Systems::2 Time"})
+        with self.assertRaises(SystemExit): self.run_push()   # the subject is not in Anki yet
+        self.assertFalse(any(a in self.fake.writes for a, _ in self.fake.actions))
+        self.fake.subdecks = ["Distributed Systems::2 Time"]
+        self.run_push()
+        self.assertEqual(self.fake.cards[201]["deckName"], "Distributed Systems::2 Time")
+        self.assertEqual(self.fake.cards[200]["deckName"], "User Moved")
 
     def test_twice_adds_nothing_and_preserves_ids(self):
         self.build(["Retry", "Timeout"])

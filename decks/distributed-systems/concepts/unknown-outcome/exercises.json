@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "A timeout means the operation did not happen.",
- "animation_todo": "Show a request and a reply travelling between two machines, with the caller's timer. The learner picks where it breaks: the caller sees the same silence every time, while the other side ends in different states.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "unknown-screen",
@@ -52,6 +50,24 @@
    "q": "A team raises a timeout from 5 seconds to 5 minutes, so that \"timed out\" will finally mean \"failed\". Why does it not?",
    "a": "A lost reply or a dead server never answers, however long you wait, and a slow one may finish just after. A timeout still only means no answer came.",
    "why": "A longer wait makes wrong guesses rarer and failures slower to notice. To learn the outcome you have to ask the other side."
+  },
+  {
+   "id": "unknown-outcome-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "The caller timed out because the request was lost before arrival. Reconcile using the original identity, rather than assuming the timeout proves failure.",
+   "a": "Use the original stable operation identity to reconcile the lost request.",
+   "why": "Use a stable operation identity to query or safely retry the same operation. A timeout did not undo the first effect.",
+   "see": "A caller sends request 82 along a road to a service with a ledger, and a reply road leads back. A message can drop into a hole, or the work can still be running. Change the failure point and the recovery. A look-up by the same number ends with one entry; a new number can add a second; giving up leaves work nobody knows about."
+  },
+  {
+   "id": "unknown-outcome-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "A payment is still running after the caller times out. Reconcile that operation instead of launching another.",
+   "a": "Query the original operation identity and wait for its ongoing work.",
+   "why": "A stable identity lets recovery discover ongoing work. Retrying with a fresh identity may race the original operation.",
+   "see": "A caller sends request 82 along a road to a service with a ledger, and a reply road leads back. A message can drop into a hole, or the work can still be running. Change the failure point and the recovery. A look-up by the same number ends with one entry; a new number can add a second; giving up leaves work nobody knows about."
   }
  ]
 }

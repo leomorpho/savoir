@@ -16,6 +16,8 @@ Requests are the same. While one waits for an answer it keeps hold of something 
 
 Make the slow part fast again, put a time limit on it, or start fewer requests. A bigger pool delays the moment it fills, but lets more requests pile onto a dependency that is already struggling.
 
+![The arrival lane keeps the same request spacing while dependency bars grow longer. Occupied slot blocks accumulate as those longer requests overlap. Enlarging the pool adds slots but still lets slow work fill them. Limiting active admission caps the occupied blocks and leaves excess requests waiting or refused.](lab:trace)
+
 ## In Temporal
 
 A **Worker** runs each activity in a **task slot**, and takes a new one only when a slot is free. Slower activities keep slots longer, so tasks can start waiting although no more arrive than before.

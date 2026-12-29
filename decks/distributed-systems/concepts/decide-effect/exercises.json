@@ -1,5 +1,5 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Code without random numbers always decides the same way.",
  "animation_todo": "Show a run's code with a few decisions, each fed by a source: clock, setting, database, set order. The learner replays it later on another machine and sees which branch changes, then moves the source into a recorded step.",
  "exercises": [
@@ -53,6 +53,24 @@
    "q": "A run's code has branched on the clock for months and never failed. Why is that no proof it is safe?",
    "a": "It is only replayed after a crash, a restart or a long wait. Until then the clock is read once. The first replay at a different time can take the other branch.",
    "why": "The fault is there from the first day but shows only when the code runs a second time over the same record."
+  },
+  {
+   "id": "decide-effect-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "How do you keep replay deterministic when outside inputs and collection order can change?",
+   "a": "Record outside inputs and use stable decision order, so replay emits the same commands.",
+   "why": "Read changing inputs in recorded steps, then decide from those saved results in stable order. Replay must reproduce decisions, not re-observe the world.",
+   "see": "Numbered blocks compare original input with the value supplied during replay, then show iteration order and emitted commands. A live changed value changes its block; an unordered collection permutes the command sequence. Recording the input and using stable order make both sides agree despite a later outside-world change."
+  },
+  {
+   "id": "decide-effect-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Replay uses a stable iteration order but reads today’s configuration directly. The setting changed since the original run. What can diverge?",
+   "a": "The branch and emitted commands can differ from the recorded run.",
+   "why": "Stable iteration fixes only one source of nondeterminism. A live outside read can still return a value the original run never used.",
+   "see": "Numbered blocks compare original input with the value supplied during replay, then show iteration order and emitted commands. A live changed value changes its block; an unordered collection permutes the command sequence. Recording the input and using stable order make both sides agree despite a later outside-world change."
   }
  ]
 }

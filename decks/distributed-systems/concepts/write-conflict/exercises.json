@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The latest write wins, so nothing is lost.",
- "animation_todo": "Show two regions editing the same record while their link is delayed. The learner picks a merge rule, skews one clock or deletes a row, then syncs and sees which changes survive.",
  "exercises": [
+  {
+   "id": "conf-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Two regions edit one shopping cart while cut off. Which merge rule loses no change and combines two different items without asking anyone?",
+   "a": "Merge item by item. Different items are simply combined. Only when both changed the same item is there still a conflict to settle.",
+   "why": "Latest wins discards a whole cart. Keeping both versions loses nothing, but asks even when the changes do not touch.",
+   "see": "Two regions, A and B, are cut off and each edits the same cart of groceries. The learner sets whether they change two different items or the same one, puts either clock ahead, and picks how to merge. After reconnecting, carts move into one, and a discarded cart turns red."
+  },
+  {
+   "id": "conf-lose",
+   "type": "qa",
+   "task": "lose",
+   "q": "The newest write wins, by time stamp. How can the change that was really made later be the one that disappears?",
+   "a": "The clock of the place that wrote first runs ahead. Its older change gets the larger time stamp and wins.",
+   "why": "The rule compares time stamps from different clocks, not the order in which things happened.",
+   "see": "Two regions, A and B, are cut off and each edits the same cart of groceries. The learner sets whether they change two different items or the same one, puts either clock ahead, and picks how to merge. After reconnecting, carts move into one, and a discarded cart turns red."
+  },
   {
    "id": "conf-profile",
    "type": "mcq",
@@ -14,7 +31,16 @@
     "One of the two changes disappears"
    ],
    "answer": 3,
-   "why": "The rule compares whole records and keeps one. The losing record still has the old value of the field the winner changed."
+   "why": "The rule compares whole records and keeps one. The losing record still has the old value of the field the winner changed.",
+   "lab": {
+    "model": "write-conflict",
+    "cfg": {
+     "merge": "latest",
+     "same": false,
+     "skew": -1,
+     "first": 0
+    }
+   }
   },
   {
    "id": "conf-likes",

@@ -2,6 +2,8 @@
 
 Two versions of the same data turn up. May one replace the other? **Only if it was made after seeing the other. A higher number or a later time does not show that.**
 
+![A laptop and a phone, each with a pile of edits per writer. Change who had seen whose edit and the conflict rule, then watch which copies stay.](lab:flow)
+
 ## One number is not enough
 
 Say every save gets the next number. A laptop and a phone both read version 4. The laptop saves and gets 5. The phone, which never saw 5, saves and gets 6. Replacing 5 with 6 looks right and silently loses the laptop's change.

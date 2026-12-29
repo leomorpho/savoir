@@ -22,6 +22,8 @@ A pass covers only the histories you tried.
 
 A failure you cannot reproduce is hard to fix. Control the random choices, the clock and the order of events, and note the **seed**, the number that generated them.
 
+![A run over two stepping stones, a crash wedge, the outside effects and an old history. Change the three settings, then run.](lab:trace)
+
 ## In Temporal
 
 The Python testing docs recommend replaying histories of recent open and closed **workflows** (long runs) in the automated checks, and failing on any error.

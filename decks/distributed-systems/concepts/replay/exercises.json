@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "Replay does the finished work again, or continues from a saved copy of memory.",
- "animation_todo": "Show a run as a list of steps beside a history that fills up. The learner kills the machine at a chosen step and a second machine starts from the top: recorded results are read back instantly, and only unrecorded steps reach the outside world.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "replay-email",
@@ -59,6 +57,24 @@
    ],
    "answer": 3,
    "why": "Only the history counts. A call that left but has no recorded reply looks the same as one never made, and the dead machine's memory is gone."
+  },
+  {
+   "id": "replay-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "The payment is recorded. The next step is already recorded as finished. Rebuild state without repeating a finished outside step; execute only unfinished work.",
+   "a": "Read recorded results and skip a new outside call because both steps are already recorded.",
+   "why": "Replay executes the code using recorded results for finished outside steps. It calls the outside world for an unrecorded step.",
+   "see": "A new worker walks two steps, payment and next, after the old one died. A history tray holds a card per finished step; the bank shows what really happened. Change how recorded and unrecorded steps are handled. A read card drops onto its step; calling again puts a second red parcel in the bank."
+  },
+  {
+   "id": "replay-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "The history records payment. Reproduce a recovery bug that charges it again, while handling the next step according to whether it is already recorded.",
+   "a": "Call the recorded payment again, while skipping the already recorded next action.",
+   "why": "Calling a recorded outside step again repeats its effect. Correct replay substitutes the recorded result while still running the code that rebuilds variables.",
+   "see": "A new worker walks two steps, payment and next, after the old one died. A history tray holds a card per finished step; the bank shows what really happened. Change how recorded and unrecorded steps are handled. A read card drops onto its step; calling again puts a second red parcel in the bank."
   }
  ]
 }

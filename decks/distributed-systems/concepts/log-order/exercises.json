@@ -1,5 +1,5 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The broker keeps the order, so messages are handled in order.",
  "animation_todo": "Show keyed messages entering several partitions read by a group. The learner changes keys, readers, threads inside a reader and what happens on failure, and watches the order in which each account's messages finish.",
  "exercises": [
@@ -57,6 +57,24 @@
     2
    ],
    "why": "A partition goes to only one reader in a group. That keeps its order, and caps how many readers can help."
+  },
+  {
+   "id": "log-order-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A log stores account events in order. What else preserves the order of their effects?",
+   "a": "Use the same account key, serial per-key handling, and block followers behind failures.",
+   "why": "Use a stable entity key, finish effects serially for that key, and hold later events behind a failure. Stored order does not guarantee completion order.",
+   "see": "Numbered event blocks show stored partition order, handler completion order, and what follows a failed first event. Stable keys keep related events together; serial handling preserves completion order. Parallel handlers swap the completion sequence, while moving failures to a retry side path lets following events pass the failed one."
+  },
+  {
+   "id": "log-order-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "One account’s events are stored in a single partition, but its reader starts handlers in parallel. Must their effects finish in log order?",
+   "a": "No. A later event’s handler can finish first.",
+   "why": "Storage order does not serialize work after the reader dispatches it. The handler must enforce per-key completion order too.",
+   "see": "Numbered event blocks show stored partition order, handler completion order, and what follows a failed first event. Stable keys keep related events together; serial handling preserves completion order. Parallel handlers swap the completion sequence, while moving failures to a retry side path lets following events pass the failed one."
   }
  ]
 }

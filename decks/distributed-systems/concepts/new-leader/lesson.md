@@ -4,6 +4,8 @@ A write counts as confirmed once a majority stores it. **A new leader must have 
 
 The **leader** is the one member that takes the group's writes. When it dies, another is elected.
 
+![Five servers with their logs; three hold the confirmed write in gold. Change who stands for leader and how voters decide, then watch the votes and whose log wins.](lab:flow)
+
 ## The election
 
 A member that hears nothing from the leader for a while starts a new numbered round and asks for votes. Each member votes at most once per round. A majority wins.

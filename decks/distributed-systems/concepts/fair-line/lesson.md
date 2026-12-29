@@ -4,14 +4,22 @@
 
 ## One customer's burst
 
-One customer sends thousands of jobs, and a moment later another sends one. In a single line, the one waits behind the thousands. Nobody broke a rule.
+Customer A sends twelve jobs, and a moment later B sends one. Send them, then change the line.
+
+![Interactive model: customer A's burst and customer B's one short job go to three workers. One line or turns, short or long jobs, and a kept worker can be changed.](lab:burst)
+
+In a single line, B waits behind them all. Nobody broke a rule.
 
 - Give each customer their own line, and take from the lines **in turn**.
 - **Cap** how many of one customer's jobs run at once. This stops one taking every worker, but says nothing about who goes next.
 
 ## Long jobs
 
-A running job is not interrupted. If every worker is busy with an hour-long export, a one-second job waits, even at the front of the line. Keep some workers for short jobs only.
+A running job is not interrupted. Now A's jobs are long, and customers already take turns. Send them.
+
+![Interactive model: the same three workers, where A's long jobs take them all and B waits although lines take turns. Keeping worker 3 for short jobs frees B.](lab:long)
+
+Turns do not help while every worker is busy. **Keep some workers for short jobs only.**
 
 ## Priority
 

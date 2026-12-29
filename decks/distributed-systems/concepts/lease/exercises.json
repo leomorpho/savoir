@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The holder knows exactly when its lease has run out.",
- "animation_todo": "Show a granter and a holder, each with its own clock bar. The learner changes where the holder starts counting, makes a clock jump or run slow, or freezes the holder, and sees the stretch where both believe they own the job.",
  "exercises": [
+  {
+   "id": "lease-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A worker holds a 10-second lease and saves several times. How should it and the storage behave, so that no late save does harm and little of the lease is wasted?",
+   "a": "Stop early enough for a save to finish, with more margin if its clock runs slow, but not so early that the lease is wasted. Also let the storage refuse saves from an older lease.",
+   "why": "A margin covers the time a save takes and clock differences. A freeze after the check can be longer than any margin, so only the storage can refuse that save.",
+   "see": "Time runs from left to right over two workers, A and B. A's lease ends at 10 seconds, then B's starts. A checks its own clock before each 2 second save. The learner sets whether A freezes, whether its clock is slow, how early it stops and whether storage refuses old leases. A save landing late turns red."
+  },
+  {
+   "id": "lease-wrong",
+   "type": "qa",
+   "task": "wrong",
+   "q": "A worker stops well before its lease ends and checks its clock before every save. How can a save of its still land after someone else took over?",
+   "a": "It freezes between the check and the save, for longer than the margin. The save then lands late, and storage that takes every save accepts it.",
+   "why": "The check says what was true when it ran, not what is true when the save lands.",
+   "see": "Time runs from left to right over two workers, A and B. A's lease ends at 10 seconds, then B's starts. A checks its own clock before each 2 second save. The learner sets whether A freezes, whether its clock is slow, how early it stops and whether storage refuses old leases. A save landing late turns red."
+  },
   {
    "id": "lease-start",
    "type": "mcq",
@@ -40,7 +57,16 @@
     "So the save is sure to happen before the lease ends."
    ],
    "wrong": 3,
-   "why": "The worker can freeze between the check and the save, for longer than the 4 seconds. The check says what was true then, not what is true when the save lands."
+   "why": "The worker can freeze between the check and the save, for longer than the 4 seconds. The check says what was true then, not what is true when the save lands.",
+   "lab": {
+    "model": "lease",
+    "cfg": {
+     "margin": 4,
+     "slow": false,
+     "freeze": true,
+     "fence": false
+    }
+   }
   },
   {
    "id": "lease-length",

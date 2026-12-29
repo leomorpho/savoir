@@ -1,5 +1,5 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "We ran out of connections, so traffic must have grown.",
  "animation_todo": "Show requests arriving at a steady rate, a pool of slots and a dependency with adjustable speed. The learner slows the dependency, watches the pool fill, then tries a time limit, a bigger pool or refusing requests.",
  "exercises": [
@@ -59,6 +59,24 @@
    ],
    "wrong": 2,
    "why": "Each request waiting on the partner stayed longer while new ones kept coming at the same rate, so more and more were in progress together."
+  },
+  {
+   "id": "in-flight-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "How can a pool fill without any traffic increase, and what bounds active work?",
+   "a": "Slower requests keep slots longer. Limit active admissions or restore dependency speed; enlarging the pool only delays saturation.",
+   "why": "At unchanged arrival rate, slower completion keeps work in progress longer. Bound active work or fix the slow dependency; a larger pool only delays filling.",
+   "see": "The arrival lane keeps the same request spacing while dependency bars grow longer. Occupied slot blocks accumulate as those longer requests overlap. Enlarging the pool adds slots but still lets slow work fill them. Limiting active admission caps the occupied blocks and leaves excess requests waiting or refused."
+  },
+  {
+   "id": "in-flight-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Arrival traffic stays flat, but the dependency gets much slower. Even a larger connection pool fills. What explains the saturation?",
+   "a": "Each request holds its connection longer, so more requests overlap in progress.",
+   "why": "Occupancy depends on both arrivals and residence time. Increasing capacity postpones saturation but does not shorten the slow calls.",
+   "see": "The arrival lane keeps the same request spacing while dependency bars grow longer. Occupied slot blocks accumulate as those longer requests overlap. Enlarging the pool adds slots but still lets slow work fill them. Limiting active admission caps the occupied blocks and leaves excess requests waiting or refused."
   }
  ]
 }

@@ -1,17 +1,17 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Any fallback makes a system safer.",
  "animation_todo": "Show a request with a main path and a backup path, each using some shared parts. The learner breaks a part, lets the backup go untested over time, and chooses fail open or closed, then sees what users and attackers get.",
  "exercises": [
   {
    "id": "fallback-needs",
    "type": "multi_select",
-   "q": "A shop's product database stops answering. Which backups can still show product pages?",
+   "q": "A shop's product database alone stops answering; the network and other services still work. Which backups can still show public product pages?",
    "options": [
     "A copy on each web server, refreshed hourly and used daily",
     "A simpler query sent to the same product database",
     "A cache that looks up in that database who may see each page",
-    "A second database, kept up to date, on separate machines",
+    "A second database with its own working copy, on separate machines",
     "A retry that waits longer before asking that database"
    ],
    "answers": [
@@ -72,6 +72,24 @@
     "Makes the main way less likely to fail"
    ],
    "why": "Ask three things: does it need the broken part, has it run lately, and is its answer safe. No backup plan repairs the main way."
+  },
+  {
+   "id": "fallback-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A fraud check cannot answer; in another case, only optional recommendations are missing. How should a backup path and the uncertainty policy differ?",
+   "a": "Both backup paths should avoid the failed dependency and be exercised regularly. Refuse uncertain protected payments, but let shopping continue without optional recommendations.",
+   "why": "Trace the full backup path, exercise it regularly, and fail closed for checks guarding money or access. A second code path alone provides no independence.",
+   "see": "A caller has a main route and a backup route. Choose whether they share a database and whether the backup is exercised regularly. When the main database fails, requests either return through the independent backup or fail too. A separate uncertain payment or missing-recommendations request reaches a gate: choose refusal or permission and see whether that protects money or needlessly blocks shopping."
+  },
+  {
+   "id": "fallback-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Why does a regularly exercised backup using the failed database not preserve service? If only optional recommendations fail, why can refusing shopping also be the wrong policy?",
+   "a": "The shared database defeats both paths. Missing optional recommendations need not stop shopping, so refusing it sacrifices useful service unnecessarily.",
+   "why": "Different code paths are not independent failure paths. Follow their dependencies all the way to the broken component.",
+   "see": "A caller has a main route and a backup route. Choose whether they share a database and whether the backup is exercised regularly. When the main database fails, requests either return through the independent backup or fail too. A separate uncertain payment or missing-recommendations request reaches a gate: choose refusal or permission and see whether that protects money or needlessly blocks shopping."
   }
  ]
 }

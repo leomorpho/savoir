@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "Adding an index makes any search on split data cheap.",
- "animation_todo": "Show orders split by customer across several partitions, with an index either beside each partition or split by product. The learner searches and saves, and sees which machines are touched and when the index lags.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "other-local",
@@ -68,6 +66,24 @@
    ],
    "answer": 1,
    "why": "Writes are frequent and must be cheap, the search is rare and patient. So pay on the search, by asking every partition once a week."
+  },
+  {
+   "id": "other-key-hands-1",
+   "type": "qa",
+   "task": "repair",
+   "q": "Orders are split by customer. Find all orders for books, including a new order, without coordinating writes across partitions.",
+   "a": "Keep local indexes and query all partitions.",
+   "why": "A local index keeps writes local, but a product search must ask every partition.",
+   "see": "Orders lie in three shards, and the searched product is marked teal. A new order arrives, and its index entry is beside it, on the way, or in a shared index. Change the index and the route: search balls visit shards, found rows turn green and missed ones red. Asking every part reads the parts themselves."
+  },
+  {
+   "id": "other-key-hands-2",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Find all book orders with one routed search and no index lag. Configure both the index and the read route.",
+   "a": "Use an atomically updated global index and route through it.",
+   "why": "A global index routes the search, but a fresh result needs the index update coordinated with the data write.",
+   "see": "Orders lie in three shards, and the searched product is marked teal. A new order arrives, and its index entry is beside it, on the way, or in a shared index. Change the index and the route: search balls visit shards, found rows turn green and missed ones red. Asking every part reads the parts themselves."
   }
  ]
 }

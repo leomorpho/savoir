@@ -1,6 +1,6 @@
 # Correct or available
 
-**While the network is split, a machine that is cut off must either refuse a request or answer without knowing the latest changes.** Refusing keeps answers correct. Answering keeps the service **available**.
+**During a network split, a site that cannot verify the latest changes must either refuse a request or answer from a possibly old copy.** Refusing uncertain requests preserves **strong consistency**: answers respect completed changes. Answering every request keeps the service **available**.
 
 ## Not "pick two of three"
 
@@ -14,4 +14,6 @@ It is also not one choice for a whole system. Each operation can differ:
 
 ## When nothing is broken
 
-Without a split you can have both. But an answer that is certainly up to date still needs machines to check with each other, which takes time, especially across continents. So there is a second, everyday trade: speed against freshness.
+Without a split you can have both. But keeping copies strongly consistent requires communication, on reads, writes or both. That takes time, especially across continents. A local read may be fast because the write already paid that cost.
+
+![Two shops lose their connecting link after one sells the last seat or changes a like count. Choose refusal or a local answer: the other shop either turns a customer away, sells the seat twice, or shows an old count. After the link returns, choose a freshness check or a local answer and watch the extra trip needed for the check.](lab:trace)

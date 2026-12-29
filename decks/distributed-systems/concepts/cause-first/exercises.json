@@ -1,5 +1,5 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "If the copies agree in the end, at least everybody sees things in the order they happened.",
  "animation_todo": "Show three copies with links of different speeds. The learner posts and replies, delays or cuts links, switches holding back effects on and off, and sees what each reader sees along the way.",
  "exercises": [
@@ -59,6 +59,24 @@
    ],
    "wrong": 2,
    "why": "\"Soon\" still leaves a time when readers see an answer to nothing. The copy has to hold the reply until the post is there, whatever happens in the end."
+  },
+  {
+   "id": "cause-first-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A replica receives a reply before the question it answers. What prevents an impossible view?",
+   "a": "Send dependency context and hold the reply until its cause is available.",
+   "why": "Carry dependency context and hold an early effect until its cause arrives. Eventual agreement alone does not protect intermediate views.",
+   "see": "Numbered event blocks show the order in which a question and reply arrive, what the reader can see immediately, and the final matching copy. A waiting slot hides a reply whose cause is missing. Changing arrival order, dependency context, or hold-back policy reveals how eventual agreement can coexist with an earlier orphan reply."
+  },
+  {
+   "id": "cause-first-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A replica has the dependency context for a reply, but displays every message on arrival. The reply reaches it before the question. What can readers see?",
+   "a": "The reply appears without its question until the question arrives.",
+   "why": "Dependency metadata only identifies the cause. The display rule must also hold an early effect until that cause is available.",
+   "see": "Numbered event blocks show the order in which a question and reply arrive, what the reader can see immediately, and the final matching copy. A waiting slot hides a reply whose cause is missing. Changing arrival order, dependency context, or hold-back policy reveals how eventual agreement can coexist with an earlier orphan reply."
   }
  ]
 }

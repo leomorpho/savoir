@@ -80,9 +80,11 @@ def main(argv=None):
         sys.exit("installed/build concept spelling differs: " + "; ".join(f"{c!r} note id {nid} vs {want!r}" for c, nid, want in ambiguous))
     exact_ids = {n["fields"]["Concept"]["value"]: n["noteId"] for n in installed}
     missing = [n for n in u["notes"] if n["Concept"] not in exact_ids]
-    if missing and u["deck"] not in call("deckNames"):
-        sys.exit(f"target deck {u['deck']!r} does not exist; import the .apkg first")
-    add_payloads = [(n["Concept"], {"deckName": u["deck"], "modelName": model, "fields": n,
+    home = u.get("home") or dict.fromkeys(concepts, u["deck"])   # the subdeck of each concept's subject
+    absent = {home[n["Concept"]] for n in missing} - set(call("deckNames")) if missing else set()
+    if absent:
+        sys.exit(f"target deck {', '.join(sorted(absent))} does not exist; import the .apkg first")
+    add_payloads = [(n["Concept"], {"deckName": home[n["Concept"]], "modelName": model, "fields": n,
                                     "tags": u["tags"], "options": {"allowDuplicate": False}}) for n in missing]
     if add_payloads:
         refused = call("canAddNotes", notes=[payload for _, payload in add_payloads])
@@ -131,8 +133,8 @@ def main(argv=None):
         sys.exit(f"schedule changed: before {before}, after {after}")
     for concept, nid in added:
         new_cards = [c for c in model_cards_after if c["note"] == nid]
-        if len(new_cards) != 1 or new_cards[0]["deckName"] != u["deck"] or new_cards[0]["type"] != 0 or new_cards[0]["reps"] != 0:
-            sys.exit(f"added note {concept!r} did not get exactly one new card in {u['deck']!r}")
+        if len(new_cards) != 1 or new_cards[0]["deckName"] != home[concept] or new_cards[0]["type"] != 0 or new_cards[0]["reps"] != 0:
+            sys.exit(f"added note {concept!r} did not get exactly one new card in {home[concept]!r}")
     if set(final_ids) != set(concepts):
         sys.exit(f"installed concepts differ: {set(final_ids)}")
 

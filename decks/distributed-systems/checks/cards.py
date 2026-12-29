@@ -1,7 +1,8 @@
 """Import into a throwaway collection, then review the Anki-rendered cards in a browser.
-uv run --with genanki --with markdown --with anki==26.9.4 --with playwright==1.65.1 python decks/distributed-systems/checks/cards.py [day|night|model1|model2|scenes1|scenes2]   (no argument: all; they can run side by side)
+uv run --with genanki --with markdown --with anki==26.9.4 --with playwright==1.65.1 python decks/distributed-systems/checks/cards.py [day|night|model1|model2|play1..play4|play:<concept>|scenes1|scenes2]   (no argument: all; they can run side by side)
 day, night:  lesson first, every exercise, picks kept from front to back, no dead ends, screenshots in build/
 model1, model2: the hands-on card (light, dark), played with real taps: lesson, right and wrong setups, front to back, both themes
+play1 to play4: every hands-on card, played with real taps, light and dark; play:<concept> plays one
 scenes1, scenes2: every choice of many rounds acted out; the scene must end the way the answer key says"""
 import json
 import sys
@@ -10,11 +11,12 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
 import build as builder  # noqa: E402
 from cards.checks import SHOW, run, text_card_test  # noqa: E402
+from cards.play import model_cards_test  # noqa: E402
 
 build = builder.Deck("distributed-systems")
 
 # check.sh runs these side by side
-PARTS = ("model1", "model2", "day", "night", "scenes1", "scenes2")
+PARTS = ("play1", "play2", "play3", "play4", "model1", "model2", "day", "night", "scenes1", "scenes2")
 PART = sys.argv[1] if len(sys.argv) > 1 else ""
 DONE = "()=>{const s=window.DistributedSystems.status();return s.of&&s.played===s.of}"
 
@@ -32,8 +34,8 @@ def cards_test(new_page, cards, themes):
                 text_card_test(p, build.out, concept, q, a, data, tag)
                 n += len(data["exercises"]) + 1
                 continue
-            if concept == "retry":
-                continue   # model_test
+            if data.get("format", "").startswith("interactive/"):
+                continue   # model_test and model_cards_test
             p.evaluate(SHOW, q)
             p.get_by_text("Start exercise").first.wait_for()
             assert p.locator(".lbody h2").count() >= 2 and p.locator("canvas").count() == 0, "the lesson comes first"
@@ -47,7 +49,7 @@ def cards_test(new_page, cards, themes):
                     p.evaluate(SHOW, q)
                 p.locator(".showans").wait_for()
                 item = p.evaluate("window.__mcatState.id")
-                scene = item not in ("fence-requirements", "shared-pool-chain", "stampede-defence-match", "write-skew-undetected")
+                scene = item != "fence-requirements"
                 front = p.locator(".q").first.inner_text()
                 right = None
                 if scene:
@@ -240,7 +242,7 @@ def scenes_test(new_page, half):
     p = new_page(375, 667, 40)
     p.add_script_tag(url=build.js)
     n = p.evaluate("""async half=>{const slot=document.createElement('div');document.body.appendChild(slot);let n=0;
-      const ids=['fenceBreak','fenceGate','bulkFix','bulkFind','stampPredict','stampFix','skewOrder','skewSpot'].filter((_,i)=>half===null||i%2===half);
+      const ids=['fenceBreak','fenceGate'].filter((_,i)=>half===null||i%2===half);
       for(const id of ids)for(let seed=1;seed<=14;seed++){const r=DistributedSystems.ask(id,seed);
        for(let i=0;i<r.answers.length;i++){DistributedSystems.mount(slot,id+seed+i,id,seed,[{a:r.answers[i],lead:''}]);
         const t=performance.now();while(DistributedSystems.status().played<1){if(performance.now()-t>15000)throw Error('stuck '+id+' '+seed+' '+i);await new Promise(f=>setTimeout(f,15))}
@@ -250,6 +252,10 @@ def scenes_test(new_page, half):
 
 
 def main(new_page, cards):
+    if PART.startswith("play"):
+        one = PART.partition(":")[2]
+        model_cards_test(build, new_page, cards, [False, True], *((0, 1, one) if one else (int(PART[4:]) - 1, 4)))
+        return
     if PART in ("", "model1", "model2"):
         model_test(new_page, cards, {"model1": (False,), "model2": (True,)}.get(PART, (False, True)))
     if PART in ("", "day", "night"):

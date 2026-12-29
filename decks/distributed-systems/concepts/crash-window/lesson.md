@@ -16,6 +16,8 @@ The other system and your database are two places. Nothing updates both in one a
 
 Usually repeating is better, if a repeat changes nothing. That property is called **idempotent**. For a charge, send the same request ID every time, so the payment service can recognise the repeat.
 
+![A worker, a record book and an outside service. Change the order, the crash point and the ID, then run.](lab:trace)
+
 ## In Temporal
 
 An **activity** is a step that does outside work. A **worker**, the process running it, can crash after the activity succeeds but before telling Temporal, and with retries the activity then runs again. So Temporal recommends that activities be idempotent.

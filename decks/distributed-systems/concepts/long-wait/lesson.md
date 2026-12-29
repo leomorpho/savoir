@@ -4,13 +4,17 @@
 
 ## Sleeping in memory
 
-A program that sleeps for three days must stay alive for three days. A restart or a deploy ends the sleep, and it is forgotten. A thousand such jobs hold a thousand places that others could use.
+A program that waits keeps its place on a worker. Here four orders wait for a manager, and new orders arrive. Run the week.
+
+![Interactive model: orders wait for a manager on workers with two places each. You set the number of workers, how many orders wait, whether waits are saved records, and whether a deploy happens.](lab:sleep)
+
+A restart or a deploy also ends such a wait, and it is forgotten. Here there is room, but a deploy comes. Run it, then keep the waits as saved records.
+
+![Interactive model: the same workers with room to spare, and a deploy during the wait. Waits in memory are wiped, saved records stay. You can change how waits are kept.](lab:deploy)
 
 ## Save and let go
 
-Instead, write down the job's state: what is done, what it waits for, and until when. Then stop.
-
-A **timer** kept in durable storage, or an arriving message such as "approved", wakes it. Any free machine loads the record and carries on.
+Write down the job's state: what is done, what it waits for, and until when. Then stop. A **timer** kept in durable storage, or an arriving message such as "approved", wakes it. Any free worker loads the record and carries on.
 
 While it waits, the job costs storage, not computing.
 

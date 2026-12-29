@@ -1,5 +1,5 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Putting an ID on every request is what protects against repeats.",
  "animation_todo": "Show a caller retrying a charge, with the place where the ID is made as a setting: inside the loop, before it in memory, saved first, or built from the order. The learner crashes the caller and counts charges.",
  "exercises": [
@@ -52,6 +52,24 @@
    "q": "A program makes one random ID, keeps it in memory, and reuses it for every retry. When does this still charge twice?",
    "a": "When the program crashes or restarts after sending. The new process has lost the ID, makes another, and the service sees a new request. The ID must be saved first or rebuilt from stored facts.",
    "why": "Reusing an ID helps only as long as you can still produce it. A crash is exactly when the retry is needed."
+  },
+  {
+   "id": "idempotency-new-id-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "How should retry IDs survive a restart while distinguishing a real second purchase?",
+   "a": "Persist an order-and-step ID before trying; reuse it only for retries of that one intention.",
+   "why": "Save one ID per order and step before the first attempt. The same intention reuses it after a crash; a new intention gets another.",
+   "see": "Numbered blocks show whether successive attempts carry equal or different IDs. The charge ledger counts effects when the service recognizes a repeat or treats it as new. A final purchase row distinguishes a genuinely new order: an overly broad customer ID suppresses it, while an order-and-step ID permits it."
+  },
+  {
+   "id": "idempotency-new-id-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A random retry ID is created once and kept in memory. After a successful charge, the caller crashes before learning the result. It restarts and makes a new ID. What happens?",
+   "a": "The retry can charge again because the service sees a different intention ID.",
+   "why": "An ID must survive the caller’s restart to identify the same intended effect. Memory-only storage has no such durability.",
+   "see": "Numbered blocks show whether successive attempts carry equal or different IDs. The charge ledger counts effects when the service recognizes a repeat or treats it as new. A final purchase row distinguishes a genuinely new order: an overly broad customer ID suppresses it, while an order-and-step ID permits it."
   }
  ]
 }

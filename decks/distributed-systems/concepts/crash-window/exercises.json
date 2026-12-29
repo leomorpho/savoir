@@ -1,5 +1,5 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "With enough care, a step runs exactly once.",
  "animation_todo": "Show a step as two actions, do and record, with a crash that the learner can drop before, between or after them, and a switch for which comes first. A counter shows how often the outside effect happened.",
  "exercises": [
@@ -52,6 +52,24 @@
    "q": "A step writes a row in your database and then tells another company's service to ship the parcel. Why can't a crash-proof \"exactly once\" be coded on your side alone?",
    "a": "The two changes are in different systems and cannot happen as one all-or-nothing action. After a crash in between, your side cannot know whether the other effect happened, unless the other side helps.",
    "why": "Any record you keep is written either before or after the effect. In both orders a crash can fall between them. The other service must recognise repeats or answer what it has done."
+  },
+  {
+   "id": "crash-window-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Which ordering and retry identity survive a crash between effect and completion recording?",
+   "a": "Perform the effect first and retry with the same stable ID, so a repeated attempt changes nothing.",
+   "why": "Do then record, and repeat using one stable ID. Recording first can lose work; reversing the order merely chooses which crash failure is possible.",
+   "see": "A worker sends a parcel to an outside service and writes a receipt in its record book, then crashes between the two or after both. Change the order, the crash point and the ID. A restart can send a second parcel, be turned away by the ID check, or never send at all."
+  },
+  {
+   "id": "crash-window-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A program saves “charged” before calling the payment service, then crashes between those actions. What happens on restart if it trusts the record?",
+   "a": "It skips the payment, so the charge never happens.",
+   "why": "Recording first avoids repeating a success by risking a different failure: a completion claim can survive without the effect it describes.",
+   "see": "A worker sends a parcel to an outside service and writes a receipt in its record book, then crashes between the two or after both. Change the order, the crash point and the ID. A restart can send a second parcel, be turned away by the ID check, or never send at all."
   }
  ]
 }

@@ -11,7 +11,7 @@ uv run --with genanki --with markdown python build.py "$dir" || exit 1
 CARDS="uv run --with genanki --with markdown --with anki==26.9.4 --with playwright==1.65.1 python $checks/cards.py"
 names=(content $(sed -n 's/^PARTS = //p' "$checks/cards.py" | tr -d '(",)'))
 pids=()
-node "$checks/content.js" >"$logs/check-content.log" 2>&1 & pids+=($!)
+{ node "$checks/content.js" && node cards/models.js "$dir"; } >"$logs/check-content.log" 2>&1 & pids+=($!)
 for part in "${names[@]:1}"; do $CARDS "$part" >"$logs/check-$part.log" 2>&1 & pids+=($!); done
 bad=0
 for i in "${!names[@]}"; do
