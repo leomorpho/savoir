@@ -78,8 +78,8 @@ export function board(g,ui,s,{onChange=()=>{},open=false}={}){
  async function run(){
   clear();
   const me=id,r=sim(cfg),bars=[],ev=[];let now=0,used=0;
-  const live=()=>me===id;let said=false;
-  const once=(...a)=>{if(!said)tag(...a);said=true};
+  const live=()=>me===id;let said=false,froze;
+  const once=(...a)=>{if(froze)froze.set('','none');if(!said)tag(...a);said=true};   // the verdict takes the place of 'A froze'
   const draw=t=>{marker.position.x=X(t);for(const b of bars){const q=Math.min(1,Math.max(0,(t-b.t)/b.len));b.visible=q>0;b.scale.x=Math.max(.01,q)}};
   const go=async t=>{const a=now;now=t;if(t>a){await g.tween((t-a)*210,q=>live()&&draw(a+(t-a)*q))}};
   const send=async(from,c,back)=>{
@@ -89,11 +89,11 @@ export function board(g,ui,s,{onChange=()=>{},open=false}={}){
   };
   for(const v of r.saves){
    const a=bar(v.start,SAVE,AZ,C.white),frozen=v.start>v.check;bars.push(a);
-   if(frozen){const f=bar(v.check,FREEZE,AZ,GREY,.14);bars.push(f);ev.push([v.check,async()=>{tag('A froze',X(v.check+4.5),.3,AZ,'pill');g.hop(who);await g.wait(700)}])}
+   if(frozen){const f=bar(v.check,FREEZE,AZ,GREY,.14);bars.push(f);ev.push([v.check,async()=>{froze=tag('A froze',X(v.check+4.5),.3,AZ,'pill');g.hop(who);await g.wait(700)}])}
    ev.push([v.land,async()=>{
     if(!v.late){used=v.land;a.m.color.set(C.green);ui.out({used,froze:cfg.freeze});await send([X(v.land)-.2,.7,AZ],C.green);return}
     if(cfg.fence){a.m.color.set(GREY);once('refused',X(Math.min(16.5,Math.max(15,v.start+4.5))),.1,-1,'pill');await send([X(v.land)-.2,.7,AZ],C.white,true)}
-    else{a.m.color.set(C.red);bars.filter(b=>b.lane&&b.t<v.land&&b.t+b.len>v.start).forEach(b=>b.m.color.set(C.red));once('two owners',X(Math.min(16.5,Math.max(15,v.start+4.5))),.1,-1.25,'pill bad');await g.shake(a);await send([X(v.land)-.2,.7,AZ],C.red)}
+    else{a.m.color.set(C.red);bars.filter(b=>b.lane&&b.t<v.land&&b.t+b.len>v.start).forEach(b=>b.m.color.set(C.red));once('two owners',X(Math.min(16.5,Math.max(15,v.start+4.5))),.1,-1,'pill bad');await g.shake(a);await send([X(v.land)-.2,.7,AZ],C.red)}
     await g.wait(300);
    }]);
   }
