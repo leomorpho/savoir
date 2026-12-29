@@ -3,16 +3,16 @@ import {staged} from '../../../../cards/act.js';
 import {network} from "../../network.js";
 export function simulate(c){const known=c.b>0,consistent=c.a===0,done=known&&consistent;return {known,consistent,done,note:consistent?(known?(c.b===1?'Both committed as recorded':'Both aborted as recorded'):'Both wait, rows stay locked'):known&&(c.a===1)===(c.b===1)?'Guessed right without asking':'The two ended differently'}}
 const spec={controls:[["Prepared participant", ["wait", "commit alone", "cancel alone"]], ["Coordinator record", ["unreachable", "commit recovered", "abort recovered"]]],sim:simulate,rounds:[{q:s=>`After voting yes, a participant loses the coordinator for ${s.v?'several minutes':'one minute'}. Preserve atomicity while the decision is unavailable.`,ok:(c,r)=>!r.known&&r.consistent,why:"After preparing, silence grants no right to choose. Waiting preserves the possibility that another participant already received a commit decision."},{q:s=>`The coordinator recovers its durable ${s.v?'abort':'commit'} decision. Finish consistently by following that recovered decision.`,ok:(c,r)=>r.done&&c.b===(c.v?2:1),why:"Recovery reads the durable global decision. Prepared participants follow it; they do not independently guess from elapsed time."}],real:"Atomic commitment can require blocking when a prepared participant cannot learn the decision."};
-export const {tasks,figures,button,result}=network(spec);
+export const {tasks,figures,button,result,controls,judge}=network(spec);
 // Two participants voted yes and keep their row caged until they learn the decision. The left one is the one the setting drives.
-const X=[-2.8,2.8],Z=-.5,TOP=-3.8,NEUTRAL='#8a94a6';
+const X=[-2.8,2.8],Z=-.5,TOP=-3.8,NEUTRAL=C.mute;
 function draw(k,c){
  const down=c.b===0;
- X.forEach(x=>k.link([0,TOP],down?[x*.45,TOP+(Z-TOP)*.45]:[x,Z],down?'#d3d8e0':NEUTRAL,.18));
+ X.forEach(x=>k.link([0,TOP],down?[x*.45,TOP+(Z-TOP)*.45]:[x,Z],down?C.grey:NEUTRAL,.18));
  const boss=k.rack(0,TOP,C.blue);if(down){boss.down()}
  k.label(down?'unreachable':'coordinator',0,2.45,TOP,down?'pill off':'');
  const parts=X.map((x,i)=>{
-  const pad=k.slab(x,Z,2.5,1.8,i?NEUTRAL:'#6f86d6'),row=k.group(x,.5,Z),cage=k.group(x,0,Z),dark=k.mat(C.dark);
+  const pad=k.slab(x,Z,2.5,1.8,i?NEUTRAL:C.sky),row=k.group(x,.5,Z),cage=k.group(x,0,Z),dark=k.mat(C.dark);
   row.m=k.mat(C.white);k.box(row,1.5,.45,.8,.08,row.m,0,0,0);
   for(const a of [-1,1]){for(const b of [-1,1])k.box(cage,.1,1,.1,.03,dark,a*.95,.72,b*.6);k.box(cage,2,.1,.1,.03,dark,0,1.22,a*.6);k.box(cage,.1,.1,1.3,.03,dark,a*.95,1.22,0)}
   return {x,pad,row,cage}});
@@ -38,8 +38,6 @@ async function act(k,c,{boss,parts,key,tags}){
  else if(c.a){k.tint(parts[0].pad.m,C.gold);say('lucky guess','gold')}
  else say(known?'same ending':'nobody guesses',known?'green':'');
  await k.wait(500);
- return verdict(c);
+ return judge(c);
 }
-const controls=spec.controls.map(([name,values],i)=>({key:i?'b':'a',name,values,at:[i?2.6:-2.6,0,4.9]}));
-const verdict=c=>{const r=simulate(c);return {...r,ok:spec.rounds[c.mode||0].ok(c,r)}};
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);

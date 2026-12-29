@@ -7,9 +7,8 @@ export function outcome(c){const {x,y,caseId}=c;
 const hit=x===1&&y===1,wantCold=caseId%2===1;return {ok:x===1&&(wantCold?y===0:hit),steps:[x?'Instructions → changing time':'Changing time → instructions',hit?'Prefix blocks reused':'All input blocks processed',hit?'New reply generated after hit':'New reply generated after miss'],end:x===0?'Changed first block breaks prefix':wantCold&&hit?'This round requires an expired store':!wantCold&&!hit?'Stored work unavailable':'Prefix behavior reproduced'};
 }
 export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
-export const {tasks,figures,button,result}=interactive(spec,simulate);
+export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
 // Two requests as two trains of blocks: rules, tools and the time. Equal blocks are reused from the left until the first difference.
-const controls=spec.controls.map((s,i)=>({key:i?'y':'x',name:s.label,values:s.values,at:[i?2.6:-2.6,0,4.9]}));
 const ROW=[-3.1,1.5],W={rules:2.3,tools:1.6,time:1.1},MX=3.7;
 function draw(k,c){
  const train=(z,second)=>{
@@ -25,7 +24,7 @@ function draw(k,c){
   });
  };
  // the cache: work kept from request 1, gone when it has expired
- k.slab(-1.95,ROW[0],5.6,1.7,c.y?'#aebfe8':'#8a94a6',.2);
+ k.slab(-1.95,ROW[0],5.6,1.7,c.y?C.pale:C.mute,.2);
  const first=train(ROW[0],false),second=train(ROW[1],true);
  if(!c.y)first.forEach(o=>{o.scale.y=.3;o.m.color.set(C.grey)});
  k.label(c.y?'request 1, cached':'request 1, expired',-2.2,2.1,ROW[0],'');k.label('request 2',-3.4,0,ROW[1]+1.5,'');

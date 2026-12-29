@@ -12,7 +12,9 @@ export function network(spec){
   };
  }
  const figures={flow:{a:0,b:0,v:0,mode:0}};
- const button=spec.button||'Run the scenario';
- function result(r,s,o,span){return r?span(r.ok?'good':'bad',(r.ok?'✓ ':'✗ ')+r.note):span('dim','Change the blue settings, then run')}
- return {tasks,figures,button,result};
+ const button=spec.button||'Run';
+ function result(r,s,o,span){return r?span(r.ok?'good':'bad',(r.ok?'✓ ':'✗ ')+r.note):''}
+ const controls=spec.controls.map(([name,values],i)=>({key:'ab'[i],name,values}));
+ const judge=c=>{const r=sim(c);return {...r,ok:spec.rounds[c.mode||0].ok(c,r)}};
+ return {tasks,figures,button,result,controls,judge};
 }

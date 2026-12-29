@@ -50,10 +50,9 @@ export const spec={
 spec.run=simulate;
 spec.breaks=(r,c)=>c.variant===0?c.v0===1&&c.v1===0&&c.v2===1:c.v0===2&&c.v1===0&&c.v2===1;
 const model=traceModel(spec);
-export const {tasks,figures,button,result,settings}=model;
+export const {tasks,figures,button,result,settings,controls}=model;
 // One run as two stepping stones, the test's crash wedge at the chosen gap, and an old history held against the new code.
-const SX=[-1.9,.9],WZ=1.5,CRASH=[-3.2,-.5,2.4],OX=2.9,OZ=-1.7,HX=-3.1,GREY='#8a94a6',PALE='#aebfe8';
-const controls=spec.controls.map((c,i)=>({key:'v'+i,name:c.name,values:c.values,at:[[-3.7,0,3.7][i],0,4.9],size:[3.4,2]}));
+const SX=[-1.9,.9],WZ=1.5,CRASH=[-3.2,-.5,2.4],OX=2.9,OZ=-1.7,HX=-3.1,GREY=C.mute,PALE=C.pale;
 // what flow.js handed to ui.out: the run, and whether it did what the round asked
 const done=c=>{const r=simulate(c);r.achieved=tasks.fix.solved(c,c);return r};
 function draw(k,c){

@@ -66,7 +66,7 @@
    "q": "A new machine joins a full cluster. How do you limit movement and avoid missing reads during migration?",
    "a": "Use stable partitions, copy before routing, and keep capacity for migration work.",
    "why": "Keep key-to-partition mapping stable, copy the reassigned partitions before routing to their new owner, and leave capacity for copying.",
-   "see": "Rows show key blocks grouped into machine bins A–D before and after adding a server. Remainder mapping scatters ownership changes; stable partitions move only the newcomer’s share. The final row shows whether the new owner actually has those copies. Copying and available headroom affect whether migration disrupts reads."
+   "see": "Three machines hold three keys each, coloured by the machine that first had them. A fourth, empty machine joins. With the remainder rule most keys fly to another machine; with fixed partitions only two move, both to the new one. Without copying first, a moved key arrives as an empty place and a read finds nothing. Copying makes the machines work harder, so nearly full ones break down. The learner sets the rule, the copying and the spare room."
   },
   {
    "id": "add-machine-hands-break",
@@ -75,7 +75,7 @@
    "q": "Three machines own fixed key partitions. A fourth joins, and the cluster has copying headroom. Which routing mistake can still make reads fail?",
    "a": "Routing a reassigned partition to the new owner before its data has been copied.",
    "why": "A stable partition map limits movement, but it cannot make data appear at the new owner. Copy first, then change routing.",
-   "see": "Rows show key blocks grouped into machine bins A–D before and after adding a server. Remainder mapping scatters ownership changes; stable partitions move only the newcomer’s share. The final row shows whether the new owner actually has those copies. Copying and available headroom affect whether migration disrupts reads."
+   "see": "Three machines hold three keys each, coloured by the machine that first had them. A fourth, empty machine joins. With the remainder rule most keys fly to another machine; with fixed partitions only two move, both to the new one. Without copying first, a moved key arrives as an empty place and a read finds nothing. Copying makes the machines work harder, so nearly full ones break down. The learner sets the rule, the copying and the spare room."
   }
  ]
 }

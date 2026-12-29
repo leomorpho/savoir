@@ -47,9 +47,9 @@ export const spec={
 };
 spec.run=simulate;
 spec.breaks=(r,c)=>(c.variant===0?c.v0===1&&c.v1===0&&c.v2===1:c.v0===0&&c.v1===1&&c.v2===0);
-export const {tasks,figures,button,result,settings}=traceModel(spec);
+export const {tasks,figures,button,result,settings,controls,judge}=traceModel(spec);
 // You, a helper and the machine that did not answer. Your own road to it is broken, or it is just frozen for a while.
-const ME=[-3,.9],HELP=[3,-.4],IT=[-.6,-3.4],NEUTRAL='#8a94a6',INK=['#7b61d1','#0fa3b1','#8a94a6'];
+const ME=[-3,.9],HELP=[3,-.4],IT=[-.6,-3.4],NEUTRAL=C.mute,INK=[C.purple,C.cyan,C.mute];
 const lift=(p,y=1)=>[p[0],y,p[1]],mid=[(ME[0]+IT[0])/2,(ME[1]+IT[1])/2];
 function draw(k,c){
  const cut=!c.v2;
@@ -57,8 +57,8 @@ function draw(k,c){
   const x=k.group(mid[0],0,mid[1]),m=k.mat(C.red);for(const a of [.75,-.75]){const b=k.box(x,.85,.14,.14,.04,m,0,.15,0);b.rotation.y=a}
   k.label('link cut',mid[0]+1.3,.5,mid[1],'')}
  else k.link(ME,IT,NEUTRAL,.25);
- const way=c.v0?C.blue:'#d3d8e0';k.link(ME,HELP,way,c.v0?.25:.12);k.link(HELP,IT,way,c.v0?.25:.12);
- const [me,helper,it]=[ME,HELP,IT].map((p,i)=>k.person(...p,i===1&&!c.v0?'#c9ced8':INK[i]));
+ const way=c.v0?C.blue:C.grey;k.link(ME,HELP,way,c.v0?.25:.12);k.link(HELP,IT,way,c.v0?.25:.12);
+ const [me,helper,it]=[ME,HELP,IT].map((p,i)=>k.person(...p,i===1&&!c.v0?C.grey:INK[i]));
  k.label('you',ME[0]-.75,1.3,ME[1],'');k.label('helper',HELP[0],2.25,HELP[1],'');
  let frozen;if(!cut){it.scale.y=.65;k.tint(it.m,C.gold);frozen=k.label('frozen',IT[0]+1.3,.8,IT[1],'pill gold')}
  // with a waiting time there is an hourglass beside the target
@@ -93,8 +93,6 @@ async function act(k,c,{it,frozen,glass}){
   k.tint(it.m,C.green);s.set('it objected','pill green');
  }
  await k.wait(500);
- return verdict(c);
+ return judge(c);
 }
-const controls=spec.controls.map(({name,values},i)=>({key:'v'+i,name,values,at:[(i-1)*3.45,0,4.9],size:[3.2,2]}));
-const verdict=c=>{const r=simulate(c);return {...r,achieved:c.target==='break'?spec.breaks(r,c):r.ok}};
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);

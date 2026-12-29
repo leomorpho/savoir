@@ -7,23 +7,22 @@ export function outcome(c){const {x,y,caseId}=c;
 const leakSearch=x!==1,leakCache=y===0,tenant=caseId%2?'B':'A';return {ok:!leakSearch&&!leakCache,steps:[x===1?'Search scoped by login '+tenant:x===0?'Model can request another tenant':'Mixed records enter before filtering',leakCache?'Cache key reuses another owner':'Cache key includes authenticated owner',leakSearch||leakCache?'Other customer data reaches model':'Prompt contains only authorized data'],end:!leakSearch&&!leakCache?'Both data paths respect owner':'Instruction cannot undo prompt exposure'};
 }
 export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
-export const {tasks,figures,button,result}=interactive(spec,simulate);
+export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
 // All records share one shelf. What is fetched lands on the prompt tray; the filter stands where the setting enforces it.
-const TENANT={A:'#8b5cf6',B:'#0e9fc4'},SLOT=[-1.35,-.45,.45,1.35],TZ=-.6,PZ=.4,CZ=2.4,SZ=-4;
-const controls=['x','y'].map((key,i)=>({key,name:spec.controls[i].label,values:spec.controls[i].values,at:[i?2.6:-2.6,0,4.9]}));
+const TENANT={A:C.purple,B:C.cyan},SLOT=[-1.35,-.45,.45,1.35],TZ=-.6,PZ=.4,CZ=2.4,SZ=-4;
 function draw(k,{x,y,caseId}){
  const me=caseId%2?'B':'A',other=me==='A'?'B':'A';
  const record=(who,px,py,pz)=>{const o=k.group(px,py,pz);o.m=k.mat(TENANT[who]);k.box(o,.7,.85,.4,.08,o.m,0,.43,0);k.box(o,.42,.1,.06,.03,k.mat(C.white),0,.6,.22);return o};
  const answer=(who,px,py,pz)=>{const o=k.group(px,py,pz);o.m=k.mat(TENANT[who]);k.box(o,.8,.5,.55,.1,o.m,0,.25,0);return o};
- k.slab(0,SZ,7,1.1,'#8a94a6');
+ k.slab(0,SZ,7,1.1,C.mute);
  const shelf=['A','B','A','B','A','B'].map((who,i)=>({who,o:record(who,-2.75+i*1.1,.22,SZ)}));
  k.label('all records',0,2,SZ-.4,'');
- const tray=k.slab(0,TZ,4,1.3,'#aebfe8');k.label('prompt',-1.1,0,TZ+1.1,'');
- k.rack(3.6,PZ,'#8a94a6',{n:1,w:1.6});k.label('Model',3.6,2,PZ,'');
+ const tray=k.slab(0,TZ,4,1.3,C.pale);k.label('prompt',-1.1,0,TZ+1.1,'');
+ k.rack(3.6,PZ,C.mute,{n:1,w:1.6});k.label('Model',3.6,2,PZ,'');
  const asker=k.person(-3.9,PZ,TENANT[me]);k.label('Tenant '+me,-3.9,2.2,PZ,'');
  // the answer cache: one bin for everybody, or one per owner
  const bins={};
- (y?['A','B']:[other]).forEach((who,i)=>{const bx=y?-1.1+i*1.15:-.55;k.slab(bx,CZ,y?1.05:1.6,.9,y?TENANT[who]:'#8a94a6');bins[who]=answer(who,bx,.22,CZ)});
+ (y?['A','B']:[other]).forEach((who,i)=>{const bx=y?-1.1+i*1.15:-.55;k.slab(bx,CZ,y?1.05:1.6,.9,y?TENANT[who]:C.mute);bins[who]=answer(who,bx,.22,CZ)});
  k.label('answer cache',-3.35,0,CZ+.2,'');
  const gate=(px,pz,w)=>{const o=k.group(px,0,pz),m=k.mat(TENANT[me]);for(const d of [-1,1])k.box(o,.18,1.15,.3,.06,m,d*w/2,.58,0);k.box(o,w+.18,.2,.3,.07,m,0,1.2,0);return o};
  if(x===1){gate(0,-2.5,2.4);k.label('login filter',-2.6,0,-2,'')}
@@ -51,7 +50,7 @@ async function act(k,c,{me,other,shelf,tray,asker,bins,record,answer}){
  let bit;if(leak&&c.x===2){bit=k.group(3,1.05,TZ+.8);k.box(bit,.3,.3,.3,.06,k.mat(C.red),0,0,0)}
  const go=(to,ms,arc)=>Promise.all([k.move(out,to,ms,arc),bit&&k.move(bit,[to[0],to[1]+.45,to[2]],ms,arc)]);
  await go([2,.6,CZ],350);
- if(c.x===2){const cut=answer(other,2,.6,CZ);await k.move(cut,[3.4,0,CZ+.9],380,.9);k.tint(cut.children[0].material,'#8a94a6')}
+ if(c.x===2){const cut=answer(other,2,.6,CZ);await k.move(cut,[3.4,0,CZ+.9],380,.9);k.tint(cut.children[0].material,C.mute)}
  await go([-3.5,.45,TZ+2.2],550,1.4);
  if(!leak)k.tint(out.m,C.green);else await k.shake(asker);
  await k.wait(150);

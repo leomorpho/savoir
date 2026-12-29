@@ -1,11 +1,11 @@
 import {C} from '../../../../cards/stage.js';
 import {staged} from '../../../../cards/act.js';
 import {network} from "../../network.js";
-export function simulate(c){const current=c.a===c.v,votes=c.a===2?0:c.b===0?3:c.b===1?(current?3:2):1;const elected=votes>=3;return {states:[c.a===2?'unreachable':current?'has write':'missing write',votes+' votes',elected?(current?'preserved':'lost'):'no leader'],elected,safe:!elected||current,checked:c.b===1,note:c.a===2?'No leader: candidate is offline':elected?(current?'New leader keeps the write':'Stale leader erased the write'):c.b===2?'No leader: only one vote':'No leader: longer logs refused'}}
+export function simulate(c){const current=c.a===c.v,votes=c.a===2?0:c.b===0?3:c.b===1?(current?3:2):1;const elected=votes>=3;return {states:[c.a===2?'unreachable':current?'has write':'missing write',votes+' votes',elected?(current?'preserved':'lost'):'no leader'],elected,safe:!elected||current,checked:c.b===1,note:c.a===2?'No leader: candidate is offline':elected?(current?(c.b===1?'New leader keeps the write':'Write kept, but only by luck'):'Stale leader erased the write'):c.b===2?'No leader: only one vote':'No leader: longer logs refused'}}
 const spec={controls:[["Candidate", ["candidate A", "candidate B", "offline"]], ["Voting", ["first reply", "compare logs", "one voter"]]],sim:simulate,rounds:[{q:s=>`The confirmed write is on candidate ${s.v?'B':'A'} and its voters. Elect safely after the leader crashes; require log comparison.`,ok:(c,r)=>r.elected&&r.safe&&r.checked,why:"Choose the reachable candidate that has the confirmed write, and compare logs. Asking first cannot make a missing write safe."},{q:s=>`Only candidate ${s.v?'B':'A'} has the confirmed write. Demonstrate how first-reply voting elects a stale reachable candidate.`,ok:(c,r)=>r.elected&&!r.safe,why:"First-reply voting lets a stale candidate win. The majority alone is insufficient when voters do not reject missing history."}],real:"Election rules must preserve confirmed history, as well as choose one winner."};
-export const {tasks,figures,button,result}=network(spec);
+export const {tasks,figures,button,result,controls,judge}=network(spec);
 // Five servers, each with its log in front. Three of them hold the confirmed write (gold); winning takes three votes.
-const X=[-3.9,-1.95,0,1.95,3.9],Z=-2.7,NEUTRAL='#8a94a6';
+const X=[-3.9,-1.95,0,1.95,3.9],Z=-2.7,NEUTRAL=C.mute;
 function draw(k,c){
  const cand=[0,4,2][c.a],holders=c.v?[4,3,2]:[0,1,2],off=c.a===2;
  const block=(x,z,col)=>{const o=k.group(x,.18,z);o.m=k.mat(col);k.box(o,.95,.3,.55,.07,o.m,0,0,0);return o};
@@ -20,7 +20,7 @@ function draw(k,c){
 }
 async function act(k,c,{cand,holders,off,racks,logs,block,say}){
  const r=simulate(c),others=[0,1,2,3,4].filter(i=>i!==cand).sort((a,b)=>Math.abs(X[a]-X[cand])-Math.abs(X[b]-X[cand]));
- if(off){k.shake(racks[cand]);await k.wait(700);say.set('no leader','pill off');await k.wait(400);return verdict(c)}
+ if(off){k.shake(racks[cand]);await k.wait(700);say.set('no leader','pill off');await k.wait(400);return judge(c)}
  // who is asked: the first two to answer, everybody, or nobody else
  const asked=c.b===0?others.slice(0,2):c.b===1?others:[],has=holders.includes(cand);
  let yes=0;const vote=async(i,ok)=>{
@@ -34,7 +34,7 @@ async function act(k,c,{cand,holders,off,racks,logs,block,say}){
  const refuses=i=>c.b===1&&!has&&holders.includes(i);
  await Promise.all([...asked].sort((a,b)=>refuses(a)-refuses(b)).map(i=>vote(i,!refuses(i))));
  const votes=r.states[1].replace(/^1 votes/,'1 vote');
- if(!r.elected){say.set(votes+': no leader','pill off');await k.wait(600);return verdict(c)}
+ if(!r.elected){say.set(votes+': no leader','pill off');await k.wait(600);return judge(c)}
  say.set(votes+': new leader','pill '+(has?'green':'bad'));await k.wait(400);
  // the leader's log becomes everybody's log
  if(has){
@@ -45,8 +45,6 @@ async function act(k,c,{cand,holders,off,racks,logs,block,say}){
   await Promise.all(holders.map(i=>k.move(logs[i],[X[i],.18,2],600,.9)));
  }
  await k.wait(400);
- return verdict(c);
+ return judge(c);
 }
-const controls=spec.controls.map(([name,values],i)=>({key:i?'b':'a',name,values,at:[i?2.6:-2.6,0,4.9]}));
-const verdict=c=>{const r=simulate(c);return {...r,ok:spec.rounds[c.mode||0].ok(c,r)}};
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);

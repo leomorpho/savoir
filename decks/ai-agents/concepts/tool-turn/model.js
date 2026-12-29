@@ -7,9 +7,8 @@ export function outcome(c){const {x,y,caseId}=c;
 const timeout=caseId%2===1,linked=x===1,truth=y===(timeout?2:1);return {ok:linked&&truth,steps:[x===0?'A: missing result':x===2?'A: error linked to wrong ID':'A: explicit error, correct ID',y===0?'B: still open':y===1?'B: reported success':'B: reported timeout',!linked||y===0?'Next call: open request':truth?'Next call: complete evidence':'Next call: false tool result'],end:linked&&truth?'Both requests honestly closed':'Turn is incomplete or misleading'};
 }
 export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
-export const {tasks,figures,button,result}=interactive(spec,simulate);
+export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
 // Two requests went to two tools (square and round). The next turn has a socket of each shape for their results.
-const controls=spec.controls.map((s,i)=>({key:i?'y':'x',name:s.label,values:s.values,at:[i?2.6:-2.6,0,4.9]}));
 const TOOL=[[1.2,-2.6],[3.6,-.6]],SOCKET=[-1.9,.5],SZ=1.3,WAIT=[[1.2,-1.3],[3.6,.7]];
 // shape 0 square, 1 round, 2 diamond (an ID nobody asked for)
 function plug(k,at,shape,c){
@@ -25,7 +24,7 @@ function draw(k,c){
   k.box(o,1.5,1,1,.16,k.mat(C.white),0,.55,0);k.box(o,1.54,.24,1.04,.08,o.m,0,.85,0);
   if(i){const d=k.disc(0,.45,.52,.24,.08,C.dark);d.rotation.x=Math.PI/2;o.add(d)}else k.box(o,.46,.46,.08,.03,k.mat(C.dark),0,.45,.52);return o});
  k.label('failed',TOOL[0][0],2,TOOL[0][1],'');k.label(timeout?'too slow':c.y?'worked':'not sent back',TOOL[1][0]+.45,2,TOOL[1][1],'');
- k.slab(-.7,SZ,4.6,1.7,'#aebfe8',.2);k.label('next turn',-.7,0,SZ+1.55,'');
+ k.slab(-.7,SZ,4.6,1.7,C.pale,.2);k.label('next turn',-.7,0,SZ+1.55,'');
  const rim=SOCKET.map((x,i)=>{const m=k.mat(C.dark),o=k.group(x,.2,SZ);
   if(i)for(let n=0;n<14;n++){const a=n*Math.PI/7;k.box(o,.27,.14,.14,.04,m,Math.cos(a)*.62,.07,Math.sin(a)*.62).rotation.y=-a+Math.PI/2}
   else for(const d of [-1,1]){k.box(o,1.3,.14,.16,.04,m,0,.07,d*.57);k.box(o,.16,.14,1.3,.04,m,d*.57,.07,0)}

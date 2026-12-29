@@ -20,7 +20,7 @@ It is weaker than "always see the latest". A copy may be behind, as long as what
 
 That weakness helps. A site cut off from the others can keep serving its users and still keep the promise: it shows what it has, in a sensible order. Waiting for the latest would mean stopping.
 
-![Numbered event blocks show the order in which a question and reply arrive, what the reader can see immediately, and the final matching copy. A waiting slot hides a reply whose cause is missing. Changing arrival order, dependency context, or hold-back policy reveals how eventual agreement can coexist with an earlier orphan reply.](lab:trace)
+![A question and its reply, two sheets from two people, travel to one reader’s screen. The reply may arrive first. It can carry a small tag that names the question, and the reader’s side can have a waiting shelf. Only with both does an early reply rest on the shelf until its question is there. Otherwise it stands alone on the screen for a while and the reader is confused. The learner sets the arrival order, the tag and the shelf.](lab:trace)
 
 ## In MongoDB
 

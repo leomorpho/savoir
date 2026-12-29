@@ -48,11 +48,11 @@ export function result(r,s,opts,span){
 export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
  const cfg={load:s.load,k:s.k,db:s.db,limit:s.limit},X0=-4.5,U=.66,WX=i=>-1.15+i*1.22,WZ=-2.5,JZ=-.95,QZ=-1.85,AZ=-3.3;
  let id=0,made=[];
- const chute=g.slab(-4.2,AZ,1.5,1.5,'#8a94a6',.3),stack=[0,1,2].map(i=>g.box(chute,.55,.3,.55,.07,g.mat(C.white),(i-1)*.12,.47+i*.32,0));
- const men=[0,1,2,3].map(i=>g.person(WX(i),WZ,'#aab2c0'));
- const rack=g.rack(4.3,-3.5,'#aebfe8',{w:1.35,n:1});
- g.slab(-3.5,-1.55,3.1,1.3,'#8a94a6',.1);   // where the line stands
- g.slab(0,1.95,10,4.5,'#aab5c8',.16);
+ const chute=g.slab(-4.2,AZ,1.5,1.5,C.mute,.3),stack=[0,1,2].map(i=>g.box(chute,.55,.3,.55,.07,g.mat(C.white),(i-1)*.12,.47+i*.32,0));
+ const men=[0,1,2,3].map(i=>g.person(WX(i),WZ,C.steel));
+ const rack=g.rack(4.3,-3.5,C.pale,{w:1.35,n:1});
+ g.slab(-3.5,-1.55,3.1,1.3,C.mute,.1);   // where the line stands
+ g.slab(0,1.95,10,4.5,C.steel,.16);
  g.box(g.group(),.09,.12,4.3,.03,g.mat(C.red),X0+cfg.limit*U,.24,1.95);
  g.label('Too late past '+cfg.limit+' s',X0+cfg.limit*U,0,4.75,'name bad');
  g.label('One row per job<i>white: waited<br>colour: worked</i>',3.6,.3,2.3,'pill');
@@ -63,7 +63,7 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
   for(const key in tags){const locked=s.lock===key&&!open;tags[key].set(text[key],'pill '+(locked?'off':'btn'))}
   stack.forEach((b,i)=>b.visible=i<={calm:0,busy:1,rush:2}[cfg.load]);
   men.forEach((m,i)=>m.visible=i<cfg.k);
-  rack.face.color.set(cfg.db==='quick'?'#aebfe8':'#596273');
+  rack.face.color.set(cfg.db==='quick'?C.pale:C.off);
  }
  function clear(){id++;made.forEach(g.remove);made=[];ui.out(null)}
  function set(c){Object.assign(cfg,c);clear();paint()}
@@ -78,10 +78,10 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
   for(let t=0;t<=r.end;t++){
    const line=jobs.filter(j=>j.at<=t&&j.start>t);
    for(const j of jobs){
-    if(j.at===t){j.b=block(-4.2,1.5,AZ);j.white=strip(j.z,C.white,gap*.6);j.col=strip(j.z,'#5b7fe0',gap*.6)}
+    if(j.at===t){j.b=block(-4.2,1.5,AZ);j.white=strip(j.z,C.white,gap*.6);j.col=strip(j.z,C.sky,gap*.6)}
     if(j.end===t){const c=j.late?C.red:C.green;j.b.m.color.set(c);j.col.m.color.set(c);g.move(j.b,[WX(j.by),2.4,JZ],ms*1.3).then(()=>g.remove(j.b),()=>{})}
    }
-   for(const j of jobs)if(j.start===t){j.b.m.color.set('#5b7fe0');g.move(j.b,[WX(j.by),.34,JZ],ms*.9,.5)}
+   for(const j of jobs)if(j.start===t){j.b.m.color.set(C.sky);g.move(j.b,[WX(j.by),.34,JZ],ms*.9,.5)}
    line.forEach((j,n)=>g.move(j.b,[-2.35-(n%5)*.54,.34,QZ+Math.floor(n/5)*.56],ms*.8,j.at===t?.4:0));
    ui.out(facts(t));
    if(t===r.end)break;

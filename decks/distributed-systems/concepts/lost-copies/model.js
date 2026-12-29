@@ -48,18 +48,18 @@ export const spec={
 };
 spec.run=simulate;
 spec.breaks=(r,c)=>c.variant===0?c.v0===0:c.v0===1&&c.v2===0;
-export const {tasks,figures,button,result,settings}=traceModel(spec);
+export const {tasks,figures,button,result,settings,controls,judge}=traceModel(spec);
 // One leader and two followers. The writer's flag goes up when the leader says "saved"; then the leader is lost.
-const AT=[[-3,-1.1],[0,-3.7],[3,-1.1]],NEUTRAL='#8a94a6',WRITER='#7b61d1';
+const AT=[[-3,-1.1],[0,-3.7],[3,-1.1]],NEUTRAL=C.mute,WRITER=C.purple;
 const slot=i=>[AT[i][0],.3,AT[i][1]+1.45];
 function draw(k,c){
  const racks=AT.map(([x,z])=>k.rack(x,z,NEUTRAL));
- AT.forEach((a,i)=>i!==1&&k.link(AT[1],a,'#aab3c2',.16));
+ AT.forEach((a,i)=>i!==1&&k.link(AT[1],a,C.steel,.16));
  AT.forEach((a,i)=>k.slab(a[0],a[1]+1.45,1.2,.8,C.dark,.1));
  const leader=k.label('leader',0,2.45,AT[1][1],'');
  if(!c.v1)k.label('slow',AT[2][0],2.45,AT[2][1],'pill gold');
  // whom the settings will promote
- const up=c.v2?0:2;k.slab(AT[up][0],AT[up][1],2.3,2,'#6f86d6',.07);
+ const up=c.v2?0:2;k.slab(AT[up][0],AT[up][1],2.3,2,C.sky,.07);
  const next=k.label('next leader',AT[up][0]+(up?.6:-.6),.1,AT[up][1]+2.5,'');
  const writer=k.person(-1.1,2.4,WRITER);writer.scale.setScalar(.8);
  const pole=k.group(-.35,0,2.4);k.box(pole,.08,1.7,.08,.03,k.mat(C.dark),0,.85,0);
@@ -83,7 +83,7 @@ async function act(k,c,{racks,leader,next,up,writer,flag}){
  else{await k.shake(flag);k.label('not confirmed',1,.3,3,'pill')}
  await k.wait(450);
  // the leader is lost, and whatever had not arrived goes with it
- racks[1].down();k.shake(racks[1]);leader.set('lost','pill off');k.tint(w.m,'#59606c');
+ racks[1].down();k.shake(racks[1]);leader.set('lost','pill off');k.tint(w.m,C.off);
  sent.forEach((b,n)=>{if(!copies[n?2:0])k.remove(b)});
  await k.wait(400);
  next.set('new leader','');await k.hop(racks[up]);
@@ -93,8 +93,6 @@ async function act(k,c,{racks,leader,next,up,writer,flag}){
   await k.tint(flag.m,C.red);await k.shake(writer);k.label('write gone',1,.3,3,'pill bad');
  }
  await k.wait(500);
- return verdict(c);
+ return judge(c);
 }
-const controls=spec.controls.map(({name,values},i)=>({key:'v'+i,name,values,at:[(i-1)*3.45,0,4.9],size:[3.2,2]}));
-const verdict=c=>{const r=simulate(c);return {...r,achieved:c.target==='break'?spec.breaks(r,c):r.ok}};
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);

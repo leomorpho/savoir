@@ -127,3 +127,21 @@ export const models={
 export {games} from './classic/games.js';
 export {rules} from './classic/logic.js';
 export {questions} from './classic/questions.js';
+// The picture on each lever, by its name (cards/icons.js).
+export const icons={
+ 'Recorded steps':'list','Unrecorded step':'page','Order':'mix','Crash':'bolt','Deduplicate':'tag','Failure point':'bolt','Recovery':'undo',
+ 'Budget':'gauge','At expiry':'clock','Retry':'repeat','Input source':'eye','Branch order':'list','Replay day':'calendar','Dispatch':'route',
+ 'Queue':'queue','Model answer':'spark','Action identity':'tag','Traffic':'mix','Read route':'route','Freshness gate':'door','Repair':'wrench',
+ 'Undo delivery':'undo','Work':'wrench','Placement':'server','Declaration':'page','Join state':'check','Reports':'page','Policy':'shield',
+ 'Completed':'check','Uncertain':'search','Stop method':'hand','Work boundary':'flag','Crash point':'bolt','Repeat ID':'tag','Replay test':'repeat',
+ 'Partition key':'key','Query':'search','Confirm after':'check','Follower':'copies','Promote':'flag','Page dependency':'link','Slow call':'clock',
+ 'Candidate':'person','Voting':'people','Reader':'eye','Failed event':'bolt','Request':'person','Partition':'link','Normal link':'link',
+ 'Mapping':'branch','New owner':'server','Capacity':'gauge','Rollout':'layers','Owner':'person','Event change':'wrench','Deadline':'clock',
+ 'While down':'door','Probe result':'search','Dependency':'database','Pool':'layers','Admission':'door','Write copies':'copies','Read copies':'eye',
+ 'Storage':'database','Backup path':'route','Exercise':'wrench','On uncertainty':'scale','Index':'list','Arrivals':'people','Timing':'clock',
+ 'Generator':'gauge','Prepared participant':'lock','Coordinator record':'page','Workers':'people','Service':'server','Second probe':'search',
+ 'Declare dead':'ban','Target':'server','Clock error':'clock','Event gap':'mix','Confirm':'flag','Reply arrives':'mail','Dependencies':'link',
+ 'Display':'eye','Before edit':'eye','Conflict rule':'scale','Shared node':'server','Evidence':'search','Decision':'scale','Wait':'clock',
+ 'Random seed':'mix','ID source':'tag','Intent scope':'box','Restart':'bolt','Old run':'clock','History':'list','Remove':'trash',
+ 'Shared dependency':'database',
+};

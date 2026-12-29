@@ -61,7 +61,7 @@
    "q": "How do you keep replay deterministic when outside inputs and collection order can change?",
    "a": "Record outside inputs and use stable decision order, so replay emits the same commands.",
    "why": "Read changing inputs in recorded steps, then decide from those saved results in stable order. Replay must reproduce decisions, not re-observe the world.",
-   "see": "Numbered blocks compare original input with the value supplied during replay, then show iteration order and emitted commands. A live changed value changes its block; an unordered collection permutes the command sequence. Recording the input and using stable order make both sides agree despite a later outside-world change."
+   "see": "Two strips lie one behind the other. The back strip holds what the first run decided: the value it read and three commands in order. A worker repeats the program and fills the front strip. The value may come from the outside sign, which can have changed, or from the saved strip. The commands may come out in any order. Every place on the front strip that differs from the back strip turns red."
   },
   {
    "id": "decide-effect-hands-break",
@@ -70,7 +70,7 @@
    "q": "Replay uses a stable iteration order but reads today’s configuration directly. The setting changed since the original run. What can diverge?",
    "a": "The branch and emitted commands can differ from the recorded run.",
    "why": "Stable iteration fixes only one source of nondeterminism. A live outside read can still return a value the original run never used.",
-   "see": "Numbered blocks compare original input with the value supplied during replay, then show iteration order and emitted commands. A live changed value changes its block; an unordered collection permutes the command sequence. Recording the input and using stable order make both sides agree despite a later outside-world change."
+   "see": "Two strips lie one behind the other. The back strip holds what the first run decided: the value it read and three commands in order. A worker repeats the program and fills the front strip. The value may come from the outside sign, which can have changed, or from the saved strip. The commands may come out in any order. Every place on the front strip that differs from the back strip turns red."
   }
  ]
 }

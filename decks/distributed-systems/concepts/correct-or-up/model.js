@@ -47,9 +47,9 @@ export const spec={
 };
 spec.run=simulate;
 spec.breaks=(r,c)=>c.variant===0?c.v0===0&&c.v1===1&&c.v2===0:c.v0===1&&c.v1===1&&c.v2===0;
-export const {tasks,figures,button,result,settings}=traceModel(spec);
+export const {tasks,figures,button,result,settings,controls,judge}=traceModel(spec);
 // Two shops with one seat (or one like count) each, and the road between them cut. The left shop is the one cut off.
-const X=[-2.8,2.8],Z=-2.6,NEUTRAL='#8a94a6',ME='#7b61d1',THEM='#0fa3b1';
+const X=[-2.8,2.8],Z=-2.6,NEUTRAL=C.mute,ME=C.purple,THEM=C.cyan;
 function draw(k,c){
  const seat=!c.v0;
  const shops=X.map(x=>{const g=k.group(x,0,Z-.9);k.box(g,2.4,1.5,.8,.08,k.mat(C.white),0,.75,0);k.box(g,2.7,.25,1.1,.08,k.mat(NEUTRAL),0,1.63,0);return g});
@@ -102,8 +102,6 @@ async function act(k,c,{seat,shutter,scout,buyers,chairs,counts,gap,road}){
   say(seat?'no check':'instant',seat?'bad':'green',2.1);
  }
  await k.wait(500);
- return verdict(c);
+ return judge(c);
 }
-const controls=spec.controls.map(({name,values},i)=>({key:'v'+i,name,values,at:[(i-1)*3.45,0,4.9],size:[3.2,2]}));
-const verdict=c=>{const r=simulate(c);return {...r,achieved:c.target==='break'?spec.breaks(r,c):r.ok}};
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);

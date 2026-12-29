@@ -7,9 +7,8 @@ export function outcome(c){const {x,y,caseId}=c;
 const failed=caseId%2===1,detect=failed?x===2:x===1,published=y===0||!detect;return {ok:detect&&!published,steps:[failed?'Lookup failed; run still completed':'Run completed; JSON types valid',x===0?'Shape passes':x===1?(failed?'No source record to validate':'Ownership or amount check fails'):(failed?'Lookup error preserved':'Error handling does not validate refund'),published?'Wrong result published':'Publication blocked; failure visible'],end:detect&&!published?'Wrong result caught':'Completed run still produced wrong result'};
 }
 export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
-export const {tasks,figures,button,result}=interactive(spec,simulate);
+export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
 // The run ends green. Its result then meets a check, a gate and the customer; the real order (or the failed lookup) stands behind.
-const controls=spec.controls.map((s,i)=>({key:i?'y':'x',name:s.label,values:s.values,at:[i?2.6:-2.6,0,4.9]}));
 const MX=-3.7,MZ=-2,OUT=[-2.9,1,1.3],REAL=[-1.3,1.05,-3.4],GX=1.1,GZ=.9;
 // (a box this thin cannot be round)
 const dot=(k,parent,r,m,y,z)=>{const d=k.disc(0,y,z,r,.08,C.dark);d.children[0].material=m;d.rotation.x=Math.PI/2;parent.add(d)};
@@ -21,7 +20,7 @@ function card(k,at,square,bars){
 }
 function draw(k,c){
  const failed=c.caseId%2===1;
- k.rack(MX,MZ,C.blue,{w:1.9,n:3});const lamp=k.ball(MX,2.85,MZ,'#8a94a6',.3);k.label('Model',MX,3.75,MZ,'');
+ k.rack(MX,MZ,C.blue,{w:1.9,n:3});const lamp=k.ball(MX,2.85,MZ,C.mute,.3);k.label('Model',MX,3.75,MZ,'');
  let real=null;
  if(failed){real=k.group(REAL[0],0,REAL[2]);real.m=k.mat(C.red);for(let i=0;i<3;i++){const d=k.disc(0,i*.45,0,.85,.36,C.red);d.children[0].material=real.m;real.add(d)}}
  else real=card(k,REAL,true,1);
@@ -30,11 +29,11 @@ function draw(k,c){
  // an error that was kept travels with the result; a swallowed one leaves a blank "no orders" card
  let cross=null;if(failed&&c.x===2){cross=k.group(0,0,.1,made);const m=k.mat(C.red);for(const d of [-1,1])k.box(cross,.8,.16,.08,.03,m,0,0,0).rotation.z=d*.75}
  const name=k.label(failed&&c.x!==2?'“no orders”':'result',OUT[0]-.3,0,OUT[2]+1.3,'');
- const gate=k.group(GX,0,GZ),post=k.mat('#8a94a6'),arm=k.group(0,1.2,-1.1,gate);gate.rotation.y=.95;
+ const gate=k.group(GX,0,GZ),post=k.mat(C.mute),arm=k.group(0,1.2,-1.1,gate);gate.rotation.y=.95;
  for(const z of [-1.1,1.1])k.box(gate,.32,1.5,.32,.08,post,0,.75,z);
  for(let i=0;i<5;i++)k.box(arm,.18,.22,.44,.04,k.mat(i%2?C.white:C.dark),0,0,.22+i*.44);
  if(!c.y)arm.rotation.x=-1.4;
- k.person(3.9,-.1,'#8a94a6');k.label('customer',3.9,2.5,-.1,'');
+ k.person(3.9,-.1,C.mute);k.label('customer',3.9,2.5,-.1,'');
  return {lamp,real,made,name,arm,post};
 }
 async function act(k,c,{lamp,real,made,name,arm,post}){
@@ -52,7 +51,7 @@ async function act(k,c,{lamp,real,made,name,arm,post}){
   for(const d of [-1,1]){k.box(frame,1.55,.12,.1,.03,m,0,d*.95,0);k.box(frame,.12,2,.1,.03,m,d*.73,0,0)}
   await k.hop(frame);await k.wait(150);k.remove(frame);
  }
- if(detect)k.tint(made.body,'#ffb9a6');
+ if(detect)k.tint(made.body,C.blush);
  if(published){
   if(c.y===1)await k.tween(300,q=>arm.rotation.x=-1.4*q);
   await carry([3.1,1.05,1.2],650,.3);k.tint(made.body,C.red);k.tint(made.mark,C.dark);k.tint(made.sum,C.dark);

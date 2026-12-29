@@ -48,15 +48,15 @@ export function result(r,s,opts,span){
   +(r.lost&&r.stuck?span('many','New orders had no place'):'')
   +span(r.ok?'good':'bad',r.lost?'✗ '+r.lost+' orders forgotten':r.stuck?'✗ New orders stuck':'✓ All shipped');
 }
-const WX=[-2.9,-.3,2.3],PALE='#e8ebf2',NEW='#9fb0c9';
+const WX=[-2.9,-.3,2.3],PALE=C.mist,NEW=C.steel;
 export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
  const cfg={mode:s.mode,workers:s.workers,waits:s.waits,restart:s.restart},locked=k=>!open&&(s.lock||[]).includes(k);
  let id=0,things=[];
- const shelf=g.slab(-1.6,-3.5,5.4,.8,'#b9a58c',1.35);
+ const shelf=g.slab(-1.6,-3.5,5.4,.8,C.wood,1.35);
  const racks=WX.map(x=>g.rack(x,-2.05,C.blue,{w:1.7,n:1}));
- const desks=WX.map(x=>{const d=g.slab(x,-.4,2.3,1.35);for(const k of [-1,1])g.box(d,.95,.06,.95,.03,g.mat('#ffffff'),k*.55,.24,0);return d});
- const boss=g.person(4.5,-2,'#8a94a6');
- const dep=g.slab(4.2,2.25,1.5,1,'#8a94a6',.4),knob=g.disc(4.2,.4,2.25,.28,.3,'#ffffff');
+ const desks=WX.map(x=>{const d=g.slab(x,-.4,2.3,1.35);for(const k of [-1,1])g.box(d,.95,.06,.95,.03,g.mat(C.white),k*.55,.24,0);return d});
+ const boss=g.person(4.5,-2,C.mute);
+ const dep=g.slab(4.2,2.25,1.5,1,C.mute,.4),knob=g.disc(4.2,.4,2.25,.28,.3,C.white);
  const tag=(x,y,z)=>g.label('',x,y,z,'');
  const lf=tag(1,0,2.75),lw=tag(-2.1,.2,1.35),lm=tag(.1,2.5,-3.5),la=tag(4.05,2.8,-2),ld=tag(4.2,.2,3.25);
  g.label('New orders',-3.9,.1,3.95);
@@ -66,16 +66,16 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
   racks.forEach((r,i)=>{r.visible=desks[i].visible=i<cfg.workers});
   lw.set(cfg.workers+(cfg.workers>1?' workers':' worker')+'<i>2 places each</i>',cls('workers'));
   lm.set('Waits kept<i>'+(cfg.mode==='saved'?'as records':'in memory')+'</i>',cls('mode',cfg.mode==='saved'));
-  shelf.m.color.set(cfg.mode==='saved'?'#b9a58c':'#d5d9e0');
+  shelf.m.color.set(cfg.mode==='saved'?C.wood:C.grey);
   la.set('Manager<i>'+cfg.waits+' to approve</i>',cls('waits'));
   ld.set('Deploy<i>'+(cfg.restart?'restarts workers':'not this week')+'</i>',cls('restart',cfg.restart));
-  knob.m.color.set(cfg.restart?C.blue:'#ffffff');
+  knob.m.color.set(cfg.restart?C.blue:C.white);
  }
  function clear(){id++;lf.set('','none');things.forEach(g.remove);things=[];racks.forEach(r=>{r.lamp('ok');r.face.color.set(C.blue)});ui.out(null)}
  function set(c){Object.assign(cfg,c);clear();paint()}
  const block=(x,y,z,c,w=.7)=>{const b=g.group(x,y,z);g.box(b,w,.62,w,.12,b.m=g.mat(c),0,.31,0);things.push(b);return b};
- const order=(x,y,z)=>{const b=block(x,y,z,PALE);g.box(b,.46,.04,.56,.02,g.mat('#ffffff'),0,.65,0);g.box(b,.3,.02,.07,.01,g.mat('#8a94a6'),0,.68,-.1);g.box(b,.3,.02,.07,.01,g.mat('#8a94a6'),0,.68,.1);return b};
- const record=(x,y,z)=>{const b=g.group(x,y,z);g.box(b,.66,.85,.14,.05,b.m=g.mat('#ffffff'),0,.42,0);for(const k of [0,1,2])g.box(b,.42,.07,.02,.01,g.mat('#8a94a6'),0,.25+k*.2,.08);things.push(b);return b};
+ const order=(x,y,z)=>{const b=block(x,y,z,PALE);g.box(b,.46,.04,.56,.02,g.mat(C.white),0,.65,0);g.box(b,.3,.02,.07,.01,g.mat(C.mute),0,.68,-.1);g.box(b,.3,.02,.07,.01,g.mat(C.mute),0,.68,.1);return b};
+ const record=(x,y,z)=>{const b=g.group(x,y,z);g.box(b,.66,.85,.14,.05,b.m=g.mat(C.white),0,.42,0);for(const k of [0,1,2])g.box(b,.42,.07,.02,.01,g.mat(C.mute),0,.25+k*.2,.08);things.push(b);return b};
  const pad=i=>[WX[i>>1]+(i%2?.55:-.55),.28,-.4];
  async function run(){
   clear();

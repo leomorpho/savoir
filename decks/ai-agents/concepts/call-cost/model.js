@@ -7,10 +7,9 @@ export function outcome(c){const {x,y,caseId}=c;
 const audit=caseId%2===1,input=[120,40,5][x],output=y?35:5,grounded=x!==2,accurate=y===1,fit=audit?x===0:x===1;return {ok:grounded&&accurate&&fit,steps:['Input: '+input+' units read',y?'Output: 5 visible + 30 reasoning':'Estimate omits 30 reasoning units',x===2?'Needed evidence removed':'Context retained; '+(input+output)+' units counted'],end:!grounded?'Cheap but missing evidence':!accurate?'Short answer hid output cost':!fit?(audit?'Actual input undercounted':'Avoidable history resent'):'Input and output accounted for'};
 }
 export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
-export const {tasks,figures,button,result}=interactive(spec,simulate);
+export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
 // The chat on the left goes into the model; what is billed piles up on the right, one block for each 10 units.
-const controls=spec.controls.map((s,i)=>({key:i?'y':'x',name:s.label,values:s.values,at:[i?2.6:-2.6,0,4.9]}));
-const MZ=-2.2,BILL=3.5,BZ=.8,OLD='#8a94a6',HIDDEN='#4b5262';
+const MZ=-2.2,BILL=3.5,BZ=.8,OLD=C.mute,HIDDEN=C.down;
 const cube=(k,x,y,z,c,h=.62,w=.62)=>{const o=k.group(x,y,z);o.m=k.mat(c);k.box(o,w,h,w,Math.min(.07,h/3),o.m,0,h/2,0);return o};
 function draw(k,c){
  k.rack(.4,MZ,C.blue,{w:2.2,n:3});k.label('Model',.4,3.5,MZ,'');

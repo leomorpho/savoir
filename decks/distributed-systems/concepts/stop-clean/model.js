@@ -6,14 +6,12 @@ export function simulate(c){const noticed=c.a===0&&c.b>0,clean=noticed&&c.b===1,
   :!owns?(c.b===1?'Cleanup was not needed':'Stopped with nothing to clean'):!clean?'Stopped, but lock left behind':c.mode===1?'Cleaned up: no failure reproduced':'Stopped and cleaned up';
  return {noticed,clean,killed,resources,note}}
 const spec={controls:[["Stop method", ["request cancel", "hard kill", "ignore cancel"]], ["Work boundary", ["no check", "check + cleanup", "check only"]]],sim:simulate,rounds:[{q:s=>`An outside call was already sent. Stop future steps cooperatively. ${s.v?'The worker owns temporary resources; release them':'The worker owns no resources; use a checkpoint without a cleanup phase'}.`,ok:(c,r)=>r.noticed&&(c.v?r.clean:c.b===2),why:"Cancellation must be observed at a checkpoint. Owned resources also require cleanup; a worker with none needs no cleanup phase. Already sent outside calls continue."},{q:s=>`A worker owns temporary resources when ${s.v?'its process is killed':'its host crashes'}. Reproduce a forced stop that prevents cleanup while the already sent outside call finishes.`,ok:(c,r)=>r.killed&&c.b===1&&!r.clean,why:"Cleanup code only helps if it gets execution time. A forced stop prevents even a configured cleanup handler from running and cannot recall the outside call."}],real:"Stopping local execution and undoing an external effect are separate operations."};
-export const {tasks,figures,button,result}=network(spec);
+export const {tasks,figures,button,result,controls,judge}=network(spec);
 // A worker walks through its steps holding a lock. The stop request only matters if something on the lane lets it in.
-const X=[-2.5,-.9,.7,2.3],LZ=.9,POST=-.2,SX=-3.4,SZ=-2.4,OX=3.4,GREY='#8a94a6';
-const controls=spec.controls.map(([name,values],i)=>({key:'ab'[i],name,values,at:[i?2.6:-2.6,0,4.9]}));
-const done=c=>{const r=simulate(c);return {...r,ok:spec.rounds[c.mode||0].ok(c,r)}};
+const X=[-2.5,-.9,.7,2.3],LZ=.9,POST=-.2,SX=-3.4,SZ=-2.4,OX=3.4,GREY=C.mute;
 function draw(k,c){
  const owns=(c.mode||0)===1||!!c.v;
- const tiles=X.map(x=>k.slab(x,LZ,1.3,1,'#aebfe8'));
+ const tiles=X.map(x=>k.slab(x,LZ,1.3,1,C.pale));
  const you=k.person(-3.9,LZ,GREY);
  let lock=null;
  if(owns){
@@ -28,7 +26,7 @@ function draw(k,c){
   k.label(c.b===1?'check + cleanup':'check',POST,2.55,LZ,'pill');
  }
  k.rack(OX,SZ-.3);k.label('outside call',OX,0,SZ+1.15,'');
- const call=k.ball(1.25,.5,SZ-.3,C.white,.3);k.link([.2,SZ-.3],[2.4,SZ-.3],'#b9c2d0',.45);
+ const call=k.ball(1.25,.5,SZ-.3,C.white,.3);k.link([.2,SZ-.3],[2.4,SZ-.3],C.steel,.45);
  const stop=k.group(1.6,.5,2.7);stop.m=k.mat(C.dark);k.box(stop,.85,.4,.3,.08,stop.m,0,0,0);
  const tag=k.label('stop',1.6,1.15,2.7,'pill');
  return {owns,tiles,you,lock,call,stop,tag};
@@ -61,6 +59,6 @@ async function act(k,c,{owns,tiles,you,lock,call,stop,tag}){
   }
  }
  await k.wait(350);
- return done(c);
+ return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);

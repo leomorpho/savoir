@@ -47,15 +47,15 @@ export const spec={
 };
 spec.run=simulate;
 spec.breaks=(r,c)=>c.variant===0?c.v0===0&&c.v1===1&&c.v2===1:c.v0===1&&c.v1===1&&c.v2===1;
-export const {tasks,figures,button,result,settings}=traceModel(spec);
+export const {tasks,figures,button,result,settings,controls,judge}=traceModel(spec);
 // The caller, a main road and a backup road, and the database behind each. The database on the main road goes dark.
-const HOME=[0,2.3],M=[-2.6,-1],BK=[2.6,-1],NEUTRAL='#8a94a6',ME='#7b61d1';
+const HOME=[0,2.3],M=[-2.6,-1],BK=[2.6,-1],NEUTRAL=C.mute,ME=C.purple;
 function draw(k,c){
  const own=!!c.v0,used=!!c.v1,v=c.variant;
  const dbAt=own?[[-2.6,-3.8],[2.6,-3.8]]:[[0,-3.8]];
  [M,BK].forEach((p,i)=>{k.link(HOME,p,NEUTRAL,.22);k.link(p,dbAt[own?i:0],NEUTRAL,.22)});
  const dbs=dbAt.map(([x,z])=>{const m=k.mat(NEUTRAL);for(let i=0;i<3;i++)k.disc(x,i*.34,z,.8,.28,NEUTRAL).children[0].material=m;return {m,x,z}});
- const main=k.rack(...M,C.blue,{w:1.5}),backup=k.rack(...BK,used?C.blue:'#aab3c2',{w:1.5});
+ const main=k.rack(...M,C.blue,{w:1.5}),backup=k.rack(...BK,used?C.blue:C.steel,{w:1.5});
  k.label('main',M[0]-1.45,1,M[1],'');k.label(used?'backup':'untried backup',BK[0]+.3,.1,BK[1]+2.5,'');
  k.label(own?'two databases':'one database',own?0:-2.3,.7,-3.8,'');
  // a backup that is used all the time already has requests on its road
@@ -70,7 +70,7 @@ function draw(k,c){
 }
 async function act(k,c,{own,dbs,main,backup,me,arm,stray,ask}){
  const used=!!c.v1,r=simulate(c);
- await Promise.all([k.tint(dbs[0].m,'#343b48',300),k.shake(main)]);main.down();
+ await Promise.all([k.tint(dbs[0].m,C.down,300),k.shake(main)]);main.down();
  k.label('down',dbs[0].x,1.55,dbs[0].z,'pill off');await k.wait(250);
  const go=async n=>{
   const b=k.ball(HOME[0],1,HOME[1],C.white,.22);await k.wait(n*110);await k.move(b,[BK[0],1,BK[1]+.9],450,.5);
@@ -90,8 +90,6 @@ async function act(k,c,{own,dbs,main,backup,me,arm,stray,ask}){
  ask.set(c.v2?'refused':'let through','pill '+(good?'green':'bad'));
  if(!good)await k.shake(stray);
  await k.wait(500);
- return verdict(c);
+ return judge(c);
 }
-const controls=spec.controls.map(({name,values},i)=>({key:'v'+i,name,values,at:[(i-1)*3.45,0,4.9],size:[3.2,2]}));
-const verdict=c=>{const r=simulate(c);return {...r,achieved:c.target==='break'?spec.breaks(r,c):r.ok}};
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);

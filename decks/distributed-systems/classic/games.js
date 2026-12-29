@@ -11,11 +11,11 @@ export const games=[
   const blue=g.person(-5,.9,C.blue),red=g.person(-1.6,-3.6,C.red),store=g.rack(3.2,-3.4,C.grey,{w:2.2});
   g.label('Storage'+(s.guard?'<i>Rejects old tokens</i>':'<i>Accepts every save</i>'),3.2,2.6,-3.4,'pill '+(s.guard?'green':''));
   g.label('Lock '+(s.forever?'<i>Never expires</i>':'<i>Expires if you stall</i>'),-1.6,2.9,-3.6,'pill');
-  const gaps=X.map((x,i)=>{const gx=i?x-sp/2:x-sp/2+.1;return [gx,g.disc(gx,.2,.9,.2,.2,'#8fd3ff')]});
+  const gaps=X.map((x,i)=>{const gx=i?x-sp/2:x-sp/2+.1;return [gx,g.disc(gx,.2,.9,.2,.2,C.sky)]});
   const run=async (k,a=k)=>{ui.busy();
    let frozen=false;const {why}=rules.fenceBreak.judge(s,k),hop=(o,x,z)=>g.move(o,[x,.3,z],360,.5);
    for(let i=0;i<n;i++){
-    if(i===k){await hop(blue,gaps[i][0],.9);await g.tint(blue.m,'#a9dcf5');ui.say(i?'Blue is paused. It still has the lock':'Blue is paused before taking the lock');await g.wait(500);frozen=true;
+    if(i===k){await hop(blue,gaps[i][0],.9);await g.tint(blue.m,C.pale);ui.say(i?'Blue is paused. It still has the lock':'Blue is paused before taking the lock');await g.wait(500);frozen=true;
      if(s.forever&&i>0){await g.shake(red);ui.end('Red cannot get the lock, so nothing is overwritten',a==='safe');return}
      await hop(red,3.2,-1.5);await g.tint(store.face,C.red);ui.say(i?'The lock expires. Red takes it and saves':'Red takes the lock and saves');await hop(red,-1.6,-3.6);await g.wait(500);ui.say('Blue resumes where it stopped');await g.tint(blue.m,C.blue)}
     await hop(blue,X[i],.9);
@@ -32,7 +32,7 @@ export const games=[
 
 {id:'fenceGate',trim:[16,16],
  setup(g,s,ui){
-  const store=g.rack(3.1,0,C.blue,{w:2.4,n:3});g.link([-5.4,0],[2,0],'#d3d8e0',1.3);
+  const store=g.rack(3.1,0,C.blue,{w:2.4,n:3});g.link([-5.4,0],[2,0],C.grey,1.3);
   const mem=g.label('Newest token <b>'+s.seen+'</b>',3.1,3.2,0,'pill blue');let i=0,top=s.seen,cur=null,ready=false;
   const next=async()=>{const t=s.writes[i];cur={b:g.group(-5.6,.2,0),t};g.box(cur.b,1.25,.95,1.05,.17,g.mat(C.gold),0,.5,0);cur.l=g.label(''+t,-5.6,1.5,0,'num');
    ui.say('Save '+(i+1)+': token '+t+(t<top?' is lower than ':t===top?' equals ':' is higher than ')+top);await g.tween(520,q=>{const x=-5.6+5*q*(2-q);cur.b.position.x=x;cur.l.at(x,1.75,0)});await g.wait(350);ready=true;ui.free()};

@@ -1,10 +1,8 @@
 // Drawing primitives shared by query cards; each view encodes its own mechanism.
 import {C} from '../../cards/stage.js';
-const DIM='#59606c',NEUTRAL='#8a94a6';
+const DIM=C.off,NEUTRAL=C.mute;
 export function draw(spec,simulate,g,ui,s,{onChange=()=>{},onSent=()=>{}}={}){
  const cfg={...s};let token=0,objects=[],tags=[];
- const pills=spec.controls.map((c,i)=>g.label('',i?2.7:-2.7,0,4.9,'pill btn blue'));
- pills.forEach(l=>Object.assign(l.el.style,{width:'43%',boxSizing:'border-box',whiteSpace:'normal'}));
  const keep=o=>(objects.push(o),o);
  const label=(text,x,z,y=.1,cls='')=>{const l=g.label(text,x,y,z,cls);tags.push(l);return l};
  const box=(x,z,w,d,col=NEUTRAL,h=.5,y=0)=>{const b=keep(g.group(x,y,z));g.box(b,w,h,d,Math.min(.07,h/3),g.mat(col),0,h/2,0);return b};
@@ -108,7 +106,7 @@ export function draw(spec,simulate,g,ui,s,{onChange=()=>{},onSent=()=>{}}={}){
     label(row?'disk B':'disk A',-4.3,z);
     for(let k=0;k<4;k++){
      const bad=k===t&&(row===0?!repaired:cfg.spare===1);
-     box(X(k),z,1.2,1.3,dead?'#3d434f':bad?C.red:repaired&&k===t&&!row?C.green:NEUTRAL,dead?.15:.55,.25);
+     box(X(k),z,1.2,1.3,dead?C.down:bad?C.red:repaired&&k===t&&!row?C.green:NEUTRAL,dead?.15:.55,.25);
     }
    }
    const scanning=cfg.scan===1?p>0:cfg.scan===2&&p===2;
@@ -144,10 +142,11 @@ export function draw(spec,simulate,g,ui,s,{onChange=()=>{},onSent=()=>{}}={}){
  };
  function picture(r,p){clean();views[spec.kind](r,p)}
  function clear(){token++;ui.out(null);picture(simulate(cfg),0)}
- function paint(){spec.controls.forEach((c,i)=>pills[i].set(c.label+'<i>'+c.values[cfg[c.key]]+'</i>','pill btn blue'))}
+ const paint=ui.levers(spec.controls.map(c=>({name:c.label,values:c.values})),i=>cfg[spec.controls[i].key],i=>{const c=spec.controls[i];cfg[c.key]=(cfg[c.key]+1)%c.values.length;clear();paint();onChange({...cfg})});
  function set(c){Object.assign(cfg,c);clear();paint()}
  async function run(){clear();const me=token,r=simulate(cfg);for(let i=0;i<3;i++){picture(r,i);await g.tween(800,()=>{});if(me!==token)return;}ui.out(r);onSent({...cfg},r)}
- spec.controls.forEach((c,i)=>g.button(i?2.7:-2.7,0,4.9,4.9,2,c.label,()=>{cfg[c.key]=(cfg[c.key]+1)%c.values.length;clear();paint();onChange({...cfg})}));
- set({});return {set,run};
+ const start={...cfg};
+ for(let a=0;a<spec.controls[0].values.length;a++)for(let b=0;b<spec.controls[1].values.length;b++){Object.assign(cfg,{[spec.controls[0].key]:a,[spec.controls[1].key]:b});for(const p of [0,2]){picture(simulate(cfg),p);ui.look()}}
+ set(start);return {set,run};
 }
-export function outcome(r,s,o,span){return r?span(r.ok?'good':'bad',(r.ok?'✓ ':'✗ ')+r.message):span('dim','Change the blue settings, then run')}
+export function outcome(r,s,o,span){return r?span(r.ok?'good':'bad',(r.ok?'✓ ':'✗ ')+r.message):''}

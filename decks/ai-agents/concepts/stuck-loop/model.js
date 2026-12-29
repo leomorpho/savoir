@@ -7,17 +7,16 @@ export function outcome(c){const {x,y,caseId}=c;
 const progressing=caseId%2===1,stops=x===1||x===2&&!progressing,fit=progressing?x===1:x===2;return {ok:stops&&fit&&y===1,steps:[progressing?'Search: new clue each step':'Search: same empty result',x===0?'Each call succeeds; run continues':x===1?'Run stops at step budget':progressing?'Progress continues; no stop':'Repeated state stops run',stops?(y?'User: stopped, work incomplete':'User: falsely told “done”'):'User: still waiting'],end:!stops?'Whole run remains unbounded':!fit?'Budget stops waste only later':y?'Bounded and honestly reported':'Stopped is not completed'};
 }
 export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
-export const {tasks,figures,button,result}=interactive(spec,simulate);
+export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
 // The model keeps sending one call round a loop to the search box. Each lap leaves a mark: what came back.
-const CLUES=['#8b5cf6','#0e9fc4','#9a6a43','#e0529c','#5b63b7','#2f8f9d','#7a5c8e'],CAP=3,MZ=1.6,mx=i=>-3.9+i*1.15;
-const controls=['x','y'].map((key,i)=>({key,name:spec.controls[i].label,values:spec.controls[i].values,at:[i?2.6:-2.6,0,4.9]}));
+const CLUES=[C.purple,C.cyan,C.brown,C.pink,C.night,C.lilac,C.wood],CAP=3,MZ=1.6,mx=i=>-3.9+i*1.15;
 const at=a=>[-.2+2.7*Math.cos(a),.55,-1.5+1.5*Math.sin(a)];
 function draw(k,{x,caseId}){
  const clues=caseId%2===1;
  for(let i=0;i<20;i++){const [ax,,az]=at(i*Math.PI/10),[bx,,bz]=at((i+1)*Math.PI/10);k.link([ax,az],[bx,bz])}
- k.rack(-3.6,-1.5,'#8a94a6',{n:1,w:1.6});k.label('Model',-3.6,2.2,-1.5,'');
+ k.rack(-3.6,-1.5,C.mute,{n:1,w:1.6});k.label('Model',-3.6,2.2,-1.5,'');
  const found=(i,px,py,pz)=>{const o=k.group(px,py,pz);o.m=k.mat(CLUES[i]);k.box(o,.5,.3+i%3*.2,.5,.08,o.m,0,.15+i%3*.1,0);return o};
- const bin=k.group(3.5,0,-1.5),bm=k.mat('#8a94a6');k.box(bin,1.5,.16,1.3,.05,bm,0,.08,0);
+ const bin=k.group(3.5,0,-1.5),bm=k.mat(C.mute);k.box(bin,1.5,.16,1.3,.05,bm,0,.08,0);
  for(const [w,d,px,pz] of [[1.5,.14,0,-.6],[1.5,.14,0,.6],[.14,1.3,-.7,0],[.14,1.3,.7,0]])k.box(bin,w,.5,d,.05,bm,px,.33,pz);
  k.label('search',3.5,1.7,-1.9,'');
  const shown=clues?found(0,3.5,.2,-1.5):null;
@@ -25,7 +24,7 @@ function draw(k,{x,caseId}){
  // the stop rule, standing where it acts
  const rule={};
  if(x===0){rule.hand=k.group(3.5,.2,.1);const face=k.disc(0,0,0,.65,.14,C.blue);rule.hand.add(face);k.box(rule.hand,.6,.08,.1,.03,k.mat(C.white),.28,.2,0);k.label('timer per call',3.8,0,2.6,'')}
- if(x===1){for(let i=0;i<CAP;i++)k.slab(mx(i),MZ,1,1,'#aebfe8',.1);const post=k.group((mx(CAP-1)+mx(CAP))/2,0,MZ);k.box(post,.18,1.2,1.2,.06,k.mat(C.blue),0,.6,0);k.label('cap: '+CAP+' steps',mx(1),0,MZ+1.15,'')}
+ if(x===1){for(let i=0;i<CAP;i++)k.slab(mx(i),MZ,1,1,C.pale,.1);const post=k.group((mx(CAP-1)+mx(CAP))/2,0,MZ);k.box(post,.18,1.2,1.2,.06,k.mat(C.blue),0,.6,0);k.label('cap: '+CAP+' steps',mx(1),0,MZ+1.15,'')}
  if(x===2){rule.frame=k.group((mx(0)+mx(1))/2,0,MZ);const m=k.mat(C.blue);for(const [w,d,px,pz] of [[2.4,.14,0,-.65],[2.4,.14,0,.65],[.14,1.3,-1.17,0],[.14,1.3,1.17,0]])k.box(rule.frame,w,.2,d,.04,m,px,.1,pz);k.label('same twice?',mx(.5),0,MZ+1.15,'')}
  return {clues,found,call,shown,rule};
 }
@@ -39,7 +38,7 @@ async function act(k,c,{clues,found,call,shown,rule}){
   await lap(Math.PI,2*Math.PI,ms);
   if(rule.hand)k.tween(ms,q=>{rule.hand.rotation.y=-q*5.5});
   const got=clues?found(n,3.5,.2,-1.5):null;
-  if(got)await k.move(got,[2.5,.75,-1.5],120);else call.m.color.set('#8a94a6');
+  if(got)await k.move(got,[2.5,.75,-1.5],120);else call.m.color.set(C.mute);
   await Promise.all([lap(0,Math.PI,ms),got&&k.move(got,[-2.2,.75,-1.5],ms)]);
   if(got)k.remove(got);call.m.color.set(C.white);
   // the mark this lap leaves

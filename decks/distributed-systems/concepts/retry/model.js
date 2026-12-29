@@ -56,11 +56,12 @@ export function result(r,s,opts,span){
   +(r.charges===null?'':span(r.charges>1?'many':'','Charged <b>'+r.charges+'×</b>'))
   +(r.ok===undefined?'':span(r.ok?'good':'bad',(r.ok?'✓ Order placed':'✗ Order lost')));
 }
+export const room=.06;   // the run ends lower than the scene before it
 export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
  const X=[-3.9,-1.3,1.3,3.9],BZ=-2.5,TZ=1.75,who=s.names||names,cfg={att:[...s.att],db:s.db,charge:s.charge,pick:s.pick},hidden=s.hidden&&!open;
  let id=0,cubes=[];
  X.slice(1).forEach((x,i)=>g.link([X[i],BZ],[x,BZ]));
- const nodes=X.map((x,i)=>g.rack(x,BZ,i===3?'#8a94a6':C.blue));X.forEach(x=>g.slab(x,TZ,2.15,2.15));
+ const nodes=X.map((x,i)=>g.rack(x,BZ,i===3?C.mute:C.blue));X.forEach(x=>g.slab(x,TZ,2.15,2.15));
  if(s.charge>=0)g.label('Charges card',X[s.charge],0,-.85,'pill');
  const count=X.map(x=>g.label('',x,0,3.5,'num none')),pills=X.map(x=>g.label('',x,3,BZ,''));
  const copy=()=>({...cfg,att:[...cfg.att]});
@@ -69,16 +70,16 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
   pills.slice(0,3).forEach((p,i)=>{
    const locked=i===s.lock,on=hidden?cfg.pick===i:cfg.att[i]>1;
    p.set(who[i]+'<i>'+(hidden?(on?'retrying':'? tries'):locked&&!open?'1 try, fixed':'↻ '+cfg.att[i]+(cfg.att[i]>1?' tries':' try'))+'</i>','pill '+(locked&&!open?'off':'btn'+(on?' blue':'')));
-   nodes[i].face.color.set(locked&&!open?'#8c94a3':on?C.blue:'#aebfe8');
+   nodes[i].face.color.set(locked&&!open?C.mute:on?C.blue:C.pale);
   });
-  nodes[3].lamp(cfg.db==='down'?'bad':'ok');nodes[3].face.color.set(cfg.db==='down'?'#343b48':'#8a94a6');
+  nodes[3].lamp(cfg.db==='down'?'bad':'ok');nodes[3].face.color.set(cfg.db==='down'?C.down:C.mute);
  }
  function clear(){id++;cubes.forEach(g.remove);cubes=[];count.forEach(c=>c.set('','num none'));ui.out(null)}
  function set(c){Object.assign(cfg,c,{att:[...(c.att||cfg.att)]});clear();paint()}
  // every call that reaches a service leaves a block in front of it
  function cube(i,k){
   const a=k%9,b=g.group(X[i]+(a%3-1)*.62,.22+Math.floor(k/9)*.56,TZ+(Math.floor(a/3)-1)*.62);
-  g.box(b,.52,.52,.52,.12,b.m=g.mat('#ffffff'),0,.26,0);cubes.push(b);return b;
+  g.box(b,.52,.52,.52,.12,b.m=g.mat(C.white),0,.26,0);cubes.push(b);return b;
  }
  async function run(){
   clear();

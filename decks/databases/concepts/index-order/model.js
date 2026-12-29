@@ -1,20 +1,19 @@
 import {C} from '../../../../cards/stage.js';
 import {staged} from '../../../../cards/act.js';
+import {brick} from '../../../../cards/parts.js';
 import {experiment} from '../../storage.js';
 export function simulate(c){
  const {a,b}=c,narrow=a===1&&b===0||a===0&&b===1||a===2&&b===2;
  return {ok:narrow,text:narrow?'One contiguous narrow range':'Matches scattered under leading values',narrow};
 }
-const spec={"controls": [["Index order", ["time then group", "group then time", "ID then time"]], ["Search", ["group and time", "time across groups", "ID and time"]]], "button": "Run the sequence", "real": "Choose column order from actual equality and range filters, rather than the order of words in the query."};
+const spec={"controls": [["Index order", ["time then group", "group then time", "ID then time"]], ["Search", ["group and time", "time across groups", "ID and time"]]], "button": "Run", "real": "Choose column order from actual equality and range filters, rather than the order of words in the query."};
 spec.tasks={fix:{q:s=>`Narrow the search to one contiguous range for ${s.v===0?"one group in a time range":"one ID in a time range"}.`,ok:(r,c)=>{const s=c;return c.b===(s.v===0?0:2)&&c.a===(s.v===0?1:2)},why:s=>`Put the equality column first, then the range column. Reversing them spreads groups across the time range.`},break:{q:s=>`Make a search inspect the whole example index despite containing both requested columns. Search one group and a time range; lead with ${s.v===0?"time":"ID"}.`,ok:(r,c)=>{const s=c;return c.b===0&&c.a===(s.v===0?0:2)},why:s=>`The wanted group is not a leading equality prefix. Its matches are scattered in the selected ordering.`}};
-export const {tasks,figures,button,result}=experiment(spec,simulate);
+export const {tasks,figures,button,result,controls}=experiment(spec,simulate);
 // ---scene
-const controls=spec.controls.map(([name,values],i)=>({key:i?'b':'a',name,values,at:[i?2.6:-2.6,0,4.9]}));
-const box=(k,x,y,z,w,h,d,col)=>{const o=k.group(x,y,z);o.m=k.mat(col);k.box(o,w,h,d,.05,o.m,0,0,0);return o};
 // Each book is one index entry: height = time, colour = group (a white band marks an ID). The frame is the reader.
-const COL=['#8b5cf6','#06b6d4','#b45309'],X=i=>-4.3+i*.78,SZ=-1.6,WZ=1.7;
+const COL=[C.purple,C.cyan,C.brown],X=i=>-4.3+i*.78,SZ=-1.6,WZ=1.7;
 function book(k,x,z,g,t,id){
- const h=.5+t*.42,o=box(k,x,.16+h/2,z,.56,h,.9,COL[g]);
+ const h=.5+t*.42,o=brick(k,x,.16+h/2,z,.56,h,.9,COL[g]);
  if(id)k.box(o,.6,.14,.94,.03,k.mat(C.white),0,h/2-.14,0);
  return o;
 }
@@ -28,7 +27,7 @@ function sorted(a,b){
 }
 function draw(k,c){
  const {books,match}=sorted(c.a,c.b),id=c.a===2;
- box(k,0,.08,SZ,9.6,.16,1.2,'#8a94a6');
+ brick(k,0,.08,SZ,9.6,.16,1.2,C.mute);
  const shelf=books.map((e,i)=>book(k,X(i),SZ,e.g,e.t,id||c.b===2&&match.includes(i)));
  (c.b===1?[[0,3],[1,3],[2,3]]:[[1,1],[1,2],[1,3]]).forEach(([g,t],n)=>book(k,-.8+n*.75,WZ,g,t,c.b===2));
  k.label('sorted index',-3.6,2.9,SZ,'');k.label('wanted',-2.2,.5,WZ,'');k.label('taller = later',2.9,.5,WZ,'');

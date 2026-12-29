@@ -65,7 +65,7 @@
    "q": "A log stores account events in order. What else preserves the order of their effects?",
    "a": "Use the same account key, serial per-key handling, and block followers behind failures.",
    "why": "Use a stable entity key, finish effects serially for that key, and hold later events behind a failure. Stored order does not guarantee completion order.",
-   "see": "Numbered event blocks show stored partition order, handler completion order, and what follows a failed first event. Stable keys keep related events together; serial handling preserves completion order. Parallel handlers swap the completion sequence, while moving failures to a retry side path lets following events pass the failed one."
+   "see": "Three events of one account, marked with one, two and three dots, wait in two lines among other traffic. Workers take them to the account book, where they should arrive as one, two, three. The first event always fails once. The learner chooses which line an event joins, whether one worker or several handle an account, and whether a failure holds the ones behind it. Events that arrive out of turn turn red in the book."
   },
   {
    "id": "log-order-hands-break",
@@ -74,7 +74,7 @@
    "q": "One account’s events are stored in a single partition, but its reader starts handlers in parallel. Must their effects finish in log order?",
    "a": "No. A later event’s handler can finish first.",
    "why": "Storage order does not serialize work after the reader dispatches it. The handler must enforce per-key completion order too.",
-   "see": "Numbered event blocks show stored partition order, handler completion order, and what follows a failed first event. Stable keys keep related events together; serial handling preserves completion order. Parallel handlers swap the completion sequence, while moving failures to a retry side path lets following events pass the failed one."
+   "see": "Three events of one account, marked with one, two and three dots, wait in two lines among other traffic. Workers take them to the account book, where they should arrive as one, two, three. The first event always fails once. The learner chooses which line an event joins, whether one worker or several handle an account, and whether a failure holds the ones behind it. Events that arrive out of turn turn red in the book."
   }
  ]
 }

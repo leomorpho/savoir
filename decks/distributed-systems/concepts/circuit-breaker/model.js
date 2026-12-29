@@ -49,15 +49,14 @@ export const spec={
 spec.run=simulate;
 spec.breaks=(r,c)=>c.v0===1&&(c.variant===0?c.v1===0&&c.v2===1:c.v1===1&&c.v2===0);
 const model=traceModel(spec);
-export const {tasks,figures,button,result,settings}=model;
+export const {tasks,figures,button,result,settings,controls}=model;
 // Six workers, a hung service across a gap, and (with a breaker) a drawbridge over that gap.
-const GREY='#8a94a6',HX=.1,HZ=-.3,HOME=[0,1,2,3,4,5].map(i=>[-4.2+(i%3)*1.15+(i>2?.4:0),i>2?.9:-1.7]),AT=HOME.map(([x,z],i)=>[2+(i%3)*1.15,i>2?1.7:.5]);
-const controls=spec.controls.map((c,i)=>({key:'v'+i,name:c.name,values:c.values,at:[[-3.7,0,3.7][i],0,4.9],size:[3.4,2]}));
+const GREY=C.mute,HX=.1,HZ=-.3,HOME=[0,1,2,3,4,5].map(i=>[-4.2+(i%3)*1.15+(i>2?.4:0),i>2?.9:-1.7]),AT=HOME.map(([x,z],i)=>[2+(i%3)*1.15,i>2?1.7:.5]);
 // what flow.js handed to ui.out: the run, and whether it did what the round asked
 const done=c=>{const r=simulate(c);r.achieved=tasks.fix.solved(c,c);return r};
 function draw(k,c){
- k.slab(-2.7,HZ,4.4,4.6,'#d8dde6',.2);k.slab(3.2,HZ,3.4,4.6,'#d8dde6',.2);
- const rack=k.rack(3.2,-2.5);rack.lamp('off');rack.face.color.set('#59606c');
+ k.slab(-2.7,HZ,4.4,4.6,C.mist,.2);k.slab(3.2,HZ,3.4,4.6,C.mist,.2);
+ const rack=k.rack(3.2,-2.5);rack.lamp('off');rack.face.color.set(C.off);
  let bridge=null;
  if(c.v0){bridge=k.group(-.5,.16,HZ);const m=k.mat(C.dark);k.box(bridge,2,.12,1.7,.05,m,1,0,0);for(const z of [-.7,.7])k.box(bridge,2,.08,.08,.02,k.mat(C.white),1,.1,z);bridge.rotation.z=1.15}
  else k.link([-.5,HZ],[1.5,HZ],GREY,1.7);
@@ -70,7 +69,7 @@ function draw(k,c){
 async function act(k,c,{rack,bridge,people,tag,breaker}){
  const {v0:a,v1:b,v2:d}=c,at=(i,[x,z],ms=450)=>k.move(people[i],[x,0,z],ms,.35);
  const paint=(i,col)=>k.tint(people[i].m,col),lift=up=>{breaker.set(up?'breaker open':'breaker closed');return k.tween(350,q=>bridge.rotation.z=1.15*(up?q:1-q))};
- const health=()=>{rack.lamp(d?'ok':'off');return k.tint(rack.face,d?C.blue:'#59606c')};
+ const health=()=>{rack.lamp(d?'ok':'off');return k.tint(rack.face,d?C.blue:C.off)};
  if(!a){                                        // every call is sent, and hangs
   await Promise.all(people.map(async(p,i)=>{await k.wait(i*200);await at(i,AT[i],550);await paint(i,C.gold)}));
   await k.wait(200);await health();

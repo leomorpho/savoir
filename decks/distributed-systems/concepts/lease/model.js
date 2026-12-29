@@ -44,9 +44,9 @@ export function result(r,s,opts,span){
 }
 export function board(g,ui,s,{onChange=()=>{},open=false}={}){
  const cfg={margin:s.margin,slow:s.slow,freeze:s.freeze,fence:s.fence},fixed=k=>!open&&(s.fixed||[]).includes(k);
- const X=t=>-3.7+t*.42,AZ=-1.7,BZ=.1,DX=3.95,CZ=1.9,GREY='#8c94a3',PALE='#aebfe8';
+ const X=t=>-3.7+t*.42,AZ=-1.7,BZ=.1,DX=3.95,CZ=1.9,GREY=C.mute,PALE=C.pale;
  // the lock service's view: whose lease it is
- [[0,PALE,'A’s lease, 10 s'],[LEASE,'#dfe2e8','then B’s lease']].forEach(([t,c,text])=>{g.slab(X(t+5),-4.7,4.1,.55,c,.3);g.label(text,X(t+5),.95,-4.9,'')});
+ [[0,PALE,'A’s lease, 10 s'],[LEASE,C.mist,'then B’s lease']].forEach(([t,c,text])=>{g.slab(X(t+5),-4.7,4.1,.55,c,.3);g.label(text,X(t+5),.95,-4.9,'')});
  [AZ,BZ].forEach((z,i)=>{g.slab(X(10),z,8.6,.95,C.floor,.12);g.label(i?'B':'A',-4.55,.4,z,'num')});
  g.box(g.group(X(LEASE),0,-1.45),.07,.34,4.4,.02,g.mat(C.dark),0,.17,0);
  const flag=g.group(0,0,AZ-.55),flagM=g.mat(C.blue);g.box(flag,.09,1.1,.09,.03,g.mat(C.dark),0,.55,0);g.box(flag,.55,.34,.07,.03,flagM,.3,.93,0);
@@ -93,7 +93,7 @@ export function board(g,ui,s,{onChange=()=>{},open=false}={}){
    ev.push([v.land,async()=>{
     if(!v.late){used=v.land;a.m.color.set(C.green);ui.out({used,froze:cfg.freeze});await send([X(v.land)-.2,.7,AZ],C.green);return}
     if(cfg.fence){a.m.color.set(GREY);once('refused',X(Math.min(16.5,Math.max(15,v.start+4.5))),.1,-1,'pill');await send([X(v.land)-.2,.7,AZ],C.white,true)}
-    else{a.m.color.set(C.red);bars.filter(b=>b.lane&&b.t<v.land&&b.t+b.len>v.start).forEach(b=>b.m.color.set(C.red));once('two owners',X(Math.min(16.5,Math.max(15,v.start+4.5))),.1,-1,'pill bad');await g.shake(a);await send([X(v.land)-.2,.7,AZ],C.red)}
+    else{a.m.color.set(C.red);bars.filter(b=>b.lane&&b.t<v.land&&b.t+b.len>v.start).forEach(b=>b.m.color.set(C.red));once('two owners',X(Math.min(16.5,Math.max(15,v.start+4.5))),.1,-1.25,'pill bad');await g.shake(a);await send([X(v.land)-.2,.7,AZ],C.red)}
     await g.wait(300);
    }]);
   }

@@ -16,4 +16,4 @@ Readers form a group, and each partition goes to **one** reader in it. More read
 
 If order matters, either handle one key strictly in turn, holding back what follows a failure, or make the handler cope with any order, for example by ignoring an older version.
 
-![Numbered event blocks show stored partition order, handler completion order, and what follows a failed first event. Stable keys keep related events together; serial handling preserves completion order. Parallel handlers swap the completion sequence, while moving failures to a retry side path lets following events pass the failed one.](lab:trace)
+![Three events of one account, marked with one, two and three dots, wait in two lines among other traffic. Workers take them to the account book, where they should arrive as one, two, three. The first event always fails once. The learner chooses which line an event joins, whether one worker or several handle an account, and whether a failure holds the ones behind it. Events that arrive out of turn turn red in the book.](lab:trace)

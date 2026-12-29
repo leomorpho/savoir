@@ -6,11 +6,9 @@ export function simulate(c){const flood=c.a===2||c.b===2,faster=c.b===1,full=c.a
   :c.b===(c.v?1:0)?'Shared capacity used':c.v?'The upgrade is left unused':'This database cannot be upgraded';
  return {flood,faster,full,note}}
 const spec={controls:[["Workers", ["too few", "at capacity", "too many"]], ["Shared dependency", ["unchanged", "faster", "retry flood"]]],sim:simulate,rounds:[{q:s=>`The shared database ${s.v?'has been upgraded; use its larger capacity':'is full and cannot be upgraded; stay at its current capacity'}. Choose enough workers without a retry flood.`,ok:(c,r)=>r.full&&!r.flood&&c.b===(c.v?1:0),why:"Stop at the useful concurrency limit. More workers cannot increase the fixed dependency's capacity and can amplify timeouts."},{q:s=>`The workload must grow for ${s.v?'exports':'imports'}. Increase the shared dependency's capacity and avoid excessive concurrency.`,ok:(c,r)=>r.full&&r.faster&&!r.flood,why:"Raise the actual bottleneck's capacity. Worker count helps only while workers, rather than the shared service, are missing."}],real:"Useful throughput depends on the limiting resource, not the number of busy processes."};
-export const {tasks,figures,button,result}=network(spec);
+export const {tasks,figures,button,result,controls,judge}=network(spec);
 // A shared service with a fixed number of doors, the workers in front of it, and the pile of useful answers at the exit.
-const BZ=-3,WZ=1.3,EX=4.2,GREY='#8a94a6';
-const controls=spec.controls.map(([name,values],i)=>({key:'ab'[i],name,values,at:[i?2.6:-2.6,0,4.9]}));
-const done=c=>{const r=simulate(c);return {...r,ok:spec.rounds[c.mode||0].ok(c,r)}};
+const BZ=-3,WZ=1.3,EX=4.2,GREY=C.mute;
 function draw(k,c){
  const doors=c.b===1?6:3,n=c.a===0?1:c.a===1?doors:doors+3;
  const dx=[...Array(doors)].map((_,i)=>-.6+(i-(doors-1)/2)*(doors>3?1.05:1.7));
@@ -19,7 +17,7 @@ function draw(k,c){
  const xs=[...Array(n)].map((_,i)=>n===1?-.6:-.6+(i-(n-1)/2)*Math.min(1.5,6.6/(n-1)));
  const people=xs.map(x=>k.person(x,WZ,GREY));
  const jobs=xs.map(x=>k.ball(x,2.35,WZ,C.white,.25));
- k.slab(EX,WZ-.6,1,1.3,'#aebfe8');
+ k.slab(EX,WZ-.6,1,1.3,C.pale);
  k.label('shared service',-.6,2.45,BZ-.5,'');k.label('workers',-.6,0,WZ+1.15,'');k.label('useful',EX,0,WZ+.6,'');
  return {dx,frames,holes,people,jobs};
 }
@@ -42,6 +40,6 @@ async function act(k,c,{dx,frames,holes,people,jobs}){
  }));
  if(c.a===0)await Promise.all(frames.slice(1).flatMap((d,i)=>[k.tint(holes[i+1],C.gold),k.shake(d)]));   // doors nobody uses
  await k.wait(350);
- return done(c);
+ return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);

@@ -22,7 +22,7 @@ Put **effects**, everything that touches the outside world, in separate steps wh
 
 For time and random numbers, use a replay-safe version that returns the recorded value.
 
-![Numbered blocks compare original input with the value supplied during replay, then show iteration order and emitted commands. A live changed value changes its block; an unordered collection permutes the command sequence. Recording the input and using stable order make both sides agree despite a later outside-world change.](lab:trace)
+![Two strips lie one behind the other. The back strip holds what the first run decided: the value it read and three commands in order. A worker repeats the program and fills the front strip. The value may come from the outside sign, which can have changed, or from the saved strip. The commands may come out in any order. Every place on the front strip that differs from the back strip turns red.](lab:trace)
 
 ## In Temporal
 

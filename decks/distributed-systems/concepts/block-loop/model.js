@@ -50,10 +50,9 @@ export const spec={
 spec.run=simulate;
 spec.breaks=(r,c)=>c.v1===0&&c.v2===1&&c.v0===c.variant;
 const model=traceModel(spec);
-export const {tasks,figures,button,result,settings}=model;
+export const {tasks,figures,button,result,settings,controls}=model;
 // One runner circles the event loop. A job that stays on the track stops it, and the timer behind rings late.
-const CX=-1.3,CZ=-.6,R=2.7,SIDE=3.5,GREY='#8a94a6';
-const controls=spec.controls.map((c,i)=>({key:'v'+i,name:c.name,values:c.values,at:[[-3.7,0,3.7][i],0,4.9],size:[3.4,2]}));
+const CX=-1.3,CZ=-.6,R=2.7,SIDE=3.5,GREY=C.mute;
 // what flow.js handed to ui.out: the run, and whether it did what the round asked
 const done=c=>{const r=simulate(c);r.achieved=tasks.fix.solved(c,c);return r};
 const on=(a,y=0)=>[CX+R*Math.sin(a),y,CZ+R*Math.cos(a)];
@@ -64,10 +63,10 @@ function job(k,cpu,x,z){
  return o;
 }
 function draw(k,c){
- for(let i=0;i<24;i++){const a=i/24*Math.PI*2,[x,,z]=on(a);const t=k.slab(x,z,.66,.5,'#aebfe8',.12);t.rotation.y=a}
+ for(let i=0;i<24;i++){const a=i/24*Math.PI*2,[x,,z]=on(a);const t=k.slab(x,z,.66,.5,C.pale,.12);t.rotation.y=a}
  const runner=k.person(...[on(-1.9)[0],on(-1.9)[2]],GREY);
  const bell=k.group(...on(1.75,.12));const face=k.disc(0,0,0,.5,.35,C.white);bell.add(face);bell.m=face.m;k.box(bell,.08,.06,.4,.01,k.mat(C.dark),0,.38,-.15);k.box(bell,.3,.06,.08,.01,k.mat(C.dark),.12,.38,0);
- if(c.v1)k.slab(SIDE,CZ-.6,2,1.9,c.v1===1?'#d8dde6':'#aebfe8',.14);
+ if(c.v1)k.slab(SIDE,CZ-.6,2,1.9,c.v1===1?C.mist:C.pale,.14);
  if(c.v1===2){const r=k.rack(SIDE+.2,CZ-2.5,GREY,{w:1.4,n:1});r.lamp('ok')}
  const work=job(k,c.v0,CX,CZ-.1);
  k.label('event loop',CX,0,CZ-R-.75,'');const timer=k.label('timer',on(1.75)[0],1.5,on(1.75)[2],'');

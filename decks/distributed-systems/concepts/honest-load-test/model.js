@@ -47,9 +47,9 @@ export const spec={
 };
 spec.run=simulate;
 spec.breaks=(r,c)=>c.variant===0?c.v0===0&&c.v1===1&&c.v2===1:c.v0===1&&c.v1===0&&c.v2===0;
-export const {tasks,figures,button,result,settings}=traceModel(spec);
+export const {tasks,figures,button,result,settings,controls,judge}=traceModel(spec);
 // Eight requests fall due, one per beat. The server is frozen for beats 3 to 6. The posts show the waits the report records.
-const X=t=>-3.3+t*.94,DUE=-.6,CHART=-2.3,NEUTRAL='#8a94a6';
+const X=t=>-3.3+t*.94,DUE=-.6,CHART=-2.3,NEUTRAL=C.mute;
 // when each request is sent (nothing: never), following the settings
 export function plan(c){
  return [0,1,2,3,4,5,6,7].map(due=>{
@@ -61,7 +61,7 @@ export function plan(c){
  });
 }
 function draw(k,c){
- k.slab((X(2)+X(5))/2,-1,3.8,4.4,'#aab3c2',.08);
+ k.slab((X(2)+X(5))/2,-1,3.8,4.4,C.steel,.08);
  k.label('server frozen',(X(2)+X(5))/2,3.3,CHART-1,'pill off');
  const gen=k.rack(-3.6,2,C.blue,{w:1.1,n:c.v2?2:1});
  k.label(c.v2?'strong tester':'weak tester',-1.6,.1,2.6,'');
@@ -90,8 +90,6 @@ async function act(k,c,{gen,balls}){
  lost.forEach(r=>{if(c.v0)k.tint(balls[r.due].m,C.red);k.slab(X(r.due),DUE,.75,.75,C.red,.18)});
  if(lost.length){k.label(lost.length+' never sent',1.6,.1,1.9,'pill bad');if(c.v0)await Promise.all(lost.map(r=>k.shake(balls[r.due])))}
  await k.wait(600);
- return verdict(c);
+ return judge(c);
 }
-const controls=spec.controls.map(({name,values},i)=>({key:'v'+i,name,values,at:[(i-1)*3.45,0,4.9],size:[3.2,2]}));
-const verdict=c=>{const r=simulate(c);return {...r,achieved:c.target==='break'?spec.breaks(r,c):r.ok}};
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);

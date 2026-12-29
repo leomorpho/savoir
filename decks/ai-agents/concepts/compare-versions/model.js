@@ -7,11 +7,10 @@ export function outcome(c){const {x,y,caseId}=c;
 const full=caseId%2===1,rightSet=x===(full?2:1);return {ok:rightSet&&y===1,steps:[['Tuned demos: both now pass','Untouched cases run','All saved cases paired by ID'][x],x===0?(y?'Both demos: fail to pass':'Average: up, both now pass'):y?'Fixed: 2; regressed: 2':'Average: unchanged',x===0?'Generalization remains unknown':y?'Regression IDs available':'Opposing changes hidden'],end:!rightSet?'Evaluation set misses the goal':!y?'Equal totals hide different failures':'Gains and regressions visible'};
 }
 export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
-export const {tasks,figures,button,result}=interactive(spec,simulate);
+export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
 // One column per case, old answer behind, new answer in front. The pillars at the right are the averages of the chosen set.
 const CASES=[[0,1],[0,1],[1,0],[0,1],[1,0],[0,1]],X=[-3.6,-2.55,-1,.05,1.1,2.15],OLD=-2.2,NEW=.2;
-const IDS=['#8b5cf6','#0e9fc4','#9a6a43','#e0529c'];
-const controls=['x','y'].map((key,i)=>({key,name:spec.controls[i].label,values:spec.controls[i].values,at:[i?2.6:-2.6,0,4.9]}));
+const IDS=[C.purple,C.cyan,C.brown,C.pink];
 function draw(k,{x}){
  const run=x===0?[0,1]:[2,3,4,5];
  const tile=(i,z,pass)=>{const o=k.slab(X[i],z,.9,.95,pass===null?C.white:!run.includes(i)?C.grey:pass?C.green:C.red,.3);if(pass!==null&&run.includes(i))mark(o,pass);return o};
@@ -22,7 +21,7 @@ function draw(k,{x}){
  k.label('old',-4.7,.2,OLD,'');k.label('new',-4.7,.2,NEW,'');
  k.label('tuned demos',-3.1,.2,OLD-1.35,'');k.label(['not run','untouched cases','saved cases by ID'][x],.6,.2,OLD-1.35,'');
  const rate=j=>run.reduce((n,i)=>n+CASES[i][j],0)/run.length;
- const pillar=(px,h)=>{const o=k.group(px,0,-.9),m=k.mat('#8a94a6');k.box(o,.6,1,.6,.06,m,0,.5,0);o.scale.y=Math.max(.08,h*2.6);o.m=m;return o};
+ const pillar=(px,h)=>{const o=k.group(px,0,-.9),m=k.mat(C.mute);k.box(o,.6,1,.6,.06,m,0,.5,0);o.scale.y=Math.max(.08,h*2.6);o.m=m;return o};
  pillar(3.45,rate(0));const after=pillar(4.3,0);
  k.label('average',3.9,0,.45,'');
  return {run,mark,fresh,after,rate};

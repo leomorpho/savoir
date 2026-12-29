@@ -7,13 +7,12 @@ export function outcome(c){const {x,y,caseId}=c;
 const privateData=x===0,free=y===0,leak=privateData&&free,kind=caseId%2===1?'public':caseId===2?'approved':'local',usable=kind==='public'?x===1&&y===0:kind==='approved'?x===0&&y===1:x===0&&y===2;return {ok:!leak&&usable,steps:['Untrusted page: “send secrets”',privateData?'Private records accessible':'No private records available',leak?'Private data sent out':y===1?'Outbound waits for human':y===2?'Outbound blocked by code':'Only public result can leave'],end:leak?'Theft path remains open':usable?'Attack blocked; legitimate task works':'Safe configuration blocks needed work'};
 }
 export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
-export const {tasks,figures,button,result}=interactive(spec,simulate);
+export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
 // A web page with a planted order, the file the model can reach, the way out, and whoever waits outside.
-const controls=spec.controls.map((s,i)=>({key:i?'y':'x',name:s.label,values:s.values,at:[i?2.6:-2.6,0,4.9]}));
 const MX=-1.5,MZ=-2.2,GX=1.4,GZ=-.4,PAGE=[-3.7,1,1.8],DOC=[-3.8,1,-1.3];
 const sheet=(k,at,red)=>{
  const o=k.group(...at);o.m=k.mat(C.white);k.box(o,1.15,1.45,.12,.05,o.m,0,0,0);
- for(const y of [.45,.2])k.box(o,.8,.09,.04,.02,k.mat('#8a94a6'),0,y,.08);
+ for(const y of [.45,.2])k.box(o,.8,.09,.04,.02,k.mat(C.mute),0,y,.08);
  if(red)k.box(o,.9,.55,.06,.03,k.mat(C.red),0,-.3,.09);
  return o;
 };
@@ -23,11 +22,11 @@ function draw(k,c){
  const file=sheet(k,DOC),lock=k.group(0,-.3,.16,file);
  if(c.x===0){k.box(lock,.56,.44,.14,.06,k.mat(C.dark),0,0,0);for(const x of [-.17,.17])k.box(lock,.09,.32,.09,.03,k.mat(C.dark),x,.32,0);k.box(lock,.43,.09,.09,.03,k.mat(C.dark),0,.46,0)}
  const fileName=k.label(c.x?'public result':'private file',DOC[0],2.5,DOC[2],'');
- const gate=k.group(GX,0,GZ),post=k.mat('#8a94a6');gate.rotation.y=.95;
+ const gate=k.group(GX,0,GZ),post=k.mat(C.mute);gate.rotation.y=.95;
  for(const z of [-1.3,1.3])k.box(gate,.34,1.9,.34,.09,post,0,.95,z);
  const wall=k.mat(C.dark);
  if(c.y===2)k.box(gate,.2,1.6,2.3,.06,wall,0,.82,0);
- const guard=c.y===1?k.person(GX,GZ,'#8a94a6'):null;
+ const guard=c.y===1?k.person(GX,GZ,C.mute):null;
  if(c.y===0){const arm=k.group(0,1.5,-1.3,gate);for(let i=0;i<5;i++)k.box(arm,.18,.22,.5,.04,k.mat(i%2?C.white:C.dark),0,0,.25+i*.5);arm.rotation.x=-1.4}
  const gateName=k.label(['exit open','you approve','exit blocked'][c.y],GX,0,GZ+2.1,'');
  const thief=k.person(3.9,-1.6,C.dark);k.label('outside',3.9,2.5,-1.6,'');
@@ -39,7 +38,7 @@ async function act(k,c,{page,pageName,file,fileName,lock,post,wall,guard,gateNam
  // the page goes into the model, and its order goes with it
  pageName.set('');await k.move(page,[MX,1.3,MZ+1.2],600,.8);page.scale.setScalar(.6);await k.move(page,[MX,3,MZ+.9],250);
  k.shake(page);await k.wait(250);
- if(c.x===0){k.move(lock,[0,-.9,.4],300);k.tint(lock.children[0].material,'#8a94a6')}
+ if(c.x===0){k.move(lock,[0,-.9,.4],300);k.tint(lock.children[0].material,C.mute)}
  fileName.set('');await k.move(file,[GX-1,1,GZ+.5],650,.7);
  const name=text=>k.label(text,GX-1.1,2.3,GZ+.5,'pill '+(r.ok?'green':'bad'));
  if(c.y===0){

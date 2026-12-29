@@ -47,13 +47,13 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
  const cfg={when:s.when,view:s.view,reads:s.reads,from:s.from},fixed=k=>(s.fixed||[]).includes(k)&&!open;
  const X=[-3.4,3.4],Z=-3,SZ=-.4,TZ=2.7,SX=[-1.05,1.05];
  let id=0,extra=[],coins=[[],[]];
- X.forEach(x=>g.slab(x,Z,2.3,1.9,'#cdd4de'));g.slab(0,SZ,4.2,2,'#f4f6fa');
- const coin=(x,y,z,c='#8fb0f0')=>{const d=g.disc(x,y,z,.6,.2,c);return d};
+ X.forEach(x=>g.slab(x,Z,2.3,1.9,C.grey));g.slab(0,SZ,4.2,2,C.mist);
+ const coin=(x,y,z,c=C.sky)=>{const d=g.disc(x,y,z,.6,.2,c);return d};
  const at=(i,k)=>[X[i],.22+k*.23,Z];
- const arrow=g.group(0,.2,Z),am=g.mat('#8c94a3');g.box(arrow,1.6,.26,.3,.1,am,0,.15,0);
+ const arrow=g.group(0,.2,Z),am=g.mat(C.mute);g.box(arrow,1.6,.26,.3,.1,am,0,.15,0);
  const head=[-1,1].map(d=>{const h=g.box(arrow,.75,.26,.3,.1,am,0,.15,d*.22);h.rotation.y=d*.65;return h});
- const clock=g.disc(-3.7,0,TZ,.65,.2,'#ffffff');g.box(clock,.1,.08,.5,.03,g.mat(C.dark),0,.27,-.18);g.box(clock,.36,.08,.1,.03,g.mat(C.dark),.13,.27,0);
- const who=g.person(3.7,TZ-.3,'#8c94a3');
+ const clock=g.disc(-3.7,0,TZ,.65,.2,C.white);g.box(clock,.1,.08,.5,.03,g.mat(C.dark),0,.27,-.18);g.box(clock,.36,.08,.1,.03,g.mat(C.dark),.13,.27,0);
+ const who=g.person(3.7,TZ-.3,C.mute);
  const acct=[0,1].map(i=>g.label('',X[i],2.45,Z,'num'));
  const pills={from:g.label('',0,1.9,Z,''),when:g.label('',-3.4,0,4.5,''),view:g.label('',3.5,0,4.2,''),reads:g.label('',0,0,1.6,'')};
  let total='';
@@ -84,7 +84,7 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
   const read=async n=>{
    const z=c.view==='one'?Z+1.45:Z;   // one view: read from the picture taken at the start
    await Promise.all(Array.from({length:r.seen[n]},async(_,k)=>{
-    const d=coin(X[n],.22+k*.23,z,'#ffffff');extra.push(d);await g.wait(k*45);if(ok())await g.move(d,[SX[n],.22+k*.23,SZ],520,1.4);
+    const d=coin(X[n],.22+k*.23,z,C.white);extra.push(d);await g.wait(k*45);if(ok())await g.move(d,[SX[n],.22+k*.23,SZ],520,1.4);
    }));
   };
   if(c.view==='lock')[0,1].forEach(n=>{const p=g.group(X[n]+(n?-.85:.85),.22,Z+.75),d=g.mat(C.dark);g.box(p,.6,.46,.32,.1,g.mat(C.blue),0,.23,0);for(const x of [-.16,.16])g.box(p,.1,.34,.1,.04,d,x,.58,0);g.box(p,.42,.1,.1,.04,d,0,.75,0);extra.push(p);g.hop(p)});
@@ -92,7 +92,7 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
   if(c.when==='before'){await move();if(!ok())return;await g.wait(350);if(!ok())return}
   const during=c.when==='between';
   if(c.view==='one'){
-   for(const n of [0,1])for(let k=0;k<r.seen[n];k++){const d=coin(X[n],.22+k*.23,Z+1.45,'#c9ced8');d.m.transparent=true;d.m.opacity=.75;d.kept=true;extra.push(d);g.hop(d)}
+   for(const n of [0,1])for(let k=0;k<r.seen[n];k++){const d=coin(X[n],.22+k*.23,Z+1.45,C.grey);d.m.transparent=true;d.m.opacity=.75;d.kept=true;extra.push(d);g.hop(d)}
    await g.wait(500);if(!ok())return;
   }
   if(c.reads==='one'){

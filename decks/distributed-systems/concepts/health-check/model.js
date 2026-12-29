@@ -44,9 +44,9 @@ export function result(r,s,opts,span){
  return span('','<b>'+r.loaded+'</b> of 6 loaded')+span(!r.up.length||stuck?'bad':'good',text);
 }
 export function board(g,ui,s,{onChange=()=>{}}={}){
- const cfg={check:s.check,broken:s.broken},X=[-3.3,0,3.3],SZ=-2.7,DZ=-5.4,GZ=2.3,QZ=GZ,PALE='#aebfe8',OFF='#59606c';
+ const cfg={check:s.check,broken:s.broken},X=[-3.3,0,3.3],SZ=-2.7,DZ=-5.4,GZ=2.3,QZ=GZ,PALE=C.pale,OFF=C.off;
  const dbLinks=X.map(x=>g.link([x,SZ],[0,DZ])),links=X.map(x=>g.link([x,SZ],[0,GZ]));
- const db=g.group(0,0,DZ),dbM=g.mat('#8a94a6');for(let i=0;i<3;i++){const d=g.disc(0,i*.36,0,.85,.3,'#8a94a6');d.children[0].material=dbM;db.add(d)}
+ const db=g.group(0,0,DZ),dbM=g.mat(C.mute);for(let i=0;i<3;i++){const d=g.disc(0,i*.36,0,.85,.3,C.mute);d.children[0].material=dbM;db.add(d)}
  const racks=X.map(x=>g.rack(x,SZ,C.blue));
  // the door that sends visitors, and checks who may get them
  const door=g.group(0,0,GZ),doorM=g.mat(C.blue);g.box(door,2.1,.55,.8,.18,g.mat(C.white),0,.3,0);g.box(door,1.7,.2,.86,.07,doorM,0,.3,0);
@@ -58,14 +58,14 @@ export function board(g,ui,s,{onChange=()=>{}}={}){
   if(isDb)g.box(o,.46,.46,.46,.09,m,0,0,0);else{const b=g.ball(0,0,0,c,.26);b.children[0].material=m;o.add(b)}
   return o;
  };
- visitor(2.4,.3,GZ-.55,false,'#8a94a6');visitor(2.4,.3,GZ+1.2,true,'#8a94a6');
+ visitor(2.4,.3,GZ-.55,false,C.mute);visitor(2.4,.3,GZ+1.2,true,C.mute);
  function paint(){
   X.forEach((x,i)=>{
    const stuck=cfg.broken===i;
    racks[i].face.color.set(stuck?OFF:C.blue);racks[i].lamp(stuck?'off':'ok');
    serverPills[i].set('Server '+NAMES[i]+'<i>'+(stuck?'stuck':'works')+'</i>','pill btn'+(stuck?' bad':''));
   });
-  const down=cfg.broken===DB;dbM.color.set(down?'#343b48':'#8a94a6');
+  const down=cfg.broken===DB;dbM.color.set(down?C.down:C.mute);
   dbPill.set('Database<i>'+(down?'down':'healthy')+'</i>','pill btn '+(down?'bad':'green'));
   checkPill.set('Check asks<i>'+{on:'are you on?',work:'can you work?',db:'database ok too?'}[cfg.check]+'</i>','pill btn blue');
  }

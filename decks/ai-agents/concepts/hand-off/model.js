@@ -7,22 +7,21 @@ export function outcome(c){const {x,y,caseId}=c;
 const takeover=caseId%2===1,owner=x===1;return {ok:owner===takeover&&y===1,steps:[y?'Helper sees user constraints':'Helper lacks earlier context',owner?'Specialist now owns conversation':'Findings return to caller',y?(owner?'Specialist answers within brief':'Caller verifies, then decides'):'Findings may violate constraints'],end:owner!==takeover?'Wrong agent owns next decision':!y?'Important context was lost':'Ownership and context preserved'};
 }
 export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
-export const {tasks,figures,button,result}=interactive(spec,simulate);
+export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
 // The baton is who acts next. The card is all the helper knows; the cyan chip is the customer's "no overnight".
-const AX=-3.2,BX=3.2,Z=-1.7,CZ=.2,UZ=2.4,WISH='#0e9fc4',NIGHT='#4b4f8f',BATON='#8b5cf6';
-const controls=['x','y'].map((key,i)=>({key,name:spec.controls[i].label,values:spec.controls[i].values,at:[i?2.6:-2.6,0,4.9]}));
+const AX=-3.2,BX=3.2,Z=-1.7,CZ=.2,UZ=2.4,WISH=C.cyan,NIGHT=C.night,BATON=C.purple;
 function draw(k,{y,caseId}){
- k.rack(AX,Z,'#8a94a6',{n:1,w:1.6});k.label('Model',AX+.6,2.2,Z,'');
- k.rack(BX,Z,'#5b63b7',{n:1,w:1.6});k.label('specialist',BX-.3,2.2,Z,'');
- const user=k.person(0,UZ,'#8a94a6');
+ k.rack(AX,Z,C.mute,{n:1,w:1.6});k.label('Model',AX+.6,2.2,Z,'');
+ k.rack(BX,Z,C.night,{n:1,w:1.6});k.label('specialist',BX-.3,2.2,Z,'');
+ const user=k.person(0,UZ,C.mute);
  const chip=(px,py,pz,p)=>{const o=k.group(px,py,pz,p),m=k.mat(WISH);k.box(o,.45,.2,.45,.06,m,0,.1,0);return o};
  chip(-1,0,UZ);k.label('no overnight',-2.7,0,UZ,'');
  k.label(caseId%2?'wants expert':'wants checks',0,2.2,UZ,'');
  // two fares on a shelf: the cheap one flies through the night
- k.slab(0,-4.2,3,1.1,'#aebfe8');
- const fare=(night,px)=>{const o=k.group(px,.22,-4.2);o.m=k.mat(night?NIGHT:C.white);k.box(o,1.1,.75,.16,.06,o.m,0,.38,0);const dot=k.disc(0,0,0,.2,.08,night?'#e8ebf5':'#f59e0b');o.add(dot);dot.rotation.x=Math.PI/2;dot.position.set(night?.22:-.22,.42,.1);if(night){const bite=k.disc(0,0,0,.17,.1,NIGHT);o.add(bite);bite.rotation.x=Math.PI/2;bite.position.set(.33,.48,.1)}return o};
+ k.slab(0,-4.2,3,1.1,C.pale);
+ const fare=(night,px)=>{const o=k.group(px,.22,-4.2);o.m=k.mat(night?NIGHT:C.white);k.box(o,1.1,.75,.16,.06,o.m,0,.38,0);const dot=k.disc(0,0,0,.2,.08,night?C.mist:C.gold);o.add(dot);dot.rotation.x=Math.PI/2;dot.position.set(night?.22:-.22,.42,.1);if(night){const bite=k.disc(0,0,0,.17,.1,NIGHT);o.add(bite);bite.rotation.x=Math.PI/2;bite.position.set(.33,.48,.1)}return o};
  const day=fare(false,-.7),night=fare(true,.7);
- const card=k.group(AX+.5,.22,CZ);k.box(card,1.2,.12,.85,.05,k.mat(C.white),0,.06,0);for(let i=0;i<2;i++)k.box(card,.7,.04,.09,.02,k.mat('#8a94a6'),-.1,.14,-.18+i*.25);
+ const card=k.group(AX+.5,.22,CZ);k.box(card,1.2,.12,.85,.05,k.mat(C.white),0,.06,0);for(let i=0;i<2;i++)k.box(card,.7,.04,.09,.02,k.mat(C.mute),-.1,.14,-.18+i*.25);
  if(y)chip(.33,.14,.1,card);
  const baton=k.group(AX-1.2,.1,Z+.6),bm=k.mat(BATON);k.box(baton,.24,1.3,.24,.11,bm,0,.65,0);baton.m=bm;
  const charge=k.label('in charge',AX-1.3,0,CZ+.4,'');

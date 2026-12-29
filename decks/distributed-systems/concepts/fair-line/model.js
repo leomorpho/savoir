@@ -50,14 +50,14 @@ export function result(r,s,opts,span){
  if(!r)return span('dim','Tap customer A, the line or worker 3, then run');
  return span('','B waited <b>'+r.wait+' s</b>')+(r.done===undefined?'':span('','A done after <b>'+r.done+' s</b>')+span(r.soon?'good':'bad',r.soon?'✓ B served soon':'✗ B stuck behind A'));
 }
-const A='#66758f',B='#cfe0ff';
+const A=C.mute,B=C.pale;
 export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
  const cfg={line:s.line,reserved:s.reserved,burst:s.burst},X0=-2.5,Z=[-.2,1.15,3.05],WZ=4.35,LX=-1.25;
  let id=0,made=[],U=1;
  g.person(-4.3,-3.35,A);g.person(-4.3,-1.6,B);
- g.slab(1.55,-2.4,6.9,1.9,'#aab5c8',.12);
- Z.forEach(z=>g.slab(.9,z,8.7,1.15,'#aab5c8',.14));
- const mine=g.slab(.9,Z[2],8.7,1.15,'#8fb0ff',.17);
+ g.slab(1.55,-2.4,6.9,1.9,C.steel,.12);
+ Z.forEach(z=>g.slab(.9,z,8.7,1.15,C.steel,.14));
+ const mine=g.slab(.9,Z[2],8.7,1.15,C.sky,.17);
  [0,1].forEach(w=>g.label('Worker '+(w+1),-4.1,.3,Z[w],'pill'));
  g.label('Below: how long B waited',1.6,0,5.2,'name');
  const tags={burst:g.label('',-3.6,2.25,-3.35,''),line:g.label('',.9,1.5,-3.6,''),reserved:g.label('',-3.75,0,Z[2]+.45,'')};

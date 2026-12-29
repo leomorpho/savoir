@@ -57,7 +57,7 @@ function still(){
 }
 function wake(v){
  still();live=v;v.slot.textContent='';v.slot.appendChild(host);if(!ticking){ticking=true;requestAnimationFrame(tick)}
- key=v.k;run++;say('');host.classList.add('live');host.firstChild.style.margin='-3% auto 0%';g.frame(performance.now());g.reset();
+ key=v.k;run++;say('');host.classList.add('live');g.frame(performance.now());g.reset();
  v.api=open(host,g,v.m,{...v.s,...v.cfg},{...v.opts,onChange(c){v.cfg=c;if(v.opts.onChange)v.opts.onChange(c)}});
  host.querySelector('.labgo').onclick=v.send;g.frame(performance.now());
 }

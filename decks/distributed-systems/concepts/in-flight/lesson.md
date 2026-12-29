@@ -16,7 +16,7 @@ Requests are the same. While one waits for an answer it keeps hold of something 
 
 Make the slow part fast again, put a time limit on it, or start fewer requests. A bigger pool delays the moment it fills, but lets more requests pile onto a dependency that is already struggling.
 
-![The arrival lane keeps the same request spacing while dependency bars grow longer. Occupied slot blocks accumulate as those longer requests overlap. Enlarging the pool adds slots but still lets slow work fill them. Limiting active admission caps the occupied blocks and leaves excess requests waiting or refused.](lab:trace)
+![Requests come in from the left at a steady beat. Each takes a place in the pool until the database has answered, then leaves as a green ball. With a slow database the places stay taken, so the pool fills although no more requests arrive than before. A larger pool only fills later. With a limit at the entrance, requests above three are turned away at once. The learner sets the database speed, the pool size and the limit.](lab:trace)
 
 ## In Temporal
 

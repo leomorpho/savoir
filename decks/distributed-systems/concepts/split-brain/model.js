@@ -44,14 +44,14 @@ export function result(r,s,opts,span){
 }
 export function board(g,ui,s,{onChange=()=>{},open=false}={}){
  const cfg={n:s.n,cut:s.cut,rule:s.rule,lead:s.lead},fixed=k=>!open&&(s.fixed||[]).includes(k);
- const X=i=>-4.3+i*2.15,GAP=i=>X(i)-1.075,NZ=-1.2,WZ=.55,TZ=2,PALE='#aebfe8',OFF='#8c94a3';
+ const X=i=>-4.3+i*2.15,GAP=i=>X(i)-1.075,NZ=-1.2,WZ=.55,TZ=2,PALE=C.pale,OFF=C.mute;
  const racks=NAMES.map((_,i)=>g.rack(X(i),NZ,PALE,{w:1.35}));
  const names=NAMES.map((name,i)=>g.label(name,X(i),.35,.05,'num'));
  const cables=[1,2,3,4].map(i=>g.link([X(i-1),WZ],[X(i),WZ],C.dark,.16));
  const walls=[1,2,3,4].map(i=>{const w=g.group(GAP(i),0,-.3);g.box(w,.16,1.5,3,.05,g.mat(C.dark),0,.75,0);return w});
  const cuts=[1,2,3,4].map(i=>g.label('',GAP(i),0,WZ+.15,''));
  const crowns=[0,1].map(()=>g.label('',0,0,0,'none')),sides=[0,1].map(()=>g.label('',0,0,0,'none'));
- const users=[g.person(-4.6,3.3,'#8a94a6'),g.person(4.6,3.3,'#8a94a6')];users.forEach(u=>u.scale.setScalar(.65));
+ const users=[g.person(-4.6,3.3,C.mute),g.person(4.6,3.3,C.mute)];users.forEach(u=>u.scale.setScalar(.65));
  const rulePill=g.label('',-1.6,0,3.85,''),sizePill=g.label('',1.9,0,3.85,'');
  let id=0,made=[];
  function paint(){

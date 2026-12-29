@@ -44,12 +44,12 @@ export function result(r,s,opts,span){
 }
 export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
  const cfg={reader:s.reader,clean:s.clean,limit:s.limit,who:s.who},fixed=k=>(s.fixed||[]).includes(k)&&!open;
- const X=[-1.1,1.2,3.5],Z=-1.5,H=.55,OLD='#8c94a3',SEEN=C.blue;
+ const X=[-1.1,1.2,3.5],Z=-1.5,H=.55,OLD=C.mute,SEEN=C.blue;
  let id=0,blocks=[],stacks=[];
- g.slab(1.2,Z,7.3,2.6,'#cdd4de');
- const person=g.person(-3.9,Z,'#b9c0cc');
- const clock=g.disc(-3.3,0,2.4,.7,.2,'#ffffff');g.box(clock,.1,.08,.55,.03,g.mat(C.dark),0,.27,-.2);g.box(clock,.4,.08,.1,.03,g.mat(C.dark),.15,.27,0);
- const broom=g.group(3.2,0,2.4),wood=g.mat(C.dark);g.box(broom,.5,.55,1.3,.12,g.mat('#8fb0f0'),0,.32,0);g.box(broom,1.5,.14,.14,.06,wood,.7,.85,0).rotation.z=.55;
+ g.slab(1.2,Z,7.3,2.6,C.grey);
+ const person=g.person(-3.9,Z,C.steel);
+ const clock=g.disc(-3.3,0,2.4,.7,.2,C.white);g.box(clock,.1,.08,.55,.03,g.mat(C.dark),0,.27,-.2);g.box(clock,.4,.08,.1,.03,g.mat(C.dark),.15,.27,0);
+ const broom=g.group(3.2,0,2.4),wood=g.mat(C.dark);g.box(broom,.5,.55,1.3,.12,g.mat(C.sky),0,.32,0);g.box(broom,1.5,.14,.14,.06,wood,.7,.85,0).rotation.z=.55;
  const count=g.label('',1.2,3.6,Z,'num');
  const pills={reader:g.label('',-3.6,2.55,Z,''),limit:g.label('',-3.3,0,4.2,''),clean:g.label('',3.2,0,4.2,'')};
  let cut=false;
@@ -59,7 +59,7 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
   pills.reader.set((job?'Export job':'Analyst')+'<i>'+(cut?'cut off':on?'keeps its view':job?'small batches':'reads, then ends')+'</i>',cls('reader',on&&!cut));
   pills.limit.set('Idle limit<i>'+(cfg.limit?'on':'off')+(fixed('limit')?', fixed':'')+'</i>',cls('limit',cfg.limit));
   pills.clean.set('Cleaner runs<i>'+(cfg.clean==='often'?'often':'rarely')+'</i>',cls('clean',cfg.clean==='often'));
-  person.m.color.set(on&&!cut?C.blue:'#b9c0cc');
+  person.m.color.set(on&&!cut?C.blue:C.steel);
  }
  function version(row,colour){
   const m=g.mat(colour),o=g.group(X[row],.22+stacks[row].length*H,Z);o.m=m;g.box(o,1.9,H-.07,1.6,.08,m,0,H/2,0);stacks[row].push(o);blocks.push(o);return o;
@@ -69,7 +69,7 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
  function fill(){
   blocks.forEach(g.remove);blocks=[];stacks=[[],[],[]];
   const old=[0,1,2].map(row=>row<2?version(row,OLD):null);
-  const live=[0,1,2].map(row=>version(row,'#ffffff'));
+  const live=[0,1,2].map(row=>version(row,C.white));
   return {old,live};
  }
  let now;
@@ -84,7 +84,7 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
    if(e.t==='update'){
     const row=e.d.row,under=live[row];map.set(e.d,under);dead.push(under);
     if(!under.seen)g.tint(under.m,OLD,200);
-    const o=version(row,'#ffffff');live[row]=o;o.position.y+=1.4;await g.move(o,[X[row],o.position.y-1.4,Z],230);if(!ok())return;
+    const o=version(row,C.white);live[row]=o;o.position.y+=1.4;await g.move(o,[X[row],o.position.y-1.4,Z],230);if(!ok())return;
     count.set(e.count+' old copies','num'+(e.count>SMALL?' many':''));
    }else if(e.t==='cut'){
     cut=true;paint();await g.shake(person);if(!ok())return;

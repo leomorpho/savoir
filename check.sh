@@ -15,6 +15,6 @@ pids=()
 for part in "${names[@]:1}"; do $CARDS "$part" >"$logs/check-$part.log" 2>&1 & pids+=($!); done
 bad=0
 for i in "${!names[@]}"; do
-  if wait "${pids[$i]}"; then echo "ok      ${names[$i]}"; else bad=1; echo "FAILED  ${names[$i]}"; tail -5 "$logs/check-${names[$i]}.log"; fi
+  if wait "${pids[$i]}"; then echo "ok      ${names[$i]}"; else bad=1; echo "FAILED  ${names[$i]}"; tail -12 "$logs/check-${names[$i]}.log"; fi
 done
 exit $bad

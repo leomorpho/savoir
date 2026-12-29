@@ -7,21 +7,20 @@ export function outcome(c){const {x,y,caseId}=c;
 const explore=caseId!==0,checks=x===1,found=!explore||y===1,waste=!explore&&y===1;return {ok:checks&&found&&!waste,steps:[checks?'3 checks enforced':'Model skipped a check',explore?(found?'New clue → new search':'Fixed search misses clue'):(waste?'Extra decisions, no benefit':'Known path, no extra calls'),checks&&found?'Required work complete':'Required work incomplete'],end:!checks?'Required check skipped':!found?'Investigation stopped early':waste?'Unneeded model choices':'Right amount of freedom'};
 }
 export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
-export const {tasks,figures,button,result}=interactive(spec,simulate);
+export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
 // Back row: three required checks. Front row: the open part. Whoever steers a row runs it: the model, or code on a rail.
-const controls=spec.controls.map((s,i)=>({key:i?'y':'x',name:s.label,values:s.values,at:[i?2.6:-2.6,0,4.9]}));
 const AT=[-1.6,.6,2.8],BACK=-3,FRONT=.9,START=-3.9,END=3.9;
 function runner(k,model,z){
  if(model){const o=k.rack(START,z);o.scale.setScalar(.85);return o}
  const o=k.group(START,.12,z);o.m=k.mat(C.white);k.box(o,.9,.75,.9,.12,o.m,0,.38,0);return o;
 }
-const flag=(k,x,z)=>{const o=k.group(x,0,z),m=k.mat('#8a94a6');k.box(o,.12,1.5,.12,.04,k.mat(C.dark),0,.75,0);k.box(o,.75,.45,.1,.03,m,.42,1.25,0);o.m=m;return o};
+const flag=(k,x,z)=>{const o=k.group(x,0,z),m=k.mat(C.mute);k.box(o,.12,1.5,.12,.04,k.mat(C.dark),0,.75,0);k.box(o,.75,.45,.1,.03,m,.42,1.25,0);o.m=m;return o};
 function draw(k,c){
  const look=c.caseId!==0;                 // only the invoice has nothing to investigate
  const rail=(from,to,z)=>{for(const d of [-.3,.3])k.slab((from+to)/2,z+d,to-from,.14,C.dark,.1)};
  if(c.x)rail(START-.4,END,BACK);
  if(!c.y)rail(START-.4,look?END-.6:END,FRONT);
- const checks=AT.map(x=>{const g=k.group(x,0,BACK),post=k.mat('#8a94a6'),top=k.mat('#8a94a6');for(const z of [-.75,.75])k.box(g,.2,1.45,.2,.06,post,0,.72,z);k.box(g,.45,.28,1.75,.07,top,0,1.55,0);g.m=top;g.rotation.y=.8;g.scale.setScalar(1.15);return g});
+ const checks=AT.map(x=>{const g=k.group(x,0,BACK),post=k.mat(C.mute),top=k.mat(C.mute);for(const z of [-.75,.75])k.box(g,.2,1.45,.2,.06,post,0,.72,z);k.box(g,.45,.28,1.75,.07,top,0,1.55,0);g.m=top;g.rotation.y=.8;g.scale.setScalar(1.15);return g});
  k.label('required checks',.6,3.2,BACK,'');
  const a=runner(k,!c.x,BACK),b=runner(k,!!c.y,FRONT);
  if(!c.x||c.y)k.label('Model',START,c.x?0:2.6,c.x?FRONT+1.7:BACK,'');

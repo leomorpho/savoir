@@ -59,7 +59,7 @@ export function result(r,s,opts,span){
 export function board(g,ui,s,{onChange=()=>{},onSent=()=>{}}={}){
  const Z=[-1.5,.85,3.2],LX=-2.9,WORK=[LX,-2.9],DONE=[3.4,-1.9],ASIDE=[3.4,1.6],kinds=s.kinds,cfg={kinds,r:[...s.r]};
  let id=0,made=[];
- const worker=g.rack(LX,-4.3,'#8a94a6');g.slab(LX,1.65,1.7,6.9);g.slab(...DONE,2.6,2,'#dde5ee');g.slab(...ASIDE,2.6,2,'#dde5ee');g.slab(...WORK,1.6,1.1,'#aebfe8',.14);
+ const worker=g.rack(LX,-4.3,C.mute);g.slab(LX,1.65,1.7,6.9);g.slab(...DONE,2.6,2,C.mist);g.slab(...ASIDE,2.6,2,C.mist);g.slab(...WORK,1.6,1.1,C.pale,.14);
  const block=(x,y,z,c=C.white,w=1.1)=>{const o=g.group(x,y,z);g.box(o,w,.62,.8,.12,o.m=g.mat(c),0,.31,0);return o};
  const reqs=Z.map(z=>block(LX,.22,z)),good=[0,1,2].map(()=>block(0,.22,4.65,C.white,.36));
  const home=()=>{reqs.forEach((b,i)=>{b.position.set(LX,.22,Z[i]);b.scale.setScalar(1);b.m.color.set(C.white)});good.forEach((b,i)=>{b.position.set(LX-.5+i*.5,.22,4.65);b.m.color.set(C.white)})};
@@ -83,7 +83,7 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{}}={}){
    const b=reqs[e.i];
    if(at!==e.i){at=e.i;tries=0;workerL.set('Worker','');await g.move(b,[WORK[0],.14,WORK[1]],340,.5);if(me!==id)return}
    if(e.end==='done'){await g.move(b,[DONE[0]-.6+done++*1.2,.22,DONE[1]-.4],380,1);if(me!==id)return;continue}
-   if(e.end==='aside'){g.tint(b.m,'#8a94a6',200);b.scale.setScalar(.65);await g.move(b,[ASIDE[0]-.8+aside++*.8,.22,ASIDE[1]],420,1);if(me!==id)return;continue}
+   if(e.end==='aside'){g.tint(b.m,C.mute,200);b.scale.setScalar(.65);await g.move(b,[ASIDE[0]-.8+aside++*.8,.22,ASIDE[1]],420,1);if(me!==id)return;continue}
    calls++;tries++;ui.out({calls});
    b.m.color.set(C.white);if(await stop(130))return;
    g.tint(b.m,e.ok?C.green:C.red,120);

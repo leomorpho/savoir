@@ -60,7 +60,7 @@
    "q": "How should retry IDs survive a restart while distinguishing a real second purchase?",
    "a": "Persist an order-and-step ID before trying; reuse it only for retries of that one intention.",
    "why": "Save one ID per order and step before the first attempt. The same intention reuses it after a crash; a new intention gets another.",
-   "see": "Numbered blocks show whether successive attempts carry equal or different IDs. The charge ledger counts effects when the service recognizes a repeat or treats it as new. A final purchase row distinguishes a genuinely new order: an overly broad customer ID suppresses it, while an order-and-step ID permits it."
+   "see": "A buyer sends a purchase with a coloured tag to a shop, which keeps one charge per tag it knows. The answer to the first try is lost, so the buyer tries again. The learner chooses where the tag is kept, what it stands for and whether the buyer’s program crashes in between. A new tag on the retry causes a second charge. The same tag on a really new purchase makes the shop drop it. The book in front shows the charges."
   },
   {
    "id": "idempotency-new-id-hands-break",
@@ -69,7 +69,7 @@
    "q": "A random retry ID is created once and kept in memory. After a successful charge, the caller crashes before learning the result. It restarts and makes a new ID. What happens?",
    "a": "The retry can charge again because the service sees a different intention ID.",
    "why": "An ID must survive the caller’s restart to identify the same intended effect. Memory-only storage has no such durability.",
-   "see": "Numbered blocks show whether successive attempts carry equal or different IDs. The charge ledger counts effects when the service recognizes a repeat or treats it as new. A final purchase row distinguishes a genuinely new order: an overly broad customer ID suppresses it, while an order-and-step ID permits it."
+   "see": "A buyer sends a purchase with a coloured tag to a shop, which keeps one charge per tag it knows. The answer to the first try is lost, so the buyer tries again. The learner chooses where the tag is kept, what it stands for and whether the buyer’s program crashes in between. A new tag on the retry causes a second charge. The same tag on a really new purchase makes the shop drop it. The book in front shows the charges."
   }
  ]
 }

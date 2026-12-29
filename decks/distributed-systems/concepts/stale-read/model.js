@@ -5,18 +5,18 @@ export function simulate(c){const down=c.mode===0&&!!c.v&&c.a===2,has=c.a!==0&&!
 const spec={controls:[["Read route", ["lagging follower", "leader", "caught-up follower"]], ["Freshness gate", ["none", "minimum version", "wait for every copy"]]],sim:simulate,rounds:[{q:s=>`Read your new value with a minimum-version gate. ${s.v?'The caught-up follower is down for repair':'A follower is caught up; offload the read there'}. Avoid waiting for every copy.`,ok:(c,r)=>r.gate&&r.available&&c.a===(c.v?1:2),why:"Route to a caught-up follower and require at least the saved version. A version gate makes the freshness requirement explicit."},{q:s=>`A ${s.v?'checkout':'profile'} write was confirmed. Reproduce a read returning the older value while all servers are healthy.`,ok:(c,r)=>c.a===0&&c.b===0&&!r.monotonic&&r.available,why:"A healthy follower can still lag. Reading it without a freshness gate returns old data after the leader confirmed the write."}],real:"Freshness is a routing requirement, not an automatic consequence of acknowledgement."};
 export const {tasks,figures,button,result}=network(spec);
 // The leader and two followers hold a version as a pile of changes; the copy to one follower is still on the road.
-const AT=[[-3.4,-1.5],[0,-3.9],[3.4,-1.5]],HOME=[0,2.5],NEUTRAL='#8a94a6';
-const controls=[{key:'a',name:spec.controls[0][0],values:spec.controls[0][1],at:[-2.6,0,4.9]},{key:'b',name:spec.controls[1][0],values:spec.controls[1][1],at:[2.6,0,4.9]}];
+const AT=[[-3.4,-1.5],[0,-3.9],[3.4,-1.5]],HOME=[0,2.5],NEUTRAL=C.mute;
+const controls=[{key:'a',name:spec.controls[0][0],values:spec.controls[0][1]},{key:'b',name:spec.controls[1][0],values:spec.controls[1][1]}];
 const plate=(k,o,i,c)=>k.box(o,.95,.17,.7,.05,k.mat(c),0,.1+i*.21,0);
 // a point on the reader's road, so many units in front of the server
 const road=(at,d)=>{const [x,z]=AT[at],dx=HOME[0]-x,dz=HOME[1]-z,l=Math.hypot(dx,dz);return [x+dx/l*d,0,z+dz/l*d]};
 function draw(k,c){
  const v=c.v?9:5,spot=c.a,down=c.mode===0&&!!c.v;   // the three routes are the three racks, left to right
- AT.forEach(a=>k.link(AT[1],a,'#aab3c2',.14));
- AT.forEach((a,i)=>k.link(a,HOME,i===spot?C.blue:'#d3d8e0',i===spot?.3:.14));
+ AT.forEach(a=>k.link(AT[1],a,C.steel,.14));
+ AT.forEach((a,i)=>k.link(a,HOME,i===spot?C.blue:C.grey,i===spot?.3:.14));
  const racks=[],stacks=AT.map(([x,z],i)=>{const r=racks[i]=k.rack(x,z,NEUTRAL),o=k.group(x,r.top,z);plate(k,o,0,NEUTRAL);plate(k,o,1,NEUTRAL);if(i)plate(k,o,2,C.dark);return o});
  const tags=['lagging','leader','caught up'].map((name,i)=>down&&i===2?k.label('down',AT[i][0],2.6,AT[i][1],'pill off'):k.label('v'+(i?v:v-1)+'<i>'+name+'</i>',AT[i][0],3.55,AT[i][1],'num'));
- if(down){racks[2].down();k.tint(stacks[2].children[2].material,'#59606c')}
+ if(down){racks[2].down();k.tint(stacks[2].children[2].material,C.off)}
  const copy=k.group(-1.7,.1,-2.7);plate(k,copy,0,C.dark);
  const reader=k.person(HOME[0],HOME[1],NEUTRAL),said=k.label('saved v'+v,HOME[0]+1.45,1,HOME[1],'pill');
  let gate;

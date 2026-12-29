@@ -49,25 +49,24 @@ export const spec={
 spec.run=simulate;
 spec.breaks=(r,c)=>c.variant===0?c.v0===0&&c.v1===1&&c.v2===1:c.v0===1&&c.v1===0&&c.v2===1;
 const model=traceModel(spec);
-export const {tasks,figures,button,result,settings}=model;
+export const {tasks,figures,button,result,settings,controls}=model;
 // A chain of desks. One message falls into a gap; only an owner with a checklist and a deadline is waiting for it.
-const X=[-3.6,-1.2,1.2,3.6],DZ=-2,MZ=-.7,OZ=1.7,GREY='#8a94a6',PALE='#aebfe8';
-const controls=spec.controls.map((c,i)=>({key:'v'+i,name:c.name,values:c.values,at:[[-3.7,0,3.7][i],0,4.9],size:[3.4,2]}));
+const X=[-3.6,-1.2,1.2,3.6],DZ=-2,MZ=-.7,OZ=1.7,GREY=C.mute,PALE=C.pale;
 // what flow.js handed to ui.out: the run, and whether it did what the round asked
 const done=c=>{const r=simulate(c);r.achieved=tasks.fix.solved(c,c);return r};
 // the event: a block with a second field on top; a listener has a slot for both
 function message(k,x,z,full,col=C.white){const o=k.group(x,.55,z);o.m=k.mat(col);k.box(o,.62,.34,.62,.06,o.m,0,0,0);if(full)k.box(o,.26,.3,.26,.04,o.m,0,.3,0);return o}
 function draw(k,c){
  const gap=c.variant?2:1;                       // which hand-over loses its message
- X.forEach(x=>k.slab(x,DZ,1.5,1.1,'#d8dde6',.6));
+ X.forEach(x=>k.slab(x,DZ,1.5,1.1,C.mist,.6));
  const people=X.map(x=>k.person(x,DZ-1.1,GREY));
- for(const x of X.slice(1))message(k,x,DZ,true,'#c3c9d4').position.y=.77;     // the shape each listener expects
+ for(const x of X.slice(1))message(k,x,DZ,true,C.grey).position.y=.77;     // the shape each listener expects
  const hx=(X[gap]+X[gap+1])/2;
  k.disc(hx,0,MZ,.6,.14,C.dark);
  ['order','payment','shipping','customer'].forEach((t,i)=>k.label(t,X[i],2.55,DZ-1.1,''));
  let owner=null,boxes=[],timer=null;
  if(c.v0){
-  owner=k.person(-3.4,OZ,'#7c5cd6');k.slab(-.9,OZ,3.6,1.2,PALE);
+  owner=k.person(-3.4,OZ,C.purple);k.slab(-.9,OZ,3.6,1.2,PALE);
   boxes=[0,1,2].map(i=>{const o=k.group(-2+i*1.1,.32,OZ);o.m=k.mat(C.white);k.box(o,.8,.16,.8,.05,o.m,0,0,0);return o});
   k.label('owner',-3.4,0,OZ+1.1,'');
  }

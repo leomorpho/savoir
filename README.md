@@ -41,7 +41,8 @@ To update a deck you already have, build it again, keep Anki open with the AnkiC
 | `decks/<deck>/README.md` | what the deck covers and what comes next |
 | `decks/<deck>/concepts/<concept>/` | one idea in `lesson.md` and `exercises.json`, plus `model.js` and `check.js` for hands-on cards |
 | `decks/<deck>/deck.json`, `deck.js` | the deck's name, version, order and subjects, and its models |
-| `cards/` | the Anki card and the 3D board that all decks share |
+| `cards/` | the Anki card and the 3D board that all decks share. `cards/theme.js` is how it all looks |
+| `TODO.md` | where the work stands and what is next |
 | `STYLE.md` | how to write a concept or start a deck |
 
 `decks/distributed-systems/concepts/retry` is the example to copy.

@@ -64,7 +64,7 @@
    "q": "How do you bound an entire nested request, including retries and child work after the user gives up?",
    "a": "Share a deadline, check the remaining budget before each retry, and cancel work below when it expires.",
    "why": "Pass one deadline down, check remaining time before starting a retry, and propagate cancellation at expiry. Per-try limits remain useful but do not bound the whole request.",
-   "see": "Nested call bars, a retry bar, and a child-work bar share a caller cutoff. Fresh per-call limits extend beyond that boundary; a shared deadline shortens them. Checking remaining time removes a retry that cannot fit. Propagating cancellation stops the final bar when the caller’s useful budget ends."
+   "see": "A customer waits while three services call each other. A bar beside each one shows the time it may still use. With fresh limits every service starts with a full bar; with a shared deadline each gets only what is left. When the customer’s bar is empty they leave. The learner sets the budget, what happens at expiry and whether a retry checks the time, and sees which services keep working for nobody."
   },
   {
    "id": "deadlines-hands-break",
@@ -73,7 +73,7 @@
    "q": "A caller’s shared deadline expires. Its children check retry budgets but do not receive cancellation. Can downstream work continue after the caller leaves?",
    "a": "Yes. The children can keep running unless they enforce expiry and cancel their work.",
    "why": "A deadline is information that each layer must enforce. It neither interrupts existing work nor propagates cancellation by itself.",
-   "see": "Nested call bars, a retry bar, and a child-work bar share a caller cutoff. Fresh per-call limits extend beyond that boundary; a shared deadline shortens them. Checking remaining time removes a retry that cannot fit. Propagating cancellation stops the final bar when the caller’s useful budget ends."
+   "see": "A customer waits while three services call each other. A bar beside each one shows the time it may still use. With fresh limits every service starts with a full bar; with a shared deadline each gets only what is left. When the customer’s bar is empty they leave. The learner sets the budget, what happens at expiry and whether a retry checks the time, and sees which services keep working for nobody."
   }
  ]
 }

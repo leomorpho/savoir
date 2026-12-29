@@ -48,28 +48,28 @@ export function result(r,s,opts,span){
  const bad=r.ended?'✗ Run ended: history too long':r.sum<r.rounds?'✗ Total is wrong':!r.handled?'✗ Waiting order lost':r.slow?'✗ Slow to come back':'';
  return (r.ended?'':span(r.slow?'many':'','Reread <b>'+r.pages+'</b> pages'))+span(bad?'bad':'good',bad||'✓ Back, nothing lost');
 }
-const H=.17,BASE=1.3,PX=-.4,PZ=-1.6,Y=k=>BASE+.08+k*H,PAGE='#ffffff',OLD='#aebfe8';
+const H=.17,BASE=1.3,PX=-.4,PZ=-1.6,Y=k=>BASE+.08+k*H,PAGE=C.white,OLD=C.pale;
 export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
  const cfg={every:s.every,total:s.total,order:s.order,past:s.past,rounds:s.rounds,max:s.max};
  let id=0,things=[];
  const base=g.slab(PX,PZ,2.3,1.7,C.floor,BASE),machine=g.rack(-3.9,-1.9,C.blue,{w:1.6});
- g.slab(3.6,-2.2,2.1,1.6,'#aab1bd');
- g.box(g.group(PX+1.4,0,PZ),.12,Y(LIMIT),.12,.04,g.mat('#8a94a6'),0,Y(LIMIT)/2,0);
- g.box(g.group(PX+1.1,Y(LIMIT),PZ),.8,.08,.12,.03,g.mat('#8a94a6'),0,0,0);
+ g.slab(3.6,-2.2,2.1,1.6,C.steel);
+ g.box(g.group(PX+1.4,0,PZ),.12,Y(LIMIT),.12,.04,g.mat(C.mute),0,Y(LIMIT)/2,0);
+ g.box(g.group(PX+1.1,Y(LIMIT),PZ),.8,.08,.12,.03,g.mat(C.mute),0,0,0);
  g.label('Limit '+LIMIT,PX+2.35,Y(LIMIT),PZ);
  g.label('Old records',3.8,.2,-.8);
  // what can be handed over: the total, the waiting order, the old pages
  const coins=g.group(-3.6,0,1.35),mail=g.group(0,0,1.45),folder=g.group(3.6,0,1.4);
  const coinM=[0,1,2].map(k=>{const d=g.disc(0,k*.24,0,.62,.2,OLD);coins.add(d);return d.m});
- const env=g.mat('#ffffff');g.box(mail,1.4,.2,.95,.05,env,0,.14,0);for(const d of [-1,1])g.box(mail,.82,.03,.09,.01,g.mat('#8a94a6'),d*.3,.26,-.12).rotation.y=d*.55;
- const oldM=g.mat('#d5d9e0');[0,1,2,3].forEach(k=>g.box(folder,1.3,.14,1,.04,oldM,k%2*.08,.1+k*.15,0));
+ const env=g.mat(C.white);g.box(mail,1.4,.2,.95,.05,env,0,.14,0);for(const d of [-1,1])g.box(mail,.82,.03,.09,.01,g.mat(C.mute),d*.3,.26,-.12).rotation.y=d*.55;
+ const oldM=g.mat(C.grey);[0,1,2,3].forEach(k=>g.box(folder,1.3,.14,1,.04,oldM,k%2*.08,.1+k*.15,0));
  const lf=g.label('',PX,.6,-.65),lm=g.label('',-3.9,3.25,-1.9),ln=g.label('',PX,4.45,PZ,'num none');
  const lt=g.label('',-3.6,0,2.95),lo=g.label('',0,0,2.95),lp=g.label('',3.6,0,2.95);
- const item=(l,name,on,m)=>{l.set(name+'<i>'+(on?'handed over':'left behind')+'</i>','pill btn'+(on?' blue':''));if(m)m.forEach(x=>x.color.set(on?C.blue:'#d5d9e0'))};
+ const item=(l,name,on,m)=>{l.set(name+'<i>'+(on?'handed over':'left behind')+'</i>','pill btn'+(on?' blue':''));if(m)m.forEach(x=>x.color.set(on?C.blue:C.grey))};
  function paint(sum){
   lf.set('Start fresh<i>'+(cfg.every?'every '+cfg.every+' rounds':'never')+'</i>','pill btn'+(cfg.every?' blue':''));
   item(lt,'Total'+(sum===undefined?'':' '+sum),cfg.total,coinM);item(lo,'Waiting order',cfg.order);item(lp,'Old pages',cfg.past,[oldM]);
-  env.color.set(cfg.order?'#8fabff':'#ffffff');
+  env.color.set(cfg.order?C.sky:C.white);
  }
  const copy=()=>({every:cfg.every,total:cfg.total,order:cfg.order,past:cfg.past});
  function clear(){id++;things.forEach(g.remove);things=[];machine.lamp('ok');machine.face.color.set(C.blue);lm.set('Machine','');ln.set('','num none');ui.out(null)}
@@ -87,7 +87,7 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
    if(stack.length>LIMIT){for(const x of stack)g.tint(x.m,C.red,250);if(!await rest(600))return;ui.out({...r,rounds:n,read:0});onSent(copy(),r);return}
    // an order arrives and waits, just before a fresh start
    if(i===(r.fresh||n-1)){
-    letter=g.group(-5,1,-.5);const m=g.mat('#8fabff');letter.m=m;g.box(letter,.9,.14,.62,.04,m,0,0,0);g.box(letter,.5,.03,.07,.01,g.mat('#8a94a6'),0,.09,0);things.push(letter);
+    letter=g.group(-5,1,-.5);const m=g.mat(C.sky);letter.m=m;g.box(letter,.9,.14,.62,.04,m,0,0,0);g.box(letter,.5,.03,.07,.01,g.mat(C.mute),0,.09,0);things.push(letter);
     if(!await go(letter,[PX-1.6,1.4,PZ+.6],380,.8)||!await rest(200))return;
    }
    if(cfg.every&&i%cfg.every===0&&i<n){

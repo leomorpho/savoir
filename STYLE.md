@@ -40,11 +40,29 @@ Nobody can judge the size of a card in advance. Make a good guess, then let the 
 ## On the board
 
 - Green worked. Red failed. White is waiting. Amber is too many. Blue is a setting you can change. Colours have no other meaning. When two people or items must be told apart, give each its own colour, such as purple and cyan.
-- Tap a thing to change it. A label must never look like a button.
+- Settings are levers under the board: an icon, a name, the present value and one dot per value. Moving one changes something on the board at once, before any run. Tap a thing on the board itself only when the thing *is* the setting; it then carries a small turning arrow. A label must never look like a button.
 - Show the cause, not a word for it: things move, pile up, fall off or get lost. Anonymous cubes and boxes of text teach nothing.
-- Keep words to a minimum: about six labels beside the settings, one to four words each. Put them clear of objects, or they vanish in dark mode.
+- Use a thing or an icon instead of a word when nobody has to guess: a clock, a lock, a flag. For an idea that no icon clearly shows, keep the word.
+- Keep words to a minimum: about six labels, one to four words each. Put them clear of objects, or they vanish in dark mode.
 - The result line says what happened in this run. A ✓ never stands before something that reads as a failure, unless the task asked for that failure.
 - It has to work on a small phone, in light and dark mode.
+
+## The parts to build from
+
+Look here before you draw something. What only one card needs stays in that card; when a second card wants it, move it here.
+
+| File | What it gives |
+|---|---|
+| `cards/theme.js` | **the look**: every colour, the material, the light, corners, motion, and the look of labels, levers and the button. Another style is another version of this one file; `THEME=<file> ./check.sh <deck>` tries one |
+| `cards/stage.js` | the board: camera, clock, movement (`move`, `hop`, `shake`, `tint`), basic shapes (`slab`, `rack`, `person`, `ball`, `disc`, `link`) and `label` |
+| `cards/parts.js` | props: `brick`, `tile`, `database`, `page`, `clock`, `flag`, `padlock`, `cross`, `meter`, and `badge` for an icon on the board |
+| `cards/icons.js` | the icon set. `icons` in a deck's `deck.js` says which lever name gets which icon |
+| `cards/act.js` | `staged`, the engine of most models: levers, one run at a time, a clean board after each change, and a small pop of whatever a lever changed |
+| `cards/levers.js` | the levers alone, for a board with its own engine |
+
+A model never writes a colour as a number. It uses a name from `C`, such as `C.blue` or `C.mute`, so that one change in `theme.js` reaches every card.
+
+A board is cut to the height its scene needs. If a run ends lower than the scene before it, export `room` from `model.js`: the extra part of the board's height.
 
 ## Format `interactive/1`
 

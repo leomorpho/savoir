@@ -1,20 +1,19 @@
 import {C} from '../../../../cards/stage.js';
 import {staged} from '../../../../cards/act.js';
+import {brick} from '../../../../cards/parts.js';
 import {experiment} from '../../storage.js';
 export function simulate(c){
  const {a,b}=c,lost=a===0&&b!==1;
  return {ok:!lost,text:lost?'Both saved; one increment vanished':'Both increments survive',lost,final:lost?11:12};
 }
-const spec={"controls": [["Save rule", ["replace value", "atomic add", "version and retry"]], ["Read timing", ["both read first", "second reads later", "both edit long"]]], "button": "Run the sequence", "real": "Treat a failed version check as a request to reread and recompute, rather than retrying the same stale replacement."};
+const spec={"controls": [["Save rule", ["replace value", "atomic add", "version and retry"]], ["Read timing", ["both read first", "second reads later", "both edit long"]]], "button": "Run", "real": "Treat a failed version check as a request to reread and recompute, rather than retrying the same stale replacement."};
 spec.tasks={fix:{q:s=>`Both requests read ten before either saves. Preserve both increments ${s.v===0?"without an application reread":"while detecting stale application work before replacing the value"}.`,ok:(r,c)=>{const s=c;return c.b===0&&c.a===s.v+1},why:s=>`An atomic add uses the stored value. A version check refuses stale work and recomputes it after rereading.`},break:{q:s=>`Lose one increment even though both saves succeed. Have ${s.v===0?"both readers start together":"both editors work for a long time"}.`,ok:(r,c)=>{const s=c;return c.a===0&&c.b===(s.v===0?0:2)},why:s=>`Both programs compute eleven. Replacing the row twice stores eleven twice; it never combines the increments.`}};
-export const {tasks,figures,button,result}=experiment(spec,simulate);
+export const {tasks,figures,button,result,controls}=experiment(spec,simulate);
 // ---scene
-const controls=spec.controls.map(([name,values],i)=>({key:i?'b':'a',name,values,at:[i?2.6:-2.6,0,4.9]}));
-const box=(k,x,y,z,w,h,d,col)=>{const o=k.group(x,y,z);o.m=k.mat(col);k.box(o,w,h,d,.05,o.m,0,0,0);return o};
 // The stored counter is a base of ten with one block per added increment; each block has its adder's colour.
-const WHO=['#8b5cf6','#06b6d4'],OLD='#8a94a6',SX=[-3.2,3.2],SZ=-2.2,PZ=.4,CZ=2,TOP=i=>1.25+i*.55;
-const block=(k,x,y,z,col)=>box(k,x,y,z,1.3,.46,.9,col);
-const dots=(k,x,y,z,n)=>[0,1,2].slice(0,n).map(i=>box(k,x+i*.3,y,z,.2,.2,.2,C.dark));
+const WHO=[C.purple,C.cyan],OLD=C.mute,SX=[-3.2,3.2],SZ=-2.2,PZ=.4,CZ=2,TOP=i=>1.25+i*.55;
+const block=(k,x,y,z,col)=>brick(k,x,y,z,1.3,.46,.9,col);
+const dots=(k,x,y,z,n)=>[0,1,2].slice(0,n).map(i=>brick(k,x+i*.3,y,z,.2,.2,.2,C.dark));
 // a copy taken away: the base, the increments it already had, and in the version rule the version it was read at
 function copy(k,x,y,z,n,cols,stamp){
  const o=k.group(x,y,z),add=(dx,dy,w,h,col)=>k.box(o,w,h,.8,.05,k.mat(col),dx,dy,0);
@@ -24,15 +23,15 @@ function copy(k,x,y,z,n,cols,stamp){
  return o;
 }
 function draw(k,c){
- box(k,0,.5,SZ,2,1,1.4,OLD);
+ brick(k,0,.5,SZ,2,1,1.4,OLD);
  const people=[0,1].map(i=>k.person(SX[i],PZ,i&&c.b===1?C.white:WHO[i]));
  k.label('Ann',SX[0],2.3,PZ,'');k.label('Ben',SX[1],2.3,PZ,'');
  const count=k.label('stored 10',0,0,SZ+1.5,'pill');
  // how long each one works on the copy
- const bars=SX.map(x=>{const w=c.b===2?2.6:.9;return box(k,x,.08,CZ+1.1,w,.14,.25,C.dark)});
+ const bars=SX.map(x=>{const w=c.b===2?2.6:.9;return brick(k,x,.08,CZ+1.1,w,.14,.25,C.dark)});
  const own=c.a===1?SX.map((x,i)=>block(k,x,.25,CZ,WHO[i])):[];
  let ver=[];
- if(c.a===2){box(k,-2,.35,SZ,1.2,.7,.5,C.white);ver=dots(k,-2.3,.45,SZ+.3,1);k.label('version',-2,0,SZ+1,'')}
+ if(c.a===2){brick(k,-2,.35,SZ,1.2,.7,.5,C.white);ver=dots(k,-2.3,.45,SZ+.3,1);k.label('version',-2,0,SZ+1,'')}
  return {people,count,bars,own,ver};
 }
 async function act(k,c,{people,count,bars,own,ver}){

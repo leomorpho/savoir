@@ -1,5 +1,6 @@
 """uv run --with genanki --with markdown python build.py <deck>   ->   build/<deck>/<deck>.apkg   (run `pnpm install` once first)"""
 import json
+import os
 import re
 import subprocess
 import sys
@@ -63,7 +64,7 @@ class Deck:
     def build(self):
         import genanki
         self.out.mkdir(parents=True, exist_ok=True)
-        subprocess.run([HERE / "node_modules/.bin/esbuild", "cards/card.js", f"--alias:#deck={self.dir.resolve() / 'deck.js'}", f"--define:VERSION={self.version}",
+        subprocess.run([HERE / "node_modules/.bin/esbuild", "cards/card.js", f"--alias:#deck={self.dir.resolve() / 'deck.js'}", f"--alias:#theme={(HERE / os.environ.get('THEME', 'cards/theme.js')).resolve()}", f"--define:VERSION={self.version}",
                         "--minify", "--target=safari15,chrome87", "--log-level=warning", "--bundle", "--format=iife", f"--global-name={self.lab}",
                         "--legal-comments=eof", f"--outfile={self.out / self.js}"], check=True, cwd=HERE)
         front, back, css = self.templates()

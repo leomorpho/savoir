@@ -18,7 +18,7 @@ Anything that starts after the confirmation now gets a later stamp. Better clock
 
 Some systems instead pair the clock with a counter, so that a cause never gets a later stamp than its effect.
 
-![Two clock ranges share one horizontal time scale and grid. Their red overlap marks times compatible with either event order. Narrower error or a larger event gap can separate them. A third bar shows whether confirmation waits until the uncertainty bound has passed instead of confirming while its timestamp might still be future.](lab:trace)
+![Two clocks each time one event, but only to within an error. The error is drawn as a band around the reading, and both bands are laid on one ruler. Where they overlap, either event may have been first, and that part turns red. A flag then confirms the second event, either at once or after the pointer for the present time has passed the end of its band. The learner sets the clock error, the gap between the events and the waiting.](lab:trace)
 
 ## In Google Cloud Spanner
 

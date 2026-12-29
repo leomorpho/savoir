@@ -67,7 +67,7 @@
    "q": "A replica receives a reply before the question it answers. What prevents an impossible view?",
    "a": "Send dependency context and hold the reply until its cause is available.",
    "why": "Carry dependency context and hold an early effect until its cause arrives. Eventual agreement alone does not protect intermediate views.",
-   "see": "Numbered event blocks show the order in which a question and reply arrive, what the reader can see immediately, and the final matching copy. A waiting slot hides a reply whose cause is missing. Changing arrival order, dependency context, or hold-back policy reveals how eventual agreement can coexist with an earlier orphan reply."
+   "see": "A question and its reply, two sheets from two people, travel to one reader’s screen. The reply may arrive first. It can carry a small tag that names the question, and the reader’s side can have a waiting shelf. Only with both does an early reply rest on the shelf until its question is there. Otherwise it stands alone on the screen for a while and the reader is confused. The learner sets the arrival order, the tag and the shelf."
   },
   {
    "id": "cause-first-hands-break",
@@ -76,7 +76,7 @@
    "q": "A replica has the dependency context for a reply, but displays every message on arrival. The reply reaches it before the question. What can readers see?",
    "a": "The reply appears without its question until the question arrives.",
    "why": "Dependency metadata only identifies the cause. The display rule must also hold an early effect until that cause is available.",
-   "see": "Numbered event blocks show the order in which a question and reply arrive, what the reader can see immediately, and the final matching copy. A waiting slot hides a reply whose cause is missing. Changing arrival order, dependency context, or hold-back policy reveals how eventual agreement can coexist with an earlier orphan reply."
+   "see": "A question and its reply, two sheets from two people, travel to one reader’s screen. The reply may arrive first. It can carry a small tag that names the question, and the reader’s side can have a waiting shelf. Only with both does an early reply rest on the shelf until its question is there. Otherwise it stands alone on the screen for a while and the reader is confused. The learner sets the arrival order, the tag and the shelf."
   }
  ]
 }

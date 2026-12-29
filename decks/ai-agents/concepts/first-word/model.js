@@ -8,18 +8,17 @@ export function outcome(c){const {x,y,caseId}=c;
 const {bottleneck,base}=stretches(caseId),t=base.map((n,i)=>i===x?1:n),first=t[0]+t[1],last=first+t[2];return {ok:x===bottleneck&&y===1,steps:['Queue '+t[0]+' → read '+t[1]+' → write '+t[2],y?'First chunk visible at '+(first+1):'All text withheld until '+last,'Last word at '+last+' illustrative units'],end:x!==bottleneck?'Dominant delay still remains':!y?'Right fix; first chunk still withheld':'Fix targets the measured delay'};
 }
 export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
-export const {tasks,figures,button,result}=interactive(spec,simulate);
+export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
 // The road is time: each stretch is as long as that part takes. The flag stands where the first word reaches the reader.
-const U=.8,X0=-4.5,Z=-.7,RZ=2.5,TONE=['#8a94a6','#aebfe8','#d9b98c'];
-const controls=['x','y'].map((key,i)=>({key,name:spec.controls[i].label,values:spec.controls[i].values,at:[i?2.6:-2.6,0,4.9]}));
+const U=.8,X0=-4.5,Z=-.7,RZ=2.5,TONE=[C.mute,C.pale,C.wood];
 function draw(k,{caseId}){
  const {base}=stretches(caseId);
- k.rack(0,-3.8,'#8a94a6',{n:1,w:1.6});k.label('Model',0,2.2,-3.8,'');
+ k.rack(0,-3.8,C.mute,{n:1,w:1.6});k.label('Model',0,2.2,-3.8,'');
  const road=TONE.map(c=>k.slab(0,Z,1,1.3,c));
  const names=['queue','reading','writing'].map(n=>k.label(n,0,0,0,''));
  // the others in the queue, the pages of the prompt, the time slots of writing
  const items=base.map((n,i)=>Array.from({length:n},()=>{
-  if(i===0)return k.ball(0,.55,Z,'#59606c',.3);
+  if(i===0)return k.ball(0,.55,Z,C.off,.3);
   const o=k.group(0,.22,Z);o.m=k.mat(C.white);k.box(o,i===1?.25:.5,i===1?.9:.12,i===1?.9:.7,.05,o.m,0,i===1?.45:.06,0);return o;
  }));
  const place=len=>{let at=X0;len.forEach((n,i)=>{
@@ -28,8 +27,8 @@ function draw(k,{caseId}){
   const mid=at+n*U/2;names[i].at(Math.max(-4.1,Math.min(2.6,mid)),0,i===1?Z+2.2:Z+1.25);at+=n*U})};
  place(base);
  const me=k.ball(X0-.1,1.15,Z,C.white,.3);
- k.person(4.2,RZ,'#8a94a6');k.label('you',-1.8,.2,RZ,'');
- k.slab(.9,RZ,3.8,1,'#aebfe8');
+ k.person(4.2,RZ,C.mute);k.label('you',-1.8,.2,RZ,'');
+ k.slab(.9,RZ,3.8,1,C.pale);
  return {base,items,place,me};
 }
 async function act(k,c,{base,items,place,me}){
@@ -49,7 +48,7 @@ async function act(k,c,{base,items,place,me}){
  for(let u=0;u<last;u++){
   if(u<t[0]){const o=items[0][u];k.move(o,[0,.7,-3.8],ms*2,.8)}
   await k.move(me,[xAt(u+1),1.15,Z],ms);
-  if(u>=t[0]&&u<first)k.tint(items[1][u-t[0]].m,'#8a94a6',120);
+  if(u>=t[0]&&u<first)k.tint(items[1][u-t[0]].m,C.mute,120);
   if(u>=first){
    const upto=Math.round((u-first+1)/t[2]*4);
    for(;done<upto;done++){

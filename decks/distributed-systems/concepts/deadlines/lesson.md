@@ -16,7 +16,7 @@ Each service must check it: stop when it runs out, cancel its own calls, and not
 
 So there are two limits: one for **each try**, so a stuck try can be abandoned, and one for **the whole job**, so retries end.
 
-![Nested call bars, a retry bar, and a child-work bar share a caller cutoff. Fresh per-call limits extend beyond that boundary; a shared deadline shortens them. Checking remaining time removes a retry that cannot fit. Propagating cancellation stops the final bar when the caller’s useful budget ends.](lab:trace)
+![A customer waits while three services call each other. A bar beside each one shows the time it may still use. With fresh limits every service starts with a full bar; with a shared deadline each gets only what is left. When the customer’s bar is empty they leave. The learner sets the budget, what happens at expiry and whether a retry checks the time, and sees which services keep working for nobody.](lab:trace)
 
 ## In Temporal
 

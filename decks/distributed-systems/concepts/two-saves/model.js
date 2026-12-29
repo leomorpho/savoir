@@ -49,24 +49,24 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
  const cfg={order:s.order,crash:s.crash,recv:s.recv},lock=open?'':s.lock;
  const APP=[-3.5,-2.6],DB=[-3.2,1.1],Q=[.3,-1.5],RELAY=[.3,1.3],WH=[3.6,-2.5],OUT=[3.6,.4],CR=[-.1,-4.1];
  let id=0,made=[];
- const app=g.rack(...APP,'#aebfe8'),wh=g.rack(...WH,'#8a94a6'),relay=g.rack(...RELAY,'#aebfe8',{w:1.3,n:1});
- g.slab(...DB,3.2,2.4,'#dde5ee');g.slab(...OUT,2.4,1.9,'#dde5ee');g.slab(...Q,2.6,.9,'#aeb8c8',.3);
+ const app=g.rack(...APP,C.pale),wh=g.rack(...WH,C.mute),relay=g.rack(...RELAY,C.pale,{w:1.3,n:1});
+ g.slab(...DB,3.2,2.4,C.mist);g.slab(...OUT,2.4,1.9,C.mist);g.slab(...Q,2.6,.9,C.steel,.3);
  const frame=g.slab(DB[0],DB[1],3,2.1,C.blue,.25);
- const sw=g.group(CR[0],0,CR[1]),sm=g.mat('#8a94a6');g.box(sw,1.3,.3,.9,.1,g.mat(C.white),0,.15,0);const lever=g.box(sw,.5,.34,.55,.1,sm,-.3,.42,0);
+ const sw=g.group(CR[0],0,CR[1]),sm=g.mat(C.mute);g.box(sw,1.3,.3,.9,.1,g.mat(C.white),0,.15,0);const lever=g.box(sw,.5,.34,.55,.1,sm,-.3,.42,0);
  const appL=g.label('',APP[0]+.3,3.05,APP[1]),dbL=g.label('',DB[0],0,DB[1]+1.95),qL=g.label('Message queue',Q[0],1,Q[1]),relayL=g.label('',RELAY[0],0,RELAY[1]+1.55),whL=g.label('',WH[0]-.3,3.05,WH[1]),outL=g.label('',OUT[0],0,OUT[1]+1.5),crL=g.label('',CR[0],2.3,CR[1]);
  const pill=(on,fixed)=>'pill '+(fixed?'off':'btn'+(on?' blue':''));
  function paint(){
   appL.set('Program<i>'+(lock==='order'?'outbox, fixed':{db:'save, then send',msg:'send, then save',outbox:'with outbox'}[cfg.order])+'</i>',pill(cfg.order==='outbox',lock==='order'));
   whL.set('Warehouse<i>'+(lock==='recv'?'skips, fixed':cfg.recv==='skip'?'skips repeats':'ships each one')+'</i>',pill(cfg.recv==='skip',lock==='recv'));
   crL.set('Crash<i>'+{none:'none',first:'after step 1',sent:'after send'}[cfg.crash]+'</i>','pill btn');
-  lever.position.x=cfg.crash==='none'?-.3:.3;sm.color.set(cfg.crash==='none'?'#8a94a6':'#343b48');
+  lever.position.x=cfg.crash==='none'?-.3:.3;sm.color.set(cfg.crash==='none'?C.mute:C.down);
   relay.visible=frame.visible=cfg.order==='outbox';
   relayL.set(cfg.order==='outbox'?'Relay':'',cfg.order==='outbox'?'':'none');dbL.set('Database<i>empty</i>','');outL.set('Parcels<i>none</i>','');
  }
  function clear(){id++;made.forEach(g.remove);made=[];app.up();relay.up();ui.out(null)}
  function set(c){Object.assign(cfg,c);clear();paint()}
  const add=o=>{made.push(o);return o};
- const doc=p=>{const o=add(g.group(...p));g.box(o,.85,.14,1.15,.04,o.m=g.mat(C.white),0,.07,0);for(let k=0;k<3;k++)g.box(o,.55,.02,.08,.01,g.mat('#8a94a6'),0,.15,-.3+k*.28);return o};
+ const doc=p=>{const o=add(g.group(...p));g.box(o,.85,.14,1.15,.04,o.m=g.mat(C.white),0,.07,0);for(let k=0;k<3;k++)g.box(o,.55,.02,.08,.01,g.mat(C.mute),0,.15,-.3+k*.28);return o};
  const letter=p=>{const o=add(g.group(...p));g.box(o,1,.16,.7,.04,o.m=g.mat(C.white),0,.08,0);for(const d of [-1,1]){const f=g.box(o,.58,.03,.07,.01,g.mat(C.dark),d*.23,.17,-.1);f.rotation.y=d*.5}return o};
  const APPOUT=[APP[0]+.3,1,APP[1]+1],DOC=[DB[0]-.7,.3,DB[1]],ROW=[DB[0]+.7,.3,DB[1]];
  async function run(){

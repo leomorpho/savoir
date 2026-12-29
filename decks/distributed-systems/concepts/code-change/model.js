@@ -55,18 +55,18 @@ const HX=-3.1,CX=.6,GX=4,Z=i=>-1.75+i*1.65,CHANGE={mid:'check added',swap:'steps
 export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
  const cfg={change:s.change,protect:s.protect,run:s.run};
  let id=0,things=[];
- for(const x of [HX,CX])g.slab(x,.75,3.25,6.6,'#dfe3eb',.1);
- const oldRack=g.rack(GX,1.5,'#8a94a6',{w:1.3,n:1}),gate=g.group(GX,0,1.7),post=g.disc(GX,0,1.7,.6,.18,'#c9ced8');
- g.box(gate,.14,1,.14,.04,g.mat('#8a94a6'),0,.5,0);
+ for(const x of [HX,CX])g.slab(x,.75,3.25,6.6,C.mist,.1);
+ const oldRack=g.rack(GX,1.5,C.mute,{w:1.3,n:1}),gate=g.group(GX,0,1.7),post=g.disc(GX,0,1.7,.6,.18,C.grey);
+ g.box(gate,.14,1,.14,.04,g.mat(C.mute),0,.5,0);
  for(const d of [-1,1])g.box(gate,.9,.16,.16,.05,g.mat(C.blue),d*.33,1.1,0).rotation.z=d*.6;
- const lh=g.label('',HX,.4,-4),lc=g.label('',CX,.4,-4),lg=g.label('',GX,0,3.1);
+ const lh=g.label('',HX,.4,-4),lc=g.label('',CX,.4,-4),lg=g.label('',GX,0,4.5);
  const stepTags=[...Array(4)].map(()=>g.label('',HX,0,0,'none')),codeTags=[...Array(4)].map(()=>g.label('',CX,0,0,'none')),lw=g.label('',HX,0,0,'none');
  const copy=()=>({...cfg});
  let rows=[],codeRows=new Map();
  function card(x,z,color){const c=g.group(x,.1,z);g.box(c,2.95,.28,1.3,.1,c.m=g.mat(color),0,.14,0);things.push(c);return c}
- function clock(x,z){const c=g.group(x,.1,z);c.m=g.mat('#ffffff');g.box(c,.8,.16,.8,.4,c.m,0,.08,0);g.box(c,.07,.05,.32,.02,g.mat(C.dark),0,.18,-.12);g.box(c,.24,.05,.07,.02,g.mat(C.dark),.09,.18,0);things.push(c);return c}
+ function clock(x,z){const c=g.group(x,.1,z);c.m=g.mat(C.white);g.box(c,.8,.16,.8,.4,c.m,0,.08,0);g.box(c,.07,.05,.32,.02,g.mat(C.dark),0,.18,-.12);g.box(c,.24,.05,.07,.02,g.mat(C.dark),.09,.18,0);things.push(c);return c}
  function place(tag,x,z,text){tag.at(x,.45,z);tag.set(text,'on2')}
- function history(i,text){const c=card(HX,Z(i),'#ffffff');place(stepTags[i],HX,Z(i),text);rows[i]=c;return c}
+ function history(i,text){const c=card(HX,Z(i),C.white);place(stepTags[i],HX,Z(i),text);rows[i]=c;return c}
  function paint(){
   things.forEach(g.remove);things=[];rows=[];codeRows=new Map();
   [...stepTags,...codeTags,lw].forEach(t=>t.set('','none'));
@@ -75,7 +75,7 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
   const w=clock(HX-.55,Z(r.history.length));rows.wait=w;lw.at(HX+.55,.2,Z(r.history.length));lw.set('waits','on2');
   NEW[cfg.change].forEach((step,i)=>{
    if(step==='wait'){codeRows.set(step,clock(CX,Z(i)));return}
-   const fresh=OLD[i]!==step;codeRows.set(step,card(CX,Z(i),fresh?'#aebfe8':'#ffffff'));place(codeTags[i],CX,Z(i),step);codeRows.get(step).tag=codeTags[i];
+   const fresh=OLD[i]!==step;codeRows.set(step,card(CX,Z(i),fresh?C.pale:C.white));place(codeTags[i],CX,Z(i),step);codeRows.get(step).tag=codeTags[i];
   });
   lh.set('History<i>run began '+(cfg.run==='before'?'before':'after')+'</i>','pill btn');
   lc.set('New code<i>'+CHANGE[cfg.change]+'</i>','pill btn');
@@ -92,7 +92,7 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
    if(c.protect==='old'){g.hop(oldRack)}else g.hop(gate);
    for(const [step,card] of codeRows){
     const i=OLD.indexOf(step);
-    if(i<0){g.tint(card.m,'#c9ced8',300);g.move(card,[CX+2,.1,card.position.z],450,.8);card.tag.set('<s>'+step+'</s>','on2');card.tag.at(CX+2,.45,card.position.z);continue}
+    if(i<0){g.tint(card.m,C.grey,300);g.move(card,[CX+2,.1,card.position.z],450,.8);card.tag.set('<s>'+step+'</s>','on2');card.tag.at(CX+2,.45,card.position.z);continue}
     g.move(card,[CX,.1,Z(i)],450,.5);if(card.tag)card.tag.at(CX,.45,Z(i));
    }
    if(!await rest(700))return;
@@ -111,7 +111,7 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
    g.tint(rows.wait.m,C.green);g.hop(rows.wait);if(!await rest(350))return;
    // past the wait the run goes on for real: new steps are recorded
    for(const step of r.next){
-    const i=r.history.length+1,other=codeRows.get(step),made=card(CX,Z(i),'#ffffff');
+    const i=r.history.length+1,other=codeRows.get(step),made=card(CX,Z(i),C.white);
     g.tint(other.m,C.green);await g.move(made,[HX,.1,Z(i)],550,1);if(!live())return;
     g.tint(made.m,C.green);place(stepTags[i-1],HX,Z(i),step+(c.protect==='guard'?' ◆':''));
     if(!await rest(200))return;

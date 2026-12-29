@@ -49,10 +49,9 @@ export const spec={
 spec.run=simulate;
 spec.breaks=(r,c)=>c.v1===0&&(c.variant===0?c.v0===1&&c.v2===1:c.v0===0&&c.v2===0);
 const model=traceModel(spec);
-export const {tasks,figures,button,result,settings}=model;
+export const {tasks,figures,button,result,settings,controls}=model;
 // The worker hands a parcel to the outside and writes a receipt in its book. The crash falls between the two, or after both.
-const WX=-1,WZ=.3,BX=-3.4,BZ=1.1,SX=2.9,GREY='#8a94a6',PALE='#aebfe8';
-const controls=spec.controls.map((c,i)=>({key:'v'+i,name:c.name,values:c.values,at:[[-3.7,0,3.7][i],0,4.9],size:[3.4,2]}));
+const WX=-1,WZ=.3,BX=-3.4,BZ=1.1,SX=2.9,GREY=C.mute,PALE=C.pale;
 // what flow.js handed to ui.out: the run, and whether it did what the round asked
 const done=c=>{const r=simulate(c);r.achieved=tasks.fix.solved(c,c);return r};
 function parcel(k,x,y,z,id){const o=k.group(x,y,z);o.m=k.mat(C.white);k.box(o,.75,.6,.75,.08,o.m,0,0,0);if(id)k.box(o,.16,.64,.79,.02,k.mat(C.dark),0,0,0);return o}

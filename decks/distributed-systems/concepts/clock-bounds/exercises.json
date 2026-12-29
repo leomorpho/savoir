@@ -67,7 +67,7 @@
    "q": "What does overlapping clock uncertainty mean, and when can a timestamped write safely be confirmed?",
    "a": "Overlapping ranges cannot establish order. Confirm only after the assigned timestamp is certainly in the past.",
    "why": "Only disjoint ranges establish real-time order. Waiting until the assigned timestamp is certainly past makes confirmation safe for later starts.",
-   "see": "Two clock ranges share one horizontal time scale and grid. Their red overlap marks times compatible with either event order. Narrower error or a larger event gap can separate them. A third bar shows whether confirmation waits until the uncertainty bound has passed instead of confirming while its timestamp might still be future."
+   "see": "Two clocks each time one event, but only to within an error. The error is drawn as a band around the reading, and both bands are laid on one ruler. Where they overlap, either event may have been first, and that part turns red. A flag then confirms the second event, either at once or after the pointer for the present time has passed the end of its band. The learner sets the clock error, the gap between the events and the waiting."
   },
   {
    "id": "clock-bounds-hands-break",
@@ -76,7 +76,7 @@
    "q": "Clock A places an event in [9, 11] and clock B places another in [10, 12]. Can those ranges prove which event happened first?",
    "a": "No. The ranges overlap, so either real order remains possible.",
    "why": "Each timestamp names a range of possible real times. Sorting the displayed center values discards the uncertainty that makes the order ambiguous.",
-   "see": "Two clock ranges share one horizontal time scale and grid. Their red overlap marks times compatible with either event order. Narrower error or a larger event gap can separate them. A third bar shows whether confirmation waits until the uncertainty bound has passed instead of confirming while its timestamp might still be future."
+   "see": "Two clocks each time one event, but only to within an error. The error is drawn as a band around the reading, and both bands are laid on one ruler. Where they overlap, either event may have been first, and that part turns red. A flag then confirms the second event, either at once or after the pointer for the present time has passed the end of its band. The learner sets the clock error, the gap between the events and the waiting."
   }
  ]
 }

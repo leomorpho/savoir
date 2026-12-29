@@ -53,29 +53,29 @@ export function result(r,s,opts,span){
  return span(r.stuck>2?'many':'','<b>'+r.stuck+'</b> stuck for good')+(r.done&&!s.hidden?span('',names[r.hang]+(r.back?' came back':' stays down')):'')
   +(r.done?span(down.length?'bad':'good',down.length?'✗ '+list(down)+' lost requests':vital.length>1?'✓ The others never stopped':'✓ '+names[vital[0]]+' never stopped'):'');
 }
-const WAIT='#aab2c0',STUCK='#4a5264';
+const WAIT=C.steel,STUCK=C.down;
 export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
  const X=[-3.5,0,3.5],RZ=-3.3,WZ=-.5,SZ=2.6,cfg={own:s.own,timeout:s.timeout,hang:s.hang,pick:s.pick,busy:s.busy,ends:s.ends},hidden=s.hidden&&!open;
  let id=0,made=[];
- const nodes=X.map(x=>g.rack(x,RZ,'#aebfe8'));
- g.slab(-1.45,WZ,6.9,1.5,'#aab5c8',.14);
- const pool=g.slab(3.65,WZ,2.6,1.5,'#aab5c8',.14);
+ const nodes=X.map(x=>g.rack(x,RZ,C.pale));
+ g.slab(-1.45,WZ,6.9,1.5,C.steel,.14);
+ const pool=g.slab(3.65,WZ,2.6,1.5,C.steel,.14);
  const men=[0,1,2,3,4,5].map(i=>g.person(0,WZ,WAIT));
  const spot=w=>cfg.own>=0&&w>3?3.05+(w-4)*1.2:-4.35+w*1.16;
- X.forEach(x=>g.slab(x,SZ,3.1,.7,'#aab5c8',.1));
- g.disc(-4.15,0,4.4,.78,.1,'#8a94a6');
- const clock=g.disc(-4.15,.1,4.4,.64,.1,'#ffffff'),hand=g.box(clock,.09,.06,.5,.02,g.mat(C.dark),0,.24,-.18);
+ X.forEach(x=>g.slab(x,SZ,3.1,.7,C.steel,.1));
+ g.disc(-4.15,0,4.4,.78,.1,C.mute);
+ const clock=g.disc(-4.15,.1,4.4,.64,.1,C.white),hand=g.box(clock,.09,.06,.5,.02,g.mat(C.dark),0,.24,-.18);
  g.label('Answers over time',1.6,0,3.75,'name');
  const pills=X.map(x=>g.label('',x,2.85,RZ,'')),own=g.label('',3.65,0,.65,''),shared=g.label('',-2,0,.85,'name'),timer=g.label('',-1.85,0,4.5,'');
  function paint(){
   pills.forEach((p,i)=>{
    const mark=hidden?cfg.pick===i:cfg.hang===i,can=hidden||s.kind!=='fix'||s.risky.includes(i)&&s.risky.length>1;
    p.set(names[i]+'<i>'+(hidden?(mark?'suspect':'?'):mark?'hangs':'answers')+'</i>','pill '+(mark?(hidden?'btn blue':'bad'+(can?' btn':'')):can?'btn':''));
-   nodes[i].face.color.set(mark&&!hidden?'#343b48':'#aebfe8');nodes[i].lamp(mark&&!hidden?'bad':'ok');
+   nodes[i].face.color.set(mark&&!hidden?C.down:C.pale);nodes[i].lamp(mark&&!hidden?'bad':'ok');
   });
   own.set('Own pool<i>'+(cfg.own<0?'nobody':names[cfg.own])+'</i>','pill '+(hidden?'off':'btn'+(cfg.own<0?'':' blue')));
   timer.set('Timeout<i>'+(cfg.timeout?'5 seconds':'none')+'</i>','pill '+(hidden?'off':'btn'+(cfg.timeout?' blue':'')));
-  shared.set('Shared: '+(cfg.own<0?6:4)+' workers');hand.visible=cfg.timeout;pool.m.color.set(cfg.own<0?'#aab5c8':'#8fb0ff');
+  shared.set('Shared: '+(cfg.own<0?6:4)+' workers');hand.visible=cfg.timeout;pool.m.color.set(cfg.own<0?C.steel:C.sky);
   men.forEach((m,w)=>{m.position.x=spot(w);m.scale.setScalar(.8)});
  }
  function clear(){id++;made.forEach(g.remove);made=[];men.forEach(m=>m.m.color.set(WAIT));ui.out(null)}
@@ -92,11 +92,11 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
     if(c.w===undefined){tile(c.i,c.nth,false);continue}
     const from=[spot(c.w),1.55,WZ],ball=add(g.ball(...from,C.white,.17));
     if(c.stuck){
-     men[c.w].m.color.set(STUCK);line[c.w]=add(g.link([from[0],WZ-.3],[X[c.i]+(c.w-2.5)*.22,RZ+.8],'#4a5264',.09));
+     men[c.w].m.color.set(STUCK);line[c.w]=add(g.link([from[0],WZ-.3],[X[c.i]+(c.w-2.5)*.22,RZ+.8],C.down,.09));
      g.move(ball,[X[c.i]+(c.w-2.5)*.22,.35,RZ+1],ms*.8,.7).then(()=>g.remove(ball),()=>{});tile(c.i,c.nth,false);
     }else g.move(ball,[X[c.i],1,RZ+.9],ms*.4,.6).then(()=>g.move(ball,from,ms*.4,.6)).then(()=>{g.remove(ball);tile(c.i,c.nth,true)},()=>{});
    }
-   if(t===BACK&&!hidden&&cfg.ends===undefined){nodes[cfg.hang].lamp('ok');g.tint(nodes[cfg.hang].face,'#aebfe8');pills[cfg.hang].set(names[cfg.hang]+'<i>back again</i>','pill green')}
+   if(t===BACK&&!hidden&&cfg.ends===undefined){nodes[cfg.hang].lamp('ok');g.tint(nodes[cfg.hang].face,C.pale);pills[cfg.hang].set(names[cfg.hang]+'<i>back again</i>','pill green')}
    ui.out(facts());
    await g.wait(t===BACK?ms*2:ms);if(me!==id)return;
   }

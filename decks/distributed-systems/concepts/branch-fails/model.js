@@ -50,16 +50,15 @@ export const spec={
 spec.run=simulate;
 spec.breaks=(r,c)=>c.v0===(c.variant?1:0)&&c.v1===1&&c.v2===1;
 const model=traceModel(spec);
-export const {tasks,figures,button,result,settings}=model;
+export const {tasks,figures,button,result,settings,controls}=model;
 // Four branches at their desks: one fails, one is still writing, one is done, one has sent without hearing back.
-const X=[-3.5,-1.15,1.15,3.5],DZ=-1.6,OZ=1.4,GREY='#8a94a6',PALE='#aebfe8';
-const controls=spec.controls.map((c,i)=>({key:'v'+i,name:c.name,values:c.values,at:[[-3.7,0,3.7][i],0,4.9],size:[3.4,2]}));
+const X=[-3.5,-1.15,1.15,3.5],DZ=-1.6,OZ=1.4,GREY=C.mute,PALE=C.pale;
 // what flow.js handed to ui.out: the run, and whether it did what the round asked
 const done=c=>{const r=simulate(c);r.achieved=tasks.fix.solved(c,c);return r};
 function letter(k,x,y,z,col,w=1){const o=k.group(x,y,z);o.m=k.mat(col);k.box(o,w,.14,.8,.04,o.m,0,0,0);k.box(o,w*.6,.04,.1,.01,k.mat(GREY),0,.09,-.1);return o}
 function draw(k,c){
  const people=X.map(x=>k.person(x,DZ-1.3,GREY));
- X.forEach(x=>k.slab(x,DZ,1.7,1.1,'#d8dde6',.7));
+ X.forEach(x=>k.slab(x,DZ,1.7,1.1,C.mist,.7));
  X.forEach(x=>k.slab(x,OZ,1.7,1.3,PALE));
  const bad=letter(k,X[0],.8,DZ,C.white),half=letter(k,X[1]-.25,.8,DZ,C.white,.5);
  const sent=letter(k,X[2],.34,OZ,C.green),unsure=letter(k,X[3],.34,OZ,C.gold);

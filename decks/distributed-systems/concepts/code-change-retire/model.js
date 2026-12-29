@@ -4,7 +4,7 @@ import {traceModel} from '../../flow.js';
 export function simulate(c){const {v0:a,v1:b,v2:d,variant=0}=c;
 const needsOpen=!a,needed=!a||!b,remove=variant?d===1:d!==2,tooSoon=needed&&remove,ok=variant?!!a&&!!b&&d===1:!a&&!b&&d===2;
  const summary=tooSoon?(needsOpen?'Waking run finds code gone':'Saved history cannot replay'):variant?(d===2?'Safe, but old code lingers':d===0?'Safe, but marker still kept':needed?'Nothing lost: replay still works':'Old path and marker retired'):d===2?(needed?'Waiting run can still replay':'Safe, but old code lingers'):'Safe, but no run waits';
- return {ok,summary,steps:[{name:'Old run',text:a?'closed':'may wake',bad:false},{name:'History',text:b?'no longer kept':'can replay',bad:false},{name:'New code',text:tooSoon?'replay fails':remove?'replay safe':'both paths kept',bad:tooSoon}]};
+ return {ok,fine:!tooSoon,summary,steps:[{name:'Old run',text:a?'closed':'may wake',bad:false},{name:'History',text:b?'no longer kept':'can replay',bad:false},{name:'New code',text:tooSoon?'replay fails':remove?'replay safe':'both paths kept',bad:tooSoon}]};
 }
 export const spec={
  "controls": [
@@ -50,10 +50,9 @@ export const spec={
 spec.run=simulate;
 spec.breaks=(r,c)=>c.variant===0?c.v0===0&&c.v1===0&&c.v2===0:c.v0===1&&c.v1===0&&c.v2===1;
 const model=traceModel(spec);
-export const {tasks,figures,button,result,settings}=model;
+export const {tasks,figures,button,result,settings,controls}=model;
 // A sleeping run, its saved history, and the code it would need when it wakes or is replayed.
-const BX=-2.9,BZ=-1,HZ=1.6,SX=[.9,3.2],SZ=-1.9,GREY='#8a94a6',PALE='#aebfe8';
-const controls=spec.controls.map((c,i)=>({key:'v'+i,name:c.name,values:c.values,at:[[-3.7,0,3.7][i],0,4.9],size:[3.4,2]}));
+const BX=-2.9,BZ=-1,HZ=1.6,SX=[.9,3.2],SZ=-1.9,GREY=C.mute,PALE=C.pale;
 // what flow.js handed to ui.out: the run, and whether it did what the round asked
 const done=c=>{const r=simulate(c);r.achieved=tasks.fix.solved(c,c);return r};
 // old code is a cube, the marker a disc: a history shows the shape it needs
@@ -68,10 +67,10 @@ function draw(k,c){
  k.slab(BX,BZ,2.8,1.3,PALE,.5);k.slab(BX-1.15,BZ,.5,1.1,C.white,.75);
  let sleeper=null;
  if(!a){sleeper=k.person(BX+.9,BZ,GREY);sleeper.rotation.z=Math.PI/2;sleeper.position.y=.95}
- k.slab(BX,HZ,1.8,1.3,'#d8dde6');
+ k.slab(BX,HZ,1.8,1.3,C.mist);
  let card=null;
  if(!b){card=k.group(BX,.34,HZ);card.m=k.mat(C.white);k.box(card,1.4,.14,1,.05,card.m,0,0,0);card.add(piece(k,variant,0,.3,0,GREY,.55))}
- k.slab(2.05,SZ,4.3,1.5,'#d8dde6',.5);
+ k.slab(2.05,SZ,4.3,1.5,C.mist,.5);
  const code=SX.map((x,i)=>piece(k,i,x,.85,SZ,C.dark));
  k.label(a?'run finished':'sleeping run',BX,2.2,BZ,'');k.label(b?'history expired':'saved history',BX,0,HZ+1.15,'');
  k.label('old path',SX[0],2.7,SZ,'');k.label('marker',SX[1],2.7,SZ,'');

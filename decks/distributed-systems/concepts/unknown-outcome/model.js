@@ -6,16 +6,15 @@ export function simulate(c){const done=c.a===1,pending=c.a===2,query=c.b===1;
   :c.b===0?['One booking, but only by luck','Done twice under two IDs','Two operations now race'][c.a]:['Gave up: nothing was done','Gave up, but it was done','Gave up while still running'][c.a];
  return {states:['timeout',done?'already committed':pending?'still executing':'not started',query?(done?'existing receipt':pending?'wait on operation':'retry same identity'):c.b===0?(done?'duplicate effect possible':'new operation races'):'may drop real work'],done,pending,query,note}}
 const spec={controls:[["Failure point", ["request lost", "reply lost", "still working"]], ["Recovery", ["retry new ID", "query stable ID", "assume failure"]]],sim:simulate,rounds:[{q:s=>`The caller timed out because ${s.v?'the reply was lost after commit':'the request was lost before arrival'}. Reconcile using the original identity, rather than assuming the timeout proves failure.`,ok:(c,r)=>c.a===(c.v?1:0)&&r.query,why:"Use a stable operation identity to query or safely retry the same operation. A timeout did not undo the first effect."},{q:s=>`A ${s.v?'booking':'payment'} is still running after the caller times out. Reconcile that operation instead of launching another.`,ok:(c,r)=>r.pending&&r.query,why:"A stable identity lets recovery discover ongoing work. Retrying with a fresh identity may race the original operation."}],real:"An operation identity connects recovery to the original uncertain outcome."};
-export const {tasks,figures,button,result}=network(spec);
+export const {tasks,figures,button,result,controls}=network(spec);
 // The caller, a road there and a road back, and the service with the ledger of what it really did. A lost message drops into a hole.
-const GO=-1.3,BACK=.5,LZ=1.9,HX=-.6,SX=3.1,TX=[2.45,3.75],GREY='#8a94a6';
-const controls=spec.controls.map(([name,values],i)=>({key:'ab'[i],name,values,at:[i?2.6:-2.6,0,4.9]}));
+const GO=-1.3,BACK=.5,LZ=1.9,HX=-.6,SX=3.1,TX=[2.45,3.75],GREY=C.mute;
 function draw(k,c){
- k.link([-3,GO],[2.3,GO],'#b9c2d0',.6);k.link([-3,BACK],[2.3,BACK],'#b9c2d0',.6);
+ k.link([-3,GO],[2.3,GO],C.steel,.6);k.link([-3,BACK],[2.3,BACK],C.steel,.6);
  // arrowheads: requests go right, replies come back left
  for(const x of [-1.9,.8])for(const [z,way] of [[GO,1],[BACK,-1]])for(const side of [-1,1]){const a=k.group(x,.1,z+side*.11);a.rotation.y=side*way*.7;k.box(a,.36,.03,.09,.01,k.mat(GREY),0,0,0)}
  const you=k.person(-3.7,-.2,GREY),rack=k.rack(SX,-1.6);
- k.slab(SX,LZ,3,1.7,'#aebfe8');
+ k.slab(SX,LZ,3,1.7,C.pale);
  if(c.a<2)k.disc(HX,0,c.a?BACK:GO,.55,.16,C.dark);
  const gear=k.disc(SX,rack.top,-1.6,.5,.3,C.gold);k.box(gear,1.2,.14,.14,.05,k.mat(C.white),0,.37,0);gear.visible=c.a===2;
  const state=k.label('waiting',-3.7,2.6,-.2,'pill');

@@ -59,9 +59,9 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
  const cfg={clock:s.clock,message:s.message,order:s.order},locked=k=>!open&&(s.lock||[]).includes(k);
  let id=0,things=[];
  g.slab(1.1,AZ,7,1.2);g.slab(1.1,BZ,7,1.2);
- g.rack(-3.9,AZ,'#8a94a6',{w:1.4,n:1});const rackB=g.rack(-3.9,BZ,C.blue,{w:1.4,n:1});
- const sheet=g.slab(1.35,LZ,6.6,1.5,'#ffffff',.12);
- const line=g.link([AX,AZ+.3],[BX,BZ-.3],'#8fabff',.28);line.position.y=.27;
+ g.rack(-3.9,AZ,C.mute,{w:1.4,n:1});const rackB=g.rack(-3.9,BZ,C.blue,{w:1.4,n:1});
+ const sheet=g.slab(1.35,LZ,6.6,1.5,C.white,.12);
+ const line=g.link([AX,AZ+.3],[BX,BZ-.3],C.sky,.28);line.position.y=.27;
  const la=g.label('',-3.9,2.25,AZ),lb=g.label('',-3.9,0,BZ+1.45),lm=g.label('',-.4,.2,-1.6),ll=g.label('',-3.8,.2,LZ+.55);
  const ea=g.label('',AX,1.45,AZ),eb=g.label('',BX,1.45,BZ),slots=SLOT.map(x=>g.label('',x,1.3,LZ));
  g.label('Real time →',4.1,.3,AZ,'pill');
@@ -84,7 +84,7 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
   // true time runs left to right: the marker shows when things really happen
   const now=g.group(-2.6,0,(AZ+BZ)/2);g.box(now,.09,.09,BZ-AZ+1.3,.03,g.mat(C.dark),0,.3,0);things.push(now);
   if(!await go(now,[AX,0,now.position.z],500))return;
-  const a=block(AX,2.2,AZ,'#aebfe8');if(!await go(a,[AX,.22,AZ],300))return;
+  const a=block(AX,2.2,AZ,C.pale);if(!await go(a,[AX,.22,AZ],300))return;
   ea.set(n[0]+'<i>'+show(c.order,r.a)+'</i>','pill');
   if(!await rest(350))return;
   if(c.message){
@@ -92,14 +92,14 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
    if(!await go(ball,[BX,.8,BZ],750,1))return;g.remove(ball);
    if(!await go(now,[BX,0,now.position.z],200))return;
   }else if(!await go(now,[BX,0,now.position.z],700))return;
-  const b=block(BX,2.2,BZ,'#c9ced8');if(!await go(b,[BX,.22,BZ],300))return;
+  const b=block(BX,2.2,BZ,C.grey);if(!await go(b,[BX,.22,BZ],300))return;
   eb.set(n[1]+'<i>'+show(c.order,r.b)+'</i>','pill');
   if(!await rest(600))return;
   // the log takes a copy of each, in the order it believes
   const both=r.says==='neither',order=r.says==='B'?[b,a]:[a,b];
   const made=[];
   for(const [i,from] of order.entries()){
-   const isA=from===a,x=both?1.35+(i?.62:-.62):SLOT[i],copyOf=block(from.position.x,.25,from.position.z,isA?'#aebfe8':'#c9ced8');made.push(copyOf);
+   const isA=from===a,x=both?1.35+(i?.62:-.62):SLOT[i],copyOf=block(from.position.x,.25,from.position.z,isA?C.pale:C.grey);made.push(copyOf);
    if(!await go(copyOf,[x,.12,LZ],500,1.4))return;
    if(!both)slots[i].set((i?'2nd: ':'1st: ')+n[isA?0:1],'pill');
    if(!await rest(150))return;

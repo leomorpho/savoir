@@ -50,10 +50,10 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
  const cfg={limit:s.limit,fate:s.fate,resume:s.resume,pause:s.pause,due:s.due},lock=open?'':s.lock;
  const MZ=-4.1,AZ=-1.2,BZ=2.9,U=.27,X=t=>-1.55+t*U,Q=-.6;
  let id=0,made=[];
- const monitor=g.rack(-4.1,MZ,'#8a94a6',{w:1.3}),a=g.person(-4.3,AZ-.6,'#aebfe8'),b=g.person(-4.3,BZ-.6,'#aebfe8');
- for(const z of [AZ,BZ])g.slab((X(0)+X(24))/2,z,X(24)-X(0)+.2,.9,'#dde5ee',.1);
+ const monitor=g.rack(-4.1,MZ,C.mute,{w:1.3}),a=g.person(-4.3,AZ-.6,C.pale),b=g.person(-4.3,BZ-.6,C.pale);
+ for(const z of [AZ,BZ])g.slab((X(0)+X(24))/2,z,X(24)-X(0)+.2,.9,C.mist,.1);
  for(const p of [a,b])p.scale.setScalar(.8);
- const track=g.slab(0,MZ,1,.6,C.white,.18),fill=g.slab(0,MZ,1,.62,'#8a94a6',.22),due=g.group(X(cfg.due),0,1);
+ const track=g.slab(0,MZ,1,.6,C.white,.18),fill=g.slab(0,MZ,1,.62,C.mute,.22),due=g.group(X(cfg.due),0,1);
  g.box(due,.1,.34,4.6,.04,g.mat(C.dark),0,.17,0);
  const monL=g.label('',-2.3,.6,MZ),aL=g.label('',-3.25,0,AZ+.65),bL=g.label('',-3.25,0,BZ+.65),dueL=g.label('Due at '+cfg.due+' min',Math.min(X(cfg.due),3.9),0,4.3),quietL=g.label('',1.3,1.3,MZ);
  const wide=(o,len,from)=>{o.scale.x=Math.max(.01,len);o.position.x=from+len/2};
@@ -63,7 +63,7 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
   monL.set('Monitor<i>waits '+limits[cfg.limit]+' min</i>','pill btn');
   aL.set('Worker A<i>'+(cfg.fate==='die'?'will die':'will pause '+cfg.pause+' min')+'</i>','pill btn');
   bL.set('Worker B<i>'+(cfg.resume==='report'?'from last report':'starts over')+(lock==='resume'?', fixed':'')+'</i>',pill(cfg.resume==='report',lock==='resume'));
-  wide(track,limits[cfg.limit]*U,Q);quiet(0);a.m.color.set('#aebfe8');b.m.color.set('#aebfe8');fill.m.color.set('#8a94a6');
+  wide(track,limits[cfg.limit]*U,Q);quiet(0);a.m.color.set(C.pale);b.m.color.set(C.pale);fill.m.color.set(C.mute);
  }
  function clear(){id++;made.forEach(g.remove);made=[];ui.out(null)}
  function set(c){Object.assign(cfg,c);clear();paint()}
@@ -84,12 +84,12 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
    const beatA=aWorks&&(t<=LAST?t%2===0:t>wake&&(t-wake)%2===1),beatB=bWorks&&(t-o.bStart)%2===0;
    if(beatA&&!(given&&o.replaced)||beatB){const z=beatB?BZ:AZ,m=g.ball(X(t),.8,z,C.white,.17);made.push(m);g.move(m,[-3.8,1.6,MZ],330,.6).then(()=>g.remove(m),()=>{});heard=t}
    if(!given)quiet(t-heard);
-   if(t===STOP){a.m.color.set(paused?C.white:'#59606c');aL.set('Worker A<i>'+(paused?'frozen':'dead')+'</i>','pill'+(paused?'':' bad'));g.shake(a);if(await stop(500))return}
+   if(t===STOP){a.m.color.set(paused?C.white:C.off);aL.set('Worker A<i>'+(paused?'frozen':'dead')+'</i>','pill'+(paused?'':' bad'));g.shake(a);if(await stop(500))return}
    if(o.replaced&&t===o.bStart){
     given=true;fill.m.color.set(C.red);quietL.set('Gives job to B','pill bad');g.shake(monitor);g.hop(b);
     bL.set('Worker B<i>'+(o.bFrom?'from part '+(o.bFrom+1):'from part 1')+'</i>','pill');if(await stop(800))return;
    }
-   if(paused&&t===wake+1){a.m.color.set('#aebfe8');aL.set('Worker A<i>awake again</i>',o.replaced?'pill bad':'pill green');g.hop(a);if(await stop(o.replaced?700:350))return}
+   if(paused&&t===wake+1){a.m.color.set(C.pale);aL.set('Worker A<i>awake again</i>',o.replaced?'pill bad':'pill green');g.hop(a);if(await stop(o.replaced?700:350))return}
    ui.out({t});
   }
   ui.out({t:o.done,o});onSent({...cfg},o);

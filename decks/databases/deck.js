@@ -51,3 +51,13 @@ export const models={
 export const games=[];
 export const rules={};
 export const questions={};
+// The picture on each lever, by its name (cards/icons.js).
+export const icons={
+ 'Save rule':'page','Read timing':'clock','Read path':'route','Matches':'search','Before confirmation':'check','After confirmation':'bolt',
+ 'Outer clock':'clock','Source changes':'wrench','Related rows':'list','Lookup index':'search','Confirmation':'check','Failure':'bolt',
+ 'Key includes':'key','Page varies by':'people','Keep indexes':'list','Waiting-job index':'queue','Sorted-file merging':'layers','Workload':'gauge',
+ 'Fill rule':'door','Reader returns':'undo','Protection':'lock','Second writer':'person','Index order':'list','Search':'search','Wanted key':'key',
+ 'After maybe':'eye','Confirm after':'check','Failure point':'bolt','Change waits':'clock','Report ends':'flag','Statistics':'gauge',
+ 'Extra index':'list','Incoming files':'page','Merge capacity':'layers','Cache real reads':'copies','Missing names':'ban','Read source':'database',
+ 'Report view':'eye','Continue with':'flag','List changes':'mix','Full scan':'search','Healthy other copy':'copies','Disk layout':'layers',
+};

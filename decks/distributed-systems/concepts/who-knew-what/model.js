@@ -3,9 +3,9 @@ import {staged} from '../../../../cards/act.js';
 import {network} from "../../network.js";
 export function simulate(c){const causal=c.a!==0,track=c.b===1;return {causal,track,note:track?(causal?'The later edit replaced the older':'Both edits kept as a conflict'):c.b===2?'Both edits were thrown away':causal?'Larger number won without checking':'Larger number erased one edit'}}
 const spec={controls:[["Before edit", ["both saw old", "phone saw laptop", "laptop saw phone"]], ["Conflict rule", ["larger number", "track seen versions", "discard both"]]],sim:simulate,rounds:[{q:s=>`A laptop and phone edited version ${s.v?'7':'4'} independently. Keep their conflict instead of letting the larger number erase an unseen edit.`,ok:(c,r)=>r.track&&!r.causal,why:"Neither edit saw the other. Version metadata that records what was seen identifies concurrency; a single larger number cannot."},{q:s=>`The ${s.v?'laptop must replace the phone':'phone must replace the laptop'} safely. Establish the needed knowledge before editing, and choose a rule that checks it.`,ok:(c,r)=>r.track&&c.a===(c.v?2:1),why:"A later edit may replace an earlier one when it actually saw it. The direction of knowledge, rather than numeric order, establishes that relation."}],real:"Causal metadata distinguishes a successor from concurrent changes."};
-export const {tasks,figures,button,result}=network(spec);
+export const {tasks,figures,button,result,controls,judge}=network(spec);
 // Each device keeps one pile per writer: the laptop's edits (violet) and the phone's (teal). A pile says what that copy has seen.
-const X=[-2.8,2.8],Z=-.9,INK=['#7b61d1','#0fa3b1'],NEUTRAL='#8a94a6';
+const X=[-2.8,2.8],Z=-.9,INK=[C.purple,C.cyan],NEUTRAL=C.mute;
 function draw(k,c){
  const body=k.mat(C.white),screen=i=>k.mat(INK[i]);
  const lap=k.group(X[0],0,-3.4);k.box(lap,2.1,.16,1.3,.07,body,0,.08,0);k.box(lap,2.1,1.3,.14,.07,body,0,.8,-.6);k.box(lap,1.8,1.05,.05,.02,screen(0),0,.82,-.51);
@@ -41,8 +41,7 @@ async function act(k,c,{notes,block}){
   const new_=2-c.a,old=1-new_;await drop(old,NEUTRAL);late(old,'replaced','off');await paint(new_,C.green);tag(new_,'saw both: keep','green');
  }else{await Promise.all([paint(0,C.green),paint(1,C.green),k.hop(notes[0]),k.hop(notes[1])]);tag(0,'kept','green');tag(1,'kept','green')}
  await k.wait(400);
- return verdict(c);
+ return judge(c);
 }
-const controls=spec.controls.map(([name,values],i)=>({key:i?'b':'a',name,values,at:[i?2.6:-2.6,0,4.9]}));
-const verdict=c=>{const r=simulate(c);return {...r,ok:spec.rounds[c.mode||0].ok(c,r)}};
+export const room=0.15;   // the run ends lower than the scene before it
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);

@@ -6,14 +6,14 @@ const spec={controls:[["Dispatch", ["push", "pull one", "prefetch many"]], ["Que
 export const {tasks,figures,button,result}=network(spec);
 // Two workers and the line between them and the sender. The first job is slow, so the left worker never gets free.
 const X=[-3.1,3.1],WZ=-3.6,QZ=.9;
-const controls=[{key:'a',name:'Dispatch',values:spec.controls[0][1],at:[-2.6,0,4.9]},{key:'b',name:'Queue',values:spec.controls[1][1],at:[2.6,0,4.9]}];
+const controls=[{key:'a',name:'Dispatch',values:spec.controls[0][1]},{key:'b',name:'Queue',values:spec.controls[1][1]}];
 function draw(k,c){
  const racks=X.map(x=>k.rack(x,WZ));
  X.forEach(x=>k.slab(x,WZ+2,3.4,1));
- if(c.b!==2)k.slab(0,QZ,c.b===1?3.2:9.6,1,'#aebfe8');
+ if(c.b!==2)k.slab(0,QZ,c.b===1?3.2:9.6,1,C.pale);
  const job=(x,z,col=C.white)=>{const o=k.group(x,.55,z);o.m=k.mat(col);k.box(o,.6,.6,.6,.1,o.m,0,0,0);return o};
  const slow=job(X[0],WZ+1,C.gold);
- const words=[k.label('stuck on a slow job',X[0],2.3,WZ,''),k.label('free',X[1],2.3,WZ,'')];
+ const words=[k.label('stuck on a slow job',X[0],2.8,WZ,''),k.label('free',X[1],2.8,WZ,'')];
  return {racks,job,slow,words};
 }
 async function act(k,c,{racks,job,words}){
@@ -29,7 +29,7 @@ async function act(k,c,{racks,job,words}){
   if(c.a===2&&n<4){await give(o,0);continue}    // prefetch: the busy worker has already taken its handful
   if(waiting.length<room){waiting.push(o);await settle()}
   else if(!waiting.length&&n%2){await give(o,1)}
-  else{refused++;k.tint(o.m,'#8a94a6');await k.move(o,[4.7,.55,3.1],200);k.remove(o)}
+  else{refused++;k.tint(o.m,C.mute);await k.move(o,[4.7,.55,3.1],200);k.remove(o)}
   if(c.a===1&&waiting.length&&n%2){await give(waiting.shift(),1);await settle()}
  }
  if(held[0]){k.shake(racks[0]);words[0].set(held[0]+' stuck behind it','bad')}

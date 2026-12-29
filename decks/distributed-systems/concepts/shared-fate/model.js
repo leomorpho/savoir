@@ -3,9 +3,9 @@ import {staged} from '../../../../cards/act.js';
 import {network} from "../../network.js";
 export function simulate(c){const separated=c.a===1,staged=c.b!==0,capacity=c.b!==2;return {separated,staged,capacity,note:separated&&staged&&capacity?'One copy keeps serving':c.a===2?'Shared bug took both down':!staged?'Bad update took both down':separated?'Survivor overloaded, both down':'Power cut took both down'}}
 const spec={controls:[["Placement", ["same rack", "separate sites", "same software"]], ["Rollout", ["all at once", "staged", "staged, copies full"]]],sim:simulate,rounds:[{q:s=>`Survive both a site outage and a bad setting during ${s.v?'the evening':'the morning'} rollout. Keep one capable copy outside each failure.`,ok:(c,r)=>r.separated&&r.staged&&r.capacity,why:"Separate sites address physical failures. Staged rollout addresses shared configuration failures. The survivor also needs capacity."},{q:s=>`Two copies exist. Reproduce both failing together through ${s.v?'a shared deployment despite separate sites':'a shared rack despite a staged rollout'}.`,ok:(c,r)=>c.v?c.a===1&&c.b===0:c.a===0&&r.staged,why:"Separating one failure domain leaves others. Separate sites can share a broken rollout, while staged updates cannot protect two copies on a failed rack."}],real:"Redundancy must be evaluated against specific shared causes and the survivor\u2019s capacity."};
-export const {tasks,figures,button,result}=network(spec);
+export const {tasks,figures,button,result,controls,judge}=network(spec);
 // Two copies, each with four places for requests. Whatever they stand on or run is shared fate: a bad update, then a power cut.
-const X=[-2.6,2.6],Z=-2.4,LZ=-.5,NEUTRAL='#8a94a6';
+const X=[-2.6,2.6],Z=-2.4,LZ=-.5,NEUTRAL=C.mute;
 function draw(k,c){
  const one=c.a===0,full=c.b===2;
  const grounds=one?[k.slab(0,-1.6,9,3.8)]:X.map(x=>k.slab(x,-1.6,4,3.8));
@@ -38,7 +38,7 @@ async function act(k,c,{racks,grounds,soft,load,slot,bad,news}){
  if(up[0]||up[1]){
   const cut=c.a===0?[0,1]:[0];
   k.label('power cut',c.a?X[0]:0,3,Z,'pill off');
-  grounds.slice(0,1).forEach(s=>k.tint(s.m,'#59606c'));await Promise.all(cut.map(kill));
+  grounds.slice(0,1).forEach(s=>k.tint(s.m,C.off));await Promise.all(cut.map(kill));
   if(c.a===1){                             // the requests move to the other copy
    const base=load[1].length;
    await Promise.all(load[0].map((o,n)=>{const [x,,z]=slot(1,(base+n)%4),y=base+n>3?.7:.34;k.tint(o.m,c.b===2?C.gold:C.white);return k.move(o,[x,y,z],650,1.4)}));
@@ -48,8 +48,6 @@ async function act(k,c,{racks,grounds,soft,load,slot,bad,news}){
  await k.wait(200);
  if(up[1])k.label('still serving',X[1],3,Z,'pill green');else say('both down','bad');
  await k.wait(400);
- return verdict(c);
+ return judge(c);
 }
-const controls=spec.controls.map(([name,values],i)=>({key:i?'b':'a',name,values,at:[i?2.6:-2.6,0,4.9]}));
-const verdict=c=>{const r=simulate(c);return {...r,ok:spec.rounds[c.mode||0].ok(c,r)}};
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);

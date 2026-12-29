@@ -49,20 +49,20 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
  const PX=-.4,PZ=-.7,DX=3.2,DZ=-2.6;
  let id=0,cubes=[];
  g.link([PX,PZ],[DX,DZ]);
- const db=g.rack(DX,DZ,'#8a94a6',{w:2.2});
+ const db=g.rack(DX,DZ,C.mute,{w:2.2});
  // the cached copy: a sheet standing on a stand
- g.slab(PX,PZ,2.4,1.1,'#cdd4de');const sheet=g.group(PX,.22,PZ),paper=g.mat('#ffffff'),ink=g.mat('#8c94a3');
+ g.slab(PX,PZ,2.4,1.1,C.grey);const sheet=g.group(PX,.22,PZ),paper=g.mat(C.white),ink=g.mat(C.mute);
  g.box(sheet,1.7,2,.16,.07,paper,0,1,0);[1.6,1.2,.8].forEach((y,i)=>g.box(sheet,i?1.2:.8,.13,.04,.02,ink,0,y,.1));
  // the defence: nothing, a barrier, or a kept copy
- const DEFX=-3.7,pad=g.slab(DEFX,PZ,2,1.6,'#cdd4de'),barrier=g.group(DEFX,.22,PZ),kept=g.group(DEFX,.22,PZ),blue=g.mat(C.blue);
+ const DEFX=-3.7,pad=g.slab(DEFX,PZ,2,1.6,C.grey),barrier=g.group(DEFX,.22,PZ),kept=g.group(DEFX,.22,PZ),blue=g.mat(C.blue);
  g.box(barrier,.34,1,.34,.1,g.mat(C.dark),-.7,.5,0);g.box(barrier,1.6,.2,.2,.08,blue,.1,.95,0);
- g.box(kept,1.1,1.3,.14,.06,blue,0,.66,0);[.95,.65,.35].forEach(y=>g.box(kept,.75,.1,.04,.02,g.mat('#ffffff'),0,y,.09));
+ g.box(kept,1.1,1.3,.14,.06,blue,0,.66,0);[.95,.65,.35].forEach(y=>g.box(kept,.75,.1,.04,.02,g.mat(C.white),0,y,.09));
  const crowdAt=i=>[-2.2+(i%4)*1.05,.3,2+Math.floor(i/4)*.85];
  let crowd=[];
  const pageTag=g.label('',PX+.25,3.35,PZ,''),defTag=g.label('',DEFX,2.45,PZ,''),visTag=g.label('',-.6,0,4.2,''),dbTag=g.label('Database',DX,2.6,DZ,'pill');
  function fill(){
   crowd.forEach(g.remove);
-  crowd=Array.from({length:arrive[cfg.page]},(_,i)=>{const p=crowdAt(cfg.page==='quiet'?1.5:i),b=g.group(...p);b.m=g.mat('#ffffff');g.box(b,.55,.55,.55,.14,b.m,0,0,0);return b});
+  crowd=Array.from({length:arrive[cfg.page]},(_,i)=>{const p=crowdAt(cfg.page==='quiet'?1.5:i),b=g.group(...p);b.m=g.mat(C.white);g.box(b,.55,.55,.55,.14,b.m,0,0,0);return b});
  }
  function paint(expired){
   const cls=(k,on)=>'pill '+(fixed(k)?'off':'btn'+(on?' blue':''));
@@ -70,7 +70,7 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
   defTag.set('Defence<i>'+{none:'none',one:'one rebuilds',stale:'serve old copy'}[cfg.def]+(fixed('def')?', fixed':'')+'</i>',cls('def',cfg.def!=='none'));
   visTag.set('Visitors<i>'+(cfg.page==='popular'?'8 at once':'1 at a time')+'</i>',cls('page'));
   barrier.visible=cfg.def==='one';kept.visible=cfg.def==='stale';
-  paper.color.set(expired?'#8c94a3':'#ffffff');ink.color.set(expired?'#c9ced8':'#8c94a3');
+  paper.color.set(expired?C.mute:C.white);ink.color.set(expired?C.grey:C.mute);
  }
  function clear(){id++;cubes.forEach(g.remove);cubes=[];db.up();db.position.x=DX;dbTag.set('Database','pill');fill();ui.out(null)}
  function set(c){Object.assign(cfg,c);clear();paint()}

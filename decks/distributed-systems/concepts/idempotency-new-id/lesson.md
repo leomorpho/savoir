@@ -18,7 +18,7 @@ So either save the ID before the first try, or build it from things that will be
 
 Two different intentions need two different IDs. A customer may really buy the same thing twice. An ID made from the contents alone, item and price, would drop the second purchase. A customer number alone would allow only one, ever.
 
-![Numbered blocks show whether successive attempts carry equal or different IDs. The charge ledger counts effects when the service recognizes a repeat or treats it as new. A final purchase row distinguishes a genuinely new order: an overly broad customer ID suppresses it, while an order-and-step ID permits it.](lab:trace)
+![A buyer sends a purchase with a coloured tag to a shop, which keeps one charge per tag it knows. The answer to the first try is lost, so the buyer tries again. The learner chooses where the tag is kept, what it stands for and whether the buyer’s program crashes in between. A new tag on the retry causes a second charge. The same tag on a really new purchase makes the shop drop it. The book in front shows the charges.](lab:trace)
 
 ## In Temporal
 

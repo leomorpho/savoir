@@ -67,12 +67,12 @@ export function result(r,s,opts,span){
 export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
  const cfg={retry:s.retry,old:s.old,line:s.line,spike:s.spike,kind:s.kind};
  let id=0,made=[];
- const people=[[-4.5,-2.4],[-3.75,-1.6],[-4.6,-.9]].map(([x,z])=>g.person(x,z,'#aab2c0'));
- g.slab(-.15,-1.45,5.5,2.1,'#aab5c8',.14);
- const server=g.rack(3.9,-1.6,'#aebfe8',{w:1.5});
+ const people=[[-4.5,-2.4],[-3.75,-1.6],[-4.6,-.9]].map(([x,z])=>g.person(x,z,C.steel));
+ g.slab(-.15,-1.45,5.5,2.1,C.steel,.14);
+ const server=g.rack(3.9,-1.6,C.pale,{w:1.5});
  const gate=g.group(-.45,0,-1.45);g.box(gate,.14,.62,2.2,.04,g.mat(C.blue),0,.4,0);
  const CX=t=>-4.45+t*.47,CZ=2;
- g.slab(0,CZ,9.8,1,'#aab5c8',.12);
+ g.slab(0,CZ,9.8,1,C.steel,.12);
  g.box(g.group(CX(SPIKE),0,CZ),.44,.04,1.25,.01,g.mat(C.gold),0,.14,0);
  g.label('Spike',CX(SPIKE),0,3.2,'name');
  g.label('Columns: green answer used, red not<i>Grey in line: caller gave up</i>',0,0,4.45,'name');
@@ -83,7 +83,7 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
    old:'Server<i>'+(cfg.old==='drop'?'skips old ones':'works on all')+'</i>'};
   for(const key in tags){const locked=s.lock===key&&!open;tags[key].set(text[key],'pill '+(locked?'off':'btn'))}
   gate.visible=cfg.line!=='long';gate.position.x=2.3-(Math.min(holds[cfg.line],12)-.5)*.46;
-  server.face.color.set(cfg.old==='drop'?C.blue:'#aebfe8');people.forEach(p=>p.m.color.set(cfg.retry?C.blue:'#aab2c0'));
+  server.face.color.set(cfg.old==='drop'?C.blue:C.pale);people.forEach(p=>p.m.color.set(cfg.retry?C.blue:C.steel));
  }
  function clear(){id++;made.forEach(g.remove);made=[];ui.out(null)}
  function set(c){Object.assign(cfg,c);clear();paint()}
@@ -96,12 +96,12 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
   const gone=(b,to,c,time)=>{if(c)b.m.color.set(c);g.move(b,to,time,.6).then(()=>g.remove(b),()=>{})};
   for(let t=0;t<r.steps.length;t++){
    const e=r.steps[t];
-   e.sent.forEach((x,i)=>{const b=block(-3.9,1,-1.5,x.again?'#7f9cf0':C.white);
+   e.sent.forEach((x,i)=>{const b=block(-3.9,1,-1.5,x.again?C.sky:C.white);
     if(x.refused){if(i<8)g.move(b,[-1.1,1,-.4],ms*.5,.4).then(()=>gone(b,[-3.9,.4,-.4],C.red,ms*.6),()=>{});else g.remove(b)}else blocks.set(x.id,b)});
    for(const x of e.served){const b=blocks.get(x.id);blocks.delete(x.id);if(b)gone(b,[3.9,1,-.9],x.ok?C.green:C.red,ms*.8)}
-   for(const x of e.dropped){const b=blocks.get(x);blocks.delete(x);if(b)gone(b,[b.position.x,-.5,b.position.z],'#596273',ms*.7)}
+   for(const x of e.dropped){const b=blocks.get(x);blocks.delete(x);if(b)gone(b,[b.position.x,-.5,b.position.z],C.off,ms*.7)}
    e.queue.forEach((x,n)=>{const b=blocks.get(x);b.visible=n<72;g.move(b,spot(n),ms*.75)});
-   for(const x of e.stale)blocks.get(x).m.color.set('#596273');
+   for(const x of e.stale)blocks.get(x).m.color.set(C.off);
    paint(e.queue.length);
    e.served.forEach((x,i)=>{const c=block(CX(t),.34+i*.42,CZ,x.ok?C.green:C.red);wasted+=!x.ok&&!x.lost;g.tween(ms*.7,q=>c.scale.setScalar(.2+.8*q))});
    ui.out({line:e.queue.length,wasted});

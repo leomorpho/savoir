@@ -7,9 +7,8 @@ export function outcome(c){const {x,y,caseId}=c;
 const historical=caseId===1,fresh=x===2,correctDate=historical?x===1:fresh,exact=y===1;return {ok:correctDate&&exact,steps:[['Training snapshot','Last month’s archive','Current live source'][x],exact?'Requested exact ID found':'Similar item found; wrong ID',correctDate&&exact?'Evidence answers this question':!exact?'Answer belongs to another item':'Evidence from wrong date'],end:correctDate&&exact?'Identity and date both match':'Plausible fact, wrong record or date'};
 }
 export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
-export const {tasks,figures,button,result}=interactive(spec,simulate);
+export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
 // Three places to look, each with the asked part (square mark) and a look-alike (round mark). The bars are the price of that date.
-const controls=spec.controls.map((s,i)=>({key:i?'y':'x',name:s.label,values:s.values,at:[i?2.6:-2.6,0,4.9]}));
 const SX=[-3.5,0,3.5],SZ=-2.4;
 // (a box this thin cannot be round)
 const dot=(k,parent,r,m,y,z)=>{const d=k.disc(0,y,z,r,.08,C.dark);d.children[0].material=m;d.rotation.x=Math.PI/2;parent.add(d)};
@@ -21,7 +20,7 @@ function card(k,x,y,z,square,bars){
 const names=c=>c.caseId<2?['AB-17','AB-18']:['PLUS-A','PLUS-B'];
 function draw(k,c){
  k.rack(SX[0],SZ-.8,C.blue,{w:2.4,n:1});
- const book=k.group(SX[1],0,SZ-.5);for(const d of [-1,1])k.box(book,1.35,.16,1.5,.06,k.mat('#c9ced8'),d*.68,.14,0).rotation.z=d*.16;
+ const book=k.group(SX[1],0,SZ-.5);for(const d of [-1,1])k.box(book,1.35,.16,1.5,.06,k.mat(C.grey),d*.68,.14,0).rotation.z=d*.16;
  const shelf=k.group(SX[2],0,SZ-.5);for(const d of [-1.3,1.3])k.box(shelf,.14,1.5,.6,.04,k.mat(C.dark),d,.75,0);k.box(shelf,2.7,.16,.8,.05,k.mat(C.dark),0,.35,0);
  const tags=SX.map((x,i)=>[0,1].map(j=>{const o=card(k,x+(j?.65:-.65),i?1.15:1.75,SZ,!j,i+1>2?2:i+1);return o}));
  ['model memory','old catalogue','live catalogue'].forEach((t,i)=>k.label(t,SX[i],3.1,SZ,''));

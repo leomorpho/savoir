@@ -8,19 +8,20 @@ CLASH = r"""h=>{const L=[...h.querySelectorAll('.ltag')].filter(e=>e.textContent
  L.forEach(([t,a],i)=>{if(a.left<0||a.right>innerWidth)bad.push([t]);
   L.slice(i+1).forEach(([u,b])=>{const w=Math.min(a.right,b.right)-Math.max(a.left,b.left),h=Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top);
    if(w>2&&h>2&&w*h>.12*Math.min(a.width*a.height,b.width*b.height))bad.push([t,u])})});return bad}"""
-# Compare labels with the actual status text, rather than the full-width status container.
+# Labels against the levers and the words of the result. If a run ends lower than the scene before it, export `room` from its model.js.
 OUT_CLASH = r"""h=>{const out=h.querySelector('.labout');if(!out)return [];
  const status=[],walker=document.createTreeWalker(out,NodeFilter.SHOW_TEXT);let node;
  while(node=walker.nextNode()){if(!node.textContent.trim())continue;const range=document.createRange();range.selectNodeContents(node);
   for(const rect of range.getClientRects())status.push([node.textContent.trim(),rect])}
+ for(const e of h.querySelectorAll('.lever'))status.push(['lever '+e.getAttribute('aria-label'),e.getBoundingClientRect()]);
  const bad=[];
  for(const e of h.querySelectorAll('.ltag')){if(!e.textContent.trim()||getComputedStyle(e).display==='none')continue;
   const a=e.getBoundingClientRect();for(const [text,b] of status){
    const w=Math.min(a.right,b.right)-Math.max(a.left,b.left),height=Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top);
    if(w>2&&height>2)bad.push([e.innerText.replace(/\n/g,' '),text])}}
  return bad}"""
-# A word on the board must not be cut in two by a narrow label.
-CUT = r"""h=>{const bad=[];for(const e of h.querySelectorAll('.ltag')){if(getComputedStyle(e).display==='none')continue;
+# A word on the board or on a lever must not be cut in two, or be wider than its lever.
+CUT = r"""h=>{const bad=[];for(const e of h.querySelectorAll('.ltag,.lever')){if(getComputedStyle(e).display==='none'||(e.matches('.lever')&&e.scrollWidth>e.clientWidth+1&&bad.push(e.innerText)))continue;
  const w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT);let n;
  while(n=w.nextNode())for(const m of n.textContent.matchAll(/[\p{L}\p{N}]+/gu)){const r=document.createRange();r.setStart(n,m.index);r.setEnd(n,m.index+m[0].length);
   if(new Set([...r.getClientRects()].map(x=>Math.round(x.top))).size>1)bad.push(m[0])}}return bad}"""
@@ -55,7 +56,12 @@ def model_card_test(p, build, concept, q, a, tag):
             status_overlap = h.evaluate(OUT_CLASH)
             if status_overlap:
                 shot("status-clash")
-            assert not status_overlap, (concept, where, "labels cover status text", status_overlap)
+            assert not status_overlap, (concept, where, "labels cover a lever or the result", status_overlap)
+
+    def levers(box, where):
+        for b in box.locator(".lever").all():
+            assert b.locator("svg").count() == 1, (concept, where, "a lever without an icon: add it to icons in deck.js", b.inner_text())
+            assert b.locator(".lvdots .on").count() == 1, (concept, where, "no present value", b.inner_text())
 
     def play(box, where):
         """Press the one button and wait for the end: a finished run always shows a green or a red result."""
@@ -69,6 +75,7 @@ def model_card_test(p, build, concept, q, a, tag):
     fits("lesson")
     shot("lesson")
     for i in range(figs.count()):
+        levers(figs.nth(i), f"lesson model {i + 1}")
         play(figs.nth(i), f"lesson model {i + 1}")
     shot("lesson-played")
     for i in range(figs.count()):   # every setting can be touched, also in the middle of a run
@@ -118,7 +125,7 @@ def model_card_test(p, build, concept, q, a, tag):
 def model_cards_test(build, new_page, cards, themes, part=0, parts=1, only=None):
     """part and parts split the cards so that check.sh can run them side by side; only names a single concept."""
     hands_on = [c for c in build.concepts if json.loads((build.dir / "concepts" / c / "exercises.json").read_text()).get("format", "").startswith("interactive/")]
-    mine, n = [only] if only else hands_on[part::parts], 0
+    mine, n, bad = [only] if only else hands_on[part::parts], 0, []
     for night in themes:
         for concept, q, a in cards:
             if concept in mine:
@@ -128,8 +135,9 @@ def model_cards_test(build, new_page, cards, themes, part=0, parts=1, only=None)
                 p.set_default_timeout(8000)
                 try:
                     n += model_card_test(p, build, concept, q, a, "night" if night else "day")
-                except Exception:
+                except Exception as e:   # go on, so that one run shows every card that needs work
                     p.screenshot(path=str(build.out / f"{concept}-FAILED.png"), full_page=True)
-                    raise
+                    bad.append(f"{concept}: {str(e)[:300]}")
                 p.close()
+    assert not bad, "\n" + "\n".join(bad)
     print(len(mine), "hands-on cards,", n, "reviews by real taps")

@@ -39,10 +39,10 @@ export function result(r,s,opts,span){
 }
 const time=m=>'12:'+String(m).padStart(2,'0');
 export function board(g,ui,s,{onChange=()=>{}}={}){
- const cfg={merge:s.merge,same:s.same,skew:s.skew,first:s.first},SX=[-3.4,3.4],CZ=-1.5,MZ=1.2,PALE='#aebfe8',GREY='#7d8799';
+ const cfg={merge:s.merge,same:s.same,skew:s.skew,first:s.first},SX=[-3.4,3.4],CZ=-1.5,MZ=1.2,PALE=C.pale,GREY=C.mute;
  const racks=SX.map(x=>g.rack(x,-3.6,PALE,{n:1}));
  const wire=g.link([-2.3,-3.6],[2.3,-3.6],C.dark,.16),wall=g.box(g.group(0,0,-3.6),.18,1.1,1,.05,g.mat(C.dark),0,.55,0);
- SX.forEach(x=>g.slab(x,CZ,2.8,1.7));g.slab(0,MZ,4.4,1.7,'#bcc6d6');
+ SX.forEach(x=>g.slab(x,CZ,2.8,1.7));g.slab(0,MZ,4.4,1.7,C.steel);
  const heads=SX.map((x,i)=>g.label('',x,2.55,-3.6,'')),carts=SX.map(x=>g.label('',x,.1,-.25,'')),merged=g.label('',0,.1,2.45,'');
  const clocks=SX.map((x,i)=>{const d=g.disc(i?4.35:-4.35,.75,.9,.55,.16,C.white);d.rotation.x=Math.PI/2-.35;
   const hand=g.group(0,.2,0,d);g.box(hand,.09,.06,.42,.02,g.mat(C.dark),0,0,-.18);d.hand=hand;return d});

@@ -65,18 +65,18 @@ export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
  const cfg={id:s.id,save:s.save,fault:s.fault},lock=open?'':s.lock;
  const SHOP=[-3.8,-1.3],BANK=[1.3,-2.9],BOOK=[-.2,1.6],COIN=[3.5,1.6];
  let id=0,made=[];
- const shop=g.person(...SHOP,'#aebfe8');g.link([-3,-1.4],[.7,-2.6]);
- const bank=g.rack(...BANK,'#8a94a6');
+ const shop=g.person(...SHOP,C.pale);g.link([-3,-1.4],[.7,-2.6]);
+ const bank=g.rack(...BANK,C.mute);
  const plates=[g.slab(BOOK[0],BOOK[1],2.6,2),g.slab(COIN[0],COIN[1],2.6,2)],join=g.slab(1.65,1.6,6.4,2.4,C.blue,.14);
  const book=g.group(BOOK[0],.22,BOOK[1]);for(const d of [-1,1]){g.box(book,.9,.12,1.3,.04,g.mat(C.white),d*.47,.06,0);for(let k=0;k<4;k++)g.box(book,.6,.02,.07,.01,g.mat(C.grey),d*.47,.13,-.4+k*.27)}
- g.disc(COIN[0],.22,COIN[1],.82,.06,'#aebfe8');
+ g.disc(COIN[0],.22,COIN[1],.82,.06,C.pale);
  const shopL=g.label('',SHOP[0],2.7,SHOP[1]),bankL=g.label('',BANK[0],3,BANK[1]),bookL=g.label('',BOOK[0],1.35,BOOK[1]-.5),coinL=g.label('',COIN[0]+.2,1.45,COIN[1]-.5),saveL=g.label('',1.6,0,3.85),tag=g.label('',0,0,0,'none');
  const pill=(on,fixed)=>'pill '+(fixed?'off':'btn'+(on?' blue':''));
  function paint(){
   shopL.set('Shop<i>'+{none:'sends no ID',new:'new ID each try',same:'same ID again'}[cfg.id]+(lock==='id'?', fixed':'')+'</i>',pill(cfg.id==='same',lock==='id'));
   bankL.set('Bank<i>'+(cfg.fault==='reply'?'reply gets lost':'will crash once')+'</i>','pill btn');
   saveL.set((lock==='save'?'Fixed: ':'Bank saves: ')+{charge:'charge, then ID',note:'ID, then charge',one:'both in one step'}[cfg.save],pill(cfg.save==='one',lock==='save'));
-  join.visible=cfg.save==='one';plates.forEach(p=>p.m.color.set(cfg.save==='one'?'#e4eaf5':C.floor));
+  join.visible=cfg.save==='one';plates.forEach(p=>p.m.color.set(cfg.save==='one'?C.mist:C.floor));
  }
  const records=(keys,n)=>{bookL.set('Noted IDs<i>'+(keys.join(', ')||'none yet')+'</i>','');coinL.set('Charged<i>'+n+(n===1?' time':' times')+'</i>',n>1?'bad':'')};
  function clear(){id++;made.forEach(g.remove);made=[];tag.set('','none');bank.up();records([],0);ui.out(null)}

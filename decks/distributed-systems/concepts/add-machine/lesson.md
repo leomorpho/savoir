@@ -18,7 +18,7 @@ The number of partitions then limits how far you can grow, so choose it with roo
 
 Copying data loads the machines doing the copying. Add machines before they are nearly full.
 
-![Rows show key blocks grouped into machine bins A–D before and after adding a server. Remainder mapping scatters ownership changes; stable partitions move only the newcomer’s share. The final row shows whether the new owner actually has those copies. Copying and available headroom affect whether migration disrupts reads.](lab:trace)
+![Three machines hold three keys each, coloured by the machine that first had them. A fourth, empty machine joins. With the remainder rule most keys fly to another machine; with fixed partitions only two move, both to the new one. Without copying first, a moved key arrives as an empty place and a read finds nothing. Copying makes the machines work harder, so nearly full ones break down. The learner sets the rule, the copying and the spare room.](lab:trace)
 
 ## In Temporal
 

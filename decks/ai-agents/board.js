@@ -10,7 +10,8 @@ export function interactive(spec,simulate){
   answer:s=>({x:spec.cases[s.caseId].answer[0],y:spec.cases[s.caseId].answer[1]}),
   why:s=>spec.cases[s.caseId].why,real:spec.real
  }]));
- const figures={flow:{...make(()=>0,0)}},button='Run the scenario';
- function result(r,s,opts,span){return !r?span('dim','Change the settings, then inspect the run'):span(r.ok?'good':'bad',(r.ok?'✓ ':'✗ ')+r.end)}
- return {tasks,figures,button,result};
+ const figures={flow:{...make(()=>0,0)}},button='Run';
+ function result(r,s,opts,span){return !r?'':span(r.ok?'good':'bad',(r.ok?'✓ ':'✗ ')+r.end)}
+ const controls=spec.controls.map((c,i)=>({key:'xy'[i],name:c.label,values:c.values}));
+ return {tasks,figures,button,result,controls};
 }

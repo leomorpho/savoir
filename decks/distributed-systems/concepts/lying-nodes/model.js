@@ -48,16 +48,16 @@ export const spec={
 };
 spec.run=simulate;
 spec.breaks=(r,c)=>c.v0===2&&(c.variant===0?c.v1===1&&c.v2===0:c.v1===0&&c.v2===1);
-export const {tasks,figures,button,result,settings}=traceModel(spec);
+export const {tasks,figures,button,result,settings,controls,judge}=traceModel(spec);
 // Two candidates in two rooms. Voter C stands in the wall between them and is the deciding vote for both.
-const A=-3,B=3,Z=-1.2,INK=['#7b61d1','#0fa3b1'],NEUTRAL='#8a94a6';
+const A=-3,B=3,Z=-1.2,INK=[C.purple,C.cyan],NEUTRAL=C.mute;
 function draw(k,c){
- [A,B].forEach(x=>k.slab(x,-1.5,3.4,4.4,'#ccd4df',.12));
+ [A,B].forEach(x=>k.slab(x,-1.5,3.4,4.4,C.floor,.12));
  const wall=(z,d,h)=>{const g=k.group(0,0,z);k.box(g,.25,h,d,.05,k.mat(C.dark),0,h/2,0);return g};
  wall(-3.3,1.4,.6);wall(.4,1.6,c.v1?.15:.8);          // a low wall lets the two sides compare what they heard
  const cands=[A,B].map((x,i)=>{const p=k.person(x,Z,INK[i]);p.scale.setScalar(.85);k.label(['A','B'][i],x+(i?.9:-.9),1,Z,'num');return p});
- const voter=k.person(0,-1.45,c.v0===1?'#c9ced8':NEUTRAL);
- if(c.v0===2){voter.children[1].position.x=-.3;const h=k.group(0,0,0,voter);k.put(h,voter.children[1].geometry,k.mat('#ffe3cf'),.3,1.5,0)}
+ const voter=k.person(0,-1.45,c.v0===1?C.grey:NEUTRAL);
+ if(c.v0===2){voter.children[1].position.x=-.3;const h=k.group(0,0,0,voter);k.put(h,voter.children[1].geometry,k.mat(C.skin),.3,1.5,0)}
  if(c.v0===1){voter.scale.y=.6;voter.rotation.z=.35}
  k.label('voter C',0,2.5,-1.45,'');
  // each candidate has two of the two votes it needs in this tray: its own is in
@@ -86,8 +86,6 @@ async function act(k,c,{cands,voter,stop}){
  }else if(votes.length){await k.tint(crowns[0].m,C.green);say('A leads','green')}
  else say('nobody wins','off');
  await k.wait(500);
- return verdict(c);
+ return judge(c);
 }
-const controls=spec.controls.map(({name,values},i)=>({key:'v'+i,name,values,at:[(i-1)*3.8,0,4.9],size:[3.2,2]}));
-const verdict=c=>{const r=simulate(c);return {...r,achieved:c.target==='break'?spec.breaks(r,c):r.ok}};
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
