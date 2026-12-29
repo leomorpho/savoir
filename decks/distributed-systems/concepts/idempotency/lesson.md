@@ -10,6 +10,10 @@ A **transaction** is a group of changes that all happen or none do. Write the ke
 
 Save them separately and a crash between leaves a lie: an effect with no key, so the repeat acts again, or a key with no effect, so the work is never done.
 
+## The network does not do this for you
+
+A reliable connection removes duplicates only within itself. A second click, or a retry on a new connection, is a new request to it. Only the service that does the work can recognise the repeat.
+
 ## Checking first is not enough
 
 Two copies of a request can arrive together. Both look, find nothing, and both act.

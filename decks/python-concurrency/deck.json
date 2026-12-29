@@ -1,0 +1,16 @@
+{
+ "name": "Software::Distributed Systems::Python",
+ "version": 1,
+ "note_type": "Python Concurrency v1",
+ "note_type_id": 1500410555,
+ "deck_id": 1972386124,
+ "concepts": [
+  "py-not-started",
+  "py-await-race",
+  "py-first-error",
+  "py-thread-timeout",
+  "py-caught-cancel",
+  "py-threads-or-processes",
+  "py-lost-task"
+ ]
+}

@@ -8,7 +8,8 @@ They still work like Anki. The first time you see a card, it shows a one-page le
 
 | Deck | What you learn | State |
 |---|---|---|
-| [Distributed Systems](decks/distributed-systems) | how distributed systems fail, and what keeps them working | early: 56 cards, 1 of them fully hands-on, 51 text only for now |
+| [Distributed Systems](decks/distributed-systems) | how distributed systems fail, and what keeps them working | early: 62 cards, 1 of them fully hands-on, 57 text only for now |
+| [Python](decks/python-concurrency), an optional subdeck of Distributed Systems | what surprises people when a Python service does many things at once | early: 7 cards, text only for now |
 | [Databases](decks/databases) | how databases and caches keep, change and find data, and where they surprise you | early: 24 cards, text only for now |
 | [AI Agents](decks/ai-agents) | how programs built on language models work, fail and get attacked | early: 19 cards, text only for now |
 

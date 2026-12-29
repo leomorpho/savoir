@@ -1,0 +1,55 @@
+{
+ "format": "text/1",
+ "mistake": "asyncio has one thread, so there are no race conditions.",
+ "animation_todo": "Show two tasks and one shared number. The learner moves the await, adds a lock or runs a second process, steps through the turns and sees when the same item is taken twice.",
+ "exercises": [
+  {
+   "id": "pyrace-pay",
+   "type": "mcq",
+   "q": "A wallet in memory holds 100. Two tasks each check that it holds at least 80, then await a slow bank call, then subtract 80. They run at the same time. What can happen?",
+   "options": [
+    "The second is refused, as only one thread runs",
+    "The second is held back until the first has subtracted",
+    "Both pay, and the wallet ends below zero"
+   ],
+   "answer": 2,
+   "why": "While the first task awaits the bank, the second runs its check and still sees 100. One thread does not mean one request at a time."
+  },
+  {
+   "id": "pyrace-fix",
+   "type": "multi_select",
+   "q": "Tasks in one process reserve seats from a count in memory, with a slow payment to await. Which stop the last seat going twice?",
+   "options": [
+    "Check and subtract with no await between, then pay",
+    "Hold one shared asyncio.Lock over check, payment and subtraction",
+    "Give each request its own new asyncio.Lock for those steps",
+    "Lock only the line that subtracts, after the payment"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "The check and the change must be inseparable for all tasks. Private locks exclude nobody, and a late lock leaves the stale check."
+  },
+  {
+   "id": "pyrace-name",
+   "type": "find_error",
+   "q": "A signup handler shares one dictionary of taken names. Someone argues it is safe. One step is wrong. Which?",
+   "steps": [
+    "It checks that the name is not in the dictionary.",
+    "It then awaits a call that sends a welcome message.",
+    "No other task can run during that wait, so the name stays free.",
+    "It then writes the name into the dictionary."
+   ],
+   "wrong": 2,
+   "why": "The wait is exactly where other tasks get their turn. A second signup can pass the same check before the name is written."
+  },
+  {
+   "id": "pyrace-copies",
+   "type": "qa",
+   "q": "Four copies of a service each guard 'check stock in the database, then reserve' with an asyncio.Lock. The last item is still sold twice. Why, and what should change?",
+   "a": "Each process has its own lock, which only holds back its own tasks. Let the database enforce it: check and reserve in one step, or lock the row in a transaction.",
+   "why": "A lock works only among those who share it. The shared thing here is the database, so the rule belongs there."
+  }
+ ]
+}

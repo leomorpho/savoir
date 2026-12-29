@@ -1,0 +1,57 @@
+{
+ "format": "text/1",
+ "mistake": "The change with the higher number has seen the lower one, so it may replace it.",
+ "animation_todo": "Show two or three writers editing one item, each version carrying a small note of counters. The learner decides who syncs before writing, compares the notes, and contrasts this with a single number that overwrites.",
+ "exercises": [
+  {
+   "id": "knew-higher",
+   "type": "find_error",
+   "q": "A store numbers every save in order. One step of this reasoning is wrong. Which?",
+   "steps": [
+    "Ana and Ben both open version 4 of a document.",
+    "Ana saves, and her save becomes version 5.",
+    "Ben, who has not seen version 5, saves and gets version 6.",
+    "Version 6 is higher, so it already includes Ana's change."
+   ],
+   "wrong": 3,
+   "why": "The number only records the order in which saves arrived. Ben started from version 4, so nothing of Ana's is in his save, and replacing hers loses it."
+  },
+  {
+   "id": "knew-notes",
+   "type": "mcq",
+   "q": "Each version notes the latest change it includes from each writer. One says phone 3, laptop 1. Another says phone 2, laptop 2. What should the system do?",
+   "options": [
+    "Keep the first, as it holds the highest counter",
+    "Keep the second, as it has the newer laptop change",
+    "Treat them as a conflict and settle it",
+    "Treat them as equal, as both add up to four"
+   ],
+   "answer": 2,
+   "why": "The first has a phone change the second lacks, and the second has a laptop change the first lacks. Neither was made knowing everything in the other."
+  },
+  {
+   "id": "knew-covers",
+   "type": "multi_select",
+   "q": "A version's note says phone 2, laptop 1, listing everything it includes. Which versions, with these notes, may it safely replace?",
+   "options": [
+    "phone 1, laptop 1",
+    "phone 3",
+    "phone 2",
+    "phone 1, laptop 2",
+    "phone 1, tablet 1"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "why": "Replacing is safe only if nothing in the old note is missing from the new one. A newer phone change, a second laptop change or a tablet change would be lost."
+  },
+  {
+   "id": "knew-price",
+   "type": "qa",
+   "q": "A team notes, on each version, a counter for every writer. Each browser visit counts as a new writer. Conflicts are detected correctly. What problem will grow, and why?",
+   "a": "The notes keep growing, because each new writer that changes an item adds an entry, and every version carries the whole note.",
+   "why": "Telling apart who saw what needs memory of each writer. Fewer, longer-lived writers keep the note small; one single number would lose the ability to detect conflicts."
+  }
+ ]
+}

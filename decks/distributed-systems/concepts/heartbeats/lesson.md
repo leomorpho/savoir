@@ -12,7 +12,7 @@ So make a second run harmless, or have the storage refuse the old worker's late 
 
 ## Choosing the limit
 
-A short limit notices a death quickly and often replaces workers that were only slow. A long one is calmer and leaves dead jobs waiting.
+A short limit notices a death quickly and often replaces workers that were only slow. A long one is calmer and leaves dead jobs waiting. No value is right for certain, because a network delay has no upper limit. So start from the delays you measure, not from a round number.
 
 ## What a heartbeat proves
 

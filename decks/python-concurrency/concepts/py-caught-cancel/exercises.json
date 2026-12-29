@@ -1,0 +1,61 @@
+{
+ "format": "text/1",
+ "mistake": "A task that was cancelled has stopped, whatever its code does. Or: catch everything, to be safe.",
+ "animation_todo": "Show a task in a loop with a cancel button. The learner chooses finally, except Exception, a bare except or a swallow, presses cancel and watches whether the task stops, cleans up or continues.",
+ "exercises": [
+  {
+   "id": "pycaught-loop",
+   "type": "mcq",
+   "q": "A task loops over items. Around each await is except BaseException, which logs and goes on to the next item. It is cancelled once, during item 3. What happens?",
+   "options": [
+    "It stops during item 3, because it was cancelled",
+    "It logs, then goes on with item 4",
+    "It stops, as a cancel cannot be caught by except",
+    "It is cancelled again and again until it stops"
+   ],
+   "answer": 1,
+   "why": "The cancel is just an exception, and this handler takes it. One request was made and it has been used up."
+  },
+  {
+   "id": "pycaught-release",
+   "type": "multi_select",
+   "q": "A task holds a lock. When cancelled it should release it and then stop. Which of these do both?",
+   "options": [
+    "Release in a finally block",
+    "Catch CancelledError, release, then raise again",
+    "Catch CancelledError, release, then return a default",
+    "Release only in an except Exception block"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Returning normally swallows the request. except Exception never sees a cancellation, so the release there is skipped."
+  },
+  {
+   "id": "pycaught-timeout",
+   "type": "mcq",
+   "q": "fetch() catches CancelledError and returns an empty list. It is stuck waiting on a silent server, under a 2-second asyncio timeout. What does the caller get?",
+   "options": [
+    "A TimeoutError after about 2 seconds",
+    "Nothing, as the call goes on waiting for ever",
+    "An empty list after about 2 seconds"
+   ],
+   "answer": 2,
+   "why": "The timeout works by cancelling. The function turns that into an ordinary result, so the caller cannot tell it from real emptiness."
+  },
+  {
+   "id": "pycaught-steps",
+   "type": "find_error",
+   "q": "Someone describes cancelling a well-written task. One step is wrong. Which?",
+   "steps": [
+    "The caller's cancel() returns once the task has stopped.",
+    "The task gets an exception at the await where it waits.",
+    "Its finally block gives the connection back.",
+    "Whoever awaits the task then sees it was cancelled."
+   ],
+   "wrong": 0,
+   "why": "cancel() only files the request and returns at once. To know the task has ended, await it."
+  }
+ ]
+}

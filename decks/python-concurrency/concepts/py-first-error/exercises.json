@@ -1,0 +1,69 @@
+{
+ "format": "text/1",
+ "mistake": "When gather raises, everything it started has stopped.",
+ "animation_todo": "Show three jobs as lanes, one of which fails. The learner switches between gather, gather collecting errors and a task group, and sees which lanes keep running and when the error arrives.",
+ "exercises": [
+  {
+   "id": "pyfirst-folder",
+   "type": "mcq",
+   "q": "Three tasks write into one temporary folder through gather with default settings. One fails. The caller catches the error and deletes the folder at once. What can happen?",
+   "options": [
+    "The other two may still be writing into it",
+    "Nothing, as gather has already stopped the other two",
+    "The delete is held back until the other two end",
+    "The delete makes gather cancel the other two"
+   ],
+   "answer": 0,
+   "why": "The error ends only the caller's wait. The other writes were not told to stop, so cleanup can run underneath them."
+  },
+  {
+   "id": "pyfirst-group",
+   "type": "mcq",
+   "q": "A TaskGroup runs three network calls. One fails while the other two are waiting and can be cancelled normally. What does the code around the block get?",
+   "options": [
+    "That one error at once, while the other two continue",
+    "That one plain error, after the other two complete",
+    "An error group, after the other two have been stopped",
+    "A list of two results with the error in third place"
+   ],
+   "answer": 2,
+   "why": "A group does not let work outlive the block. It cancels, waits, and wraps even a single failure in a group."
+  },
+  {
+   "id": "pyfirst-steps",
+   "type": "find_error",
+   "q": "Three downloads run in a TaskGroup. Someone describes a failure. One step is wrong. Which?",
+   "steps": [
+    "The first download fails with an ordinary error.",
+    "The group asks the other two to cancel.",
+    "It raises straight away, leaving their cleanup to finish later.",
+    "The caller receives the failure inside an exception group."
+   ],
+   "wrong": 2,
+   "why": "The group waits until every task has really ended. Cleanup is finished by the time the caller hears about the failure."
+  },
+  {
+   "id": "pyfirst-choose",
+   "type": "match",
+   "q": "Which tool fits each need?",
+   "pairs": [
+    [
+     "The parts are useless unless all of them succeed",
+     "A TaskGroup"
+    ],
+    [
+     "Every job matters alone; wait and collect every outcome",
+     "gather with return_exceptions=True"
+    ],
+    [
+     "Hear of the first error now and let the rest carry on",
+     "gather with default settings"
+    ]
+   ],
+   "extra": [
+    "create_task with no reference kept"
+   ],
+   "why": "The tools differ in what happens to the other work. A forgotten task neither reports its error reliably nor is sure to finish."
+  }
+ ]
+}

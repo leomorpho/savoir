@@ -1,0 +1,63 @@
+{
+ "format": "text/1",
+ "mistake": "The workflow engine runs my code, so as long as it is up, my workflow moves.",
+ "animation_todo": "Show a service holding a record and a work list, and some workers. The learner stops or crashes workers or the service at different moments and sees which steps wait, which are redone and what stays recorded.",
+ "exercises": [
+  {
+   "id": "runs-noworkers",
+   "type": "mcq",
+   "q": "A durable execution service is healthy, but a bad release stops every worker from starting. A run with no time limits is due for its next step. What happens?",
+   "options": [
+    "The service runs the step itself until workers return",
+    "The work waits, and the run continues once workers are back",
+    "The run fails and must be started again from the beginning",
+    "The run skips that step and carries on with the next one"
+   ],
+   "answer": 1,
+   "why": "The service stores work but has none of your code to run. Since the run and its waiting work are recorded, a fixed worker can pick them up."
+  },
+  {
+   "id": "runs-timer",
+   "type": "multi_select",
+   "q": "A run is sleeping for a day. All your workers are stopped during that day and stay stopped; the service stays up. Which are true when the day is over?",
+   "options": [
+    "The service notes that the time is up",
+    "Work is now waiting for a worker",
+    "The code after the sleep has run",
+    "The sleep was lost, as no process was holding it",
+    "The outside call that follows the sleep has been made"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Timers belong to the service, so it can record the time and queue work. Running the code and making calls needs a worker."
+  },
+  {
+   "id": "runs-report",
+   "type": "find_error",
+   "q": "A worker runs code that now wants to start an email step. One step of this account is wrong. Which?",
+   "steps": [
+    "A worker fetches the work and runs the code up to that point.",
+    "It prepares a report asking for the email step to start.",
+    "It dies before the report arrives, but the step is queued anyway, as the code reached it.",
+    "Later another worker gets the work and runs the code to that point again."
+   ],
+   "wrong": 2,
+   "why": "Reaching a line in the code changes nothing outside the worker. The service queues the step only after it has received and recorded the request."
+  },
+  {
+   "id": "runs-together",
+   "type": "mcq",
+   "q": "A home-made service first saves \"email step requested\", then adds the step to the work list as a separate action. It crashes between the two. There is no repair job. What results?",
+   "options": [
+    "A worker gets the step although no record asks for it",
+    "The request is dropped from the record on restart",
+    "Workers find the step by running the code, so all is well",
+    "The record says requested, but no worker ever gets the step"
+   ],
+   "answer": 3,
+   "why": "The record looks as if work is under way, so nothing asks again, and the list never got it. Saving both in one go removes this state."
+  }
+ ]
+}

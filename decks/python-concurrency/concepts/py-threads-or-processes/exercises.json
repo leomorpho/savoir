@@ -1,0 +1,60 @@
+{
+ "format": "text/1",
+ "mistake": "More threads make a heavy computation faster. Or: processes are always faster.",
+ "animation_todo": "Show cores as lanes. The learner picks waiting or computing work, threads or processes and the data size, and sees who holds the lock, what is copied and when the job ends.",
+ "exercises": [
+  {
+   "id": "pycpu-filter",
+   "type": "mcq",
+   "q": "A photo filter written as plain Python loops takes 8 seconds on one thread. The machine has 8 free cores and standard Python. It is split across 8 threads. Roughly how long now?",
+   "options": [
+    "About 1 second",
+    "About 4 seconds",
+    "About 8 seconds"
+   ],
+   "answer": 2,
+   "why": "Only one thread can run Python code at a time, so the eight take turns. The free cores stay unused."
+  },
+  {
+   "id": "pycpu-threads",
+   "type": "multi_select",
+   "q": "In standard Python on several cores, which jobs are likely to finish clearly sooner with several threads than with one?",
+   "options": [
+    "Downloading many pages from slow sites",
+    "Counting words with your own Python loops",
+    "Compressing large blocks with a library that releases the lock",
+    "Adding up a huge list in pure Python"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "why": "Threads overlap whenever the lock is free: while waiting, or inside code that releases it. Pure Python computing holds it."
+  },
+  {
+   "id": "pycpu-copy",
+   "type": "mcq",
+   "q": "A process pool is given huge lists. For each, the function only reads the length. How does this compare with doing it in one process?",
+   "options": [
+    "Faster, because several cores are now working",
+    "Slower, because copying the lists costs far more than the work",
+    "The same, because processes can read each other's lists"
+   ],
+   "answer": 1,
+   "why": "Each list must be packed, sent and rebuilt in the other process. The work saved is almost nothing."
+  },
+  {
+   "id": "pycpu-steps",
+   "type": "find_error",
+   "q": "A developer plans around standard Python. One step is wrong. Which?",
+   "steps": [
+    "Only one thread at a time runs Python code.",
+    "So threads cannot help a program that mostly waits for downloads.",
+    "A heavy calculation in Python can be split over processes.",
+    "Its inputs and results will be copied between those processes."
+   ],
+   "wrong": 1,
+   "why": "A thread waiting for the network releases the lock, so other threads run. Waiting is where threads help most."
+  }
+ ]
+}

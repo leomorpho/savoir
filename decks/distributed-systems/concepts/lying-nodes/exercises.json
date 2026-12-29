@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "With three copies voting, one broken machine is always outvoted.",
+ "animation_todo": "Show three or more voting machines. The learner makes one crash, lag, restart or lie, telling different things to different peers, and sees when two sides both collect a majority.",
+ "exercises": [
+  {
+   "id": "lying-votes",
+   "type": "mcq",
+   "q": "A, B and C pick a leader by majority. A and B both stand and vote for themselves. C is faulty and tells each of them \"you have my vote\". What happens?",
+   "options": [
+    "C is outvoted, being one machine against two",
+    "Neither wins, since C's two votes cancel out",
+    "A and B each hold a majority and both lead",
+    "The majority rule exposes C for voting twice"
+   ],
+   "answer": 2,
+   "why": "Each candidate sees two votes out of three. Nothing in counting compares what C told the other side, so one liar is enough to create two leaders."
+  },
+  {
+   "id": "lying-which",
+   "type": "multi_select",
+   "q": "A group of five decides by an ordinary majority, designed for machines that may fail but do not lie. One machine does one of these. Which is the design built to survive?",
+   "options": [
+    "It crashes and stays down",
+    "It restarts with everything it had saved",
+    "It confirms saving data that it threw away",
+    "It answers very slowly",
+    "It tells one peer yes and another no to the same question"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "why": "Stopping, returning with its memory intact and being slow only remove or delay a voice. False confirmations and two-faced answers make the counted votes themselves wrong."
+  },
+  {
+   "id": "lying-saved",
+   "type": "find_error",
+   "q": "Machines A, B and C count a change as confirmed when two have saved it. One step is wrong. Which?",
+   "steps": [
+    "C is unreachable, so A sends a change to B only.",
+    "B answers \"saved\" but has not saved anything.",
+    "A counts its own save and B's \"saved\", and confirms.",
+    "The change now survives the loss of A, as two machines saved it."
+   ],
+   "wrong": 3,
+   "why": "A did what the rule says, but only A has the change. B's false answer cannot be seen by counting, and losing A loses a confirmed change."
+  },
+  {
+   "id": "lying-need",
+   "type": "mcq",
+   "q": "Which group has the strongest reason to pay for a design that survives lying machines?",
+   "options": [
+    "A company whose disks sometimes return damaged data",
+    "A company whose machines often restart after power cuts",
+    "Rival firms that run one shared record of trades together",
+    "A company with servers in two cities joined by a slow link"
+   ],
+   "answer": 2,
+   "why": "Rivals cannot assume each other's machines are honest. Damage is caught by checksums, and restarts and slowness fit the simple assumption."
+  }
+ ]
+}

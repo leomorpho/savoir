@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "Clocks synchronised to within milliseconds are good enough to order events.",
+ "animation_todo": "Show two servers whose clocks each draw a range around the true time. The learner changes the clock error and the gap between two events, switches waiting on and off, and sees when the stamps give the wrong order or no order.",
+ "exercises": [
+  {
+   "id": "clock-overlap",
+   "type": "mcq",
+   "q": "Each server's clock is within 5 milliseconds of the true time. Two servers each record a change, and the stamps differ by 2 milliseconds. What do the stamps tell you about which change was first?",
+   "options": [
+    "The one with the earlier stamp was first",
+    "Nothing: either one may have been first",
+    "The two changes happened at the same instant",
+    "The one with the later stamp was first, as clocks lag"
+   ],
+   "answer": 1,
+   "why": "Each clock may be off by more than the gap, in either direction. The earlier stamp is tempting, but it may sit on the later change. Unknown order does not mean same instant."
+  },
+  {
+   "id": "clock-close",
+   "type": "find_error",
+   "q": "A team wants to keep only the newest of two updates to one item. One step is wrong. Which?",
+   "steps": [
+    "Every server's clock is kept within 5 milliseconds of the true time.",
+    "Two servers update the same item 2 milliseconds apart.",
+    "Each stamps its update with the time on its own clock.",
+    "With clocks this close, the later update is sure to get the larger stamp."
+   ],
+   "wrong": 3,
+   "why": "Close clocks still differ. One may be ahead and the other behind by more than the 2 milliseconds, so the newer update can get the smaller stamp and be thrown away."
+  },
+  {
+   "id": "clock-wait",
+   "type": "mcq",
+   "q": "A system confirms a change only once its clock is sure that the change's stamp lies in the past. The team installs much better clocks. What changes?",
+   "options": [
+    "The waiting can be dropped, as the clocks now agree",
+    "The wait stays the same, but fewer changes need it",
+    "Each confirmation has to wait for a shorter time",
+    "The wait grows, since finer clocks find more doubt"
+   ],
+   "answer": 2,
+   "why": "The wait covers the width of the range. Better clocks narrow it but never remove it, so a small doubt still has to be waited out."
+  },
+  {
+   "id": "clock-ranges",
+   "type": "multi_select",
+   "q": "Each event comes with a range of time that surely holds its true moment. Which of these are right?",
+   "options": [
+    "If one range ends before the other starts, that event came first",
+    "If the ranges overlap, the one that starts earlier came first",
+    "If the ranges overlap, the ranges leave the order open",
+    "If the ranges overlap, the events happened at one instant",
+    "Narrower ranges leave fewer pairs of events with open order"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "why": "Only ranges that do not touch settle order. An earlier start says where the doubt begins, not when the event happened, and overlap is doubt rather than a tie."
+  }
+ ]
+}

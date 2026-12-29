@@ -1,0 +1,57 @@
+{
+ "format": "text/1",
+ "mistake": "If I cannot reach it, it is down. Or: the safest is that everybody watches everybody.",
+ "animation_todo": "Show a group of members probing each other. The learner cuts one link or stalls one member, switches indirect checks and the suspected stage on and off, grows the group, and watches message counts and false removals.",
+ "exercises": [
+  {
+   "id": "ask-link",
+   "type": "mcq",
+   "q": "A gets no answer from B. A asks C to try, and C gets a reply from B. What is the best conclusion?",
+   "options": [
+    "B is down, since A could not reach it itself",
+    "B is running, and A's failed try was misleading",
+    "B is half dead and should be removed to be safe",
+    "C's reply must be wrong, as A's check failed first"
+   ],
+   "answer": 1,
+   "why": "A reply proves B was running. A failed attempt only shows that A got nothing, which a broken path or a passing delay can cause."
+  },
+  {
+   "id": "ask-random",
+   "type": "multi_select",
+   "q": "In a large group, each member checks one random member per round and adds what it learned to its ordinary messages. Which are true?",
+   "options": [
+    "A member's checking work stays about the same as the group grows",
+    "For a short time, members can disagree about who is alive",
+    "All members learn of a death at the same instant",
+    "A death goes unnoticed unless every member checks the dead one",
+    "One central server must tell everybody the news"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "One check per round does not depend on group size. News passes from member to member, so it needs no centre, but it arrives at different moments."
+  },
+  {
+   "id": "ask-stall",
+   "type": "find_error",
+   "q": "A member of a group freezes for a few seconds. One step of the handling is wrong. Which?",
+   "steps": [
+    "Another member checks it and gets no answer, even through others.",
+    "It is marked as suspected, and this news spreads.",
+    "Every member removes it for good as soon as they hear it is suspected.",
+    "When the frozen member wakes and hears this, it answers that it is alive."
+   ],
+   "wrong": 2,
+   "why": "Suspected is not dead. Removing it at once leaves no time to object, and this member was only stalled."
+  },
+  {
+   "id": "ask-monitor",
+   "type": "qa",
+   "q": "A single monitor restarts a server as soon as its own check gets no answer. It keeps restarting healthy servers. Suggest two changes and why they help.",
+   "a": "Ask a few other machines to try before deciding, so a bad link of the monitor's own is not enough. Mark the server as suspected first and give it time to respond, so a brief stall is forgiven.",
+   "why": "One view cannot separate a dead server from a bad path or a pause. More viewpoints handle the path, and waiting handles the pause."
+  }
+ ]
+}

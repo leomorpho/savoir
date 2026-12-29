@@ -1,0 +1,64 @@
+{
+ "format": "text/1",
+ "mistake": "If the copies agree in the end, at least everybody sees things in the order they happened.",
+ "animation_todo": "Show three copies with links of different speeds. The learner posts and replies, delays or cuts links, switches holding back effects on and off, and sees what each reader sees along the way.",
+ "exercises": [
+  {
+   "id": "cause-reply",
+   "type": "mcq",
+   "q": "Three copies of a chat end up identical. One reader saw the answer \"Yes, Friday\" alone, and its question a minute later. No copy lost anything. What explains it?",
+   "options": [
+    "The copies disagreed, so their guarantee was broken",
+    "The two changes reached that copy in the wrong order",
+    "The answer was written before the question was sent",
+    "The reader's screen sorted the two messages wrongly"
+   ],
+   "answer": 1,
+   "why": "Ending up equal says nothing about what is visible on the way. The two messages travelled separately, and the answer got to that copy first."
+  },
+  {
+   "id": "cause-allowed",
+   "type": "multi_select",
+   "q": "A system promises only that nobody sees an effect before its cause. Which of these can happen?",
+   "options": [
+    "Two unrelated posts appear in opposite orders to two readers",
+    "A reader sees a reply but not the post it answers",
+    "A reader does not yet see a post written a minute ago",
+    "An owner blocks Sam and then posts a photo, and Sam sees the photo but not yet the block",
+    "A reader sees a post, and its reply only some time later"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "why": "Unrelated changes have no required order, and copies may lag. The photo was posted after the block by the same person, so showing it without the block is an effect before its cause."
+  },
+  {
+   "id": "cause-cut",
+   "type": "mcq",
+   "q": "A site loses its link to all other sites. It promises that nobody sees an effect before its cause, but not that they see the latest. What can it keep doing?",
+   "options": [
+    "Show the newest changes made at the other sites",
+    "Nothing, since order can only be checked with all sites",
+    "Show what it has, holding back anything whose cause is missing",
+    "Show any change it has, as order is fixed up after reconnecting"
+   ],
+   "answer": 2,
+   "why": "The promise concerns what is shown together, not how fresh it is. It can be kept with local knowledge. Showing everything and fixing later would let people see the impossible."
+  },
+  {
+   "id": "cause-forum",
+   "type": "find_error",
+   "q": "A forum copy must never show a reply without its post. One step of the design is wrong. Which?",
+   "steps": [
+    "Each reply is sent with a note of which post it answers.",
+    "A far copy may receive a reply before the post.",
+    "That copy shows the reply at once, since the post will arrive soon.",
+    "In the end all copies hold the same posts and replies."
+   ],
+   "wrong": 2,
+   "why": "\"Soon\" still leaves a time when readers see an answer to nothing. The copy has to hold the reply until the post is there, whatever happens in the end."
+  }
+ ]
+}

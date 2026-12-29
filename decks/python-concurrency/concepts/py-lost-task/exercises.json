@@ -1,0 +1,57 @@
+{
+ "format": "text/1",
+ "mistake": "Once created, a background task will finish, and I would hear about a failure.",
+ "animation_todo": "Show tasks floating beside an event loop. The learner keeps or drops the reference, lets one fail, or ends the main function early, and sees which finish and which errors arrive.",
+ "exercises": [
+  {
+   "id": "pylost-error",
+   "type": "mcq",
+   "q": "A request handler does create_task(write_audit(order)), keeps nothing and returns. write_audit then raises an error. What does the handler's caller see?",
+   "options": [
+    "The error, raised out of the request",
+    "A normal reply; at most a log line appears",
+    "The error, at the next request it sends",
+    "A lost connection, as the program stops"
+   ],
+   "answer": 1,
+   "why": "The error stays inside the task. With no one awaiting it, it cannot travel to the code that started the work."
+  },
+  {
+   "id": "pylost-risk",
+   "type": "multi_select",
+   "q": "A service starts background tasks with create_task and keeps no reference to them. Which statements are true?",
+   "options": [
+    "A task can be thrown away before it finishes",
+    "The event loop keeps every task alive until it is done",
+    "Many tasks may still finish, so tests can pass",
+    "A task's error is not raised in the code that started it"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "why": "The loop's reference is weak. Loss depends on what else points at the task and when memory is cleaned, so it shows up rarely."
+  },
+  {
+   "id": "pylost-keep",
+   "type": "mcq",
+   "q": "A long-running server starts many background jobs that no request waits for. Which approach is sound?",
+   "options": [
+    "Have each job catch its own errors, and keep no reference",
+    "Sleep for zero seconds after each start, so it has begun",
+    "Keep the newest task in one variable that is reused",
+    "Hold each task in a set until done, then check its outcome"
+   ],
+   "answer": 3,
+   "why": "Catching errors or letting a job begin does not keep it alive. One reused variable drops the older tasks."
+  },
+  {
+   "id": "pylost-exit",
+   "type": "qa",
+   "q": "A script's main coroutine, run with asyncio.run, creates a task that uploads a large report and then returns at once. The report never arrives. Why, and what is the fix?",
+   "a": "Nothing waited for the task. When main returns, asyncio.run cancels the tasks still unfinished. Await the task before returning, or start it in a TaskGroup.",
+   "why": "Creating a task is no promise that it will finish. Keeping a reference is not enough here either: something must wait."
+  }
+ ]
+}

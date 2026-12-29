@@ -1,10 +1,10 @@
 # Distributed Systems
 
-The Software subdeck for distributed systems.
+The Software subdeck for distributed systems. It has an optional subdeck, [Python](../python-concurrency), for people who write these systems in Python.
 
 How distributed systems fail, and what keeps them working. The deck teaches ideas, not products: a lesson can end by showing the idea in one real tool, such as Temporal.
 
-This is the whole deck on one page: 52 concepts in 56 cards. It stays short: a new idea has to earn its place, or replace one.
+This is the whole deck on one page: 58 concepts in 62 cards. It stays short: a new idea has to earn its place, or replace one.
 
 Most concepts are one card, built around the mistake people usually make (see [STYLE.md](../../STYLE.md)). A few have a second card for a separate mistake.
 
@@ -95,3 +95,14 @@ The last column is the example a lesson can end with. The idea has to stand with
 | 50 | 📝 The load test that waits | A test that waits for each answer sends less exactly when the system stalls. | Good numbers in a test show what users will feel. | 1 | k6: arrival-rate executors |
 | 51 | 📝 Searching by something else | An index on another field makes either the search or the write touch many partitions. | An index makes any search on split data cheap. | 1 | DynamoDB: global and local secondary indexes |
 | 52 | 📝 Everyone votes, then waits | After promising, a participant may not decide alone. All-or-nothing is paid for with waiting. | A participant that hears nothing can safely cancel. | 1 | PostgreSQL: prepared transactions |
+
+## Time, order and trust
+
+| # | Concept | The idea | The common mistake | Cards | In a real tool |
+|---|---|---|---|---|---|
+| 53 | 📝 How far to trust a clock | A clock gives a range, not a moment. | Clocks that agree to within milliseconds are good enough to order events. | 1 | Google Cloud Spanner: TrueTime and commit wait |
+| 54 | 📝 Which change knew about which | Record what each writer had seen, to tell a replacement from a conflict. | The change with the higher number has seen the lower one. | 1 | Riak: causal context and siblings |
+| 55 | 📝 The answer before the question | Copies that agree in the end can still show an effect before its cause. | Everybody sees things in the order they happened. | 1 | MongoDB: causally consistent sessions |
+| 56 | 📝 Crashed or lying | A majority protects against silent machines, not against lying ones. | With three copies voting, one broken machine is always outvoted. | 1 |  |
+| 57 | 📝 Ask others before calling it dead | One observer cannot tell a dead machine from its own bad link. | If I cannot reach it, it is down. | 1 | Consul: gossip and suspicion |
+| 58 | 📝 Who runs your code | The service keeps the record and hands out work. Your workers run the code. | The engine runs my code, so while it is up, my work moves. | 1 | Temporal: commands, events and tasks |

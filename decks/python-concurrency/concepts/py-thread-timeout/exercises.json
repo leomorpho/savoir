@@ -1,0 +1,53 @@
+{
+ "format": "text/1",
+ "mistake": "After the timeout, the work was stopped.",
+ "animation_todo": "Show a small thread pool and a caller with a timer. The learner sets a timeout on the waiter or on the call itself, and watches threads stay busy, the queue grow and late effects land.",
+ "exercises": [
+  {
+   "id": "pythread-charge",
+   "type": "mcq",
+   "q": "Code awaits charge_card through to_thread under a 5-second timeout. The call has started in its thread when the timeout fires. What is true?",
+   "options": [
+    "The charge was not made, since the call was stopped",
+    "The charge may still be made after the error",
+    "The charge was made and then undone with the thread",
+    "The charge waits until the code awaits it again"
+   ],
+   "answer": 1,
+   "why": "Only the wait was abandoned. The thread goes on with the call and whatever it does still counts."
+  },
+  {
+   "id": "pythread-pool",
+   "type": "mcq",
+   "q": "A pool has 4 threads. Four calls to a dead server, with no time limit of their own, run in it. Each caller has timed out. What happens to a fifth call sent to the pool?",
+   "options": [
+    "It waits in the queue, as all four threads are still busy",
+    "It runs at once, as each timeout freed a thread",
+    "It runs once the pool has stopped the oldest call",
+    "It fails at once, as the pool is marked broken"
+   ],
+   "answer": 0,
+   "why": "A caller giving up changes nothing inside the pool. Each thread stays in its blocking call until that call returns."
+  },
+  {
+   "id": "pythread-steps",
+   "type": "find_error",
+   "q": "A team builds a slow report in a thread. One step is wrong. Which?",
+   "steps": [
+    "The report function is run through to_thread.",
+    "After 10 seconds the wait ends with a TimeoutError.",
+    "So the function has stopped and will not save its file.",
+    "The user is told that the outcome is not yet known."
+   ],
+   "wrong": 2,
+   "why": "The thread was never interrupted. It can finish minutes later and save the file, perhaps after a second attempt."
+  },
+  {
+   "id": "pythread-flag",
+   "type": "qa",
+   "q": "Your own function loops over a million rows in a thread. When its caller times out, you want the loop to really end. How?",
+   "a": "The loop has to stop itself: check a shared flag such as a threading.Event every so often, and return when it is set. The caller sets it on timeout.",
+   "why": "Timing out or cancelling the wait does not reach into the running thread. Only code running in the thread can choose to return."
+  }
+ ]
+}
