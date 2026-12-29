@@ -3,6 +3,7 @@ import {stage,Abort} from './stage.js';
 import {games,rules,questions} from '#deck';   // decks/<deck>/deck.js, chosen by build.py
 import {rng} from './rng.js';
 import {open,task,figure} from './lab.js';
+import {controls,sheet} from '#theme';
 export {task,figure};
 export const version=VERSION;   // deck.json
 let host,cap,g,key='',run=0,ticking=false,state={},ui;
@@ -16,6 +17,7 @@ export function ask(id,seed){
 }
 function boot(){
  host=document.createElement('div');host.className='lab';host.innerHTML='<div class="labstage"><canvas aria-hidden="true"></canvas><div class="labels" aria-hidden="true"></div></div><div class="labcap" role="status"></div><div class="labctl"></div>';
+ const look=(controls?controls.css:'')+sheet;if(look){const e=document.createElement('style');e.textContent=look;host.insertBefore(e,host.lastChild)}
  cap=host.querySelector('.labcap');g=stage(host.querySelector('canvas'),host.querySelector('.labels'));
 }
 const tick=t=>{if(!host.isConnected){ticking=false;return}g.frame(t);requestAnimationFrame(tick)};
@@ -24,7 +26,7 @@ function setup(id,s){
  g.reset();const u=ui={go:null,alt:null,locked:false,done:false,lead:'',
   api:{say:t=>say(u.lead+t),need:()=>true,busy(){u.locked=true},free(){u.locked=false},go(f){u.go=f},alt(f){u.alt=f},
    end(t,good){u.done=true;say(u.lead+t,good?'good':'bad')}}};
- const G=games.find(x=>x.id===id),[top,bottom]=G.trim||[0,0];host.firstChild.style.margin=-top+'% auto '+-bottom+'%';G.setup(g,s,u.api);return u;
+ const G=games.find(x=>x.id===id),[top,bottom]=G.trim||[0,0];{const v=host.firstChild.style,cut=x=>'calc('+-x+'% + var(--board-pad))';v.margin=cut(top)+' auto calc('+cut(bottom)+' + var(--board-gap))';v.setProperty('--top',top*1.06+'%');v.setProperty('--bottom',bottom*1.06+'%')}G.setup(g,s,u.api);return u;
 }
 async function act(id,s,a,lead){
  const u=setup(id,s);u.lead=lead?lead+': ':'';await g.wait(500);

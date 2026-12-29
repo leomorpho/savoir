@@ -45,8 +45,10 @@ Nobody can judge the size of a card in advance. Make a good guess, then let the 
 
 ## On the board
 
+Use Line for shared diagrams. Keep the background plain and give objects a thin ink outline. Use depth where it clarifies position or movement. Keep controls visually distinct from labels in light and dark mode.
+
 - Green worked. Red failed. White is waiting. Amber is too many. Blue is a setting you can change. Colours have no other meaning. When two people or items must be told apart, give each its own colour, such as purple and cyan.
-- Settings are levers under the board: an icon, a name, the present value and one dot per value. Moving one changes something on the board at once, before any run. Tap a thing on the board itself only when the thing *is* the setting; it then carries a small turning arrow. A label must never look like a button.
+- Put settings below the board with an icon and a name. Show short choices side by side, with the current choice pressed. For longer lists, show the current value and one dot per choice. Moving one changes something on the board at once, before any run. Tap a thing on the board itself only when the thing *is* the setting; it then carries a small turning arrow. A label must never look like a button.
 - Show the cause, not a word for it: things move, pile up, fall off or get lost. Anonymous cubes and boxes of text teach nothing.
 - Use a thing or an icon instead of a word when nobody has to guess: a clock, a lock, a flag. For an idea that no icon clearly shows, keep the word.
 - Keep words to a minimum: about six labels, one to four words each. Put them clear of objects, or they vanish in dark mode.
@@ -60,6 +62,7 @@ Look here before you draw something. What only one card needs stays in that card
 | File | What it gives |
 |---|---|
 | `cards/theme.js` | **the look**: every colour, the material, the light, corners, motion, and the look of labels, levers and the button. Another style is another version of this one file; `THEME=<file> ./check.sh <deck>` tries one |
+| `cards/controls.js` | Chooses between short visible options and the compact levers. |
 | `cards/stage.js` | the board: camera, clock, movement (`move`, `hop`, `shake`, `tint`), basic shapes (`slab`, `rack`, `person`, `ball`, `disc`, `link`) and `label` |
 | `cards/parts.js` | props: `brick`, `tile`, `database`, `page`, `clock`, `flag`, `padlock`, `cross`, `meter`, and `badge` for an icon on the board |
 | `cards/icons.js` | the icon set. `icons` in a deck's `deck.js` says which lever name gets which icon |

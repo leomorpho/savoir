@@ -142,7 +142,7 @@ export function draw(spec,simulate,g,ui,s,{onChange=()=>{},onSent=()=>{}}={}){
  };
  function picture(r,p){clean();views[spec.kind](r,p)}
  function clear(){token++;ui.out(null);picture(simulate(cfg),0)}
- const paint=ui.levers(spec.controls.map(c=>({name:c.label,values:c.values})),i=>cfg[spec.controls[i].key],i=>{const c=spec.controls[i];cfg[c.key]=(cfg[c.key]+1)%c.values.length;clear();paint();onChange({...cfg})});
+ const paint=ui.levers(spec.controls.map(c=>({name:c.label,values:c.values})),i=>cfg[spec.controls[i].key],(i,to)=>{const c=spec.controls[i];cfg[c.key]=to??(cfg[c.key]+1)%c.values.length;clear();paint();onChange({...cfg})});
  function set(c){Object.assign(cfg,c);clear();paint()}
  async function run(){clear();const me=token,r=simulate(cfg);for(let i=0;i<3;i++){picture(r,i);await g.tween(800,()=>{});if(me!==token)return;}ui.out(r);onSent({...cfg},r)}
  const start={...cfg};

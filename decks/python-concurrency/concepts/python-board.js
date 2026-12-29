@@ -17,7 +17,7 @@ export function render(spec,simulate){return function(g,ui,s,{onChange=()=>{},on
   if(at>e.start*1.2-2.8+w+.2||at+half>5.6)continue;
   free[e.lane]=at+half;const t=g.label(word,at,.4,z[e.lane]-1.05,'');t.el.style.fontSize='11px';tags.push(t);
  }}
- const levers=ui.levers(spec.controls.map(([name,,values])=>({name,values})),i=>cfg[spec.controls[i][1]],i=>{const key=spec.controls[i][1];change({[key]:(cfg[key]+1)%3});onChange({...cfg})});
+ const levers=ui.levers(spec.controls.map(([name,,values])=>({name,values})),i=>cfg[spec.controls[i][1]],(i,to)=>{const key=spec.controls[i][1];change({[key]:to??(cfg[key]+1)%3});onChange({...cfg})});
  function paint(){levers();draw(simulate(cfg))}
  function change(c){epoch++;cfg={...cfg,...c};ui.out(null);paint()}
  async function run(){const me=++epoch,r=simulate(cfg);ui.out(null);for(let t=0;t<=6;t++){draw(r,false,t);await new Promise(resolve=>setTimeout(resolve,320));if(me!==epoch)return}draw(r,true);ui.out(r);onSent({...cfg},r)}

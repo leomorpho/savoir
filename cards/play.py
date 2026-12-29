@@ -25,6 +25,20 @@ CUT = r"""h=>{const bad=[];for(const e of h.querySelectorAll('.ltag,.lever')){if
  const w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT);let n;
  while(n=w.nextNode())for(const m of n.textContent.matchAll(/[\p{L}\p{N}]+/gu)){const r=document.createRange();r.setStart(n,m.index);r.setEnd(n,m.index+m[0].length);
   if(new Set([...r.getClientRects()].map(x=>Math.round(x.top))).size>1)bad.push(m[0])}}return bad}"""
+# Visible choice groups must keep one selected, labelled, usable option at every setting.
+CHOICES = r"""h=>{const bad=[],groups=h.matches('.ctl')?[h]:[...h.querySelectorAll('.ctl')];for(const g of groups){
+ const label=g.getAttribute('aria-label'),opts=[...g.querySelectorAll('[data-k]')],on=opts.filter(o=>o.classList.contains('on'));
+ if(!label)bad.push(['missing group label']);
+ if(g.querySelectorAll('.ctname .labico').length!==1)bad.push([label,'missing group icon']);
+ if(opts.length<2||on.length!==1)bad.push([label,'expected one selected option',opts.length,on.length]);
+ for(const o of opts){const r=o.getBoundingClientRect(),p=g.getBoundingClientRect(),pressed=o.getAttribute('aria-pressed');
+  if(getComputedStyle(o).display==='none'||r.width===0||r.height===0)bad.push([label,'hidden option',o.innerText]);
+  if(o.tagName==='BUTTON'&&pressed!==(o.classList.contains('on')?'true':'false'))bad.push([label,'pressed state mismatch',o.innerText]);
+  if(o.scrollWidth>o.clientWidth+1||r.left<p.left-1||r.right>p.right+1)bad.push([label,'clipped option',o.innerText]);
+  const w=document.createTreeWalker(o,NodeFilter.SHOW_TEXT);let n;
+  while(n=w.nextNode()){if(!n.textContent.trim())continue;const range=document.createRange();range.selectNodeContents(n);
+   for(const b of range.getClientRects())if(b.left<r.left-1||b.right>r.right+1||b.top<r.top-1||b.bottom>r.bottom+1)bad.push([label,'text outside option',n.textContent.trim()])}
+ }}return bad}"""
 # Tap settings at random until the round is solved, or until something was changed and it is not.
 WALK = """([lab,want])=>{const s=window.__mcatState,i=JSON.parse(document.querySelector('#mcat-items').textContent).find(x=>x.id===s.id),t=window[lab].task(i.model,i.task,s.seed);
  for(let n=0;n<4000;n++){if(n&&window.__mcatState.cfg&&t.solved(window.__mcatState.cfg)===want)return n;
@@ -53,6 +67,10 @@ def model_card_test(p, build, concept, q, a, tag):
             if cut:
                 shot("cut-word")
             assert not cut, (concept, where, "words cut in two", cut)
+            choices = h.evaluate(CHOICES)
+            if choices:
+                shot("choice-clash")
+            assert not choices, (concept, where, "visible choices are not selected, labelled, or fully visible", choices)
             status_overlap = h.evaluate(OUT_CLASH)
             if status_overlap:
                 shot("status-clash")
@@ -62,7 +80,6 @@ def model_card_test(p, build, concept, q, a, tag):
         for b in box.locator(".lever").all():
             assert b.locator("svg").count() == 1, (concept, where, "a lever without an icon: add it to icons in deck.js", b.inner_text())
             assert b.locator(".lvdots .on").count() == 1, (concept, where, "no present value", b.inner_text())
-
     def play(box, where):
         """Press the one button and wait for the end: a finished run always shows a green or a red result."""
         box.locator(".labgo").tap()

@@ -1,7 +1,7 @@
 // The board: camera, clock, the basic shapes and the words. How it all looks is in theme.js.
 import {WebGLRenderer,Scene,OrthographicCamera,Group,Mesh,MeshBasicMaterial,SphereGeometry,CapsuleGeometry,CylinderGeometry,Color,Vector3,Box3} from 'three';
 import {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
-import {C,LAMP,material as mat,corner,light,motion,css} from '#theme';
+import {C,LAMP,material as mat,corner,light,motion,css,night,extra} from '#theme';
 export {C};
 export class Abort extends Error{}
 // Animations nobody awaits are also cancelled on reset; that is not an error.
@@ -10,23 +10,27 @@ export function stage(canvas,labels){
  const r=new WebGLRenderer({canvas,alpha:true,antialias:true,preserveDrawingBuffer:true});
  const scene=new Scene(),W=11.4,ASP=1.06,H=W/ASP,cam=new OrthographicCamera(-W/2,W/2,H/2,-H/2,.1,80);
  cam.position.set(2.1,14,19.4);cam.lookAt(0,.55,0);cam.updateMatrixWorld();
- light(r,scene);for(const k in css)canvas.closest('.lab').style.setProperty('--'+k,css[k]);
+ light(r,scene);
+ const skin=()=>{const look={...css,...(document.querySelector('.nightMode,.night_mode,.night-mode')?night:{})};for(const k in look)canvas.closest('.lab').style.setProperty('--'+k,look[k])};skin();
  let root=new Group(),tweens=[],waits=[],tags=[],taps=[],now=0,token=0,size=0;scene.add(root);
  const geo=new Map(),G=(k,f)=>{if(!geo.has(k))geo.set(k,f());return geo.get(k)};
- const put=(p,g,m,x=0,y=0,z=0)=>{const o=new Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p.add(o);return o};
+ const put=(p,g,m,x=0,y=0,z=0)=>{const o=new Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p.add(o);if(extra.mesh)extra.mesh(o);return o};
  const box=(p,w,h,d,rad,m,x,y,z)=>put(p,G([w,h,d,rad]+'',()=>new RoundedBoxGeometry(w,h,d,4,corner(rad,Math.min(w,h,d)))),m,x,y,z);
  const group=(x=0,y=0,z=0,p=root)=>{const g=new Group();g.position.set(x,y,z);p.add(g);return g};
  const {ease}=motion;
+ // s times as high, and thinner or wider to match
+ const flex=(o,s)=>{const was=o.userData.flex||1,w=Math.sqrt(was/s);o.scale.x*=w;o.scale.z*=w;o.scale.y*=s/was;o.userData.flex=s};
+ const fly=(o,q)=>{if(motion.stretch)flex(o,motion.stretch(q));if(q>=1&&motion.land)tween(motion.landMs,q=>flex(o,motion.land(q)))};
  function tween(ms,fn){const k=token;return quiet(new Promise((res,rej)=>tweens.push({t0:now,ms,fn,res,rej,k})))}
  const api={
-  C,group,box,put,mat,
-  get now(){return now},
-  reset(){token++;tweens.concat(waits).forEach(t=>t.rej(new Abort()));tweens=[];waits=[];scene.remove(root);root.traverse(o=>{if(o.material)o.material.dispose()});root=new Group();scene.add(root);labels.innerHTML='';tags=[];taps=[]},
+  C,group,box,put,mat,cam,view:canvas.parentElement,
+  get now(){return now},get root(){return root},
+  reset(){skin();token++;tweens.concat(waits).forEach(t=>t.rej(new Abort()));tweens=[];waits=[];scene.remove(root);root.traverse(o=>{if(o.material)o.material.dispose()});root=new Group();scene.add(root);labels.innerHTML='';tags=[];taps=[]},
   wait:ms=>quiet(new Promise((res,rej)=>waits.push({t:now+ms,res,rej}))),
   tween,
-  move(o,to,ms=450,arc=0){const a=o.position.clone(),b=new Vector3(...to);return tween(ms,q=>{o.position.lerpVectors(a,b,ease(q));o.position.y+=Math.sin(Math.PI*q)*arc})},
+  move(o,to,ms=450,arc=0){const a=o.position.clone(),b=new Vector3(...to);return tween(ms,q=>{o.position.lerpVectors(a,b,ease(q));o.position.y+=Math.sin(Math.PI*q)*arc;if(arc)fly(o,q)})},
   shake:o=>{const x=o.position.x;return tween(420,q=>{o.position.x=x+Math.sin(q*26)*motion.shake*(1-q)})},
-  hop:o=>{const y=o.position.y;return tween(420,q=>{o.position.y=y+Math.sin(Math.PI*q)*motion.hop})},
+  hop:o=>{const y=o.position.y;return tween(420,q=>{o.position.y=y+Math.sin(Math.PI*q)*motion.hop;fly(o,q)})},
   tint(m,c,ms=220){const a=m.color.clone(),b=new Color(c);return tween(ms,q=>{m.color.lerpColors(a,b,q)})},
   slab(x,z,w,d,c=C.floor,h=.22){const g=group(x,0,z),m=mat(c,.6);box(g,w,h,d,Math.min(.1,h/2.1),m,0,h/2,0);g.m=m;return g},
   // A small rack: white shell, dark bay, coloured drives and a status lamp.
@@ -37,7 +41,7 @@ export function stage(canvas,labels){
    const lampM=new MeshBasicMaterial({color:LAMP.ok});box(g,.3,.07,.05,.02,lampM,w*.27,.25,.725);
    g.face=face;g.top=h+.1;g.color=c;g.lamp=v=>lampM.color.set(LAMP[v]||LAMP.ok);
    g.down=()=>{g.lamp('bad');return api.tint(face,C.down)};g.up=()=>{g.lamp('ok');return api.tint(face,g.color)};return g},
-  person(x,z,c){const g=group(x,0,z),m=mat(c);put(g,G('cap',()=>new CapsuleGeometry(.36,.5,8,24)),m,0,.62,0);put(g,G('head',()=>new SphereGeometry(.31,28,20)),mat(C.skin),0,1.5,0);g.m=m;return g},
+  person(x,z,c){const g=group(x,0,z),m=mat(c);put(g,G('cap',()=>new CapsuleGeometry(.36,.5,8,24)),m,0,.62,0);put(g,G('head',()=>new SphereGeometry(.31,28,20)),mat(C.skin),0,1.5,0);g.m=m;if(extra.person)extra.person(g);return g},
   ball(x,y,z,c=C.blue,s=.2){const g=group(x,y,z),m=mat(c,.3);put(g,G('b'+s,()=>new SphereGeometry(s,24,16)),m);g.m=m;return g},
   disc(x,y,z,rad,h,c){const g=group(x,y,z),m=mat(c,.5);put(g,G('d'+rad+h,()=>new CylinderGeometry(rad,rad,h,40)),m,0,h/2,0);g.m=m;return g},
   link(a,b,c=C.grey,w=.2){const dx=b[0]-a[0],dz=b[1]-a[1],l=Math.hypot(dx,dz),g=group((a[0]+b[0])/2,.04,(a[1]+b[1])/2),m=mat(c,.7);box(g,l,.08,w,.035,m,0,0,0);g.rotation.y=-Math.atan2(dz,dx);g.m=m;return g},

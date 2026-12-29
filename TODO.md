@@ -4,7 +4,6 @@ Keep this current: update it in the same change as the work. Finished things mov
 
 ## Next
 
-- [ ] **Choose a style.** Compare Current, Line, Sticker and Ink across three exercises before changing the shared theme.
 - [ ] **Review the [six learning prototypes](prototypes/README.md).** Test transfer before selecting a pilot.
 - [ ] **Models for the cards that have none yet.** Each has its idea in `animation_todo` in its `exercises.json`. `python3 formats.py` lists them (`text/1`).
 
@@ -23,6 +22,8 @@ Keep this current: update it in the same change as the work. Finished things mov
 - [ ] Move props that several cards still draw themselves into `cards/parts.js`: the stack of discs (`cache-age`, `cache-hits`, `cache-race`, `fallback`, `read-overlap`), flags (`fixed-or-agent`, `replay`, `cache-only-copy`), clocks (`all-not-alone`, `old-versions`, `bulk`, `lease`, `skew`).
 
 ## Done
+
+- Applied Line to the shared 3D boards. Thin outlines separate objects, with a restrained palette and distinct controls in light and dark mode.
 
 - 2026-12-29: one theme file for the look of all 3D boards. Models name colours instead of writing them.
 - 2026-12-29: all 112 models audited. Settings are levers with icons under the board, what a lever changes pops up, boards are cut to their scene, and eight scenes made of plain cubes were rebuilt with real things.

@@ -19,8 +19,8 @@ export function staged({controls,draw,act},g,ui,s,{onChange=()=>{},onSent=()=>{}
   if(n==='box'||n==='put')return (p,...a)=>{looks.set(p,(looks.get(p)||'')+'|'+a.map(say));return f(p,...a)};
   if(MAKES.includes(n))return (...a)=>{const m=f(...a);looks.set(m,n+a.map(say));made.push(()=>g.remove(m));return m};
   return f}});
- const paint=ui.levers(controls.map(c=>({...c,values:()=>list(c)})),i=>cfg[controls[i].key],i=>{
-  const c=controls[i];cfg[c.key]=(cfg[c.key]+1)%list(c).length;fresh(true);onChange({...cfg})});
+ const paint=ui.levers(controls.map(c=>({...c,values:()=>list(c)})),i=>cfg[controls[i].key],(i,to)=>{
+  const c=controls[i];cfg[c.key]=to==null?(cfg[c.key]+1)%list(c).length:to;fresh(true);onChange({...cfg})});
  function fresh(moved){
   turn++;made.forEach(f=>f());made=[];looks=new Map();
   paint();ui.out(null);const k=hand(turn);parts=draw(k,cfg);
