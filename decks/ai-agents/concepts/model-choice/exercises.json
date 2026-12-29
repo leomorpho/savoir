@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "Adding a stronger backup model automatically catches wrong answers.",
- "animation_todo": "Show requests going to a small model with a stronger one behind it. The learner picks the trigger, call failure or a check or self-rated confidence, and sees which wrong answers slip through and the cost.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "route-silent",
@@ -57,6 +55,24 @@
    ],
    "wrong": 1,
    "why": "Nothing in the plan says how a hard case is recognised. Without a trigger the stronger model is never asked."
+  },
+  {
+   "id": "model-choice-hands-repair",
+   "type": "qa",
+   "task": "repair",
+   "q": "Configure the run for the stated situation. A plausible answer names a nonexistent order. Detect it and escalate only after the check. In the alternate round: An open-ended legal summary has no reliable automatic quality check. Tested task routing sends this class directly to the stronger model.",
+   "a": "For the first situation: A record check catches a wrong answer that returned successfully. For the alternate situation: When bad output cannot be detected, tested advance routing is needed; fallback alone cannot help.",
+   "why": "A record check catches a wrong answer that returned successfully.",
+   "see": "A small model and a tall, strong one stand side by side, with coins for what each call costs. Change what triggers the stronger model and which model gets the request first. An error alarm lets a flawed answer through, a record check sends a bad lookup up to the strong model, and starting strong piles up coins."
+  },
+  {
+   "id": "model-choice-hands-adapt",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Make a wrong record answer bypass fallback even though its model call completed successfully. Alternate situation: Show why a record-validity trigger cannot judge an open-ended interpretation sent to the smaller model first.",
+   "a": "The request returned successfully, so outage-only fallback never notices the wrong record. A record check cannot judge an open-ended interpretation; small-first has no reliable escalation signal here.",
+   "why": "The request returned successfully, so outage-only fallback never notices the wrong record.",
+   "see": "A small model and a tall, strong one stand side by side, with coins for what each call costs. Change what triggers the stronger model and which model gets the request first. An error alarm lets a flawed answer through, a record check sends a bad lookup up to the strong model, and starting strong piles up coins."
   }
  ]
 }

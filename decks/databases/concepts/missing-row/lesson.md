@@ -16,6 +16,8 @@ The same happens when rows are found: locking three bookings does not stop a fou
 - **A shared thing to lock:** before searching, both lock the room's own row, then search. The second waits, then sees the first booking. Every code path that books must do this.
 - **The strictest isolation level** (the setting for how much transactions are kept apart), if it is truly serializable: it rejects one of them, and you retry.
 
+![Two booking writers target the same noon calendar slot. Change whether they lock found bookings, a shared room row, or use a database constraint. Let the importer follow or bypass the lock agreement and inspect the conflicting inserts.](lab:main)
+
 ## In PostgreSQL
 
 An **exclusion constraint** can reject two bookings for the same room whose times overlap: `EXCLUDE USING GIST (room WITH =, during WITH &&)`. Comparing the room this way needs the `btree_gist` extension.

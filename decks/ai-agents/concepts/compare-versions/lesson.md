@@ -19,3 +19,7 @@ Keep a set of real requests, each with what a good answer must do. Include past 
 Answers vary from run to run, so run doubtful cases several times.
 
 Then decide: some losses may be worth the gains, but you should know them first.
+
+## Try the run
+
+![Each column is one test case, the old answer behind the new one, with the two averages as pillars at the right. Change which cases are run and whether you see each case or only the average. Tuned demos leave the other cases grey. On untouched or saved cases the pillars stay level while two cases turn red and two green.](lab:flow)

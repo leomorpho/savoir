@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A cache that answers 95% of reads is nearly as good as one that answers 98%.",
- "animation_todo": "Show a stream of reads splitting at a cache. The learner nudges the hit share, adds lookups for missing things and toggles remembering \"not found\", watching database load and average time.",
  "exercises": [
   {
    "id": "cachehits-drop",
@@ -57,6 +56,24 @@
    ],
    "wrong": 2,
    "why": "The misses have doubled, and each goes to the database. The average is dominated by hits and barely reflects that."
+  },
+  {
+   "id": "cache-hits-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Eight of ten real reads hit the cache, but four requests repeat one missing name. How can the cache reduce those source reads without hiding a newly created page forever?",
+   "a": "Cache the missing result briefly, then let that negative entry expire.",
+   "why": "One short absence entry absorbs repeated misses. A permanent absence entry would keep denying a page created later.",
+   "see": "Ten real requests and four for one missing name pass a row of cache slots. A filled slot sends the request straight back; an empty one costs a database read, piled as amber blocks. Change the hit count and how absence is stored. A note that never expires keeps hiding the page once it is created."
+  },
+  {
+   "id": "cache-hits-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Nine of ten real reads hit the cache. How can all four repeated requests for a missing name still reach the database?",
+   "a": "Do not cache missing-name results.",
+   "why": "The hit rate for existing pages says nothing about requests for absent pages; without negative entries, every repeated absence is another source read.",
+   "see": "Ten real requests and four for one missing name pass a row of cache slots. A filled slot sends the request straight back; an empty one costs a database read, piled as amber blocks. Change the hit count and how absence is stored. A note that never expires keeps hiding the page once it is created."
   }
  ]
 }

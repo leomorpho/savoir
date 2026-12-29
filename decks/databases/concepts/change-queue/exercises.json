@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The change takes a millisecond, so it is harmless on a busy table.",
- "animation_todo": "Show a table's lock queue with a long report, a table change and a stream of small queries. The learner sets a give-up time for the change and sees how long the small queries stall.",
  "exercises": [
   {
    "id": "alter-stall",
@@ -53,6 +52,24 @@
    "q": "A table change with a two-second lock limit keeps giving up. A colleague says to remove the limit so it finally gets through. What would that risk, and what else can you do?",
    "a": "Without a limit, every new query on the table queues behind the change for as long as the blocking transaction lasts. Instead find and end or reschedule the long transactions, retry at quieter times, and keep the limit.",
    "why": "Giving up is the protection working. Removing the limit trades a delayed change for a possible outage."
+  },
+  {
+   "id": "change-queue-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A long report holds a shared table lock. How can a schema change try now without leaving new readers stuck behind its exclusive-lock request?",
+   "a": "Give lock acquisition a short timeout and remove the change from the queue when it expires.",
+   "why": "Compatible readers can queue behind a pending exclusive lock. Removing that waiter releases the queue even while the report continues.",
+   "see": "A report sits on the table, an exclusive change waits in front of it and new readers line up behind. Change how the change waits and when the report ends. Waiting forever leaves every reader red behind it; after a timeout the change steps out and readers join the report."
+  },
+  {
+   "id": "change-queue-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "New readers could share a table with a running report. What waiting schema-change setup can nevertheless freeze them?",
+   "a": "Queue an exclusive change behind the report and let it wait indefinitely.",
+   "why": "Lock-queue order prevents new readers from continually passing the exclusive waiter, so they inherit its wait.",
+   "see": "A report sits on the table, an exclusive change waits in front of it and new readers line up behind. Change how the change waits and when the report ends. Waiting forever leaves every reader red behind it; after a timeout the change steps out and readers join the report."
   }
  ]
 }

@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "One tool result is enough to ask the model to continue.",
- "animation_todo": "Show a reply with several tool requests and a tray of results. The learner makes tools succeed, fail or hang, chooses when to call the model again, and sees what it believes happened.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "turn-wait",
@@ -59,6 +57,24 @@
     4
    ],
    "why": "Text can come along with tool requests, so the stop reason matters. And every call starts blank unless the conversation is sent again."
+  },
+  {
+   "id": "tool-turn-hands-repair",
+   "type": "qa",
+   "task": "repair",
+   "q": "Configure the run for the stated situation. Requests A and B were issued. A failed and B completed. Return a complete, correctly linked turn. In the alternate round: Requests A and B were issued. A failed and B timed out. Return truthful results for both.",
+   "a": "For the first situation: Return the explicit failure for A and the success for B, each under its own ID. For the alternate situation: A timeout is a result too; neither request should remain open.",
+   "why": "Return the explicit failure for A and the success for B, each under its own ID.",
+   "see": "Tool A failed and tool B worked or was too slow. The next turn has a square and a round socket for their results. Change how A's failure is returned and what is sent for B. The turn goes on only when both sockets are honestly filled."
+  },
+  {
+   "id": "tool-turn-hands-adapt",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Supply two payloads but leave request A unmatched because its failure is attached to the wrong ID. Alternate situation: Return A’s error correctly, yet leave timed-out B unanswered and the turn open.",
+   "a": "Two payloads are not enough when the request IDs do not match. A failed or timed-out request still needs its own explicit result.",
+   "why": "Two payloads are not enough when the request IDs do not match.",
+   "see": "Tool A failed and tool B worked or was too slow. The next turn has a square and a round socket for their results. Change how A's failure is returned and what is sent for B. The turn goes on only when both sockets are honestly filled."
   }
  ]
 }

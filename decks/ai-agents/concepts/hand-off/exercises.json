@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "Giving work to a helper means it takes over the task.",
- "animation_todo": "Show a caller and a helper, each with its own context and tools. The learner switches between calling and handing over, chooses what goes in the task, and sees who acts next and what the helper missed.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "help-fares",
@@ -55,6 +53,24 @@
    "q": "Why give a helper its own context and its own small set of tools, instead of doing everything in one agent?",
    "a": "The caller's context stays small, since only the findings return. And the helper can be given only the access its task needs.",
    "why": "It isolates both text and power. The price is that the task and the report have to carry what matters."
+  },
+  {
+   "id": "hand-off-hands-repair",
+   "type": "qa",
+   "task": "repair",
+   "q": "Configure the run for the stated situation. A caller must choose a fare after a helper searches. The helper needs the user’s no-overnight constraint. In the alternate round: The user explicitly wants a specialist to own the conversation. Pass the constraints with the job.",
+   "a": "For the first situation: Send the constraint to the helper and return findings to the caller for its decision. For the alternate situation: A handover transfers ownership; the new owner still needs the user’s constraints.",
+   "why": "Send the constraint to the helper and return findings to the caller for its decision.",
+   "see": "The Model sends a specialist a card with the job, with or without the customer's no-overnight chip. Change whether findings return or the baton passes, and what the card carries. Without the chip the specialist brings the red night fare. The baton shows who acts next and turns red when the wrong one holds it."
+  },
+  {
+   "id": "hand-off-hands-adapt",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Accidentally give control to a fully briefed specialist when the caller should verify findings and book. Alternate situation: Keep the caller as owner but lose the no-overnight wish in the helper brief, when the specialist was meant to take over.",
+   "a": "Passing a complete brief does not make a handover equivalent to a returning helper. Ownership and context are separate: returning findings does not repair an omitted constraint.",
+   "why": "Passing a complete brief does not make a handover equivalent to a returning helper.",
+   "see": "The Model sends a specialist a card with the job, with or without the customer's no-overnight chip. Change whether findings return or the baton passes, and what the card carries. Without the chip the specialist brings the red night fare. The baton shows who acts next and turns red when the wrong one holds it."
   }
  ]
 }

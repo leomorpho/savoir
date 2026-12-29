@@ -2,6 +2,8 @@
 
 **Keep a reference to every task you start, and make sure something checks how it ended. A forgotten task can vanish halfway, and its error can go unheard.**
 
+![A background lane can outlive the main lane. A separate owner lane shows how long a strong reference is retained and whether its error is read. Change ownership and completion policy to distinguish tracking in a live server from joining before a script exits.](lab:trace)
+
 ## Fire and forget
 
     create_task(save_log())

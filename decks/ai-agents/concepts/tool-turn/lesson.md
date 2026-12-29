@@ -23,3 +23,7 @@ If a tool fails, times out or is refused, return a result that says so, clearly:
 ## When the turn ends
 
 Each reply carries a **stop reason**, saying why the model stopped: it wants tools, it has finished, or it was cut off at a length limit. A cut-off reply is not a finished one.
+
+## Try the run
+
+![Tool A failed and tool B worked or was too slow. The next turn has a square and a round socket for their results. Change how A's failure is returned and what is sent for B. The turn goes on only when both sockets are honestly filled.](lab:flow)

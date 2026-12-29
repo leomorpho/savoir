@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A task that was cancelled has stopped, whatever its code does. Or: catch everything, to be safe.",
- "animation_todo": "Show a task in a loop with a cancel button. The learner chooses finally, except Exception, a bare except or a swallow, presses cancel and watches whether the task stops, cleans up or continues.",
  "exercises": [
   {
    "id": "pycaught-loop",
@@ -19,7 +18,7 @@
   {
    "id": "pycaught-release",
    "type": "multi_select",
-   "q": "A task holds a lock. When cancelled it should release it and then stop. Which of these do both?",
+   "q": "An asyncio task holds a lock. When cancelled it should release the lock and let its caller observe cancellation. Which of these do both?",
    "options": [
     "Release in a finally block",
     "Catch CancelledError, release, then raise again",
@@ -56,6 +55,24 @@
    ],
    "wrong": 0,
    "why": "cancel() only files the request and returns at once. To know the task has ended, await it."
+  },
+  {
+   "id": "py-caught-cancel-cleanup-hands",
+   "type": "qa",
+   "task": "cleanup",
+   "q": "Case A: Stop and release the lock. This code catches CancelledError explicitly. Case B: Stop and release the lock. This code must not catch cancellation.",
+   "a": "Case A: Cancel handling = Re-raise; Release lock = Cancel handler. Case B: Cancel handling = Do not catch; Release lock = Finally.",
+   "why": "A cancellation handler must raise again. Without a handler, finally still releases the lock before the exception propagates.",
+   "see": "A worker lane meets a cancellation marker while a lock lane remains held. Change exception handling and cleanup placement. The caller lane shows whether cancellation propagates; the lock lane independently shows release or leakage, so cleanup alone cannot masquerade as stopping."
+  },
+  {
+   "id": "py-caught-cancel-finally-hands",
+   "type": "qa",
+   "task": "finally",
+   "q": "Case A: Release during cancellation without catching its exception. Case B: Release inside the explicit cancellation handler, then preserve cancellation.",
+   "a": "Case A: Cancel handling = Do not catch; Release lock = Finally. Case B: Cancel handling = Re-raise; Release lock = Cancel handler.",
+   "why": "Code after the interrupted await is skipped. Cleanup belongs in finally or in a cancellation handler that raises again.",
+   "see": "A worker lane meets a cancellation marker while a lock lane remains held. Change exception handling and cleanup placement. The caller lane shows whether cancellation propagates; the lock lane independently shows release or leakage, so cleanup alone cannot masquerade as stopping."
   }
  ]
 }

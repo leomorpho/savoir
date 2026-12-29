@@ -22,6 +22,8 @@ Merging eagerly keeps few files: better reads and space, more rewriting. Merging
 
 Look at your workload. A flood of new events favours sorted files. Mostly reading, with few changes, is well served by updating in place. Measure both with realistic data.
 
+![Three file runs contain labelled A, B and C versions. Lazy merging leaves the old runs visible; eager merging rewrites the surviving versions into one run. In-place updates overwrite one current location. Compare lookup locations and rewriting.](lab:main)
+
 ## In RocksDB
 
 Writes go to a **memtable** in memory, then to sorted files, merged by **compaction**. Leveled compaction keeps space low at the cost of more read and write work. Universal (tiered) compaction writes less, at the cost of reads and space.

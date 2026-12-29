@@ -19,3 +19,7 @@ For codes, names and IDs, also match the **exact** characters, and check the rec
 ## Only as fresh as the source
 
 A search over last month's copy returns last month's price. Keep track of how old the source is.
+
+## Try the run
+
+![Model memory, an old catalogue and a live catalogue each hold the asked part (square mark) and a look-alike (round mark); bars show a price date. Change the source and whether the ID must match exactly. The fetched card turns green or red against the asked one.](lab:flow)

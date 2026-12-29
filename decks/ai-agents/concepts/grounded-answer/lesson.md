@@ -17,3 +17,7 @@ The last one looks most trustworthy, because a reader sees a real, relevant sour
 Compare the claim with the cited words, including conditions and exceptions. Code can confirm that a quoted sentence exists. Whether it supports the claim takes a person, or a second check that you have tested.
 
 Let the model say "the sources do not say". Without that way out, it is pushed to produce something.
+
+## Try the run
+
+![The model's claim is a beam that must rest on the passages it was given. Change what was retrieved (nothing, the general rule, or also its exception) and whether the model guesses, follows the evidence or claims everyone is eligible. Without support the claim topples.](lab:flow)

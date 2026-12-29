@@ -1,6 +1,6 @@
 {
  "name": "Software::AI Agents",
- "version": 1,
+ "version": 3,
  "note_type": "AI Agents v1",
  "note_type_id": 1157257071,
  "deck_id": 1574127449,
@@ -24,5 +24,36 @@
   "hand-off",
   "compare-versions",
   "model-judge"
- ]
+ ],
+ "subjects": {
+  "1 Tools and Loops": [
+   "tool-call",
+   "tool-turn",
+   "fixed-or-agent",
+   "stuck-loop",
+   "hand-off"
+  ],
+  "2 Cost and Speed": [
+   "call-cost",
+   "prompt-cache",
+   "first-word",
+   "model-choice"
+  ],
+  "3 Facts and Evidence": [
+   "current-facts",
+   "use-evidence",
+   "grounded-answer"
+  ],
+  "4 Safety": [
+   "prompt-injection",
+   "tool-permission",
+   "approve-action",
+   "keep-apart"
+  ],
+  "5 Checking Quality": [
+   "finished-wrong",
+   "compare-versions",
+   "model-judge"
+  ]
+ }
 }

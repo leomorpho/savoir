@@ -17,3 +17,7 @@ The customer's identity comes from the login, and **the program** adds it to the
 ## Other shared places
 
 The same rule covers anything reused between customers: a store of past answers, a **memory** of earlier chats, a working folder. Label each entry with its owner, or keep them separate, and check on the way out.
+
+## Try the run
+
+![Two tenants' records share one shelf. Change where the filter stands and whether the answer cache has one bin or one per owner. Running carries records and a cached answer onto the prompt tray: another tenant's item turns red there. A filter placed behind the model removes the copied record from the answer, but the tray was already exposed and a trace still slips through. With login filtering and owner-scoped bins, only the asker's items arrive.](lab:flow)

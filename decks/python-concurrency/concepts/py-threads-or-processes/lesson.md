@@ -2,6 +2,8 @@
 
 **In standard Python, more threads help work that waits, not work that computes in Python. For heavy computing use processes, and count the cost of moving the data.**
 
+![Two worker lanes show sequential or overlapping execution, while a transfer lane delays process work until inputs arrive. Change workload and execution. Python threads take turns, I/O waits overlap, and huge input transfers can dominate a tiny operation.](lab:trace)
+
 ## One lock
 
 It seems that eight threads on eight cores should do eight times the work. But the standard build has a **global interpreter lock** (GIL): only one thread runs Python code at a time.

@@ -2,6 +2,8 @@
 
 **A timeout around work in a thread ends your waiting, not the work. To stop a blocking call, give the call its own time limit.**
 
+![The caller times out at a marker while the worker and pool-slot bars may continue. Change the kind of work and its stop mechanism. An internal deadline or checked flag shortens the worker bar and frees the slot; a queued job can be removed before it starts.](lab:trace)
+
 ## What the timeout does
 
 A **thread** is a second line of execution. Async code uses one to run a blocking call, one that waits without pausing for others.

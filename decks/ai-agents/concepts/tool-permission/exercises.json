@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "Giving the agent my permissions is safe, because I already have them.",
- "animation_todo": "Show an agent with a set of keys and tools against a task. The learner adds or removes access, feeds it a misleading document, and sees how far the damage can reach.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "scope-review",
@@ -66,6 +64,24 @@
     4
    ],
    "why": "The danger is who is now deciding how your rights are used, and how much more it holds than the job needs."
+  },
+  {
+   "id": "tool-permission-hands-repair",
+   "type": "qa",
+   "task": "repair",
+   "q": "Configure the run for the stated situation. Review one document without changing anything. Grant only the access it needs. In the alternate round: Fix code in one project. Permit local edits without granting unrelated rights.",
+   "a": "For the first situation: A review needs the single document and read-only rights. For the alternate situation: Project-scoped write access supports the fix without access to other files or outbound tools.",
+   "why": "A review needs the single document and read-only rights.",
+   "see": "A model, some files, a fence around what it may reach, and one tool per right: eye reads, pencil writes, plane sends, bin deletes. Change the fence and the rights. A run does the task, then shows any extra file or action left exposed."
+  },
+  {
+   "id": "tool-permission-hands-adapt",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Keep file access limited to the reviewed document, yet expose unnecessary destructive actions. Alternate situation: Grant a harmless single-document review capability to a task that actually needs a project repair; show why it cannot finish.",
+   "a": "Narrow file scope does not remove unnecessary send or delete capabilities. Least privilege must still include the resources and operations required by the task.",
+   "why": "Narrow file scope does not remove unnecessary send or delete capabilities.",
+   "see": "A model, some files, a fence around what it may reach, and one tool per right: eye reads, pencil writes, plane sends, bin deletes. Change the fence and the rights. A run does the task, then shows any extra file or action left exposed."
   }
  ]
 }

@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "When gather raises, everything it started has stopped.",
- "animation_todo": "Show three jobs as lanes, one of which fails. The learner switches between gather, gather collecting errors and a task group, and sees which lanes keep running and when the error arrives.",
  "exercises": [
   {
    "id": "pyfirst-folder",
@@ -64,6 +63,24 @@
     "create_task with no reference kept"
    ],
    "why": "The tools differ in what happens to the other work. A forgotten task neither reports its error reliably nor is sure to finish."
+  },
+  {
+   "id": "py-first-error-stop-hands",
+   "type": "qa",
+   "task": "stop",
+   "q": "Case A: One child fails; its cooperative sibling must be cancelled and joined before the failure reaches the caller. Case B: Jobs are independent. Wait for their outcomes without cancelling the active sibling.",
+   "a": "Case A: Child scope = TaskGroup; Sibling behavior = Cooperative. Case B: Child scope = Collect errors; Sibling behavior = Cooperative.",
+   "why": "TaskGroup cancels and joins siblings. Collecting gather outcomes lets independent siblings finish without cancellation.",
+   "see": "Two child lanes and a caller lane share a time axis. Change grouping and sibling behavior. An early error leaves a sibling bar running past the caller; a task group adds cancellation and cleanup before the caller resumes, while collecting outcomes preserves independent work."
+  },
+  {
+   "id": "py-first-error-collect-hands",
+   "type": "qa",
+   "task": "collect",
+   "q": "Case A: The active sibling must keep running; collect every outcome before the caller resumes. Case B: The cooperative sibling is useless after failure; stop and join it before resuming.",
+   "a": "Case A: Child scope = Collect errors; Sibling behavior = Cooperative. Case B: Child scope = TaskGroup; Sibling behavior = Cooperative.",
+   "why": "The first error and the end of sibling work are different moments. Choose the scope according to whether remaining results still matter.",
+   "see": "Two child lanes and a caller lane share a time axis. Change grouping and sibling behavior. An early error leaves a sibling bar running past the caller; a task group adds cancellation and cleanup before the caller resumes, while collecting outcomes preserves independent work."
   }
  ]
 }

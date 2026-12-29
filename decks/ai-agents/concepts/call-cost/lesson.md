@@ -26,3 +26,7 @@ The model keeps no memory between calls, so each new message is sent with all th
 ## Look, do not guess
 
 Services usually report the tokens used by each call. Those figures show where the money goes.
+
+## Try the run
+
+![A chat history, a model and a billing column that grows one block for each 10 units. Change which history is sent and whether hidden reasoning is counted. Resent old messages raise the bill; uncounted reasoning stays behind a screen as a red gap; trimming too far leaves the evidence out.](lab:flow)

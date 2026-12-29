@@ -21,3 +21,7 @@ Be strictest when the agent reads material from outsiders.
 A **credential** is a secret, such as a key or password, that proves who is asking. Keep it out of the model's text. The program adds it when it runs a tool.
 
 Limits must be enforced by the program or the target system. An instruction saying "do not send" is not a limit.
+
+## Try the run
+
+![A model, some files, a fence around what it may reach, and one tool per right: eye reads, pencil writes, plane sends, bin deletes. Change the fence and the rights. A run does the task, then shows any extra file or action left exposed.](lab:flow)

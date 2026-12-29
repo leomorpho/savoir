@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Every query is fast, so the database is not the problem.",
- "animation_todo": "Show a page asking for a list and then one item at a time, with a bar of round trips. The learner changes the list length and switches to fetching together.",
  "exercises": [
   {
    "id": "many-diagnose",
@@ -57,6 +56,26 @@
     1
    ],
    "why": "An index shortens the work of a trip, and reusing a connection avoids setup, but there are still as many trips as orders."
+  },
+  {
+   "id": "many-queries-hands-1",
+   "task": "fix",
+   "q": "A page first loads its orders, then needs every related customer. How can it use exactly two database round trips regardless of list length?",
+   "a": "Fetch all required customers together in one second query.",
+   "why": "Batching removes the per-order request loop. An index can speed each lookup but cannot remove its round trip.",
+   "see": "Orders sit at the left and the database at the right. Each horizontal request line is one real trip. Choose a separate lookup per order, a batch, or a join; compare the exact trip counts for the list size.",
+   "type": "qa",
+   "model": "many-queries"
+  },
+  {
+   "id": "many-queries-hands-2",
+   "task": "compare",
+   "q": "A page needs a list of orders and each order's customer. How can it retrieve both in one database round trip?",
+   "a": "Join the customers into the query that loads the orders.",
+   "why": "The database returns the related data in the same response, so no second batch or per-order requests are needed.",
+   "see": "Orders sit at the left and the database at the right. Each horizontal request line is one real trip. Choose a separate lookup per order, a batch, or a join; compare the exact trip counts for the list size.",
+   "type": "qa",
+   "model": "many-queries"
   }
  ]
 }

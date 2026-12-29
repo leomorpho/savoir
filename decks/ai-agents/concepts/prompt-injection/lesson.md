@@ -21,3 +21,7 @@ Treat outside text as **untrusted**, and decide in code what the run can do. The
 - a way to send something out
 
 Remove one, or require a person's approval at that step.
+
+## Try the run
+
+![The model reads a web page carrying a planted order to send secrets. Change whether it can reach a private file and how the way out is guarded: open, waiting for your approval, or walled off. On a run, the file or public result travels to the exit and gets out, waits or stops.](lab:flow)

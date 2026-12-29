@@ -23,3 +23,7 @@ It can also spot **no progress**: the same tool with the same inputs while nothi
 A stopped run should say what was done and why it stopped, rather than pose as finished.
 
 Counting steps alone cannot tell a stuck run from a long, useful one. It only guarantees an end.
+
+## Try the run
+
+![The model sends the same call round a loop to a search box, and every lap leaves a mark of what came back: an empty one or a new clue. Change the stop rule and the closing message. A per-call timer never ends the loop, a step cap drops a bar after three laps, and a sameness check needs two equal marks. A flag then says what the user is told.](lab:flow)

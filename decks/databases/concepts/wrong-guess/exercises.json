@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A query that suddenly got slow needs a new index.",
- "animation_todo": "Show a two-step plan with an estimate beside the real row count. The learner loads more data or refreshes statistics and watches the estimate, the chosen method and the work change.",
  "exercises": [
   {
    "id": "wrong-import",
@@ -48,6 +47,26 @@
    "q": "A search for a customer's orders is quick for most customers but very slow for one with millions. The slow case's plan expects a few dozen rows. What is going on?",
    "a": "The guess reflects a typical customer, so the plan suits a few dozen rows and collapses on millions. Check the statistics, refresh them or make them more detailed for that column, and compare again.",
    "why": "An index may well exist and be in use. The trouble is a method chosen for the wrong size."
+  },
+  {
+   "id": "wrong-guess-hands-1",
+   "task": "fix",
+   "q": "After a bulk import, a plan estimates one matching group but produces six or eight. How can the estimate be repaired without adding an index?",
+   "a": "Refresh the basic statistics for the changed data.",
+   "why": "The planner chooses a method from estimated row counts. Updating its picture of the imported data can replace repeated lookups with a bulk join.",
+   "see": "Two horizontal rows show estimated and actual groups on the same scale. Change old, fresh or joint statistics and compare the lengths. The plan below chooses repeated lookups for a tiny estimate, or a bulk join when the estimate is accurate.",
+   "type": "qa",
+   "model": "wrong-guess"
+  },
+  {
+   "id": "wrong-guess-hands-2",
+   "task": "compare",
+   "q": "A plan badly underestimates matching rows. How can adding an index still leave it choosing repeated lookups for far too many rows?",
+   "a": "Keep inaccurate statistics: an old summary after data changes, or separate summaries that miss correlated fields.",
+   "why": "An index adds an access path, not knowledge of the true row count. A tiny estimate can still make a repeatedly executed lookup look cheap.",
+   "see": "Two horizontal rows show estimated and actual groups on the same scale. Change old, fresh or joint statistics and compare the lengths. The plan below chooses repeated lookups for a tiny estimate, or a bulk join when the estimate is accurate.",
+   "type": "qa",
+   "model": "wrong-guess"
   }
  ]
 }

@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "I locked every row I checked, so nobody can break the rule.",
- "animation_todo": "Show a room calendar and two people booking. The learner chooses what each one locks before inserting, or adds a database rule, and sees when both bookings get in.",
  "exercises": [
   {
    "id": "gap-room",
@@ -52,6 +51,26 @@
    "q": "A team stops double bookings by having the booking page lock the room's row before searching and inserting. A week later an import script, which only inserts, creates a double booking. Why, and what protects against every writer?",
    "a": "A lock only holds back code that asks for it. The script never locked the room. A constraint in the database, here one forbidding overlapping bookings per room, is checked for every writer.",
    "why": "The lock is an agreement between programs. It is easy to believe the data is protected, when only the code that follows the agreement is."
+  },
+  {
+   "id": "missing-row-hands-1",
+   "task": "fix",
+   "q": "Two writers book the same empty room slot. What protection works when both cooperate, and what protection also covers an importer that bypasses locks?",
+   "a": "Use a shared room-row lock for cooperating writers; use a database constraint to cover every writer.",
+   "why": "The room row exists even when no booking does. A constraint is checked on every insert, whereas a lock agreement affects only code that follows it.",
+   "see": "Two booking writers target the same noon calendar slot. Change whether they lock found bookings, a shared room row, or use a database constraint. Let the importer follow or bypass the lock agreement and inspect the conflicting inserts.",
+   "type": "qa",
+   "model": "missing-row"
+  },
+  {
+   "id": "missing-row-hands-2",
+   "task": "compare",
+   "q": "Two concurrent booking requests each lock every booking found in an empty noon slot, then insert. How can both save conflicting bookings?",
+   "a": "Use locks only on the empty search results, with no shared room lock or constraint.",
+   "why": "The search returns no rows to lock. Neither writer reserves the gap where the other can insert.",
+   "see": "Two booking writers target the same noon calendar slot. Change whether they lock found bookings, a shared room row, or use a database constraint. Let the importer follow or bypass the lock agreement and inspect the conflicting inserts.",
+   "type": "qa",
+   "model": "missing-row"
   }
  ]
 }

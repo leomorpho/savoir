@@ -22,6 +22,9 @@ It needs unlucky timing, so tests rarely show it and busy systems do. Deleting b
 - Or give values **version numbers**, and never replace a newer one with an older one, even across a delete.
 - Always set an expiry, so a mistake cannot last for ever.
 
+
+![A reader carries a page from the source to the cache while a writer changes the source and wipes the cache. Change when the reader returns and the fill rule: a late old page lands in an unguarded cache, while a guard at the door refuses it.](lab:trace)
+
 ## In Redis
 
 With client-side caching over separate connections, a removal notice can arrive before the reply it outdates. The documentation advises storing a placeholder before asking, and keeping the reply only if the placeholder is still there.

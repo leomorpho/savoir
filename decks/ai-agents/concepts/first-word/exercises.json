@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "A slow first word means the model itself is slow.",
- "animation_todo": "Show a request as a bar split into waiting, reading and writing. The learner changes load, prompt length, answer length and streaming, and watches when the first and last words appear.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "word-queue",
@@ -64,6 +62,24 @@
     ]
    ],
    "why": "Each part grows with something different: load, input length or output length."
+  },
+  {
+   "id": "first-word-hands-repair",
+   "type": "qa",
+   "task": "repair",
+   "q": "Configure the run for the stated situation. The request waits in a long queue; prompt reading and writing are short. Shorten the dominant delay and show chunks early. In the alternate round: The queue is short but a huge prompt dominates the delay before output. Shorten that delay and stream.",
+   "a": "For the first situation: Capacity addresses queueing; streaming exposes output as it is generated. For the alternate situation: A shorter prompt reduces reading time; a faster writer does not remove input processing.",
+   "why": "Capacity addresses queueing; streaming exposes output as it is generated.",
+   "see": "The road is the time one request takes: a queue, the pages of the prompt, then writing, each as long as it lasts. A flag stands where the first chunk reaches the reader. Change the fix and whether chunks stream. Each fix shortens only its own stretch; streaming plants the flag after the first chunk is written, while waiting for everything plants it at the end of the road."
+  },
+  {
+   "id": "first-word-hands-adapt",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Show chunks early while generation remains the dominant delay; the optimization should affect the queue instead. Alternate situation: Make a faster writer fail to shorten the dominant prompt-reading delay, while the user sees only the finished answer.",
+   "a": "Streaming changes when text is visible; improving an already short queue leaves slow generation untouched. The long prompt must still be read before generation can start.",
+   "why": "Streaming changes when text is visible; improving an already short queue leaves slow generation untouched.",
+   "see": "The road is the time one request takes: a queue, the pages of the prompt, then writing, each as long as it lasts. A flag stands where the first chunk reaches the reader. Change the fix and whether chunks stream. Each fix shortens only its own stretch; streaming plants the flag after the first chunk is written, while waiting for everything plants it at the end of the road."
   }
  ]
 }

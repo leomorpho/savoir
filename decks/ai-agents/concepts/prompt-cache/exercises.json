@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "Identical instructions anywhere in a prompt will be reused.",
- "animation_todo": "Show two prompts as rows of blocks, with the reused start highlighted. The learner moves a timestamp, a user name or a tool list around and watches how much is reused and what it costs.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "prefix-time",
@@ -59,6 +57,24 @@
    ],
    "wrong": 3,
    "why": "What is kept is the processing of input. The reply is still written fresh for the whole prompt."
+  },
+  {
+   "id": "prompt-cache-hands-repair",
+   "type": "qa",
+   "task": "repair",
+   "q": "Configure the run for the stated situation. Two requests share instructions but have different timestamps. Reuse the stable prefix with a warm store. In the alternate round: The cache has expired. Arrange the next prompt well without claiming an immediate hit.",
+   "a": "For the first situation: Stable instructions must precede changing text, and the stored work must still exist. For the alternate situation: Stable-first ordering helps later calls; expiry still makes this call process the whole prompt.",
+   "why": "Stable instructions must precede changing text, and the stored work must still exist.",
+   "see": "Two requests are two rows of blocks: rules, tools and a changing time. Change which comes first and whether request 1's work is still cached. Matching blocks turn green from the left until the first difference; everything after turns amber and goes through the model."
+  },
+  {
+   "id": "prompt-cache-hands-adapt",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Reproduce a miss despite warm stored work and identical instruction text appearing somewhere in both prompts. Alternate situation: Reproduce a miss despite ideal stable-first prompt order, without changing the stable text.",
+   "a": "A changed first block prevents later identical blocks from extending a matching prefix. Ordering is necessary for reuse but cannot revive expired work.",
+   "why": "A changed first block prevents later identical blocks from extending a matching prefix.",
+   "see": "Two requests are two rows of blocks: rules, tools and a changing time. Change which comes first and whether request 1's work is still cached. Matching blocks turn green from the left until the first difference; everything after turns amber and goes through the model."
   }
  ]
 }

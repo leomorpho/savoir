@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Once created, a background task will finish, and I would hear about a failure.",
- "animation_todo": "Show tasks floating beside an event loop. The learner keeps or drops the reference, lets one fail, or ends the main function early, and sees which finish and which errors arrive.",
  "exercises": [
   {
    "id": "pylost-error",
@@ -52,6 +51,24 @@
    "q": "A script's main coroutine, run with asyncio.run, creates a task that uploads a large report and then returns at once. The report never arrives. Why, and what is the fix?",
    "a": "Nothing waited for the task. When main returns, asyncio.run cancels the tasks still unfinished. Await the task before returning, or start it in a TaskGroup.",
    "why": "Creating a task is no promise that it will finish. Keeping a reference is not enough here either: something must wait."
+  },
+  {
+   "id": "py-lost-task-server-hands",
+   "type": "qa",
+   "task": "server",
+   "q": "Case A: The server stays alive. Return the request promptly, retain each background task and check its failure. Case B: This script will exit. Retain and observe the job, and wait before main returns.",
+   "a": "Case A: Task owner = Strong set; Completion policy = Check callback. Case B: Task owner = Strong set; Completion policy = Drain owned jobs.",
+   "why": "A strong set controls lifetime. A callback retrieves failures. At script exit, ownership alone is insufficient: main must join the work.",
+   "see": "A background lane can outlive the main lane. A separate owner lane shows how long a strong reference is retained and whether its error is read. Change ownership and completion policy to distinguish tracking in a live server from joining before a script exits."
+  },
+  {
+   "id": "py-lost-task-exit-hands",
+   "type": "qa",
+   "task": "exit",
+   "q": "Case A: The script is exiting. Use a task group to own, join and observe the job. Case B: The server stays alive. Use a strong set and callback without waiting inside the request.",
+   "a": "Case A: Task owner = TaskGroup; Completion policy = Ignore. Case B: Task owner = Strong set; Completion policy = Check callback.",
+   "why": "TaskGroup joins its children before leaving the block. A background server can instead retain jobs and inspect completion with callbacks.",
+   "see": "A background lane can outlive the main lane. A separate owner lane shows how long a strong reference is retained and whether its error is read. Change ownership and completion policy to distinguish tracking in a live server from joining before a script exits."
   }
  ]
 }

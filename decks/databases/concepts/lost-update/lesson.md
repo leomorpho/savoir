@@ -18,6 +18,9 @@ Some stricter levels detect the clash and reject one transaction, which you must
 
 Use the version check when a person is editing for minutes: holding a lock that long blocks everyone.
 
+
+![Ann and Ben add to a stored counter of ten, one block each. Change the save rule and read timing: overlapping replacements knock one block off, while atomic addition or a version check with retry keeps both.](lab:trace)
+
 ## In PostgreSQL
 
 At the default level, **Read Committed**, `SET views = views + 1` works on the newest version of the row. `SELECT ... FOR UPDATE` locks what you read. At **Repeatable Read**, the second writer of a row gets a serialization error and must retry.

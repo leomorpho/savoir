@@ -23,6 +23,8 @@ A commit normally waits for the flush of the log, the file where changes are rec
 
 Turning flushing off altogether is different. Writes may then reach disk in a harmful order and leave the database **corrupted**.
 
+![A record moves across program memory, operating-system cache, drive cache and lasting disk. The boundary marks what survives a power cut. Choose when confirmation happens, then compare a program crash with power loss.](lab:main)
+
 ## In PostgreSQL
 
 `synchronous_commit = off` confirms before the log is flushed: recent commits can be lost, without inconsistency. `fsync = off` stops forcing writes to disk at all, and can cause unrecoverable corruption after a power failure or system crash.

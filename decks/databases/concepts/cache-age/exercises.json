@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A copy that has not expired is up to date; two one-minute layers mean at most one minute.",
- "animation_todo": "Show a source and two caches, each with a countdown. The learner changes the source at any moment, toggles passing the age along, and sees how long the old answer survives.",
  "exercises": [
   {
    "id": "cacheage-price",
@@ -57,6 +56,24 @@
    ],
    "wrong": 3,
    "why": "Four minutes had already passed when the second clock started, so the answer can be served for about nine."
+  },
+  {
+   "id": "cache-age-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "An inner cache is nearly expired when its answer fills an outer cache. How can the outer cache preserve the original deadline without rechecking the source?",
+   "a": "Carry the answer's existing age or original expiry deadline into the outer cache.",
+   "why": "Starting a fresh lifetime forgets time already spent in the inner cache and lets the same answer live longer than promised.",
+   "see": "A nearly expired page is copied from an inner cache to an outer one. A bar beside each shows time left, and page colour shows the version. Change the outer clock and when the source changes. Restarting a full clock leaves a red old page alive after the original deadline; carrying the age expires both together."
+  },
+  {
+   "id": "cache-age-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "An outer cache fills, then the source changes before the copy expires. How can the cached answer be stale while its expiry clock is still valid?",
+   "a": "Keep the old answer until its expiry, even though the source has changed.",
+   "why": "Expiry limits reuse time. It provides no promise that the source stays unchanged during that time.",
+   "see": "A nearly expired page is copied from an inner cache to an outer one. A bar beside each shows time left, and page colour shows the version. Change the outer clock and when the source changes. Restarting a full clock leaves a red old page alive after the original deadline; carrying the age expires both together."
   }
  ]
 }

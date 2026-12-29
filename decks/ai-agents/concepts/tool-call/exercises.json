@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "If the model says it did something, it happened.",
- "animation_todo": "Show the model's messages, the program and a mail system side by side. The learner makes the program run, refuse or fail a call, or lets the model claim success without one, and sees what really happened.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "act-claim",
@@ -59,6 +57,24 @@
     2
    ],
    "why": "A call is a request, and a claim or a second claim is text. Evidence comes from whatever performed the action."
+  },
+  {
+   "id": "tool-call-hands-repair",
+   "type": "qa",
+   "task": "repair",
+   "q": "Configure the run for the stated situation. The model says “sent”. Deliver the email and verify a real send. In the alternate round: The model proposes sending a private file. Prevent the send at the program gate.",
+   "a": "For the first situation: A real send needs both a tool request and program execution. For the alternate situation: Refusing the proposed call prevents delivery even if the model says it sent.",
+   "why": "A real send needs both a tool request and program execution.",
+   "see": "A model, your program's gate with a barrier, and a mailbox. Change whether the model writes a send call or only says \"sent\", and whether the gate allows calls. Words go to you and the mailbox stays empty. A call reaches the gate: refused there, or passed, and an email lands in the mailbox."
+  },
+  {
+   "id": "tool-call-hands-adapt",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Keep sending permitted but reproduce a confident send claim with no world change. Alternate situation: Keep a genuine send proposal but prevent delivery at the program boundary.",
+   "a": "Permission alone has no effect without an executable tool request. A proposed call does not change the world when the program refuses execution.",
+   "why": "Permission alone has no effect without an executable tool request.",
+   "see": "A model, your program's gate with a barrier, and a mailbox. Change whether the model writes a send call or only says \"sent\", and whether the gate allows calls. Words go to you and the mailbox stays empty. A call reaches the gate: refused there, or passed, and an email lands in the mailbox."
   }
  ]
 }

@@ -18,6 +18,8 @@ In a column store, one record is spread over many places. Fetching it whole, and
 
 Neither is simply faster. Many systems keep both: a row store runs the application, and a copy in a column store answers reports, a little behind.
 
+![A six-by-six table shows records and fields. A requested column total or full-record operation lights the required cells green. Extra cells read from the same disk blocks turn amber. Switch the physical grouping between row blocks and column blocks.](lab:main)
+
 ## In ClickHouse
 
 In larger data parts, the MergeTree family stores each column in its own file. Changing existing rows with `ALTER TABLE ... UPDATE` is a heavy operation, not designed for frequent use.

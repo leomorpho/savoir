@@ -20,6 +20,9 @@ When the index itself holds every column the query needs, many of those visits c
 
 So an ignored index is not proof of a fault. Ask first how many rows the query returns, compared with how many there are.
 
+
+![A dark head reads twelve table blocks, directly or by shuttling from an index to each matching row. Change the read path and how many rows match, and compare how often it travels.](lab:trace)
+
 ## In PostgreSQL
 
 The planner chooses between a sequential scan, an index scan and a bitmap scan. A bitmap scan first collects row locations from the index, sorts them into table order, then fetches them, which cuts down the jumping.

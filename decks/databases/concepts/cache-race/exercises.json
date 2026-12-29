@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Update the database, delete the cached copy, and the next read is always right.",
- "animation_todo": "Show a reader, a writer, a database and a cache on a timeline. The learner drags the steps into different orders and switches on fill refusal, versions or expiry.",
  "exercises": [
   {
    "id": "cacherace-stuck",
@@ -57,6 +56,24 @@
     1
    ],
    "why": "The delete was never lost, it just came before the fill. The cache must be able to reject the late fill; repeating a delete right away can also run too early."
+  },
+  {
+   "id": "cache-race-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A reader fetches an old value, then a writer commits and deletes the cache entry. How can the cache reject the reader's late refill?",
+   "a": "Check the fill against an invalidation generation or version fence.",
+   "why": "Deleting an entry removes its bytes, not outstanding readers. Retained invalidation evidence lets the cache recognize that the arriving value predates the write.",
+   "see": "A reader carries a copy of the value to the cache while a writer changes the source and wipes the cache. Page colour and dots show the version. Change when the reader returns and the fill rule. An unchecked late page lands in the cache and turns red; a generation or version guard at the door refuses it."
+  },
+  {
+   "id": "cache-race-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A database update and cache delete both succeed. How can an in-flight reader still resurrect the old cached value?",
+   "a": "Let the old reader return after the delete, and accept its fill without a version check.",
+   "why": "The delete happens before the late fill, so it cannot remove the old value inserted afterwards.",
+   "see": "A reader carries a copy of the value to the cache while a writer changes the source and wipes the cache. Page colour and dots show the version. Change when the reader returns and the fill rule. An unchecked late page lands in the cache and turns red; a generation or version guard at the door refuses it."
   }
  ]
 }

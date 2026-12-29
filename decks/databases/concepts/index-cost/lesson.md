@@ -20,6 +20,9 @@ A helpful index shows at once: a slow query becomes fast. The cost is spread thi
 - Keep those that enforce a rule, such as "no two users share an email", even if nothing searches them.
 - If only a few rows are ever searched for, index only those. This is a **partial index**. It is small, and many writes never touch it.
 
+
+![Four inserted jobs send a copy to every index that must hold them. Change which indexes stay and what the waiting-job index covers: the unused one's entries turn amber, and a search without its index turns red.](lab:trace)
+
 ## In PostgreSQL
 
 `CREATE INDEX ... WHERE` makes a partial index. The view `pg_stat_user_indexes` counts scans of each index in `idx_scan`. An update that changes no indexed column can often avoid new index entries (a heap-only tuple update), if the page has room.

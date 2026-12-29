@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "When the filter says yes, the key is there.",
- "animation_todo": "Show a bit array in front of a file. The learner adds keys, asks about present and absent ones, changes the number of bits and counts saved and wasted reads.",
  "exercises": [
   {
    "id": "maybe-yes",
@@ -52,6 +51,26 @@
    "q": "After adding filters, a team sees no drop in disk reads. Their data is in one file, and almost every lookup is for a key that exists. Why is that expected?",
    "a": "The filter saves reads only when it can say no. For keys that are in the file it says maybe, and the file is read as before.",
    "why": "A filter does not find data faster. It only avoids looking where the data is surely not."
+  },
+  {
+   "id": "maybe-filter-hands-1",
+   "task": "fix",
+   "q": "A Bloom filter contains only key A. What property of an absent key lets the filter skip the disk lookup with certainty?",
+   "a": "At least one of that key's required bit positions is unset.",
+   "why": "Adding a key sets all its positions. An unset required position therefore proves that key was never added.",
+   "see": "Four numbered positions show the stored bits. The stored key and wanted key each identify two actual positions. A marker highlights the wanted positions; compare an unset bit with a collision, then choose whether to read the file.",
+   "type": "qa",
+   "model": "maybe-filter"
+  },
+  {
+   "id": "maybe-filter-hands-2",
+   "task": "compare",
+   "q": "Only A was added to a Bloom filter. How can an absent key produce a false positive, and how must the lookup finish?",
+   "a": "Choose an absent key whose required positions are all set, then read the file and find it absent.",
+   "why": "Different keys can share bit positions. Set bits prove only that some insertions touched those positions, not that this particular key exists.",
+   "see": "Four numbered positions show the stored bits. The stored key and wanted key each identify two actual positions. A marker highlights the wanted positions; compare an unset bit with a collision, then choose whether to read the file.",
+   "type": "qa",
+   "model": "maybe-filter"
   }
  ]
 }

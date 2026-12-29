@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Deleting frees space at once; or writes stay cheap for ever because they only append.",
- "animation_todo": "Show a stack of sorted files. The learner writes, deletes and sets the merge speed, and watches disk space, files per read and writes being slowed.",
  "exercises": [
   {
    "id": "cleanup-full",
@@ -53,6 +52,24 @@
    "q": "A team uses such a store as a work queue: add a job, process it, delete it. Few jobs are waiting, yet fetching the next one gets slower and slower. Why?",
    "a": "Deleted jobs remain as old values plus markers until merged away. A scan for the next job must step over all of them before reaching a live one.",
    "why": "The number of live items does not tell you what a read has to walk through."
+  },
+  {
+   "id": "file-cleanup-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Writes create one file per round. What is the smallest sustained merge capacity that leaves no backlog?",
+   "a": "Merge one file per round.",
+   "why": "Backlog stays flat only when merging removes at least as much work as writes add. Extra capacity is unnecessary for this steady workload.",
+   "see": "New files drop onto a pile every round, and a press merges as many as its capacity allows. Change the arrival rate and merge capacity, then watch four rounds. If the press keeps up, the pile stays empty; if not, it climbs in amber and ends red with the backlog counted."
+  },
+  {
+   "id": "file-cleanup-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Merging removes one file per round. How can incoming writes create a growing cleanup backlog?",
+   "a": "Increase arrivals to two or more files per round while keeping merge capacity at one.",
+   "why": "Each round leaves more new work than it removes, so unpaid merge work accumulates even if individual writes are quick.",
+   "see": "New files drop onto a pile every round, and a press merges as many as its capacity allows. Change the arrival rate and merge capacity, then watch four rounds. If the press keeps up, the pile stays empty; if not, it climbs in amber and ends red with the backlog counted."
   }
  ]
 }

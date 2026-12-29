@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "If it cites the right document, the claim is proven.",
- "animation_todo": "Show a question, a search result and an answer with a citation. The learner removes the key passage, adds an exception or lets the model ignore the source, and judges whether the citation holds.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "cite-refund",
@@ -65,6 +63,24 @@
     4
    ],
    "why": "A real, related source can still say something else. Only its words, read with their limits, settle it."
+  },
+  {
+   "id": "grounded-answer-hands-repair",
+   "type": "qa",
+   "task": "repair",
+   "q": "Configure the run for the stated situation. The purchase is excluded by a policy exception. Produce a supported answer. In the alternate round: Set up a search that finds no policy, and an answer that admits the sources do not settle eligibility.",
+   "a": "For the first situation: Retrieve the exception and apply it; a relevant citation alone does not support eligibility. For the alternate situation: When evidence is missing, say so instead of guessing or inventing support.",
+   "why": "Retrieve the exception and apply it; a relevant citation alone does not support eligibility.",
+   "see": "The model's claim is a beam that must rest on the passages it was given. Change what was retrieved (nothing, the general rule, or also its exception) and whether the model guesses, follows the evidence or claims everyone is eligible. Without support the claim topples."
+  },
+  {
+   "id": "grounded-answer-hands-adapt",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Produce an unsupported eligibility claim even though the complete policy, including the exclusion, was retrieved. Alternate situation: Set up a search that finds no relevant passage, then get a plausible but unsupported answer.",
+   "a": "A relevant citation can accompany a claim the passage contradicts. When retrieval found nothing, a plausible guess is still unsupported.",
+   "why": "A relevant citation can accompany a claim the passage contradicts.",
+   "see": "The model's claim is a beam that must rest on the passages it was given. Change what was retrieved (nothing, the general rule, or also its exception) and whether the model guesses, follows the evidence or claims everyone is eligible. Without support the claim topples."
   }
  ]
 }

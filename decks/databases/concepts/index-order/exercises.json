@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "An index on two columns helps a search on either of them equally.",
- "animation_todo": "Show a sorted list of pairs. The learner picks a search and a column order and sees which stretch must be read, contiguous for a left-hand match and scattered or whole otherwise.",
  "exercises": [
   {
    "id": "idxorder-narrow",
@@ -48,6 +47,24 @@
    "q": "A table has one index, on (country, email), with about two hundred countries. Login searches by email alone and is slow. Why, and what would you change?",
    "a": "Emails are sorted only within each country, so there is no single place to jump to. Add an index that starts with email, or reorder this one if nothing needs country first.",
    "why": "The column being in the index is not enough. What matters is whether the search gives the leading column."
+  },
+  {
+   "id": "index-order-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A query selects one group and a time range. Which two-column index order narrows it to one contiguous range?",
+   "a": "Group first, then time.",
+   "why": "The equality on the leading group selects one section; the time range then narrows that section instead of scanning times across every group.",
+   "see": "Twelve books stand on a shelf in index order: height is time, colour is group, and a white band marks an ID. Three wanted books sit in front. Change the order and the search. The reader goes straight to one neighbouring run, or walks the whole shelf, turning useless books amber."
+  },
+  {
+   "id": "index-order-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A query selects one group and a time range. How can a time-then-group index inspect the entire example despite containing both columns?",
+   "a": "Put time first and search for the group across the example's time range.",
+   "why": "The group is not a leading equality prefix. Its matching entries remain scattered under different time values.",
+   "see": "Twelve books stand on a shelf in index order: height is time, colour is group, and a white band marks an ID. Three wanted books sit in front. Change the order and the search. The reader goes straight to one neighbouring run, or walks the whole shelf, turning useless books amber."
   }
  ]
 }

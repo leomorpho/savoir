@@ -19,3 +19,7 @@ A model saying how sure it is makes a weak trigger: it can be confidently wrong.
 If nothing can tell good from bad, the backup will not catch it. Then decide in advance which **kinds** of request go straight to the stronger model, based on testing both on real examples.
 
 Test again whenever you change either model.
+
+## Try the run
+
+![A small model and a tall, strong one stand side by side, with coins for what each call costs. Change what triggers the stronger model and which model gets the request first. An error alarm lets a flawed answer through, a record check sends a bad lookup up to the strong model, and starting strong piles up coins.](lab:flow)

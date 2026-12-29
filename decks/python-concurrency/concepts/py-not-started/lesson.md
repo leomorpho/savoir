@@ -2,6 +2,8 @@
 
 **Calling an async function runs none of it. It only builds a waiting piece of work, which runs when you await it or turn it into a task.**
 
+![Two job lanes show waiting bars and completion blocks. Change whether calls are discarded, kept as coroutines or scheduled, and whether the caller waits. Compare overlapping waits with sequential waits and jobs whose bodies never start.](lab:trace)
+
 ## A recipe, not a meal
 
 It looks like any other call, so it is easy to think the work is now under way. It is not. You get back a **coroutine**: the work, ready but not started.

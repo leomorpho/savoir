@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "More threads make a heavy computation faster. Or: processes are always faster.",
- "animation_todo": "Show cores as lanes. The learner picks waiting or computing work, threads or processes and the data size, and sees who holds the lock, what is copied and when the job ends.",
  "exercises": [
   {
    "id": "pycpu-filter",
@@ -55,6 +54,24 @@
    ],
    "wrong": 1,
    "why": "A thread waiting for the network releases the lock, so other threads run. Waiting is where threads help most."
+  },
+  {
+   "id": "py-threads-or-processes-compute-hands",
+   "type": "qa",
+   "task": "compute",
+   "q": "Case A: Heavy pure-Python work must use several cores on a build with the interpreter lock. Case B: Independent I/O waits must overlap while keeping data in one process.",
+   "a": "Case A: Workload = Python CPU loops; Execution = Processes. Case B: Workload = I/O waits; Execution = Threads.",
+   "why": "Processes have separate interpreter locks. Threads overlap I/O waits without copying work into separate processes.",
+   "see": "Two worker lanes show sequential or overlapping execution, while a transfer lane delays process work until inputs arrive. Change workload and execution. Python threads take turns, I/O waits overlap, and huge input transfers can dominate a tiny operation."
+  },
+  {
+   "id": "py-threads-or-processes-copy-hands",
+   "type": "qa",
+   "task": "copy",
+   "q": "Case A: Huge lists are already local. Each job only reads its length. Avoid worker overhead and transfer. Case B: Heavy Python computations have small inputs. Use separate cores despite a small transfer cost.",
+   "a": "Case A: Workload = Tiny work, huge data; Execution = One worker. Case B: Workload = Python CPU loops; Execution = Processes.",
+   "why": "Choose according to work saved versus data moved. Tiny local operations do not repay process transfer; heavy independent Python work can.",
+   "see": "Two worker lanes show sequential or overlapping execution, while a transfer lane delays process work until inputs arrive. Change workload and execution. Python threads take turns, I/O waits overlap, and huge input transfers can dominate a tiny operation."
   }
  ]
 }

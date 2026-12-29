@@ -10,7 +10,9 @@ What it sees of others is a different promise, set by the **isolation level**.
 
 ## A total that never existed
 
-Money moves from savings to checking, in one correct transaction. A report, in its own transaction, reads savings before the move and checking after it. The report counts the money twice.
+Savings and checking hold 10 coins together. A report reads one, then the other, while a correct transfer moves 2. Run it, then change what the report sees.
+
+![Interactive model: savings, checking and a report that reads both while coins move. The total counts 2 coins twice. You set the timing, the direction and the view.](lab:twice)
 
 Nothing was half done and nobody read unsaved data. The report simply looked at two moments.
 
@@ -18,6 +20,7 @@ Nothing was half done and nobody read unsaved data. The report simply looked at 
 
 - Ask for a **snapshot**: one fixed view of the data for the whole transaction. A report then adds up a state that really existed.
 - Or fetch everything in a single query, which in many databases sees one moment.
+- Locking the accounts also works, but the transfer has to wait.
 - A snapshot is for seeing consistently. It does not by itself make decisions safe: what you read may have changed by the time you write.
 
 ## In PostgreSQL

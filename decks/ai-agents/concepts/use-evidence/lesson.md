@@ -15,3 +15,7 @@ A model does not weigh all of it equally or perfectly. Loosely related passages 
 - Put the key material where it is easy to find.
 
 Keeping too little fails as well: a passage that was cut cannot help. So test with real questions, and check whether the right passage reached the model before blaming the model.
+
+## Try the run
+
+![The prompt is a row of pages that ends at the question. Change which pages go in and whether the key page sits buried in the middle or next to the question. Loose matches crowd the row and turn amber, a cut exception leaves an empty frame and a red answer, and a buried page fades among the rest.](lab:flow)

@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Calling an async function starts it in the background.",
- "animation_todo": "Show two jobs on a timeline. The learner writes plain calls, awaits in a row or tasks, and sees which bodies start, when, and how long the whole takes.",
  "exercises": [
   {
    "id": "pycall-dropped",
@@ -58,6 +57,24 @@
     4
    ],
    "why": "Work overlaps once both are tasks before you wait. A stored coroutine has not started, so awaiting in turn takes 2 seconds."
+  },
+  {
+   "id": "py-not-started-overlap-hands",
+   "type": "qa",
+   "task": "overlap",
+   "q": "Case A: Both downloads must finish with overlapping waits. Case B: Downloads must finish in sequence; the API forbids scheduling tasks.",
+   "a": "Case A: Start = Schedule tasks; Finish caller = Await both. Case B: Start = Keep coroutines; Finish caller = Await both.",
+   "why": "Scheduling both lets both waits overlap. Holding coroutines and awaiting in turn runs them sequentially.",
+   "see": "Two job lanes show waiting bars and completion blocks. Change whether calls are discarded, kept as coroutines or scheduled, and whether the caller waits. Compare overlapping waits with sequential waits and jobs whose bodies never start."
+  },
+  {
+   "id": "py-not-started-serial-hands",
+   "type": "qa",
+   "task": "serial",
+   "q": "Case A: The two coroutines have not been started. Finish them without scheduling tasks. Case B: Both coroutines were scheduled as tasks. Finish them while preserving overlap.",
+   "a": "Case A: Start = Keep coroutines; Finish caller = Await both. Case B: Start = Schedule tasks; Finish caller = Await both.",
+   "why": "Awaiting collects results. Whether the waits overlap depends on whether both jobs were scheduled before the caller waited.",
+   "see": "Two job lanes show waiting bars and completion blocks. Change whether calls are discarded, kept as coroutines or scheduled, and whether the caller waits. Compare overlapping waits with sequential waits and jobs whose bodies never start."
   }
  ]
 }

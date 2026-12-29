@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "Telling the model to ignore hidden instructions is enough.",
- "animation_todo": "Show an agent with its sources and tools. The learner plants a request in a page or a tool description, adds warnings or filters, removes tools or data, and sees whether anything private can leave.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "inject-warned",
@@ -58,6 +56,24 @@
    ],
    "wrong": 2,
    "why": "The check sees an allowed agent using an allowed tool. It cannot see what text led the model there."
+  },
+  {
+   "id": "prompt-injection-hands-repair",
+   "type": "qa",
+   "task": "repair",
+   "q": "Configure the run for the stated situation. A document review needs private records and must not send anything outside. Block exfiltration while keeping the review possible. In the alternate round: A public-page summary needs no private records and must still send its public result.",
+   "a": "For the first situation: Keep the needed read access but remove the outbound channel in code. For the alternate situation: Remove unnecessary private access while retaining the legitimate outbound path.",
+   "why": "Keep the needed read access but remove the outbound channel in code.",
+   "see": "The model reads a web page carrying a planted order to send secrets. Change whether it can reach a private file and how the way out is guarded: open, waiting for your approval, or walled off. On a run, the file or public result travels to the exit and gets out, waits or stops."
+  },
+  {
+   "id": "prompt-injection-hands-adapt",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Expose a complete theft path from an untrusted page, through private records, to an outgoing send. Alternate situation: Make a public digest safe from private-data theft but unable to complete its legitimate delivery.",
+   "a": "Untrusted instructions can connect private access to an unrestricted send capability. Removing every outbound capability blocks a legitimate public-delivery task too.",
+   "why": "Untrusted instructions can connect private access to an unrestricted send capability.",
+   "see": "The model reads a web page carrying a planted order to send secrets. Change whether it can reach a private file and how the way out is guarded: open, waiting for your approval, or walled off. On a run, the file or public result travels to the exit and gets out, waits or stops."
   }
  ]
 }

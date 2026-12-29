@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "Giving the model more freedom always improves the result.",
- "animation_todo": "Show one task run as a fixed path and as an agent choosing steps. The learner changes how predictable the task is and how many steps it takes, and sees skipped steps, cost and success.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "choose-invoice",
@@ -52,6 +50,24 @@
    "q": "A support reply must always look up the order and apply the refund rule. Customers describe their problems in countless ways. How would you split the work between code and model?",
    "a": "Code always does the look-up and applies the refund rule. The model does the open part: understanding the message and wording the reply.",
    "why": "What must happen every time belongs in code. The model is useful where the input cannot be predicted."
+  },
+  {
+   "id": "fixed-or-agent-hands-repair",
+   "type": "qa",
+   "task": "repair",
+   "q": "Configure the run for the stated situation. An invoice needs three mandatory checks and no investigation. Preserve every check without unnecessary model decisions. In the alternate round: An incident needs the same three safety checks, then an investigation whose next step depends on findings.",
+   "a": "For the first situation: Put the known checks in code; there is no open search to delegate. For the alternate situation: Keep mandatory checks fixed, and let the model explore only the investigation.",
+   "why": "Put the known checks in code; there is no open search to delegate.",
+   "see": "Three required checks stand in the back row and an open task in front. Change whether code or the model steers the checks, and whether the open part follows fixed steps or lets the model explore. Watch for a skipped check, a missed clue or needless detours."
+  },
+  {
+   "id": "fixed-or-agent-hands-adapt",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Let an investigation adapt to clues while reproducing the skipped mandatory-check failure. Alternate situation: Guarantee mandatory checks while reproducing an investigation that cannot follow a new clue.",
+   "a": "Adaptive search does not guarantee that mandatory checks run. Code can guarantee checks while an overly fixed search still misses the cause.",
+   "why": "Adaptive search does not guarantee that mandatory checks run.",
+   "see": "Three required checks stand in the back row and an open task in front. Change whether code or the model steers the checks, and whether the open part follows fixed steps or lets the model explore. Watch for a skipped check, a missed clue or needless detours."
   }
  ]
 }

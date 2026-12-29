@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The same address gives the same answer.",
- "animation_todo": "Show requests from different users and languages passing through a cache. The learner ticks the parts that make up the key and sees wrong answers or lost hits.",
  "exercises": [
   {
    "id": "cachekey-orders",
@@ -59,6 +58,24 @@
    ],
    "wrong": 2,
    "why": "The cache finds a page under that address and returns it. The server that would have chosen German is never asked."
+  },
+  {
+   "id": "cache-key-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Six requests alternate two languages, with a different irrelevant tracking code on each. What cache key shares replies safely without making six entries?",
+   "a": "Use the address and answer-changing language; omit tracking codes.",
+   "why": "Language changes the reply and must separate entries. Tracking changes no content, so including it only prevents reuse.",
+   "see": "Six visitors in two colours ask a cache for a page, each with a different tracking code drawn as dots. The key decides how many pigeonholes the cache has. A visitor handed the other colour's page is marked red. With the tracking code in the key, the server builds six pages and turns amber. Change the key and what the page varies by."
+  },
+  {
+   "id": "cache-key-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Six requests produce identical replies and differ only in tracking code. How should the key allow them to reuse one entry?",
+   "a": "Include answer inputs and leave tracking out of the key.",
+   "why": "Keys partition reusable answers. Splitting on information that never changes the answer stores duplicate copies.",
+   "see": "Six visitors in two colours ask a cache for a page, each with a different tracking code drawn as dots. The key decides how many pigeonholes the cache has. A visitor handed the other colour's page is marked red. With the tracking code in the key, the server builds six pages and turns amber. Change the key and what the page varies by."
   }
  ]
 }

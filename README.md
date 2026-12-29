@@ -8,12 +8,12 @@ They still work like Anki. The first time you see a card, it shows a one-page le
 
 | Deck | What you learn | State |
 |---|---|---|
-| [Distributed Systems](decks/distributed-systems) | how distributed systems fail, and what keeps them working | early: 62 cards, 1 of them fully hands-on, 57 text only for now |
-| [Python](decks/python-concurrency), an optional subdeck of Distributed Systems | what surprises people when a Python service does many things at once | early: 7 cards, text only for now |
-| [Databases](decks/databases) | how databases and caches keep, change and find data, and where they surprise you | early: 24 cards, text only for now |
-| [AI Agents](decks/ai-agents) | how programs built on language models work, fail and get attacked | early: 19 cards, text only for now |
+| [Distributed Systems](decks/distributed-systems) | how distributed systems fail, and what keeps them working | 62 hands-on cards |
+| [Python](decks/python-concurrency), an optional subdeck of Distributed Systems | what surprises people when a Python service does many things at once | 7 hands-on cards |
+| [Databases](decks/databases) | how databases and caches keep, change and find data, and where they surprise you | 24 hands-on cards |
+| [AI Agents](decks/ai-agents) | how programs built on language models work, fail and get attacked | 19 hands-on cards |
 
-More will follow. Every deck uses the same card and the same style.
+All 112 cards are hands-on and also work as plain-text questions. Every deck uses the same card and the same style.
 
 ## Get a deck
 
@@ -26,15 +26,15 @@ uv run --with genanki --with markdown python build.py distributed-systems
 
 Then import `build/distributed-systems/distributed-systems.apkg` into Anki.
 
-To update a deck you already have, build it again, keep Anki open with the AnkiConnect add-on and run `python3 push.py distributed-systems`. It updates the text and models, leaves your schedule alone, then syncs. New concepts are added as new cards in the deck. It stops without changing anything if it cannot tell which note is which. You can move or reorder the cards; updates still reach them.
+To update a deck you already have, build it again, keep Anki open with the AnkiConnect add-on and run `python3 push.py distributed-systems`. It updates the text and models, leaves your schedule alone, then syncs. New concepts are added as new cards in the deck. It stops without changing anything if it cannot tell which note is which. You can move or reorder the cards; updates still reach them. Each deck is split into subjects, and each subject is a subdeck you can study or pause alone.
 
 ## What is where
 
 | Path | What it holds |
 |---|---|
 | `decks/<deck>/README.md` | what the deck covers and what comes next |
-| `decks/<deck>/concepts/<concept>/` | one idea: `lesson.md`, `exercises.json` and `model.js` |
-| `decks/<deck>/deck.json`, `deck.js` | the deck's name, version and order, and its models |
+| `decks/<deck>/concepts/<concept>/` | one idea: `lesson.md`, `exercises.json`, `model.js` and its `check.js` |
+| `decks/<deck>/deck.json`, `deck.js` | the deck's name, version, order and subjects, and its models |
 | `cards/` | the Anki card and the 3D board that all decks share |
 | `STYLE.md` | how to write a concept or start a deck |
 

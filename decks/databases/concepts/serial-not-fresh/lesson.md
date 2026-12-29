@@ -23,6 +23,8 @@ A system can have either, both or neither. Both together is called **strict seri
 
 Check what your database says about real time, not only the name of its level. If one read must be current, such as "is this card still blocked?", send it where the latest writes are known to be, or wait for the copy to catch up.
 
+![A finished transfer moved money from A to B on the server; a lagging copy still holds the old balances. A reader brings a report from one of them. Change the source and snapshot, comparing an old whole view, a mixed view and a current view.](lab:main)
+
 ## In PostgreSQL
 
 A **hot standby** is a copy that answers reads and may be behind the main server. It does not offer the Serializable level at all, so Serializable on the main server says nothing about reads sent to a standby. Setting `synchronous_commit` to `remote_apply` makes a commit wait until the synchronous standbys show it.

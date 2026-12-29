@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The write call succeeded, so it is on the disk.",
- "animation_todo": "Show data moving through program, operating system, drive cache and disk. The learner chooses when to flush, then kills the program or cuts power, and sees what survives.",
  "exercises": [
   {
    "id": "saved-write",
@@ -68,6 +67,26 @@
     2
    ],
    "why": "The operating system still holds the data when only the program stops. Losing power or the operating system loses what was only in memory."
+  },
+  {
+   "id": "saved-not-safe-hands-1",
+   "task": "fix",
+   "q": "A database must confirm a record that survives an immediate power cut. When should it acknowledge the write?",
+   "a": "Wait until the log has been flushed to lasting storage.",
+   "why": "Operating-system and drive memory can vanish with power. A successful write call may have reached only those volatile layers.",
+   "see": "A record moves across program memory, operating-system cache, drive cache and lasting disk. The boundary marks what survives a power cut. Choose when confirmation happens, then compare a program crash with power loss.",
+   "type": "qa",
+   "model": "saved-not-safe"
+  },
+  {
+   "id": "saved-not-safe-hands-2",
+   "task": "compare",
+   "q": "A write call succeeds, the database confirms before flushing, and power fails. How can the confirmed record disappear?",
+   "a": "The record was still only in volatile memory when power was lost.",
+   "why": "Early confirmation makes the acknowledgement precede durability; the later flush cannot happen after the machine loses that memory.",
+   "see": "A record moves across program memory, operating-system cache, drive cache and lasting disk. The boundary marks what survives a power cut. Choose when confirmation happens, then compare a program crash with power loss.",
+   "type": "qa",
+   "model": "saved-not-safe"
   }
  ]
 }

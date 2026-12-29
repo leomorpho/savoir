@@ -2,6 +2,8 @@
 
 **Cancelling a task raises an exception inside it at an await. Clean up, then let it continue on its way. If your code swallows it, the task carries on.**
 
+![A worker lane meets a cancellation marker while a lock lane remains held. Change exception handling and cleanup placement. The caller lane shows whether cancellation propagates; the lock lane independently shows release or leakage, so cleanup alone cannot masquerade as stopping.](lab:trace)
+
 ## A request that arrives as an error
 
 `task.cancel()` stops nothing by itself. It makes `asyncio.CancelledError` appear at the point where the task is waiting. Code can catch it like any other exception, and then ignore it.

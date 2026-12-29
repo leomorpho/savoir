@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "One of the two is simply faster.",
- "animation_todo": "Show keys being written to one layout with in-place updates and another with sorted files. The learner sets the write and read mix and how eagerly files merge, and watches reads, writes and space.",
  "exercises": [
   {
    "id": "sorted-bench",
@@ -69,6 +68,26 @@
    ],
    "wrong": 3,
    "why": "Merging reads files and writes the surviving data into new ones. The same data can be rewritten several times."
+  },
+  {
+   "id": "sorted-files-hands-1",
+   "task": "fix",
+   "q": "A read-heavy store has three sorted runs containing older and newer versions of the same keys. How can it keep sorted files but reduce lookup locations?",
+   "a": "Merge the runs eagerly into one current run.",
+   "why": "A lookup then checks fewer runs because merging discards obsolete versions and writes the surviving values together.",
+   "see": "Three file runs contain labelled A, B and C versions. Lazy merging leaves the old runs visible; eager merging rewrites the surviving versions into one run. In-place updates overwrite one current location. Compare lookup locations and rewriting.",
+   "type": "qa",
+   "model": "sorted-files"
+  },
+  {
+   "id": "sorted-files-hands-2",
+   "task": "compare",
+   "q": "A write-heavy store merges three sorted runs into one. What extra writing does this read optimization impose?",
+   "a": "It rewrites surviving A, B and C values into the new merged run.",
+   "why": "Those values were already stored in older files. Immutable runs cannot be edited in place, so reducing lookup locations requires another write of the survivors.",
+   "see": "Three file runs contain labelled A, B and C versions. Lazy merging leaves the old runs visible; eager merging rewrites the surviving versions into one run. In-place updates overwrite one current location. Compare lookup locations and rewriting.",
+   "type": "qa",
+   "model": "sorted-files"
   }
  ]
 }

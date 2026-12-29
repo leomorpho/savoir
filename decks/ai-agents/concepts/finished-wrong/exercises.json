@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "Valid output from a completed run means success.",
- "animation_todo": "Show a refund run ending with a green status and a filled form. The learner introduces a wrong order, a swallowed error or an oversized amount, switches checks on and sees which are caught.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "done-refund",
@@ -58,6 +56,24 @@
    ],
    "answer": 1,
    "why": "The model can correct itself if told the problem, but may not. Silently changing the amount hides that something went wrong."
+  },
+  {
+   "id": "finished-wrong-hands-repair",
+   "type": "qa",
+   "task": "repair",
+   "q": "Configure the run for the stated situation. A completed refund has valid fields but belongs to another customer. Reject it before publication. In the alternate round: The order lookup failed. Preserve the failure rather than publishing “no orders”.",
+   "a": "For the first situation: Semantic checks must verify ownership and amount; valid structure alone is insufficient. For the alternate situation: Keep lookup errors distinct from empty successful results and prevent publication on failure.",
+   "why": "Semantic checks must verify ownership and amount; valid structure alone is insufficient.",
+   "see": "The run shows green, then its result meets a check and a publish gate on the way to the customer. Change what is checked (shape, owner and amount, or a kept lookup error) and whether publishing waits for it. Wrong results arrive red or are held."
+  },
+  {
+   "id": "finished-wrong-hands-adapt",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Make a wrong refund pass a publication gate because the check covers structure rather than truth. Alternate situation: Reproduce a failed lookup reaching the user as a successful result, with no publication gate holding it back.",
+   "a": "A format gate accepts the wrong owner or amount because it never checks those facts. Unconditional publication and lost errors can turn a failed lookup into a false successful report.",
+   "why": "A format gate accepts the wrong owner or amount because it never checks those facts.",
+   "see": "The run shows green, then its result meets a check and a publish gate on the way to the customer. Change what is checked (shape, owner and amount, or a kept lookup error) and whether publishing waits for it. Wrong results arrive red or are held."
   }
  ]
 }

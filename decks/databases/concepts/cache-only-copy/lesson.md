@@ -19,6 +19,9 @@ It usually creeps in: a counter, a shopping cart or a sign-in record is put in t
 
 A cache set up to keep data safely is being used as a database. Treat it as one, with its settings and backups.
 
+
+![A customer's cart goes into a cache, perhaps also to disk, with a flag for the saved confirmation. Change what confirmation waits for and when the cache is wiped: only a cart with a disk copy comes back.](lab:trace)
+
 ## In Redis
 
 With a memory limit and a policy such as `allkeys-lru`, Redis removes keys to make room. Persistence can be turned off entirely. Even with its append-only file synced every second, about a second of writes can be lost.

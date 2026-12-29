@@ -22,6 +22,8 @@ It does not help:
 
 More memory per key means fewer false positives, with smaller gains each time.
 
+![Four numbered positions show the stored bits. The stored key and wanted key each identify two actual positions. A marker highlights the wanted positions; compare an unset bit with a collision, then choose whether to read the file.](lab:main)
+
 ## In RocksDB
 
 Each sorted file can carry a Bloom filter, sized in bits per key. By default it holds whole keys and serves single-key lookups. A **prefix** filter can additionally help searches that stay within one key prefix.

@@ -18,6 +18,8 @@ A plan that suits ten rows can be terrible for a million. Looking up matches one
 
 Ask the database for the plan with both estimated and actual row counts. Find the first step where they differ widely. Then fix the guess: refresh the statistics or make them more detailed. Add an index only if the plan still needs one.
 
+![Two horizontal rows show estimated and actual groups on the same scale. Change old, fresh or joint statistics and compare the lengths. The plan below chooses repeated lookups for a tiny estimate, or a bulk join when the estimate is accurate.](lab:main)
+
 ## In PostgreSQL
 
 `EXPLAIN ANALYZE` shows estimated and actual rows for each step. It really runs the statement, so take care with changes. `ANALYZE` refreshes statistics, which autovacuum also does automatically, and `CREATE STATISTICS` describes related columns.

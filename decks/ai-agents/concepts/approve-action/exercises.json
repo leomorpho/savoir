@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "The summary tells me who will get the email.",
- "animation_todo": "Show a proposed call beside the model's summary of it. The learner lets the two differ, edits the call after approval or raises how often approval is asked, and sees what gets through.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "ok-summary",
@@ -58,6 +56,24 @@
     3
    ],
    "why": "A person needs the real action, few enough requests to read them, and a yes that cannot be stretched."
+  },
+  {
+   "id": "approve-action-hands-repair",
+   "type": "qa",
+   "task": "repair",
+   "q": "Configure the run for the stated situation. The approved email is edited to a different destination. Show the actual call and require fresh approval. In the alternate round: The person approved the exact unchanged call. Execute that call without another unnecessary prompt.",
+   "a": "For the first situation: Approval is bound to exact inputs; changing the destination requires asking again. For the alternate situation: Run the same call that was displayed and approved; unchanged inputs preserve the approval.",
+   "why": "Approval is bound to exact inputs; changing the destination requires asking again.",
+   "see": "The parcel is the call that will run, its coloured tag the real address. The person stamps what the screen shows: the parcel itself, or only the model's note. Change the screen and what happens after approval. An edit swaps the tag to a stranger's colour while the seal keeps the old one; the program then holds the parcel for a new look or lets it through. Unsealed or wrongly sealed parcels arrive red."
+  },
+  {
+   "id": "approve-action-hands-adapt",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Expose an approval gap: real inputs were displayed, but a later changed destination runs without being reviewed again. Alternate situation: Expose a different approval gap: the call stays unchanged, yet its actual recipient was never shown to the person.",
+   "a": "Changing executable inputs invalidates the earlier approval. An unchanged call can still be unreviewed when approval displayed only a summary.",
+   "why": "Changing executable inputs invalidates the earlier approval.",
+   "see": "The parcel is the call that will run, its coloured tag the real address. The person stamps what the screen shows: the parcel itself, or only the model's note. Change the screen and what happens after approval. An edit swaps the tag to a stranger's colour while the seal keeps the old one; the program then holds the parcel for a new look or lets it through. Unsealed or wrongly sealed parcels arrive red."
   }
  ]
 }

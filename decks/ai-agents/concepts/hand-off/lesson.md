@@ -18,3 +18,7 @@ That separation is useful. The helper's long searching stays out of the caller's
 ## What comes back
 
 A report is a model's claim. Check what matters before acting on it. And the duty to finish the user's task stays with the caller.
+
+## Try the run
+
+![The Model sends a specialist a card with the job, with or without the customer's no-overnight chip. Change whether findings return or the baton passes, and what the card carries. Without the chip the specialist brings the red night fare. The baton shows who acts next and turns red when the wrong one holds it.](lab:flow)

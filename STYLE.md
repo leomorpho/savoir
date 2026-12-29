@@ -39,9 +39,11 @@ Nobody can judge the size of a card in advance. Make a good guess, then let the 
 
 ## On the board
 
-- Green worked. Red failed. White is waiting. Amber is too many. Blue is a setting you can change. Colours have no other meaning.
+- Green worked. Red failed. White is waiting. Amber is too many. Blue is a setting you can change. Colours have no other meaning. When two people or items must be told apart, give each its own colour, such as purple and cyan.
 - Tap a thing to change it. A label must never look like a button.
-- Keep words to a minimum.
+- Show the cause, not a word for it: things move, pile up, fall off or get lost. Anonymous cubes and boxes of text teach nothing.
+- Keep words to a minimum: about six labels beside the settings, one to four words each. Put them clear of objects, or they vanish in dark mode.
+- The result line says what happened in this run. A ✓ never stands before something that reads as a failure, unless the task asked for that failure.
 - It has to work on a small phone, in light and dark mode.
 
 ## Format `interactive/1`
@@ -64,7 +66,12 @@ Nobody can judge the size of a card in advance. Make a good guess, then let the 
 
 `model.js`
 - The rules come first, as pure functions, so that `checks/content.js` can try every setting. Then the questions, then the drawing, and the text of its one button.
-- What the lesson says must be what the model does. Add a check for each claim.
+- A finished run ends with exactly one green or red result, so that everyone sees it is over.
+- At most half of all setups may solve a task, and it never starts solved. If switching everything on always wins, a real cost is missing.
+- Words on the board never cover each other. The checks look for this.
+
+`check.js`
+- `settings(s)`: every setup the learner can reach in round `s`. `claims`: what the lesson says about the model, as `[text, true or false]`, worked out from the rules. What the lesson says must be what the model does.
 
 ## Format `text/1`
 
@@ -82,10 +89,10 @@ When the model is written, the concept moves to `interactive/1` and keeps its ex
 ## Adding or changing a concept
 
 1. Write `lesson.md` and `exercises.json`. Read them without a model: if they make no sense, the concept is not ready.
-2. Write `model.js`. Copy `decks/distributed-systems/concepts/retry`.
-3. Add the model to the deck's `deck.js`, and the concept to `concepts` in its `deck.json`, in the order it should be learned.
+2. Write `model.js`. Copy `decks/distributed-systems/concepts/pull-work` for a model with a few settings: `cards/act.js` handles the settings, the run and the cleaning up. `health-check` in the same deck is a richer one.
+3. Add the model to the deck's `deck.js`, and the concept to `concepts` in its `deck.json`, in the order it should be learned, and to one subject in `subjects`.
 4. After any change to JavaScript, raise `version` in the `deck.json` of every deck it affects. A change in `cards/` affects all of them. A running Anki keeps the script it already loaded.
-5. Run `./check.sh <deck>`, then look at the screenshots in `build/<deck>/`, light and dark. The checks do not see an ugly or confusing card.
+5. While you work on one card, `python decks/<deck>/checks/cards.py play:<concept>` plays only that one. At the end run `./check.sh <deck>`, then look at the screenshots in `build/<deck>/`, light and dark. The checks do not see an ugly or confusing card.
 6. Check facts about a product against its own documentation, and link the page in the pull request.
 
 Never rename a concept's folder or an exercise's `id`, or change the ids in `deck.json`: people's review history hangs on them. A concept's name must be unique across all decks.
@@ -93,5 +100,5 @@ Never rename a concept's folder or an exercise's `id`, or change the ids in `dec
 ## Starting a deck
 
 1. Create `decks/<deck>/` with a `README.md` that lists the concepts on one page. Agree on that list before writing any.
-2. Add `deck.json` (copy one, with two new random ids) and `deck.js`.
+2. Add `deck.json` (copy one, with two new random ids) and `deck.js`. Give every concept one subject in `subjects`. Each subject becomes a subdeck in Anki, so that people can study or pause it alone.
 3. Finish one concept, study it for a while, then write the next.

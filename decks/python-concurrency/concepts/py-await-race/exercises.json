@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "asyncio has one thread, so there are no race conditions.",
- "animation_todo": "Show two tasks and one shared number. The learner moves the await, adds a lock or runs a second process, steps through the turns and sees when the same item is taken twice.",
  "exercises": [
   {
    "id": "pyrace-pay",
@@ -50,6 +49,24 @@
    "q": "Four copies of a service each guard 'check stock in the database, then reserve' with an asyncio.Lock. The last item is still sold twice. Why, and what should change?",
    "a": "Each process has its own lock, which only holds back its own tasks. Let the database enforce it: check and reserve in one step, or lock the row in a transaction.",
    "why": "A lock works only among those who share it. The shared thing here is the database, so the rule belongs there."
+  },
+  {
+   "id": "py-await-race-local-hands",
+   "type": "qa",
+   "task": "local",
+   "q": "Case A: One process shares one seat. Payment must happen before subtraction. Prevent a double sale without a database atomic update. Case B: Two processes share one database seat. Payment may follow reservation. Prevent a double sale.",
+   "a": "Case A: Reservation = Shared process lock; Database rule = No atomic update. Case B: Reservation = Check, await, take; Database rule = Atomic check + take.",
+   "why": "A shared process lock protects cooperating tasks in one process. Across processes, reserve atomically where the shared seat is stored.",
+   "see": "Two buyers check, wait for payment and take a seat on separate lanes. A seat lane shows both claims when protection fails. Change reservation order and database enforcement; rounds specify one process or two, so a process lock has a visible limit."
+  },
+  {
+   "id": "py-await-race-copies-hands",
+   "type": "qa",
+   "task": "copies",
+   "q": "Case A: One process shares one seat. Reserve before payment, using no lock and no database atomic update. Case B: Two processes share one database seat. The process lock is available, but the last seat must not sell twice.",
+   "a": "Case A: Reservation = Take before await; Database rule = No atomic update. Case B: Reservation = Shared process lock; Database rule = Atomic check + take.",
+   "why": "Moving the change before the await prevents interleaving within one process. A process lock cannot protect shared database stock from another process.",
+   "see": "Two buyers check, wait for payment and take a seat on separate lanes. A seat lane shows both claims when protection fails. Change reservation order and database enforcement; rounds specify one process or two, so a process lock has a visible limit."
   }
  ]
 }

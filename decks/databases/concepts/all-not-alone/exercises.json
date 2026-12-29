@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Inside a transaction the data holds still.",
- "animation_todo": "Show a transfer running while a report reads two accounts. The learner slides the transfer between the two reads and switches the isolation setting, and watches the total.",
  "exercises": [
+  {
+   "id": "all-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A report adds up two accounts while a transfer between them commits. How can it get a total that really existed without making the transfer wait?",
+   "a": "Give the report one view of the data: a snapshot for the whole transaction, or one query that fetches both accounts. Locking the accounts would be correct too, but the transfer would wait.",
+   "why": "The error comes from looking at two moments. One view looks at one moment and holds nobody up.",
+   "see": "Two boxes of coins, savings and checking, and a report sheet that collects a copy of each balance. The learner sets when the transfer runs, what the report sees and how many queries it uses. The total turns red when coins are counted twice or missed."
+  },
+  {
+   "id": "all-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A report adds up two accounts inside one transaction. What has to happen for its total to be wrong?",
+   "a": "Each query takes the newest committed data, and a transfer commits between the two queries. Moving from the account read first to the other, money is counted twice. The other way round, it goes missing.",
+   "why": "All or nothing covers the transfer's own changes. It does not freeze what another transaction reads between its statements.",
+   "see": "Two boxes of five coins and a report sheet. The learner changes when the transfer runs, its direction, what the report sees and whether it reads in one or two queries. Two coins move between the boxes, and the report's total comes out right, too high or too low."
+  },
   {
    "id": "all-report",
    "type": "mcq",
@@ -14,7 +31,16 @@
     "An error, since the database notices the data changed during the transaction"
    ],
    "answer": 2,
-   "why": "A was read before the money left, B after it arrived. Sharing a transaction does not freeze the data at this setting, and nothing raises an error."
+   "why": "A was read before the money left, B after it arrived. Sharing a transaction does not freeze the data at this setting, and nothing raises an error.",
+   "lab": {
+    "model": "all-not-alone",
+    "cfg": {
+     "when": "between",
+     "view": "each",
+     "reads": "two",
+     "from": "A"
+    }
+   }
   },
   {
    "id": "all-promises",
@@ -58,7 +84,16 @@
     "Run the queries twice and keep the later result"
    ],
    "answer": 0,
-   "why": "The transfers may already be all or nothing. The check needs one moment to look at. A default transaction around the queries, or running again, still mixes moments."
+   "why": "The transfers may already be all or nothing. The check needs one moment to look at. A default transaction around the queries, or running again, still mixes moments.",
+   "lab": {
+    "model": "all-not-alone",
+    "cfg": {
+     "when": "between",
+     "view": "one",
+     "reads": "two",
+     "from": "B"
+    }
+   }
   }
  ]
 }

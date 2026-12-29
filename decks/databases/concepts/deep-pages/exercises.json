@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "It returns only 20 rows, so it reads about 20 rows.",
- "animation_todo": "Show a long sorted list with a window of one page. The learner compares skipping with continuing from the last row, goes deeper, and inserts rows between two pages.",
  "exercises": [
   {
    "id": "deep-slow",
@@ -57,6 +56,24 @@
    ],
    "wrong": 2,
    "why": "Unshown posts from that same second are not older, so they are skipped for good. Time and ID must both be remembered."
+  },
+  {
+   "id": "deep-pages-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "The first page ends at time T and ID 20. An insertion above it shifts row positions. How can the next page avoid repeats and gaps?",
+   "a": "Continue after the last row's unique time-and-ID boundary.",
+   "why": "Offsets track positions that insertions move. A unique key boundary tracks the actual row and also distinguishes equal timestamps.",
+   "see": "Twelve rows stand in sort order, read ones grey. A count-based next page is a fixed frame; a key-based one follows a pin on the last read row. Change the key and insert, delete or tie a row. Shifted rows turn red when repeated or missed; green rows are a correct next page."
+  },
+  {
+   "id": "deep-pages-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "After a page is read, a new row is inserted above it. How can offset pagination repeat a row on the next page?",
+   "a": "Keep the same numeric offset after the insertion.",
+   "why": "The insertion pushes a previously seen row past the offset boundary, so that row appears again.",
+   "see": "Twelve rows stand in sort order, read ones grey. A count-based next page is a fixed frame; a key-based one follows a pin on the last read row. Change the key and insert, delete or tie a row. Shifted rows turn red when repeated or missed; green rows are a correct next page."
   }
  ]
 }

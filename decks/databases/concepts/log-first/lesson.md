@@ -21,6 +21,9 @@ A **checkpoint** writes all changed data held in memory out to the table files. 
 - Frequent checkpoints: shorter recovery, more writing during normal work.
 - Rare checkpoints: less writing, longer recovery, more log kept.
 
+
+![A change sits in memory; the log and table are on disk behind a power cut line. Change what confirmation waits for and what happens next: after the crash, a kept log block replays into the table, or the change is gone.](lab:trace)
+
 ## In PostgreSQL
 
 This is the **write-ahead log** (WAL). `checkpoint_timeout` and `max_wal_size` control how often checkpoints happen, and `checkpoint_completion_target` spreads their writing over time to soften the burst.

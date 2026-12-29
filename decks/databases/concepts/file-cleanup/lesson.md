@@ -24,6 +24,9 @@ Short speed tests often end before the bill arrives.
 
 Leave spare disk and disk speed for merging. Watch the backlog. To drop old data in bulk, group it so whole files or tables can be discarded.
 
+
+![Files drop onto a pile every round and a press merges what its capacity allows. Change the arrival rate and capacity and see whether the pile stays empty or climbs.](lab:trace)
+
 ## In Cassandra
 
 A delete writes a **tombstone**. Compaction can remove it only after a grace period, `gc_grace_seconds`, ten days by default, which gives copies that missed the delete time to be repaired.

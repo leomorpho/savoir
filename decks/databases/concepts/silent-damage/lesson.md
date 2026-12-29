@@ -18,6 +18,8 @@ A **scrub** reads everything on purpose, checks it, and repairs from a good copy
 
 Mirroring and backups faithfully copy whatever they are given. If damaged data is copied unchecked, the copy is damaged too, and may in time replace your last good backup. Verify backups by restoring them, and keep older ones.
 
+![Two mirror disks hold matching blocks, with one corrupt block in red. Scan while the healthy copy exists to repair it, or wait until the second disk fails. Compare repair before the failure with detection during rebuild.](lab:main)
+
 ## In ZFS
 
 ZFS checksums its blocks. `zpool scrub` reads all data in a pool and verifies each block; on mirrored or raidz devices it repairs damage it finds. `zpool status` shows the result.

@@ -22,3 +22,7 @@ Some things no rule can check, such as whether a summary is fair. For those, hav
 If a failed look-up is turned into an empty list, the run sails on and reports "you have no orders". Keep errors as errors.
 
 Count wrong results, not only crashed runs.
+
+## Try the run
+
+![The run shows green, then its result meets a check and a publish gate on the way to the customer. Change what is checked (shape, owner and amount, or a kept lookup error) and whether publishing waits for it. Wrong results arrive red or are held.](lab:flow)

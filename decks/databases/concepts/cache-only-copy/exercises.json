@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The cache has always had it, so it is stored.",
- "animation_todo": "Show an app, a cache and a database. The learner chooses where each write goes, then fills the memory or restarts the cache and sees what is gone and how hard the database is hit.",
  "exercises": [
   {
    "id": "cacheonly-carts",
@@ -51,6 +50,24 @@
    "q": "Everything in a cache also exists in the database. The team restarts the cache for an upgrade at the busiest hour. What could still go wrong?",
    "a": "No data is lost, but every read now misses and hits the database at once. It may be unable to cope. Warm the cache first, admit traffic gradually, or do it at a quiet time.",
    "why": "Being able to rebuild the data does not mean the source can bear the whole load while rebuilding."
+  },
+  {
+   "id": "cache-only-copy-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A cart is acknowledged, then the cache disappears before a background database write. What must happen before acknowledgement to keep the cart recoverable?",
+   "a": "Wait for the cart to reach the durable store before confirming.",
+   "why": "A background write scheduled for later is not a recovery source yet. Losing the only existing copy makes reconstruction impossible.",
+   "see": "A customer's cart goes into a cache, and in two settings also to disk; a green flag shows when it was confirmed. Change what confirmation waits for and when the cache is wiped. Without a disk copy, the flagged customer is left with nothing, in red; otherwise the cart is rebuilt from disk."
+  },
+  {
+   "id": "cache-only-copy-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a cart reported as saved disappear when the cache is emptied before its database write?",
+   "a": "Confirm after the cache write and lose that cache before the durable write.",
+   "why": "The acknowledgement precedes the only durable copy, leaving a failure window in which the saved cart exists only in evictable memory.",
+   "see": "A customer's cart goes into a cache, and in two settings also to disk; a green flag shows when it was confirmed. Change what confirmation waits for and when the cache is wiped. Without a disk copy, the flagged customer is left with nothing, in red; otherwise the cart is rebuilt from disk."
   }
  ]
 }

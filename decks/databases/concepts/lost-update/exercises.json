@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Each save succeeded, so both changes are in; or putting it in a transaction is always enough.",
- "animation_todo": "Show two users reading and saving one row. The learner reorders their steps, then switches on a one-step change, a lock at read time or a version check, and sees which changes survive.",
  "exercises": [
   {
    "id": "lost-stock",
@@ -53,6 +52,24 @@
    ],
    "wrong": 2,
    "why": "Being in a transaction does not lock what is merely read. Both buyers can read the same number. A read that asks for a lock is what makes the second wait."
+  },
+  {
+   "id": "lost-update-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Two requests both read a counter at ten before saving. How can both increments survive without an application reread?",
+   "a": "Use an atomic add for each increment instead of replacing the value with eleven.",
+   "why": "Atomic addition applies to the current stored value, so the second operation adds to the first result rather than overwriting it.",
+   "see": "Ann and Ben take copies from a stored counter, a base of ten with one block per increment, and put their work back. Change the save rule and read timing. A replacing save knocks the other block off and stores eleven; adding in place, or rereading after a version mismatch, keeps both blocks."
+  },
+  {
+   "id": "lost-update-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Two requests both read ten, compute eleven, and save successfully. How can the final counter still be eleven?",
+   "a": "Let both replace the counter with their independently computed value of eleven.",
+   "why": "The second replacement repeats the first value; it does not combine the two intended increments.",
+   "see": "Ann and Ben take copies from a stored counter, a base of ten with one block per increment, and put their work back. Change the save rule and read timing. A replacing save knocks the other block off and stores eleven; adding in place, or rereading after a version mismatch, keeps both blocks."
   }
  ]
 }

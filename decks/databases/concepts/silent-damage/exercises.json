@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A disk that works would tell us if data went bad.",
- "animation_todo": "Show two mirrored disks with blocks that silently go bad. The learner sets how often a scrub runs, then fails one disk and sees which blocks can still be recovered.",
  "exercises": [
   {
    "id": "damage-rebuild",
@@ -52,6 +51,26 @@
    "q": "A company keeps only last night's backup, made by copying whatever the disk returns. Why can this fail to save them from silent damage, and what would improve it?",
    "a": "Damage may go unnoticed for weeks, and each night the bad data replaces the last good copy. Verify data with checksums, scan regularly, keep older backups and test restores.",
    "why": "A recent backup of damaged data is still damaged. Age and verification matter, not only freshness."
+  },
+  {
+   "id": "silent-damage-hands-1",
+   "task": "fix",
+   "q": "One mirror block is silently corrupt, and the other disk still has a good copy. How can it be repaired before that other disk fails?",
+   "a": "Run a full verifying scan while the good mirror is still available.",
+   "why": "The scan discovers unread damage early enough to copy the healthy bytes. Redundancy helps only while a good repair source remains.",
+   "see": "Two mirror disks hold matching blocks, with one corrupt block in red. Scan while the healthy copy exists to repair it, or wait until the second disk fails. Compare repair before the failure with detection during rebuild.",
+   "type": "qa",
+   "model": "silent-damage"
+  },
+  {
+   "id": "silent-damage-hands-2",
+   "task": "compare",
+   "q": "A corrupt mirror block is first checked after the other disk fails. Why can detection during the rebuild be too late to repair it?",
+   "a": "The checksum reveals the damage, but the last good copy has already disappeared.",
+   "why": "A checksum detects a mismatch; it does not contain the original block. Repair requires another intact copy, which late checking can no longer supply.",
+   "see": "Two mirror disks hold matching blocks, with one corrupt block in red. Scan while the healthy copy exists to repair it, or wait until the second disk fails. Compare repair before the failure with detection during rebuild.",
+   "type": "qa",
+   "model": "silent-damage"
   }
  ]
 }

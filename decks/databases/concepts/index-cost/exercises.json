@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "An extra index can only help, or at worst does nothing.",
- "animation_todo": "Show a table with a row of indexes. Each insert or update lights up every structure it has to change. The learner adds and removes indexes, or limits one to a few rows, and watches write work and space.",
  "exercises": [
   {
    "id": "idxcost-unused",
@@ -51,6 +50,24 @@
    "q": "A user's \"last seen\" time is updated on every click. Someone proposes an index on it for an admin report run once a week. What would you weigh?",
    "a": "Every click would then also have to update the index, and it takes space. That is a constant cost for a rare gain. Unless the report must be quick, let it read the table, perhaps at a quiet hour or on a copy.",
    "why": "The index does make the report faster, which makes it tempting. The price is paid on the busiest write, all week long."
+  },
+  {
+   "id": "index-cost-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Four inserted jobs include one waiting job and three finished jobs. How can indexes retain uniqueness and active searches while avoiding unnecessary write work?",
+   "a": "Keep unique and active-search indexes, drop the unused index, and index only waiting jobs in the waiting-job index.",
+   "why": "Every retained index must be maintained on writes. A partial waiting-job index excludes finished rows without sacrificing the waiting-job lookup.",
+   "see": "Four jobs, one waiting and three finished, are inserted into a table, and every kept index gets a copy of each job it covers. Change which indexes stay and what the waiting-job index covers. The unused index's entries turn amber, and a search for a dropped index finds nothing and turns red."
+  },
+  {
+   "id": "index-cost-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A required report needs a waiting-job index covering the full table. Which indexes can be removed while retaining uniqueness and active searches?",
+   "a": "Remove the unused regular index; keep unique, active-search and full-table waiting-job indexes.",
+   "why": "An index that serves a required report still earns its write cost. Removing it would trade away required access rather than eliminate waste.",
+   "see": "Four jobs, one waiting and three finished, are inserted into a table, and every kept index gets a copy of each job it covers. Change which indexes stay and what the waiting-job index covers. The unused index's entries turn amber, and a search for a dropped index finds nothing and turns red."
   }
  ]
 }

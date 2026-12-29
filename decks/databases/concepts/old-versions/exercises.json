@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A transaction that only reads harms nobody.",
- "animation_todo": "Show a table filling with row versions while updates run. The learner opens a reader, leaves it idle or closes it, runs cleanup, and watches which versions can go.",
  "exercises": [
+  {
+   "id": "old-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A transaction that only reads stays open with one view while a table is updated. How can old row versions be kept from piling up without cutting off work halfway?",
+   "a": "End the transaction, or let it work in short ones, and clean often. If nobody has work left in it, a time limit on idle transactions can end it instead.",
+   "why": "The open view holds back cleanup. An idle limit frees it, but also kills a job that still had work to do.",
+   "see": "A table of three rows where each update stacks a new version on the old one. A reader, a clock for the idle limit and a cleaner. The learner lets the reader stay open or end, turns the limit on and sets how often the cleaner runs. Stuck copies turn red."
+  },
+  {
+   "id": "old-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A cleanup process runs very often. How can old row versions still pile up?",
+   "a": "A transaction is left open with a fixed view. Cleanup must keep every version that became old since that view was taken, however often it runs.",
+   "why": "Cleanup is limited by the oldest view, not by how often it runs.",
+   "see": "A table of three rows collecting old versions while updates run. The learner opens or ends the reader, sets the idle limit and the cleaner. With the reader left open and no limit, the cleaner sweeps again and again but the copies made since the view stay."
+  },
   {
    "id": "old-lunch",
    "type": "mcq",
@@ -14,7 +31,16 @@
     "The updates are waiting and piling up in a queue"
    ],
    "answer": 2,
-   "why": "Cleanup cannot know what the open transaction will read next. Updates proceed normally, which is exactly why old versions keep piling up."
+   "why": "Cleanup cannot know what the open transaction will read next. Updates proceed normally, which is exactly why old versions keep piling up.",
+   "lab": {
+    "model": "old-versions",
+    "cfg": {
+     "reader": "open",
+     "clean": "often",
+     "limit": false,
+     "who": "analyst"
+    }
+   }
   },
   {
    "id": "old-help",
@@ -31,7 +57,16 @@
     1,
     2
    ],
-   "why": "Cleaning more often cannot remove what an old view may need. The reports harm by staying open, whether or not they write."
+   "why": "Cleaning more often cannot remove what an old view may need. The reports harm by staying open, whether or not they write.",
+   "lab": {
+    "model": "old-versions",
+    "cfg": {
+     "reader": "open",
+     "clean": "often",
+     "limit": true,
+     "who": "analyst"
+    }
+   }
   },
   {
    "id": "old-after",

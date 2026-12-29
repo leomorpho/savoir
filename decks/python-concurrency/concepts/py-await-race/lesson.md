@@ -2,6 +2,8 @@
 
 **Async tasks take turns at await, so data can change while you wait. Keep a check and its change together with no await between them, or hold a lock across both.**
 
+![Two buyers check, wait for payment and take a seat on separate lanes. A seat lane shows both claims when protection fails. Change reservation order and database enforcement; rounds specify one process or two, so a process lock has a visible limit.](lab:trace)
+
 ## The false comfort
 
 Only one task runs at a time, and between two awaits no other task can cut in. That sounds as if races were impossible. But at an await that really waits, other tasks run.

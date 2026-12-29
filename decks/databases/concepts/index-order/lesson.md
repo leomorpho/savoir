@@ -18,6 +18,9 @@ After the first column tested by a range, later columns narrow little: within a 
 
 Choose the order from the searches you really run. An index on (B, A) is a different index from one on (A, B), though both hold the same data.
 
+
+![Index entries stand like books in sorted order, with the wanted ones in front. Change the column order and the search, and see whether the reader takes one neighbouring run or walks the whole shelf.](lab:trace)
+
 ## In PostgreSQL
 
 In a B-tree index, equality tests on the leading columns, plus a range on the next one, limit how much is scanned. Since version 18, a "skip scan" can also help when a skipped leading column has few distinct values.

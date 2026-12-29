@@ -19,3 +19,6 @@ Remember "not found" too, but only briefly, and remove that note when the thing 
 ## What the average hides
 
 Hits are fast and common, so the average response time stays pleasant. Misses are the slow ones. They can get much slower, or double in number, while the average barely moves. Measure misses on their own: how many, and how long they take.
+
+
+![Ten real requests and four for one missing name pass a row of cache slots; each miss adds a database read. Change the real hit count and how a missing name is stored, then see whether a newly created page gets through.](lab:trace)

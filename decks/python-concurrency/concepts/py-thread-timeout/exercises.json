@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "After the timeout, the work was stopped.",
- "animation_todo": "Show a small thread pool and a caller with a timer. The learner sets a timeout on the waiter or on the call itself, and watches threads stay busy, the queue grow and late effects land.",
  "exercises": [
   {
    "id": "pythread-charge",
@@ -48,6 +47,24 @@
    "q": "Your own function loops over a million rows in a thread. When its caller times out, you want the loop to really end. How?",
    "a": "The loop has to stop itself: check a shared flag such as a threading.Event every so often, and return when it is set. The caller sets it on timeout.",
    "why": "Timing out or cancelling the wait does not reach into the running thread. Only code running in the thread can choose to return."
+  },
+  {
+   "id": "py-thread-timeout-network-hands",
+   "type": "qa",
+   "task": "network",
+   "q": "Case A: A network call is already running. Make the blocking call end and free its pool slot. Case B: Your row loop is already running. Make it stop itself when the caller times out.",
+   "a": "Case A: Work = Network call; Stop via = Call deadline. Case B: Work = Row loop; Stop via = Stop flag.",
+   "why": "Running network calls need an internal client deadline. Your own loop can check a shared stop flag; the outer timeout stops only waiting.",
+   "see": "The caller times out at a marker while the worker and pool-slot bars may continue. Change the kind of work and its stop mechanism. An internal deadline or checked flag shortens the worker bar and frees the slot; a queued job can be removed before it starts."
+  },
+  {
+   "id": "py-thread-timeout-loop-hands",
+   "type": "qa",
+   "task": "loop",
+   "q": "Case A: Your row loop is running. Stop it cooperatively after the caller gives up. Case B: The job is still queued and has not started. Cancel the waiting future before it gets a pool slot.",
+   "a": "Case A: Work = Row loop; Stop via = Stop flag. Case B: Work = Queued job; Stop via = Caller only.",
+   "why": "A running thread must return from its own code. A queued job can instead be cancelled before a thread begins it.",
+   "see": "The caller times out at a marker while the worker and pool-slot bars may continue. Change the kind of work and its stop mechanism. An internal deadline or checked flag shortens the worker bar and frees the slot; a queued job can be removed before it starts."
   }
  ]
 }

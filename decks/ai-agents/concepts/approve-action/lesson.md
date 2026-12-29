@@ -17,3 +17,7 @@ What runs must be what was shown. If an input changes, or the model proposes a n
 ## Ask when it counts
 
 Ask before actions that are costly, leave your control or are hard to undo. If people must approve every small step, they soon approve without reading.
+
+## Try the run
+
+![The parcel is the call that will run, its coloured tag the real address. The person stamps what the screen shows: the parcel itself, or only the model's note. Change the screen and what happens after approval. An edit swaps the tag to a stranger's colour while the seal keeps the old one; the program then holds the parcel for a new look or lets it through. Unsealed or wrongly sealed parcels arrive red.](lab:flow)

@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A slow report on a big table just needs an index or a bigger machine; or, column storage is simply faster.",
- "animation_todo": "Show the same table laid out on disk by rows and by columns. The learner runs a one-record change or a one-column total and sees which blocks are touched.",
  "exercises": [
   {
    "id": "rows-report",
@@ -14,7 +13,7 @@
     "The index should have been on the sale's ID instead"
    ],
    "answer": 1,
-   "why": "Nearly every row is wanted, so no index can narrow the work. The waste is reading dozens of columns that the total never uses."
+   "why": "Nearly every row is wanted, so the date index cannot narrow the rows fetched. Reading full rows brings in dozens of unused columns. A covering index containing the needed values could also avoid those full-row reads."
   },
   {
    "id": "rows-match",
@@ -64,6 +63,26 @@
    ],
    "wrong": 3,
    "why": "A copy made after the fact lags behind. That is usually fine for reports, but it must be expected."
+  },
+  {
+   "id": "rows-or-columns-hands-1",
+   "task": "fix",
+   "q": "A six-field table must total one field across all records. Which physical layout minimizes the blocks read?",
+   "a": "Store values by column and read the one needed column block.",
+   "why": "The total needs one field from many records. Row blocks bring unrelated fields along, while a column block groups just the required values.",
+   "see": "A six-by-six table shows records and fields. A requested column total or full-record operation lights the required cells green. Extra cells read from the same disk blocks turn amber. Switch the physical grouping between row blocks and column blocks.",
+   "type": "qa",
+   "model": "rows-or-columns"
+  },
+  {
+   "id": "rows-or-columns-hands-2",
+   "task": "compare",
+   "q": "All six fields of one record must be changed. Which layout keeps the operation to one block?",
+   "a": "Store each record together in a row block.",
+   "why": "Column storage spreads the record's fields across separate blocks. Row storage puts the full record in one place.",
+   "see": "A six-by-six table shows records and fields. A requested column total or full-record operation lights the required cells green. Extra cells read from the same disk blocks turn amber. Switch the physical grouping between row blocks and column blocks.",
+   "type": "qa",
+   "model": "rows-or-columns"
   }
  ]
 }

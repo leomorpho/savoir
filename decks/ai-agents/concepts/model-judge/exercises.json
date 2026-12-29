@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "A judge's verdict is reliable if it repeats.",
- "animation_todo": "Show two answers and a judge with adjustable leanings. The learner swaps their order, pads one with extra words and compares the judge's picks with a person's.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "judge-first",
@@ -59,6 +57,24 @@
     4
    ],
    "why": "Trust comes from testing it against something outside itself. Its own confidence and its repeats are not that."
+  },
+  {
+   "id": "model-judge-hands-repair",
+   "type": "qa",
+   "task": "repair",
+   "q": "Configure the run for the stated situation. The judge always chooses the first answer. Expose position bias and compare verdicts with human judgments. In the alternate round: The judge favors verbose answers. Swap positions and hold quality constant while varying length.",
+   "a": "For the first situation: Swap the pair and compare against a human sample; repeating a biased order proves only consistency. For the alternate situation: A length-controlled pair separates verbosity from answer quality; swaps address position separately.",
+   "why": "Swap the pair and compare against a human sample; repeating a biased order proves only consistency.",
+   "see": "A judge model weighs two answers; the pan that sinks wins, and a copy of the winner joins the verdict row. Change whether the pair is also swapped and what checks it. A position bias keeps sinking the first pan, a length bias follows the taller answer, repeating only copies the bias, and a human or equal-quality pair exposes it."
+  },
+  {
+   "id": "model-judge-hands-adapt",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Produce stable-looking repeated verdicts while leaving position bias untested. Alternate situation: Test both positions, yet leave the verbose winner’s length preference unexamined.",
+   "a": "Repeating the same biased presentation produces a stable winner, not a valid judgment. A preference that survives position swaps can still follow verbosity rather than quality.",
+   "why": "Repeating the same biased presentation produces a stable winner, not a valid judgment.",
+   "see": "A judge model weighs two answers; the pan that sinks wins, and a copy of the winner joins the verdict row. Change whether the pair is also swapped and what checks it. A position bias keeps sinking the first pan, a length bias follows the taller answer, repeating only copies the bias, and a human or equal-quality pair exposes it."
   }
  ]
 }

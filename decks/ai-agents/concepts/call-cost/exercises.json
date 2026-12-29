@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "A short answer means a cheap call.",
- "animation_todo": "Show a meter split into instructions, tools, history, reasoning and answer. The learner adds turns and tools or turns reasoning on, and watches the cost of each call and the total.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "cost-short",
@@ -59,6 +57,24 @@
    ],
    "wrong": 3,
    "why": "Visible length says little about billed output when the model reasons first. The usage figures show it."
+  },
+  {
+   "id": "call-cost-hands-repair",
+   "type": "qa",
+   "task": "repair",
+   "q": "Configure the run for the stated situation. A short answer follows a long chat; keep needed context and include all generated output in the estimate. In the alternate round: Audit the actual expensive call, including the full history that was resent and all generated output.",
+   "a": "For the first situation: Trim irrelevant history, keep needed context, and count reasoning as well as visible output. For the alternate situation: The actual call includes full input and reasoning, even when its visible answer is short.",
+   "why": "Trim irrelevant history, keep needed context, and count reasoning as well as visible output.",
+   "see": "A chat history, a model and a billing column that grows one block for each 10 units. Change which history is sent and whether hidden reasoning is counted. Resent old messages raise the bill; uncounted reasoning stays behind a screen as a red gap; trimming too far leaves the evidence out."
+  },
+  {
+   "id": "call-cost-hands-adapt",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Produce a deceptively low estimate for an actual full-history call whose visible answer is short. Alternate situation: Make input look cheapest by losing required evidence, while accounting honestly for generated work.",
+   "a": "The visible answer omits billed reasoning, so this estimate understates the call. Removing required evidence lowers input cost but makes the task unsupported.",
+   "why": "The visible answer omits billed reasoning, so this estimate understates the call.",
+   "see": "A chat history, a model and a billing column that grows one block for each 10 units. Change which history is sent and whether hidden reasoning is counted. Resent old messages raise the bill; uncounted reasoning stays behind a screen as a red gap; trimming too far leaves the evidence out."
   }
  ]
 }

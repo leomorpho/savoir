@@ -18,6 +18,9 @@ To prevent this, pass along how old the copy already is, or the moment it must e
 
 Pick the time by asking how long a wrong answer is acceptable. If a change must be seen at once, expiry alone will not do it.
 
+
+![A nearly expired page is copied to an outer cache, each with a bar of time left. Change whether the outer clock restarts, carries the age or revalidates, and when the source changes, then watch what survives the original deadline.](lab:trace)
+
 ## In HTTP
 
 `Cache-Control: max-age` says for how many seconds a response counts as fresh. A cache adds an `Age` header saying how old the response already is, so the next one counts that time against `max-age`.

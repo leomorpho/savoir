@@ -22,3 +22,7 @@ A timestamp on the first line spoils reuse for everything after it. So does a li
 It reuses work on the input, not old answers. The model still writes a new reply.
 
 Kept work expires if it is not used, so reuse is never guaranteed.
+
+## Try the run
+
+![Two requests are two rows of blocks: rules, tools and a changing time. Change which comes first and whether request 1's work is still cached. Matching blocks turn green from the left until the first difference; everything after turns amber and goes through the model.](lab:flow)

@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "Two fixed demos prove the new version is better.",
- "animation_todo": "Show a grid of saved cases marked pass or fail for two versions. The learner tunes the prompt on a few cases and sees others flip, then compares tuned and held-out scores.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "compare-demos",
@@ -58,6 +56,24 @@
     3
    ],
    "why": "Damage tends to show where you were not looking, and can come from a change you did not write."
+  },
+  {
+   "id": "compare-versions-hands-repair",
+   "type": "qa",
+   "task": "repair",
+   "q": "Configure the run for the stated situation. The new version fixes both demos. Test generalization on untouched cases and inspect regressions. In the alternate round: Old and new have equal averages on the saved suite. Locate which individual cases regressed.",
+   "a": "For the first situation: Held-out cases test beyond tuning, and per-case comparison reveals what broke. For the alternate situation: Compare the full suite by case ID; equal averages can hide swapped successes and failures.",
+   "why": "Held-out cases test beyond tuning, and per-case comparison reveals what broke.",
+   "see": "Each column is one test case, the old answer behind the new one, with the two averages as pillars at the right. Change which cases are run and whether you see each case or only the average. Tuned demos leave the other cases grey. On untouched or saved cases the pillars stay level while two cases turn red and two green."
+  },
+  {
+   "id": "compare-versions-hands-adapt",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Make a release look unchanged despite individual regressions, using the entire saved suite. Alternate situation: Show detailed results that still cannot establish performance on unseen requests.",
+   "a": "An aggregate hides which case regressed even with the right test set. Per-case detail on tuned demos still cannot measure unseen performance.",
+   "why": "An aggregate hides which case regressed even with the right test set.",
+   "see": "Each column is one test case, the old answer behind the new one, with the two averages as pillars at the right. Change which cases are run and whether you see each case or only the average. Tuned demos leave the other cases grey. On untouched or saved cases the pillars stay level while two cases turn red and two green."
   }
  ]
 }

@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Confirmed means the table's file has been updated; or the log is only for debugging and doubles the work for nothing.",
- "animation_todo": "Show memory, a log and table files. The learner commits changes, takes checkpoints and pulls the plug at chosen moments, then watches recovery replay the log.",
  "exercises": [
   {
    "id": "logfirst-crash",
@@ -53,6 +52,24 @@
    "q": "Every change is written to a log and later to the table files too. Why can this still make commits faster than writing the table files directly at each commit?",
    "a": "A commit only has to make a sequential addition to one log safe, not many scattered pages. The pages are written later, and several changes to one page can be written out together.",
    "why": "Counting copies misses the point: what a commit waits for, and how scattered the writes are, matter more."
+  },
+  {
+   "id": "log-first-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A change must be confirmed before its table page is written, and the machine crashes immediately afterwards. What must be durable before confirmation?",
+   "a": "Flush the change's log record before confirming.",
+   "why": "Recovery can replay a durable log into an unwritten table page. Confirmation does not require a checkpoint first.",
+   "see": "A change sits in memory in front of a power cut line, with the log and the table on disk behind it. Change what is written before confirmation and what happens afterwards, then the lights go out. A kept log block is replayed into the table; without it or a written table, a red gap remains."
+  },
+  {
+   "id": "log-first-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A database confirms a change held only in memory, then crashes before any checkpoint. What causes the confirmed change to be lost?",
+   "a": "Neither a durable log record nor a durable table page contains the change.",
+   "why": "Restart can reconstruct only recorded state. A successful acknowledgement cannot recreate bytes that never reached a recovery source.",
+   "see": "A change sits in memory in front of a power cut line, with the log and the table on disk behind it. Change what is written before confirmation and what happens afterwards, then the lights go out. A kept log block is replayed into the table; without it or a written table, a red gap remains."
   }
  ]
 }

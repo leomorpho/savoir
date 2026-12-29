@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "While calls succeed, the run is making progress.",
- "animation_todo": "Show an agent's steps on a timeline with a budget meter. The learner sets limits on calls and on the run, gives a tool an empty or rejecting answer, and sees when the run stops and what it cost.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "stuck-search",
@@ -58,6 +56,24 @@
    ],
    "wrong": 1,
    "why": "A loop of successful calls would reset the count for ever. The limit must cover the whole run."
+  },
+  {
+   "id": "stuck-loop-hands-repair",
+   "type": "qa",
+   "task": "repair",
+   "q": "Configure the run for the stated situation. The same empty search repeats. Stop on unchanged work and explain the stop. In the alternate round: A useful search keeps finding new clues but may run forever. Guarantee an end and report the limit.",
+   "a": "For the first situation: A no-progress check stops repeated unchanged calls; the report must say why it stopped. For the alternate situation: A step cap bounds even useful runs; a no-progress check alone does not.",
+   "why": "A no-progress check stops repeated unchanged calls; the report must say why it stopped.",
+   "see": "The model sends the same call round a loop to a search box, and every lap leaves a mark of what came back: an empty one or a new clue. Change the stop rule and the closing message. A per-call timer never ends the loop, a step cap drops a bar after three laps, and a sameness check needs two equal marks. A flag then says what the user is told."
+  },
+  {
+   "id": "stuck-loop-hands-adapt",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Let the same empty search continue despite every call returning quickly and successfully. Alternate situation: Let a useful search continue without a whole-run bound because each step finds something new.",
+   "a": "Fast successful individual calls do not bound a repeating run. Progress detection alone never guarantees an end to a long useful run.",
+   "why": "Fast successful individual calls do not bound a repeating run.",
+   "see": "The model sends the same call round a loop to a search box, and every lap leaves a mark of what came back: an empty one or a new clue. Change the stop rule and the closing message. A per-call timer never ends the loop, a step cap drops a bar after three laps, and a sameness check needs two equal marks. A flag then says what the user is told."
   }
  ]
 }

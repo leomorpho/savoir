@@ -1,6 +1,6 @@
 {
  "name": "Software::Databases",
- "version": 1,
+ "version": 2,
  "note_type": "Databases v1",
  "note_type_id": 1536005093,
  "deck_id": 1363027929,
@@ -29,5 +29,39 @@
   "deep-pages",
   "silent-damage",
   "rows-or-columns"
- ]
+ ],
+ "subjects": {
+  "1 Transactions": [
+   "lost-update",
+   "all-not-alone",
+   "old-versions",
+   "missing-row",
+   "serial-not-fresh",
+   "change-queue"
+  ],
+  "2 Indexes and Queries": [
+   "index-reach",
+   "index-cost",
+   "index-order",
+   "wrong-guess",
+   "many-queries",
+   "deep-pages"
+  ],
+  "3 Storage": [
+   "log-first",
+   "saved-not-safe",
+   "sorted-files",
+   "file-cleanup",
+   "maybe-filter",
+   "silent-damage",
+   "rows-or-columns"
+  ],
+  "4 Caching": [
+   "cache-age",
+   "cache-key",
+   "cache-race",
+   "cache-only-copy",
+   "cache-hits"
+  ]
+ }
 }

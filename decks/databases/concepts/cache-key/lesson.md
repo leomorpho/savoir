@@ -18,6 +18,9 @@ Often the key is just the address asked for. But the answer may also depend on w
 
 List what the code reads while building the answer. Put those in the key, and leave out the rest. Use the coarsest thing that decides the answer: the role rather than the person, if only the role matters. If you cannot tell, do not share that answer between users.
 
+
+![Six visitors ask a cache for a page. Its pigeonholes are labelled by what the key includes: one hole hands everyone the first caller's page, one per colour serves each correctly, and six make the server build every page again. Change the key and what the page varies by.](lab:trace)
+
 ## In HTTP
 
 The `Vary` response header names request headers that influenced the answer, so a cache reuses it only when those match. `Cache-Control: private` forbids shared caches from storing a response meant for one user.

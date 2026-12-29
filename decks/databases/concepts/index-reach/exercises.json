@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "If there is an index, the query should use it and be fast.",
- "animation_todo": "Show a table as blocks beside a sorted index. The learner sets what share of rows match and watches the jumps of an index search against one pass through the table, until the cheaper way changes.",
  "exercises": [
   {
    "id": "idxreach-forced",
@@ -51,6 +50,24 @@
    "q": "A new table has 30 short rows and an index on the code column. The database reads the whole table when searching by code. Should the team be worried?",
    "a": "No. So small a table fits in one or very few blocks of disk, so reading it directly is as cheap as anything. The choice can change as the table grows.",
    "why": "The index exists to avoid reading much data, and here there is hardly any to avoid. Test with realistic sizes before judging a plan."
+  },
+  {
+   "id": "index-reach-hands-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Only one row among twelve table blocks matches. An existing index stores the filter and row pointer, but not the complete answer. Which read path avoids a full table pass?",
+   "a": "Search the index, then fetch the matching table row.",
+   "why": "The index skips almost all table blocks. One scattered fetch costs less than reading the entire table for a rare result.",
+   "see": "Twelve table blocks, with violet pegs on the matching rows, sit beside an index. A dark head travels to show the read path. Change the path and how many rows match. One lookup is a single hop; many matches make it shuttle back and forth and turn amber, while a sweep passes each block once."
+  },
+  {
+   "id": "index-reach-hands-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A query needs every column from most rows. Which path avoids many scattered table fetches through an index that stores only pointers?",
+   "a": "Read the table sequentially.",
+   "why": "Nearly every row is needed anyway. Following many pointers adds scattered visits without skipping enough table work.",
+   "see": "Twelve table blocks, with violet pegs on the matching rows, sit beside an index. A dark head travels to show the read path. Change the path and how many rows match. One lookup is a single hop; many matches make it shuttle back and forth and turn amber, while a sweep passes each block once."
   }
  ]
 }

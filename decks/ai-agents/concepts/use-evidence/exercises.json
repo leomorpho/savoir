@@ -1,7 +1,5 @@
 {
- "format": "text/1",
- "mistake": "More passages always make an answer better supported.",
- "animation_todo": "Show search results entering a model's context. The learner changes passage size, how many are kept, their order and a second ranking step, and sees whether the right passage is present and used.",
+ "format": "interactive/1",
  "exercises": [
   {
    "id": "pick-more",
@@ -61,6 +59,24 @@
    ],
    "wrong": 2,
    "why": "A passage in the documents may never have been retrieved or kept. Only the text sent shows what the model had."
+  },
+  {
+   "id": "use-evidence-hands-repair",
+   "type": "qa",
+   "task": "repair",
+   "q": "Configure the run for the stated situation. An eligibility question depends on a rule’s exception. Keep sufficient evidence easy to use. In the alternate round: A simple definition has no exception. Remove loose matches and keep its complete short rule near the question.",
+   "a": "For the first situation: Keep both the rule and exception, and place them where they are easy to find. For the alternate situation: Keep the complete relevant passage; unrelated exceptions and loose matches add noise.",
+   "why": "Keep both the rule and exception, and place them where they are easy to find.",
+   "see": "The prompt is a row of pages that ends at the question. Change which pages go in and whether the key page sits buried in the middle or next to the question. Loose matches crowd the row and turn amber, a cut exception leaves an empty frame and a red answer, and a buried page fades among the rest."
+  },
+  {
+   "id": "use-evidence-hands-adapt",
+   "type": "qa",
+   "task": "adapt",
+   "q": "Keep the necessary rule and exception present, yet make them difficult to use among loose matches. Alternate situation: Put evidence near the question but remove the exception needed to decide this purchase.",
+   "a": "Having the needed passage somewhere in context does not make it easy to use. Good placement cannot repair a passage that lost a necessary exception.",
+   "why": "Having the needed passage somewhere in context does not make it easy to use.",
+   "see": "The prompt is a row of pages that ends at the question. Change which pages go in and whether the key page sits buried in the middle or next to the question. Loose matches crowd the row and turn amber, a cut exception leaves an empty frame and a red answer, and a buried page fades among the rest."
   }
  ]
 }

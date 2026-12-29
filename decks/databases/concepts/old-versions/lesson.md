@@ -12,9 +12,11 @@ A **snapshot** is the fixed view a transaction reads from. An old version must b
 
 Later, a **cleanup** process frees versions nobody can see any more.
 
-Suppose someone opens a transaction with a fixed view, reads once, and goes to lunch. Cleanup cannot remove anything that became old since that view was taken, even in busy tables, if it cannot rule out that the reader will ask. The dead versions pile up. Queries wade through them.
+An analyst opens a transaction with a fixed view, reads once, and goes to lunch. Run the updates. Then try cleaning more often.
 
-No locks are in anyone's way, so nothing looks blocked.
+![Interactive model: updates stack new row versions while an analyst's view stays open. You can end the transaction, limit idle time and clean more often.](lab:lunch)
+
+Cleanup cannot remove anything that became old since that view was taken, even in busy tables, if it cannot rule out that the reader will ask. Queries wade through the pile. No locks are in anyone's way, so nothing looks blocked.
 
 ## What to do
 

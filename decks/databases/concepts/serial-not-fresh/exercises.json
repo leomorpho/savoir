@@ -1,7 +1,6 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The strongest isolation level always returns the latest data.",
- "animation_todo": "Show a timeline of finished writes and later reads. The learner drags the order in which the database pretends they ran and switches a real-time requirement on, seeing which answers are still allowed.",
  "exercises": [
   {
    "id": "fresh-password",
@@ -58,6 +57,26 @@
    "q": "A bank blocks a stolen card, and the block commits. Card checks run in serializable transactions but may be served from a copy that lags. Why is this not enough, and what is needed?",
    "a": "Serializable only says the check fits some order, which may place it before the block. The check needs a freshness guarantee: ask the server holding the latest writes, or make sure the copy has caught up past the block.",
    "why": "Choosing a stronger isolation name does not fix it. The missing promise is about real time."
+  },
+  {
+   "id": "serial-not-fresh-hands-1",
+   "task": "fix",
+   "q": "A transfer finishes before a report begins. How can the report read both accounts consistently and include that transfer directly from its current server?",
+   "a": "Read one whole snapshot from the server holding the latest writes.",
+   "why": "A shared snapshot avoids mixing transfer halves. Choosing the current server also prevents an older replica view from omitting the finished transfer.",
+   "see": "A finished transfer moved money from A to B on the server; a lagging copy still holds the old balances. A reader brings a report from one of them. Change the source and snapshot, comparing an old whole view, a mixed view and a current view.",
+   "type": "qa",
+   "model": "serial-not-fresh"
+  },
+  {
+   "id": "serial-not-fresh-hands-2",
+   "task": "compare",
+   "q": "A transfer finishes before a report starts, yet the report sees both balances from before it. How can that still satisfy serializability alone?",
+   "a": "Explain the result with a serial order that places the whole report before the transfer.",
+   "why": "Serializable results need some valid turn-taking order. Without a real-time promise, that order need not match when the operations actually happened.",
+   "see": "A finished transfer moved money from A to B on the server; a lagging copy still holds the old balances. A reader brings a report from one of them. Change the source and snapshot, comparing an old whole view, a mixed view and a current view.",
+   "type": "qa",
+   "model": "serial-not-fresh"
   }
  ]
 }

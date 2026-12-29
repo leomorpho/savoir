@@ -18,6 +18,9 @@ The sort must give every row its own place. If several rows can share a time, ad
 
 There is no jumping to page 300, because you need the row just before it. This suits "next" and "load more".
 
+
+![Twelve rows in sort order, the read ones grey. Choose a fixed frame by count or a pin on the last row read, then insert, delete or tie a row: a repeated or missed row turns red.](lab:trace)
+
 ## In PostgreSQL
 
 Rows skipped by `OFFSET` are still computed in the server. To continue instead, compare both values together, as in `(created_at, id) < (...)`, with a matching `ORDER BY` and `LIMIT`, backed by an index on those columns.

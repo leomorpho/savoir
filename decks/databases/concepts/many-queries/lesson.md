@@ -20,6 +20,8 @@ Count the queries and add up their time for one page view.
 
 Ask for everything at once. Either combine the tables in one query (a **join**), or fetch the list and then all its related rows in one second query. The number of queries then stays the same however long the list is.
 
+![Orders sit at the left and the database at the right. Each horizontal request line is one real trip. Choose a separate lookup per order, a batch, or a join; compare the exact trip counts for the list size.](lab:main)
+
 ## In Django
 
 `select_related` uses a join to bring in a single related object, through a foreign key or one-to-one link. `prefetch_related` runs a separate query per relationship and combines the results in Python, which also covers many related objects.
