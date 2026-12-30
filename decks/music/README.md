@@ -30,7 +30,7 @@ Study the parent deck to mix subjects in the order listed in [deck.json](deck.js
 
 71 lessons have an animation you can hear: voices as coloured threads, a melody as a shape that flips or stretches, or a rhythm as a wheel. Tap a choice and it plays. After a listening exercise, the back draws what you heard while it plays again, and most can also play the answer you gave or another choice. [How they work](anim/README.md).
 
-The five keyboard lessons compare steps of a major scale, stacked thirds, inversions, common tones and cadence choices. Tap the blue labels to audition each keyboard. Use play or scrub through the comparison. Purple keys keep the same pitch.
+The five keyboard lessons compare steps of a major scale, stacked thirds, inversions, common tones and cadence choices. Tap any key to play it, or a blue label to hear the marked keys together. Use play or scrub through the comparison. Purple keys keep the same pitch.
 
 Each concept’s `sources` records which original Music concepts it draws from. An exercise can reuse a clip while asking a different question. Listen before revealing the answer. When a second play control appears on the back, it plays the comparison.
 

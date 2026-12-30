@@ -30,6 +30,8 @@ Keep this current: update it in the same change as the work. Finished things mov
 
 ## Done
 
+- 2026-12-30: the piano keys of the five Music keyboard lessons can be played, with the piano samples.
+
 - 2026-12-30: sounding animations in Music: voice threads, motif, rhythm wheel and the replay of listening exercises. One lever at most.
 
 - 2026-12-30. Added 320 Music cards, including five interactive keyboards and a separate Ear Training subject. App-only cards share the tutor's exclusion tag.

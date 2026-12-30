@@ -51,6 +51,8 @@ export function stage(canvas,labels){
   tap(id,x,y,z,w,h,name,fn){const t={id,fn,el:{}};taps.push(t);return t},
   // A real button over the board: Anki on the phone only passes taps on to elements like this.
   button(x,y,z,w,h,name,fn){const el=document.createElement('button');el.className='labhit tappable';el.setAttribute('aria-label',name);el.style.width=w/W*100+'%';el.style.height=h/H*100+'%';el.onclick=fn;labels.appendChild(el);const t={el,p:new Vector3(x,y,z)};tags.push(t);place(t);return t},
+  // The place under a tap, on the level y of the board.
+  at(e,y=0){const b=canvas.getBoundingClientRect(),p=new Vector3((e.clientX-b.left)/b.width*2-1,1-(e.clientY-b.top)/b.height*2,-1).unproject(cam),d=cam.getWorldDirection(new Vector3());return p.addScaledVector(d,(y-p.y)/d.y)},
   press:id=>taps.find(t=>t.id===id).fn(id),
   frame(t){
    now=t;

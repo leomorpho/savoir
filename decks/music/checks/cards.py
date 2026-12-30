@@ -10,8 +10,8 @@ from cards.checks import SHOW, run
 from cards.play import model_cards_test, NEXT
 
 build = Deck(ROOT / "decks/music")
-PARTS = ("play", "day", "night", "media", "anim1", "anim2", "anim3", "anim4")
-part = sys.argv[1] if len(sys.argv) > 1 else "day"
+PARTS = ("play", "keys", "day1", "day2", "night1", "night2", "media", "anim1", "anim2", "anim3", "anim4")
+part = sys.argv[1] if len(sys.argv) > 1 else "day1"
 
 
 def media_test(page):
@@ -30,7 +30,32 @@ def media_test(page):
     print(len(files), "non-silent audio files decoded")
 
 
+def keys_test(page, front):
+    """Tap all 25 keys of both keyboards where they are seen. Each must sound its own pitch and nothing else."""
+    page.evaluate(SHOW, front)
+    page.locator(".surface").first.wait_for()
+    page.evaluate("window.struck=[];const v=window.__mcatSound.voice;window.__mcatSound.voice=(ac,out,f,...x)=>{struck.push(Math.round(69+12*Math.log2(f/440)));return v(ac,out,f,...x)};true")
+    for i in range(page.locator(".surface").count()):
+        piano = page.locator(".surface").nth(i)
+        b, white = piano.bounding_box(), 0
+        for pitch in range(48, 73):
+            sharp = pitch % 12 in (1, 3, 6, 8, 10)
+            x, y = b["x"] + b["width"] * (white + (0 if sharp else .5)) / 15, b["y"] + b["height"] * (.3 if sharp else .8)
+            white += not sharp
+            page.evaluate("struck.length=0")
+            page.touchscreen.tap(x, y)
+            page.wait_for_function("()=>struck.length>0", timeout=8000)
+            assert page.evaluate("struck") == [pitch], ("keyboard", i + 1, "key", pitch, "played", page.evaluate("struck"))
+            if pitch in (61, 64):
+                page.wait_for_timeout(60)
+                page.screenshot(path=str(build.out / f"key-{i + 1}-{pitch}.png"))
+    print("50 piano keys tapped, each sounds its own pitch")
+
+
 def main(new_page, cards):
+    if part == "keys":
+        keys_test(new_page(375, 1700, 1), next(front for name, front, _ in cards if name == "harmony-common-tones"))
+        return
     if part.startswith("play"):
         model_cards_test(build, new_page, cards, [False, True], only=part.partition(":")[2] or None)
         return
@@ -39,7 +64,10 @@ def main(new_page, cards):
     if part == "media":
         media_test(p)
         return
-    if part == "night":
+    tone = part.rstrip("12")   # day1 and day2 take every other card, to run side by side
+    if part[-1] in "12":
+        cards = cards[int(part[-1]) - 1::2]
+    if tone == "night":
         p.evaluate("document.body.classList.add('nightMode','night_mode');document.documentElement.classList.add('night-mode')")
     count = 0
     heard = set()
@@ -51,7 +79,7 @@ def main(new_page, cards):
         p.get_by_text("Start exercise").first.wait_for()
         assert p.locator(".lbody h2").count() >= 2, name
         assert p.evaluate("document.documentElement.scrollWidth <= innerWidth"), name
-        p.screenshot(path=str(build.out / f"{name}-lesson-{part}.png"), full_page=True)
+        p.screenshot(path=str(build.out / f"{name}-lesson-{tone}.png"), full_page=True)
         p.get_by_text("Start exercise").first.tap()
         p.locator(".showans").wait_for()
         for i, item in enumerate(data["exercises"]):
@@ -72,7 +100,7 @@ def main(new_page, cards):
                 else:
                     assert p.evaluate("Number.isFinite(window.__mcatState.au.root)"), key
                 kind = type(item["audio"])
-                if kind not in heard and part == "day":
+                if kind not in heard and tone == "day":
                     p.locator(".audio .playbtn").first.tap()
                     if kind is str:
                         p.wait_for_function("() => document.querySelector('.audio audio').currentTime > 0")
@@ -81,7 +109,7 @@ def main(new_page, cards):
                     p.locator(".audio .playbtn").first.tap()
                     heard.add(kind)
             if i == 0:
-                p.screenshot(path=str(build.out / f"{name}-front-{part}.png"), full_page=True)
+                p.screenshot(path=str(build.out / f"{name}-front-{tone}.png"), full_page=True)
             if item["type"] == "mcq":
                 k = p.evaluate("a => window.__mcatState.order.indexOf(a)", item["answer"])
                 p.locator(".opt").nth(k).evaluate("e=>e.click()")
@@ -97,7 +125,7 @@ def main(new_page, cards):
                 assert p.locator(".ans").inner_text().strip(), key
             assert p.evaluate("document.documentElement.scrollWidth <= innerWidth && !window.__staffErr"), key
             if i == 0:
-                p.screenshot(path=str(build.out / f"{name}-back-{part}.png"), full_page=True)
+                p.screenshot(path=str(build.out / f"{name}-back-{tone}.png"), full_page=True)
             count += 1
     print(part, count, "reviews")
 
