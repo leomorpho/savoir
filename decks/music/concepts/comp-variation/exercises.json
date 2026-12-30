@@ -1,7 +1,124 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "Every variation must change everything to be interesting.",
-  "animation_todo": "Lock phrase length and harmony. Toggle ending-only edits, ornaments and an extra bar; mark which fixed layers changed.",
+  "animations": {
+    "versions": {
+      "kind": "motif",
+      "lever": "What changes",
+      "beat": 0.45,
+      "grid": 2,
+      "notes": [
+        [
+          "G4",
+          1.5
+        ],
+        [
+          "A4",
+          0.5
+        ],
+        [
+          "E4",
+          2
+        ],
+        [
+          "F4",
+          1.5
+        ],
+        [
+          "D4",
+          0.5
+        ],
+        [
+          "C4",
+          2
+        ]
+      ],
+      "options": [
+        {
+          "label": "Original",
+          "say": "Four bars, six notes. The phrase lands on C."
+        },
+        {
+          "label": "New ending",
+          "say": "The first three bars are identical. Only the last note changed: it lands on B, not C.",
+          "statements": [
+            [
+              [
+                "change",
+                5,
+                "B3",
+                2
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Ornaments",
+          "say": "Extra notes fill the first two bars. The phrase still has four bars and lands on C.",
+          "statements": [
+            [
+              [
+                "change",
+                0,
+                "G4",
+                0.5
+              ],
+              [
+                "add",
+                1,
+                "A4",
+                0.5
+              ],
+              [
+                "add",
+                2,
+                "G4",
+                0.5
+              ],
+              [
+                "change",
+                4,
+                "E4",
+                1
+              ],
+              [
+                "add",
+                5,
+                "F4",
+                0.5
+              ],
+              [
+                "add",
+                6,
+                "E4",
+                0.5
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Two bars more",
+          "say": "Two bars were added before the last note. In a fixed four-bar phrase, this version fails.",
+          "statements": [
+            [
+              [
+                "add",
+                5,
+                "E4",
+                2
+              ],
+              [
+                "add",
+                6,
+                "D4",
+                2
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "ml_repetition_variation",
     "fm2_variations"

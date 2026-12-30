@@ -1,5 +1,5 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "ch2_sixth",
     "ch2_sus",
@@ -7,7 +7,142 @@
     "brp2_sus_add9"
   ],
   "mistake": "A sus4 chord must include both its third and fourth.",
-  "animation_todo": "Choose add-sixth or replace-third; visibly add A or swap E for F and update the symbol.",
+  "animations": {
+    "change": {
+      "kind": "threads",
+      "lever": "The change",
+      "beat": 0.75,
+      "options": [
+        {
+          "label": "C6",
+          "say": "C, E and G are all held, and A is added above them.",
+          "labels": [
+            [
+              "C",
+              3
+            ],
+            [
+              "C6",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                7
+              ]
+            ],
+            [
+              [
+                "G3",
+                7
+              ]
+            ],
+            [
+              [
+                "E4",
+                7
+              ]
+            ],
+            [
+              [
+                null,
+                3
+              ],
+              [
+                "A4",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Csus4",
+          "say": "E moves up to F. The chord has C, F and G, with no E.",
+          "labels": [
+            [
+              "C",
+              3
+            ],
+            [
+              "Csus4",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                7
+              ]
+            ],
+            [
+              [
+                "G3",
+                7
+              ]
+            ],
+            [
+              [
+                "E4",
+                3
+              ],
+              [
+                "F4",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "E with F",
+          "say": "Here E stays and F is added, a semitone above it. This is not Csus4.",
+          "labels": [
+            [
+              "C",
+              3
+            ],
+            [
+              "not sus4",
+              4
+            ]
+          ],
+          "free": "the mistake: third and fourth together",
+          "voices": [
+            [
+              [
+                "C3",
+                7
+              ]
+            ],
+            [
+              [
+                "G3",
+                7
+              ]
+            ],
+            [
+              [
+                "E4",
+                7
+              ]
+            ],
+            [
+              [
+                null,
+                3
+              ],
+              [
+                "F4",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-sixth-and-suspension-1",

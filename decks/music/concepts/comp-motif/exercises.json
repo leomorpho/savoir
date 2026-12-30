@@ -1,7 +1,101 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "A motif is defined by its exact starting pitch.",
-  "animation_todo": "Move the returning cell higher or change its rhythm. Compare preserved interval and duration patterns beside the first statement.",
+  "animations": {
+    "return": {
+      "kind": "motif",
+      "lever": "What returns",
+      "beat": 0.6,
+      "notes": [
+        [
+          "G4",
+          0.5
+        ],
+        [
+          "C5",
+          0.5
+        ],
+        [
+          "B4",
+          1
+        ]
+      ],
+      "gap": 1,
+      "options": [
+        {
+          "label": "Higher",
+          "say": "The purple copy starts higher. Its rise, its fall and its short-short-long rhythm are all still there.",
+          "statements": [
+            [],
+            [
+              [
+                "up",
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "New rhythm",
+          "say": "Same pitches as the higher copy, but every duration changed. The short-short-long rhythm is gone.",
+          "statements": [
+            [],
+            [
+              [
+                "up",
+                5
+              ],
+              [
+                "change",
+                0,
+                "C5",
+                1
+              ],
+              [
+                "change",
+                1,
+                "F5",
+                0.25
+              ],
+              [
+                "change",
+                2,
+                "E5",
+                0.75
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "All new",
+          "say": "Now the line only falls, and every duration is new. Nothing ties the purple shape to the blue one.",
+          "statements": [
+            [],
+            [
+              [
+                "change",
+                0,
+                "F5",
+                1
+              ],
+              [
+                "change",
+                1,
+                "D5",
+                0.25
+              ],
+              [
+                "change",
+                2,
+                "A4",
+                0.75
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "ml_motif",
     "ml_hooks",

@@ -1,11 +1,144 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "jz_tritone_sub",
     "jz2_tritone_reharm"
   ],
   "mistake": "Tritone substitution keeps the original dominant root.",
-  "animation_todo": "Switch G7 and D♭7 before a C target; link equivalent guide-tone pitch classes while moving the root by a tritone.",
+  "animations": {
+    "swap": {
+      "kind": "threads",
+      "lever": "The dominant",
+      "beat": 0.75,
+      "inst": "piano",
+      "options": [
+        {
+          "label": "G7",
+          "say": "F and B are the guide tones of G7. The bass leaps from G up to C.",
+          "labels": [
+            [
+              "Dm7",
+              2
+            ],
+            [
+              "G7",
+              2
+            ],
+            [
+              "Cmaj7",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "D3",
+                2
+              ],
+              [
+                "G2",
+                2
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "F3",
+                2
+              ],
+              [
+                "F3",
+                2
+              ],
+              [
+                "E3",
+                4
+              ]
+            ],
+            [
+              [
+                "C4",
+                2
+              ],
+              [
+                "B3",
+                2
+              ],
+              [
+                "B3",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "D♭7",
+          "say": "F stays, and C♭ sounds like B. Only the bass changed: it now slides D, D♭, C.",
+          "labels": [
+            [
+              "Dm7",
+              2
+            ],
+            [
+              "D♭7",
+              2
+            ],
+            [
+              "Cmaj7",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "D3",
+                2
+              ],
+              [
+                "Db3",
+                2
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "F3",
+                2
+              ],
+              [
+                "F3",
+                2
+              ],
+              [
+                "E3",
+                4
+              ]
+            ],
+            [
+              [
+                "C4",
+                2
+              ],
+              [
+                "Cb4",
+                2
+              ],
+              [
+                "B3",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-tritone-substitution-1",

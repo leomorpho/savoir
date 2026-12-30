@@ -1,7 +1,87 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "Two melodies with the same contour must use identical intervals.",
-  "animation_todo": "Keep an arch outline fixed and change individual interval sizes. Toggle a repeated pitch to show that level motion is neither a rise nor fall.",
+  "animations": {
+    "outline": {
+      "kind": "motif",
+      "lever": "How the arch moves",
+      "beat": 0.6,
+      "notes": [
+        [
+          "E4",
+          1
+        ],
+        [
+          "F4",
+          0.5
+        ],
+        [
+          "G4",
+          1.5
+        ],
+        [
+          "F4",
+          0.5
+        ],
+        [
+          "E4",
+          1.5
+        ]
+      ],
+      "options": [
+        {
+          "label": "Steps",
+          "say": "Up, up, down, down. Every move goes to the next scale note."
+        },
+        {
+          "label": "Leaps",
+          "say": "Still up, up, down, down, so the contour is the same. Every move is now a leap.",
+          "statements": [
+            [
+              [
+                "change",
+                1,
+                "A4",
+                0.5
+              ],
+              [
+                "change",
+                2,
+                "C5",
+                1.5
+              ],
+              [
+                "change",
+                3,
+                "G4",
+                0.5
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Repeated top",
+          "say": "G comes twice. Between the two, the line stays level: no rise and no fall.",
+          "statements": [
+            [
+              [
+                "change",
+                2,
+                "G4",
+                0.75
+              ],
+              [
+                "add",
+                3,
+                "G4",
+                0.75
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "ml_contour",
     "ml_steps_leaps"

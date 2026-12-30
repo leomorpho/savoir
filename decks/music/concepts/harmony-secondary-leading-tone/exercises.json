@@ -1,10 +1,205 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "chr_secondary_lt"
   ],
   "mistake": "Any chromatic diminished chord is automatically a secondary leading-tone chord.",
-  "animation_todo": "Move a target marker and place an applied diminished chord one semitone below it, showing each spelled leading-tone approach.",
+  "animations": {
+    "aim": {
+      "kind": "threads",
+      "lever": "The diminished",
+      "beat": 0.75,
+      "inst": "piano",
+      "options": [
+        {
+          "label": "Aims at G",
+          "say": "The bass F♯ rises a semitone to G: F♯ diminished is aimed at G, the V of C.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "F♯dim",
+              2
+            ],
+            [
+              "G",
+              3
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "F#3",
+                2
+              ],
+              [
+                "G3",
+                3
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "C4",
+                2
+              ],
+              [
+                "B3",
+                3
+              ]
+            ],
+            [
+              [
+                "G4",
+                2
+              ],
+              [
+                "A4",
+                2
+              ],
+              [
+                "G4",
+                3
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Aims at Dm",
+          "say": "The bass C♯ rises a semitone to D: C♯ diminished is aimed at Dm, the ii of C.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "C♯dim",
+              2
+            ],
+            [
+              "Dm",
+              3
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "C#3",
+                2
+              ],
+              [
+                "D3",
+                3
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "E4",
+                2
+              ],
+              [
+                "D4",
+                3
+              ]
+            ],
+            [
+              [
+                "G4",
+                2
+              ],
+              [
+                "G4",
+                2
+              ],
+              [
+                "F4",
+                3
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "No new target",
+          "say": "Cdim7 is chromatic too, but its bass C never moves. D♯ and F♯ just slide back up into C major.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "Cdim7",
+              2
+            ],
+            [
+              "C",
+              3
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "C3",
+                2
+              ],
+              [
+                "C3",
+                3
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "D#4",
+                2
+              ],
+              [
+                "E4",
+                3
+              ]
+            ],
+            [
+              [
+                "G4",
+                2
+              ],
+              [
+                "F#4",
+                2
+              ],
+              [
+                "G4",
+                3
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-secondary-leading-tone-1",

@@ -1,11 +1,152 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "chr2_passing_dim",
     "jz2_passing_dim"
   ],
   "mistake": "Every diminished seventh chord demands a new key centre.",
-  "animation_todo": "Insert or remove a connector between fixed endpoints; highlight stepwise paths and distinguish structural chords from the passing slot.",
+  "animations": {
+    "link": {
+      "kind": "threads",
+      "lever": "Connector",
+      "beat": 0.65,
+      "inst": "piano",
+      "options": [
+        {
+          "label": "With C♯dim7",
+          "say": "The bass creeps C, C♯, D. Then G, B♭ and E each fall one step to F, A and D.",
+          "labels": [
+            [
+              "C",
+              3
+            ],
+            [
+              "C♯dim7",
+              2
+            ],
+            [
+              "Dm",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                3
+              ],
+              [
+                "C#3",
+                2
+              ],
+              [
+                "D3",
+                4
+              ]
+            ],
+            [
+              [
+                "G3",
+                3
+              ],
+              [
+                "G3",
+                2
+              ],
+              [
+                "F3",
+                4
+              ]
+            ],
+            [
+              [
+                "C4",
+                3
+              ],
+              [
+                "Bb3",
+                2
+              ],
+              [
+                "A3",
+                4
+              ]
+            ],
+            [
+              [
+                "E4",
+                3
+              ],
+              [
+                "E4",
+                2
+              ],
+              [
+                "D4",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Without",
+          "say": "Same start and goal with nothing between: the bass jumps the whole step C to D at once.",
+          "labels": [
+            [
+              "C",
+              5
+            ],
+            [
+              "Dm",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                5
+              ],
+              [
+                "D3",
+                4
+              ]
+            ],
+            [
+              [
+                "G3",
+                5
+              ],
+              [
+                "F3",
+                4
+              ]
+            ],
+            [
+              [
+                "C4",
+                5
+              ],
+              [
+                "A3",
+                4
+              ]
+            ],
+            [
+              [
+                "E4",
+                5
+              ],
+              [
+                "D4",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-passing-diminished-1",

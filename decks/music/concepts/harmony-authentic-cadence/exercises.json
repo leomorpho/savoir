@@ -1,11 +1,187 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "dh_pac",
     "dh_iac"
   ],
   "mistake": "Every V–I ending is a perfect authentic cadence.",
-  "animation_todo": "Change final soprano between tonic and third, then change bass inversion; show which PAC conditions remain satisfied.",
+  "animations": {
+    "ending": {
+      "kind": "threads",
+      "lever": "Ending",
+      "beat": 0.8,
+      "options": [
+        {
+          "label": "PAC",
+          "say": "G to C, both in root position, and the top voice lands on the tonic C. Every condition is met.",
+          "labels": [
+            [
+              "G",
+              3
+            ],
+            [
+              "C",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "G3",
+                3
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "B3",
+                3
+              ],
+              [
+                "C4",
+                4
+              ]
+            ],
+            [
+              [
+                "G4",
+                3
+              ],
+              [
+                "E4",
+                4
+              ]
+            ],
+            [
+              [
+                "D5",
+                3
+              ],
+              [
+                "C5",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "E on top",
+          "say": "Same bass, G to C, but the top voice rises D to E. E is not the tonic: imperfect.",
+          "labels": [
+            [
+              "G",
+              3
+            ],
+            [
+              "C",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "G3",
+                3
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "B3",
+                3
+              ],
+              [
+                "C4",
+                4
+              ]
+            ],
+            [
+              [
+                "G4",
+                3
+              ],
+              [
+                "G4",
+                4
+              ]
+            ],
+            [
+              [
+                "D5",
+                3
+              ],
+              [
+                "E5",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "G inverted",
+          "say": "C still ends on top, but the first chord has B in the bass. Inverted V: not a PAC.",
+          "labels": [
+            [
+              "G/B",
+              3
+            ],
+            [
+              "C",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "B2",
+                3
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "G3",
+                3
+              ],
+              [
+                "G3",
+                4
+              ]
+            ],
+            [
+              [
+                "G4",
+                3
+              ],
+              [
+                "E4",
+                4
+              ]
+            ],
+            [
+              [
+                "D5",
+                3
+              ],
+              [
+                "C5",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-authentic-cadence-1",

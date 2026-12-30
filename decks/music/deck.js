@@ -13,3 +13,4 @@ export const models = {
 };
 export const games = [];
 export const rules = {}, questions = {}, icons = {};
+export {animate, kinds, reveal} from './anim/index.js';

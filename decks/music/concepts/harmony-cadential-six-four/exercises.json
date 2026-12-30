@@ -1,10 +1,210 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "vl_cadential_64"
   ],
   "mistake": "Every tonic triad shape has stable tonic function.",
-  "animation_todo": "Hold bass G while upper C and E resolve to B and D; show chord spelling and cadential function on separate tracks.",
+  "animations": {
+    "suspend": {
+      "kind": "threads",
+      "lever": "Bass under C",
+      "beat": 0.7,
+      "options": [
+        {
+          "label": "G: cadential",
+          "say": "Bass G holds while E falls to D and C falls to B. The C shape delays the G chord.",
+          "labels": [
+            [
+              "F",
+              2
+            ],
+            [
+              "C/G",
+              2
+            ],
+            [
+              "G",
+              2
+            ],
+            [
+              "C",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "F3",
+                2
+              ],
+              [
+                "G3",
+                2
+              ],
+              [
+                "G3",
+                2
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "F4",
+                2
+              ],
+              [
+                "E4",
+                2
+              ],
+              [
+                "D4",
+                2
+              ],
+              [
+                "E4",
+                4
+              ]
+            ],
+            [
+              [
+                "A4",
+                2
+              ],
+              [
+                "G4",
+                2
+              ],
+              [
+                "G4",
+                2
+              ],
+              [
+                "G4",
+                4
+              ]
+            ],
+            [
+              [
+                "C5",
+                2
+              ],
+              [
+                "C5",
+                2
+              ],
+              [
+                "B4",
+                2
+              ],
+              [
+                "C5",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "C: tonic",
+          "say": "The same upper notes over bass C are a plain tonic. The bass must then move to reach G.",
+          "labels": [
+            [
+              "F",
+              2
+            ],
+            [
+              "C",
+              2
+            ],
+            [
+              "G",
+              2
+            ],
+            [
+              "C",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "F3",
+                2
+              ],
+              [
+                "C3",
+                2
+              ],
+              [
+                "G3",
+                2
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "F4",
+                2
+              ],
+              [
+                "E4",
+                2
+              ],
+              [
+                "D4",
+                2
+              ],
+              [
+                "E4",
+                4
+              ]
+            ],
+            [
+              [
+                "A4",
+                2
+              ],
+              [
+                "G4",
+                2
+              ],
+              [
+                "G4",
+                2
+              ],
+              [
+                "G4",
+                4
+              ]
+            ],
+            [
+              [
+                "C5",
+                2
+              ],
+              [
+                "C5",
+                2
+              ],
+              [
+                "B4",
+                2
+              ],
+              [
+                "C5",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-cadential-six-four-1",

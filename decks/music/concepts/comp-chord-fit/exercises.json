@@ -1,7 +1,96 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "Every scale note is a chord tone over every chord in that key.",
-  "animation_todo": "Switch the backing triad between C major and D minor while keeping D and E melody events fixed. Relabel membership at each harmony.",
+  "animations": {
+    "fit": {
+      "kind": "threads",
+      "lever": "Chord below",
+      "beat": 0.7,
+      "free": "D and E are each tested against the chord",
+      "options": [
+        {
+          "label": "Over C",
+          "say": "Over C, E and G: the first melody note, D, is outside the chord and E belongs to it.",
+          "labels": [
+            [
+              "C",
+              7
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                7
+              ]
+            ],
+            [
+              [
+                "E3",
+                7
+              ]
+            ],
+            [
+              [
+                "G3",
+                7
+              ]
+            ],
+            [
+              [
+                "D5",
+                3
+              ],
+              [
+                "E5",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Over Dm",
+          "say": "Same melody over D, F and A: now D belongs to the chord and E is outside it.",
+          "labels": [
+            [
+              "Dm",
+              7
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "D3",
+                7
+              ]
+            ],
+            [
+              [
+                "F3",
+                7
+              ]
+            ],
+            [
+              [
+                "A3",
+                7
+              ]
+            ],
+            [
+              [
+                "D5",
+                3
+              ],
+              [
+                "E5",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "ml2_chord_tones",
     "ml2_melody_chord_fit"

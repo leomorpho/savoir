@@ -1,11 +1,131 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "vl_resolution_tendencies",
     "dh_leading_tone"
   ],
   "mistake": "The pitch B must always rise to C regardless of key and chord.",
-  "animation_todo": "Select key and chordal role for B or F; show tendency arrows only when the specified tonal role supports them.",
+  "animations": {
+    "tendency": {
+      "kind": "threads",
+      "lever": "Role of B",
+      "beat": 0.8,
+      "options": [
+        {
+          "label": "Leading tone",
+          "say": "In C major, G7 pulls two ways: B rises to C while the chordal seventh F falls to E.",
+          "labels": [
+            [
+              "G7",
+              3
+            ],
+            [
+              "C",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "G3",
+                3
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "D4",
+                3
+              ],
+              [
+                "C4",
+                4
+              ]
+            ],
+            [
+              [
+                "F4",
+                3
+              ],
+              [
+                "E4",
+                4
+              ]
+            ],
+            [
+              [
+                "B4",
+                3
+              ],
+              [
+                "C5",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Third of G",
+          "say": "In G major, B is degree three, not the leading tone. Moving to D, it falls to A.",
+          "labels": [
+            [
+              "G",
+              3
+            ],
+            [
+              "D",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "G3",
+                3
+              ],
+              [
+                "D3",
+                4
+              ]
+            ],
+            [
+              [
+                "D4",
+                3
+              ],
+              [
+                "D4",
+                4
+              ]
+            ],
+            [
+              [
+                "G4",
+                3
+              ],
+              [
+                "F#4",
+                4
+              ]
+            ],
+            [
+              [
+                "B4",
+                3
+              ],
+              [
+                "A4",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-resolution-tendencies-1",

@@ -1,11 +1,171 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "dh_dominant",
     "dh_leading_tone"
   ],
   "mistake": "Every major chord creates dominant function.",
-  "animation_todo": "Select G or F in C major; highlight leading-tone B only when present and show its tonic destination.",
+  "animations": {
+    "lead": {
+      "kind": "threads",
+      "lever": "Chord before C",
+      "beat": 0.7,
+      "options": [
+        {
+          "label": "G",
+          "say": "The top voice goes C, B, C. B sits a semitone below C and rises into it.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "G",
+              3
+            ],
+            [
+              "C",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "G3",
+                3
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "D4",
+                3
+              ],
+              [
+                "E4",
+                4
+              ]
+            ],
+            [
+              [
+                "G4",
+                2
+              ],
+              [
+                "G4",
+                3
+              ],
+              [
+                "G4",
+                4
+              ]
+            ],
+            [
+              [
+                "C5",
+                2
+              ],
+              [
+                "B4",
+                3
+              ],
+              [
+                "C5",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "F",
+          "say": "F is major too, but has no B. The top voice stays on C, so nothing rises into the tonic.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "F",
+              3
+            ],
+            [
+              "C",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "F3",
+                3
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "F4",
+                3
+              ],
+              [
+                "E4",
+                4
+              ]
+            ],
+            [
+              [
+                "G4",
+                2
+              ],
+              [
+                "A4",
+                3
+              ],
+              [
+                "G4",
+                4
+              ]
+            ],
+            [
+              [
+                "C5",
+                2
+              ],
+              [
+                "C5",
+                3
+              ],
+              [
+                "C5",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-dominant-function-1",

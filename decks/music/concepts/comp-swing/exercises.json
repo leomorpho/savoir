@@ -1,7 +1,245 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "All swing settings delay the same notes in every device.",
-  "animation_todo": "Choose eighth- or sixteenth-note pairs and delay their second attacks while beat starts stay fixed. Show which positions each setting targets.",
+  "animations": {
+    "levels": {
+      "kind": "wheel",
+      "lever": "What swings",
+      "steps": 8,
+      "turn": 1.6,
+      "cycles": 3,
+      "groups": [
+        4,
+        4
+      ],
+      "options": [
+        {
+          "label": "Even 8ths",
+          "say": "Two equal eighths in each beat.",
+          "silent": [],
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              2,
+              "&"
+            ],
+            [
+              4,
+              "2"
+            ],
+            [
+              6,
+              "&"
+            ]
+          ],
+          "rings": [
+            {
+              "name": "Notes",
+              "hits": [
+                0,
+                2,
+                4,
+                6
+              ],
+              "sound": "hat",
+              "shape": true
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                4
+              ],
+              "sound": "low"
+            }
+          ]
+        },
+        {
+          "label": "Swung 8ths",
+          "say": "The second eighth of each beat is late. Hollow dots show where it was.",
+          "silent": [
+            2,
+            6
+          ],
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              2.667,
+              "&"
+            ],
+            [
+              4,
+              "2"
+            ],
+            [
+              6.667,
+              "&"
+            ]
+          ],
+          "rings": [
+            {
+              "name": "Notes",
+              "hits": [
+                0,
+                2.667,
+                4,
+                6.667
+              ],
+              "sound": "hat",
+              "shape": true
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                4
+              ],
+              "sound": "low"
+            }
+          ]
+        },
+        {
+          "label": "Even 16ths",
+          "say": "Four equal sixteenths in each beat.",
+          "silent": [],
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "e"
+            ],
+            [
+              2,
+              "&"
+            ],
+            [
+              3,
+              "a"
+            ],
+            [
+              4,
+              "2"
+            ],
+            [
+              5,
+              "e"
+            ],
+            [
+              6,
+              "&"
+            ],
+            [
+              7,
+              "a"
+            ]
+          ],
+          "rings": [
+            {
+              "name": "Notes",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "sound": "hat",
+              "shape": true
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                4
+              ],
+              "sound": "low"
+            }
+          ]
+        },
+        {
+          "label": "Swung 16ths",
+          "say": "Now every second sixteenth is late, and the & stays put. A different level swings.",
+          "silent": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1.333,
+              "e"
+            ],
+            [
+              2,
+              "&"
+            ],
+            [
+              3.333,
+              "a"
+            ],
+            [
+              4,
+              "2"
+            ],
+            [
+              5.333,
+              "e"
+            ],
+            [
+              6,
+              "&"
+            ],
+            [
+              7.333,
+              "a"
+            ]
+          ],
+          "rings": [
+            {
+              "name": "Notes",
+              "hits": [
+                0,
+                1.333,
+                2,
+                3.333,
+                4,
+                5.333,
+                6,
+                7.333
+              ],
+              "sound": "hat",
+              "shape": true
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                4
+              ],
+              "sound": "low"
+            }
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "gr_shuffle",
     "gr_swing_feel",

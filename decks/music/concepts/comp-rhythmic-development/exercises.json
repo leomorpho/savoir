@@ -1,7 +1,90 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "Any slower-looking revision is uniform augmentation.",
-  "animation_todo": "Select uniform doubling, a single lengthened note or a repeated fragment. Align event lengths to reveal scaling versus selection.",
+  "animations": {
+    "lengths": {
+      "kind": "motif",
+      "lever": "How the motif develops",
+      "beat": 0.55,
+      "notes": [
+        [
+          "G4",
+          1
+        ],
+        [
+          "A4",
+          0.5
+        ],
+        [
+          "C5",
+          0.5
+        ],
+        [
+          "A4",
+          1
+        ]
+      ],
+      "options": [
+        {
+          "label": "Original",
+          "say": "Long, short, short, long. The wide blocks last twice as long as the narrow ones."
+        },
+        {
+          "label": "All doubled",
+          "say": "Every block is twice as wide. Long notes are still twice the short ones, so the rhythm is the same, only broader.",
+          "statements": [
+            [
+              [
+                "stretch",
+                2
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Last note only",
+          "say": "One block grew and the others did not. The proportions changed, so this is not augmentation.",
+          "statements": [
+            [
+              [
+                "change",
+                3,
+                "A4",
+                2
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Fragment",
+          "say": "Only the opening cell is left, G and A. It comes three times.",
+          "statements": [
+            [
+              [
+                "keep",
+                0,
+                2
+              ]
+            ],
+            [
+              [
+                "keep",
+                0,
+                2
+              ]
+            ],
+            [
+              [
+                "keep",
+                0,
+                2
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "ml2_aug_dim",
     "fm_sentence"

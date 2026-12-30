@@ -1,11 +1,132 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "ot_tala",
     "ot_raga_stages"
   ],
   "mistake": "Knowing a cycle’s beat count fully identifies the tala.",
-  "animation_todo": "Show silent generic beat markers grouped into sections. Hold total count fixed while changing boundaries; mark sam and a contrasting unweighted section, and track a phrase spanning the return.",
+  "animations": {
+    "cycle": {
+      "kind": "wheel",
+      "lever": "Sections of 12",
+      "steps": 12,
+      "turn": 3.6,
+      "options": [
+        {
+          "label": "4 + 4 + 4",
+          "say": "Invented cycle. Khali has no weight but its beats go on. The phrase arrives on sam.",
+          "groups": [
+            4,
+            4,
+            4
+          ],
+          "count": [
+            [
+              0,
+              "sam"
+            ],
+            [
+              4,
+              "khali"
+            ]
+          ],
+          "centre": "12",
+          "rings": [
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "sound": "high",
+              "accents": [
+                0,
+                8
+              ]
+            },
+            {
+              "name": "Phrase",
+              "hits": [
+                0,
+                9,
+                10,
+                11
+              ],
+              "sound": "low",
+              "shape": false
+            }
+          ]
+        },
+        {
+          "label": "3 + 3 + 3 + 3",
+          "say": "Still twelve beats, sectioned differently: an equal total is not the same organization.",
+          "groups": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "count": [
+            [
+              0,
+              "sam"
+            ],
+            [
+              6,
+              "khali"
+            ]
+          ],
+          "centre": "12",
+          "rings": [
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "sound": "high",
+              "accents": [
+                0,
+                3,
+                9
+              ]
+            },
+            {
+              "name": "Phrase",
+              "hits": [
+                0,
+                9,
+                10,
+                11
+              ],
+              "sound": "low",
+              "shape": false
+            }
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "style-tala-cycle-1",

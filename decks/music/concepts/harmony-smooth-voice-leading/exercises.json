@@ -1,12 +1,112 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "vl_smooth",
     "vl_keyboard_voicing",
     "vl_guitar_voicing"
   ],
   "mistake": "Root-position chords always give the smoothest connection.",
-  "animation_todo": "Compare two destinations for a fixed chord pair; display each voice path and its distance without generating audio.",
+  "animations": {
+    "paths": {
+      "kind": "threads",
+      "lever": "How F is voiced",
+      "beat": 0.6,
+      "options": [
+        {
+          "label": "Smooth",
+          "say": "C holds. The other two voices climb one step each: E to F, G to A.",
+          "labels": [
+            [
+              "C",
+              3
+            ],
+            [
+              "F",
+              3
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C4",
+                3
+              ],
+              [
+                "C4",
+                3
+              ]
+            ],
+            [
+              [
+                "E4",
+                3
+              ],
+              [
+                "F4",
+                3
+              ]
+            ],
+            [
+              [
+                "G4",
+                3
+              ],
+              [
+                "A4",
+                3
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Root position",
+          "say": "Same two chords, but every voice leaps up a fourth and no thread stays level.",
+          "labels": [
+            [
+              "C",
+              3
+            ],
+            [
+              "F",
+              3
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C4",
+                3
+              ],
+              [
+                "F4",
+                3
+              ]
+            ],
+            [
+              [
+                "E4",
+                3
+              ],
+              [
+                "A4",
+                3
+              ]
+            ],
+            [
+              [
+                "G4",
+                3
+              ],
+              [
+                "C5",
+                3
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-smooth-voice-leading-1",

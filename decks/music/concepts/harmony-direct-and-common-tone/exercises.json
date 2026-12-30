@@ -1,11 +1,232 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "chr_direct_mod",
     "chr_common_tone_mod"
   ],
   "mistake": "Every modulation requires a chord shared by both keys.",
-  "animation_todo": "Choose no bridge, shared pitch or shared chord; display the bridge type separately from later evidence that confirms the new centre.",
+  "animations": {
+    "bridge": {
+      "kind": "threads",
+      "lever": "The bridge",
+      "beat": 0.7,
+      "inst": "strings",
+      "options": [
+        {
+          "label": "Direct",
+          "say": "No bridge: D♭ shares no note with C and simply starts. A♭7 to D♭ then confirms the new home.",
+          "labels": [
+            [
+              "C",
+              3
+            ],
+            [
+              "D♭",
+              2
+            ],
+            [
+              "A♭7",
+              2
+            ],
+            [
+              "D♭",
+              3
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                3
+              ],
+              [
+                "Db3",
+                2
+              ],
+              [
+                "Ab2",
+                2
+              ],
+              [
+                "Db3",
+                3
+              ]
+            ],
+            [
+              [
+                "E4",
+                3
+              ],
+              [
+                "Db4",
+                2
+              ],
+              [
+                "C4",
+                2
+              ],
+              [
+                "Db4",
+                3
+              ]
+            ],
+            [
+              [
+                "G4",
+                3
+              ],
+              [
+                "F4",
+                2
+              ],
+              [
+                "Eb4",
+                2
+              ],
+              [
+                "F4",
+                3
+              ]
+            ],
+            [
+              [
+                "C5",
+                3
+              ],
+              [
+                "Ab4",
+                2
+              ],
+              [
+                "Gb4",
+                2
+              ],
+              [
+                "Ab4",
+                3
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "One held note",
+          "say": "Only C keeps sounding, then A♭ forms around it. E♭7 to A♭ then confirms the new home.",
+          "labels": [
+            [
+              "C",
+              3
+            ],
+            [
+              "C alone",
+              2
+            ],
+            [
+              "A♭",
+              2
+            ],
+            [
+              "E♭7",
+              2
+            ],
+            [
+              "A♭",
+              3
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                3
+              ],
+              [
+                null,
+                2
+              ],
+              [
+                "Ab2",
+                2
+              ],
+              [
+                "Eb3",
+                2
+              ],
+              [
+                "Ab2",
+                3
+              ]
+            ],
+            [
+              [
+                "E4",
+                3
+              ],
+              [
+                null,
+                2
+              ],
+              [
+                "Eb4",
+                2
+              ],
+              [
+                "Db4",
+                2
+              ],
+              [
+                "C4",
+                3
+              ]
+            ],
+            [
+              [
+                "G4",
+                3
+              ],
+              [
+                null,
+                2
+              ],
+              [
+                "Ab4",
+                2
+              ],
+              [
+                "G4",
+                2
+              ],
+              [
+                "Ab4",
+                3
+              ]
+            ],
+            [
+              [
+                "C5",
+                3
+              ],
+              [
+                "C5",
+                2
+              ],
+              [
+                "C5",
+                2
+              ],
+              [
+                "Bb4",
+                2
+              ],
+              [
+                "C5",
+                3
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-direct-and-common-tone-1",

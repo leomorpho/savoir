@@ -1,11 +1,172 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "jz_minor_ii_v_i",
     "dh2_minor_harmony"
   ],
   "mistake": "Minor ii–V–i uses only natural-minor notes throughout.",
-  "animation_todo": "Toggle natural-minor v7 and leading-tone V7 under a minor tonic; keep half-diminished ii visible and show the changed third of V.",
+  "animations": {
+    "route": {
+      "kind": "threads",
+      "lever": "Third of V",
+      "beat": 0.75,
+      "inst": "piano",
+      "options": [
+        {
+          "label": "G7",
+          "say": "B natural in G7 sits a semitone under C and rises into it.",
+          "labels": [
+            [
+              "Dø7",
+              2
+            ],
+            [
+              "G7",
+              2
+            ],
+            [
+              "Cm",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "D3",
+                2
+              ],
+              [
+                "G2",
+                2
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "F3",
+                2
+              ],
+              [
+                "F3",
+                2
+              ],
+              [
+                "Eb3",
+                4
+              ]
+            ],
+            [
+              [
+                "C4",
+                2
+              ],
+              [
+                "B3",
+                2
+              ],
+              [
+                "C4",
+                4
+              ]
+            ],
+            [
+              [
+                "Ab4",
+                2
+              ],
+              [
+                "G4",
+                2
+              ],
+              [
+                "G4",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Gm7",
+          "say": "Natural minor gives B♭. It climbs a whole step to C, so there is no leading tone.",
+          "labels": [
+            [
+              "Dø7",
+              2
+            ],
+            [
+              "Gm7",
+              2
+            ],
+            [
+              "Cm",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "D3",
+                2
+              ],
+              [
+                "G2",
+                2
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "F3",
+                2
+              ],
+              [
+                "F3",
+                2
+              ],
+              [
+                "Eb3",
+                4
+              ]
+            ],
+            [
+              [
+                "C4",
+                2
+              ],
+              [
+                "Bb3",
+                2
+              ],
+              [
+                "C4",
+                4
+              ]
+            ],
+            [
+              [
+                "Ab4",
+                2
+              ],
+              [
+                "G4",
+                2
+              ],
+              [
+                "G4",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-minor-two-five-one-1",

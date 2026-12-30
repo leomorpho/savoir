@@ -1,11 +1,172 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "dh2_ii_v_i",
     "jz_ii_v_i"
   ],
   "mistake": "The V seventh chord in major is a major-seventh chord.",
-  "animation_todo": "Place the three functional roles under diatonic seventh stacks; switch V7 to Vmaj7 and highlight the altered seventh.",
+  "animations": {
+    "route": {
+      "kind": "threads",
+      "lever": "The V chord",
+      "beat": 0.75,
+      "inst": "piano",
+      "options": [
+        {
+          "label": "G7",
+          "say": "F holds into G7, then falls to E. C falls to B and stays. The guide tones barely move.",
+          "labels": [
+            [
+              "Dm7",
+              2
+            ],
+            [
+              "G7",
+              2
+            ],
+            [
+              "Cmaj7",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "D3",
+                2
+              ],
+              [
+                "G2",
+                2
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "F3",
+                2
+              ],
+              [
+                "F3",
+                2
+              ],
+              [
+                "E3",
+                4
+              ]
+            ],
+            [
+              [
+                "C4",
+                2
+              ],
+              [
+                "B3",
+                2
+              ],
+              [
+                "B3",
+                4
+              ]
+            ],
+            [
+              [
+                "A4",
+                2
+              ],
+              [
+                "G4",
+                2
+              ],
+              [
+                "G4",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Gmaj7",
+          "say": "Gmaj7 raises F to F♯. F♯ and B form a perfect fourth, so the tritone of G7 is gone.",
+          "labels": [
+            [
+              "Dm7",
+              2
+            ],
+            [
+              "Gmaj7",
+              2
+            ],
+            [
+              "Cmaj7",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "D3",
+                2
+              ],
+              [
+                "G2",
+                2
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "F3",
+                2
+              ],
+              [
+                "F#3",
+                2
+              ],
+              [
+                "E3",
+                4
+              ]
+            ],
+            [
+              [
+                "C4",
+                2
+              ],
+              [
+                "B3",
+                2
+              ],
+              [
+                "B3",
+                4
+              ]
+            ],
+            [
+              [
+                "A4",
+                2
+              ],
+              [
+                "G4",
+                2
+              ],
+              [
+                "G4",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-major-two-five-one-1",

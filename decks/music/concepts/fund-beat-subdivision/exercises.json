@@ -1,11 +1,295 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "rm_subdivision",
     "rm_note_values"
   ],
   "mistake": "More notes inside a beat do not necessarily mean a faster main pulse.",
-  "animation_todo": "Keep the main pulse fixed and switch each beat between two and four equal subdivisions.",
+  "animations": {
+    "split": {
+      "kind": "wheel",
+      "lever": "Parts per beat",
+      "turn": 2.6,
+      "options": [
+        {
+          "label": "Two: 1 &",
+          "say": "Two parts to each beat. The square of beats is your fixed reference.",
+          "steps": 8,
+          "groups": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "&"
+            ],
+            [
+              2,
+              "2"
+            ],
+            [
+              3,
+              "&"
+            ],
+            [
+              4,
+              "3"
+            ],
+            [
+              5,
+              "&"
+            ],
+            [
+              6,
+              "4"
+            ],
+            [
+              7,
+              "&"
+            ]
+          ],
+          "rings": [
+            {
+              "name": "Parts",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "sound": "hat"
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                2,
+                4,
+                6
+              ],
+              "sound": "low",
+              "shape": true
+            }
+          ]
+        },
+        {
+          "label": "Three: 1 & a",
+          "say": "Three parts to each beat. The square has not moved.",
+          "steps": 12,
+          "groups": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "&"
+            ],
+            [
+              2,
+              "a"
+            ],
+            [
+              3,
+              "2"
+            ],
+            [
+              4,
+              "&"
+            ],
+            [
+              5,
+              "a"
+            ],
+            [
+              6,
+              "3"
+            ],
+            [
+              7,
+              "&"
+            ],
+            [
+              8,
+              "a"
+            ],
+            [
+              9,
+              "4"
+            ],
+            [
+              10,
+              "&"
+            ],
+            [
+              11,
+              "a"
+            ]
+          ],
+          "rings": [
+            {
+              "name": "Parts",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "sound": "hat"
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                3,
+                6,
+                9
+              ],
+              "sound": "low",
+              "shape": true
+            }
+          ]
+        },
+        {
+          "label": "Four: 1 e & a",
+          "say": "Twice the notes of the first setting, yet the beats arrive at the same speed.",
+          "steps": 16,
+          "groups": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "e"
+            ],
+            [
+              2,
+              "&"
+            ],
+            [
+              3,
+              "a"
+            ],
+            [
+              4,
+              "2"
+            ],
+            [
+              5,
+              "e"
+            ],
+            [
+              6,
+              "&"
+            ],
+            [
+              7,
+              "a"
+            ],
+            [
+              8,
+              "3"
+            ],
+            [
+              9,
+              "e"
+            ],
+            [
+              10,
+              "&"
+            ],
+            [
+              11,
+              "a"
+            ],
+            [
+              12,
+              "4"
+            ],
+            [
+              13,
+              "e"
+            ],
+            [
+              14,
+              "&"
+            ],
+            [
+              15,
+              "a"
+            ]
+          ],
+          "rings": [
+            {
+              "name": "Parts",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "sound": "hat"
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                4,
+                8,
+                12
+              ],
+              "sound": "low",
+              "shape": true
+            }
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "fund-beat-subdivision-1",

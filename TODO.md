@@ -4,7 +4,7 @@ Keep this current: update it in the same change as the work. Finished things mov
 
 ## Next
 
-- [ ] Music. Check the keyboard comparisons, listening controls and staff layout on a physical phone. Additional models are sketched in the remaining cards’ `animation_todo` fields.
+- [ ] Music. Check the keyboard comparisons, listening controls and staff layout on a physical phone. Listen to the sounding animations there too. More kinds are planned: chord tower, gravity, pitch clock, song skyline, living sound.
 
 - [ ] **Review the [six learning prototypes](prototypes/README.md).** Test transfer before selecting a pilot.
 - [ ] **Move the other 80 models to the timeline** (settings above, playback below; see `STYLE.md`). Take the ones due soonest in Anki first.
@@ -29,6 +29,8 @@ Keep this current: update it in the same change as the work. Finished things mov
 - [ ] Move props that several cards still draw themselves into `cards/parts.js`: the stack of discs (`cache-age`, `cache-hits`, `cache-race`, `fallback`, `read-overlap`), flags (`fixed-or-agent`, `replay`, `cache-only-copy`), clocks (`all-not-alone`, `old-versions`, `bulk`, `lease`, `skew`).
 
 ## Done
+
+- 2026-12-30: sounding animations in Music: voice threads, motif, rhythm wheel and the replay of listening exercises. One lever at most.
 
 - 2026-12-30. Added 320 Music cards, including five interactive keyboards and a separate Ear Training subject. App-only cards share the tutor's exclusion tag.
 

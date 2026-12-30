@@ -1,11 +1,114 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "rm_triplets",
     "rm2_sextuplets"
   ],
   "mistake": "Three triplet eighths fill one quarter-note span; three ordinary eighths do not.",
-  "animation_todo": "Fit either two straight eighths or three triplet eighths into the same quarter-note span.",
+  "animations": {
+    "triplet": {
+      "kind": "wheel",
+      "lever": "Eighths in the beat",
+      "steps": 12,
+      "turn": 1.8,
+      "cycles": 3,
+      "groups": [
+        6,
+        6
+      ],
+      "count": [
+        [
+          0,
+          "1"
+        ],
+        [
+          6,
+          "2"
+        ]
+      ],
+      "options": [
+        {
+          "label": "Straight: 2",
+          "say": "Two ordinary eighths fill each beat.",
+          "rings": [
+            {
+              "name": "Notes",
+              "hits": [
+                0,
+                3,
+                6,
+                9
+              ],
+              "sound": "high",
+              "shape": true
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                6
+              ],
+              "sound": "low"
+            }
+          ]
+        },
+        {
+          "label": "Triplet: 3",
+          "say": "Three triplet eighths fill each beat. The beats have not moved.",
+          "rings": [
+            {
+              "name": "Notes",
+              "hits": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10
+              ],
+              "sound": "high",
+              "shape": true
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                6
+              ],
+              "sound": "low"
+            }
+          ]
+        },
+        {
+          "label": "3 ordinary",
+          "say": "The mistake: three ordinary eighths take a beat and a half, so the third spills into beat 2.",
+          "rings": [
+            {
+              "name": "Notes",
+              "hits": [
+                0,
+                3,
+                6
+              ],
+              "sound": "high",
+              "shape": true
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                6
+              ],
+              "sound": "low"
+            }
+          ],
+          "silent": [
+            9
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "fund-triplets-1",

@@ -116,6 +116,14 @@ A board is cut to the height its scene needs. If a run ends lower than the scene
 `check.js`
 - `settings(s)`: every setup the learner can reach in round `s`. `claims`: what the lesson says about the model, as `[text, true or false]`, worked out from the rules. What the lesson says must be what the model does.
 
+## Format `animated/1`
+
+A text concept whose lesson has a sounding animation: one play button, a slider, one caption and at most one lever. The picture and the sound come from one score, so they cannot disagree. Use it when hearing or seeing the change says more than the words.
+
+- `lesson.md` shows it on its own line: `![description](anim:name)`, 15 words or more, for readers without the script.
+- `exercises.json` holds its settings under `"animations"`. The rest is as in `text/1`, without `animation_todo`.
+- `cards/player.js` and `cards/sound.js` are shared. A deck brings its own kinds of picture and exports `animate` from `deck.js`. See `decks/music/anim`.
+
 ## Format `text/1`
 
 A card without a model yet. The lesson follows the same length and opening rules. `exercises.json` has at least three ordinary exercises, and two extra keys:

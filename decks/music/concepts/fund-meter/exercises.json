@@ -1,12 +1,172 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "rm_bars",
     "rm_strong_weak",
     "rm_time_sig"
   ],
   "mistake": "The number of attacks in a bar need not equal the number of beats.",
-  "animation_todo": "Move a barline through a steady pulse and change the grouping from three to four beats.",
+  "animations": {
+    "bar": {
+      "kind": "wheel",
+      "lever": "Beats in a bar",
+      "options": [
+        {
+          "label": "4 beats",
+          "say": "Beat 1 is strongest and beat 3 next; 2 and 4 are weak. Then the bar starts again.",
+          "steps": 4,
+          "turn": 2.2,
+          "rings": [
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "sound": "high",
+              "shape": true,
+              "accents": [
+                0,
+                2
+              ]
+            },
+            {
+              "name": "Barline",
+              "hits": [
+                0
+              ],
+              "sound": "low"
+            }
+          ],
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "2"
+            ],
+            [
+              2,
+              "3"
+            ],
+            [
+              3,
+              "4"
+            ]
+          ],
+          "centre": "4/4"
+        },
+        {
+          "label": "3 beats",
+          "say": "Same pulse speed, but the barline returns after three beats: strong, weak, weak.",
+          "steps": 3,
+          "turn": 1.6500000000000001,
+          "rings": [
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                1,
+                2
+              ],
+              "sound": "high",
+              "shape": true,
+              "accents": [
+                0
+              ]
+            },
+            {
+              "name": "Barline",
+              "hits": [
+                0
+              ],
+              "sound": "low"
+            }
+          ],
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "2"
+            ],
+            [
+              2,
+              "3"
+            ]
+          ],
+          "centre": "3/4"
+        },
+        {
+          "label": "Six notes",
+          "say": "Six attacks, still four beats. Attacks and beats are not the same count.",
+          "steps": 4,
+          "turn": 2.2,
+          "rings": [
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "sound": "high",
+              "shape": true,
+              "accents": [
+                0,
+                2
+              ]
+            },
+            {
+              "name": "Barline",
+              "hits": [
+                0
+              ],
+              "sound": "low"
+            },
+            {
+              "name": "Notes",
+              "hits": [
+                0,
+                0.5,
+                1,
+                1.5,
+                2,
+                3
+              ],
+              "sound": "snare"
+            }
+          ],
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "2"
+            ],
+            [
+              2,
+              "3"
+            ],
+            [
+              3,
+              "4"
+            ]
+          ],
+          "centre": "4/4"
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "fund-meter-1",

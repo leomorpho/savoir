@@ -1,11 +1,213 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "rm_simple_meter",
     "rm_cut_common"
   ],
   "mistake": "The top number counts main beats in ordinary simple meter; it does not specify subdivision speed.",
-  "animation_todo": "Switch between 2/4, 3/4 and 4/4 while every beat continues to divide into two eighths.",
+  "animations": {
+    "simple": {
+      "kind": "wheel",
+      "lever": "Meter",
+      "options": [
+        {
+          "label": "2/4",
+          "say": "Two beats, each halved: 1 & 2 &. The eighths keep one steady speed.",
+          "steps": 4,
+          "turn": 1.2,
+          "groups": [
+            2,
+            2
+          ],
+          "centre": "2/4",
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "&"
+            ],
+            [
+              2,
+              "2"
+            ],
+            [
+              3,
+              "&"
+            ]
+          ],
+          "rings": [
+            {
+              "name": "Eighths",
+              "hits": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "sound": "hat"
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                2
+              ],
+              "sound": "low",
+              "shape": true,
+              "accents": [
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "label": "3/4",
+          "say": "Three beats, each still halved. The top number changed the beats, not the speed.",
+          "steps": 6,
+          "turn": 1.7999999999999998,
+          "groups": [
+            2,
+            2,
+            2
+          ],
+          "centre": "3/4",
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "&"
+            ],
+            [
+              2,
+              "2"
+            ],
+            [
+              3,
+              "&"
+            ],
+            [
+              4,
+              "3"
+            ],
+            [
+              5,
+              "&"
+            ]
+          ],
+          "rings": [
+            {
+              "name": "Eighths",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "sound": "hat"
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                2,
+                4
+              ],
+              "sound": "low",
+              "shape": true,
+              "accents": [
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "label": "4/4",
+          "say": "Four beats, each still halved. The bar is longer, the eighths are no faster.",
+          "steps": 8,
+          "turn": 2.4,
+          "groups": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "centre": "4/4",
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "&"
+            ],
+            [
+              2,
+              "2"
+            ],
+            [
+              3,
+              "&"
+            ],
+            [
+              4,
+              "3"
+            ],
+            [
+              5,
+              "&"
+            ],
+            [
+              6,
+              "4"
+            ],
+            [
+              7,
+              "&"
+            ]
+          ],
+          "rings": [
+            {
+              "name": "Eighths",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "sound": "hat"
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                2,
+                4,
+                6
+              ],
+              "sound": "low",
+              "shape": true,
+              "accents": [
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "fund-simple-meter-1",

@@ -1,7 +1,233 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "Every bass note must be the current chord root.",
-  "animation_todo": "Switch a bass row among a held pedal, root attacks and beat-level walking. Show upper chord boundaries and the next target arrival.",
+  "animations": {
+    "bass": {
+      "kind": "threads",
+      "lever": "The bass job",
+      "beat": 0.6,
+      "labels": [
+        [
+          "F",
+          4
+        ],
+        [
+          "G",
+          4
+        ],
+        [
+          "C",
+          2
+        ]
+      ],
+      "options": [
+        {
+          "label": "Roots",
+          "say": "The bass plays each chord’s root once: F, then G, then C.",
+          "voices": [
+            [
+              [
+                "F2",
+                4
+              ],
+              [
+                "G2",
+                4
+              ],
+              [
+                "C2",
+                2
+              ]
+            ],
+            [
+              [
+                "A3",
+                4
+              ],
+              [
+                "G3",
+                4
+              ],
+              [
+                "G3",
+                2
+              ]
+            ],
+            [
+              [
+                "C4",
+                4
+              ],
+              [
+                "B3",
+                4
+              ],
+              [
+                "C4",
+                2
+              ]
+            ],
+            [
+              [
+                "F4",
+                4
+              ],
+              [
+                "D4",
+                4
+              ],
+              [
+                "E4",
+                2
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Pedal",
+          "say": "One low C stays put while the chords above change from F to G to C.",
+          "free": "pedal under F and G",
+          "voices": [
+            [
+              [
+                "C2",
+                10
+              ]
+            ],
+            [
+              [
+                "A3",
+                4
+              ],
+              [
+                "G3",
+                4
+              ],
+              [
+                "G3",
+                2
+              ]
+            ],
+            [
+              [
+                "C4",
+                4
+              ],
+              [
+                "B3",
+                4
+              ],
+              [
+                "C4",
+                2
+              ]
+            ],
+            [
+              [
+                "F4",
+                4
+              ],
+              [
+                "D4",
+                4
+              ],
+              [
+                "E4",
+                2
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Walking",
+          "say": "A new bass note on every beat. F♯ leads up into G, then the line steps down G, F, E, D into C.",
+          "free": "passing and approach notes",
+          "voices": [
+            [
+              [
+                "F2",
+                1
+              ],
+              [
+                "G2",
+                1
+              ],
+              [
+                "A2",
+                1
+              ],
+              [
+                "F#2",
+                1
+              ],
+              [
+                "G2",
+                1
+              ],
+              [
+                "F2",
+                1
+              ],
+              [
+                "E2",
+                1
+              ],
+              [
+                "D2",
+                1
+              ],
+              [
+                "C2",
+                2
+              ]
+            ],
+            [
+              [
+                "A3",
+                4
+              ],
+              [
+                "G3",
+                4
+              ],
+              [
+                "G3",
+                2
+              ]
+            ],
+            [
+              [
+                "C4",
+                4
+              ],
+              [
+                "B3",
+                4
+              ],
+              [
+                "C4",
+                2
+              ]
+            ],
+            [
+              [
+                "F4",
+                4
+              ],
+              [
+                "D4",
+                4
+              ],
+              [
+                "E4",
+                2
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "vl_bass_roles",
     "vl_walking_bass",

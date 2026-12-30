@@ -1,12 +1,145 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "jz_guide_tones",
     "jz2_rootless",
     "jz_tritone_sub"
   ],
   "mistake": "Every instrument must play the root for a chord to be identifiable.",
-  "animation_todo": "Show silent bass and upper-voicing lanes. Remove the pianist’s root while the bass keeps it; highlight shared guide-tone pitch classes when a dominant is replaced by its tritone substitute.",
+  "animations": {
+    "sub": {
+      "kind": "threads",
+      "lever": "Dominant chord",
+      "beat": 0.75,
+      "inst": "epiano",
+      "options": [
+        {
+          "label": "G7",
+          "say": "Bass plays the roots. The upper two voices play only thirds and sevenths; over G they are B and F.",
+          "labels": [
+            [
+              "Dm7",
+              3
+            ],
+            [
+              "G7",
+              3
+            ],
+            [
+              "Cmaj7",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "D2",
+                3
+              ],
+              [
+                "G2",
+                3
+              ],
+              [
+                "C2",
+                4
+              ]
+            ],
+            [
+              [
+                "F3",
+                3
+              ],
+              [
+                "F3",
+                3
+              ],
+              [
+                "E3",
+                4
+              ]
+            ],
+            [
+              [
+                "C4",
+                3
+              ],
+              [
+                "B3",
+                3
+              ],
+              [
+                "B3",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "D♭7",
+          "say": "Only the bass note and the spelling change: C♭ sounds like B, so D♭7 keeps the same two upper pitches.",
+          "labels": [
+            [
+              "Dm7",
+              3
+            ],
+            [
+              "D♭7",
+              3
+            ],
+            [
+              "Cmaj7",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "D2",
+                3
+              ],
+              [
+                "Db2",
+                3
+              ],
+              [
+                "C2",
+                4
+              ]
+            ],
+            [
+              [
+                "F3",
+                3
+              ],
+              [
+                "F3",
+                3
+              ],
+              [
+                "E3",
+                4
+              ]
+            ],
+            [
+              [
+                "C4",
+                3
+              ],
+              [
+                "Cb4",
+                3
+              ],
+              [
+                "B3",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "style-jazz-guide-tones-1",

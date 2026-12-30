@@ -1,12 +1,248 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "dh_plagal",
     "dh_bvii_i",
     "brp_rock_palette"
   ],
   "mistake": "♭VII–I is the same motion as IV–I.",
-  "animation_todo": "Switch the approaching root among F, G and B♭ while holding C as destination; show the distinct degree relationships.",
+  "animations": {
+    "approach": {
+      "kind": "threads",
+      "lever": "Chord before C",
+      "beat": 0.7,
+      "options": [
+        {
+          "label": "F (IV)",
+          "say": "IV to I: the bass falls F to C, C stays on top, A falls to G and F to E.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "F",
+              3
+            ],
+            [
+              "C",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "F3",
+                3
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "F4",
+                3
+              ],
+              [
+                "E4",
+                4
+              ]
+            ],
+            [
+              [
+                "G4",
+                2
+              ],
+              [
+                "A4",
+                3
+              ],
+              [
+                "G4",
+                4
+              ]
+            ],
+            [
+              [
+                "C5",
+                2
+              ],
+              [
+                "C5",
+                3
+              ],
+              [
+                "C5",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "B♭ (♭VII)",
+          "say": "♭VII to I: the bass rises a whole step, B♭ to C, while D, B♭ and F fall to C, G, E.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "B♭",
+              3
+            ],
+            [
+              "C",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "Bb2",
+                3
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "F4",
+                3
+              ],
+              [
+                "E4",
+                4
+              ]
+            ],
+            [
+              [
+                "G4",
+                2
+              ],
+              [
+                "Bb4",
+                3
+              ],
+              [
+                "G4",
+                4
+              ]
+            ],
+            [
+              [
+                "C5",
+                2
+              ],
+              [
+                "D5",
+                3
+              ],
+              [
+                "C5",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "G (V)",
+          "say": "V to I for comparison: B rises a semitone to C. Neither F nor B♭ gives that step.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "G",
+              3
+            ],
+            [
+              "C",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "G3",
+                3
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "D4",
+                3
+              ],
+              [
+                "E4",
+                4
+              ]
+            ],
+            [
+              [
+                "G4",
+                2
+              ],
+              [
+                "G4",
+                3
+              ],
+              [
+                "G4",
+                4
+              ]
+            ],
+            [
+              [
+                "C5",
+                2
+              ],
+              [
+                "B4",
+                3
+              ],
+              [
+                "C5",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-plagal-and-flat-seven-1",

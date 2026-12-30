@@ -1,11 +1,172 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "jz_backdoor",
     "chr_minor_iv"
   ],
   "mistake": "♭VII7 and V7 are the same degree because both are dominant-seventh types.",
-  "animation_todo": "Choose ordinary V7 or backdoor ♭VII7 before C; show their distinct roots and guide-tone destinations.",
+  "animations": {
+    "door": {
+      "kind": "threads",
+      "lever": "Route to C",
+      "beat": 0.75,
+      "inst": "piano",
+      "options": [
+        {
+          "label": "Backdoor",
+          "say": "B♭7: the bass climbs a whole step to C while A♭ sinks to G and F falls to E.",
+          "labels": [
+            [
+              "Fm7",
+              2
+            ],
+            [
+              "B♭7",
+              2
+            ],
+            [
+              "Cmaj7",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "F3",
+                2
+              ],
+              [
+                "Bb2",
+                2
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "Ab3",
+                2
+              ],
+              [
+                "Ab3",
+                2
+              ],
+              [
+                "G3",
+                4
+              ]
+            ],
+            [
+              [
+                "C4",
+                2
+              ],
+              [
+                "D4",
+                2
+              ],
+              [
+                "B3",
+                4
+              ]
+            ],
+            [
+              [
+                "Eb4",
+                2
+              ],
+              [
+                "F4",
+                2
+              ],
+              [
+                "E4",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Ordinary V7",
+          "say": "G7: the bass falls a fifth to C. G and B stay put and F steps down to E.",
+          "labels": [
+            [
+              "Dm7",
+              2
+            ],
+            [
+              "G7",
+              2
+            ],
+            [
+              "Cmaj7",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "D3",
+                2
+              ],
+              [
+                "G2",
+                2
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "A3",
+                2
+              ],
+              [
+                "G3",
+                2
+              ],
+              [
+                "G3",
+                4
+              ]
+            ],
+            [
+              [
+                "C4",
+                2
+              ],
+              [
+                "B3",
+                2
+              ],
+              [
+                "B3",
+                4
+              ]
+            ],
+            [
+              [
+                "F4",
+                2
+              ],
+              [
+                "F4",
+                2
+              ],
+              [
+                "E4",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-backdoor-harmony-1",

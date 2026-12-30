@@ -1,7 +1,70 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "Inversion and retrograde are two names for playing a line backward.",
-  "animation_todo": "Toggle original, inversion and full event retrograde. Trace direction arrows and attach each duration to its reversed event.",
+  "animations": {
+    "turn": {
+      "kind": "motif",
+      "lever": "What happens to the motif",
+      "beat": 0.6,
+      "notes": [
+        [
+          "D4",
+          1
+        ],
+        [
+          "F4",
+          0.5
+        ],
+        [
+          "A4",
+          1.5
+        ],
+        [
+          "G4",
+          2
+        ]
+      ],
+      "options": [
+        {
+          "label": "Original",
+          "say": "It rises, rises, then falls. The last note is the longest."
+        },
+        {
+          "label": "Inversion",
+          "say": "The order stays, the direction flips: it falls, falls, then rises. The rhythm is the same.",
+          "statements": [
+            [
+              [
+                "invert"
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Retrograde",
+          "say": "The last note comes first and keeps its length. The whole shape runs backward.",
+          "statements": [
+            [
+              [
+                "reverse"
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Pitches only",
+          "say": "The pitches run backward, but the durations stayed in the old order. This is not a full retrograde.",
+          "statements": [
+            [
+              [
+                "reverse-pitches"
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "ml2_inversion",
     "ml2_retrograde"

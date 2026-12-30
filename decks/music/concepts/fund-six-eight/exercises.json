@@ -1,10 +1,121 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "rm_six_eight_vs_three_four"
   ],
   "mistake": "6/8 and 3/4 contain the same total eighth-note duration but organize it into different pulses.",
-  "animation_todo": "Keep six equal eighths fixed and switch accents between 3+3 and 2+2+2.",
+  "animations": {
+    "grouping": {
+      "kind": "wheel",
+      "lever": "Grouping",
+      "steps": 6,
+      "turn": 1.8,
+      "cycles": 3,
+      "count": [
+        [
+          0,
+          "1"
+        ],
+        [
+          1,
+          "2"
+        ],
+        [
+          2,
+          "3"
+        ],
+        [
+          3,
+          "4"
+        ],
+        [
+          4,
+          "5"
+        ],
+        [
+          5,
+          "6"
+        ]
+      ],
+      "options": [
+        {
+          "label": "6/8: 3 + 3",
+          "say": "Two beats of three: the beats draw a line across the circle.",
+          "centre": "6/8",
+          "groups": [
+            3,
+            3
+          ],
+          "rings": [
+            {
+              "name": "Eighths",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "sound": "hat",
+              "accents": [
+                0,
+                3
+              ]
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                3
+              ],
+              "sound": "low",
+              "shape": true
+            }
+          ]
+        },
+        {
+          "label": "3/4: 2 + 2 + 2",
+          "say": "Same six eighths, same speed. Three beats of two draw a triangle.",
+          "centre": "3/4",
+          "groups": [
+            2,
+            2,
+            2
+          ],
+          "rings": [
+            {
+              "name": "Eighths",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "sound": "hat",
+              "accents": [
+                0,
+                2,
+                4
+              ]
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                2,
+                4
+              ],
+              "sound": "low",
+              "shape": true
+            }
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "fund-six-eight-1",

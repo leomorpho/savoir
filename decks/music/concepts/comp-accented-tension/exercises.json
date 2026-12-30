@@ -1,7 +1,126 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "All non-chord tones reached on the beat are suspensions.",
-  "animation_todo": "Change approach, departure and accent of one non-chord event. Show which combination matches the stated appoggiatura or escape-tone definition.",
+  "animations": {
+    "tone": {
+      "kind": "threads",
+      "lever": "Which figure",
+      "beat": 0.65,
+      "labels": [
+        [
+          "C",
+          4
+        ],
+        [
+          "G",
+          4
+        ]
+      ],
+      "free": "the melody has one non-chord tone",
+      "options": [
+        {
+          "label": "Appoggiatura",
+          "say": "The melody leaps from E up to A on the downbeat of the G chord, then steps down to G.",
+          "voices": [
+            [
+              [
+                "C3",
+                4
+              ],
+              [
+                "G2",
+                4
+              ]
+            ],
+            [
+              [
+                "G3",
+                4
+              ],
+              [
+                "B3",
+                4
+              ]
+            ],
+            [
+              [
+                "C4",
+                4
+              ],
+              [
+                "D4",
+                4
+              ]
+            ],
+            [
+              [
+                "E5",
+                4
+              ],
+              [
+                "A5",
+                2
+              ],
+              [
+                "G5",
+                2
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Escape tone",
+          "say": "The melody steps from E up to F at the end of the C bar, then leaps down to D.",
+          "voices": [
+            [
+              [
+                "C3",
+                4
+              ],
+              [
+                "G2",
+                4
+              ]
+            ],
+            [
+              [
+                "G3",
+                4
+              ],
+              [
+                "B3",
+                4
+              ]
+            ],
+            [
+              [
+                "C4",
+                4
+              ],
+              [
+                "D4",
+                4
+              ]
+            ],
+            [
+              [
+                "E5",
+                3
+              ],
+              [
+                "F5",
+                1
+              ],
+              [
+                "D5",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "ml2_appoggiatura",
     "ml2_escape",

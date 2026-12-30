@@ -1,7 +1,122 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "Any dissonance moving downward is a suspension.",
-  "animation_todo": "Hold F across an F-to-C chord change, then resolve to E. Toggle preparation, a fresh attack and upward resolution separately.",
+  "animations": {
+    "suspension": {
+      "kind": "threads",
+      "lever": "How F arrives",
+      "beat": 0.75,
+      "labels": [
+        [
+          "F",
+          3
+        ],
+        [
+          "C",
+          4
+        ]
+      ],
+      "free": "F over the C chord is the dissonance under study",
+      "options": [
+        {
+          "label": "Held over",
+          "say": "F belongs to the F chord, is held while the chord becomes C, then falls a step to E.",
+          "voices": [
+            [
+              [
+                "F3",
+                3
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "A3",
+                3
+              ],
+              [
+                "G3",
+                4
+              ]
+            ],
+            [
+              [
+                "C4",
+                3
+              ],
+              [
+                "C4",
+                4
+              ]
+            ],
+            [
+              [
+                "F4",
+                5
+              ],
+              [
+                "E4",
+                2
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Struck late",
+          "say": "The top voice has A, then strikes a new F on the C chord. F falls to E, but nothing prepared it.",
+          "voices": [
+            [
+              [
+                "F3",
+                3
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "A3",
+                3
+              ],
+              [
+                "G3",
+                4
+              ]
+            ],
+            [
+              [
+                "C4",
+                3
+              ],
+              [
+                "C4",
+                4
+              ]
+            ],
+            [
+              [
+                "A4",
+                3
+              ],
+              [
+                "F4",
+                2
+              ],
+              [
+                "E4",
+                2
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "ml2_suspension"
   ],

@@ -1,5 +1,5 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "vl_parallel_classical",
     "vl_satb",
@@ -7,7 +7,117 @@
     "vl_parallel_rock"
   ],
   "mistake": "Parallel fifths are mistakes in every kind of music.",
-  "animation_todo": "Show two silent pairs of voice paths with the same vertical intervals but different motion. Switch the stated task between independent four-part lines and a fused power-chord texture.",
+  "animations": {
+    "pairs": {
+      "kind": "threads",
+      "lever": "Voice motion",
+      "beat": 0.8,
+      "labels": [
+        [
+          "C",
+          3
+        ],
+        [
+          "Dm",
+          4
+        ]
+      ],
+      "options": [
+        {
+          "label": "Independent",
+          "say": "The bass rises while the upper three fall. The bass and tenor fifth C–G becomes the third D–F.",
+          "voices": [
+            [
+              [
+                "C3",
+                3
+              ],
+              [
+                "D3",
+                4
+              ]
+            ],
+            [
+              [
+                "G3",
+                3
+              ],
+              [
+                "F3",
+                4
+              ]
+            ],
+            [
+              [
+                "E4",
+                3
+              ],
+              [
+                "D4",
+                4
+              ]
+            ],
+            [
+              [
+                "C5",
+                3
+              ],
+              [
+                "A4",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Parallel",
+          "say": "All four rise a step. Bass and tenor keep a fifth, bass and soprano an octave: they move as a block.",
+          "voices": [
+            [
+              [
+                "C3",
+                3
+              ],
+              [
+                "D3",
+                4
+              ]
+            ],
+            [
+              [
+                "G3",
+                3
+              ],
+              [
+                "A3",
+                4
+              ]
+            ],
+            [
+              [
+                "E4",
+                3
+              ],
+              [
+                "F4",
+                4
+              ]
+            ],
+            [
+              [
+                "C5",
+                3
+              ],
+              [
+                "D5",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "style-classical-voices-1",

@@ -1,11 +1,149 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "rrh_beamed_beat",
     "rm_beaming"
   ],
   "mistake": "Beams group subdivisions; the number of notes in a beam is not automatically the number of beats.",
-  "animation_todo": "Rebeam six eighths as 3+3 or 2+2+2 and show the main beat boundaries.",
+  "animations": {
+    "beams": {
+      "kind": "wheel",
+      "lever": "Under each beam",
+      "steps": 16,
+      "turn": 2.8,
+      "groups": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "count": [
+        [
+          0,
+          "1"
+        ],
+        [
+          4,
+          "2"
+        ],
+        [
+          8,
+          "3"
+        ],
+        [
+          12,
+          "4"
+        ]
+      ],
+      "options": [
+        {
+          "label": "2 eighths",
+          "say": "Each arc is one beam and one beat: two eighths under each.",
+          "rings": [
+            {
+              "name": "Notes",
+              "hits": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12,
+                14
+              ],
+              "sound": "high"
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                4,
+                8,
+                12
+              ],
+              "sound": "low",
+              "shape": true
+            }
+          ]
+        },
+        {
+          "label": "4 sixteenths",
+          "say": "Four notes under each beam, still four beats at the same speed.",
+          "rings": [
+            {
+              "name": "Notes",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "sound": "high"
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                4,
+                8,
+                12
+              ],
+              "sound": "low",
+              "shape": true
+            }
+          ]
+        },
+        {
+          "label": "8th + two 16ths",
+          "say": "Three notes under each beam, still one beat each.",
+          "rings": [
+            {
+              "name": "Notes",
+              "hits": [
+                0,
+                2,
+                3,
+                4,
+                6,
+                7,
+                8,
+                10,
+                11,
+                12,
+                14,
+                15
+              ],
+              "sound": "high"
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                4,
+                8,
+                12
+              ],
+              "sound": "low",
+              "shape": true
+            }
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "read-beams-1",

@@ -1,10 +1,246 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "chr_minor_iv"
   ],
   "mistake": "Changing IV to iv lowers the chord root.",
-  "animation_todo": "Keep root F and fifth C fixed while lowering A to A♭; show a possible semitone path from A♭ to G.",
+  "animations": {
+    "four": {
+      "kind": "threads",
+      "lever": "The middle chord",
+      "beat": 0.7,
+      "options": [
+        {
+          "label": "IV",
+          "say": "F major is F, A, C. The A steps down to G when C returns.",
+          "labels": [
+            [
+              "C",
+              3
+            ],
+            [
+              "F",
+              3
+            ],
+            [
+              "C",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                3
+              ],
+              [
+                "F2",
+                3
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "G3",
+                3
+              ],
+              [
+                "A3",
+                3
+              ],
+              [
+                "G3",
+                4
+              ]
+            ],
+            [
+              [
+                "C4",
+                3
+              ],
+              [
+                "C4",
+                3
+              ],
+              [
+                "C4",
+                4
+              ]
+            ],
+            [
+              [
+                "E4",
+                3
+              ],
+              [
+                "F4",
+                3
+              ],
+              [
+                "E4",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "iv",
+          "say": "Only the third changed: A became A♭. The root is still F, and A♭ falls a semitone to G.",
+          "labels": [
+            [
+              "C",
+              3
+            ],
+            [
+              "Fm",
+              3
+            ],
+            [
+              "C",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                3
+              ],
+              [
+                "F2",
+                3
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "G3",
+                3
+              ],
+              [
+                "Ab3",
+                3
+              ],
+              [
+                "G3",
+                4
+              ]
+            ],
+            [
+              [
+                "C4",
+                3
+              ],
+              [
+                "C4",
+                3
+              ],
+              [
+                "C4",
+                4
+              ]
+            ],
+            [
+              [
+                "E4",
+                3
+              ],
+              [
+                "F4",
+                3
+              ],
+              [
+                "E4",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Lower root",
+          "say": "Lowering the root F to E instead leaves E, A, C: an A minor chord, not the four chord.",
+          "labels": [
+            [
+              "C",
+              3
+            ],
+            [
+              "Am/E",
+              3
+            ],
+            [
+              "C",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                3
+              ],
+              [
+                "E2",
+                3
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "G3",
+                3
+              ],
+              [
+                "A3",
+                3
+              ],
+              [
+                "G3",
+                4
+              ]
+            ],
+            [
+              [
+                "C4",
+                3
+              ],
+              [
+                "C4",
+                3
+              ],
+              [
+                "C4",
+                4
+              ]
+            ],
+            [
+              [
+                "E4",
+                3
+              ],
+              [
+                "E4",
+                3
+              ],
+              [
+                "E4",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-minor-four-1",

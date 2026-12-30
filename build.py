@@ -1,4 +1,5 @@
 """uv run --with genanki --with markdown python build.py <deck>   ->   build/<deck>/<deck>.apkg   (run `pnpm install` once first)"""
+import html
 import json
 import os
 import re
@@ -79,6 +80,8 @@ class Deck:
             assert not problems, "\n".join(problems)
             # a model in the lesson: its description is what shows without 3D, and what "Copy lesson" and an AI tutor read
             lesson = formats.FIGURE.sub(lambda m: f'<div class="labfig" data-lab="{cid}:{m[2]}">{m[1]}</div>', lesson)
+            # a sounding animation carries its own settings, so that the script holds only the kinds
+            lesson = formats.ANIMATION.sub(lambda m: f'<div class="animfig" data-anim="{html.escape(json.dumps(c["animations"][m[2]], ensure_ascii=False, separators=(",", ":")))}">{m[1]}</div>', lesson)
             lesson = markdown.markdown(lesson, extensions=["md_in_html"])
             items = [{**x, "format": c["format"], "model": cid} if "task" in x else x for x in c["exercises"]]
             # "<" is escaped so that neither the page nor Anki takes the text for a tag

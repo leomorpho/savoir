@@ -1,7 +1,148 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "Every melody note needs a separate chord.",
-  "animation_todo": "Keep a sustained E and a short passing D fixed. Select C, A minor or F triads and compare membership without forcing a change on D.",
+  "animations": {
+    "support": {
+      "kind": "threads",
+      "lever": "Chord below",
+      "beat": 0.7,
+      "free": "D passes between C and E; the F option shows E outside the chord",
+      "options": [
+        {
+          "label": "C",
+          "say": "E is in C major (C, E, G). The short D passes over the same chord.",
+          "labels": [
+            [
+              "C",
+              6
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                6
+              ]
+            ],
+            [
+              [
+                "G3",
+                6
+              ]
+            ],
+            [
+              [
+                "C4",
+                6
+              ]
+            ],
+            [
+              [
+                "C5",
+                1
+              ],
+              [
+                "D5",
+                1
+              ],
+              [
+                "E5",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Am",
+          "say": "The melody is unchanged. E is also in A minor (A, C, E), so this chord qualifies too.",
+          "labels": [
+            [
+              "Am",
+              6
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "A2",
+                6
+              ]
+            ],
+            [
+              [
+                "A3",
+                6
+              ]
+            ],
+            [
+              [
+                "C4",
+                6
+              ]
+            ],
+            [
+              [
+                "C5",
+                1
+              ],
+              [
+                "D5",
+                1
+              ],
+              [
+                "E5",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "F",
+          "say": "F major is F, A, C. The long E is not one of them and sits against F.",
+          "labels": [
+            [
+              "F",
+              6
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "F2",
+                6
+              ]
+            ],
+            [
+              [
+                "A3",
+                6
+              ]
+            ],
+            [
+              [
+                "C4",
+                6
+              ]
+            ],
+            [
+              [
+                "C5",
+                1
+              ],
+              [
+                "D5",
+                1
+              ],
+              [
+                "E5",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "dh_harmonize_melody",
     "ml2_melody_chord_fit"

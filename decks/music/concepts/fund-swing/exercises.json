@@ -1,10 +1,224 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "rm2_swing"
   ],
   "mistake": "Swing changes subdivision placement; it does not require speeding up the main pulse.",
-  "animation_todo": "Keep the beat endpoints fixed and shift the second eighth from halfway toward a triplet position.",
+  "animations": {
+    "swing": {
+      "kind": "wheel",
+      "lever": "Second eighth",
+      "steps": 12,
+      "options": [
+        {
+          "label": "Straight",
+          "say": "Each beat splits into equal halves.",
+          "turn": 2.6,
+          "silent": [],
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1.5,
+              "&"
+            ],
+            [
+              3,
+              "2"
+            ],
+            [
+              4.5,
+              "&"
+            ],
+            [
+              6,
+              "3"
+            ],
+            [
+              7.5,
+              "&"
+            ],
+            [
+              9,
+              "4"
+            ],
+            [
+              10.5,
+              "&"
+            ]
+          ],
+          "rings": [
+            {
+              "name": "Eighths",
+              "hits": [
+                0,
+                1.5,
+                3,
+                4.5,
+                6,
+                7.5,
+                9,
+                10.5
+              ],
+              "sound": "hat",
+              "shape": true
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                3,
+                6,
+                9
+              ],
+              "sound": "low"
+            }
+          ]
+        },
+        {
+          "label": "Swung 2 : 1",
+          "say": "Only the second eighth moves, to two thirds. Listen: long, short. Beats stay put.",
+          "turn": 2.6,
+          "silent": [
+            1.5,
+            4.5,
+            7.5,
+            10.5
+          ],
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              2,
+              "&"
+            ],
+            [
+              3,
+              "2"
+            ],
+            [
+              5,
+              "&"
+            ],
+            [
+              6,
+              "3"
+            ],
+            [
+              8,
+              "&"
+            ],
+            [
+              9,
+              "4"
+            ],
+            [
+              11,
+              "&"
+            ]
+          ],
+          "rings": [
+            {
+              "name": "Eighths",
+              "hits": [
+                0,
+                2,
+                3,
+                5,
+                6,
+                8,
+                9,
+                11
+              ],
+              "sound": "hat",
+              "shape": true
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                3,
+                6,
+                9
+              ],
+              "sound": "low"
+            }
+          ]
+        },
+        {
+          "label": "Just faster",
+          "say": "The mistake: a quicker pulse with even halves is faster, not swung.",
+          "turn": 2.0,
+          "silent": [],
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1.5,
+              "&"
+            ],
+            [
+              3,
+              "2"
+            ],
+            [
+              4.5,
+              "&"
+            ],
+            [
+              6,
+              "3"
+            ],
+            [
+              7.5,
+              "&"
+            ],
+            [
+              9,
+              "4"
+            ],
+            [
+              10.5,
+              "&"
+            ]
+          ],
+          "rings": [
+            {
+              "name": "Eighths",
+              "hits": [
+                0,
+                1.5,
+                3,
+                4.5,
+                6,
+                7.5,
+                9,
+                10.5
+              ],
+              "sound": "hat",
+              "shape": true
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                3,
+                6,
+                9
+              ],
+              "sound": "low"
+            }
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "fund-swing-1",

@@ -1,12 +1,197 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "vl_guide_tones",
     "jz_guide_tones",
     "ch3_shell"
   ],
   "mistake": "The fifth always tells major, minor and dominant-seventh qualities apart.",
-  "animation_todo": "Toggle fifth present or absent in a shell while keeping third and seventh highlighted; compare which quality information remains.",
+  "animations": {
+    "shell": {
+      "kind": "threads",
+      "lever": "Chord quality",
+      "beat": 0.7,
+      "options": [
+        {
+          "label": "Cmaj7",
+          "say": "First with G, then without it. C, E and B still say Cmaj7.",
+          "labels": [
+            [
+              "Cmaj7",
+              3
+            ],
+            [
+              "Cmaj7",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                3
+              ],
+              [
+                "C3",
+                4,
+                "again"
+              ]
+            ],
+            [
+              [
+                "G3",
+                3
+              ],
+              [
+                null,
+                4
+              ]
+            ],
+            [
+              [
+                "E4",
+                3
+              ],
+              [
+                "E4",
+                4,
+                "again"
+              ]
+            ],
+            [
+              [
+                "B4",
+                3
+              ],
+              [
+                "B4",
+                4,
+                "again"
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "C7",
+          "say": "Only the seventh changed, to B♭. G is the same note, so G cannot tell these apart.",
+          "labels": [
+            [
+              "C7",
+              3
+            ],
+            [
+              "C7",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                3
+              ],
+              [
+                "C3",
+                4,
+                "again"
+              ]
+            ],
+            [
+              [
+                "G3",
+                3
+              ],
+              [
+                null,
+                4
+              ]
+            ],
+            [
+              [
+                "E4",
+                3
+              ],
+              [
+                "E4",
+                4,
+                "again"
+              ]
+            ],
+            [
+              [
+                "Bb4",
+                3
+              ],
+              [
+                "Bb4",
+                4,
+                "again"
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Cm7",
+          "say": "The third is now E♭ under B♭. G is still unchanged, and can still be left out.",
+          "labels": [
+            [
+              "Cm7",
+              3
+            ],
+            [
+              "Cm7",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                3
+              ],
+              [
+                "C3",
+                4,
+                "again"
+              ]
+            ],
+            [
+              [
+                "G3",
+                3
+              ],
+              [
+                null,
+                4
+              ]
+            ],
+            [
+              [
+                "Eb4",
+                3
+              ],
+              [
+                "Eb4",
+                4,
+                "again"
+              ]
+            ],
+            [
+              [
+                "Bb4",
+                3
+              ],
+              [
+                "Bb4",
+                4,
+                "again"
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-guide-tones-1",

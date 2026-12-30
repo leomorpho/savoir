@@ -1,10 +1,210 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "dh_predominant"
   ],
   "mistake": "IV always has dominant function because it is away from home.",
-  "animation_todo": "Choose ii or IV before V; show their tones moving toward the dominant while the functional labels remain distinct.",
+  "animations": {
+    "prepare": {
+      "kind": "threads",
+      "lever": "Before G",
+      "beat": 0.65,
+      "options": [
+        {
+          "label": "Dm (ii)",
+          "say": "Dm prepares G: D is held, F rises to G and A to B. Then G resolves to C.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "Dm",
+              2
+            ],
+            [
+              "G",
+              2
+            ],
+            [
+              "C",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "D3",
+                2
+              ],
+              [
+                "G3",
+                2
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "D4",
+                2
+              ],
+              [
+                "D4",
+                2
+              ],
+              [
+                "E4",
+                4
+              ]
+            ],
+            [
+              [
+                "G4",
+                2
+              ],
+              [
+                "F4",
+                2
+              ],
+              [
+                "G4",
+                2
+              ],
+              [
+                "G4",
+                4
+              ]
+            ],
+            [
+              [
+                "C5",
+                2
+              ],
+              [
+                "A4",
+                2
+              ],
+              [
+                "B4",
+                2
+              ],
+              [
+                "C5",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "F (IV)",
+          "say": "F prepares G: the bass climbs F to G while the upper notes move down to D, G and B.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "F",
+              2
+            ],
+            [
+              "G",
+              2
+            ],
+            [
+              "C",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "F3",
+                2
+              ],
+              [
+                "G3",
+                2
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "F4",
+                2
+              ],
+              [
+                "D4",
+                2
+              ],
+              [
+                "E4",
+                4
+              ]
+            ],
+            [
+              [
+                "G4",
+                2
+              ],
+              [
+                "A4",
+                2
+              ],
+              [
+                "G4",
+                2
+              ],
+              [
+                "G4",
+                4
+              ]
+            ],
+            [
+              [
+                "C5",
+                2
+              ],
+              [
+                "C5",
+                2
+              ],
+              [
+                "B4",
+                2
+              ],
+              [
+                "C5",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-predominant-function-1",

@@ -1,7 +1,118 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "A chromatic approach must become a new harmony.",
-  "animation_todo": "Fix E as the target. Choose approach notes above, below or on both sides and trace whether the line surrounds the target.",
+  "animations": {
+    "enclose": {
+      "kind": "threads",
+      "lever": "Approach to E",
+      "beat": 0.75,
+      "labels": [
+        [
+          "C",
+          5
+        ]
+      ],
+      "free": "approach notes lie outside the chord",
+      "options": [
+        {
+          "label": "One note",
+          "say": "One approach note, D♯, sits a semitone under the target and steps up to E.",
+          "voices": [
+            [
+              [
+                "C4",
+                5
+              ]
+            ],
+            [
+              [
+                "G4",
+                5
+              ]
+            ],
+            [
+              [
+                null,
+                1
+              ],
+              [
+                "D#5",
+                1
+              ],
+              [
+                "E5",
+                3
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Around",
+          "say": "F comes from above, D♯ from below, then E arrives: the two notes surround the target.",
+          "voices": [
+            [
+              [
+                "C4",
+                5
+              ]
+            ],
+            [
+              [
+                "G4",
+                5
+              ]
+            ],
+            [
+              [
+                "F5",
+                1
+              ],
+              [
+                "D#5",
+                1
+              ],
+              [
+                "E5",
+                3
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Two below",
+          "say": "D then D♯ then E climbs from one side only, so this is not an enclosure.",
+          "voices": [
+            [
+              [
+                "C4",
+                5
+              ]
+            ],
+            [
+              [
+                "G4",
+                5
+              ]
+            ],
+            [
+              [
+                "D5",
+                1
+              ],
+              [
+                "D#5",
+                1
+              ],
+              [
+                "E5",
+                3
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "ml2_approach",
     "ml2_enclosure"

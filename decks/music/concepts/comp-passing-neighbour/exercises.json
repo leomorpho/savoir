@@ -1,7 +1,98 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "A note name alone tells you its non-chord-tone type.",
-  "animation_todo": "Switch the ending of C–D–E to C–D–C. Keep D highlighted while the path changes from connection to return.",
+  "animations": {
+    "path": {
+      "kind": "threads",
+      "lever": "Where D leads",
+      "beat": 0.7,
+      "labels": [
+        [
+          "C",
+          7
+        ]
+      ],
+      "free": "D is the non-chord tone",
+      "options": [
+        {
+          "label": "On to C",
+          "say": "E, D, C: D is outside the C chord and connects two different chord notes by step.",
+          "voices": [
+            [
+              [
+                "C3",
+                7
+              ]
+            ],
+            [
+              [
+                "G3",
+                7
+              ]
+            ],
+            [
+              [
+                "C4",
+                7
+              ]
+            ],
+            [
+              [
+                "E5",
+                2
+              ],
+              [
+                "D5",
+                2
+              ],
+              [
+                "C5",
+                3
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Back to E",
+          "say": "E, D, E: the same D now steps back to where it started, so it is a lower neighbour.",
+          "voices": [
+            [
+              [
+                "C3",
+                7
+              ]
+            ],
+            [
+              [
+                "G3",
+                7
+              ]
+            ],
+            [
+              [
+                "C4",
+                7
+              ]
+            ],
+            [
+              [
+                "E5",
+                2
+              ],
+              [
+                "D5",
+                2
+              ],
+              [
+                "E5",
+                3
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "ml2_passing",
     "ml2_neighbour",

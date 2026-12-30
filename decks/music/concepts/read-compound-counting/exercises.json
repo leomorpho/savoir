@@ -1,11 +1,341 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "rrh_count_compound",
     "rrh_compound_vs_simple"
   ],
   "mistake": "In ordinary compound meter, three eighths form one dotted-quarter beat.",
-  "animation_todo": "Switch a bar from 6/8 to 9/8 and bracket each group of three eighths under one pulse.",
+  "animations": {
+    "counting": {
+      "kind": "wheel",
+      "lever": "Rhythm",
+      "steps": 6,
+      "turn": 1.8,
+      "centre": "6/8",
+      "options": [
+        {
+          "label": "Six eighths",
+          "say": "One eighth on every syllable: 1 la li 2 la li.",
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "la"
+            ],
+            [
+              2,
+              "li"
+            ],
+            [
+              3,
+              "2"
+            ],
+            [
+              4,
+              "la"
+            ],
+            [
+              5,
+              "li"
+            ]
+          ],
+          "groups": [
+            3,
+            3
+          ],
+          "rings": [
+            {
+              "name": "Notes",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "sound": "high",
+              "ties": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  4,
+                  5
+                ],
+                [
+                  5,
+                  6
+                ]
+              ]
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                3
+              ],
+              "sound": "low",
+              "shape": true
+            }
+          ]
+        },
+        {
+          "label": "Quarter, 8th",
+          "say": "Each quarter takes 1 and la, so the eighth after it starts on li.",
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "la"
+            ],
+            [
+              2,
+              "li"
+            ],
+            [
+              3,
+              "2"
+            ],
+            [
+              4,
+              "la"
+            ],
+            [
+              5,
+              "li"
+            ]
+          ],
+          "groups": [
+            3,
+            3
+          ],
+          "rings": [
+            {
+              "name": "Notes",
+              "hits": [
+                0,
+                2,
+                3,
+                5
+              ],
+              "sound": "high",
+              "ties": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  5
+                ],
+                [
+                  5,
+                  6
+                ]
+              ]
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                3
+              ],
+              "sound": "low",
+              "shape": true
+            }
+          ]
+        },
+        {
+          "label": "8th, quarter",
+          "say": "The eighth takes one third, so the quarter after it starts on la.",
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "la"
+            ],
+            [
+              2,
+              "li"
+            ],
+            [
+              3,
+              "2"
+            ],
+            [
+              4,
+              "la"
+            ],
+            [
+              5,
+              "li"
+            ]
+          ],
+          "groups": [
+            3,
+            3
+          ],
+          "rings": [
+            {
+              "name": "Notes",
+              "hits": [
+                0,
+                1,
+                3,
+                4
+              ],
+              "sound": "high",
+              "ties": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  4,
+                  6
+                ]
+              ]
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                3
+              ],
+              "sound": "low",
+              "shape": true
+            }
+          ]
+        },
+        {
+          "label": "Count to six?",
+          "say": "The mistake: numbering all six eighths as beats. 6/8 has two beats.",
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "2"
+            ],
+            [
+              2,
+              "3"
+            ],
+            [
+              3,
+              "4"
+            ],
+            [
+              4,
+              "5"
+            ],
+            [
+              5,
+              "6"
+            ]
+          ],
+          "groups": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "rings": [
+            {
+              "name": "Notes",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "sound": "high",
+              "ties": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  4,
+                  5
+                ],
+                [
+                  5,
+                  6
+                ]
+              ]
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "sound": "low",
+              "shape": true
+            }
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "read-compound-counting-1",

@@ -1,12 +1,95 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "ot_clave",
     "ot_bell_pattern",
     "ot_cross_rhythm"
   ],
   "mistake": "Any two patterns with the same bar length automatically fit the same clave orientation.",
-  "animation_todo": "Use silent abstract onset markers over a labeled two-sided cycle without reproducing a repertoire pattern. Shift one accompaniment by a side and show alignment agreements or conflicts.",
+  "animations": {
+    "sides": {
+      "kind": "wheel",
+      "lever": "Other part",
+      "steps": 16,
+      "turn": 3.2,
+      "groups": [
+        8,
+        8
+      ],
+      "count": [
+        [
+          4,
+          "A"
+        ],
+        [
+          12,
+          "B"
+        ]
+      ],
+      "options": [
+        {
+          "label": "Same side",
+          "say": "An invented timeline, not a real clave. Every stroke of the other part meets it.",
+          "rings": [
+            {
+              "name": "Timeline",
+              "hits": [
+                0,
+                2,
+                5,
+                9,
+                12
+              ],
+              "sound": "high",
+              "shape": true
+            },
+            {
+              "name": "Other part",
+              "hits": [
+                0,
+                2,
+                5,
+                9,
+                12
+              ],
+              "sound": "low",
+              "shape": true
+            }
+          ]
+        },
+        {
+          "label": "Sides swapped",
+          "say": "The same part, half a cycle later. Same length, yet no stroke meets the timeline.",
+          "rings": [
+            {
+              "name": "Timeline",
+              "hits": [
+                0,
+                2,
+                5,
+                9,
+                12
+              ],
+              "sound": "high",
+              "shape": true
+            },
+            {
+              "name": "Other part",
+              "hits": [
+                1,
+                4,
+                8,
+                10,
+                13
+              ],
+              "sound": "low",
+              "shape": true
+            }
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "style-clave-alignment-1",

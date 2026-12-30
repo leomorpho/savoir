@@ -1,7 +1,159 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "Parallel fifths are wrong in every style.",
-  "animation_todo": "Choose a note-against-note exercise or a fused parallel-fifth riff brief. Compare the same paired events against their different explicit rules.",
+  "animations": {
+    "briefs": {
+      "kind": "threads",
+      "lever": "The brief",
+      "beat": 0.85,
+      "options": [
+        {
+          "label": "Note on note",
+          "say": "One note against each lower note. Only one fifth occurs, and the lines often move in opposite directions.",
+          "labels": [
+            [
+              "8ve",
+              1
+            ],
+            [
+              "5th",
+              1
+            ],
+            [
+              "3rd",
+              1
+            ],
+            [
+              "3rd",
+              1
+            ],
+            [
+              "8ve",
+              2
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "A2",
+                1
+              ],
+              [
+                "C3",
+                1
+              ],
+              [
+                "D3",
+                1
+              ],
+              [
+                "C3",
+                1
+              ],
+              [
+                "A2",
+                2
+              ]
+            ],
+            [
+              [
+                "A3",
+                1
+              ],
+              [
+                "G3",
+                1
+              ],
+              [
+                "F3",
+                1
+              ],
+              [
+                "E3",
+                1
+              ],
+              [
+                "A3",
+                2
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Rock riff",
+          "say": "The same lower line, with every upper note a fifth above: the two parts sound as one thick riff.",
+          "labels": [
+            [
+              "5th",
+              1
+            ],
+            [
+              "5th",
+              1
+            ],
+            [
+              "5th",
+              1
+            ],
+            [
+              "5th",
+              1
+            ],
+            [
+              "5th",
+              2
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "A2",
+                1
+              ],
+              [
+                "C3",
+                1
+              ],
+              [
+                "D3",
+                1
+              ],
+              [
+                "C3",
+                1
+              ],
+              [
+                "A2",
+                2
+              ]
+            ],
+            [
+              [
+                "E3",
+                1
+              ],
+              [
+                "G3",
+                1
+              ],
+              [
+                "A3",
+                1
+              ],
+              [
+                "G3",
+                1
+              ],
+              [
+                "E3",
+                2
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "vl_species",
     "vl_parallel_classical",

@@ -1,10 +1,207 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "chr_secondary_dom"
   ],
   "mistake": "A secondary dominant must become the dominant of a new permanent key.",
-  "animation_todo": "Choose a diatonic target chord; construct its dominant a fifth above and highlight the leading tone toward the target.",
+  "animations": {
+    "applied": {
+      "kind": "threads",
+      "lever": "Chord before G",
+      "beat": 0.65,
+      "inst": "piano",
+      "options": [
+        {
+          "label": "D7",
+          "say": "F♯ rises a semitone to G. Right after, F natural returns and the line settles on E in C.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "D7",
+              2
+            ],
+            [
+              "G",
+              2
+            ],
+            [
+              "G7",
+              2
+            ],
+            [
+              "C",
+              3
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "D3",
+                2
+              ],
+              [
+                "G2",
+                2
+              ],
+              [
+                "G2",
+                2
+              ],
+              [
+                "C3",
+                3
+              ]
+            ],
+            [
+              [
+                "C4",
+                2
+              ],
+              [
+                "C4",
+                2
+              ],
+              [
+                "B3",
+                2
+              ],
+              [
+                "B3",
+                2
+              ],
+              [
+                "C4",
+                3
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "F#4",
+                2
+              ],
+              [
+                "G4",
+                2
+              ],
+              [
+                "F4",
+                2
+              ],
+              [
+                "E4",
+                3
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Dm7",
+          "say": "Dm7 keeps F natural, which climbs a whole step to G. No leading tone points at G.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "Dm7",
+              2
+            ],
+            [
+              "G",
+              2
+            ],
+            [
+              "G7",
+              2
+            ],
+            [
+              "C",
+              3
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "D3",
+                2
+              ],
+              [
+                "G2",
+                2
+              ],
+              [
+                "G2",
+                2
+              ],
+              [
+                "C3",
+                3
+              ]
+            ],
+            [
+              [
+                "C4",
+                2
+              ],
+              [
+                "C4",
+                2
+              ],
+              [
+                "B3",
+                2
+              ],
+              [
+                "B3",
+                2
+              ],
+              [
+                "C4",
+                3
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "F4",
+                2
+              ],
+              [
+                "G4",
+                2
+              ],
+              [
+                "F4",
+                2
+              ],
+              [
+                "E4",
+                3
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-secondary-dominants-1",

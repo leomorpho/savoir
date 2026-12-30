@@ -5,6 +5,7 @@ import {rng} from './rng.js';
 import {open,task,figure} from './lab.js';
 import {controls,sheet} from '#theme';
 export {task,figure};
+export * from '#deck';   // a deck can add its own, such as animate
 export const version=VERSION;   // deck.json
 let host,cap,g,key='',run=0,ticking=false,state={},ui;
 window.addEventListener('unhandledrejection',e=>{if(e.reason instanceof Abort)e.preventDefault()});

@@ -86,8 +86,20 @@
       if (!api) { return; }
     }
   }
+  /* The sounding animations of a lesson (cards/player.js), for decks that have them. Their text stays without the script. */
+  function animFigures(box) {
+    var L = window.@@LAB@@, figs = L && L.animate ? box.querySelectorAll('.animfig') : [], i;
+    for (i = 0; i < figs.length; i++) { L.animate(figs[i], JSON.parse(figs[i].getAttribute('data-anim'))); }
+  }
+  /* Back of a listening exercise: what sounded, drawn as it plays again. The deck decides whether it can draw this one. */
+  function addReveal(box, item, st) {
+    var L = window.@@LAB@@, slot;
+    if (!L || !L.reveal || !item.audio) { return; }
+    slot = el('div', 'revealslot');
+    if (L.reveal(slot, item, item.audio.notes ? playSpec(item, st) : null, st)) { box.appendChild(slot); }
+  }
   function labPanel(det) {
     var done = false;
-    function go() { if (det.open && !done) { done = true; labFigures(det); tapInside(det); } }
+    function go() { if (det.open && !done) { done = true; labFigures(det); animFigures(det); tapInside(det); } }
     if (det) { det.addEventListener('toggle', go); go(); }
   }

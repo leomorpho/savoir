@@ -1,7 +1,196 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "Half-time feel requires halving the tempo.",
-  "animation_todo": "Keep the beat grid fixed. Move snare hits from 2 and 4 to 3, and independently toggle a missing kick in a four-on-the-floor row.",
+  "animations": {
+    "roles": {
+      "kind": "wheel",
+      "lever": "Groove",
+      "steps": 8,
+      "turn": 2.2,
+      "count": [
+        [
+          0,
+          "1"
+        ],
+        [
+          1,
+          "&"
+        ],
+        [
+          2,
+          "2"
+        ],
+        [
+          3,
+          "&"
+        ],
+        [
+          4,
+          "3"
+        ],
+        [
+          5,
+          "&"
+        ],
+        [
+          6,
+          "4"
+        ],
+        [
+          7,
+          "&"
+        ]
+      ],
+      "options": [
+        {
+          "label": "Backbeat",
+          "say": "Snare on 2 and 4.",
+          "silent": [],
+          "rings": [
+            {
+              "name": "Kick",
+              "hits": [
+                0,
+                5
+              ],
+              "sound": "low",
+              "shape": true
+            },
+            {
+              "name": "Snare",
+              "hits": [
+                2,
+                6
+              ],
+              "sound": "snare",
+              "shape": true
+            },
+            {
+              "name": "Hats",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "sound": "hat"
+            }
+          ]
+        },
+        {
+          "label": "Half-time",
+          "say": "Only the snare changed: one hit on 3. Tempo and bar length are the same.",
+          "silent": [],
+          "rings": [
+            {
+              "name": "Kick",
+              "hits": [
+                0,
+                5
+              ],
+              "sound": "low",
+              "shape": true
+            },
+            {
+              "name": "Snare",
+              "hits": [
+                4
+              ],
+              "sound": "snare",
+              "shape": true
+            },
+            {
+              "name": "Hats",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "sound": "hat"
+            }
+          ]
+        },
+        {
+          "label": "Four on floor",
+          "say": "Kick on every beat, hats between: two layers, two jobs.",
+          "silent": [],
+          "rings": [
+            {
+              "name": "Kick",
+              "hits": [
+                0,
+                2,
+                4,
+                6
+              ],
+              "sound": "low",
+              "shape": true
+            },
+            {
+              "name": "Snare",
+              "hits": [],
+              "sound": "snare",
+              "shape": true
+            },
+            {
+              "name": "Hats",
+              "hits": [
+                1,
+                3,
+                5,
+                7
+              ],
+              "sound": "hat"
+            }
+          ]
+        },
+        {
+          "label": "Kick missing",
+          "say": "No kick on beat 3. This no longer passes as four-on-the-floor.",
+          "silent": [
+            4
+          ],
+          "rings": [
+            {
+              "name": "Kick",
+              "hits": [
+                0,
+                2,
+                6
+              ],
+              "sound": "low",
+              "shape": true
+            },
+            {
+              "name": "Snare",
+              "hits": [],
+              "sound": "snare",
+              "shape": true
+            },
+            {
+              "name": "Hats",
+              "hits": [
+                1,
+                3,
+                5,
+                7
+              ],
+              "sound": "hat"
+            }
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "gr_groove",
     "gr_backbeat",

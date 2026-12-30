@@ -1,10 +1,328 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "rm_compound_meter"
   ],
   "mistake": "The six in 6/8 normally counts eighth-note subdivisions, not six main beats.",
-  "animation_todo": "Switch 6/8, 9/8 and 12/8; bracket each dotted-quarter pulse around three eighths.",
+  "animations": {
+    "compound": {
+      "kind": "wheel",
+      "lever": "Meter",
+      "options": [
+        {
+          "label": "6/8",
+          "say": "Two beats of three eighths: 1 la li 2 la li.",
+          "steps": 6,
+          "turn": 1.5,
+          "groups": [
+            3,
+            3
+          ],
+          "centre": "6/8",
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "la"
+            ],
+            [
+              2,
+              "li"
+            ],
+            [
+              3,
+              "2"
+            ],
+            [
+              4,
+              "la"
+            ],
+            [
+              5,
+              "li"
+            ]
+          ],
+          "rings": [
+            {
+              "name": "Eighths",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "sound": "hat"
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                3
+              ],
+              "sound": "low",
+              "shape": true,
+              "accents": [
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "label": "9/8",
+          "say": "Three beats, a triangle. Each still holds three eighths.",
+          "steps": 9,
+          "turn": 2.25,
+          "groups": [
+            3,
+            3,
+            3
+          ],
+          "centre": "9/8",
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "la"
+            ],
+            [
+              2,
+              "li"
+            ],
+            [
+              3,
+              "2"
+            ],
+            [
+              4,
+              "la"
+            ],
+            [
+              5,
+              "li"
+            ],
+            [
+              6,
+              "3"
+            ],
+            [
+              7,
+              "la"
+            ],
+            [
+              8,
+              "li"
+            ]
+          ],
+          "rings": [
+            {
+              "name": "Eighths",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "sound": "hat"
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                3,
+                6
+              ],
+              "sound": "low",
+              "shape": true,
+              "accents": [
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "label": "12/8",
+          "say": "Four beats, a square. Twelve eighths, four main pulses.",
+          "steps": 12,
+          "turn": 3.0,
+          "groups": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "centre": "12/8",
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "la"
+            ],
+            [
+              2,
+              "li"
+            ],
+            [
+              3,
+              "2"
+            ],
+            [
+              4,
+              "la"
+            ],
+            [
+              5,
+              "li"
+            ],
+            [
+              6,
+              "3"
+            ],
+            [
+              7,
+              "la"
+            ],
+            [
+              8,
+              "li"
+            ],
+            [
+              9,
+              "4"
+            ],
+            [
+              10,
+              "la"
+            ],
+            [
+              11,
+              "li"
+            ]
+          ],
+          "rings": [
+            {
+              "name": "Eighths",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "sound": "hat"
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                3,
+                6,
+                9
+              ],
+              "sound": "low",
+              "shape": true,
+              "accents": [
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Six beats?",
+          "say": "The mistake: six thumps make every eighth a main beat. 6/8 normally has two.",
+          "steps": 6,
+          "turn": 1.5,
+          "groups": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "centre": "6/8",
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "2"
+            ],
+            [
+              2,
+              "3"
+            ],
+            [
+              3,
+              "4"
+            ],
+            [
+              4,
+              "5"
+            ],
+            [
+              5,
+              "6"
+            ]
+          ],
+          "rings": [
+            {
+              "name": "Eighths",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "sound": "hat"
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "sound": "low",
+              "shape": true,
+              "accents": [
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "fund-compound-meter-1",

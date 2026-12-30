@@ -1,7 +1,75 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "Every new accent pattern means the pulse sped up.",
-  "animation_todo": "Shift an intact riff against a fixed drum bar. Separately regroup six equal pulses as 3+3 or 2+2+2 without moving the pulses.",
+  "animations": {
+    "shift": {
+      "kind": "motif",
+      "lever": "Where the riff sits",
+      "beat": 0.55,
+      "inst": "epiano",
+      "grid": 4,
+      "notes": [
+        [
+          "A3",
+          1
+        ],
+        [
+          "C4",
+          0.5
+        ],
+        [
+          "D4",
+          0.5
+        ],
+        [
+          "A3",
+          1
+        ],
+        [
+          null,
+          1
+        ]
+      ],
+      "options": [
+        {
+          "label": "On beat 1",
+          "say": "The riff starts together with the strong click on beat 1.",
+          "statements": [
+            [],
+            []
+          ]
+        },
+        {
+          "label": "Eighth late",
+          "say": "The clicks have not moved. The whole riff starts half a beat after them, with the same durations.",
+          "statements": [
+            [],
+            []
+          ],
+          "lead": 0.5
+        },
+        {
+          "label": "Squeezed",
+          "say": "It starts on beat 1, but every note is half as long. That changes the riff itself, not its place.",
+          "statements": [
+            [
+              [
+                "stretch",
+                0.5
+              ]
+            ],
+            [
+              [
+                "stretch",
+                0.5
+              ]
+            ]
+          ],
+          "gap": 2
+        }
+      ]
+    }
+  },
   "sources": [
     "gr3_displacement",
     "gr3_hemiola",

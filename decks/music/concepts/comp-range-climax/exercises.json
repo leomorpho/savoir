@@ -1,7 +1,127 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "One high note makes the entire line high in tessitura.",
-  "animation_todo": "Move one extreme note or a cluster of ordinary notes. Display extremes separately from the region containing most notes; count highest-note occurrences.",
+  "animations": {
+    "heights": {
+      "kind": "motif",
+      "lever": "Where the high notes are",
+      "beat": 0.5,
+      "notes": [
+        [
+          "D4",
+          1
+        ],
+        [
+          "F4",
+          0.5
+        ],
+        [
+          "E4",
+          0.5
+        ],
+        [
+          "D4",
+          1
+        ],
+        [
+          "G4",
+          0.5
+        ],
+        [
+          "F4",
+          0.5
+        ],
+        [
+          "E4",
+          0.5
+        ],
+        [
+          "C5",
+          1
+        ],
+        [
+          "E4",
+          0.5
+        ],
+        [
+          "D4",
+          2
+        ]
+      ],
+      "options": [
+        {
+          "label": "One peak",
+          "say": "Most notes sit low, from D to G. One C stands above them: a wide range, a low tessitura."
+        },
+        {
+          "label": "Three peaks",
+          "say": "The range is the same, but C now comes three times. For a single-peak brief, this fails.",
+          "statements": [
+            [
+              [
+                "change",
+                1,
+                "C5",
+                0.5
+              ],
+              [
+                "change",
+                4,
+                "C5",
+                0.5
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Sits high",
+          "say": "The lowest and highest notes are the same as before. Now most of the line sits near the top: a high tessitura.",
+          "notes": [
+            [
+              "D4",
+              1
+            ],
+            [
+              "A4",
+              0.5
+            ],
+            [
+              "G4",
+              0.5
+            ],
+            [
+              "A4",
+              1
+            ],
+            [
+              "Bb4",
+              0.5
+            ],
+            [
+              "A4",
+              0.5
+            ],
+            [
+              "G4",
+              0.5
+            ],
+            [
+              "C5",
+              1
+            ],
+            [
+              "Bb4",
+              0.5
+            ],
+            [
+              "A4",
+              2
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "ml_range_tessitura",
     "ml2_climax"

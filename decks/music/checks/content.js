@@ -35,3 +35,5 @@ for (const cid of deck.concepts) {
   }
 }
 console.log(deck.subjects[ear].length, 'app-only ear cards,', listening, 'listening prompts');
+import './animations.js';
+import './reveals.js';

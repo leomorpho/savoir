@@ -1,11 +1,240 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "chr_tonicization",
     "chr_modulation"
   ],
   "mistake": "Any V/V is automatically a modulation.",
-  "animation_todo": "Toggle a local target emphasis versus a continued new-key region after the same applied dominant; show the scope of the centre change.",
+  "animations": {
+    "centre": {
+      "kind": "threads",
+      "lever": "After G",
+      "beat": 0.65,
+      "inst": "piano",
+      "options": [
+        {
+          "label": "Back to C",
+          "say": "After G, F natural returns in Dm7 and G7, and C is home again. G was only briefly a tonic.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "D7",
+              2
+            ],
+            [
+              "G",
+              2
+            ],
+            [
+              "Dm7",
+              2
+            ],
+            [
+              "G7",
+              2
+            ],
+            [
+              "C",
+              3
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "D3",
+                2
+              ],
+              [
+                "G2",
+                2
+              ],
+              [
+                "D3",
+                2
+              ],
+              [
+                "G2",
+                2
+              ],
+              [
+                "C3",
+                3
+              ]
+            ],
+            [
+              [
+                "C4",
+                2
+              ],
+              [
+                "C4",
+                2
+              ],
+              [
+                "B3",
+                2
+              ],
+              [
+                "C4",
+                2
+              ],
+              [
+                "B3",
+                2
+              ],
+              [
+                "C4",
+                3
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "F#4",
+                2
+              ],
+              [
+                "G4",
+                2
+              ],
+              [
+                "F4",
+                2
+              ],
+              [
+                "F4",
+                2
+              ],
+              [
+                "E4",
+                3
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Stays in G",
+          "say": "After G, the music keeps F♯: Am, D7, G again. Now G holds as the new centre.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "D7",
+              2
+            ],
+            [
+              "G",
+              2
+            ],
+            [
+              "Am",
+              2
+            ],
+            [
+              "D7",
+              2
+            ],
+            [
+              "G",
+              3
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "D3",
+                2
+              ],
+              [
+                "G2",
+                2
+              ],
+              [
+                "A2",
+                2
+              ],
+              [
+                "D3",
+                2
+              ],
+              [
+                "G2",
+                3
+              ]
+            ],
+            [
+              [
+                "C4",
+                2
+              ],
+              [
+                "C4",
+                2
+              ],
+              [
+                "B3",
+                2
+              ],
+              [
+                "C4",
+                2
+              ],
+              [
+                "C4",
+                2
+              ],
+              [
+                "B3",
+                3
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "F#4",
+                2
+              ],
+              [
+                "G4",
+                2
+              ],
+              [
+                "E4",
+                2
+              ],
+              [
+                "F#4",
+                2
+              ],
+              [
+                "G4",
+                3
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-tonicization-1",

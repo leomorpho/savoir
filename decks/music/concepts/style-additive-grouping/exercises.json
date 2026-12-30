@@ -1,11 +1,205 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "ot_aksak",
     "ot_compas"
   ],
   "mistake": "Unequal beat groups require unequal underlying pulse speed.",
-  "animation_todo": "Animate seven silent equally spaced pulse markers. Switch 2+2+3 and 3+2+2 brackets while holding pulse spacing fixed; highlight boundary shifts.",
+  "animations": {
+    "grouping": {
+      "kind": "wheel",
+      "lever": "Grouping",
+      "cycles": 3,
+      "options": [
+        {
+          "label": "2 + 2 + 3",
+          "say": "Seven equal pulses. The last group is longer only because it has three.",
+          "steps": 7,
+          "turn": 1.96,
+          "groups": [
+            2,
+            2,
+            3
+          ],
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "2"
+            ],
+            [
+              2,
+              "3"
+            ],
+            [
+              3,
+              "4"
+            ],
+            [
+              4,
+              "5"
+            ],
+            [
+              5,
+              "6"
+            ],
+            [
+              6,
+              "7"
+            ]
+          ],
+          "centre": "2+2+3",
+          "rings": [
+            {
+              "name": "Pulses",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "sound": "high",
+              "accents": [
+                0,
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "label": "3 + 2 + 2",
+          "say": "Same seven pulses at the same speed. Only the group boundaries moved.",
+          "steps": 7,
+          "turn": 1.96,
+          "groups": [
+            3,
+            2,
+            2
+          ],
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "2"
+            ],
+            [
+              2,
+              "3"
+            ],
+            [
+              3,
+              "4"
+            ],
+            [
+              4,
+              "5"
+            ],
+            [
+              5,
+              "6"
+            ],
+            [
+              6,
+              "7"
+            ]
+          ],
+          "centre": "3+2+2",
+          "rings": [
+            {
+              "name": "Pulses",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "sound": "high",
+              "accents": [
+                0,
+                3,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Slow three?",
+          "say": "The mistake: the last three pulses drag off the grid and the cycle grows.",
+          "steps": 8,
+          "turn": 2.24,
+          "groups": [
+            2,
+            2,
+            4
+          ],
+          "count": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "2"
+            ],
+            [
+              2,
+              "3"
+            ],
+            [
+              3,
+              "4"
+            ],
+            [
+              4,
+              "5"
+            ],
+            [
+              5.333,
+              "6"
+            ],
+            [
+              6.667,
+              "7"
+            ]
+          ],
+          "centre": "slow",
+          "rings": [
+            {
+              "name": "Pulses",
+              "hits": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5.333,
+                6.667
+              ],
+              "sound": "high",
+              "accents": [
+                0,
+                2,
+                4
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "style-additive-grouping-1",

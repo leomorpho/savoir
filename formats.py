@@ -6,9 +6,11 @@ import re
 from pathlib import Path
 
 CLASSIC = "classic/1"
-LATEST = {"classic": 1, "interactive": 1, "text": 1}
+LATEST = {"animated": 1, "classic": 1, "interactive": 1, "text": 1}
 FIGURE = re.compile(r"^!\[([^\]]+)\]\(lab:([a-z0-9-]+)\)$", re.M)   # an interactive model inside a lesson
+ANIMATION = re.compile(r"^!\[([^\]]+)\]\(anim:([a-z0-9-]+)\)$", re.M)   # a sounding animation inside a lesson
 SEE_WORDS, LESSON_WORDS, OPENING_WORDS, WHY_WORDS = (25, 90), 320, 45, 45
+SAY_WORDS = 28
 PRODUCTS = re.compile(r"\b(Temporal|Kafka|RabbitMQ|SQS|Redis|Postgres(?:QL)?|MySQL|DynamoDB|Kubernetes|AWS|etcd|ZooKeeper|LangGraph)\b")
 
 
@@ -28,9 +30,19 @@ def check(cid, concept, lesson):
     say(len(ids) == len(set(ids)), "two exercises share an id")
     if family == "classic":
         return out
-    figures, prose = FIGURE.findall(lesson), FIGURE.sub("", lesson)
-    if family == "text":
-        for key in ("mistake", "animation_todo"):
+    figures, moving = FIGURE.findall(lesson), ANIMATION.findall(lesson)
+    prose = ANIMATION.sub("", FIGURE.sub("", lesson))
+    animations = concept.get("animations", {})
+    say(sorted(name for _, name in moving) == sorted(animations), "the lesson must show each of its animations once: ![description](anim:name)")
+    say(bool(animations) == (family == "animated"), "animations go with the format animated/1")
+    for name, spec in animations.items():
+        views = spec.get("options", [spec])
+        say(2 <= len(views) <= 5 and spec.get("lever") if "options" in spec else True, f"{name}: one lever with a name and 2 to 5 options")
+        for view in views:
+            say(0 < words(view.get("say", "")) <= SAY_WORDS, f'{name}: "say" is the caption, at most {SAY_WORDS} words')
+            say("options" not in spec or 0 < len(view.get("label", "")) <= 16, f"{name}: each option has a label of at most 16 characters")
+    if family in ("text", "animated"):
+        for key in ("mistake", "animation_todo") if family == "text" else ("mistake",):
             say(str(concept.get(key, "")).strip(), f'"{key}" is required')
         say(not figures and not any("task" in x for x in exercises), "text/1 has no model: use interactive/1")
         say(len(exercises) >= 3, "at least three exercises")
@@ -38,7 +50,7 @@ def check(cid, concept, lesson):
             say(not PRODUCTS.search(json.dumps(x)), f'{x["id"]}: test the idea, not a product')
     else:
         say(figures, "the lesson needs at least one interactive model: ![description](lab:name)")
-    for text, name in figures:
+    for text, name in figures + moving:
         say(words(text) >= 15, f"the description of lab:{name} must say what it shows and what can be changed (15 words or more)")
     say(words(prose) <= LESSON_WORDS, f"the lesson has {words(prose)} words, the limit is {LESSON_WORDS}")
     opening = prose.strip().split("\n\n")[0]
@@ -47,7 +59,7 @@ def check(cid, concept, lesson):
     idea, *product = re.split(r"^## In ", lesson, flags=re.M)
     say(not PRODUCTS.search(idea), 'the idea comes first: name a product only in the last section, "## In <product>"')
     say(len(product) <= 1 and "\n## " not in "".join(product), 'only one "## In <product>" section, and it comes last')
-    if family == "text":
+    if family != "interactive":
         return out
     hands_on = [x for x in exercises if "task" in x]
     say(len(hands_on) >= 2, "at least two hands-on exercises")

@@ -1,7 +1,125 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "Correct chord stacks automatically create independent melodies.",
-  "animation_todo": "Toggle shared attacks versus one line holding while the other moves. Solo each row and then inspect simultaneous intervals.",
+  "animations": {
+    "lines": {
+      "kind": "threads",
+      "lever": "The lower rhythm",
+      "beat": 0.65,
+      "labels": [
+        [
+          "bar 1",
+          4
+        ],
+        [
+          "bar 2",
+          5
+        ]
+      ],
+      "options": [
+        {
+          "label": "Take turns",
+          "say": "The lower line holds while the upper climbs, then moves while the upper holds G.",
+          "voices": [
+            [
+              [
+                "C3",
+                4
+              ],
+              [
+                "D3",
+                1
+              ],
+              [
+                "E3",
+                1
+              ],
+              [
+                "F3",
+                1
+              ],
+              [
+                "E3",
+                2
+              ]
+            ],
+            [
+              [
+                "E4",
+                1
+              ],
+              [
+                "F4",
+                1
+              ],
+              [
+                "G4",
+                1
+              ],
+              [
+                "A4",
+                1
+              ],
+              [
+                "G4",
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Together",
+          "say": "Same notes in each line, but every attack is shared and both rise and fall as one.",
+          "voices": [
+            [
+              [
+                "C3",
+                1
+              ],
+              [
+                "D3",
+                1
+              ],
+              [
+                "E3",
+                1
+              ],
+              [
+                "F3",
+                1
+              ],
+              [
+                "E3",
+                5
+              ]
+            ],
+            [
+              [
+                "E4",
+                1
+              ],
+              [
+                "F4",
+                1
+              ],
+              [
+                "G4",
+                1
+              ],
+              [
+                "A4",
+                1
+              ],
+              [
+                "G4",
+                5
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "vl_independent_lines",
     "vl_voices_chords"

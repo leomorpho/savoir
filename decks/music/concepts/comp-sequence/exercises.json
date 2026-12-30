@@ -1,7 +1,69 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "A sequence inside one key always preserves exact semitone intervals.",
-  "animation_todo": "Switch between exact and diatonic copying of a step figure through C major. Show where accidentals or semitone sizes differ.",
+  "animations": {
+    "copies": {
+      "kind": "motif",
+      "lever": "How the figure is copied",
+      "beat": 0.6,
+      "notes": [
+        [
+          "C4",
+          0.5
+        ],
+        [
+          "D4",
+          0.5
+        ],
+        [
+          "C4",
+          1
+        ]
+      ],
+      "options": [
+        {
+          "label": "In the key",
+          "say": "Each copy starts one scale step higher. In the third, E to F is only a half step, so the block rises less.",
+          "statements": [
+            [],
+            [
+              [
+                "step",
+                1,
+                "C major"
+              ]
+            ],
+            [
+              [
+                "step",
+                2,
+                "C major"
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Exact",
+          "say": "Every copy begins with a whole step. After E that needs F♯, which is not in C major.",
+          "statements": [
+            [],
+            [
+              [
+                "up",
+                2
+              ]
+            ],
+            [
+              [
+                "up",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "ml_sequence"
   ],

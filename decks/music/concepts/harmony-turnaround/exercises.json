@@ -1,12 +1,253 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "brp_turnaround",
     "jz_turnarounds",
     "jz2_endings"
   ],
   "mistake": "A turnaround is one fixed progression in every style.",
-  "animation_todo": "Toggle repeat-next-cycle versus final-stop; show the same closing slot aiming at a new opening or ending locally.",
+  "animations": {
+    "slot": {
+      "kind": "threads",
+      "lever": "Where it goes",
+      "beat": 0.55,
+      "inst": "piano",
+      "options": [
+        {
+          "label": "Round again",
+          "say": "G7 sends the music back to C, and Am7 follows as before: the next pass is already under way.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "Am7",
+              2
+            ],
+            [
+              "Dm7",
+              2
+            ],
+            [
+              "G7",
+              2
+            ],
+            [
+              "C",
+              2
+            ],
+            [
+              "Am7",
+              2
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "A2",
+                2
+              ],
+              [
+                "D3",
+                2
+              ],
+              [
+                "G2",
+                2
+              ],
+              [
+                "C3",
+                2
+              ],
+              [
+                "A2",
+                2
+              ]
+            ],
+            [
+              [
+                "G3",
+                2
+              ],
+              [
+                "G3",
+                2
+              ],
+              [
+                "A3",
+                2
+              ],
+              [
+                "G3",
+                2
+              ],
+              [
+                "G3",
+                2
+              ],
+              [
+                "G3",
+                2
+              ]
+            ],
+            [
+              [
+                "C4",
+                2
+              ],
+              [
+                "C4",
+                2
+              ],
+              [
+                "C4",
+                2
+              ],
+              [
+                "B3",
+                2
+              ],
+              [
+                "C4",
+                2
+              ],
+              [
+                "C4",
+                2
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "E4",
+                2
+              ],
+              [
+                "F4",
+                2
+              ],
+              [
+                "F4",
+                2
+              ],
+              [
+                "E4",
+                2
+              ],
+              [
+                "E4",
+                2
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Final stop",
+          "say": "On the last pass, F and G7 lead to one long C. The top rises B to C and nothing restarts.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "F",
+              2
+            ],
+            [
+              "G7",
+              2
+            ],
+            [
+              "C",
+              6
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "F2",
+                2
+              ],
+              [
+                "G2",
+                2
+              ],
+              [
+                "C3",
+                6
+              ]
+            ],
+            [
+              [
+                "G3",
+                2
+              ],
+              [
+                "A3",
+                2
+              ],
+              [
+                "G3",
+                2
+              ],
+              [
+                "G3",
+                6
+              ]
+            ],
+            [
+              [
+                "C4",
+                2
+              ],
+              [
+                "C4",
+                2
+              ],
+              [
+                "F4",
+                2
+              ],
+              [
+                "E4",
+                6
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "A4",
+                2
+              ],
+              [
+                "B4",
+                2
+              ],
+              [
+                "C5",
+                6
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-turnaround-1",

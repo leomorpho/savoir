@@ -10,7 +10,7 @@ from cards.checks import SHOW, run
 from cards.play import model_cards_test, NEXT
 
 build = Deck(ROOT / "decks/music")
-PARTS = ("play", "day", "night", "media")
+PARTS = ("play", "day", "night", "media", "anim1", "anim2", "anim3", "anim4")
 part = sys.argv[1] if len(sys.argv) > 1 else "day"
 
 
@@ -102,4 +102,8 @@ def main(new_page, cards):
     print(part, count, "reviews")
 
 
-run(build, main)
+if part.startswith("anim"):   # it brings its own page, with the media over http, so that the real samples play
+    from anim import main as animations
+    animations([], int(part[4:]) - 1, 4)
+else:
+    run(build, main)

@@ -77,3 +77,13 @@
 .timeline var{font:italic 600 1.08em Georgia,serif}
 .timeline .a{color:var(--lever-ink)}.timeline .b{color:var(--worker-b)}
 .timeline .ltag.id{font-size:17px}
+/* sounding animations (player.js) */
+.animfig,.revealslot{margin:var(--s4) 0}
+.animlever{display:flex;flex-wrap:wrap;gap:8px;max-width:460px;margin:0 auto 6px}
+.animlever button{all:unset;box-sizing:border-box;flex:1 1 auto;min-height:44px;padding:0 12px;display:grid;place-items:center;border:1px solid var(--lever-line);border-radius:12px;background:var(--lever-bg);font-size:15px;font-weight:600;color:var(--fg-2);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.animlever button[aria-pressed=true]{border-color:var(--lever-ink);color:var(--lever-ink);background:color-mix(in srgb,var(--lever-ink) 12%,var(--lever-bg))}
+.animlever button:focus-visible{outline:2px solid var(--lever-ink);outline-offset:2px}
+.animlever:has(button:nth-child(4):last-child){display:grid;grid-template-columns:1fr 1fr}
+.animview{max-width:460px;margin:0 auto}
+.animview svg{display:block;width:100%;height:auto;font-family:var(--font)}
+.anim .transport{border-top:0;padding:6px 0 8px}

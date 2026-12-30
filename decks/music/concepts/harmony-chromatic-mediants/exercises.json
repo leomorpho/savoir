@@ -1,11 +1,248 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "chr_chromatic_mediants",
     "chr2_chromatic_vl"
   ],
   "mistake": "A smooth chromatic chord connection must be a dominant resolution.",
-  "animation_todo": "Hold shared E while connecting the other tones of C major and E major by nearby moves; display root relation separately.",
+  "animations": {
+    "shift": {
+      "kind": "threads",
+      "lever": "C goes to",
+      "beat": 0.7,
+      "inst": "strings",
+      "options": [
+        {
+          "label": "E",
+          "say": "E holds. G rises to G♯ and C falls to B. The roots are a third apart: no dominant here.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "E",
+              3
+            ],
+            [
+              "C",
+              3
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "E3",
+                3
+              ],
+              [
+                "C3",
+                3
+              ]
+            ],
+            [
+              [
+                "G3",
+                2
+              ],
+              [
+                "G#3",
+                3
+              ],
+              [
+                "G3",
+                3
+              ]
+            ],
+            [
+              [
+                "C4",
+                2
+              ],
+              [
+                "B3",
+                3
+              ],
+              [
+                "C4",
+                3
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "E4",
+                3
+              ],
+              [
+                "E4",
+                3
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "A♭",
+          "say": "C holds. G rises to A♭ and E falls to E♭. A third again, with a different held note.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "A♭",
+              3
+            ],
+            [
+              "C",
+              3
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "Ab2",
+                3
+              ],
+              [
+                "C3",
+                3
+              ]
+            ],
+            [
+              [
+                "G3",
+                2
+              ],
+              [
+                "Ab3",
+                3
+              ],
+              [
+                "G3",
+                3
+              ]
+            ],
+            [
+              [
+                "C4",
+                2
+              ],
+              [
+                "C4",
+                3
+              ],
+              [
+                "C4",
+                3
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "Eb4",
+                3
+              ],
+              [
+                "E4",
+                3
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "G, the dominant",
+          "say": "For comparison, G to C really is V to I: the bass falls a fifth, from G to C.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "G",
+              3
+            ],
+            [
+              "C",
+              3
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "G2",
+                3
+              ],
+              [
+                "C3",
+                3
+              ]
+            ],
+            [
+              [
+                "G3",
+                2
+              ],
+              [
+                "G3",
+                3
+              ],
+              [
+                "G3",
+                3
+              ]
+            ],
+            [
+              [
+                "C4",
+                2
+              ],
+              [
+                "B3",
+                3
+              ],
+              [
+                "C4",
+                3
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "D4",
+                3
+              ],
+              [
+                "E4",
+                3
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-chromatic-mediants-1",

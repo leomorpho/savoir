@@ -1,10 +1,123 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "rm_rests"
   ],
   "mistake": "A rest occupies time. Silence does not pull later notes earlier.",
-  "animation_todo": "Replace beat 2 with silence while a cursor keeps crossing four evenly spaced beats.",
+  "animations": {
+    "rest": {
+      "kind": "wheel",
+      "lever": "Beat 2",
+      "steps": 4,
+      "turn": 2.4,
+      "count": [
+        [
+          0,
+          "1"
+        ],
+        [
+          1,
+          "2"
+        ],
+        [
+          2,
+          "3"
+        ],
+        [
+          3,
+          "4"
+        ]
+      ],
+      "options": [
+        {
+          "label": "A note",
+          "say": "Four notes on four beats.",
+          "silent": [],
+          "rings": [
+            {
+              "name": "Notes",
+              "hits": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "sound": "high",
+              "accents": []
+            },
+            {
+              "name": "Pulse",
+              "hits": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "sound": "tick"
+            }
+          ]
+        },
+        {
+          "label": "A rest",
+          "say": "Beat 2 is silent but still takes its time. Beat 3 arrives exactly where it did.",
+          "silent": [
+            1
+          ],
+          "rings": [
+            {
+              "name": "Notes",
+              "hits": [
+                0,
+                2,
+                3
+              ],
+              "sound": "high",
+              "accents": []
+            },
+            {
+              "name": "Pulse",
+              "hits": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "sound": "tick"
+            }
+          ]
+        },
+        {
+          "label": "Gap closed",
+          "say": "The mistake: later notes slide early, filling beat 2 and leaving the hole on beat 4.",
+          "silent": [
+            3
+          ],
+          "rings": [
+            {
+              "name": "Notes",
+              "hits": [
+                0,
+                1,
+                2
+              ],
+              "sound": "high",
+              "accents": []
+            },
+            {
+              "name": "Pulse",
+              "hits": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "sound": "tick"
+            }
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "fund-rests-1",

@@ -1,10 +1,152 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "rm2_syncopation"
   ],
   "mistake": "An offbeat attack changes emphasis without moving the underlying beat.",
-  "animation_todo": "Move an attack from beat 3 to the & of 2 and tie it across beat 3 while the pulse remains visible.",
+  "animations": {
+    "offbeat": {
+      "kind": "wheel",
+      "lever": "Third note starts",
+      "steps": 8,
+      "turn": 2.4,
+      "count": [
+        [
+          0,
+          "1"
+        ],
+        [
+          1,
+          "&"
+        ],
+        [
+          2,
+          "2"
+        ],
+        [
+          3,
+          "&"
+        ],
+        [
+          4,
+          "3"
+        ],
+        [
+          5,
+          "&"
+        ],
+        [
+          6,
+          "4"
+        ],
+        [
+          7,
+          "&"
+        ]
+      ],
+      "options": [
+        {
+          "label": "On beat 3",
+          "say": "Every note starts on a beat.",
+          "rings": [
+            {
+              "name": "Melody",
+              "hits": [
+                0,
+                2,
+                4,
+                6
+              ],
+              "sound": "high",
+              "ties": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  4,
+                  6
+                ],
+                [
+                  6,
+                  8
+                ]
+              ],
+              "accents": [
+                4
+              ]
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                2,
+                4,
+                6
+              ],
+              "sound": "low",
+              "shape": true
+            }
+          ]
+        },
+        {
+          "label": "On the & of 2",
+          "say": "The long note starts early and holds across beat 3, with no new attack there.",
+          "rings": [
+            {
+              "name": "Melody",
+              "hits": [
+                0,
+                2,
+                3,
+                6
+              ],
+              "sound": "high",
+              "ties": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  6
+                ],
+                [
+                  6,
+                  8
+                ]
+              ],
+              "accents": [
+                3
+              ]
+            },
+            {
+              "name": "Beats",
+              "hits": [
+                0,
+                2,
+                4,
+                6
+              ],
+              "sound": "low",
+              "shape": true
+            }
+          ],
+          "silent": [
+            4
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "fund-syncopation-1",

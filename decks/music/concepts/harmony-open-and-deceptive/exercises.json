@@ -1,12 +1,288 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "sources": [
     "dh_half_cadence",
     "dh_deceptive",
     "chr2_avoid_closure"
   ],
   "mistake": "A deceptive cadence is simply another name for a half cadence.",
-  "animation_todo": "Choose stop-on-V or redirect-to-vi at a phrase boundary; keep the expected tonic destination visible as an unfilled target.",
+  "animations": {
+    "close": {
+      "kind": "threads",
+      "lever": "Ending",
+      "beat": 0.65,
+      "options": [
+        {
+          "label": "V to I",
+          "say": "The expected ending: the bass falls G to C and B rises to C on top.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "F",
+              2
+            ],
+            [
+              "G",
+              2
+            ],
+            [
+              "C",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "F3",
+                2
+              ],
+              [
+                "G3",
+                2
+              ],
+              [
+                "C3",
+                4
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "F4",
+                2
+              ],
+              [
+                "D4",
+                2
+              ],
+              [
+                "E4",
+                4
+              ]
+            ],
+            [
+              [
+                "G4",
+                2
+              ],
+              [
+                "A4",
+                2
+              ],
+              [
+                "G4",
+                2
+              ],
+              [
+                "G4",
+                4
+              ]
+            ],
+            [
+              [
+                "C5",
+                2
+              ],
+              [
+                "C5",
+                2
+              ],
+              [
+                "B4",
+                2
+              ],
+              [
+                "C5",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Stop on V",
+          "say": "Half cadence: the phrase stops on G. B stays on top and never moves to C.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "F",
+              2
+            ],
+            [
+              "G",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "F3",
+                2
+              ],
+              [
+                "G3",
+                4
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "F4",
+                2
+              ],
+              [
+                "D4",
+                4
+              ]
+            ],
+            [
+              [
+                "G4",
+                2
+              ],
+              [
+                "A4",
+                2
+              ],
+              [
+                "G4",
+                4
+              ]
+            ],
+            [
+              [
+                "C5",
+                2
+              ],
+              [
+                "C5",
+                2
+              ],
+              [
+                "B4",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "V to vi",
+          "say": "Deceptive cadence: B rises to C, but the bass steps up to A instead of reaching C.",
+          "labels": [
+            [
+              "C",
+              2
+            ],
+            [
+              "F",
+              2
+            ],
+            [
+              "G",
+              2
+            ],
+            [
+              "Am",
+              4
+            ]
+          ],
+          "voices": [
+            [
+              [
+                "C3",
+                2
+              ],
+              [
+                "F3",
+                2
+              ],
+              [
+                "G3",
+                2
+              ],
+              [
+                "A3",
+                4
+              ]
+            ],
+            [
+              [
+                "E4",
+                2
+              ],
+              [
+                "F4",
+                2
+              ],
+              [
+                "D4",
+                2
+              ],
+              [
+                "C4",
+                4
+              ]
+            ],
+            [
+              [
+                "G4",
+                2
+              ],
+              [
+                "A4",
+                2
+              ],
+              [
+                "G4",
+                2
+              ],
+              [
+                "E4",
+                4
+              ]
+            ],
+            [
+              [
+                "C5",
+                2
+              ],
+              [
+                "C5",
+                2
+              ],
+              [
+                "B4",
+                2
+              ],
+              [
+                "C5",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "exercises": [
     {
       "id": "harmony-open-and-deceptive-1",

@@ -1398,6 +1398,8 @@
     if (c && c.playing) { c.playing = false; paintAudio(c); }
   }
   stopSound();   /* a new page or side: nothing from the one before keeps sounding */
+  /* what cards/sound.js uses, so that its animations share the context, the samples and the one-sound-at-a-time rule */
+  window.__mcatSound = { AU: AU, ctx: audioCtx, unmute: unmuteIOS, halt: haltAudio, voice: voice, load: smpLoad, near: smpMidi, sample: smpName };
   AU.files = {}; AU.cur = null;
   if (!window.__mcatAUBound && window.addEventListener) { window.__mcatAUBound = true; window.addEventListener('pagehide', stopSound, false); }
   function voice(ac, out, f, t, d, tb) {
@@ -2321,6 +2323,7 @@
       addWhyStaff(box, item);
       if (item.demo) { addDemo(box, item); }
       if (item.lab) { addLab(box, item); }
+      addReveal(box, item, st);
       box.appendChild(el('div', 'foot', (KINDS[item.type] || item.type) + ' · ' + (items.indexOf(item) + 1) + ' of ' + items.length));
       var t = document.getElementById('mcat-title'), s = document.getElementById('mcat-summary');
       if (s && s.textContent.replace(/\s+/g, '')) {
@@ -2686,7 +2689,7 @@
     root.appendChild(box);
     typeset(box);
     imgScan(box);
-    labFigures(box); tapLesson(box);
+    labFigures(box); animFigures(box); tapLesson(box);
     [300, 1500].forEach(function (ms) { setTimeout(function () { tapLesson(box); }, ms); });
   }
 

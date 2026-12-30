@@ -1,7 +1,185 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "A copied opening guarantees the whole passage is a canon.",
-  "animation_todo": "Set a follower delay and choose opening-only or continuous copying. Mark the first broken copying rule and inspect overlap events.",
+  "animations": {
+    "canon": {
+      "kind": "threads",
+      "lever": "What follows",
+      "beat": 0.6,
+      "labels": [
+        [
+          "bar 1",
+          2
+        ],
+        [
+          "bar 2",
+          2
+        ],
+        [
+          "bar 3",
+          2
+        ],
+        [
+          "bar 4",
+          2
+        ],
+        [
+          "bar 5",
+          2
+        ],
+        [
+          "bar 6",
+          2
+        ]
+      ],
+      "options": [
+        {
+          "label": "Canon",
+          "say": "The lower voice repeats the whole upper line one bar later and one octave lower.",
+          "voices": [
+            [
+              [
+                null,
+                2
+              ],
+              [
+                "C4",
+                1
+              ],
+              [
+                "D4",
+                1
+              ],
+              [
+                "E4",
+                1
+              ],
+              [
+                "F4",
+                1
+              ],
+              [
+                "G4",
+                1
+              ],
+              [
+                "A4",
+                1
+              ],
+              [
+                "E4",
+                2
+              ],
+              [
+                "C4",
+                2
+              ]
+            ],
+            [
+              [
+                "C5",
+                1
+              ],
+              [
+                "D5",
+                1
+              ],
+              [
+                "E5",
+                1
+              ],
+              [
+                "F5",
+                1
+              ],
+              [
+                "G5",
+                1
+              ],
+              [
+                "A5",
+                1
+              ],
+              [
+                "E5",
+                2
+              ],
+              [
+                "C5",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Opening only",
+          "say": "The lower voice copies only the first bar, then goes its own way from bar 3.",
+          "voices": [
+            [
+              [
+                null,
+                2
+              ],
+              [
+                "C4",
+                1
+              ],
+              [
+                "D4",
+                1
+              ],
+              [
+                "C4",
+                2
+              ],
+              [
+                "G3",
+                2
+              ],
+              [
+                "C4",
+                4
+              ]
+            ],
+            [
+              [
+                "C5",
+                1
+              ],
+              [
+                "D5",
+                1
+              ],
+              [
+                "E5",
+                1
+              ],
+              [
+                "F5",
+                1
+              ],
+              [
+                "G5",
+                1
+              ],
+              [
+                "A5",
+                1
+              ],
+              [
+                "E5",
+                2
+              ],
+              [
+                "C5",
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "vl_imitation_canon"
   ],

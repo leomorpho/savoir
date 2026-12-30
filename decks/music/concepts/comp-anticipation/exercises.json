@@ -1,7 +1,177 @@
 {
-  "format": "text/1",
+  "format": "animated/1",
   "mistake": "Anticipation means keeping the old note late.",
-  "animation_todo": "Move the C melody entry before, onto or after the G-to-C chord boundary. Show whether melody or harmony arrives first.",
+  "animations": {
+    "arrival": {
+      "kind": "threads",
+      "lever": "When C arrives",
+      "beat": 0.7,
+      "labels": [
+        [
+          "G",
+          4
+        ],
+        [
+          "C",
+          3
+        ]
+      ],
+      "options": [
+        {
+          "label": "Early",
+          "say": "The melody reaches C one beat before the C chord, then keeps holding it as the harmony arrives.",
+          "free": "C sounds early over G",
+          "voices": [
+            [
+              [
+                "G2",
+                4
+              ],
+              [
+                "C3",
+                3
+              ]
+            ],
+            [
+              [
+                "B3",
+                4
+              ],
+              [
+                "C4",
+                3
+              ]
+            ],
+            [
+              [
+                "D4",
+                4
+              ],
+              [
+                "E4",
+                3
+              ]
+            ],
+            [
+              [
+                "B4",
+                1
+              ],
+              [
+                "D5",
+                2
+              ],
+              [
+                "C5",
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "With chord",
+          "say": "The melody moves from D to C exactly when the harmony changes. Nothing arrives early.",
+          "voices": [
+            [
+              [
+                "G2",
+                4
+              ],
+              [
+                "C3",
+                3
+              ]
+            ],
+            [
+              [
+                "B3",
+                4
+              ],
+              [
+                "C4",
+                3
+              ]
+            ],
+            [
+              [
+                "D4",
+                4
+              ],
+              [
+                "E4",
+                3
+              ]
+            ],
+            [
+              [
+                "B4",
+                1
+              ],
+              [
+                "D5",
+                3
+              ],
+              [
+                "C5",
+                3
+              ]
+            ]
+          ]
+        },
+        {
+          "label": "Late",
+          "say": "The old D is held into the C chord and falls to C afterwards: a delay, the opposite of anticipation.",
+          "free": "D stays late over C",
+          "voices": [
+            [
+              [
+                "G2",
+                4
+              ],
+              [
+                "C3",
+                3
+              ]
+            ],
+            [
+              [
+                "B3",
+                4
+              ],
+              [
+                "C4",
+                3
+              ]
+            ],
+            [
+              [
+                "D4",
+                4
+              ],
+              [
+                "E4",
+                3
+              ]
+            ],
+            [
+              [
+                "B4",
+                1
+              ],
+              [
+                "D5",
+                4
+              ],
+              [
+                "C5",
+                2
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "sources": [
     "ml2_anticipation"
   ],
