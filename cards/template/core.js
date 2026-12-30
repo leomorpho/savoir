@@ -692,14 +692,18 @@
   /* overall result of a multi-part back, above the graded rows (only when something was answered) */
   function verdict(box, right, total, answered) {
     if (!back) { return; }
-    if (!answered) { box.appendChild(el('div', 'hint verdict none', 'Not answered')); return; }
-    box.appendChild(el('div', 'hint verdict' + (right === total ? ' allok' : ''), right === total ? 'Correct · ' + right + ' of ' + total + ' right' : right + ' of ' + total + ' right'));
+    verdictBox(box, answered, right === total, (right === total ? 'Correct · ' : '') + right + ' of ' + total + ' right');
   }
-  /* one-answer types (mcq, passage, missing_step, name_note, odd_one_out, find_error, calculation): Correct / Not quite / Not answered */
+  /* right or wrong, to be seen at a glance; a hands-on question adds its reasons to the box */
+  function verdictBox(box, answered, right, text) {
+    var v = el('div', 'verdict-box ' + (!answered ? 'none' : right ? 'ok' : 'bad'));
+    v.appendChild(el('div', 'verdict', answered ? text : 'Not answered'));
+    box.appendChild(v);
+    return v;
+  }
+  /* one-answer types (mcq, passage, missing_step, name_note, odd_one_out, find_error, calculation): Correct / Incorrect / Not answered */
   function verdictOne(box, picked, right) {
-    if (!back) { return; }
-    if (!picked) { box.appendChild(el('div', 'hint verdict none', 'Not answered')); return; }
-    box.appendChild(el('div', 'hint verdict ' + (right ? 'ok' : 'bad'), right ? 'Correct' : 'Not quite'));
+    return back ? verdictBox(box, picked, right, right ? 'Correct' : 'Incorrect') : null;
   }
 
 /*@@SCENE@@*/  function rQa(box, item, st) {
@@ -1071,9 +1075,8 @@
     if (back) {   /* "2 of 3 found · 1 wrong pick": answers found out of the answers there are, and the picks that were not answers */
       var found = 0, wrong = 0;
       st.picks.forEach(function (i) { if (item.answers.indexOf(i) >= 0) { found++; } else { wrong++; } });
-      if (!st.picks.length) { box.appendChild(el('div', 'hint verdict none', 'Not answered')); }
-      else if (found === item.answers.length && !wrong) { box.appendChild(el('div', 'hint verdict allok', 'Correct · ' + found + ' of ' + found + ' found')); }
-      else { box.appendChild(el('div', 'hint verdict', found + ' of ' + item.answers.length + ' found' + (wrong ? ' · ' + wrong + ' wrong pick' + (wrong > 1 ? 's' : '') : ''))); }
+      var all = found === item.answers.length && !wrong;
+      verdictBox(box, st.picks.length > 0, all, (all ? 'Correct · ' : '') + found + ' of ' + item.answers.length + ' found' + (wrong ? ' · ' + wrong + ' wrong pick' + (wrong > 1 ? 's' : '') : ''));
     }
     var list = el('div', 'opts');
     list.setAttribute('role', 'group');

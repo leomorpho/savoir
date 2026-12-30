@@ -6,7 +6,7 @@ export const spec={"controls": [{"label": "Pair presentation", "values": ["A the
 export function outcome(c){const {x,y,caseId}=c;
 const length=caseId%2===1,swap=x===1,control=y===(length?2:1);return {ok:swap&&control,steps:[swap?'A/B then B/A judged':'Only A/B judged',length?'Long answer wins in either order':swap?'Winner flips with first position':'A wins again; same position',y===0?'Repeated bias looks consistent':y===1?'Human sample checks quality':'Equal-quality lengths compared'],end:!swap?'Position effect remains hidden':!control?'Remaining quality confound unchecked':'Bias test isolates the suspected cause'};
 }
-export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
+export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&(c.y===a[1]||c.caseId===3&&c.y===1);r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
 export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
 // The judge's verdict is the pan that sinks. Every verdict leaves a small copy of the winner in the row in front.
 const PAN=2.1,SZ=-.7,A=C.purple,B=C.cyan,SAME=C.mute,slot=i=>[-1.2+i*1.2,.22,2.3];
@@ -48,3 +48,22 @@ async function act(k,c,{length,beam,answer,a,b,tray,human}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>s.caseId%2===0
+  ?(!c.x?(c.y===0?'The judge saw the same order again and picked the first answer again. That looks steady but is still biased.'
+     :c.y===1?'People checked quality, but A was always first. You cannot tell whether the judge picks by position.'
+     :'Length was tested, but A was always first, so the habit of picking the first answer stayed hidden.')
+    :c.y===0?'Swapping showed the winner follows the first place, but asking the judge again does not compare it with people.'
+    :'Swapping exposed the position bias, but a length test does not compare the verdicts with human judgments.')
+  :!c.x?(c.y===2?'Length was tested with equal quality, but only in one order. Position may still decide the winner.'
+    :'Only one order was judged, and nothing held quality equal while length changed.')
+  :c.y===0?'The long answer won in both orders, but repeating the judge cannot tell whether length or quality won.'
+  :'The long answer won in both orders. People can rate it, but quality was not held equal while length changed.',
+ adapt:(s,c)=>s.caseId===2
+  ?(c.x?'Both orders were judged, so position bias was tested and the winner flipped. This case leaves it untested.'
+   :c.y===1?'The order was not tested, but people checked the verdicts. This case asks for stable looking repeats of the judge.'
+   :'The order was not tested, but lengths were compared. This case asks for stable looking repeats of the judge.')
+  :!c.x?'Only one order was judged. This case tests both positions'+(c.y===2?' and leaves length unexamined.':'.')
+  :'The length test looked straight at the liking for long answers. This case leaves it unexamined.',
+};

@@ -2,7 +2,7 @@ import {C} from '../../../../cards/stage.js';
 import {staged} from '../../../../cards/act.js';
 import {network} from "../../network.js";
 export function simulate(c){const kept=c.a===2,independent=c.b===1,replay=c.b===2;return {kept,independent,replay,note:!c.b?'Billing has nothing left to read':kept?(independent?'New group read all six':'Rewound group read all six'):c.a===0?'The queue had deleted everything':'Only two events were left'}}
-const spec={controls:[["Storage", ["queue", "short log", "retained log"]], ["Reader", ["same group", "new group", "rewind group"]]],sim:simulate,rounds:[{q:s=>`Billing already processed ${s.v?'Monday':'yesterday'}'s events. Let a new analytics reader independently process that entire history.`,ok:(c,r)=>r.kept&&r.independent,why:"Keep events in a retained log and give analytics a new group with its own position."},{q:s=>`An existing reader had a bug in ${s.v?'Monday':'yesterday'}'s processing. Let that same group process the earlier events again.`,ok:(c,r)=>r.kept&&r.replay,why:"Rewind the existing group's position while the log still retains its events. A queue cannot restore acknowledged messages."}],real:"Retention and independent positions are separate requirements for replay."};
+const spec={controls:[["Storage", ["queue", "short log", "retained log"]], ["Reader", ["same group", "new group", "rewind group"]]],sim:simulate,rounds:[{q:s=>`Billing already processed ${s.v?'Monday':'yesterday'}'s events. Let a new analytics reader independently process that entire history.`,ok:(c,r)=>r.kept&&r.independent,why:"Keep events in a retained log and give analytics a new group with its own position."},{q:s=>`An existing reader had a bug in ${s.v?'Monday':'yesterday'}'s processing. Let that same group process all of those events again.`,ok:(c,r)=>r.kept&&r.replay,why:"Rewind the existing group's position while the log still retains its events. A queue cannot restore acknowledged messages."}],real:"Retention and independent positions are separate requirements for replay."};
 export const {tasks,figures,button,result,controls,judge}=network(spec);
 // Yesterday's six events. Billing reads them all, then somebody tries to read the history again.
 const AT=i=>-2.7+i*1.15,Z=-3,NEUTRAL=C.mute,VIOLET=C.purple,TEAL=C.cyan;
@@ -48,3 +48,22 @@ async function act(k,c,{recs,billing,name,other,otherName}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>c.b===0?(c.a===2?'The log still holds all six events, but analytics used billing’s position, which is past them. It got nothing to read.'
+    :c.a===1?'Analytics used billing’s position, already at the end, so it got nothing. The short log had also dropped older events.'
+    :'Analytics shared billing’s position and got nothing. The queue had also deleted every event once billing was done with it.')
+  :c.b===1?(c.a===0?'The new group had its own position, but the queue deleted each event once billing was done. Nothing was left to read.'
+    :'The new group had its own position, but the short log kept only two of the six events. Analytics missed the older ones.')
+  :c.a===2?'All six events were read again by moving billing back, so billing handles them twice. Analytics got no position of its own.'
+  :c.a===1?'Billing went back and reread the two events still kept. Analytics needs all six, read from its own position.'
+  :'Moving billing back brought nothing, since the queue had deleted every event. Analytics also has no position of its own.',
+ adapt:(s,c)=>c.b===0?(c.a===2?'All events are still stored, but the reader stayed at its position, past them. Nothing was processed again.'
+    :c.a===1?'The reader stayed at its position, past the events, so nothing ran again. The short log had also dropped the older ones.'
+    :'Nothing ran again: the reader had already passed the events, and the queue had deleted them.')
+  :c.b===1?(c.a===2?'A new group read all six events, but the reader with the bug did not. Its own processing was never redone.'
+    :c.a===1?'A new group got only the last two events, and it is not the reader that had the bug.'
+    :'The queue had deleted the events, so the new group got nothing. It is also not the reader that had the bug.')
+  :c.a===0?'The reader tried to go back, but the queue had deleted each event once it was done. Nothing was left to process again.'
+  :'The reader went back, but the short log kept only two of the six events. The older ones were not processed again.',
+};

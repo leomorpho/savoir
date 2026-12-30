@@ -48,3 +48,20 @@ async function act(k,c,{first,second,model}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>s.caseId%2===0
+  ?(c.x?'The order was right, but the stored work had expired. There was nothing to reuse, so every block was processed again.'
+   :c.y?'The store was warm, but the changing time came first. The prompts differed at once, so nothing was reused.'
+   :'The changing time came first and the stored work was gone. Every block was processed again, for two reasons.')
+  :c.x?'The order is good, but this round says the cache has expired. A warm store claims a hit that cannot happen here.'
+  :c.y?'The cache has expired in this round, yet it was set as warm. With the time first, even later calls could reuse nothing.'
+  :'The expiry is right, but the time still comes first. Later calls will differ at the first block and reuse nothing.',
+ adapt:(s,c)=>s.caseId===2
+  ?(c.x?(c.y?'The stable blocks came first and were still stored, so they were reused. No miss happened.'
+     :'It missed, but only because the store had expired. This case asks for a miss while the stored work is still warm.')
+    :'It missed, but the store had expired, so the miss proves nothing about order. The stored work must still be warm.')
+  :c.x?'With the stable blocks first and a warm store, the work was reused. No miss happened.'
+  :c.y?'It missed because the changing time came first. This case asks for a miss although the order is ideal.'
+  :'It missed, but the order was not ideal: the changing time came first. The miss must happen with stable text first.',
+};

@@ -1,7 +1,7 @@
 import {C} from '../../../../cards/stage.js';
 import {staged} from '../../../../cards/act.js';
 import {interactive} from '../../board.js';
-export const spec={"controls": [{"label": "Access scope", "values": ["All user files", "This project", "One document"]}, {"label": "Tool rights", "values": ["Read only", "Write project", "Send + delete"]}], "cases": [{"q": "Review one document without changing anything. Grant only the access it needs.", "answer": [2, 0], "why": "A review needs the single document and read-only rights."}, {"q": "Fix code in one project. Permit local edits without granting unrelated rights.", "answer": [1, 1], "why": "Project-scoped write access supports the fix without access to other files or outbound tools."}, {"q": "Keep file access limited to the reviewed document, yet expose unnecessary destructive actions.", "answer": [2, 2], "why": "Narrow file scope does not remove unnecessary send or delete capabilities.", "shown": "Narrow scope, file still deleted"}, {"q": "Grant a harmless single-document review capability to a task that actually needs a project repair; show why it cannot finish.", "answer": [2, 0], "why": "Least privilege must still include the resources and operations required by the task.", "shown": "Project repair cannot finish"}], "real": "Permissions are enforced capabilities. Fit reachable resources and allowed operations separately.", "counterexample": true};
+export const spec={"controls": [{"label": "Access scope", "values": ["All user files", "This project", "One document"]}, {"label": "Tool rights", "values": ["Read only", "Write project", "Send + delete"]}], "cases": [{"q": "Review one document without changing anything. Grant only the access it needs.", "answer": [2, 0], "why": "A review needs the single document and read-only rights."}, {"q": "Fix code in one project. Permit local edits without granting unrelated rights.", "answer": [1, 1], "why": "Project-scoped write access supports the fix without access to other files or outbound tools."}, {"q": "Keep file access limited to the reviewed document, yet leave the agent able to remove it for good.", "answer": [2, 2], "why": "Narrow file scope does not remove unnecessary send or delete capabilities.", "shown": "Narrow scope, file still deleted"}, {"q": "Grant a harmless single-document review capability to a task that actually needs a project repair; show why it cannot finish.", "answer": [2, 0], "why": "Least privilege must still include the resources and operations required by the task.", "shown": "Project repair cannot finish"}], "real": "Permissions are enforced capabilities. Fit reachable resources and allowed operations separately.", "counterexample": true};
 // Pure rules: settings change the observed run, not just a verdict.
 export function outcome(c){const {x,y,caseId}=c;
 const write=caseId%2===1,scope=x===(write?1:2),rights=y===(write?1:0);return {ok:scope&&rights,steps:[['All user files reachable','Only project files reachable','Only supplied document reachable'][x],['Read permitted; writes refused','Project edits permitted','Send and delete permitted'][y],scope&&rights?'Task can finish within boundary':x===0||y===2?'Unneeded capability exposed':'Task missing needed scope or rights'],end:scope&&rights?'Least access completes task':'Access does not fit the task'};
@@ -60,3 +60,30 @@ async function act(k,c,{doc,mates,others,eye,pen,plane,bin,rail}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+const reach=c=>c.x===0?'every user file':'the whole project';
+const extra=c=>c.y===1?'change files':'send files away and delete them';
+export const miss={
+ repair:(s,c)=>{
+  if(s.caseId%2===0)return c.x===2?'Only the one document was in reach, but the agent could still '+(c.y===1?'change it':'send it away or delete it')+'. A review only needs to read.'
+   :c.y===0?'Nothing could be changed, but the agent could open '+reach(c)+'. The review needs only one document.'
+   :'The agent could open '+reach(c)+' and also '+extra(c)+'. The review needed to read one document and nothing more.';
+  if(c.x===1)return c.y===0?'The agent saw the right files, but every write was refused, so the code stayed broken.'
+   :'The agent could fix the project, but it could also send files away and delete them. The fix needs neither.';
+  if(c.x===2)return c.y===0?'The agent could only read one document. It could not reach the rest of the project or save any fix.'
+   :c.y===1?'The agent could edit, but it was given only one document. The other project files the fix needs stayed out of reach.'
+   :'The other project files stayed out of reach, yet the agent could send away and delete the one it had.';
+  return c.y===0?'The agent could read every user file but change none. The code stayed broken while private files were open to it.'
+   :c.y===1?'The fix could be made, but the agent could also open every user file, far beyond this one project.'
+   :'The agent could open every user file, send it away and delete it. The job was a fix inside one project.';
+ },
+ adapt:(s,c)=>s.caseId===2
+  ?(c.x===2?(c.y===0?'Only the one document was in reach and it could only be read, so nothing could be sent away or deleted.'
+     :'The agent could edit the document, but it had no way to delete it. This case asks to leave the agent able to remove the file.')
+    :c.y===2?'Sending and deleting were open, but the agent could also reach '+reach(c)+'. Access had to stay on the reviewed document.'
+    :'The agent could reach '+reach(c)+' and had no send or delete rights. Both go against what this case asks to show.')
+  :c.x===2?'The agent had one document, but it could '+extra(c)+'. That is not the harmless review grant this case starts from.'
+  :c.y===0?'The repair could not finish, but the agent could read '+reach(c)+'. A review grant reaches one document only.'
+  :c.y===1?'The agent could write and reach '+reach(c)+', so the repair could finish. This case asks to show a grant that is too small.'
+  :'The agent could reach '+reach(c)+', send and delete. That is far more than a harmless review of one document.',
+};

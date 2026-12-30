@@ -55,7 +55,7 @@
    "id": "index-cost-hands-fix",
    "type": "qa",
    "task": "fix",
-   "q": "Four inserted jobs include one waiting job and three finished jobs. How can indexes retain uniqueness and active searches while avoiding unnecessary write work?",
+   "q": "Four inserted jobs include one waiting job and three finished jobs. How can indexes retain uniqueness, active searches and a search for waiting jobs while avoiding unnecessary write work?",
    "a": "Keep unique and active-search indexes, drop the unused index, and index only waiting jobs in the waiting-job index.",
    "why": "Every retained index must be maintained on writes. A partial waiting-job index excludes finished rows without sacrificing the waiting-job lookup.",
    "see": "Four jobs, one waiting and three finished, are inserted into a table, and every kept index gets a copy of each job it covers. Change which indexes stay and what the waiting-job index covers. The unused index's entries turn amber, and a search for a dropped index finds nothing and turns red."

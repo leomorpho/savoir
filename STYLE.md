@@ -68,6 +68,8 @@ The approved layout for hands-on models. Named settings sit above the scene, the
 - Put labels on the plain background. Pale letters vanish on a pale slab in dark mode, and tall things hide what stands behind them.
 - The values choose the control: two make a switch, numbers in order get minus and plus, anything else is a menu. Write short names (`Stops`, not `The worker stops`) and let the first caption explain them.
 - `choices`, `options`, `toggle` and `numbers` in `cards/steps.js` write one setting. A fourth item adds `{at: n}` when it is one place in a list, or `{keep: true}` when it is a guess that must not reset the scene.
+- **Every wrong setup gets its own reason.** The back opens with a box: right or wrong, what went wrong with the learner's setup, and the answer. The reason is the last caption of the learner's run. When that caption sounds like success, or does not say why the question is missed, `model.js` exports `miss`, with one function `(s, c)` for each task that returns the text. Models in the older layout need it for every wrong setup. `cards/models.js` and `cards/play.py` try them all.
+- **A setup that does what the question asks must count as right.** If it misses the point of the card, the question lacks a condition: add it.
 - **One setting in a lesson model, two at most in an exercise.** Each model answers one question; a second idea gets its own small model. Name the visible settings in `show` and end `settings` with `shown(fields, s)`. The round fixes the rest, and the question or the first caption says how. `cards/models.js` checks the limit.
 
 Copy `decks/distributed-systems/concepts/lease`.

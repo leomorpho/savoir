@@ -7,7 +7,7 @@ export function simulate(c){
  return {ok:!lost,text:lost?'Both saved; one increment vanished':'Both increments survive',lost,final:lost?11:12};
 }
 const spec={"controls": [["Save rule", ["replace value", "atomic add", "version and retry"]], ["Read timing", ["both read first", "second reads later", "both edit long"]]], "button": "Run", "real": "Treat a failed version check as a request to reread and recompute, rather than retrying the same stale replacement."};
-spec.tasks={fix:{q:s=>`Both requests read ten before either saves. Preserve both increments ${s.v===0?"without an application reread":"while detecting stale application work before replacing the value"}.`,ok:(r,c)=>{const s=c;return c.b===0&&c.a===s.v+1},why:s=>`An atomic add uses the stored value. A version check refuses stale work and recomputes it after rereading.`},break:{q:s=>`Lose one increment even though both saves succeed. Have ${s.v===0?"both readers start together":"both editors work for a long time"}.`,ok:(r,c)=>{const s=c;return c.a===0&&c.b===(s.v===0?0:2)},why:s=>`Both programs compute eleven. Replacing the row twice stores eleven twice; it never combines the increments.`}};
+spec.tasks={fix:{q:s=>`Both requests read ten before either saves. Preserve both increments ${s.v===0?"without an application reread":"while detecting stale application work before replacing the value"}.`,ok:(r,c)=>{const s=c;return c.b!==1&&c.a===s.v+1},why:s=>`An atomic add uses the stored value. A version check refuses stale work and recomputes it after rereading.`},break:{q:s=>`Lose one increment even though both saves succeed. Have ${s.v===0?"both readers start together":"both editors work for a long time"}.`,ok:(r,c)=>{const s=c;return c.a===0&&(s.v===0?c.b!==1:c.b===2)},why:s=>`Both programs compute eleven. Replacing the row twice stores eleven twice; it never combines the increments.`}};
 export const {tasks,figures,button,result,controls}=experiment(spec,simulate);
 // ---scene
 // The stored counter is a base of ten with one block per added increment; each block has its adder's colour.
@@ -74,3 +74,18 @@ async function act(k,c,{people,count,bars,own,ver}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{
+  if(c.a===0)return c.b===1?'Both survived only because the second request read after the first had saved. When both read ten first, replacing the value loses one.'
+   :'Both requests read ten and each replaced it with eleven. Both saves succeeded, but one increment vanished.';
+  if(c.b===1)return (c.a===s.v+1?'Your save rule fits, but the':'Both survived, but the')+' second request read after the first had saved. The case is two requests that both read ten first.';
+  return s.v===0?'Both increments survive, but the version check refused the second save and made it read again. The task allows no reread.'
+   :'The atomic add kept both increments, but nothing noticed that a request had worked from an old value. The task asks to detect that.';},
+ break:(s,c)=>{
+  if(c.a===1)return 'Each save added one to whatever was stored at that moment, so the counter reached twelve. Nothing was lost.';
+  if(c.a===2)return c.b===1?'The second request read after the first had saved, so it saved twelve. No increment was lost.'
+   :'The version check refused the second save because its copy was old. That request read again, and the counter reached twelve.';
+  return c.b===1?'The second request read eleven, after the first had saved, and saved twelve. Both increments are in the counter.'
+   :'One increment was lost, but the requests were quick. The task is to show it with two editors who work for a long time.';},
+};

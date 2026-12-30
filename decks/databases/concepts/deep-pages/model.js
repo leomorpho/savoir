@@ -7,7 +7,7 @@ export function simulate(c){
  return {ok:!repeat&&!skip&&a===2,text:repeat?'Position shift repeats a row':skip?'A row is missed':a===0?'Deep offset discards earlier rows':a===1?'Fine until two times tie':'Continue from a unique boundary',repeat,skip,work:a===0?12:3};
 }
 const spec={"controls": [["Continue with", ["offset", "time only", "time and ID"]], ["List changes", ["insert above", "delete above", "tie at boundary"]]], "button": "Run", "real": "Store a unique sort boundary for next-page navigation. Include an ID when timestamps can tie."};
-spec.tasks={fix:{q:s=>`Continue without repeats or gaps after ${s.v===0?"an insert above the page":"a timestamp tie at the boundary"}.`,ok:(r,c)=>{const s=c;return c.a===2&&c.b===(s.v===0?0:2)},why:s=>`A unique time-and-ID boundary identifies your place. Positions shift, and time alone cannot distinguish ties.`},break:{q:s=>`Make an offset page ${s.v===0?"repeat a row after an insertion above it":"skip a row after a deletion above it"}.`,ok:(r,c)=>{const s=c;return c.a===0&&c.b===s.v},why:s=>`An offset remembers positions, not rows. Inserting shifts a seen row into the next page; deleting shifts an unseen row past its start.`}};
+spec.tasks={fix:{q:s=>s.v===0?`Rows here can share a time. Continue without repeats or gaps after an insert above the page.`:`Continue without repeats or gaps after a timestamp tie at the boundary.`,ok:(r,c)=>{const s=c;return c.a===2&&c.b===(s.v===0?0:2)},why:s=>`A unique time-and-ID boundary identifies your place. Positions shift, and time alone cannot distinguish ties.`},break:{q:s=>`Make an offset page ${s.v===0?"repeat a row after an insertion above it":"skip a row after a deletion above it"}.`,ok:(r,c)=>{const s=c;return c.a===0&&c.b===s.v},why:s=>`An offset remembers positions, not rows. Inserting shifts a seen row into the next page; deleting shifts an unseen row past its start.`}};
 export const {tasks,figures,button,result,controls}=experiment(spec,simulate);
 // ---scene
 // Twelve rows in sort order, grey once read. An offset is a frame at a fixed place; a key is a pin stuck in the last read row.
@@ -57,3 +57,16 @@ async function act(k,c,{rows,pin,win,mark}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{const t=s.v===0?0:2,ch=s.v===0?'an insert above the page':'two rows with the same time';
+  if(c.a===2)return 'Time and ID do keep your place, but you tested another change. This round is about '+ch+'.';
+  if(c.b!==t)return (c.a===0?'A row count moves when the list changes':'A time alone cannot tell tied rows apart')+', and this round is about '+ch+'.';
+  if(c.a===0)return s.v===0?'The new row pushed everything down one place, so the same row count showed a row you had already read.':'Skipping a number of rows does not say which row you saw last. Every earlier row is still counted and thrown away.';
+  return s.v===0?'No row was repeated here, but rows in this list can share a time, so a time alone can lose some of them.':'The next page asked for later times only, so the unread row with the same time was skipped.'},
+ break:(s,c)=>{const fail=s.v===0?'repeat':'skip';
+  if(c.a===2)return 'The next page started after one exact row, found by time and ID, so changes above could not move your place.';
+  if(c.a===1)return c.b===2?'A row was missed, but because of the tied times. The question asks for a failure of paging by row count.':'A time mark does not move when rows above come or go, so no row was repeated or skipped.';
+  if(c.b===2)return 'No row was added or removed above, so the row count still pointed to the same place. Nothing was '+(s.v===0?'repeated.':'skipped.');
+  return c.b===1?'Deleting above made a row get skipped. The question asks to make a row '+fail+' after an insertion.':'Inserting above made a row repeat. The question asks to make a row '+fail+' after a deletion.'},
+};

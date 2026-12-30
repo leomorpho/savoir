@@ -71,3 +71,17 @@ export function timeline(g,c){
  const task=tasks[c.task];
  return steps(r,task?task.solved(c,c):r.named,first,events,1100);
 }
+// What went wrong with one wrong setup, for the box on the back. Empty: the last sentence of the run says it.
+export const miss={
+ repair:(s,c)=>{
+  const miss=s.v?'B':'C';
+  return c.a===0?'The repeated report counted as a new one, so the count reached three and the next step started while '+miss+' was still running.'
+   :'Only the latest report is kept, so the join could not tell who was done. It started the next step at the very first report.';
+ },
+ adapt:(s,c)=>{
+  const r=simulate(c);
+  if(c.a===1)return 'The names are ticked off correctly, but these reports never include one of the three, so the next step can never start.';
+  if(c.a===2)return 'Only the latest report is kept, so a single report started the next step while the other two branches were not yet done.';
+  return r.early?'The join only counts, so a repeated report stood in for the missing branch and the next step started too early.':'';
+ },
+};

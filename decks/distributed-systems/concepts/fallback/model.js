@@ -93,3 +93,21 @@ async function act(k,c,{own,dbs,main,backup,me,arm,stray,ask}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+const failed=(s,c)=>(!c.v0?'The backup used the same database, so the outage took both paths down.'
+  :'The backup was separate but never tried, and it broke when it was needed.')
+ +(s.variant?(c.v2?' Shoppers were also blocked over mere extras.':''):(c.v2?'':' Unsure payments also go through.'));
+export const miss={
+ fix:(s,c)=>!c.v0||!c.v1?failed(s,c)
+  :s.variant?'The backup worked, but shoppers are refused when in doubt. Recommendations are only extras and must not stop anyone buying.'
+  :'The backup worked, but a payment is still let through when the check is unsure. A fraud could pass that way.',
+ break:(s,c)=>s.variant?(c.v0&&c.v1?'The backup carried the work and shoppers kept shopping. The question asks for a rule that blocks them for no good reason.'
+    :'The backup '+(!c.v0?(c.v1?'shares the failed database':'shares the database and was never tried'):'was never tried')
+     +(c.v2?', so it failed. The question asks for a separate, tried backup that works.':', and shoppers were not blocked. The question asks for the opposite.'))
+  :c.v0?(!c.v1?'The backup broke only because nobody had tried it. The question asks for a tried backup that fails by sharing the database.'
+    :c.v2?'The separate, tried backup carried the work, so the database outage did not defeat both paths.'
+    :'The separate backup carried the work, so both paths were not defeated. Unsure payments also went through, instead of being refused.')
+  :!c.v1?(c.v2?'Both paths failed, but the backup was also never tried. The question asks to show that a shared database is enough on its own.'
+    :'Both paths failed, but the backup was never tried and unsure payments go through. The question keeps it tried and refuses them.')
+  :'The shared database took both paths down, but unsure payments were let through. The question asks to refuse them.',
+};

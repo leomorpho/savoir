@@ -35,8 +35,8 @@ export const spec={
   "Shipping notification gets lost"
  ],
  "fixQ": [
-  "Make a required multi-step process notice a missing event and keep listeners compatible.",
-  "Make a required multi-step process notice a missing event and keep listeners compatible."
+  "Make a required multi-step process notice a lost event and send it again. Keep listeners compatible.",
+  "Make a required multi-step process notice a lost event and send it again. Keep listeners compatible."
  ],
  "breakQ": [
   "Keep the event schema compatible, but leave a lost process step unnoticed without an owner.",
@@ -47,7 +47,7 @@ export const spec={
  "real": "Use one process owner with completion tracking and deadlines, and preserve event contracts for listeners."
 };
 spec.run=simulate;
-spec.breaks=(r,c)=>c.variant===0?c.v0===0&&c.v1===1&&c.v2===1:c.v0===1&&c.v1===0&&c.v2===1;
+spec.breaks=(r,c)=>c.variant===0?c.v0===0&&c.v1===1:c.v0===1&&c.v1===0&&c.v2===1;
 const model=traceModel(spec);
 export const {tasks,figures,button,result,settings,controls}=model;
 // A chain of desks. One message falls into a gap; only an owner with a checklist and a deadline is waiting for it.
@@ -100,3 +100,22 @@ async function act(k,c,{people,boxes,timer,owner,hx,gap}){
  return done(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+const lost=c=>c.v0?(c.v1?'The process had an owner and listeners could read the events, but with no deadline the owner just kept waiting in silence.'
+   :c.v2?'The owner noticed the missing step, but removing a field left a listener unable to read the event.'
+   :'The owner set no deadline, so it never noticed the missing step. A listener also could not read the changed event.')
+ :c.v1?(c.v2?'A deadline was set, but in a chain of reactions nobody owns it or acts on it. The lost message went unnoticed.'
+   :'Listeners could read the events, but no one owned the whole process, so the lost message was never noticed.')
+ :(c.v2?'A deadline with no owner raised no alarm for the lost message, and the removed field broke a listener too.'
+   :'Nobody owned the process, so the lost message went unnoticed. The removed field also left a listener unable to read the event.');
+export const miss={
+ fix:(s,c)=>lost(c),
+ break:(s,c)=>s.variant===0?(!c.v1?'A field was removed and a listener could not read the event. The question asks to keep the events compatible.'
+   :c.v2?'The owner noticed the missing step at its deadline and sent it again. The question asks for a flow with no owner.'
+   :'The step went unnoticed, but the flow had an owner who set no deadline. The question is about having no owner at all.')
+  :c.v1?(c.v0&&c.v2?'The field stayed, so every listener could read the event, and the owner caught the missing step. Nothing broke.'
+    :'The field stayed, so no listener broke. The process also lacks an owner with a deadline, which the question asks you to keep.')
+  :c.v0?'A listener did break, but the owner set no deadline. The question asks for both, to show they cannot fix an unreadable event.'
+  :c.v2?'A listener did break, but the deadline has nobody to act on it. The question asks to give the flow an owner too.'
+  :'A listener did break, but there was no owner and no deadline. The question asks to keep both and still break a listener.',
+};

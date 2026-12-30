@@ -32,6 +32,10 @@ Keep this current: update it in the same change as the work. Finished things mov
 
 ## Done
 
+- 2026-12-30: the back of every question opens with a large "Correct" or "Incorrect". Hands-on questions say what went wrong with the learner's own setup, for every wrong setup. Valid setups that were marked wrong now count, or the question is clearer.
+
+- 2026-12-30: 3D pictures come back by themselves after a phone dropped their drawing memory in the background.
+
 - 2026-12-30: Economics (105 concepts) and Numbers (77), each with 8 hands-on cards. `push.py` refuses to add them beside older notes for the same deck.
 
 - 2026-12-30: slower stepping through the timeline cards. The caption sits above the picture in a space that never changes height, two buttons go one step back or forward, and names of controls look different from the sentence around them.

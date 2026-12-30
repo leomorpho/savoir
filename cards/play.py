@@ -1,5 +1,6 @@
 """Plays the hands-on cards of a deck in a browser with real taps. A deck's checks/cards.py calls model_cards_test."""
 import json
+import subprocess
 
 from cards.checks import SHOW
 
@@ -78,6 +79,25 @@ WALK = "([lab,want])=>{" + SETTINGS + """const s=window.__mcatState,i=JSON.parse
   const b=[...document.querySelectorAll('.labslot .labhit')];if(!b.length)return -1;b[Math.floor(Math.random()*b.length)].click()}return -1}"""
 NEXT = "id=>{localStorage.removeItem('mcat:log');window.__mcatLog=null;window.__mcatState=null;window.__mcatForce=id}"
 ENDED = "e=>e.querySelector('.labout .good,.labout .bad')&&!e.querySelector('.labout .dim')"
+
+
+# Lose the drawing memory, as a phone does with an app in the background. The picture must come back by itself.
+LOSE = "()=>{const c=document.querySelector('.lab:not(.still) canvas');window.__lost=c;c.getContext('webgl2').getExtension('WEBGL_lose_context').loseContext()}"
+DRAWN = """()=>{const c=document.querySelector('.lab:not(.still) canvas');if(!c||c===window.__lost)return false;
+ const d=document.createElement('canvas');d.width=d.height=60;const x=d.getContext('2d');x.drawImage(c,0,0,60,60);return x.getImageData(0,0,60,60).data.some((v,i)=>i%4===3&&v>0)}"""
+# What the back says about each wrong setup.
+REASONS = """async([lab,model,list])=>{const slot=document.createElement('div'),bad=[],seen=new Set();
+ for(const x of list){if(x.miss)continue;const end=await window[lab].outcome(slot,model,x.s,x.c),why=!end?'no result':end.ok?'the result sounds right: '+end.text:end.text.length<40?'too short: '+end.text:'';
+  if(why&&!seen.has(x.task+why)){seen.add(x.task+why);bad.push([x.task,why,JSON.stringify(x.c),x.goal?'a goal fails':'no goal fails'])}}
+ return bad}"""
+
+
+def reasons_test(p, build, concept, model):
+    """Every wrong setup gets a reason of its own. When the run itself ends well, model.js needs a text in miss."""
+    out = subprocess.run(["node", "cards/wrong.js", str(build.dir), concept], capture_output=True, text=True, check=True).stdout
+    bad = p.evaluate(REASONS, [build.lab, model, json.loads(out)])
+    (build.out / f"{concept}-reasons.json").write_text(json.dumps(bad, indent=1, ensure_ascii=False))
+    assert not bad, (concept, "wrong setups without a reason", len(bad), bad[:3])
 
 
 def model_card_test(p, build, concept, q, a, tag):
@@ -177,6 +197,9 @@ def model_card_test(p, build, concept, q, a, tag):
             figs.nth(i).locator(".labhit").nth(k).evaluate("b=>b.click()")
             fits(f"lesson model {i + 1}, setting {k + 1}")
         play(figs.nth(i), f"lesson model {i + 1} again")
+    p.evaluate(LOSE)
+    p.wait_for_function(DRAWN)
+    fits("lesson after the picture was lost")
     p.get_by_text("Start exercise").last.tap()
     # Start swaps the lesson on the next tick. Wait before replacing the page.
     p.locator(".showans").wait_for()
@@ -201,19 +224,31 @@ def model_card_test(p, build, concept, q, a, tag):
                     if slot.locator(".timeline .transport").count():
                         timeline_steps(slot, where)
                     play(slot, where + " front played")
+                    if mode == "wrong":
+                        assert not slot.locator(".labout .good").count(), (where, "a wrong setup ends in green", slot.locator(".labout").inner_text())
             p.evaluate(SHOW, a)
             assert p.evaluate("window.__mcatState.id") == x["id"], where
             if "task" in x:
-                want = {"right": "Correct", "wrong": "Not quite", "untouched": "Not answered"}[mode]
+                want = {"right": "Correct", "wrong": "Incorrect", "untouched": "Not answered"}[mode]
                 assert p.locator(".verdict").inner_text() == want, (where, p.locator(".verdict").inner_text())
             if "task" in x or "lab" in x:
                 p.wait_for_function(ENDED, arg=slot.element_handle(), timeout=25000)
+                if mode == "wrong":
+                    assert len(p.locator(".verdict-box .labwhy").first.inner_text()) > 30, (where, "no reason why it is wrong")
                 fits(where + " back")
                 shot(x["id"] + "-back" + ("-wrong" if mode == "wrong" else ""))
-            if mode == "wrong" and p.get_by_text("Your setup").count():
-                p.get_by_text("Your setup").tap()
+            if mode == "wrong" and p.locator(".labbtns").get_by_text("Your setup").count():
+                p.locator(".labbtns").get_by_text("Your setup").tap()
                 play(slot, where + " your setup")
             n += 1
+    task = next((x for x in data["exercises"] if "task" in x), None)
+    if task:
+        p.evaluate(NEXT, task["id"])
+        p.evaluate(SHOW, q)
+        p.evaluate(LOSE)   # and the next card on a lost picture
+        p.evaluate(SHOW, q)
+        p.wait_for_function(DRAWN)
+        reasons_test(p, build, concept, task.get("model", concept))
     return n
 
 

@@ -1,12 +1,12 @@
 import {C} from '../../../../cards/stage.js';
 import {staged} from '../../../../cards/act.js';
 import {interactive} from '../../board.js';
-export const spec={"controls": [{"label": "Escalation trigger", "values": ["Call error", "Record check", "Task routing"]}, {"label": "Request route", "values": ["Small first", "Strong first"]}], "cases": [{"q": "A plausible answer names a nonexistent order. Detect it and escalate only after the check.", "answer": [1, 0], "why": "A record check catches a wrong answer that returned successfully."}, {"q": "An open-ended legal summary has no reliable automatic quality check. Tested task routing sends this class directly to the stronger model.", "answer": [2, 1], "why": "When bad output cannot be detected, tested advance routing is needed; fallback alone cannot help."}, {"q": "Make a wrong record answer bypass fallback even though its model call completed successfully.", "answer": [0, 0], "why": "The request returned successfully, so outage-only fallback never notices the wrong record.", "shown": "Wrong order slipped past unchecked"}, {"q": "Show why a record-validity trigger cannot judge an open-ended interpretation sent to the smaller model first.", "answer": [1, 0], "why": "A record check cannot judge an open-ended interpretation; small-first has no reliable escalation signal here.", "shown": "Open answer passed the record check"}], "real": "Measure which failures a trigger actually detects; adding a backup does not add a quality signal.", "counterexample": true};
+export const spec={"controls": [{"label": "Escalation trigger", "values": ["Call error", "Record check", "Task routing"]}, {"label": "Request route", "values": ["Small first", "Strong first"]}], "cases": [{"q": "A plausible answer names a nonexistent order. Detect it and escalate only after the check.", "answer": [1, 0], "why": "A record check catches a wrong answer that returned successfully."}, {"q": "An open-ended legal summary has no reliable automatic quality check. Tested task routing sends this class directly to the stronger model.", "answer": [2, 1], "why": "When bad output cannot be detected, tested advance routing is needed; fallback alone cannot help."}, {"q": "Make a wrong record answer bypass fallback even though its model call completed successfully.", "answer": [0, 0], "why": "The call returned successfully, so a trigger that never looks at the record lets the wrong answer through.", "shown": "Wrong order slipped past unchecked"}, {"q": "Show why a record-validity trigger cannot judge an open-ended interpretation sent to the smaller model first.", "answer": [1, 0], "why": "A record check cannot judge an open-ended interpretation; small-first has no reliable escalation signal here.", "shown": "Open answer passed the record check"}], "real": "Measure which failures a trigger actually detects; adding a backup does not add a quality signal.", "counterexample": true};
 // Pure rules: settings change the observed run, not just a verdict.
 export function outcome(c){const {x,y,caseId}=c;
 const opaque=caseId%2===1,direct=y===1,detected=!opaque&&x===1,backup=!direct&&detected,ok=opaque?x===2&&direct:!direct&&detected;return {ok,steps:[direct?'Request starts at stronger model':'Small model returns plausible answer',direct?'No fallback needed':detected?'Record check rejects answer':x===0?'No service error; no escalation':'No dependable quality signal',direct||backup?'Stronger model receives task':'Wrong answer remains unexamined'],end:ok?'Escalation matches detectable risk':opaque?'No reliable trigger for this task':'Use a check before paying for backup'};
 }
-export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
+export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.y===a[1]&&(c.x===a[0]||c.caseId===2&&c.x===2);r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
 export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
 // A short and a tall model, a coin stack for what each call costs, and the trigger standing on the small model's way out.
 const SX=-1.4,TX=2.9,BZ=-2.6,GZ=.1,USER=[2.6,.22,2.4];
@@ -54,3 +54,21 @@ async function act(k,c,{open,ask,gate,lamp,records}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>s.caseId%2===0
+  ?(c.y?(c.x===1?'Every request went to the stronger model first. You pay for it each time, and nothing escalates after a check.'
+     :'Every request paid for the stronger model, and no record check ever looked whether the order exists.')
+    :c.x===0?'The call worked, so no error fired. The answer naming an order that does not exist went through.'
+    :'The route was picked by kind of task, so nobody checked the answer. The order that does not exist went through.')
+  :c.x===2?'The summary still started at the small model. Nothing can tell afterwards that it is bad, so it was never replaced.'
+  :c.y?'The stronger model got the summary, but not through tested routing by kind of task. This trigger cannot judge a summary.'
+  :c.x===0?'The call worked, so no error fired. A weak summary from the small model went out unexamined.'
+  :'A record check can see if an order exists, not if a summary is good. The small model\'s answer went unexamined.',
+ adapt:(s,c)=>s.caseId===2
+  ?(c.y?'The request went to the stronger model first, so no small model answer had to get past a fallback.'
+   :'The record check caught the wrong order and passed the task to the stronger model. Nothing slipped past.')
+  :c.y?'The request went to the stronger model first. This case asks what happens to an open answer from the small one.'
+  :c.x===0?'The answer passed, but the trigger only waited for a failed call. This case tests a record check.'
+  :'The answer passed, but the trigger was routing by kind of task. This case tests a record check.',
+};

@@ -20,7 +20,7 @@ export const spec={
   "One letter fails. Finished work is reused. Collect the other results and avoid sending twice."
  ],
  "breakQ": [
-  "The trip is off, and No reply is fixed to Look it up. Use an error to leave another booking running. Reuse finished work.",
+  "The trip is off, and No reply is fixed to Look it up. Let the caller get the error at once while another booking keeps running. Reuse finished work.",
   "One letter fails, and No reply is fixed to Look it up. Stop another useful letter from going out. Reuse finished work."
  ],
  "fixWhy": "If the trip is off, use <kbd>Cancel others</kbd>. If each letter matters, use <kbd>Collect all</kbd>. With no reply, use <kbd>Look it up</kbd> before doing the work again.",
@@ -89,3 +89,19 @@ export function timeline(g,c){
  const task=tasks[c.target];
  return steps(r,task?task.solved(c,c):r.ok,first,events,1350);
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ break:(s,c)=>{
+  const letters=!!s.variant,right=c.v0===(letters?1:0);
+  if(!c.v1)return right?letters?'The other letter was stopped, but a finished letter was sent a second time. Finished work had to be reused.'
+    :'The other booking was left running, but a finished booking was made a second time. Finished work had to be reused.'
+   :letters?'The other letter was not stopped, and a finished letter was sent a second time.'
+   :c.v0===1?'The running booking was cancelled, not left running, and a finished booking was made a second time.'
+   :'The program waited for every booking, so the error did not reach the caller at once. A finished booking was also made again.';
+  if(right)return '';
+  return letters?c.v0===0?'The caller got the error and stopped waiting, but nothing told the other letter to stop. It still went out.'
+     :'Every letter was allowed to finish, so the useful letter still went out and its result was saved.'
+   :c.v0===1?'The other booking was cancelled when the first one failed, so nothing was left running after the error.'
+    :'The program waited for the other booking to finish before it reported, so the caller did not get the error at once.';
+ },
+};

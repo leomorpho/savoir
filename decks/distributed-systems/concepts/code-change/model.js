@@ -91,3 +91,13 @@ export function timeline(g,c){
   c.show.includes('run')?SAYS[c.change]+' A guard keeps both paths.':began+' '+SAYS[c.change];
  return steps(r,c.task?tasks[c.task].solved(c,c):r.ok,first,events,1150);
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>c.protect==='old'&&s.limit==='machines'?'The run can go on, but keeping the old version running needs extra machines, and there are none to spare.'
+  :c.protect==='guard'&&s.limit==='paths'?'The run can go on, but a guard keeps the old path and the new path in the code. Only one path is allowed here.':'',
+ break:(s,c)=>s.want==='safe'?c.change==='swap'?'The new code pays first, but the history shows Reserve first. Replay stops at once, so the run never reaches a new step.'
+   :'The new code asks for a fraud check where the history says Pay. Replay stops there, so the run cannot do the new step.'
+  :c.change==='end'?'The new step comes after the point where the run waits. All recorded steps still match, so replay does not fail.'
+  :s.want==='first'?'The new check comes after Reserve, so step 1 still matches. Replay only fails at step 2, where the history says Pay.'
+  :'Swapping puts Pay first, so replay already fails at step 1, where the history says Reserve. Step 1 had to still match.',
+};

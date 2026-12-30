@@ -55,3 +55,14 @@ async function act(k,c,{pages,balls,cubes,timer}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{const n=s.v+8,hit=c.a===s.v?'':' Real reads also had to stay at '+n+' of 10 hits.';
+  if(c.b===0)return 'The missing name was not stored, so all 4 requests for it reached the database.'+hit;
+  if(c.b===2)return 'The repeats stopped, but the note never expires, so the page stays hidden after it is created.'+hit;
+  return 'The short note handles the missing name well. But this round keeps real reads at '+n+' of 10 hits, not '+(c.a===2?'all 10.':(c.a+8)+' of 10.')},
+ break:(s,c)=>{const want=s.v===0?'9 of 10':'all 10',hit=c.a===s.v+1?'':' Real reads also had to be '+want+'.';
+  if(c.b===1)return 'A short note was stored, so only 1 of the 4 requests for the missing name reached the database.'+hit;
+  if(c.b===2)return 'The note was stored for ever: only 1 request reached the database and the new page stays hidden.'+hit;
+  return 'All 4 missing requests reached the database, but this round needs '+want+' real reads found in the cache.'},
+};

@@ -1,12 +1,12 @@
 import {C} from '../../../../cards/stage.js';
 import {staged} from '../../../../cards/act.js';
 import {interactive} from '../../board.js';
-export const spec={"controls": [{"label": "Stop rule", "values": ["Per-call timeout", "Step cap", "No-progress check"]}, {"label": "On stop", "values": ["Claim done", "Report limit"]}], "cases": [{"q": "The same empty search repeats. Stop on unchanged work and explain the stop.", "answer": [2, 1], "why": "A no-progress check stops repeated unchanged calls; the report must say why it stopped."}, {"q": "A useful search keeps finding new clues but may run forever. Guarantee an end and report the limit.", "answer": [1, 1], "why": "A step cap bounds even useful runs; a no-progress check alone does not."}, {"q": "Let the same empty search continue despite every call returning quickly and successfully.", "answer": [0, 1], "why": "Fast successful individual calls do not bound a repeating run.", "shown": "Empty search is still running"}, {"q": "Let a useful search continue without a whole-run bound because each step finds something new.", "answer": [2, 1], "why": "Progress detection alone never guarantees an end to a long useful run.", "shown": "Useful search has no end"}], "real": "Enforce whole-run limits in code and distinguish a stopped run from successful completion.", "counterexample": true};
+export const spec={"controls": [{"label": "Stop rule", "values": ["Per-call timeout", "Step cap", "No-progress check"]}, {"label": "On stop", "values": ["Claim done", "Report limit"]}], "cases": [{"q": "The same empty search repeats. Stop on unchanged work and explain the stop.", "answer": [2, 1], "why": "A no-progress check stops repeated unchanged calls; the report must say why it stopped."}, {"q": "A useful search keeps finding new clues but may run forever. Guarantee an end and report the limit.", "answer": [1, 1], "why": "A step cap bounds even useful runs; a no-progress check alone does not."}, {"q": "Let the same empty search continue despite every call returning quickly and successfully.", "answer": [0, 1], "why": "Fast successful individual calls do not bound a repeating run.", "shown": "Empty search is still running"}, {"q": "Keep a guard that watches for repeated work, yet let a useful search run with no end because each step finds something new.", "answer": [2, 1], "why": "Progress detection alone never guarantees an end to a long useful run.", "shown": "Useful search has no end"}], "real": "Enforce whole-run limits in code and distinguish a stopped run from successful completion.", "counterexample": true};
 // Pure rules: settings change the observed run, not just a verdict.
 export function outcome(c){const {x,y,caseId}=c;
 const progressing=caseId%2===1,stops=x===1||x===2&&!progressing,fit=progressing?x===1:x===2;return {ok:stops&&fit&&y===1,steps:[progressing?'Search: new clue each step':'Search: same empty result',x===0?'Each call succeeds; run continues':x===1?'Run stops at step budget':progressing?'Progress continues; no stop':'Repeated state stops run',stops?(y?'User: stopped, work incomplete':'User: falsely told “done”'):'User: still waiting'],end:!stops?'Whole run remains unbounded':!fit?'Budget stops waste only later':y?'Bounded and honestly reported':'Stopped is not completed'};
 }
-export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
+export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
 export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
 // The model keeps sending one call round a loop to the search box. Each lap leaves a mark: what came back.
 const CLUES=[C.purple,C.cyan,C.brown,C.pink,C.night,C.lilac,C.wood],CAP=3,MZ=1.6,mx=i=>-3.9+i*1.15;
@@ -62,3 +62,19 @@ async function act(k,c,{clues,found,call,shown,rule}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>{
+  if(c.x===0)return 'Every call was quick and worked, so the timer never fired. The search went round with no end and the user kept waiting.';
+  if(s.caseId%2===0)return c.x===2?'The repeat was caught in time, but the user was told the job was done. They do not know the search found nothing.'
+   :c.y?'The step cap ended it only after 3 searches, because it counts steps and not repeats. A repeat shows at the second one.'
+   :'The cap counted steps instead of spotting the repeat, and then claimed success. The user thinks the job was done.';
+  return c.x===2?'Each step found a new clue, so the no-progress check never fired. A useful search can still run for ever.'
+   :'The cap ended the search after 3 steps, but the user was told it was done. They do not know more clues may be left.';
+ },
+ adapt:(s,c)=>{
+  if(c.x===1)return 'The step cap ended the run after 3 searches. This case asks for a search that keeps going.';
+  if(c.x===2)return 'The check saw the same empty result twice and stopped the run. This case asks for the empty search to go on.';
+  return 'It ran on, but only because a timer on single calls never looks at the run. This case asks for a guard that watches for repeats.';
+ },
+};

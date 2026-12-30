@@ -111,3 +111,19 @@ export function timeline(g,c){
  const task=tasks[c.task];
  return steps(r,task?task.solved(c,c):r.recovered&&(!limiting||!r.refused),first,events,480);
 }
+// What went wrong with one wrong setup, for the box on the back. Empty: the last sentence of the run says it.
+export const miss={
+ fix:(s,c)=>{
+  const k=fixed(c),r=sim(k);
+  if(!r.recovered)return '';
+  if(!r.first)return 'Callers never retry, so the caller whose reply was lost got nothing.'+(r.refused?' The line of 3 also turned people away before the spike.':' The later recovery did not help that caller.');
+  return r.refused?'The line holds only 3, so people in the small bunch before the spike were turned away. That ordinary bunch had to get in.':'';
+ },
+ stuck:(s,c)=>{
+  const k=fixed(c);
+  if(!sim(k).recovered)return '';
+  if(k.old==='all')return 'The short line turned extra requests away, so nobody in it waited long. After the spike, answers came in time again.';
+  return k.line==='long'?'The server skipped requests whose callers had given up, so its time went to people still waiting. Answers came in time again.'
+   :'The server skipped old requests and kept the line short. Both help it recover, so answers came in time again.';
+ },
+};

@@ -69,7 +69,7 @@
    "id": "current-facts-hands-adapt",
    "type": "qa",
    "task": "adapt",
-   "q": "Isolate stale evidence: today’s exact part ID is matched, but the returned price belongs to last month. Alternate situation: Isolate an identity error: the evidence is from today, but belongs to the neighboring plan.",
+   "q": "Isolate stale evidence: today’s exact ID of plan PLUS-A is matched, but the returned price belongs to last month. Alternate situation: Isolate an identity error: the evidence is from today, but belongs to a neighboring plan, not PLUS-A.",
    "a": "The identifier is correct, but the archived evidence cannot establish today’s price. Freshness cannot compensate for retrieving the wrong plan.",
    "why": "The identifier is correct, but the archived evidence cannot establish today’s price.",
    "see": "Model memory, an old catalogue and a live catalogue each hold the asked part (square mark) and a look-alike (round mark); bars show a price date. Change the source and whether the ID must match exactly. The fetched card turns green or red against the asked one."

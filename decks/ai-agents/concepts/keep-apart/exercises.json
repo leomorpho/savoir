@@ -72,7 +72,7 @@
    "type": "qa",
    "task": "adapt",
    "q": "Isolate a cache leak while keeping retrieval correctly scoped to the authenticated tenant. Alternate situation: Isolate a retrieval leak while keeping shared-cache entries correctly scoped by owner.",
-   "a": "Correct search filtering cannot protect an unscoped shared cache. A correctly scoped cache cannot protect a search boundary controlled by model text.",
+   "a": "Correct search filtering cannot protect an unscoped shared cache. A correctly scoped cache cannot protect a search that does not enforce the login tenant.",
    "why": "Correct search filtering cannot protect an unscoped shared cache.",
    "see": "Two tenants' records share one shelf. Change where the filter stands and whether the answer cache has one bin or one per owner. Running carries records and a cached answer onto the prompt tray: another tenant's item turns red there. A filter placed behind the model removes the copied record from the answer, but the tray was already exposed and a trace still slips through. With login filtering and owner-scoped bins, only the asker's items arrive."
   }

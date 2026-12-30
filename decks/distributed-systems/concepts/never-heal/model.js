@@ -76,3 +76,12 @@ export function timeline(g,c){
  const first=c.task?'The worker tries each request in order. The good orders are last.':fixed.join('. ')+'.';
  return steps(r,c.task?tasks[c.task].solved(c,c):!r.stuck&&!r.lost,first,events,850);
 }
+// What went wrong with one wrong setup, for the box on the back. Empty: the last sentence of the run says it.
+export const miss={
+ break:(s,c)=>{
+  const o=work(c),all=c.r0&&c.r1,none=!c.r0&&!c.r1;
+  if(s.aim==='both'&&none)return 'You gave up a request that would have worked, but setting both aside let the good orders through. They had to stay stuck.';
+  if(all)return o.stuck?'Nothing that could work was given up. The request that can never work was retried forever, so the line is just stuck.':'';
+  return o.stuck?(o.lost?'':'The worker is stuck on the first request, so it never reached the second one. Nothing that could work was given up.'):o.lost?'':'You retried what could pass and set aside what could not. That is the healthy setup: no work was lost and nobody was blocked.';
+ },
+};

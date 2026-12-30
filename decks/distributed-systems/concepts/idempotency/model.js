@@ -112,3 +112,19 @@ export function timeline(g,c){
   :failure+' '+(!c.show.includes('id')?'The shop reuses the same ID.':!c.show.includes('save')?'The bank saves the ID and charge together.':'Watch the IDs and charges.');
  return steps(r,task?task.solved(c,c):r.charges===1,first,events);
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>pay(c).charges!==1?''
+  :c.id!=='same'?'This crash did no harm. But after a lost reply, the retry carries a new ID, so the bank takes it for a new payment and charges again.'
+  :c.save==='charge'?'The lost reply did no harm. But if the bank crashes after charging and before saving the ID, the retry looks new and is charged again.'
+  :'The lost reply did no harm. But if the bank crashes after saving the ID and before charging, the retry is skipped and nobody pays.',
+ break:(s,c)=>{
+  const n=pay(c).charges,undone='The charge and the ID are saved together, so the crash undid both. ';
+  if(s.aim==='never')return n===2?'The customer paid twice, not zero times. The bank charged, crashed before saving the ID, then charged the retry too.'
+   :c.fault==='reply'?'The bank finished its work and only the reply got lost. The customer was charged, and the retry was skipped.'
+   :undone+'The retry then charged the customer once.';
+  return !n?'The bank saved the ID, then crashed before charging. The retry was skipped, so the customer paid nothing, not twice.'
+   :c.fault==='reply'?'The bank saved the ID before the reply was lost. The retry carried the same ID, so it was not charged again.'
+   :undone+(c.id==='new'?'Only the retry charged, so the new ID did no harm.':'The retry charged once, as it should.');
+ },
+};

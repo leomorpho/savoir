@@ -101,3 +101,17 @@ export function board(g,ui,s,{onChange=()=>{},open=false,attempt=null}={}){
  }
  reset();return {set,run};
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ gate:(s,c)=>{
+  if(c.choices.includes(-1))return 'Some saves have no decision yet. The store must accept or reject every save that reaches it.';
+  const es=trace(s),i=es.findIndex((e,n)=>(e.accept?1:0)!==c.choices[n]),e=es[i],t=e.token,old=i?es[i-1].stored:0;
+  if(!e.accept)return 'You accepted '+t+' after the store already had '+e.stored+'. A worker with an older lock then overwrites newer work.';
+  return !i?'The store was empty, so nothing was newer than '+t+'. Rejecting it throws away good work.'
+   :t===old?'You rejected a second save numbered '+t+'. It comes from the same lock holder, not an older one, so that work is lost for no reason.'
+   :'You rejected '+t+', which is higher than the '+old+' the store had. It comes from a newer lock holder, whose work is now lost.';
+ },
+ race:(s,c)=>c.pause<0?'Nothing was delayed, so the saves arrived in the order the locks were given. No older save landed on newer work.'
+  :s.transient?'The delayed save arrived last and stayed. The question asks for a short overwrite that the newest holder’s save then repairs.'
+  :'The old save did overwrite newer work, but the newest save arrived after it and repaired the record. The damage did not last.',
+};

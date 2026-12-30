@@ -74,7 +74,7 @@ def cards_test(new_page, cards, themes):
                 s = p.evaluate("DistributedSystems.status()")
                 assert s["text"] and "undefined" not in s["text"], s
                 if scene:
-                    want = "Not answered" if right is None else "Correct" if right else "Not quite"
+                    want = "Not answered" if right is None else "Correct" if right else "Incorrect"
                     assert p.locator(".verdict").inner_text() == want, (item, want)
                     assert s["good"] and s["of"] == (2 if right is False else 1), (item, s)
                     assert p.locator(".why").count() == 2 and p.locator(".expl").count() == p.locator(".opt").count()
@@ -219,9 +219,9 @@ def model_test(new_page, cards, themes):
                 p.evaluate("window.__mcatState=null")   # AnkiMobile can open the back as a fresh page
             p.evaluate(SHOW, a)
             v = p.locator(".verdict").inner_text()
-            assert v == {"right": "Correct", "wrong": "Not quite", "untouched": "Not answered"}[mode], (item, mode, v)
+            assert v == {"right": "Correct", "wrong": "Incorrect", "untouched": "Not answered"}[mode], (item, mode, v)
             p.wait_for_function("()=>/The order (went through|is lost)/.test(document.querySelector('.labout').textContent)", timeout=20000)
-            assert p.locator(".labwhy").count() == 1 and p.locator(".labslot .settings>*").count() in (1, 2)
+            assert p.locator(".labwhy").count() == (2 if mode == "wrong" else 1) and p.locator(".labslot .settings>*").count() in (1, 2)
             assert p.locator(".labbtns").count() == (1 if mode == "wrong" and item != "retry-find" else 0)
             assert p.locator(".why").count() == 1, "one reason, then In practice"
             if item == "retry-fix":
@@ -230,7 +230,7 @@ def model_test(new_page, cards, themes):
                 marks = [p.locator(".labgoals ." + c).count() for c in ("yes", "no")]
                 assert marks == [3, 0] if mode == "right" else marks[1] > 0 if mode == "wrong" else marks == [0, 0], (mode, marks)
             if mode == "wrong" and item != "retry-find":
-                p.get_by_text("Your setup").tap()
+                p.locator(".labbtns").get_by_text("Your setup").tap()
                 p.wait_for_function("()=>/The order (went through|is lost)/.test(document.querySelector('.labout').textContent)", timeout=20000)
             fits()
             if turn < 4 or (mode == "wrong" and item == "retry-fix"):

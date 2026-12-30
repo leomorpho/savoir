@@ -7,7 +7,7 @@ export function simulate(c){
  return {ok:narrow,text:narrow?'One contiguous narrow range':'Matches scattered under leading values',narrow};
 }
 const spec={"controls": [["Index order", ["time then group", "group then time", "ID then time"]], ["Search", ["group and time", "time across groups", "ID and time"]]], "button": "Run", "real": "Choose column order from actual equality and range filters, rather than the order of words in the query."};
-spec.tasks={fix:{q:s=>`Narrow the search to one contiguous range for ${s.v===0?"one group in a time range":"one ID in a time range"}.`,ok:(r,c)=>{const s=c;return c.b===(s.v===0?0:2)&&c.a===(s.v===0?1:2)},why:s=>`Put the equality column first, then the range column. Reversing them spreads groups across the time range.`},break:{q:s=>`Make a search inspect the whole example index despite containing both requested columns. Search one group and a time range; lead with ${s.v===0?"time":"ID"}.`,ok:(r,c)=>{const s=c;return c.b===0&&c.a===(s.v===0?0:2)},why:s=>`The wanted group is not a leading equality prefix. Its matches are scattered in the selected ordering.`}};
+spec.tasks={fix:{q:s=>`Narrow the search to one contiguous range for ${s.v===0?"one group in a time range":"one ID in a time range"}.`,ok:(r,c)=>{const s=c;return c.b===(s.v===0?0:2)&&c.a===(s.v===0?1:2)},why:s=>`Put the equality column first, then the range column. Reversing them spreads groups across the time range.`},break:{q:s=>s.v===0?`Make a search inspect the whole example index despite containing both requested columns. Search one group and a time range; lead with time.`:`Make a search inspect the whole example index. Search one group and a time range, using an index that leads with ID.`,ok:(r,c)=>{const s=c;return c.b===0&&c.a===(s.v===0?0:2)},why:s=>`The wanted group is not a leading equality prefix. Its matches are scattered in the selected ordering.`}};
 export const {tasks,figures,button,result,controls}=experiment(spec,simulate);
 // ---scene
 // Each book is one index entry: height = time, colour = group (a white band marks an ID). The frame is the reader.
@@ -48,3 +48,15 @@ async function act(k,c,{shelf,match}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{const t=s.v===0?0:2,who=s.v===0?'group':'ID';
+  if(c.b!==t)return (simulate(c).narrow?'That gave one narrow range, but for a different search. ':'You ran a different search. ')+'The question asks about one '+who+' in a time range.';
+  if(c.a===0)return 'Time comes first, so entries for the one '+who+' are spread all through the time range, mixed with all the others.';
+  return 'This index has no '+(s.v===0?'group':'ID')+' in front to jump to, so the wanted entries stay scattered under '+(c.a===1?'the groups.':'the IDs.')},
+ break:(s,c)=>{
+  if(c.b!==0)return (simulate(c).narrow?'This search got one narrow range, so nothing broke. ':'This is a different search. ')+'The question asks to search one group and a time range.';
+  if(c.a===1)return 'With group first, the search went straight to the group and read one narrow range. The failure did not happen.';
+  if(c.a===2)return 'The matches were scattered, but this index does not even hold the group. The question asks you to lead with time.';
+  return 'The matches were scattered, but this index leads with time. This round asks you to lead with ID.'},
+};

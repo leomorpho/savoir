@@ -82,3 +82,12 @@ export function timeline(g,c){
  const ok=c.task==='fix'?tasks.fix.solved(c,c):!r.lost.length&&c.task!=='lose';
  return steps(r,ok,first,events,1000);
 }
+// What went wrong with one wrong setup, for the box on the back. Empty: the last sentence of the run says it.
+export const miss={
+ lose:(s,c)=>{
+  if(c.merge==='both')return 'Both carts were kept and someone is asked to choose. Nothing disappeared, and it was not silent.';
+  if(c.merge==='item')return 'The two different items were combined, so the later edit stayed whatever the clocks said.';
+  return c.skew<0?'With the clocks in agreement, the later edit got the later time and won. The earlier edit was lost instead.'
+   :'The fast clock is in the region that edited later, so its time is later still. The earlier edit was lost instead.';
+ },
+};

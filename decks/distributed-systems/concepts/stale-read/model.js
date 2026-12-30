@@ -62,3 +62,19 @@ export function timeline(g,c){
  const task=tasks[c.task];
  return steps(r,task?task.solved(c,c):good,first,events,1300);
 }
+// What went wrong with one wrong setup, for the box on the back. Empty: the last sentence of the run says it.
+export const miss={
+ repair:(s,c)=>{
+  const r=simulate({...c,mode:s.mode,v:s.v});
+  if(!r.available)return '';
+  if(c.a===0)return r.gate?'The version check blocked the old copy, but the lagging follower made you wait. You wanted your version right away.'
+   :'The lagging follower did not have your save yet, and nothing checked the version, so it handed you the old one.';
+  return !s.v&&c.a===1&&c.b===0?'No version check was made, and the leader did the work although the caught-up follower already had your change.':'';
+ },
+ adapt:(s,c)=>{
+  const r=simulate({...c,mode:s.mode,v:s.v});
+  if(!r.available)return '';
+  if(c.a===0)return 'The version check made the lagging copy wait until it had your save, so the old version never came back.';
+  return 'This copy already had your save, so it returned the new version. Only a copy that is behind can return the old one.';
+ },
+};

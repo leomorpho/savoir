@@ -7,3 +7,12 @@ export const figures={main:{...tasks.fix.make(()=>0),task:undefined}};
 export const button="Run the later read";
 export const result=outcome;
 export const board=(g,ui,s,o)=>draw(spec,c=>{const r=simulate(c);if(c.task){r.ok=tasks[c.task].solved(c,c);r.message=(r.ok?'Goal met: ':'Goal missed: ')+r.message}return r},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>c.view===1?(c.source===0?'The report mixed one balance from before the transfer with one from after it, and it was read from the copy, not the server.':'The report took one balance from before the transfer and one from after it, so the money does not add up.')
+  :c.source===0?'The report is complete but old: the lagging copy had not received the transfer, so both balances are from before it.'
+  :'The report is current and complete, but it waited for the copy. The question asks to read directly from the current server.',
+ compare:(s,c)=>c.view===1?'Half of the transfer showed and half did not. No order of taking turns gives that, so it is not allowed under serializability.'
+  :c.source===1?'The current server already had the transfer, so the report was up to date. Nothing stale was shown.'
+  :'The reader waited until the copy caught up, so the report included the transfer. Nothing stale was shown.',
+};

@@ -64,3 +64,14 @@ export function timeline(g,c){
  const task=tasks[c.task];
  return steps(r,task?task.solved(c,c):r.recorded&&r.stable&&r.exec,first,events,1250);
 }
+// What went wrong with one wrong setup, for the box on the back. Empty: the last sentence of the run says it.
+export const miss={
+ repair:(s,c)=>{
+  const r=simulate({...c,mode:s.mode,v:s.v});
+  if(!r.exec)return 'The new worker skipped the actions, so the second one never ran and the plan was left half done.';
+  if(!r.recorded)return (c.a===2?'Only the prompt was saved':'Nothing was saved')+', so the model was asked again. It chose other actions, which ran on top of the first one.';
+  if(!r.stable)return 'The plan was saved, but the retry used a new ID. The receiver could not spot the repeat and did the first action twice.';
+  return !s.v&&c.b===1?'The plan finished, but this action is safe to repeat, so matching IDs add nothing. The question asks for no unneeded IDs.':'';
+ },
+ adapt:(s,c)=>c.b===2?'The new worker skipped the actions, so nothing was sent again and nothing happened twice.':'',
+};

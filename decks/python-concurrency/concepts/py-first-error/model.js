@@ -8,3 +8,24 @@ export const figures={trace:{mode:0,policy:0,variant:0}};
 export const button='Run';
 export const result=outcome;
 export const board=render({controls:[["Child scope", "mode", ["gather default", "Collect errors", "TaskGroup"]], ["Sibling behavior", "policy", ["Cooperative", "Swallows cancel", "Already done"]]],lanes:["Child A", "Child B", "Caller"]},simulate);
+
+// What went wrong with one wrong setup, for the box on the back.
+// The sibling is useless and must be stopped and waited for.
+const stopIt=c=>{
+ if(c.policy===2)return c.mode===2?'The sibling had already finished, so the group had nothing to cancel. The case is about a sibling that is still at work.'
+  :'The sibling had already finished, so nothing was there to stop. This way of grouping would not cancel a working one either.';
+ if(c.mode===0)return 'The error reached the caller at once while the sibling kept running. Nobody told it to stop and nobody waited for it.';
+ if(c.mode===1)return 'The caller got every outcome, but nothing cancelled the sibling. It did its useless work to the very end.';
+ return 'The group asked the sibling to stop, but it swallowed the request and ran to the end. The caller had to wait for all that work.';
+};
+// The sibling matters and must be left to finish.
+const keepIt=c=>{
+ if(c.policy===2)return 'The sibling had already finished, so there was no running work to wait for or leave alone. The case needs one still at work.';
+ if(c.mode===0)return 'The error reached the caller at once while the sibling was still running. Its outcome was never collected.';
+ return c.policy===1?'The group told the sibling to cancel. It only went on because it ignored that request, and this job must not be cancelled at all.'
+  :'The group cancelled the sibling as soon as the other child failed. Its result was lost, but this job had to be left to finish.';
+};
+export const miss={
+ stop:(s,c)=>s.variant?keepIt(c):stopIt(c),
+ collect:(s,c)=>s.variant?stopIt(c):keepIt(c),
+};

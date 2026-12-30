@@ -82,3 +82,14 @@ export function timeline(g,c){
   }
  ],1150);
 }
+// What went wrong with one wrong setup, for the box on the back. Empty: the last sentence of the run says it.
+export const miss={
+ fix:(s,c)=>{
+  const k=round(c),r=leave(k);
+  if(r.cal)return 'Ward A keeps a doctor, but one row for the whole hospital also makes Cal on ward B start over for no reason.';
+  if(r.onCall)return '';
+  return s.show.includes('row')?'Each doctor wrote only their own row, so nothing made them meet. Both counted two doctors and both left ward A.'
+   :k.lock==='own'?'Each locked only their own row, so neither had to wait. Both counted two doctors and both left ward A.':'';
+ },
+ break:(s,c)=>round(c).order==='turns'?'The requests came one after the other, so Ben counted after Ann had left, saw he was alone and stayed on call.':'',
+};

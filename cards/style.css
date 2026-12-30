@@ -32,6 +32,7 @@
 .still{cursor:pointer}
 /* the lesson styles its pictures (frame, background, margins); a still is not one of them */
 #qa .labstage img,.labstage img{all:unset!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;display:block!important}
+.verdict-box .labwhy{margin-top:10px;line-height:1.5}.verdict-box .labwhy .labpart{margin:0}
 .labgoals{margin:8px 0 0!important;padding:0!important;list-style:none!important;font-size:16px;line-height:1.4;color:var(--fg)}.labgoals li{display:flex;gap:8px;margin-top:5px}
 .labgoals li:before{content:'•';width:1em;flex-shrink:0;text-align:center;color:var(--fg-3)}
 .labgoals .yes:before{content:'✓';color:var(--ok);font-weight:700}.labgoals .no:before{content:'✗';color:var(--bad);font-weight:700}

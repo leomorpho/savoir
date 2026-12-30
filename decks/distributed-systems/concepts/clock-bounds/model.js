@@ -72,3 +72,18 @@ async function act(k,c,{bands,now,e,t}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+const blurred=c=>(c.v0?'Even narrow clocks are off by up to 1, and the events are only 1 apart. Their ranges overlap'
+  :c.v1?'The events are 6 apart, but each clock is off by up to 5. Their ranges overlap'
+  :'Each clock is off by up to 5 and the events are only 1 apart. Their ranges overlap')
+ +(c.v2?', and waiting cannot change that.':', and it was confirmed at once.');
+export const miss={
+ fix:(s,c)=>c.v0&&c.v1?'The ranges are separate, so A came before B. But it was confirmed at once, while A’s time may still be in the future on another clock.':blurred(c),
+ break:(s,c)=>c.v0&&c.v1?'Narrow clocks and events 6 apart give ranges that do not touch, so the order was clear. Nothing stayed unordered.'
+  :s.variant===0?(!c.v0?(c.v1?'The order stayed unknown, but with wide clocks. The question asks about narrower clocks and events close together.'
+      :'The events did stay unordered, but with wide clocks. The question asks to show this even after the clocks are made narrower.')
+    :'The ranges did overlap, but the confirmation waited out the clock error. The question asks to confirm immediately.')
+  :!c.v1?(c.v0?'The order stayed unknown, but the events were close and the clocks narrow. The question asks for far apart events and wide error.'
+    :'Wide ranges did overlap, but the events were close. The question asks to show that even a long gap is not enough.')
+  :'The far apart events stayed unordered, but the confirmation waited out the clock error. The question asks to confirm immediately.',
+};

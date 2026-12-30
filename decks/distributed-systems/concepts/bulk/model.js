@@ -100,3 +100,7 @@ export function timeline(g,c){
     +(c.busy>=0?' '+names[c.busy]+' gets twice the calls.':' Watch what happens to the other services.');
  return steps(r,ok,first,events,520);
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ find:(s,c)=>c.pick==null?'No service is chosen yet. Look for the one whose calls never come back, so their workers are never free again.':'',
+};

@@ -73,7 +73,7 @@
    "id": "use-evidence-hands-adapt",
    "type": "qa",
    "task": "adapt",
-   "q": "Keep the necessary rule and exception present, yet make them difficult to use among loose matches. Alternate situation: Put evidence near the question but remove the exception needed to decide this purchase.",
+   "q": "Keep the necessary rule and exception present, yet make them as hard to find as you can among loose matches. Alternate situation: Put evidence near the question but remove the exception needed to decide this purchase.",
    "a": "Having the needed passage somewhere in context does not make it easy to use. Good placement cannot repair a passage that lost a necessary exception.",
    "why": "Having the needed passage somewhere in context does not make it easy to use.",
    "see": "The prompt is a row of pages that ends at the question. Change which pages go in and whether the key page sits buried in the middle or next to the question. Loose matches crowd the row and turn amber, a cut exception leaves an empty frame and a red answer, and a buried page fades among the rest."

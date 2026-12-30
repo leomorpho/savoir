@@ -71,3 +71,10 @@ export function timeline(g,c){
   }
  ],1300);
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>s.caseId===1&&c.x&&c.y?'The model asked and your program ran the call, so the private file reached the mailbox. Nothing stopped the request.':'',
+ adapt:(s,c)=>!(c.x&&c.y)?''
+  :s.caseId===2?'The model made a real send call and your program ran it, so the email arrived. The reply had to be words only, with an empty mailbox.'
+  :'The model asked and your program ran the call, so the email arrived. Your program had to stop the request and keep the mailbox empty.',
+};

@@ -91,3 +91,19 @@ export function timeline(g,c){
   }
  ],1100);
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{
+  const r=week(c);
+  if(r.stuck||r.lost||c.workers<=fewest(c))return '';
+  return c.mode==='saved'?'Nothing is lost, but saved waits take no place, so '+c.workers+' workers are more than needed for the new orders.'
+   :'Nothing is lost, but '+c.waits+' waits fill only '+c.waits+' places. '+c.workers+' workers are more than needed to keep one place free.';
+ },
+ break:(s,c)=>{
+  const r=week(c);
+  if(s.want==='lost')return c.mode==='saved'?'The waits were saved on disk, so the workers loaded them again after the restart. No wait was lost.'
+   :r.stuck?'The restart did lose waits, but before it they filled every place. New orders were blocked, which the task rules out.':'';
+  return c.mode==='saved'?'Saved waits take no place on a worker, so every place stays free and new orders can start.'
+   :'The '+r.held+' waits take only '+r.held+' of '+r.places+' places, so new orders still find a free one.';
+ },
+};

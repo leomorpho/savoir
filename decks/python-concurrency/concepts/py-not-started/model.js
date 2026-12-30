@@ -8,3 +8,21 @@ export const figures={trace:{mode:0,policy:0,variant:0}};
 export const button='Run';
 export const result=outcome;
 export const board=render({controls:[["Start", "mode", ["Discard calls", "Keep coroutines", "Schedule tasks"]], ["Finish caller", "policy", ["Return", "Await both", "Yield only"]]],lanes:["Job A", "Job B", "Caller"]},simulate);
+
+// What went wrong with one wrong setup, for the box on the back.
+function wrong(c){
+ if(c.mode===0)return c.policy===1?'The calls were thrown away, so there was nothing left to wait for. Neither download ran a single line.'
+  :'The calls were thrown away, so neither download ever ran a single line. The caller went on with no results.';
+ if(c.mode===1){
+  if(c.policy===0)return 'The coroutines were kept but never awaited, so neither download even started. The caller left with no results.';
+  if(c.policy===2)return 'Pausing once does not start a stored coroutine, because nothing scheduled it. Neither download ran.';
+  return 'Both finished, but each one started only when awaited. The second wait began after the first ended, so nothing overlapped.';
+ }
+ if(c.policy===0)return 'Both were scheduled, but the caller returned without waiting. Neither download was seen to finish and no result was collected.';
+ if(c.policy===2)return 'The caller paused only once, which lets the downloads begin but not end. It went on without their results.';
+ return 'Both finished, but you made them into tasks, which this case rules out. Their waits overlapped as a result.';
+}
+export const miss={
+ overlap:(s,c)=>wrong(c),
+ serial:(s,c)=>wrong(c),
+};

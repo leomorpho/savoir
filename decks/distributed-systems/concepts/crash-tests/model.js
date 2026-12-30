@@ -43,12 +43,12 @@ export const spec={
   "Expose a duplicate effect by crashing after the effect and retrying with a fresh ID. Include saved-history replay.",
   "Make tests look clean by crashing only after recording with fresh IDs, missing the dangerous window."
  ],
- "fixWhy": "Crash between effect and record, retry with a stable ID, and replay saved histories. Fresh success-path runs do not cover either failure mode.",
+ "fixWhy": "Crash between effect and record and replay saved histories. There a fresh ID exposes the duplicate and a stable ID makes recovery safe. Clean runs of new work show neither.",
  "breakWhy": "A crash outside the gap may pass despite a duplication bug. A crash after the effect exposes it; new runs alone also miss incompatibility with old recorded decisions.",
  "real": "Crash in the effect-record gap, test retries with stable IDs, and replay saved histories through new code."
 };
 spec.run=simulate;
-spec.breaks=(r,c)=>c.variant===0?c.v0===1&&c.v1===0&&c.v2===1:c.v0===2&&c.v1===0&&c.v2===1;
+spec.breaks=(r,c)=>c.variant===0?c.v0===1&&c.v1===0&&c.v2===1:c.v0===2&&c.v1===0;
 const model=traceModel(spec);
 export const {tasks,figures,button,result,settings,controls}=model;
 // One run as two stepping stones, the test's crash wedge at the chosen gap, and an old history held against the new code.
@@ -95,3 +95,26 @@ async function act(k,c,{stones,you,hist,wedge}){
  return done(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{
+  if(c.v0!==1)return c.v0?'The crash came after the record was saved, so the restart saw the work as done. The risky moment was never tested.'
+   :'The crash came before anything happened, so the retry did the work once. The risky moment was never tested.';
+  if(c.variant)return !c.v1?'The retry used a new ID, so the email was sent twice. That is not safe recovery.'+(c.v2?'':' Old saved histories were not replayed either.')
+   :'The stable ID gave one email, but only new runs were tested. Code that breaks old saved histories would still pass.';
+  if(c.v1)return 'The stable ID stopped the second charge, so no duplicate could show.'+(c.v2?' This question asks the test to expose one.':' Old saved histories were not replayed either.');
+  return 'The test did show a double charge, but only new runs were tested. Code that breaks old saved histories would still pass.';
+ },
+ break:(s,c)=>{
+  if(c.variant===0){
+   if(c.v0!==1)return c.v0?'The crash came after the record was saved, so the restart did not charge again. No duplicate appeared.'
+    :'The crash came before the charge, so the retry charged just once. No duplicate appeared.';
+   return c.v1?'The retry used the same ID, so the second charge was stopped. No duplicate appeared.'
+    :'The double charge appeared, but only new runs were tested. The question also asks to replay saved histories.';
+  }
+  if(c.v0===0)return 'The crash came before the email, so it never touched the finished record. The question asks to crash only after recording.';
+  if(c.v0===1)return c.v1?'The crash fell between the email and the record, so the risky moment was tested. The question asks for tests that miss it.'
+   :'The crash fell between the email and the record, and the email went out twice. The tests did not look clean.';
+  return 'The tests looked clean, but with a stable ID there was no bug to miss. The question asks for new IDs on each try.';
+ },
+};

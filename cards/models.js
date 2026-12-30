@@ -28,7 +28,7 @@ for(const id of fs.readdirSync(dir)){
  for(const f in figures)loose('lesson',lesson.replace(/^!\[.*$/gm,''),figures[f]);
  for(const [text,ok] of claims)if(ok!==true)fail(id,'the model does not do what the lesson says:',text);
  for(const [name,t] of Object.entries(tasks)){
-  const seen=new Set(),answers=new Set();
+  const seen=new Set(),answers=new Set(),said=new Set();
   for(let n=0;n<400;n++){
    const s=t.make(rng(n*7919+13)),k=JSON.stringify(s);
    if(seen.has(k))continue;
@@ -42,8 +42,14 @@ for(const id of fs.readdirSync(dir)){
    if(!goals.every(g=>g.ok({...s,...a})))fail(id,name,'its answer misses a goal',k);
    if(/undefined|NaN|null|—/.test(t.q(s)+t.why(s)+t.real+goals.map(g=>g.t)))fail(id,name,'text',k);
    const all=settings(s),right=all.filter(c=>t.solved(s,{...s,...c})).length;
+   // miss[task](s, c) explains one wrong setup. The older layout only has a short label for a run, so it needs one for every wrong setup.
+   for(const c of all){const now={...s,...c};if(t.solved(s,now))continue;
+    const m=M.miss?.[name]?.(s,now);
+    if(!m){if(!M.timeline)fail(id,name,'no text in miss for a wrong setup',JSON.stringify(now));continue}
+    said.add(m);if(m.length<40||m.length>190||/undefined|NaN|null|—/.test(m))fail(id,name,'miss needs one or two short sentences:',m)}
    if(!right||right>all.length*.5)fail(id,name,right+' of '+all.length+' setups are right: too easy or impossible',k);
   }
+  if(!M.timeline&&said.size<2)fail(id,name,'different mistakes need different texts in miss');
   if(seen.size<2)fail(id,name,'always the same round');
   console.log((id+'/'+name).padEnd(28),'rounds',seen.size,'answers',answers.size);
  }

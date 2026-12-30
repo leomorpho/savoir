@@ -80,3 +80,17 @@ export function timeline(g,c){
   }
  ],1100);
 }
+// What went wrong with one wrong setup, for the box on the back. Empty: the last sentence of the run says it.
+export const miss={
+ fix:(s,c)=>{
+  const r=split(c);
+  if(!r.split)return 'No cable was cut, so the old leader still reaches everyone and goes on saving. It has to be cut off from most of the group.';
+  return c.rule==='silence'?'Under this election rule even a tiny group may decide, so the old leader goes on saving while the other side saves too.':'';
+ },
+ stuck:(s,c)=>{
+  const r=split(c);
+  if(!r.split)return 'No cable was cut, so all '+c.n+' nodes still reach each other and can save together.';
+  const big=Math.max(...r.sides.map(x=>x.nodes.length));
+  return 'This cut leaves '+r.sides.map(x=>x.nodes.length).join(' and ')+' nodes. '+big+' of '+c.n+' is more than half, so that side can still save.';
+ },
+};

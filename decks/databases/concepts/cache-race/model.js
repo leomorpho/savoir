@@ -53,3 +53,13 @@ async function act(k,c,{value,reader,writer,gate}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>c.b===2?'The reader brought back the new value, so there was no old copy to refuse. The problem is an old value arriving after the delete.'
+  :c.b===1?(c.a?'The old value arrived before the delete, so the delete removed it anyway. Your check never met a late reply.':'The old value arrived before the delete and was removed with it. A late reply would still get in, since every fill is accepted.')
+  :'The reply came after the delete and was accepted without any check. The old value is back in the cache.',
+ break:(s,c)=>c.b===2?'The reader carried the new value, so whatever got into the cache was up to date. Stale data needs a reader holding the old value.'
+  :c.b===1?'The old value was cached before the delete, so the delete removed it. To stay behind, it has to arrive after the delete.'
+  :c.a===1?'The old reply was late, but the generation check saw that a delete had happened since the read began and refused it.'
+  :'The old reply was late, but the version fence saw that its value was older than the update and refused it.',
+};

@@ -112,3 +112,17 @@ export function timeline(g,c){
   return {caption,ok:task?task.solved(c,c):!o.two&&!o.late};
  }};
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{
+  const o=dead(c);
+  if(paused(c).two||!o.late)return '';
+  return 'If '+A+' stops, '+B+' starts only at '+o.bStart+' min'+(o.bFrom?'':' and begins at part 1')+'. It ends at '+o.bDone+' min, after the '+s.due+' min deadline.';
+ },
+ break:(s,c)=>{
+  const o=job(c);
+  if(s.aim==='late')return B+' starts at '+o.bStart+' min, '+(o.bFrom?'from the last report':'at part 1')+', and ends at '+o.done+' min. That still meets the '+s.due+' min deadline.';
+  return c.fate==='die'?A+' stopped for good, so only '+B+' did the rest. Both do the job only if '+A+' pauses and wakes up.'
+   :A+' was silent for '+(c.pause+2)+' min, less than the '+limits[c.limit]+' min timeout. The monitor waited, so '+B+' got no job.';
+ },
+};

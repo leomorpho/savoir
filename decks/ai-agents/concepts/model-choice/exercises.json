@@ -70,8 +70,8 @@
    "type": "qa",
    "task": "adapt",
    "q": "Make a wrong record answer bypass fallback even though its model call completed successfully. Alternate situation: Show why a record-validity trigger cannot judge an open-ended interpretation sent to the smaller model first.",
-   "a": "The request returned successfully, so outage-only fallback never notices the wrong record. A record check cannot judge an open-ended interpretation; small-first has no reliable escalation signal here.",
-   "why": "The request returned successfully, so outage-only fallback never notices the wrong record.",
+   "a": "The call returned successfully, so a trigger that never looks at the record lets the wrong answer through. A record check cannot judge an open-ended interpretation; small-first has no reliable escalation signal here.",
+   "why": "The call returned successfully, so a trigger that never looks at the record lets the wrong answer through.",
    "see": "A small model and a tall, strong one stand side by side, with coins for what each call costs. Change what triggers the stronger model and which model gets the request first. An error alarm lets a flawed answer through, a record check sends a bad lookup up to the strong model, and starting strong piles up coins."
   }
  ]

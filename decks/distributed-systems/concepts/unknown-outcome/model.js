@@ -65,3 +65,29 @@ async function act(k,c,{you,gear,state}){
  const r=simulate(c);return {...r,ok:spec.rounds[c.mode||0].ok(c,r)};
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>{
+  const want=s.v?1:0;
+  if(c.b===1)return c.a===2?'Asking with the same ID is safe, but you set up work that is still running. '+(want?'Here the work had finished and only the reply was lost.':'Here the request never arrived.')
+   :want?'Asking with the same ID is safe, but you lost the request, so nothing was done. Here the work was saved and only the reply was lost.'
+   :'Asking with the same ID is safe, but you lost the reply after the work was done. Here the request never reached the service.';
+  if(c.b===2)return ['The caller gave up, so the work is never done. A timeout alone does not say what happened.',
+   'The caller gave up, but the work was already done. The caller now believes it failed.',
+   'The caller gave up while the work was still running. It can finish later without the caller knowing.'][c.a];
+  return ['The new ID did the job once only because the first request never arrived. The caller could not know that.',
+   'The work was already done, and the new ID looks like a new job to the service. It runs a second time.',
+   'The first job is still running, and the new ID starts a second one beside it. Both can take effect.'][c.a];
+ },
+ adapt:(s,c)=>{
+  const job=s.v?'booking':'payment';
+  if(c.b===1)return c.a===0?'Asking with the same ID is safe, but the request never arrived, so no '+job+' was running. The question is about one still at work.'
+   :'Asking with the same ID is safe, but this '+job+' had already finished and only the reply was lost. The question is about one still running.';
+  if(c.b===2)return c.a===2?'The '+job+' was still running when the caller gave up. It can go through later while the caller thinks it failed.'
+   :c.a===1?'The caller gave up, but the '+job+' had already finished. The question is about finding out on one that is still running.'
+   :'The caller gave up on a request that never arrived. The question is about finding out on a '+job+' that is still running.';
+  return c.a===2?'The first '+job+' is still running, and a new ID starts a second one beside it. The customer can get two.'
+   :c.a===1?'The '+job+' had already finished, and the new ID made a second one. The question is about one still running.'
+   :'The first request never arrived, so the new ID made just one '+job+'. The question is about one that is still running.';
+ },
+};

@@ -22,6 +22,13 @@ export function stage(canvas,labels){
  const flex=(o,s)=>{const was=o.userData.flex||1,w=Math.sqrt(was/s);o.scale.x*=w;o.scale.z*=w;o.scale.y*=s/was;o.userData.flex=s};
  const fly=(o,q)=>{if(motion.stretch)flex(o,motion.stretch(q));if(q>=1&&motion.land)tween(motion.landMs,q=>flex(o,motion.land(q)))};
  function tween(ms,fn){const k=token;return quiet(new Promise((res,rej)=>tweens.push({t0:now,ms,fn,res,rej,k})))}
+ // Move the clock to t and everything that waits for it.
+ function advance(t){
+  now=t;
+  const due=waits.filter(v=>v.t<=now);waits=waits.filter(v=>v.t>now);due.forEach(v=>v.res());
+  const act=tweens;tweens=[];
+  for(const v of act){const q=Math.min(1,Math.max(0,(now-v.t0)/v.ms));v.fn(q);if(q>=1)v.res();else tweens.push(v)}
+ }
  const api={
   C,group,box,put,mat,cam,view:canvas.parentElement,
   get now(){return now},get root(){return root},
@@ -55,13 +62,11 @@ export function stage(canvas,labels){
   at(e,y=0){const b=canvas.getBoundingClientRect(),p=new Vector3((e.clientX-b.left)/b.width*2-1,1-(e.clientY-b.top)/b.height*2,-1).unproject(cam),d=cam.getWorldDirection(new Vector3());return p.addScaledVector(d,(y-p.y)/d.y)},
   press:id=>taps.find(t=>t.id===id).fn(id),
   frame(t){
-   now=t;
    const w=canvas.parentElement.clientWidth;
    if(w!==size){size=w;r.setPixelRatio(Math.min(2,devicePixelRatio));r.setSize(w,Math.round(w/ASP),false);tags.forEach(place)}
-   const due=waits.filter(v=>v.t<=now);waits=waits.filter(v=>v.t>now);due.forEach(v=>v.res());
-   const act=tweens;tweens=[];
-   for(const v of act){const q=Math.min(1,Math.max(0,(now-v.t0)/v.ms));v.fn(q);if(q>=1)v.res();else tweens.push(v)}
-   r.render(scene,cam)},
+   advance(t);r.render(scene,cam)},
+  advance,
+  lost:()=>r.getContext().isContextLost(),
  };
  // From where to where the scene reaches now, from 0 (top of the board) to 1 (bottom). A label counts as two lines of text.
  function reach(){

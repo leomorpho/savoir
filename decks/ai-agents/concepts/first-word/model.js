@@ -63,3 +63,20 @@ async function act(k,c,{base,items,place,me}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+const part=x=>['More capacity only shortens the queue','A shorter prompt only shortens reading','A faster writer only shortens writing'][x];
+export const miss={
+ repair:(s,c)=>{
+  const {bottleneck,base}=stretches(s.caseId),t=base.map((n,i)=>i===c.x?1:n),first=t[0]+t[1],seen=c.y?first+1:first+t[2];
+  if(c.x===bottleneck)return 'The long wait was cut, but all text was held to the end. The first word showed at '+seen+' instead of '+(first+1)+'.';
+  return part(c.x)+', so the long '+(bottleneck===0?'queue':'reading')+' stayed. The first word showed at '+seen+(c.y?'.':', once all was written.');
+ },
+ adapt:(s,c)=>s.caseId===2
+  ?(c.x===0?'The queue was worked on, but all text was held until writing ended. This case asks for chunks to show early.'
+   :c.x===1?(c.y?'Chunks came early and writing stayed slow, but the change went to the prompt. This case asks for a change to the queue.'
+     :'The change went to the prompt, not the queue, and no text showed until the slow writing was done.')
+   :'A faster writer cut the slow writing itself. This case leaves writing slow and puts the change on the queue.')
+  :c.x===2?'The reading stayed long, but chunks were streamed. This case asks that the user sees only the finished answer.'
+  :c.x===1?'A shorter prompt cut reading from 8 to 1, so the long delay was fixed. This case asks for a change that fails to fix it.'
+  :'Reading stayed long, but the change was more capacity. This case asks to show that a faster writer does not help.',
+};

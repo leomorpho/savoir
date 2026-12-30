@@ -53,3 +53,21 @@ async function act(k,c,{hits,chip,slot,seeker,fresh}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>c.b===0?(c.a===0?'Only one part was searched, so two orders were missed. Orders are split by customer, so one product can be in any part.'
+    :c.a===1?'The query read one part and never used the shared index, so two of the three orders were missed.'
+    :'The query read one part and missed two orders. Writes were also coordinated for a shared index that was never used.')
+  :c.b===1?'All orders were found, but each write also had to update the shared index in one step. The question forbids that.'
+  :c.a===0?'There is no shared index to follow, only one inside each part. The routed search found none of the orders.'
+  :c.a===1?'The shared index is updated later, so the new order was not in it yet. The search found only 2 of 3.'
+  :'The index found all three, but only because each write updated it in one step across partitions. The question forbids that.',
+ adapt:(s,c)=>c.b===0?(c.a===2?'The index is always up to date, but the query read one part instead of following it. Two orders were missed.'
+    :c.a===1?'The query read one part and missed two orders. The shared index is also updated late, so it lacks the new order.'
+    :'The query read one part and missed two orders. There is also no shared index that could send the search to the right places.')
+  :c.b===1?(c.a===2?'All orders were found and the index was ready, but the query still asked every part instead of using one routed search.'
+    :c.a===1?'All orders were found by asking every part. That is not one routed search, and the shared index is still updated late.'
+    :'All orders were found, but by asking every part. With an index inside each part only, nothing can route the search.')
+  :c.a===0?'There is no shared index to route the search, only one inside each part. It found none of the orders.'
+  :'The search was routed, but the index is updated later and did not hold the new order yet. It found only 2 of 3.',
+};

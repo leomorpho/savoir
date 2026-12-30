@@ -1,7 +1,7 @@
 import {C} from '../../../../cards/stage.js';
 import {staged} from '../../../../cards/act.js';
 import {interactive} from '../../board.js';
-export const spec={"controls": [{"label": "Prompt payload", "values": ["Full history", "Relevant history", "Answer only"]}, {"label": "Output budget", "values": ["Visible only", "Visible + reasoning"]}], "cases": [{"q": "A short answer follows a long chat; keep needed context and include all generated output in the estimate.", "answer": [1, 1], "why": "Trim irrelevant history, keep needed context, and count reasoning as well as visible output."}, {"q": "Audit the actual expensive call, including the full history that was resent and all generated output.", "answer": [0, 1], "why": "The actual call includes full input and reasoning, even when its visible answer is short."}, {"q": "Produce a deceptively low estimate for an actual full-history call whose visible answer is short.", "answer": [0, 0], "why": "The visible answer omits billed reasoning, so this estimate understates the call.", "shown": "Estimate misses the hidden reasoning"}, {"q": "Make input look cheapest by losing required evidence, while accounting honestly for generated work.", "answer": [2, 1], "why": "Removing required evidence lowers input cost but makes the task unsupported.", "shown": "Cheap input, but evidence lost"}], "real": "Inspect usage for the entire call. Less visible text does not imply less work or a lower bill.", "counterexample": true};
+export const spec={"controls": [{"label": "Prompt payload", "values": ["Full history", "Relevant history", "Answer only"]}, {"label": "Output budget", "values": ["Visible only", "Visible + reasoning"]}], "cases": [{"q": "A short answer follows a long chat; keep only the context it needs and include all generated output in the estimate.", "answer": [1, 1], "why": "Trim irrelevant history, keep needed context, and count reasoning as well as visible output."}, {"q": "Audit the actual expensive call, including the full history that was resent and all generated output.", "answer": [0, 1], "why": "The actual call includes full input and reasoning, even when its visible answer is short."}, {"q": "The real call sent the full history and gave a short visible answer. Make an estimate that counts all of that input but still looks too low.", "answer": [0, 0], "why": "The visible answer omits billed reasoning, so this estimate understates the call.", "shown": "Estimate misses the hidden reasoning"}, {"q": "Make input look cheapest by losing required evidence, while accounting honestly for generated work.", "answer": [2, 1], "why": "Removing required evidence lowers input cost but makes the task unsupported.", "shown": "Cheap input, but evidence lost"}], "real": "Inspect usage for the entire call. Less visible text does not imply less work or a lower bill.", "counterexample": true};
 // Pure rules: settings change the observed run, not just a verdict.
 export function outcome(c){const {x,y,caseId}=c;
 const audit=caseId%2===1,input=[120,40,5][x],output=y?35:5,grounded=x!==2,accurate=y===1,fit=audit?x===0:x===1;return {ok:grounded&&accurate&&fit,steps:['Input: '+input+' units read',y?'Output: 5 visible + 30 reasoning':'Estimate omits 30 reasoning units',x===2?'Needed evidence removed':'Context retained; '+(input+output)+' units counted'],end:!grounded?'Cheap but missing evidence':!accurate?'Short answer hid output cost':!fit?(audit?'Actual input undercounted':'Avoidable history resent'):'Input and output accounted for'};
@@ -58,3 +58,27 @@ async function act(k,c,{old,need,question,total}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>s.caseId===0?
+   (c.x===0?(c.y?'All output was counted, but the whole chat was sent again: 120 units of input where 40 were enough.'
+     :'The whole 120 units of chat were sent again, and the 30 hidden reasoning units were left out of the count.')
+   :c.x===1?'The history was trimmed well, but only the visible answer was counted. The 30 reasoning units are billed too: 75, not 45.'
+   :c.y?'All output was counted, but only 5 units of input were sent. Context the task needs was cut, so the answer has no support.'
+    :'Only 5 units of input were sent, so needed context was lost. The 30 hidden reasoning units were also left out.')
+  :(c.x===0?'All 120 units of input were counted, but only 5 of output. The call also billed 30 reasoning units: 155 in total, not 125.'
+   :c.x===1?(c.y?'You priced a trimmed chat, 75 units in total. The call you are checking sent the full history again: 155 units.'
+     :'This counts 45 units: a trimmed chat and the visible answer. The real call sent everything and reasoned too: 155 units.')
+   :c.y?'Input shows only 5 units, so this totals 40. The call you are checking sent all 120 units of history: 155 in total.'
+    :'This counts only 10 units. The real call sent the whole chat again and also billed hidden reasoning: 155 in total.'),
+ adapt:(s,c)=>s.caseId===2?
+   (c.x===0?'This counts all 155 units, so the estimate is honest. It had to look too low by missing the hidden reasoning.'
+   :c.y?'You cut the history but counted the reasoning. The case is a full-history call whose estimate misses the hidden work.'
+    :'The estimate is low, but you also cut the history. The call sent all of it, so only the reasoning should be missing.')
+  :c.x===0?(c.y?'The whole chat was sent, so no evidence was lost. Input was 120 units, the most costly choice and not the cheapest.'
+    :'The whole chat was sent, so input was not cheap and no evidence was lost. The reasoning was also left out of the count.')
+  :c.x===1?(c.y?'The needed context was kept, at 40 units of input. Nothing was lost, so the failure asked for did not happen.'
+    :'The needed context was kept, so nothing failed. The count also left out 30 reasoning units, so it is not honest.')
+  :'The evidence was lost as asked, but the count shows only 5 output units. It hides the 30 reasoning units.',
+};

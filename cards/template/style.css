@@ -103,9 +103,12 @@ hr.sep { border: 0; border-top: 1px solid var(--line); height: 0; margin: var(--
 .hint { margin-top: var(--s4); font-size: var(--fs-s); color: var(--fg-3); }
 .hint.notused { font-size: var(--fs-xs); }
 .hint.spent { visibility: hidden; }
-.hint.verdict { margin: var(--s4) 0 0; font-weight: 600; color: var(--fg-2); }
-.hint.verdict.allok, .hint.verdict.ok { color: var(--ok); }
-.hint.verdict.bad { color: var(--bad); } .hint.verdict.none { color: var(--fg-3); }
+/* right or wrong, to be seen at a glance */
+.verdict-box { margin: var(--s4) 0 0; padding: 14px 16px; border-radius: 12px; border-left: 5px solid var(--fg-3); background: var(--accent-bg); }
+.verdict-box .verdict { font-size: 22px; line-height: 1.25; font-weight: 700; color: var(--fg-2); }
+.verdict-box.ok { border-color: var(--ok); background: var(--ok-bg); } .verdict-box.ok .verdict { color: var(--ok); }
+.verdict-box.bad { border-color: var(--bad); background: var(--bad-bg); } .verdict-box.bad .verdict { color: var(--bad); }
+.verdict-box.ok .verdict:before { content: '✓ '; } .verdict-box.bad .verdict:before { content: '✗ '; }
 .hint.revealed { margin: 0; padding: var(--s3) var(--s4); border: 1px solid var(--line); border-radius: var(--r2); background: var(--surface);
   color: var(--fg-2); line-height: 1.5; }
 

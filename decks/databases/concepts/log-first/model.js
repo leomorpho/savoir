@@ -7,7 +7,7 @@ export function simulate(c){
  return {ok:recovered,text:recovered?'Confirmed change restored':'Confirmed change lost',recovered,table};
 }
 const spec={"controls": [["Before confirmation", ["memory only", "flush log", "flush log and table"]], ["After confirmation", ["crash", "checkpoint then crash", "delete log then crash"]]], "button": "Run", "real": "Retain log records until a durable checkpoint contains their changes. Recovery needs one durable source."};
-spec.tasks={fix:{q:s=>`Recover a confirmed change while leaving the table page unwritten at confirmation. ${s.v===0?"Crash immediately":"Checkpoint before the crash"}.`,ok:(r,c)=>{const s=c;return c.a===1&&c.b===s.v},why:s=>`A durable log can reconstruct an unwritten table page. A checkpoint moves the recovery work into the table file.`},break:{q:s=>`Lose a confirmed change by ${s.v===0?"confirming from memory and crashing":"flushing the log, then deleting it before a checkpoint and crashing"}.`,ok:(r,c)=>{const s=c;return s.v===0?c.a===0&&c.b===0:c.a===1&&c.b===2},why:s=>`Until a durable table page contains the change, its log record is the recovery source.`}};
+spec.tasks={fix:{q:s=>`Make a change safe from the moment it is confirmed, without writing its table page before then. ${s.v===0?"Crash immediately":"Checkpoint before the crash"}.`,ok:(r,c)=>{const s=c;return c.a===1&&c.b===s.v},why:s=>`A durable log can reconstruct an unwritten table page. A checkpoint moves the recovery work into the table file.`},break:{q:s=>`Lose a confirmed change by ${s.v===0?"confirming from memory and crashing":"flushing the log, then deleting it before a checkpoint and crashing"}.`,ok:(r,c)=>{const s=c;return s.v===0?c.a===0&&c.b!==1:c.a===1&&c.b===2},why:s=>`Until a durable table page contains the change, its log record is the recovery source.`}};
 export const {tasks,figures,button,result,controls}=experiment(spec,simulate);
 // ---scene
 // Everything in front of the power line is lost when the lights go out; the log and the table behind it stay.
@@ -49,3 +49,20 @@ async function act(k,c,{memory,change,me}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{
+  if(c.a===0)return c.b===1?'The change survived only because a checkpoint ran in time. It was confirmed from memory alone, so an earlier crash would lose it.'
+   :'You confirmed while the change was only in memory. The crash wiped memory, and no log or table page on disk had a copy.';
+  if(c.a===2)return 'The change survives, but the table page was written before the confirmation. The task says to leave that page unwritten then.';
+  if(c.b===2)return 'The log was deleted before the table had the change. After the crash there was no copy left on disk.';
+  return s.v===0?'The change survived, but a checkpoint ran first. The task is a crash right after confirmation, with only the log to recover from.'
+   :'The log restored the change, but the machine crashed before any checkpoint. The task asks for a checkpoint first, then the crash.';},
+ break:(s,c)=>{
+  if(c.a===2)return 'The table page was already on disk before the confirmation. After the crash the change was still there.';
+  if(c.b===1)return 'The checkpoint wrote the change into the table on disk before the crash. Nothing confirmed was lost.';
+  if(s.v===0)return c.b===0?'The log was on disk, so the change was rebuilt after the crash. Nothing was lost.'
+    :'The change was lost, but only because the log was deleted. The task is to confirm from memory alone and crash.';
+  return c.a===0?'The change was lost, but no log was ever flushed. The task is to flush the log first and then delete it too early.'
+   :'The log stayed on disk, so the change was rebuilt after the crash. Nothing was lost.';},
+};

@@ -7,3 +7,23 @@ export const figures={trace:{mode:0,policy:0,variant:0}};
 export const button='Run';
 export const result=outcome;
 export const board=render({controls:[["Task owner", "mode", ["None", "Strong set", "TaskGroup"]], ["Completion policy", "policy", ["Ignore", "Check callback", "Drain owned jobs"]]],lanes:["Background", "Owner", "Main"]},simulate);
+
+// What went wrong with one wrong setup, for the box on the back.
+const gone=c=>c.policy===2?'Nothing owned the job, so waiting for owned jobs waited for nothing. It could vanish halfway and its error was lost.'
+ :c.policy===1?'Nothing kept the task, so there was no owned job to watch. It could vanish halfway and nobody would hear of its error.'
+ :'Nothing kept a reference to the task, so it could vanish halfway. Nobody waited for it or looked for its error.';
+// The server answers the request at once and keeps the job.
+const server=c=>c.mode===0?gone(c)
+ :c.mode===2?'The task group kept and checked the job, but made the request wait until the job ended. The request had to return at once.'
+ :c.policy===0?'The set kept the task alive, but nobody looked at how it ended. A failure would go unread.'
+ :'The task was kept and checked, but the request waited for the job to end. The request had to return at once.';
+// The script ends: main must wait for the job.
+const script=c=>c.mode===0?gone(c)
+ :c.policy===0?'The set held the task, but nobody waited or checked. The script could exit with the job unfinished and its error unread.'
+ :'The callback would read an error, but main did not wait. The script could exit while the job was still unfinished.';
+export const miss={
+ server:(s,c)=>s.variant?script(c):server(c),
+ exit:(s,c)=>s.variant?server(c)
+  :c.mode===1&&c.policy===2?'Waiting on the set does finish the job and read its error, but this case asks for a task group to own the job.'
+  :script(c),
+};

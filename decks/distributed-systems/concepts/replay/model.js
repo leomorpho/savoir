@@ -1,12 +1,16 @@
 import {C} from '../../../../cards/stage.js';
 import {staged} from '../../../../cards/act.js';
 import {network} from "../../network.js";
-export function simulate(c){const rebuild=c.a===1,next=c.v?c.b===1:c.b===0;
- const note=c.a===0?(next||c.mode!==1?'Payment charged again':'Charged again, next step wrong'):c.a===2?'Payment result is missing'
-  :next?'Resumed from durable history':c.v?(c.b===0?'Unfinished step was skipped':'Unfinished step only assumed done'):c.b===1?'Finished step ran again':'Right only by luck';
+export function simulate(c){const rebuild=c.a===1,next=c.v?c.b===1:c.a===1;
+ const note=c.a===0?(c.v&&!next&&c.mode===1?'Charged again, next step wrong':'Payment charged again'):c.a===2?'Recorded results are missing'
+  :next?'Resumed from durable history':c.b===0?'Unfinished step was skipped':'Unfinished step only assumed done';
  return {rebuild,next,note}}
-const spec={controls:[["Recorded steps", ["call again", "read history", "skip all"]], ["Unrecorded step", ["skip it", "execute it", "assume done"]]],sim:simulate,rounds:[{q:s=>`The payment is recorded. The next step is ${s.v?'unrecorded and unfinished':'already recorded as finished'}. Rebuild state without repeating a finished outside step; execute only unfinished work.`,ok:(c,r)=>r.rebuild&&r.next,why:"Replay executes the code using recorded results for finished outside steps. It calls the outside world for an unrecorded step."},{q:s=>`The history records payment. Reproduce a recovery bug that charges it again, while handling the next step according to whether it is ${s.v?'unfinished':'already recorded'}.`,ok:(c,r)=>c.a===0&&r.next,why:"Calling a recorded outside step again repeats its effect. Correct replay substitutes the recorded result while still running the code that rebuilds variables."}],real:"An unrecorded external result may still require idempotency or reconciliation; replay alone cannot erase that crash window."};
+const spec={controls:[["Recorded steps", ["call again", "read history", "skip all"]], ["Unrecorded step", ["skip it", "execute it", "assume done"]]],sim:simulate,rounds:[{q:s=>`The payment is recorded. The next step is ${s.v?'unrecorded and unfinished':'already recorded as finished'}. Rebuild state without repeating a finished outside step; execute only unfinished work.`,ok:(c,r)=>r.rebuild&&r.next,why:"Replay executes the code using recorded results for finished outside steps. It calls the outside world for an unrecorded step."},{q:s=>`The history records payment${s.v?'. The next step is unfinished and must still be run':' and the next step'}. Reproduce a recovery bug that charges the payment again.`,ok:(c,r)=>c.a===0&&(!c.v||r.next),why:"Calling a recorded outside step again repeats its effect. Correct replay substitutes the recorded result while still running the code that rebuilds variables."}],real:"An unrecorded external result may still require idempotency or reconciliation; replay alone cannot erase that crash window."};
 export const {tasks,figures,button,result,controls,judge}=network(spec);
+// Show the answer that is also right when a step is unrecorded, and give the lesson a run that has one.
+tasks.repair.answer=()=>({a:1,b:1});
+tasks.adapt.answer=()=>({a:0,b:1});
+figures.flow.v=1;
 // A new worker walks the steps of the dead one. The history at the back holds a card for each finished step; the bank shows what really happened.
 const X=[-1.7,.9],HZ=-3.2,SZ=-.5,WZ=-.2,BX=3.7,GREY=C.mute;
 const thing=(k,i,x,y,z,col)=>{if(i)return k.ball(x,y+.3,z,col,.3);const o=k.group(x,y+.27,z);o.m=k.mat(col);k.box(o,.54,.54,.54,.09,o.m,0,0,0);return o};
@@ -36,7 +40,7 @@ async function act(k,c,{cards,pads,you,first,bank}){
  await walk(X[0]);
  if(c.a===1)await read(0);else if(c.a===0)await call(0,true);else await miss(0);
  await walk(X[1]);
- if(!c.v){if(c.b===0)await read(1);else if(c.b===1)await call(1,true);else await miss(1)}
+ if(!c.v){if(c.a===1)await read(1);else if(c.a===0)await call(1,true);else await miss(1)}
  else if(c.b===1)await call(1,false);
  else if(c.b===0)await miss(1);
  else{const flag=k.group(X[1],.22,SZ);k.box(flag,.09,1.3,.09,.03,k.mat(C.dark),0,.65,0);k.box(flag,.7,.45,.06,.02,k.mat(C.red),.38,1.08,0);await miss(1)}
@@ -44,3 +48,23 @@ async function act(k,c,{cards,pads,you,first,bank}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>{
+  const next=simulate(c).next;
+  if(c.a===0)return !c.v?'Both steps were already recorded, yet both were made again. The customer pays twice and the next step also happens twice.'
+   :next?'The next step was handled well, but the payment was made again although its result was recorded. The customer pays twice.'
+   :'The recorded payment was made again, so the customer pays twice. The next step was not handled right either.';
+  if(c.a===2)return !c.v?'No record was read, so the new worker has the result of neither step. It cannot rebuild the run.'
+   :next?'The next step was handled well, but the payment record was never read. The new worker does not have its result.'
+   :'The payment record was never read, so its result is missing. The next step was not handled right either.';
+  return c.b===0?'The payment came from the record, but the unfinished step was skipped. That work is never done.'
+   :'The payment came from the record, but the unfinished step was marked done without running it. That work is never done.';
+ },
+ adapt:(s,c)=>{
+  if(c.a===1)return 'The payment result was read from the record, so nobody was charged again. The bug needs the worker to call the payment a second time.';
+  if(c.a===2)return 'The payment was skipped, so its result is missing but nobody was charged again. That is a different bug.';
+  return c.b===0?'The customer was charged again, but the unfinished step was skipped. The question wants that step still run.'
+   :'The customer was charged again, but the unfinished step was only marked done, never run. The question wants that step still run.';
+ },
+};

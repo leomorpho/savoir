@@ -39,3 +39,15 @@ async function act(k,c,{racks,job,words}){
 }
 const result0=c=>{const r=simulate(c);return {...r,ok:spec.rounds[c.mode||0].ok(c,r)}};
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+const stuck=c=>c.a===2?'The busy worker had already taken a handful of jobs. They waited behind its slow job, where the free worker could not reach them.'
+ :'Jobs were handed out in turn, busy or not. Half of them got stuck behind the slow job while the other worker had time.';
+export const miss={
+ repair:(s,c)=>c.a!==1?stuck(c)
+  :c.b===0?'The free worker did take the next job, but nothing limits the line. If jobs keep coming faster than they are done, it grows until memory runs out.'
+  :'There was nowhere to wait, so a job that arrived while both workers were busy was refused, even in a short burst.',
+ adapt:(s,c)=>c.a===1?'No job got hidden here: a worker only took one when it was free. The jobs must leave the shared line before a worker can run them.'
+  :c.a===0?'Jobs did get stuck, but because they were handed out in turn. The question is about a worker that takes several from a shared line in advance.'
+  :c.b===0?'Jobs were hidden behind the busy worker, but the shared line had no limit. The question asks for a limited one.'
+  :'Without a shared line there is nothing to limit. The question asks for a limited line that still hides jobs.',
+};

@@ -61,7 +61,7 @@
    "id": "deep-pages-hands-fix",
    "type": "qa",
    "task": "fix",
-   "q": "The first page ends at time T and ID 20. An insertion above it shifts row positions. How can the next page avoid repeats and gaps?",
+   "q": "The first page ends at time T and ID 20, and other rows may share time T. An insertion above it shifts row positions. How can the next page avoid repeats and gaps?",
    "a": "Continue after the last row's unique time-and-ID boundary.",
    "why": "Offsets track positions that insertions move. A unique key boundary tracks the actual row and also distinguishes equal timestamps.",
    "see": "Twelve rows stand in sort order, read ones grey. A count-based next page is a fixed frame; a key-based one follows a pin on the last read row. Change the key and insert, delete or tie a row. Shifted rows turn red when repeated or missed; green rows are a correct next page."

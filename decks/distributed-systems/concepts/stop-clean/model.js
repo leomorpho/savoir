@@ -63,3 +63,15 @@ export function timeline(g,c){
  const task=tasks[c.task];
  return steps(r,task?task.solved(c,c):good,first,events,1250);
 }
+// What went wrong with one wrong setup, for the box on the back. Empty: the last sentence of the run says it.
+export const miss={
+ repair:(s,c)=>{
+  const r=simulate({...c,mode:s.mode,v:s.v});
+  if(c.a===1)return r.owns?'Killing it ended the worker at once. It never saw the request and never freed its lock, which now blocks others.':'';
+  if(c.a===2)return 'The worker ignored the stop request, so it went on and did every later step.';
+  if(!r.noticed)return 'The worker was asked to stop but never looked between steps, so it did every later step.';
+  return !r.owns&&c.b===1?'It stopped, but you added cleanup for a lock it does not hold. A check alone is all this job needs.':'';
+ },
+ adapt:(s,c)=>c.a===0?'Asked to stop, the worker checked, ran its cleanup and freed the lock. It had to be ended before that code could run.'
+  :'The request was ignored, so the worker ran on and was never stopped. The question asks to end it before cleanup runs.',
+};

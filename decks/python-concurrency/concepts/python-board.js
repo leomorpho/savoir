@@ -20,7 +20,7 @@ export function render(spec,simulate){return function(g,ui,s,{onChange=()=>{},on
  const levers=ui.levers(spec.controls.map(([name,,values])=>({name,values})),i=>cfg[spec.controls[i][1]],(i,to)=>{const key=spec.controls[i][1];change({[key]:to??(cfg[key]+1)%3});onChange({...cfg})});
  function paint(){levers();draw(simulate(cfg))}
  function change(c){epoch++;cfg={...cfg,...c};ui.out(null);paint()}
- async function run(){const me=++epoch,r=simulate(cfg);ui.out(null);for(let t=0;t<=6;t++){draw(r,false,t);await new Promise(resolve=>setTimeout(resolve,320));if(me!==epoch)return}draw(r,true);ui.out(r);onSent({...cfg},r)}
+ async function run(){const me=++epoch,r=simulate(cfg);ui.out(null);for(let t=0;t<=6;t++){draw(r,false,t);await g.wait(320);if(me!==epoch)return}draw(r,true);ui.out(r);onSent({...cfg},r)}
  change({});return {set:change,run};
 }}
 export function outcome(r,s,o,span){return r?span(r.ok?'good':'bad',(r.ok?'✓ ':'✗ ')+r.summary):'<span class="dim legend"><i class="wait"></i>waits <i class="yes"></i>ends <i class="no"></i>fails</span>'}

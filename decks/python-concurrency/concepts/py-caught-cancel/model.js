@@ -7,3 +7,25 @@ export const figures={trace:{mode:0,policy:0,variant:0}};
 export const button='Run';
 export const result=outcome;
 export const board=render({controls:[["Cancel handling", "mode", ["Swallow", "Re-raise", "Do not catch"]], ["Release lock", "policy", ["After await", "Finally", "Cancel handler"]]],lanes:["Worker", "Lock", "Caller"]},simulate);
+
+// What went wrong with one wrong setup, for the box on the back.
+// want: 1 the code catches the cancel and raises it again, 2 it must not catch it.
+function wrong(want,c){const free=physics(c).released;
+ if(c.mode===0)return free?'The lock was freed, but the worker swallowed the cancel and went on with the next item. It never stopped.'
+  :'The worker swallowed the cancel and went on, and the release after the await was skipped. It kept running with the lock held.';
+ if(want===1){
+  if(c.mode===1)return free?'It freed the lock and stopped, but the release sat in a finally block. This case asks for it inside the cancel handler.'
+   :'The cancel was raised again, but the release after the await was skipped. The worker stopped with the lock still held.';
+  return free?'It stopped and freed the lock, but without catching anything. This case is about code that catches the cancel and raises it again.'
+   :c.policy===2?'Nothing catches the cancel here, so there is no cancel handler to run. The worker stopped with the lock still held.'
+   :'Nothing caught the cancel, and it jumped over the release after the await. The worker stopped with the lock still held.';
+ }
+ if(c.mode===1)return free?'It stopped and freed the lock, but it caught the cancel and raised it again. This case says the code must not catch it.'
+  :'The code caught the cancel, which this case rules out, and the release after the await was skipped. The lock stayed held.';
+ return c.policy===0?'The cancel passed through as it should, but it also jumped over the release after the await. The lock stayed held.'
+  :'Nothing is caught here, so a release inside a cancel handler never runs. The worker stopped with the lock still held.';
+}
+export const miss={
+ cleanup:(s,c)=>wrong(s.variant?2:1,c),
+ finally:(s,c)=>wrong(s.variant?1:2,c),
+};

@@ -48,7 +48,7 @@ export const spec={
  "real": "Wait until no open or retained history needs the old path, then retire compatibility in stages."
 };
 spec.run=simulate;
-spec.breaks=(r,c)=>c.variant===0?c.v0===0&&c.v1===0&&c.v2===0:c.v0===1&&c.v1===0&&c.v2===1;
+spec.breaks=(r,c)=>c.variant===0?c.v0===0&&c.v1===0&&c.v2!==2:c.v0===1&&c.v1===0&&c.v2===1;
 const model=traceModel(spec);
 export const {tasks,figures,button,result,settings,controls}=model;
 // A sleeping run, its saved history, and the code it would need when it wakes or is replayed.
@@ -99,3 +99,29 @@ async function act(k,c,{sleeper,card,code}){
  return done(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{const needed=!c.v0||!c.v1;
+  if(!c.variant){
+   if(needed&&c.v2!==2)return !c.v0?'You deleted the old path while a run could still wake. When it does, the code it needs is gone and it fails.'
+    :'The saved history of the finished run still needs the old path. You deleted it, so replaying that run now fails.';
+   return !c.v0?'Both paths were kept, but you let the history expire. The task has a waiting run whose history is still saved.'
+    :!c.v1?'Keeping both paths is safe, but you let the old run finish. The task is about a run that is still waiting.'
+    :(c.v2===2?'Old runs are finished and their histories gone here. The task is about a waiting run whose history is still saved.'
+     :'Nothing broke only because you finished the run and dropped its history. The task has a run still waiting, with its history saved.');}
+  if(needed)return c.v2===1?(!c.v0?'You removed marker support while the run was still open. When it wakes, the code cannot read its marker and it fails.'
+     :'You removed marker support while the history was still saved. Replaying it now fails, because the code no longer knows the marker.')
+    :(!c.v0?'The task says all old runs are closed, but yours is still open. The task also retires marker support, which you kept.'
+     :'The task says the old histories have expired, but yours is still saved. The task also retires marker support, which you kept.');
+  return c.v2===0?'You removed the old path, but the marker support stayed. No history can use it any more, so it should go too.'
+   :'No run can replay any more, yet you kept both pieces. The old code now stays for nothing.';},
+ break:(s,c)=>{
+  if(!c.variant)return c.v2===2?'Both paths were kept, so every run still found its code. Nothing failed.'
+   :c.v1?(c.v0?'The run had finished and its history had expired, so nothing needed the old path. Nothing failed.'
+     :'The waking run lost its code, but its history had expired. The task deletes the path while the history is still saved.')
+   :'A replay failed, but the run had already finished. The task is about a run that is still waiting.';
+  return c.v2!==1?'Marker support stayed in the code, so nothing that carries the marker could fail on replay.'
+   :!c.v0?(c.v1?'The open run lost marker support, but it was not closed and its history had expired. The task is a closed run with saved history.'
+     :'The run that failed was still open. The task asks for a closed run whose saved history no longer replays.')
+   :'The history had already expired, so there was nothing left to replay. Removing the marker broke nothing.';},
+};

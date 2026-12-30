@@ -92,3 +92,22 @@ async function act(k,c,{you,state}){
  return done(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{
+  const sent=c.variant?'shipped':'charged';
+  if(c.v1)return 'The crash came after both actions were finished, so nothing was at risk. This does not show the setup survives a crash between them.';
+  if(c.v0)return 'The record said done before anything was '+sent+', then the crash hit. The restart trusts the record, so the work never happens.'+(c.v2?' No ID can help.':'');
+  return 'The crash hit before the record was written, so the restart sent the request again. With a new ID each time, the '+(c.variant?'parcel':'card')+' is '+sent+' twice.';
+ },
+ break:(s,c)=>{
+  if(c.v1)return 'The crash came after both actions, so the restart found everything done. Nothing was lost or repeated.';
+  if(c.variant===0){
+   if(!c.v0)return c.v2?'The work came first, so the restart sent it again and the same ID stopped a second charge. Nothing was lost.'
+    :'The work came first, so the restart sent it again and the card was charged twice. That is a repeated effect, not a lost one.';
+   return 'The charge was lost, but without a stable ID. The question asks you to show that even a stable ID cannot save it.';
+  }
+  return c.v0?'The record came first, so the restart skipped the work and nothing was shipped. That is a lost effect, not a duplicate.'
+   :'The restart did send the parcel again, but the same ID let the service spot the repeat. It shipped only once.';
+ },
+};

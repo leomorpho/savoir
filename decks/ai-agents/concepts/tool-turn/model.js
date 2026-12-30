@@ -6,7 +6,7 @@ export const spec={"controls": [{"label": "Failed request", "values": ["Drop res
 export function outcome(c){const {x,y,caseId}=c;
 const timeout=caseId%2===1,linked=x===1,truth=y===(timeout?2:1);return {ok:linked&&truth,steps:[x===0?'A: missing result':x===2?'A: error linked to wrong ID':'A: explicit error, correct ID',y===0?'B: still open':y===1?'B: reported success':'B: reported timeout',!linked||y===0?'Next call: open request':truth?'Next call: complete evidence':'Next call: false tool result'],end:linked&&truth?'Both requests honestly closed':'Turn is incomplete or misleading'};
 }
-export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
+export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&(c.y===a[1]||c.caseId===2&&c.y===2);r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
 export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
 // Two requests went to two tools (square and round). The next turn has a socket of each shape for their results.
 const TOOL=[[1.2,-2.6],[3.6,-.6]],SOCKET=[-1.9,.5],SZ=1.3,WAIT=[[1.2,-1.3],[3.6,.7]];
@@ -58,3 +58,25 @@ async function act(k,c,{tools,rim}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+const lostA=x=>x===0?'A\'s failure was never sent':'A\'s error carried the wrong ID';
+export const miss={
+ repair:(s,c)=>{
+  const late=s.caseId%2===1,b=c.y===0?'open':c.y===(late?2:1)?'ok':'false';
+  if(c.x===1)return b==='open'?'A got its error, but nothing was sent for B. Request B stayed open, so the turn is stuck.'
+   :late?'A was right, but B was reported as a success although it timed out. The model now thinks that work was done.'
+   :'A was right, but B was reported as timed out although it worked. The model may now run the same job again.';
+  return b==='ok'?'B was answered truthfully, but '+lostA(c.x)+'. Request A stayed open, so the turn is stuck.'
+   :b==='open'?lostA(c.x)+' and nothing was sent for B. Both requests stayed open.'
+   :lostA(c.x)+', so A stayed open. B was also reported as '+(late?'a success although it timed out.':'timed out although it worked.');
+ },
+ adapt:(s,c)=>s.caseId===2
+  ?(c.y===0?(c.x===2?'A\'s error had the wrong ID, but nothing was sent for B. This case needs two results, with only A left unmatched.'
+     :'Nothing was sent for B, so two results never went back. A also has to be left unmatched by a wrong ID.')
+    :c.x===1?'A\'s error had the correct ID, so request A was matched. This case asks for a failure that lands on the wrong ID.'
+    :'Only one result went back because A\'s failure was dropped. This case needs two, one of them under a wrong ID.')
+  :c.x===1?(c.y===1?'B was answered with a success although it timed out. The turn went on with a false result instead of staying open.'
+    :'Both requests got an honest result, so the turn could go on. This case asks to leave B unanswered.')
+  :c.y===0?'B was left open, but '+lostA(c.x)+', so A is open too. This case needs A closed correctly.'
+  :lostA(c.x)+', so A stayed open, while B was answered. This case needs the reverse: A closed and B left open.',
+};

@@ -47,6 +47,18 @@ export const tasks={
   why:s=>'The database drops a call after the first charge. '+names[s.charge-1]+' tries again, so '+names[s.charge]+' runs again and charges the card a second time.',
   real:'This is how customers get billed twice after a timeout. The caller cannot tell whether the first attempt worked. An idempotency key lets the payment service recognise the repeat.'},
 };
+// What went wrong with one wrong setup, for the box on the back. An order can go through and still miss a goal.
+export const miss={
+ fix:(s,c)=>{
+  const one=run(c,'blip'),down=run(c,'down').n[3];
+  return !one.ok?'The database dropped one call and nobody tried again, so the order was lost.'
+   :one.charges>1?'The order went through, but the card was charged '+one.charges+' times. A service above '+names[c.charge]+' tried again, so '+names[c.charge]+' did its work again.'
+   :'One dropped call is fine here. But when the database is down, the tries multiply and it gets '+down+' calls.';
+ },
+ twice:(s,c)=>c.database!=='blip'?'No call was dropped, so there was nothing to try again. The card was charged once.'
+  :!run(c).ok?'The database dropped one call and nobody tried again. The order was lost after one charge.'
+  :'The retry happened at or below '+names[c.charge]+', so '+names[c.charge]+' itself ran only once. The card was charged once.',
+};
 // Starting points of the models inside the lesson (lesson.md names them as lab:<name>).
 export const figures={
  one:{who:2,tries:1,database:'blip',charge:-1,show:['tries']},

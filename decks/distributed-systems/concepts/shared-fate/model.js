@@ -51,3 +51,25 @@ async function act(k,c,{racks,grounds,soft,load,slot,bad,news}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+const together=c=>c.a===0?(c.b===0?'Both copies shared a rack and got the new setting together. One power cut or one bad setting takes both down.'
+   :c.b===1?'The staged rollout stopped the bad setting, but both copies sit in one rack, so one power cut took both down.'
+   :'Both copies sit in one rack, so one power cut took both. Copies that are already full also could not take over extra work.')
+ :c.a===1?(c.b===0?'Separate sites survive an outage, but the bad setting reached both copies at once and took both down.'
+   :'Sites were separate and the rollout staged, but the other copy was already full. It could not take the extra work and failed too.')
+ :c.b===0?'The copies share software and got the change at once, so one shared bug took both down. They were not placed in separate sites.'
+ :c.b===1?'The rollout was staged, but the copies were set to share software, not to sit in separate sites. One shared bug took both down.'
+ :'The copies share software, so one bug took both down. They are not in separate sites, and a full copy has no room for extra work.';
+export const miss={
+ repair:(s,c)=>together(c),
+ adapt:(s,c)=>c.a===2?(s.v?'Both failed from a bug in software they share, not from one rollout reaching copies in separate sites.'
+   :'A shared bug took both down, but the question is about copies in one rack'+(c.b?'.':', and the rollout was not staged either.'))
+  :s.v?(c.a===0?(c.b===0?'Both can fail here, but they sit in one rack. The question asks to take down copies in separate sites with one rollout.'
+     :'With a staged rollout, only a power cut in the shared rack takes both. The question asks for a rollout that hits separate sites.')
+    :c.b===1?'The staged rollout stopped the bad setting at the first site, so the other copy kept serving. Both did not fail.'
+    :'Both went down because the other copy was already full. The question asks for one rollout reaching both sites at once.')
+  :c.a===0?'Both sat in one rack, but the change also went to both at once. The question asks to show that a staged rollout cannot save a rack.'
+  :c.b===0?'Both failed through the rollout, but they sit in separate sites. The question asks for a shared rack, with the rollout staged.'
+  :c.b===1?'Separate sites and a staged rollout kept one copy serving, so nothing took both down.'
+  :'Both failed because the other copy was full, not because of a rack. These two copies sit in separate sites.',
+};

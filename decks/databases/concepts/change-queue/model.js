@@ -7,8 +7,9 @@ export function simulate(c){
  return {ok:!blocked,text:blocked?'New queries wait behind the change':'New queries can proceed',blocked};
 }
 const spec={"controls": [["Change waits", ["forever", "short timeout", "start after report"]], ["Report ends", ["late", "very late", "already ended"]]], "button": "Run", "real": "Bound lock acquisition time for schema changes. A waiting exclusive request can stop otherwise compatible queries."};
-spec.tasks={fix:{q:s=>`A report will keep its table lock for ${s.v===0?"a long time":"a very long time"}. Attempt the change now, but release its place in the queue quickly if it cannot acquire the lock.`,ok:(r,c)=>{const s=c;return c.a===1&&c.b===s.v},why:s=>`The timeout removes the waiting exclusive request. Queries no longer queue behind it.`},break:{q:s=>`Freeze new queries although they could share the table with the report.`,ok:(r,c)=>{const s=c;return c.a===0&&c.b<2},why:s=>`New arrivals queue behind the pending exclusive lock, rather than starving the table change.`}};
+spec.tasks={fix:{q:s=>`A report will keep its table lock for ${s.v===0?"a long time":"a very long time"}. Attempt the change now, but release its place in the queue quickly if it cannot acquire the lock.`,ok:(r,c)=>{const s=c;return c.a===1&&c.b<2},why:s=>`The timeout removes the waiting exclusive request. Queries no longer queue behind it.`},break:{q:s=>`Freeze new queries although they could share the table with the report.`,ok:(r,c)=>{const s=c;return c.a===0&&c.b<2},why:s=>`New arrivals queue behind the pending exclusive lock, rather than starving the table change.`}};
 export const {tasks,figures,button,result,controls}=experiment(spec,simulate);
+tasks.fix.answer=s=>({a:1,b:s.v});
 // ---scene
 // One line leads to the table. Whoever stands ahead is waited for, even by readers that could share with the report.
 const WHO=C.mute,TX=-3,Z=0,CH=C.purple,AT=i=>.9+i*.8,BAY=[-.3,-3];
@@ -41,3 +42,12 @@ async function act(k,c,{change,words,readers}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>c.b===2?(c.a===2?'The report had already ended, so nothing was tested. You also have to try the change while a long report is still running.':'The report had already ended, so the change got its lock at once. Nobody had to give up a place in the queue.')
+  :c.a===0?'The change waits in the queue with no limit, and every new query lines up behind it until the report ends.'
+  :'No query got stuck, but the change was put off until the report ends. The question asks to try it now and give up quickly.',
+ break:(s,c)=>c.b===2?'The report had already ended, so nothing held the table and no long line could form. New queries went on.'
+  :c.a===1?'The change gave up after a short wait and left the queue, so new queries could share the table with the report again.'
+  :'The change did not join the queue while the report ran, so new queries had nothing to wait behind.',
+};

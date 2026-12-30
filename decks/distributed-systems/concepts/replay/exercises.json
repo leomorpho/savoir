@@ -71,8 +71,8 @@
    "id": "replay-hands-2",
    "type": "qa",
    "task": "adapt",
-   "q": "The history records payment. Reproduce a recovery bug that charges it again, while handling the next step according to whether it is already recorded.",
-   "a": "Call the recorded payment again, while skipping the already recorded next action.",
+   "q": "The history records payment and the next step. Reproduce a recovery bug that charges the payment again.",
+   "a": "Call the recorded payment again instead of reading its recorded result.",
    "why": "Calling a recorded outside step again repeats its effect. Correct replay substitutes the recorded result while still running the code that rebuilds variables.",
    "see": "A new worker walks two steps, payment and next, after the old one died. A history tray holds a card per finished step; the bank shows what really happened. Change how recorded and unrecorded steps are handled. A read card drops onto its step; calling again puts a second red parcel in the bank."
   }

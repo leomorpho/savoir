@@ -45,3 +45,18 @@ async function act(k,c,{notes,block}){
 }
 export const room=0.15;   // the run ends lower than the scene before it
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>c.b===2?'Both edits were thrown away. The task was to keep the two of them, so that nobody loses the work they just did.'
+  :c.a===0?'Neither device had seen the other edit, yet the larger number won. The phone\'s work was erased and nobody was told.'
+  :c.b===1?'The rule did check what was seen, but here one device read the other edit before writing. The later edit replaced it, so there was no conflict.'
+  :'One device saw the other edit before writing, so the edits were not independent. The larger number also picked a winner without checking that.',
+ adapt:(s,c)=>{const need=c.v?2:1,later=c.v?'laptop':'phone',older=c.v?'phone':'laptop';
+  return c.b===2?'Both edits were thrown away, including the one from the '+later+'. Nothing replaced the old text, the work was just lost.'
+  :c.b===1?(c.a===0?'Neither device had seen the other edit, so both were kept as a conflict. The '+later+' cannot safely replace what it never saw.'
+    :'This gave the knowledge to the wrong device. The '+older+' saw the other edit and replaced it, not the '+later+'.')
+  :c.a===need?'The '+later+' did see the other edit and its number won. But this rule never checks what was seen, so it was only right by luck.'
+  :c.a===0?(c.v?'The laptop won only because its number was larger. It never saw the phone\'s edit, so that work was erased, not safely replaced.'
+     :'The phone never saw the laptop edit, and the laptop had the larger number. The phone\'s edit was the one erased.')
+  :'The '+older+' saw the other edit and got the larger number, so it won. The '+later+' never learned what it had to replace.';},
+};

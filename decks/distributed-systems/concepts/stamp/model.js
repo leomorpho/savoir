@@ -93,3 +93,18 @@ export function timeline(g,c){
   }
  ],1150);
 }
+// What went wrong with one wrong setup, for the box on the back. Empty: the last sentence of the run says it.
+export const miss={
+ fix:(s,c)=>{
+  const r=expire(c);
+  if(r.down)return 'All '+r.n+' visitors started the same slow query. The database can run only '+ROOM+' at once, so it was overloaded.';
+  return !r.outdated&&r.waited?'The database was safe, but '+r.waited+' visitors had to wait although old news is fine and could be handed out at once.':'';
+ },
+ break:(s,c)=>{
+  const k={...c,...s.preset},r=expire(k);
+  if(s.show.includes('page'))return r.n===1?'Only one visitor came, so only one query ran. The database can take '+ROOM+' at once.'
+   :'Eight visitors came, but only one request ran the query. The database can take '+ROOM+' at once, so it coped.';
+  if(k.old==='ok')return 'This was a news page, where old content is fine, so no visitor could be shown an old price.';
+  return 'The visitor waited while a new copy was built, so the price shown was the current one.';
+ },
+};

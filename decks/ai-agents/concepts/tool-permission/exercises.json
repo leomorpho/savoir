@@ -78,7 +78,7 @@
    "id": "tool-permission-hands-adapt",
    "type": "qa",
    "task": "adapt",
-   "q": "Keep file access limited to the reviewed document, yet expose unnecessary destructive actions. Alternate situation: Grant a harmless single-document review capability to a task that actually needs a project repair; show why it cannot finish.",
+   "q": "Keep file access limited to the reviewed document, yet leave the agent able to remove it for good. Alternate situation: Grant a harmless single-document review capability to a task that actually needs a project repair; show why it cannot finish.",
    "a": "Narrow file scope does not remove unnecessary send or delete capabilities. Least privilege must still include the resources and operations required by the task.",
    "why": "Narrow file scope does not remove unnecessary send or delete capabilities.",
    "see": "A model, some files, a fence around what it may reach, and one tool per right: eye reads, pencil writes, plane sends, bin deletes. Change the fence and the rights. A run does the task, then shows any extra file or action left exposed."

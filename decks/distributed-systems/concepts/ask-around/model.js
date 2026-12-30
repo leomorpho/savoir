@@ -3,7 +3,7 @@ import {steps,options,shown} from '../../../../cards/steps.js';
 import {cross} from '../../../../cards/parts.js';
 import {traceModel} from '../../flow.js';
 export function simulate(c){const {v0:a,v1:b,v2:d,variant=0}=c;
-const path=!!a,grace=!!b,stalled=!!d,reply=path&&!stalled,kept=reply||grace,ok=variant?stalled&&grace:path&&!stalled&&!grace;
+const path=!!a,grace=!!b,stalled=!!d,reply=path&&!stalled,kept=reply||grace,ok=variant?stalled&&grace:path&&!stalled;
  return {ok,summary:kept&&!ok&&stalled!==!!variant&&!(variant&&!path)?(variant?'Kept, but nothing was frozen':'Kept, but the link held'):reply?(grace?'Peer reached it; wait was needless':'A peer reached it'):kept?(stalled?'It woke and objected in time':'Path still broken after the wait'):stalled?'Frozen but alive, removed as dead':'Healthy machine removed as dead',steps:[{name:'Direct probe',text:'no reply',bad:true},{name:'Peer probe',text:reply?'target replies':stalled?'also waiting':'same bad path',bad:!reply},{name:'Membership',text:kept?'not dead':'false removal',bad:!kept}]};
 }
 export const spec={
@@ -108,3 +108,11 @@ export function timeline(g,c){
  const ok=c.target?tasks[c.target].solved(c,c):kept;
  return steps(r,!!ok,initial,events,1500);
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>s.variant||c.v0||!c.v1?'':'The target stayed only because you waited. Both probes used the cut link, and the question asks to keep the target without needing a wait.',
+ break:(s,c)=>s.variant?c.v0?'The helper reached the target and got a reply, so it stayed. The task was to keep it even though both probes fail.':''
+  :c.v0?c.v1?'The helper got no reply, but you only marked the target as suspected. It woke up in time and stayed in the group.':''
+  :c.v1?'You waited, so the target woke up and stayed. The task was to try through the helper and still see the target removed.'
+   :'The target was removed, but you never asked the helper. The task was to show that a probe through the helper does not save it either.',
+};

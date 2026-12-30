@@ -12,7 +12,7 @@ export const spec={
    "name": "Partition key",
    "values": [
     "random per event",
-    "account ID"
+    "account/order ID"
    ]
   },
   {
@@ -44,7 +44,7 @@ export const spec={
  ],
  "fixWhy": "Use a stable entity key, finish effects serially for that key, and hold later events behind a failure. Stored order does not guarantee completion order.",
  "breakWhy": "One partition orders storage, not parallel completion or a retry side queue. Either parallel handlers or skipping a failed event lets a later effect finish first.",
- "real": "Use the same account key, serial per-key handling, and block followers behind failures."
+ "real": "Use one key for each account or order, serial per-key handling, and block followers behind failures."
 };
 spec.run=simulate;
 spec.breaks=(r,c)=>c.variant===0?c.v0===1&&c.v1===0&&c.v2===1:c.v0===1&&c.v1===1&&c.v2===0;
@@ -79,3 +79,27 @@ async function act(k,c,{events,crew}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{
+  const one=c.variant?'order':'account';
+  if(!c.v0)return !c.v1&&!c.v2?'Events of one '+one+' land in different lists, run side by side, and a failed one is passed. Later steps can happen first.'
+   :!c.v1?'A failed event now holds back the next, but events of one '+one+' still sit in different lists and run side by side. Later steps can finish first.'
+   :!c.v2?'Workers take turns per key, but events of one '+one+' sit in different lists and a failed one is passed. Later steps can happen first.'
+   :'Turns and holding back are right, but events of one '+one+' are put in random lists. Their stored order is already lost.';
+  if(!c.v1)return c.v2?'The events share one list, but handlers run side by side. A later one can finish before an earlier one.'
+   :'The events share one list, but handlers run side by side and a failed event is passed. Later steps can finish first.';
+  return 'The events run one at a time, but the failed first one is set aside to retry. The next one goes ahead and takes effect before it.';
+ },
+ break:(s,c)=>{
+  if(!c.v0)return 'The events were put in random lists. The question asks to keep them together in one list and still break the order another way.';
+  if(c.variant===0){
+   if(c.v1)return c.v2?'Handlers ran one at a time and a failure held the rest, so the order stayed right.'
+    :'The order broke because a failed event was passed, not because handlers ran side by side.';
+   return 'Effects can run out of order, but you also let later events pass a failed one. The question asks to hold them back.';
+  }
+  if(!c.v1)return c.v2?'Handlers ran side by side and failures were held back. The question asks for one at a time, with a later event passing a failed one.'
+   :'The order broke, but handlers also ran side by side. Keep them one at a time, so that only the failure causes it.';
+  return 'The failed event held back the ones behind it, so every effect stayed in order. Nothing passed it.';
+ },
+};

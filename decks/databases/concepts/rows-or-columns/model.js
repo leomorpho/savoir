@@ -7,3 +7,19 @@ export const figures={main:{...tasks.fix.make(()=>0),task:undefined}};
 export const button="Run the workload";
 export const result=outcome;
 export const board=(g,ui,s,o)=>draw(spec,c=>{const r=simulate(c);if(c.task){r.ok=tasks[c.task].solved(c,c);r.message=(r.ok?'Goal met: ':'Goal missed: ')+r.message}return r},g,ui,s,o);
+
+// What went wrong with one wrong setup, for the box on the back.
+const wants={fix:s=>s.record===2?0:2,compare:s=>s.record===2?1:0};
+const jobs=['added up one field','changed one whole record','fetched one whole record'];
+const asked=['a total of one field','a change to one whole record','a fetch of one whole record'];
+function wrong(want,c){const fits=c.layout===(want===0?1:0),n=simulate(c).blocks;
+ if(c.job!==want)return 'You '+jobs[c.job]+', but the question asks for '+asked[want]+'. '
+  +(fits?'This layout already suits that job.':'With this layout, that job would touch 6 blocks.');
+ return ['Each block holds a whole row, so the total read all '+n+' blocks and dragged five unwanted fields along with each value.',
+  'Each field sits in its own column block, so changing this one record meant visiting all '+n+' blocks.',
+  'Each field sits in its own column block, so fetching this one record read all '+n+' blocks to get one value from each.'][c.job];
+}
+export const miss={
+ fix:(s,c)=>wrong(wants.fix(s),c),
+ compare:(s,c)=>wrong(wants.compare(s),c),
+};

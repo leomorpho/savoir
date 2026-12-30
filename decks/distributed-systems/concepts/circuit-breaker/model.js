@@ -39,7 +39,7 @@ export const spec={
   "Protect workers and probe once while the service is still down. Keep full traffic blocked."
  ],
  "breakQ": [
-  "Protect workers while down, but overload the recovering service by admitting everyone.",
+  "Protect workers while down, but overload the service once it is back by admitting everyone.",
   "Allow a probe while the service is still down and verify the breaker stays open."
  ],
  "fixWhy": "Open the breaker after repeated failures. Allow a small probe and restore full traffic only after it succeeds.",
@@ -91,3 +91,20 @@ async function act(k,c,{rack,bridge,people,tag,breaker}){
  return done(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>!c.v0?'Capping retries did not stop the calls. Each one still hung on the dead service until all six workers were stuck.'
+  :!c.v1?(c.v2?(s.variant?'Every caller came back at once. This round asks for a single probe while the service is still down, with full traffic blocked.'
+     :'The breaker saved the workers, but then every caller came back at once and overloaded the service that had just recovered.')
+    :'The breaker saved the workers, but after the pause all callers rushed a service that was still down, instead of one test call.')
+  :s.variant?'The probe succeeded, so full traffic came back. This round asks what happens while the service is still down: stay blocked.'
+  :'The one probe failed, so the breaker stayed open and traffic never came back. This round must restore it after a healthy probe.',
+ break:(s,c)=>!c.v0?(s.variant?'Without a breaker the workers got stuck on hanging calls, so there was never an open breaker for a probe to test.'
+    :'Without a breaker the workers got stuck on hanging calls. The question keeps them protected and overloads the service later.')
+  :s.variant===0?(c.v1?(c.v2?'Only one probe reached the recovered service and it passed, so nothing was overloaded.'
+      :'One probe hit a service that was still down, so the breaker stayed open. Nothing was overloaded.')
+    :'Every caller did come back at once, but the service was still down. The question is about overloading a service that is back.')
+  :c.v1?'The probe found a healthy service, so the breaker closed. The question asks for a probe while the service is still down.'
+  :c.v2?'Every caller hit a service that had recovered. The question asks for one probe while it is still down.'
+  :'The service was still down, but every caller rushed it instead of one probe. The question asks to check a single probe.',
+};

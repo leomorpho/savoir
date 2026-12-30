@@ -1,7 +1,7 @@
 import {C} from '../../../../cards/stage.js';
 import {staged} from '../../../../cards/act.js';
 import {interactive} from '../../board.js';
-export const spec={"controls": [{"label": "Source", "values": ["Model memory", "Old catalogue", "Live catalogue"]}, {"label": "ID match", "values": ["Similar name", "Exact code"]}], "cases": [{"q": "Today’s price of part AB-17 changed this morning. Fetch the current exact record.", "answer": [2, 1], "why": "Use the live catalogue and verify the exact part code."}, {"q": "Reproduce last month’s archived price for AB-17, not today’s price.", "answer": [1, 1], "why": "Use the dated archive and match the exact identifier for a historical question."}, {"q": "Isolate stale evidence: today’s exact part ID is matched, but the returned price belongs to last month.", "answer": [1, 1], "why": "The identifier is correct, but the archived evidence cannot establish today’s price.", "shown": "Right part, last month's price"}, {"q": "Isolate an identity error: the evidence is from today, but belongs to the neighboring plan.", "answer": [2, 0], "why": "Freshness cannot compensate for retrieving the wrong plan.", "shown": "Today's price, wrong part"}], "real": "Match the requested item and time period; semantic similarity and freshness solve different problems.", "counterexample": true};
+export const spec={"controls": [{"label": "Source", "values": ["Model memory", "Old catalogue", "Live catalogue"]}, {"label": "ID match", "values": ["Similar name", "Exact code"]}], "cases": [{"q": "Today’s price of part AB-17 changed this morning. Fetch the current exact record.", "answer": [2, 1], "why": "Use the live catalogue and verify the exact part code."}, {"q": "Reproduce last month’s archived price for AB-17, not today’s price.", "answer": [1, 1], "why": "Use the dated archive and match the exact identifier for a historical question."}, {"q": "Isolate stale evidence: today’s exact ID of plan PLUS-A is matched, but the returned price belongs to last month.", "answer": [1, 1], "why": "The identifier is correct, but the archived evidence cannot establish today’s price.", "shown": "Right part, last month's price"}, {"q": "Isolate an identity error: the evidence is from today, but belongs to a neighboring plan, not PLUS-A.", "answer": [2, 0], "why": "Freshness cannot compensate for retrieving the wrong plan.", "shown": "Today's price, wrong part"}], "real": "Match the requested item and time period; semantic similarity and freshness solve different problems.", "counterexample": true};
 // Pure rules: settings change the observed run, not just a verdict.
 export function outcome(c){const {x,y,caseId}=c;
 const historical=caseId===1,fresh=x===2,correctDate=historical?x===1:fresh,exact=y===1;return {ok:correctDate&&exact,steps:[['Training snapshot','Last month’s archive','Current live source'][x],exact?'Requested exact ID found':'Similar item found; wrong ID',correctDate&&exact?'Evidence answers this question':!exact?'Answer belongs to another item':'Evidence from wrong date'],end:correctDate&&exact?'Identity and date both match':'Plausible fact, wrong record or date'};
@@ -49,3 +49,29 @@ async function act(k,c,{tags,probe,asked}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>s.caseId===0?
+   (c.x===0?(c.y?'The right part was asked for, but model memory was built before this morning, so its price is old.'
+     :'Model memory is older than this morning, and matching a similar name brought up the wrong part.')
+   :c.x===1?(c.y?'The part matched exactly, but the old catalogue still shows last month\'s price, not this morning\'s.'
+     :'The old catalogue gave last month\'s price, and the similar name picked a look-alike part.')
+   :'The source was current, but matching a similar name returned the price of the neighbouring part.')
+  :(c.x===0?(c.y?'The part code matched, but model memory is not last month\'s dated record. It cannot give back the archived price.'
+     :'Model memory is not last month\'s record, and matching a similar name picked another part.')
+   :c.x===1?'The archive had the right month, but matching a similar name returned the old price of another part.'
+   :c.y?'The part matched exactly, but the live catalogue gave today\'s price. The case asks for last month\'s.'
+    :'The live catalogue gives today\'s price, not last month\'s, and the similar name also picked another part.'),
+ adapt:(s,c)=>s.caseId===2?
+   (c.x===0?(c.y?'The plan was right, but the price came from model memory, not from a dated record of last month.'
+     :'Model memory is not last month\'s catalogue, and a similar name found another plan. The right plan was needed.')
+   :c.x===1?'The price is from last month, but for a look-alike plan. Two faults are mixed, so the old date is not shown alone.'
+   :c.y?'The exact code on the live catalogue gave today\'s price for the right plan. Nothing was out of date.'
+    :'This gives today\'s price of another plan. The case asks for the reverse: the right plan with an old price.')
+  :c.x===0?(c.y?'The exact code found the right plan in model memory. That is neither today\'s evidence nor the wrong item.'
+    :'The wrong item came up, but from old model memory. The case needs evidence from today.')
+  :c.x===1?(c.y?'The right plan came back with last month\'s price. That is a date failure, not a mix-up of items.'
+    :'The similar name picked the neighbour, but from the old catalogue. Two faults are mixed, not just the wrong item.')
+  :'The exact code on the live catalogue returned the right item at today\'s price, so no mix-up happened.',
+};

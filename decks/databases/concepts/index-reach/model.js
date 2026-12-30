@@ -7,7 +7,7 @@ export function simulate(c){
  return {ok:good,text:good?'Suitable path for this row share':'Scattered fetches outweigh skipping',good,cost:a===0?2+matches*3:a===1?12:2+matches*.5,matches,visits:a===2?0:a===1?12:matches};
 }
 const spec={"controls": [["Read path", ["index then rows", "whole table", "covering index"]], ["Matches", ["rare", "most rows", "all rows"]]], "button": "Run", "real": "Compare scattered table fetches with a sequential pass on representative row shares."};
-spec.tasks={fix:{q:s=>`Find a rare matching row without walking the whole table. The existing index contains a filter value and a pointer, not the whole answer.`,ok:(r,c)=>{const s=c;return c.a===0&&c.b===0},why:s=>`A selective lookup makes one scattered table visit. That beats reading every block when almost nothing matches.`},break:{q:s=>`Return every column for ${s.v===0?"most rows":"all rows"}. Choose the path that avoids repeated scattered visits to the table.`,ok:(r,c)=>{const s=c;return c.a===1&&c.b===s.v+1},why:s=>`A sequential pass is cheaper when most rows must be fetched. Merely locating their pointers through an index does not avoid the table work.`}};
+spec.tasks={fix:{q:s=>`Find a rare matching row without walking the whole table. The existing index contains a filter value and a pointer, not the whole answer.`,ok:(r,c)=>{const s=c;return c.a===0&&c.b===0},why:s=>`A selective lookup makes one scattered table visit. That beats reading every block when almost nothing matches.`},break:{q:s=>`Return every column for ${s.v===0?"most rows":"all rows"}. The only index stores a filter value and a row pointer, and no new one can be built. Choose the path that avoids repeated scattered visits to the table.`,ok:(r,c)=>{const s=c;return c.a===1&&c.b===s.v+1},why:s=>`A sequential pass is cheaper when most rows must be fetched. Merely locating their pointers through an index does not avoid the table work.`}};
 export const {tasks,figures,button,result,controls}=experiment(spec,simulate);
 // ---scene
 // Rows that match carry a violet peg and lie scattered. The yellow head is the reader: watch how often it travels.
@@ -46,3 +46,17 @@ async function act(k,c,{blocks,entries,match,count}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>c.a===2?'A covering index holds the whole answer, but the existing index has only the filter value and a pointer. The table row must still be fetched.'
+  :c.a===1?(c.b===0?'You read all 12 table blocks to find one row. The index could have pointed straight to it.'
+    :'You read all 12 table blocks, with many matching rows. The task is to find one rare row without walking the whole table.')
+  :'The index sent you to the table '+(c.b===1?9:12)+' times, one scattered visit per match. The task is about a rare match, only one row.',
+ break:(s,c)=>{const want=s.v===0?'most rows':'all rows',n=[1,9,12][c.b];
+  if(c.a===2)return 'This skips the table only if the index holds every column. The index here stores only pointers, so it cannot return full rows.';
+  if(c.a===0)return c.b===s.v+1?'The index made '+n+' separate jumps into the table, one per matching row. Reading the table once in order is cheaper.'
+    :c.b===0?'Only one row matched, so the index made a single visit. The task needs '+want+', where one visit per row adds up.'
+    :'The index made '+n+' scattered visits, and the task is about '+want+'. Both the path and the share of rows miss the case.';
+  return c.b===0?'Reading the whole table costs 12 blocks to find one row. The task is about '+want+', not a rare match.'
+   :'Reading in order was a good choice, but '+n+' of 12 blocks matched here. This task is about '+want+'.';},
+};

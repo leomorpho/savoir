@@ -48,8 +48,10 @@ export const spec={
  "real": "Persist an order-and-step ID before trying; reuse it only for retries of that one intention."
 };
 spec.run=simulate;
-spec.breaks=(r,c)=>c.variant===0?c.v0===1&&c.v1===1&&c.v2===1:c.v0===2&&c.v1===0&&c.v2===1;
+spec.breaks=(r,c)=>c.variant===0?c.v0===1&&c.v1===1&&c.v2===1:c.v0===2&&c.v1===0;
 export const {tasks,figures,button,result,settings,controls,judge}=traceModel(spec);
+// The answer shown includes the crash, which is what tells a saved ID from one in memory.
+tasks.break.answer=s=>s.variant?{v0:2,v1:0,v2:1}:{v0:1,v1:1,v2:1};
 // Tags are discs. The shop keeps one charge per tag, so everything hangs on which tag a parcel carries.
 const YOU=[-4,-.4],SHOP=[3.6,-2.8],BOOK=1.9,SX=[1.7,3.1,4.5],TAG=[C.purple,C.brown,C.cyan];
 const parcel=(k,round,tag)=>{const o=k.group(YOU[0]+1.3,.5,YOU[1]);o.m=k.mat(C.white);
@@ -86,3 +88,20 @@ async function act(k,c,{you,shop,ready}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>!c.v1?(c.v0===2?'The ID was saved, but it only names the customer. The retry was ignored, and so was the next real order from the same person.'
+    :'The ID only names the customer, so the retry was ignored. The next real order from that person looked the same and was dropped too.')
+  :c.v0===0?'Each try got a new ID, so the shop saw the retry as a new order and charged the buyer twice for one purchase.'
+  :c.v0===1?(c.v2?'The crash erased the ID held in memory. The restarted program made a new one, and the shop charged the same order again.'
+    :'Nothing crashed, so the ID in memory was enough this time. The task is to survive a crash, which would erase that ID.')
+  :'The ID is right, but the buyer\'s program never crashed. You have not shown that the retry stays safe after a restart.',
+ break:(s,c)=>{const dup=c.v1&&(c.v0===0||(c.v0===1&&c.v2));
+  if(c.variant===0)return !c.v1?'The ID names only the customer, so the retry was ignored. Instead of a double charge, the next real order was dropped.'
+   :c.v0===0?'The buyer was charged twice, but because every try gets a new ID. The task is to lose an ID kept in memory through a restart.'
+   :c.v0===1?'Nothing crashed, so the ID stayed in memory and the retry reused it. Only one charge was made for the order.'
+   :'The saved ID was there for the retry, so the shop saw a repeat and charged once. The task needs an ID that a restart can lose.';
+  return c.v1?(dup?'The buyer was charged twice instead. An ID for each order and step never drops a real second order, which is the failure asked for.'
+     :'One charge per order and the second order went through. An ID built from order and step cannot mistake a new order for a repeat.')
+   :'The second order was dropped, but the task asks for an ID that is saved and kept, to show that saving it does not prevent this loss.';},
+};

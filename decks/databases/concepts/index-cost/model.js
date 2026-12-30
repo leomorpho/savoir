@@ -4,10 +4,10 @@ import {brick} from '../../../../cards/parts.js';
 import {experiment} from '../../storage.js';
 export function simulate(c){
  const {a,b}=c,cost=[3,2,1][a]*4+(b===0?4:b===1?1:0),search=a<2&&b<2,ok=search&&a===1;
- return {ok,text:!search?'A required search lost its index':!ok?'One index serves nobody':b===0?cost+' index writes, all needed':cost+' index writes',cost,search};
+ return {ok,text:!search?'A required search lost its index':!ok?'One index serves nobody':b===0?cost+' index writes, finished jobs stored too':cost+' index writes',cost,search};
 }
 const spec={"controls": [["Keep indexes", ["all three", "unique and active", "unique only"]], ["Waiting-job index", ["full table", "waiting only", "absent"]]], "button": "Run", "real": "Measure index use across rare reports as well as daily traffic. Preserve indexes that enforce uniqueness."};
-spec.tasks={fix:{q:s=>`Keep uniqueness and the active searches, while dropping the unused index and avoiding finished-job entries.`,ok:(r,c)=>{const s=c;return c.a===1&&c.b===1},why:s=>`Keep indexes that enforce rules or serve real searches. A partial waiting-job index avoids finished rows.`},break:{q:s=>`The waiting-job index must cover the full table for a required report. Keep uniqueness and active lookups, but remove the unused regular index.`,ok:(r,c)=>{const s=c;return c.a===1&&c.b===0},why:s=>`A useful index is still worth its write cost. Remove unused indexes while retaining both rule enforcement and needed lookup paths.`}};
+spec.tasks={fix:{q:s=>`Keep uniqueness, the active searches and a search for waiting jobs. Drop the unused index, and do not let the waiting-job search store finished jobs.`,ok:(r,c)=>{const s=c;return c.a===1&&c.b===1},why:s=>`Keep indexes that enforce rules or serve real searches. A partial waiting-job index avoids finished rows.`},break:{q:s=>`The waiting-job index must cover the full table for a required report. Keep uniqueness and active lookups, but remove the unused regular index.`,ok:(r,c)=>{const s=c;return c.a===1&&c.b===0},why:s=>`A useful index is still worth its write cost. Remove unused indexes while retaining both rule enforcement and needed lookup paths.`}};
 export const {tasks,figures,button,result,controls}=experiment(spec,simulate);
 // ---scene
 // Four inserted jobs: one waiting (white), three finished (grey). Every index that keeps a job gets a copy of it.
@@ -49,3 +49,15 @@ async function act(k,c,{kept,count}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>c.a===2?'The search for active rows lost its index. Fewer index writes do not help if a search that people still run can no longer use one.'
+  :c.b===2?'The search for waiting jobs has no index left. Writes got cheaper, but a search you had to keep was lost.'
+  :c.a===1?'The unused index is gone. But the waiting-job index still takes the three finished jobs, 3 writes that no search needs.'
+  :c.b===1?'Finished jobs now stay out of the waiting-job index. But the unused index is still there and takes 4 writes for the four new jobs.'
+  :'Nothing was saved: the unused index takes a write for every new job, and the waiting-job index also takes the finished ones.',
+ break:(s,c)=>c.a===2?'The index for active lookups was removed too, so that search lost its index. Only the unused one should go.'
+  :c.b===2?'The required report has no waiting-job index at all. It needs one that covers the full table.'
+  :c.b===1?(c.a===1?'The unused index is gone, but the waiting-job index now skips finished jobs. The report needs every row of the table in it.':'The waiting-job index skips finished jobs, which the report needs. The unused index is also still taking writes.')
+  :'The report got its full index, but the unused index is still there. It adds 4 writes for the four new jobs and serves no search.',
+};

@@ -45,21 +45,36 @@
     item.why = '';   /* the general reason is for readers without the model; here the round's own reason is shown */
     var t = L.task(item.model, item.task, st.seed), k = concept + ':' + item.id + ':' + st.seed;
     box.appendChild(rel('div', 'q', t.q));
-    var goals = t.goals(back ? st.cfg : null);
+    var goals = t.goals(back ? st.cfg : null), into = back ? verdictOne(box, !!st.cfg, t.solved(st.cfg)) : box;
     if (goals.length) {   /* the back ticks or crosses each goal for the learner's own setup */
       var ul = el('ul', 'labgoals');
       goals.forEach(function (g) { ul.appendChild(el('li', g.ok === null ? '' : g.ok ? 'yes' : 'no', g.t)); });
-      box.appendChild(ul);
+      into.appendChild(ul);
     }
     if (!back) {
-      L.lab(labSlot(box), k, item.model, t.s, { note: 'Rate yourself on your first answer.', cfg: st.cfg ? copyOf(st.cfg) : null, onChange: function (c) { st.cfg = c; save(st); } });
+      L.lab(labSlot(box), k, item.model, t.s, { judge: t.solved, note: 'Rate yourself on your first answer.', cfg: st.cfg ? copyOf(st.cfg) : null, onChange: function (c) { st.cfg = c; save(st); } });
       return;
     }
-    var ok = t.solved(st.cfg), slot, why, api = null;
-    verdictOne(box, !!st.cfg, ok);
-    slot = labSlot(box);
-    api = L.lab(slot, k + ':back', item.model, t.s, { cfg: t.answer, attempt: st.cfg ? copyOf(st.cfg) : null, open: true, note: 'This is the answer. You can keep changing it.' });
-    if (api) { api.run(); }
+    var ok = t.solved(st.cfg), slot = labSlot(box), api = null;
+    /* The box says it all: right or wrong, what the learner's own setup led to, and what the right one is. */
+    function part(title, html) {   /* our own text from model.js: it marks the names of controls with <kbd> */
+      var d = el('div', 'labwhy'), s = el('span');
+      if (title) { d.appendChild(el('span', 'labpart', title)); }
+      s.innerHTML = html; d.appendChild(s); into.appendChild(d);
+    }
+    function answer() {
+      part(st.cfg && !ok ? 'The answer' : '', t.why);
+      api = L.lab(slot, k + ':back', item.model, t.s, { judge: t.solved, cfg: t.answer, attempt: st.cfg ? copyOf(st.cfg) : null, open: true, note: 'This is the answer. You can keep changing it.' });
+      if (api) { api.run(); }
+    }
+    if (!st.cfg || ok) { answer(); }
+    else {
+      L.outcome(slot, item.model, t.s, st.cfg).then(function (end) {
+        var text = t.miss(st.cfg) || (end && end.text);
+        if (text) { part('What went wrong', text); }
+        answer();
+      });
+    }
     if (st.cfg && !ok && !t.s.hidden) {
       labButtons(box, [{ name: 'Your setup', c: st.cfg }, { name: 'Answer', c: t.answer }], function (x) {
         var n = box.querySelector('.labnote');
@@ -67,9 +82,6 @@
         if (api) { api.set(copyOf(x.c)); api.run(); }
       });
     }
-    why = el('div', 'labwhy');
-    why.innerHTML = t.why;   /* our own text from model.js: it marks the names of controls with <kbd> */
-    box.appendChild(why);
     labPart(box, 'In practice', t.real);
   }
   function addLab(box, item) {

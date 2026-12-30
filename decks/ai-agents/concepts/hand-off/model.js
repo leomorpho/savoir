@@ -49,3 +49,20 @@ async function act(k,c,{user,day,night,card,baton,charge}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>s.caseId%2===0
+  ?(c.x===0?'The findings came back to the caller, but the helper never heard "no overnight". It may return fares the user refuses.'
+   :c.y?'The helper knew the limits, but it took over the conversation. The caller never got the findings to choose the fare.'
+   :'The helper took over, so the caller could not choose. It also never heard "no overnight".')
+  :c.x===1?'The specialist took over as the user wanted, but got only the task. It does not know the user\'s limits.'
+  :c.y?'The limits were passed on, but the specialist only reported back. The user wanted it to take over the conversation.'
+  :'The specialist only reported back instead of taking over, and it never received the user\'s limits.',
+ adapt:(s,c)=>s.caseId===2
+  ?(c.x===1?'Control was given away, but the specialist got only the task. This case is about a fully briefed one.'
+   :c.y?'The findings came back to the caller, who could check and book. The accident this case asks for did not happen.'
+   :'Control stayed with the caller, and the brief lacked the limits. This case hands control to a fully briefed specialist.')
+  :c.x===0?'The caller stayed owner, but the no-overnight wish was passed on. This case asks for that wish to be lost.'
+  :c.y?'The specialist took over with the wish included, which is simply correct. This case asks to show two faults.'
+  :'The wish was lost, but the specialist took over. This case keeps the caller in charge.',
+};

@@ -105,3 +105,22 @@ async function act(k,c,{seat,shutter,scout,buyers,chairs,counts,gap,road}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{
+  if(c.v0!==c.variant)return c.variant?'You set the rules for a seat sale, but this question is about a like count, where an old number does little harm.'
+   :'You set the rules for a like count, but this question is about selling the last seat, which must never be sold twice.';
+  if(c.variant)return !c.v1?'With the link cut, the site shows no like count at all. An old count would be harmless and keeps the page working.'
+   :'The count stays visible, but with a working link every reader waits for the other site. Here speed matters more.';
+  if(c.v1)return 'The cut-off shop sells from its old stock, so the last seat is sold twice.'+(c.v2?' With the link up, it does not check either.':'');
+  return 'Refusing during the cut is right. But with the link up, the shop sells without asking the other one, so its stock can be out of date.';
+ },
+ break:(s,c)=>{
+  if(c.v0!==c.variant)return c.variant?'You chose the seat sale. This question is about showing a like count and the delay of keeping it fresh.'
+   :'You chose the like count, so no seat could be sold twice. An old count does little harm.';
+  if(c.variant)return !c.v1?'The cut-off site refused to answer, so no count was shown. The question asks to keep showing it.'
+   :'The count stayed visible, but with the link up it was served at once from the local copy. No delay for fresh data appeared.';
+  if(!c.v1)return 'The cut-off shop refused the sale, so the seat was not sold twice.';
+  return 'The seat was sold twice, but with the link up the shop also skips the check. The question asks to keep connected reads fresh.';
+ },
+};

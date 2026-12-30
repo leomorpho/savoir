@@ -2,7 +2,7 @@ import {C} from '../../../../cards/stage.js';
 import {staged} from '../../../../cards/act.js';
 import {network} from "../../network.js";
 export function simulate(c){const current=c.a===c.v,votes=c.a===2?0:c.b===0?3:c.b===1?(current?3:2):1;const elected=votes>=3;return {states:[c.a===2?'unreachable':current?'has write':'missing write',votes+' votes',elected?(current?'preserved':'lost'):'no leader'],elected,safe:!elected||current,checked:c.b===1,note:c.a===2?'No leader: candidate is offline':elected?(current?(c.b===1?'New leader keeps the write':'Write kept, but only by luck'):'Stale leader erased the write'):c.b===2?'No leader: only one vote':'No leader: longer logs refused'}}
-const spec={controls:[["Candidate", ["candidate A", "candidate B", "offline"]], ["Voting", ["first reply", "compare logs", "one voter"]]],sim:simulate,rounds:[{q:s=>`The confirmed write is on candidate ${s.v?'B':'A'} and its voters. Elect safely after the leader crashes; require log comparison.`,ok:(c,r)=>r.elected&&r.safe&&r.checked,why:"Choose the reachable candidate that has the confirmed write, and compare logs. Asking first cannot make a missing write safe."},{q:s=>`Only candidate ${s.v?'B':'A'} has the confirmed write. Demonstrate how first-reply voting elects a stale reachable candidate.`,ok:(c,r)=>r.elected&&!r.safe,why:"First-reply voting lets a stale candidate win. The majority alone is insufficient when voters do not reject missing history."}],real:"Election rules must preserve confirmed history, as well as choose one winner."};
+const spec={controls:[["Candidate", ["candidate A", "candidate B", "offline"]], ["Voting", ["first reply", "compare logs", "one voter"]]],sim:simulate,rounds:[{q:s=>`The confirmed write is on candidate ${s.v?'B':'A'} and its voters. Elect safely after the leader crashes; require log comparison.`,ok:(c,r)=>r.elected&&r.safe&&r.checked,why:"Choose the reachable candidate that has the confirmed write, and compare logs. Asking first cannot make a missing write safe."},{q:s=>`Of candidates A and B, only ${s.v?'B':'A'} has the confirmed write. Demonstrate how first-reply voting elects a stale reachable candidate.`,ok:(c,r)=>r.elected&&!r.safe,why:"First-reply voting lets a stale candidate win. The majority alone is insufficient when voters do not reject missing history."}],real:"Election rules must preserve confirmed history, as well as choose one winner."};
 export const {tasks,figures,button,result,controls,judge}=network(spec);
 // Five servers, each with its log in front. Three of them hold the confirmed write (gold); winning takes three votes.
 const X=[-3.9,-1.95,0,1.95,3.9],Z=-2.7,NEUTRAL=C.mute;
@@ -48,3 +48,19 @@ async function act(k,c,{cand,holders,off,racks,logs,block,say}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>{
+  if(c.a===2)return 'The candidate you chose is offline, so it cannot collect votes. The group stays without a leader.';
+  if(c.b===2)return 'Only one server voted, and a leader needs 3 of 5 votes. The group stays without a leader.';
+  if(c.a!==c.v)return c.b===0?'Servers voted for the first one who asked, although it lacks the write. As leader it erases the confirmed write.'
+   :'The voters saw that this candidate’s log misses the write and refused it. That is safe, but there is no leader.';
+  return 'This candidate has the write, so it was kept, but only by luck. Nobody compared logs, so an outdated server could have won too.';
+ },
+ adapt:(s,c)=>{
+  if(c.a===2)return 'The candidate is offline, so nobody was elected. An outdated server must be reachable to win and do harm.';
+  if(c.b===2)return 'Only one server voted, so nobody reached the 3 votes needed. Without a new leader nothing gets erased.';
+  if(c.a===c.v)return 'The winner has the confirmed write, so nothing was lost. The failure needs a candidate that misses it.';
+  return 'The voters compared logs and refused the outdated candidate. It got only 2 votes, so the write was not erased.';
+ },
+};

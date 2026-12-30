@@ -3,10 +3,12 @@ import {staged} from '../../../../cards/act.js';
 import {network} from "../../network.js";
 export function simulate(c){const spread=c.a===2&&c.b===(c.v?2:1);
  const note=c.mode!==1?(spread?'Retries spread out':'Clients collide again')
-  :spread?'Spread out: no spike reproduced':c.a===2&&c.b===(c.v?1:2)?'Synchronized spike reproduced':'Clients collide, but not as asked';
+  :spread?'Spread out: no spike reproduced':c.a===2?'Synchronized spike reproduced':'Clients collide, but not as asked';
  return {spread,note}}
-const spec={controls:[["Wait", ["same delay", "longer delay", "random delay"]], ["Random seed", s=>["failure time",s.v?"app version (shared)":"OS entropy (independent)",s.v?"client identity":"shared seed file"]]],sim:simulate,rounds:[{q:s=>`Clients fail together. ${s.v?'The app version is shared, but each identity is unique':'The seed file is shared, but OS entropy is independent'}. Spread the retries.`,ok:(c,r)=>r.spread,why:"Random waits need independent random sequences. A seed shared by every client can recreate the wave."},{q:s=>`Reproduce a synchronized retry spike despite random delay selection. ${s.v?'Clients share one app version':'Clients share one seed file'} after the outage.`,ok:(c,r)=>c.a===2&&c.b===(c.v?1:2)&&!r.spread,why:"Random delays do not help when every client uses the same random sequence. Shared seed material recreates synchronized spikes."}],real:"Jitter works by decorrelating arrivals, not by merely increasing their delay."};
+const spec={controls:[["Wait", ["same delay", "longer delay", "random delay"]], ["Random seed", s=>["failure time",s.v?"app version (shared)":"OS entropy (independent)",s.v?"client identity":"shared seed file"]]],sim:simulate,rounds:[{q:s=>`Clients fail together. ${s.v?'The app version is shared, but each identity is unique':'The seed file is shared, but OS entropy is independent'}. Spread the retries.`,ok:(c,r)=>r.spread,why:"Random waits need independent random sequences. A seed shared by every client can recreate the wave."},{q:s=>`Reproduce a synchronized retry spike despite random delay selection. ${s.v?'Clients share one app version':'Clients share one seed file'} after the outage.`,ok:(c,r)=>c.a===2&&!r.spread,why:"Random delays do not help when every client uses the same random sequence. Shared seed material recreates synchronized spikes."}],real:"Jitter works by decorrelating arrivals, not by merely increasing their delay."};
 export const {tasks,figures,button,result,controls}=network(spec);
+// The failure time also makes a shared seed; the answer shown is the one the question tells about.
+tasks.adapt.answer=s=>({a:2,b:s.v?1:2});
 // Six clients that failed together, and the moments at which their retries reach a service with room for two at once.
 const X=[0,1,2,3,4,5].map(i=>-4+i*1.15),CZ=-3.3,SZ=1.2,GREY=C.mute;
 // a die is a client's source of random numbers: one each, or the same one for all
@@ -37,3 +39,14 @@ async function act(k,c,{balls,rack}){
  return {...r,ok:spec.rounds[c.mode||0].ok(c,r)};
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>{const good=c.b===(c.v?2:1);
+  if(c.a!==2)return (c.a===0?'All six clients waited the same time and came back together. ':'A longer wait only moved the crowd later. All six still came back together. ')
+   +(good?'Your source differs per client, but no random wait used it.':'The service has room for 2, so 4 failed.');
+  return c.b===0?'The waits were random, but every client seeded them with the same failure time. All six drew the same wait and collided again.'
+   :'The waits were random, but every client drew them from the same '+(c.v?'app version':'seed file')+'. All six got the same wait and collided again.';},
+ adapt:(s,c)=>c.a!==2?(c.a===0?'The six clients did collide, but only because they all waited the same time. The task is a spike that happens even with random waits.'
+    :'The clients collided later, but only because they all got the same longer wait. No random choice was involved, which the task asks for.')
+  :'Each client had its own source of random numbers, so the six retries landed at different moments. No spike happened.',
+};

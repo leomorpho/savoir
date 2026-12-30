@@ -48,7 +48,7 @@ export const spec={
  "real": "Use a thread for blocking I/O and a process for CPU-heavy work; async alone does not yield."
 };
 spec.run=simulate;
-spec.breaks=(r,c)=>c.v1===0&&c.v2===1&&c.v0===c.variant;
+spec.breaks=(r,c)=>c.v1===0&&c.v2===1&&(c.variant===0||c.v0===1);
 const model=traceModel(spec);
 export const {tasks,figures,button,result,settings,controls}=model;
 // One runner circles the event loop. A job that stays on the track stops it, and the timer behind rings late.
@@ -103,3 +103,20 @@ async function act(k,c,{runner,bell,work,timer}){
  return done(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{
+  if(c.v0!==c.variant)return c.variant?'You chose waiting work, but this job is heavy computing. It needs a place where it can compute alongside the loop.'
+   :'You chose heavy computing, but this job only waits for input or output, such as a slow database call.';
+  if(!c.v1)return c.v2?'Marking the function async did not move the work. It still holds the event loop, so the '+(c.variant?'heartbeat':'timer')+' is late.'
+   :'The work runs on the event loop and never gives up its turn, so the '+(c.variant?'heartbeat':'timer')+' is late.';
+  return c.v0?'The heartbeat can run, but in this model threads cannot compute in parallel. The heavy work does not get its own processor.'
+   :'The timer stays on time, but a whole process is more than a job that only waits needs. The question asks to avoid it.';
+ },
+ break:(s,c)=>{
+  const beat=c.variant?'heartbeat':'timer';
+  if(c.v1)return 'The work left the event loop for a '+(c.v1===1?'thread':'separate process')+', so the loop kept turning and the '+beat+' was not frozen.';
+  if(c.variant&&!c.v0)return 'The loop froze, but on waiting work. The question asks about heavy computing that an async label cannot help.';
+  return 'The loop did freeze, but the function was plain. The question asks to show that even an async function freezes it.';
+ },
+};

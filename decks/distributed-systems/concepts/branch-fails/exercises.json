@@ -79,8 +79,8 @@
    "id": "branch-fails-hands-break",
    "type": "qa",
    "task": "break",
-   "q": "What can make a booking go through after the trip is off, or stop a useful letter from going out after another letter fails? Finished work should be reused, and work with no reply is always looked up.",
-   "a": "Only raise leaves another booking running. Cancel others stops a letter that was still worth sending. Set Finished work to Reuse in either case.",
+   "q": "What can hand the caller an error at once while another booking keeps running, or stop a useful letter from going out after another letter fails? Finished work should be reused, and work with no reply is always looked up.",
+   "a": "Only raise gives the caller the error at once and leaves another booking running. Cancel others stops a letter that was still worth sending. Set Finished work to Reuse in either case.",
    "why": "An error can end the wait while work runs on. Asking the other branches to stop can also lose a useful result. Neither calls for repeating work that succeeded.",
    "see": "The round gives you a failed trip booking or a failed letter. No reply is fixed to Look it up. Set When one fails to cause the problem in the question, and set Finished work so no finished booking or letter is done twice."
   }

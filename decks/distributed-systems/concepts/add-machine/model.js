@@ -32,15 +32,15 @@ export const spec={
  ],
  "context": [
   "Add server D",
-  "Replace server C"
+  "Grow from 3 to 4 servers"
  ],
  "fixQ": [
-  "Add a machine without remapping every key or serving missing data. Leave copying headroom.",
-  "Replace a machine without changing key partitions or serving missing data. Leave copying headroom."
+  "Add a machine so that only its own share of keys moves, without serving missing data. Leave copying headroom.",
+  "Grow from three machines to four, moving only the newcomer’s share of keys and never serving missing data. Leave copying headroom."
  ],
  "breakQ": [
   "Make reads fail even though key partitions stay fixed and copying has headroom.",
-  "Make reads fail after replacement even with stable partitions and copying headroom."
+  "Make reads fail after a new machine joins, even with stable partitions and copying headroom."
  ],
  "fixWhy": "Keep key-to-partition mapping stable, copy the reassigned partitions before routing to their new owner, and leave capacity for copying.",
  "breakWhy": "Stable partition IDs do not copy data. Routing to the new owner before the copy finishes sends reads to an empty machine.",
@@ -84,3 +84,18 @@ async function act(k,c,{racks,keys,reader}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+const reshuffled=c=>!c.v1?'6 of the 9 keys changed machine, and requests arrived before the data did. Reads came back empty instead of finding their keys.'
+ :!c.v2?'The data was copied first, but 6 of the 9 keys had to move, onto machines that were already nearly full. The copying overloaded them.'
+ :'No read came back empty, but 6 of the 9 keys had to be copied. Only the share of the new machine should move.';
+export const miss={
+ fix:(s,c)=>!c.v0?reshuffled(c)
+  :c.v1?'Only 2 keys moved and were copied first, but the machines were already nearly full. The extra work of copying overloaded them.'
+  :c.v2?'Only 2 keys moved and there was room, but requests went to the new owner before the data arrived. Reads there came back empty.'
+  :'Requests went to the new owner before its data arrived, so reads came back empty. The machines also had no room for the copying.',
+ break:(s,c)=>!c.v0?(c.v1?'Every read found its data, because it was copied first. And 6 of the 9 keys moved, while the question keeps the partitions fixed.'
+   :'Reads did fail, but 6 of the 9 keys were reshuffled. The question asks for a failure even though keys stay in fixed partitions.')
+  :c.v1?(c.v2?'The data was copied before requests went to the new owner, so every read found it. No read failed.'
+   :'The data was copied first, so every read found it. The machines were overloaded, but the question asks for copying with room to spare.')
+  :'Reads did fail, but the machines were also nearly full. The question asks for a failure even when copying has spare room.',
+};

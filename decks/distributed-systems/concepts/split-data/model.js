@@ -43,3 +43,19 @@ async function act(k,c,{trays,recs,seeker,big}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>{
+  const who=s.v?'merchant':'customer';
+  if(c.a===2)return c.b===0?'The writes are now spread over three shards, but the read asks only one of them. It finds 3 of the 9 records.'
+   :'The writes are now spread, but a search by time does not visit all of this '+who+'’s shards. It finds only 3 of the 9 records.';
+  if(c.a===0)return 'All records of this one '+who+' still hash to the same shard, which stays overloaded.'+(c.b===2?' The time search also misses records.':'');
+  return 'With time ranges, all new records land on the newest shard, which is overloaded.'+(c.b===2?'':' This query also misses records.');
+ },
+ adapt:(s,c)=>{
+  if(c.a===0)return 'The hot spot is there, but a search by time misses records. The question asks for a read that still finds them all.';
+  if(c.a===1)return 'The hot spot came from splitting by time, not from hashing a popular key.'+(c.b===2?'':' This query also misses records.');
+  return c.b===1?'Adding a shard number spread the records over three shards, so no hot spot appeared. All of them were still found.'
+   :'Adding a shard number spread the records, so no hot spot appeared. The read also missed records.';
+ },
+};

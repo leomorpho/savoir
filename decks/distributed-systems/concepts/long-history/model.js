@@ -102,3 +102,22 @@ export function timeline(g,c){
   :'The loop adds one page per round. Watch what is left when the worker has to recover.';
  return steps(r,task?task.solved(c,c):r.ok,first,events,480);
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{
+  const r=loop(c),lost=!r.handled?'waiting order':r.sum!==s.rounds?'total':'';
+  if(r.ended)return '';
+  if(r.slow)return (c.every?'Starting fresh every '+c.every+' rounds':'Never starting fresh')+' leaves '+r.pages+' pages to reread after the crash, over the '+s.max+' allowed.'+(lost?' The '+lost+' is lost too.':'');
+  if(!r.handled)return 'The fresh start did not carry the waiting order over. It was only in the old record, so the new run never handles it.';
+  if(lost)return 'The fresh start did not carry the total over. It began again at zero and ends at '+r.sum+' instead of '+s.rounds+'.';
+  return c.every!==rarest(c)?'Nothing is lost, but starting fresh every '+c.every+' rounds is more often than needed. A longer gap still leaves few enough pages.':'';
+ },
+ break:(s,c)=>{
+  const r=loop(c);
+  if(s.want==='ended')return c.every?'Each fresh start left the old pages behind, so the record was only '+r.pages+' pages at the crash and never passed 12.'
+   :'The run was stopped, but it never started fresh. The task is to start fresh at least once and still pass 12 pages.';
+  const what=s.want==='order'?'the waiting order':'the total';
+  return c.every?'The fresh start carried '+what+' over, so it was not lost. The task needs '+what+' to go wrong after a fresh start.'
+   :'It never started fresh, so '+what+' was never left behind. The record only grew '+(r.ended?'until the system stopped the run.':'too long to replay.');
+ },
+};

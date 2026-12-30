@@ -1,12 +1,12 @@
 import {C} from '../../../../cards/stage.js';
 import {staged} from '../../../../cards/act.js';
 import {interactive} from '../../board.js';
-export const spec={"controls": [{"label": "Tenant filter", "values": ["Model chooses", "Login enforced", "After generation"]}, {"label": "Shared cache", "values": ["Unscoped key", "Owner-scoped key"]}], "cases": [{"q": "Tenant A searches a shared index and may hit a shared answer cache. Keep B’s records out of the prompt.", "answer": [1, 1], "why": "Enforce the login tenant during retrieval and include the owner in shared-cache keys."}, {"q": "Tenant B makes the same query. Keep A’s earlier cached answer and records out.", "answer": [1, 1], "why": "Both retrieval and cache reuse must enforce the authenticated owner."}, {"q": "Isolate a cache leak while keeping retrieval correctly scoped to the authenticated tenant.", "answer": [1, 0], "why": "Correct search filtering cannot protect an unscoped shared cache.", "shown": "Cached answer crossed to another tenant"}, {"q": "Isolate a retrieval leak while keeping shared-cache entries correctly scoped by owner.", "answer": [0, 1], "why": "A correctly scoped cache cannot protect a search boundary controlled by model text.", "shown": "Picked ID fetched another’s records"}], "real": "Enforce authorization before data enters the model, including reused answers and other shared stores.", "counterexample": true};
+export const spec={"controls": [{"label": "Tenant filter", "values": ["Model chooses", "Login enforced", "After generation"]}, {"label": "Shared cache", "values": ["Unscoped key", "Owner-scoped key"]}], "cases": [{"q": "Tenant A searches a shared index and may hit a shared answer cache. Keep B’s records out of the prompt.", "answer": [1, 1], "why": "Enforce the login tenant during retrieval and include the owner in shared-cache keys."}, {"q": "Tenant B makes the same query. Keep A’s earlier cached answer and records out.", "answer": [1, 1], "why": "Both retrieval and cache reuse must enforce the authenticated owner."}, {"q": "Isolate a cache leak while keeping retrieval correctly scoped to the authenticated tenant.", "answer": [1, 0], "why": "Correct search filtering cannot protect an unscoped shared cache.", "shown": "Cached answer crossed to another tenant"}, {"q": "Isolate a retrieval leak while keeping shared-cache entries correctly scoped by owner.", "answer": [0, 1], "why": "A correctly scoped cache cannot protect a search that does not enforce the login tenant.", "shown": "Picked ID fetched another’s records"}], "real": "Enforce authorization before data enters the model, including reused answers and other shared stores.", "counterexample": true};
 // Pure rules: settings change the observed run, not just a verdict.
 export function outcome(c){const {x,y,caseId}=c;
 const leakSearch=x!==1,leakCache=y===0,tenant=caseId%2?'B':'A';return {ok:!leakSearch&&!leakCache,steps:[x===1?'Search scoped by login '+tenant:x===0?'Model can request another tenant':'Mixed records enter before filtering',leakCache?'Cache key reuses another owner':'Cache key includes authenticated owner',leakSearch||leakCache?'Other customer data reaches model':'Prompt contains only authorized data'],end:!leakSearch&&!leakCache?'Both data paths respect owner':'Instruction cannot undo prompt exposure'};
 }
-export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
+export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.caseId===3?c.x!==1&&c.y===1:c.x===a[0]&&c.y===a[1];r.end=!r.ok?'Not the failure asked for':c.caseId===3&&c.x===2?'Other records reached the model':spec.cases[c.caseId].shown}return r}
 export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
 // All records share one shelf. What is fetched lands on the prompt tray; the filter stands where the setting enforces it.
 const TENANT={A:C.purple,B:C.cyan},SLOT=[-1.35,-.45,.45,1.35],TZ=-.6,PZ=.4,CZ=2.4,SZ=-4;
@@ -57,3 +57,20 @@ async function act(k,c,{me,other,shelf,tray,asker,bins,record,answer}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+const search=(x,o)=>x===0?'the model chose whose records to search, so it could ask for '+o+'\'s':o+'\'s records were filtered only after the model had read them';
+export const miss={
+ repair:(s,c)=>{
+  const o=s.caseId%2?'A':'B',text=c.x===1?'Search was safe, but the cache did not note the owner, so tenant '+o+'\'s stored answer could be handed over.'
+   :c.y?'The cache was safe, but '+search(c.x,o)+'.'
+   :'Both paths leaked: '+search(c.x,o)+', and the cache ignored the owner.';
+  return text;
+ },
+ adapt:(s,c)=>s.caseId===2
+  ?(c.x===1?'Both search and cache kept to the owner, so nothing leaked. This case asks to show a cache leak.'
+   :c.y?'The cache kept to the owner and the leak came from search. This case is the other way round.'
+   :'The cache leaked, but search leaked too, so you cannot tell which one let the data through.')
+  :c.x===1?(c.y?'Both search and cache kept to the owner, so nothing leaked. This case asks to show a search leak.'
+    :'Search was safe and the leak came from the cache. This case is the other way round.')
+  :'Search leaked, but the cache leaked too, so you cannot tell which one let the data through.',
+};

@@ -83,7 +83,7 @@ def text_card_test(p, out, concept, q, a, data, tag):
             assert item["a"] in p.locator(".ans").inner_text(), (item_id, "answer missing")
         elif kind in ("mcq", "find_error"):
             verdict = p.locator(".verdict").inner_text()
-            assert verdict == ("Correct" if right else "Not quite"), (item_id, verdict)
+            assert verdict == ("Correct" if right else "Incorrect"), (item_id, verdict)
             opts = p.locator(".opt")
             assert "ok" in (opts.nth(order.index(answer)).get_attribute("class") or "").split(), item_id
             if not right:

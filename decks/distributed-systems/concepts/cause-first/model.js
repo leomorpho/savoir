@@ -78,3 +78,19 @@ async function act(k,c,{reader,sheets}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+const pair=s=>s.variant?['post','reaction']:['question','reply'];
+export const miss={
+ fix:(s,c)=>{const [q,r]=pair(s);
+  return c.v0?'The '+q+' arrived first, so nothing went wrong, but only by luck. This round makes the '+r+' arrive first and asks to protect the reader.'
+   :c.v1?'The '+r+' named the '+q+' it depends on, but the screen showed it on arrival anyway, so the reader saw it alone.'
+   :c.v2?'The screen was ready to hold things back, but the '+r+' carried nothing naming its '+q+'. It was shown alone.'
+   :'The reader saw the '+r+' with no '+q+'. Nothing said what it depends on, and it was shown as soon as it arrived.'},
+ break:(s,c)=>{const [q,r]=pair(s);
+  return c.v0?'The '+q+' arrived first, so the reader never saw the '+r+' alone. That can only happen when the '+r+' gets there first.'
+   :c.v1&&c.v2?'The '+r+' named its '+q+' and was held until the '+q+' arrived, so the reader never saw it alone.'
+   :s.variant===0?(c.v2?'The '+r+' was shown alone because its context was missing. This round keeps the context and shows things at once.'
+     :'The reader did see the '+r+' alone, but its context was dropped too. This round asks to keep the context.')
+   :c.v1?'The '+r+' was shown alone because the screen did not wait. This round keeps the waiting and drops the context.'
+   :'The reader did see the '+r+' alone, but the screen showed it at once. This round asks to keep holding things back.'},
+};

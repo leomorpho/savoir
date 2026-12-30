@@ -66,3 +66,10 @@ export function timeline(g,c){
  const task=tasks[c.target];
  return steps(r,task?task.solved(c,c):!r.full,first,events,520);
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>!simulate(c).full?''
+  :c.v2?'A limit of 7 is more than the '+s.slots+' slots, so it never acts. Slow requests take every slot and none stays free.'
+  :'With no limit, slow requests take all '+s.slots+' slots, so none stays free for other work.',
+ break:(s,c)=>c.v0&&!simulate(c).waiting?'The limit turned extra requests away before all '+s.slots+' slots were taken. The pool never filled, so nothing waited for a slot.':'',
+};

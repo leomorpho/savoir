@@ -84,3 +84,14 @@ export function timeline(g,c){
  const ok=c.task==='fix'?tasks.fix.solved(c,c):!c.task&&r.total===10;
  return steps(r,ok,first,events);
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>c.view==='lock'?'The total is right, but the report locked both accounts, so the transfer had to stop and wait for the report.':'',
+ break:(s,c)=>{
+  const goal=' The total is 10, not '+(s.want==='more'?'too much.':'too little.');
+  return c.when==='before'?'The transfer was over before the report read anything, so both reads saw the new balances.'+goal
+   :c.when==='after'?'The transfer ran only after both accounts were read, so both reads saw the old balances.'+goal
+   :c.view==='one'?'The transfer ran between the reads, but both reads used one view from before it.'+goal
+   :'The report locked both accounts, so the transfer had to wait and could not slip between the reads.'+goal;
+ },
+};

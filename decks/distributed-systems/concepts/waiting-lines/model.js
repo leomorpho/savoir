@@ -90,3 +90,19 @@ export function timeline(g,c){
    :last};
  }};
 }
+// What went wrong with one wrong setup, for the box on the back. Empty: the last sentence of the run says it.
+export const miss={
+ fix:(s,c)=>{
+  const r=sim(c),limit=c.limit;
+  if(!r.late)return 'Every job was in time, but '+c.k+' workers were busy only '+r.busy+'% of the time. The goal is at least half.';
+  return r.work>limit?'A job now takes '+r.work+' s of work, over the '+limit+' s limit. Every job is late, even with no wait at all.'
+   :r.late+' of '+r.jobs.length+' jobs missed the '+limit+' s limit. With '+c.k+' workers, jobs waited up to '+r.wait+' s and then needed '+r.work+' s of work.';
+ },
+ late:(s,c)=>{
+  const r=sim(c);
+  if(s.kind==='spare')return r.late?'':'No job waited long enough to miss 6 s. To break the limit, jobs must pile up faster than these workers can take them.';
+  if(r.work===work.quick)return r.late?'Jobs were late only after waiting in line. The question asks for a job that misses the limit without any wait.'
+   :'A job takes only '+r.work+' s of work here, so it can finish within 6 s. No job missed the limit without waiting.';
+  return r.wait?'Jobs were late, but some also waited up to '+r.wait+' s in line. The question asks for a miss with no waiting at all.':'';
+ },
+};

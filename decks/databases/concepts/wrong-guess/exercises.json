@@ -51,7 +51,7 @@
   {
    "id": "wrong-guess-hands-1",
    "task": "fix",
-   "q": "After a bulk import, a plan estimates one matching group but produces six or eight. How can the estimate be repaired without adding an index?",
+   "q": "After a bulk import, a plan estimates one matching group but produces six or eight. How can the estimate be repaired as cheaply as possible, without adding an index?",
    "a": "Refresh the basic statistics for the changed data.",
    "why": "The planner chooses a method from estimated row counts. Updating its picture of the imported data can replace repeated lookups with a bulk join.",
    "see": "Two horizontal rows show estimated and actual groups on the same scale. Change old, fresh or joint statistics and compare the lengths. The plan below chooses repeated lookups for a tiny estimate, or a bulk join when the estimate is accurate.",

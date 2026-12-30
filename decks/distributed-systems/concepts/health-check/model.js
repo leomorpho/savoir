@@ -75,3 +75,9 @@ export function timeline(g,c){
  const ok=c.task==='fix'?tasks.fix.solved(c,c):!c.task&&!!r.up.length&&!stuck;
  return steps(r,ok,first,events,600);
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ wrong:(s,c)=>s.fault===DB?(c.check==='on'?'Ping only asks each server for a reply':'Local work does not ask the database')+', so all three servers still pass. Help pages keep loading on them.'
+  :c.check==='work'?'Local work notices that the stuck server cannot do its job and removes it, so no visitor is sent there.'
+  :'The stuck server fails this fuller check too, so it is removed and no visitor is sent to it.',
+};

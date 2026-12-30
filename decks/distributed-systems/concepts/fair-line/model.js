@@ -82,3 +82,17 @@ export function timeline(g,c){
    :t<b.start?B+' has waited '+Math.max(0,t-b.at)+' s so far.':t<b.start+b.len?'A worker is free for '+B+' after '+r.wait+' s.':B+' is done. '+A+'’s other jobs go on.'};
  }};
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{
+  const A='<b class="a">A</b>',B='<b class="b">B</b>';
+  if(s.kind==='both')return c.reserved?'Worker 3 saves '+B+' from long jobs. But it takes short jobs in order, so '+B+' still waits behind '+A+'’s pile.'
+   :c.line==='turns'?'Turns help with short jobs, but 5 long jobs still hold all three workers, so '+B+' waits 9 s.'
+   :B+' waits behind the whole pile of short jobs. With long jobs, all three workers are busy too.';
+  if(s.kind!=='short'||!c.reserved)return '';
+  return c.line==='turns'?B+' got in quickly, but Worker 3 was held for short jobs. The task says all workers must take any job.'
+   :'Worker 3 was held for short jobs, but took '+A+'’s jobs first, in order. The task also lets every worker take any job.';
+ },
+ starve:(s,c)=>c.burst==='long'&&c.reserved?'Long jobs may not use Worker 3, so it was still free when <b class="b">B</b> arrived. <b class="b">B</b> did not wait at all.'
+  :'Turns let <b class="b">B</b> pass the pile and take the next free worker after 1 s. The task needs more than 2 s.',
+};

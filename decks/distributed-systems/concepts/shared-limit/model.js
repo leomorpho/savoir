@@ -48,3 +48,28 @@ async function act(k,c,{places,people,balls}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>{
+  if(c.a===0)return 'Each worker thinks the whole budget is its own, so together they send more calls than the provider accepts.';
+  if(s.v){
+   if(c.b===1)return 'The busy worker may use only its half, 2 of the 4 calls. Its other calls wait while a place stays empty.';
+   if(c.b===0)return (c.a===1?'Fixed halves work':'A shared budget works')+' when both workers are equally busy. Here one worker has all the traffic, which you did not test.';
+   return c.a===1?'You added a third worker, which gets no share of the fixed halves. The question is about one busy worker.'
+    :'The shared budget stays within the limit, but you added a third worker. The question is about one busy worker.';
+  }
+  if(c.b===1)return c.a===1?'You made one worker busy, so its half is too small while a place stays empty. Here both workers are equally busy.'
+   :'The shared budget works, but you made one worker busy. Here two workers have equal traffic, so something simpler is enough.';
+  if(c.b===2)return c.a===1?'You added a third worker, which gets no share of the two halves. The question has two fixed workers.'
+   :'The shared budget works, but you added a third worker. The question has two fixed workers, so something simpler is enough.';
+  return 'This stays within the limit and uses it all, but every call must ask one shared count. With two equal fixed workers, a simpler rule is enough.';
+ },
+ adapt:(s,c)=>{
+  const when=s.v?'launch':'batch run';
+  if(c.b!==2)return c.a===0?'No third worker started, and each worker may still use the full limit, so together they send too many calls.'
+   :c.a===1?'No third worker started, so this does not test the '+when+'. Fixed shares also leave no room for a newcomer.'
+   :'The shared budget would cope, but no third worker started. The '+when+' in the question was never tested.';
+  return c.a===0?'With three workers each allowed the full limit, they send far more calls than the provider accepts.'
+   :'The two old workers keep both halves, so the third worker gets no share and all its calls are held back.';
+ },
+};

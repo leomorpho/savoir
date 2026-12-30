@@ -89,3 +89,18 @@ async function act(k,c,{cands,voter,stop}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>c.v0===0?'C was honest and voted only once, so A alone led. There was no lie to make visible, and nothing tested your checks.'
+  :c.v0===1?'C never answered, so A and B had one vote each and nobody led. A silent voter is not a lying one, so there was no conflict to catch.'
+  :!c.v1?(c.v2?'You set a rule to stop on a conflict, but A and B never compared reports. Neither saw the double vote, so both became leader.'
+    :'Each side counted only its own votes and accepted the majority. C said yes to both, so two leaders won and nobody noticed.')
+  :'A and B compared reports and saw that C voted twice, but they still accepted their majorities. Two leaders won anyway.',
+ break:(s,c)=>c.v0===0?'C voted only once, so only A got a majority. Two leaders need a voter that says yes to both sides.'
+  :c.v0===1?'C said nothing, so A and B stayed at one vote each and nobody won. The failure needs C to vote for both.'
+  :c.variant===0?(!c.v1?'Both candidates won, but they never compared reports. The task is for them to compare, see the double vote, and still both win.'
+    :'The reports showed the double vote and both candidates stopped. Nobody led, so the two-leader failure did not happen.')
+  :c.v1?(c.v2?'They compared reports, found the double vote and both stopped. The task needs C\'s lie to stay unseen, even with the stop rule set.'
+     :'Two leaders won, but the sides compared reports and saw the lie, then accepted it. The task needs a stop rule and a lie nobody sees.')
+  :'Two leaders won and nobody saw the lie, but no stop rule was set. The task is to show that the rule alone does not help.',
+};

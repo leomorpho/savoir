@@ -83,3 +83,22 @@ export function timeline(g,c){
   'The relay crashes after sending but before marking the message sent. Watch what the warehouse ships.';
  return steps(r,ok,first,events,1250);
 }
+// What went wrong with one wrong setup, for the box on the back. Empty: the last sentence of the run says it.
+export const miss={
+ safe:(s,c)=>{
+  const k=setup(c);
+  return k.order==='outbox'&&place(k).shipped>1?'The relay sent the message again after its crash, and the warehouse shipped the repeat too. The order got two parcels.':'';
+ },
+ break:(s,c)=>{
+  const k=setup(c),r=place(k),aim=s.preset.aim;
+  if(aim==='twice')return k.crash==='none'?'Nothing crashed, so the relay sent the message once and marked it as sent. Only one parcel left.'
+   :k.crash==='first'?'The crash came before anything was sent. The relay then sent the note once, so only one parcel left.'
+   :'The relay did send the message twice, but the warehouse knew the repeat and skipped it.';
+  if(r.shipped>1)return 'The outbox relay sent twice and one order got two parcels. That is a different failure from the one asked for.';
+  if(!r.saved)return 'This lost the order, not the message: a parcel left for an order nobody saved. The order had to be saved.';
+  if(!r.shipped)return 'The order was saved and no parcel left. You needed a parcel for an order that was never saved.';
+  if(k.crash==='none')return 'Nothing crashed, so the order was saved and its message arrived. One parcel left, as it should.';
+  return k.order==='outbox'?'The note was safe in the database, so the relay still sent it after the crash. Nothing went missing.'
+   :'The crash came after both the save and the send were done, so nothing was left out.';
+ },
+};

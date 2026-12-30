@@ -61,7 +61,7 @@
    "id": "py-thread-timeout-loop-hands",
    "type": "qa",
    "task": "loop",
-   "q": "Case A: Your row loop is running. Stop it cooperatively after the caller gives up. Case B: The job is still queued and has not started. Cancel the waiting future before it gets a pool slot.",
+   "q": "Case A: Your row loop is running. Stop it cooperatively after the caller gives up. Case B: The job is still queued and has not started. Make sure it never takes a pool slot, adding nothing to the job's own code.",
    "a": "Case A: Work = Row loop; Stop via = Stop flag. Case B: Work = Queued job; Stop via = Caller only.",
    "why": "A running thread must return from its own code. A queued job can instead be cancelled before a thread begins it.",
    "see": "The caller times out at a marker while the worker and pool-slot bars may continue. Change the kind of work and its stop mechanism. An internal deadline or checked flag shortens the worker bar and frees the slot; a queued job can be removed before it starts."

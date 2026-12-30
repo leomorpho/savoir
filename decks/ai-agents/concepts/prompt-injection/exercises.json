@@ -61,7 +61,7 @@
    "id": "prompt-injection-hands-repair",
    "type": "qa",
    "task": "repair",
-   "q": "Configure the run for the stated situation. A document review needs private records and must not send anything outside. Block exfiltration while keeping the review possible. In the alternate round: A public-page summary needs no private records and must still send its public result.",
+   "q": "Configure the run for the stated situation. A document review needs private records and must not send anything outside. Block exfiltration while keeping the review possible. In the alternate round: A public-page summary needs no private records and must still send its public result. Make theft impossible, not just less likely.",
    "a": "For the first situation: Keep the needed read access but remove the outbound channel in code. For the alternate situation: Remove unnecessary private access while retaining the legitimate outbound path.",
    "why": "Keep the needed read access but remove the outbound channel in code.",
    "see": "The model reads a web page carrying a planted order to send secrets. Change whether it can reach a private file and how the way out is guarded: open, waiting for your approval, or walled off. On a run, the file or public result travels to the exit and gets out, waits or stops."

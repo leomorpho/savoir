@@ -89,3 +89,11 @@ export function timeline(g,c){
   }
  ],1100);
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ break:(s,c)=>s.variant?!c.v1?'Work ran late, but only because no service stopped at its limit. The task asks for late work while each service cancels at its limit.'
+   :c.v0?'The calls below got only the time left from one shared deadline and cancelled there, so no work ran past 10 s.':''
+  :!c.v1?''
+  :c.v2?'No retry started, but every service cancelled at the shared deadline. All work stopped at 10 s, so nothing ran late.'
+   :'Every service cancelled at 10 s, so nothing ran late. Bank also started a retry, which you had to skip.',
+};

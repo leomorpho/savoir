@@ -1,10 +1,10 @@
 import {C} from '../../../../cards/stage.js';
 import {staged} from '../../../../cards/act.js';
 import {interactive} from '../../board.js';
-export const spec={"controls": [{"label": "Validation", "values": ["Format only", "Ownership + amount", "Preserve lookup error"]}, {"label": "Publish rule", "values": ["Always publish", "Only after checks"]}], "cases": [{"q": "A completed refund has valid fields but belongs to another customer. Reject it before publication.", "answer": [1, 1], "why": "Semantic checks must verify ownership and amount; valid structure alone is insufficient."}, {"q": "The order lookup failed. Preserve the failure rather than publishing “no orders”.", "answer": [2, 1], "why": "Keep lookup errors distinct from empty successful results and prevent publication on failure."}, {"q": "Make a wrong refund pass a publication gate because the check covers structure rather than truth.", "answer": [0, 1], "why": "A format gate accepts the wrong owner or amount because it never checks those facts.", "shown": "Wrong refund passed the gate"}, {"q": "Reproduce a failed lookup reaching the user as a successful result, with no publication gate holding it back.", "answer": [0, 0], "why": "Unconditional publication and lost errors can turn a failed lookup into a false successful report.", "shown": "Failed lookup reached the customer"}], "real": "Measure semantic failures and preserve errors instead of counting only crashes or formatting problems.", "counterexample": true};
+export const spec={"controls": [{"label": "Validation", "values": ["Format only", "Ownership + amount", "Preserve lookup error"]}, {"label": "Publish rule", "values": ["Always publish", "Only after checks"]}], "cases": [{"q": "A completed refund has valid fields but belongs to another customer. Reject it before publication.", "answer": [1, 1], "why": "Semantic checks must verify ownership and amount; valid structure alone is insufficient."}, {"q": "The order lookup failed. Keep the failure visible, and let nothing from this run be published to the customer.", "answer": [2, 1], "why": "Keep lookup errors distinct from empty successful results and prevent publication on failure."}, {"q": "Make a wrong refund pass a publication gate because the check covers structure rather than truth.", "answer": [0, 1], "why": "A format gate accepts the wrong owner or amount because it never checks those facts.", "shown": "Wrong refund passed the gate"}, {"q": "Reproduce a failed lookup reaching the user as a successful result in the most careless run: nothing is compared with the records, and publishing waits for nothing.", "answer": [0, 0], "why": "Unconditional publication and lost errors can turn a failed lookup into a false successful report.", "shown": "Failed lookup reached the customer"}], "real": "Measure semantic failures and preserve errors instead of counting only crashes or formatting problems.", "counterexample": true};
 // Pure rules: settings change the observed run, not just a verdict.
 export function outcome(c){const {x,y,caseId}=c;
-const failed=caseId%2===1,detect=failed?x===2:x===1,published=y===0||!detect;return {ok:detect&&!published,steps:[failed?'Lookup failed; run still completed':'Run completed; JSON types valid',x===0?'Shape passes':x===1?(failed?'No source record to validate':'Ownership or amount check fails'):(failed?'Lookup error preserved':'Error handling does not validate refund'),published?'Wrong result published':'Publication blocked; failure visible'],end:detect&&!published?'Wrong result caught':'Completed run still produced wrong result'};
+const failed=caseId%2===1,detect=failed?x===2:x===1,published=y===0||!detect;return {ok:detect&&!published,steps:[failed?'Lookup failed; run still completed':'Run completed; JSON types valid',x===0?'Shape passes':x===1?(failed?'No source record to validate':'Ownership or amount check fails'):(failed?'Lookup error preserved':'Error handling does not validate refund'),published?(failed&&x===2?'Failed result published':'Wrong result published'):'Publication blocked; failure visible'],end:detect&&!published?'Wrong result caught':'Completed run still produced wrong result'};
 }
 export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
 export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
@@ -63,3 +63,23 @@ async function act(k,c,{lamp,real,made,name,arm,post}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>s.caseId%2===0
+  ?(c.x===1?'The check saw that the refund was for another customer, but publishing did not wait for it. The wrong refund went out.'
+   :c.x===0?(c.y?'Publishing waited for the check, but the check only looked at the format. The well formed refund for the wrong customer passed.'
+     :'Only the format was checked, and publishing did not wait anyway. The refund for the wrong customer went out.')
+   :'Keeping lookup errors does not help here: the lookup worked. Nobody compared the refund with its owner, so it went out.')
+  :(c.x===2?'The lookup error was kept, but publishing did not wait for any check. The customer still got the failed result.'
+   :c.x===0?'The format check passed an empty order list because its shape was fine. The customer was told there are no orders.'
+   :'With the lookup failed, there was no record to compare owner and amount with. "No orders" still went to the customer.'),
+ adapt:(s,c)=>s.caseId===2
+  ?(c.x===0?'The wrong refund went out, but there was no gate to pass. This case asks for a gate that waits for a check and is still fooled.'
+   :c.x===1?(c.y?'This check compared owner and amount, so it saw the wrong refund and the gate held it back.'
+     :'The refund went out only because publishing ignored the check, which had seen it was wrong. No gate was fooled.')
+   :'Keeping lookup errors does nothing for a refund with a wrong owner. It is not a check of the format that gets fooled.')
+  :c.x===2?(c.y?'The lookup error was kept and the gate held the result back. Nothing false reached the customer.'
+    :'The result went out, but it still carried the lookup error. The customer did not get a failure dressed as success.')
+  :c.x===1?'The failed lookup still went out, but this run tries to compare it with the records. This case asks for a run that compares nothing.'
+  :'The failed lookup did go out, but past a gate that waited for the format check. This case asks for publishing that waits for nothing.',
+};

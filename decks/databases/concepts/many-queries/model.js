@@ -7,3 +7,10 @@ export const figures={main:{...tasks.fix.make(()=>0),task:undefined}};
 export const button="Run the page";
 export const result=outcome;
 export const board=(g,ui,s,o)=>draw(spec,c=>{const r=simulate(c);if(c.task){r.ok=tasks[c.task].solved(c,c);r.message=(r.ok?'Goal met: ':'Goal missed: ')+r.message}return r},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>c.fetch===0?'The page asked once for the '+s.size+' orders, then once more for each customer: '+(s.size+1)+' trips.'+(c.index?' The index only made each trip cheaper.':' It grows with the list.')
+  :'The join got everything in one trip. The task asks for the customers in their own second batch, two trips in total.',
+ compare:(s,c)=>c.fetch===0?'The page made '+(s.size+1)+' trips, one for the orders and one per customer.'+(c.index?' The index did not remove any trip.':' The task allows only one.')
+  :'Fetching all customers together still takes a second trip after the orders. The task asks for one trip in total.',
+};

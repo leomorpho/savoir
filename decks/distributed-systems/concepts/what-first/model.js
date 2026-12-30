@@ -104,3 +104,14 @@ export function timeline(g,c){
  const ok=c.task==='fix'?tasks.fix.solved(c,c):c.task?c.task==='luck'&&tasks.break.solved(c,c):r.ok;
  return steps(r,ok,first,events,1000);
 }
+// What went wrong with one wrong setup, for the box on the back. Empty: the last sentence of the run says it.
+export const miss={
+ break:(s,c)=>{
+  const k=round(c);
+  if(s.task==='flip')return k.clock==='right'?'With a right clock the reply gets a later time than the question, so sorting by time keeps the true order.'
+   :'A fast clock stamps the reply even later, so the question is still listed first. The reply needs an earlier time.';
+  if(s.task==='luck')return k.clock==='right'?'The clock of B is right, so the good order is no accident. The question asks for a wrong clock that still looks fine.':'';
+  if(k.message)return 'The message links the two events, so A really did come first. The question asks about events that are unrelated.';
+  return 'This log kept a count for each machine, saw that neither save knew of the other, and put neither one first.';
+ },
+};

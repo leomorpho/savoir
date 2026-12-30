@@ -9,7 +9,7 @@ export function simulate(c){
 }
 
 const spec={"controls": [["Outer clock", ["restart full", "carry age", "revalidate"]], ["Source changes", ["before fill", "after fill", "unchanged"]]], "button": "Run", "real": "Carry an age or absolute deadline through every cache layer. Expiry bounds reuse, not agreement with the source."};
-spec.tasks={fix:{q:s=>`A nearly expired answer is copied to an outer cache. Keep its original deadline without checking the source on every fill; the source changes ${s.v===0?"before":"after"} that fill.`,ok:(r,c)=>{const s=c;return c.a===1&&c.b===s.v},why:s=>`Carry the age already spent in the inner cache. Restarting a full clock extends the lifetime.`},break:{q:s=>`Make a still-valid outer copy disagree with a source that changes after the fill.`,ok:(r,c)=>{const s=c;return c.b===1&&c.a===0},why:s=>`The cache clock says only how long to reuse the answer. It does not hold the source still.`}};
+spec.tasks={fix:{q:s=>`A nearly expired answer is copied to an outer cache. Keep its original deadline without checking the source on every fill; the source changes ${s.v===0?"before":"after"} that fill.`,ok:(r,c)=>{const s=c;return c.a===1&&c.b===s.v},why:s=>`Carry the age already spent in the inner cache. Restarting a full clock extends the lifetime.`},break:{q:s=>`Make a still-valid outer copy disagree with a source that changes after the fill.`,ok:(r,c)=>c.b===1,why:s=>`The cache clock says only how long to reuse the answer. It does not hold the source still.`}};
 export const {tasks,figures,button,result,controls}=experiment(spec,simulate);
 // ---scene
 // Each copy is a page beside a bar: the time it may still be reused. Page colour is the version it holds.
@@ -57,3 +57,14 @@ async function act(k,c,{source,inner,innerT,outerT,clock}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>c.a===0?'The outer cache started a full new clock for an answer that was nearly expired. It can be reused long after its original deadline.'
+  :c.a===2?'The outer cache asked the source when it was filled. The task is to keep the original deadline without that check.'
+  :c.b===2?'The deadline was kept, but the source never changed. The task has a source that changes '+(s.v===0?'before':'after')+' the outer cache is filled.'
+  :s.v===0?'The deadline was kept, but the source changed after the fill. This case has the source change before the outer cache is filled.'
+  :'The deadline was kept, but the source changed before the fill. This case has the source change after the outer cache is filled.',
+ break:(s,c)=>c.b===2?'The source never changed, so the copy still matched it. There was nothing to disagree with.'
+  :c.a===2?'The source changed before the fill and the check brought the new answer. The copy matched the source.'
+  :'The source changed before the copy was made, not after. The task needs a copy that goes out of date once it is already stored.',
+};

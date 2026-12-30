@@ -59,7 +59,7 @@ export function timeline(host,g,M,s,{onChange=()=>{},onSent=()=>{},note,...opts}
   time.textContent=sequence.time?sequence.time(n):n+' / '+sequence.end;
   seek.setAttribute('aria-valuetext',time.textContent);
   const {caption,ok}=sequence.draw(n,animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches);
-  out.innerHTML='<span class="'+(n===sequence.end?(ok?'good':'bad'):'dim')+'">'+caption+'</span>';
+  out.innerHTML='<span class="'+(n===sequence.end?(ok&&(!opts.judge||opts.judge(cfg))?'good':'bad'):'dim')+'">'+caption+'</span>';
   if(n===sequence.end){playing=false;onSent({...cfg},sequence.result)}
   status();
  }

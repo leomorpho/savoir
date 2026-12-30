@@ -81,7 +81,7 @@
    "id": "queue-or-log-hands-2",
    "type": "qa",
    "task": "adapt",
-   "q": "An existing reader had a bug in yesterday's processing. Let that same group process the earlier events again.",
+   "q": "An existing reader had a bug in yesterday's processing. Let that same group process all of those events again.",
    "a": "Retain the log and rewind the existing group.",
    "why": "Rewind the existing group's position while the log still retains its events. A queue cannot restore acknowledged messages.",
    "see": "Six events sit on a queue, a short log or a kept log, and billing reads them all. Then the same group, a new one or a rewound one tries again. Events that can still be read turn green; removed ones leave red gaps. A queue drops each one into the bin."

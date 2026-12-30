@@ -58,3 +58,21 @@ async function act(k,c,{checks,a,b,clue,goal,look}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>s.caseId===0?
+   (c.x===0?(c.y?'The model skipped a required check, and also explored an invoice with nothing to investigate.'
+     :'The model was left to run the checks and skipped one. The invoice needed all three, every time.')
+   :'All three checks ran, but the model also explored with nothing to find. Those extra decisions cost time and money for nothing.')
+  :c.x===0?(c.y?'The model followed the new clue, but it also ran the checks its own way and skipped a safety check.'
+    :'The model skipped a safety check, and the fixed steps after that could not follow the new clue.')
+  :'All three checks ran, but the fixed steps could not react to the new clue. The investigation stopped early.',
+ adapt:(s,c)=>s.caseId===2?
+   (c.x===0?'A check was skipped as asked, but the investigation used fixed steps and could not adapt to the clue.'
+   :c.y?'The clue was followed, but code ran all three checks, so none was skipped. The failure asked for did not happen.'
+    :'Code ran all three checks and the steps stayed fixed. No check was skipped and the clue was missed.')
+  :c.x===0?(c.y?'The model skipped a check and followed the clue. Both are the opposite of what was asked.'
+    :'The clue was missed as asked, but the model was left to run the checks and skipped one.')
+  :'All checks ran, but the model was free to explore and followed the new clue. The failure asked for did not happen.',
+};

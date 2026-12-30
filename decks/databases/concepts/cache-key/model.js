@@ -6,8 +6,10 @@ export function simulate(c){
  return {ok:!wrong&&keys<=2,text:wrong?'Answer reused for the wrong caller':keys>2?'Tracking codes destroy reuse':'Right answers share useful copies',wrong,keys};
 }
 const spec={"controls": [["Key includes", ["address only", "answer inputs", "all request data"]], ["Page varies by", ["language", "account", "neither"]]], "button": "Run", "real": "Inspect every input used to build an answer. Partition by those inputs and remove irrelevant tracking noise."};
-spec.tasks={fix:{q:s=>`Six requests alternate ${s.v===0?"languages":"signed-in accounts"}. Tracking codes change every time but do not affect the answer. Share copies safely without making six separate entries.`,ok:(r,c)=>{const s=c;return c.a===1&&c.b===s.v},why:s=>`Include inputs that change the answer and omit tracking noise. Address alone confuses callers.`},break:{q:s=>`Six requests differ only by tracking code. Their generated reply is identical. Reuse one stored entry without preserving irrelevant request details.`,ok:(r,c)=>{const s=c;return c.a===1&&c.b===2},why:s=>`Only answer-changing inputs belong in the key. Tracking codes make identical replies occupy different entries.`}};
+spec.tasks={fix:{q:s=>`Six requests alternate ${s.v===0?"languages":"signed-in accounts"}. Tracking codes change every time but do not affect the answer. Share copies safely without making six separate entries.`,ok:(r,c)=>{const s=c;return c.a===1&&c.b===s.v},why:s=>`Include inputs that change the answer and omit tracking noise. Address alone confuses callers.`},break:{q:s=>`Six requests differ only by tracking code. Their generated reply is identical. Reuse one stored entry without preserving irrelevant request details.`,ok:(r,c)=>c.a<2&&c.b===2,why:s=>`Only answer-changing inputs belong in the key. Tracking codes make identical replies occupy different entries.`}};
 export const {tasks,figures,button,result,controls}=experiment(spec,simulate);
+// With identical replies the address alone also works; the answer shown is the key that stays right.
+tasks.break.answer=()=>({a:1,b:2});
 // Six visitors, a cache of pigeonholes and the server behind it. A hole's front shows what its key is made of,
 // in the same marks as the visitors' requests: colour = what changes the page, dots = the tracking code.
 const WHO=[C.purple,C.cyan],X=i=>-3.75+i*1.5,VZ=1.5,SZ=-2.1,BZ=-4.6;
@@ -56,3 +58,14 @@ async function act(k,c,{r,who,people,holes,server}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{const need=s.v===0?'language':'account',who=['French and German visitors','Ann and Ben'][c.b];
+  if(c.a===2)return 'Every tracking code went into the key, so the six requests made six entries. No copy was ever reused.';
+  if(c.b===2)return 'Here the page is the same for everyone, so one copy was enough. The task has pages that differ by '+need+'.';
+  if(c.a===0)return 'The key was the address only, so '+who+' shared one copy. Half of the requests got a page built for someone else.';
+  return 'The key kept the pages apart, but they differ by '+(c.b?'account':'language')+' here. The task is about '+(s.v===0?'alternating languages':'signed-in accounts')+'.';},
+ break:(s,c)=>c.a===2?'The tracking code was part of the key, so six identical replies were stored as six entries. Nothing was reused.'
+  :c.a===0?'The replies here differ by '+(c.b?'account':'language')+', yet all shared one copy. Some got the wrong page. The task has identical replies.'
+  :'The replies here differ by '+(c.b?'account':'language')+', so the cache kept two copies. The task has six identical replies that can share one.',
+};

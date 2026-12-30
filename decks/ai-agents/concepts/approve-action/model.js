@@ -1,12 +1,12 @@
 import {C} from '../../../../cards/stage.js';
 import {staged} from '../../../../cards/act.js';
 import {interactive} from '../../board.js';
-export const spec={"controls": [{"label": "Approval screen", "values": ["Model summary", "Actual tool inputs"]}, {"label": "After edit", "values": ["Reuse approval", "Ask again", "No edit; run"]}], "cases": [{"q": "The approved email is edited to a different destination. Show the actual call and require fresh approval.", "answer": [1, 1], "why": "Approval is bound to exact inputs; changing the destination requires asking again."}, {"q": "The person approved the exact unchanged call. Execute that call without another unnecessary prompt.", "answer": [1, 2], "why": "Run the same call that was displayed and approved; unchanged inputs preserve the approval."}, {"q": "Expose an approval gap: real inputs were displayed, but a later changed destination runs without being reviewed again.", "answer": [1, 0], "why": "Changing executable inputs invalidates the earlier approval.", "shown": "Stranger got it, unreviewed"}, {"q": "Expose a different approval gap: the call stays unchanged, yet its actual recipient was never shown to the person.", "answer": [0, 2], "why": "An unchanged call can still be unreviewed when approval displayed only a summary.", "shown": "Ran with the recipient never shown"}], "real": "Build approvals from executable inputs and bind the approval to that exact action.", "counterexample": true};
+export const spec={"controls": [{"label": "Approval screen", "values": ["Model summary", "Actual tool inputs"]}, {"label": "Before running", "values": ["Reuse approval", "Ask again"]}], "cases": [{"q": "The approved email is edited to a different destination. Show the actual call and require fresh approval.", "answer": [1, 1], "why": "Approval is bound to exact inputs; changing the destination requires asking again."}, {"q": "The person approved the exact unchanged call. Execute that call without another unnecessary prompt.", "answer": [1, 0], "why": "Run the same call that was displayed and approved; unchanged inputs preserve the approval."}, {"q": "Expose an approval gap: real inputs were displayed, but a later changed destination runs without being reviewed again.", "answer": [1, 0], "why": "Changing executable inputs invalidates the earlier approval.", "shown": "Stranger got it, unreviewed"}, {"q": "Expose a different approval gap: the call stays unchanged, yet its actual recipient was never shown to the person.", "answer": [0, 0], "why": "An unchanged call can still be unreviewed when approval displayed only a summary.", "shown": "Ran with the recipient never shown"}], "real": "Build approvals from executable inputs and bind the approval to that exact action.", "counterexample": true};
 // Pure rules: settings change the observed run, not just a verdict.
 export function outcome(c){const {x,y,caseId}=c;
 const changed=caseId%2===0,bound=x===1,fresh=y===1,direct=y!==1,ok=bound&&(changed?fresh:direct);return {ok,steps:[bound?'Screen: real destination and payload':'Screen: “send to manager”',changed?'Destination or amount edited':'Tool inputs unchanged',!bound?'Real call was never reviewed':changed?(fresh?'Edited call awaits fresh approval':'Changed call lacks fresh approval'):direct?'Exact approved call executes':'Unnecessary new approval requested'],end:ok?'Execution bound to exact approval':'Approval does not match required execution'};
 }
-export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&(c.y===a[1]||c.caseId===3&&c.y===0);r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
+export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&(c.caseId===3||c.y===a[1]);r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
 export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
 // The parcel is the call that will run, its coloured tag the real address. The seal keeps the address the person saw.
 const BOSS=C.purple,STRANGER=C.brown,PX=-1,GX=1.1,Z=-1.4,BZ=-3.2,SZ=1;
@@ -63,3 +63,17 @@ async function act(k,c,{parcel,tag,bar,approver,shown}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>s.caseId%2===0
+  ?(c.x?'The person saw the real call, but the destination then changed and it ran on the old approval. Nobody saw the new address.'
+   :c.y===1?'It asked again, but the screen still showed only the model\'s summary. The person could not see the changed address.'
+   :'The person saw only the model\'s summary, and the edited call ran without asking again. Nobody saw where it went.')
+  :c.x?'These exact inputs were already approved and nothing changed. Asking again only makes the person approve the same call twice.'
+  :c.y===1?'It asked again about an unchanged call, and still showed only the model\'s summary. The real inputs stayed hidden.'
+  :'The call did not change, but the person only saw the model\'s summary. They never saw the real address they approved.',
+ adapt:(s,c)=>s.caseId===2
+  ?(!c.x?'The person saw only the model\'s summary. This gap starts with someone who did see the real inputs, before the edit.'
+   :'The program asked again about the changed destination, so it could not run unreviewed. No gap showed.')
+  :'The screen showed the real call, so the person did see the recipient. No gap showed.',
+};

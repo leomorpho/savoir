@@ -128,3 +128,11 @@ export function timeline(g,c){
  const task=tasks[c.task];
  return steps(r,task?task.solved(c,c):!r.unfinished&&r.peak<=SMALL,first,events,550);
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>c.clean==='rare'&&(c.reader==='short'||c.limit)?'The old view ended, but cleanup ran only after the last update. By then '+simulate(c).peak+' old copies had piled up, more than 3.':'',
+ break:(s,c)=>s.kind==='busy'?c.reader==='short'?'The export closed its view before waiting, so nothing needed the old copies. Cleanup removed them after each write.':''
+  :c.clean==='rare'?c.limit?'The timeout ended the idle transaction, so cleanup could remove every copy. It also ran only at the end, not after each write.'
+   :'Copies did stay, but cleanup ran only once, at the end. The task is to make them stay even when cleanup runs after each write.'
+  :'The idle timeout ended the analyst’s transaction. With the old view gone, the next cleanups could remove every old copy.',
+};

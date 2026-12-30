@@ -34,8 +34,8 @@ export const spec={
   "Server stalls during the test"
  ],
  "fixQ": [
-  "Expose the freeze without suppressing arrivals, hiding delayed starts, or under-driving the intended load.",
-  "Expose the stall without suppressing arrivals, hiding delayed starts, or under-driving the intended load."
+  "Expose the freeze: keep requests arriving, count any wait before a late send, and send the full planned load.",
+  "Expose the stall: keep requests arriving, count any wait before a late send, and send the full planned load."
  ],
  "breakQ": [
   "Use due-time measurement and a capable generator, but hide a stall by waiting for each reply.",
@@ -93,3 +93,20 @@ async function act(k,c,{gen,balls}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>!c.v0?'The tester waited for each reply, so it sent almost nothing while the server was stuck. '
+    +(!c.v2?'It was also too weak to keep up.':c.v1?'Unsent requests are never timed.':'It also timed only from sending.')
+  :c.v1?'Waits were timed honestly, but the weak tester fell behind and never sent some requests. The server got less load than planned.'
+  :c.v2?'Requests arrived on schedule, but the clock starts at sending. Any delay before a late send would vanish from the result.'
+  :'The weak tester sent some requests late and others never. Timing from the send hid how long the late ones had waited.',
+ break:(s,c)=>s.variant===0?(c.v0?(!c.v2?'The tester did not wait for replies. It fell behind because it was weak, which is a different way to get a bad result.'
+      :c.v1?'Requests kept arriving on schedule during the stall, so it showed up in full. Nothing was hidden.'
+      :'Requests kept arriving during the stall and their waits were recorded. The question asks for a tester that waits for each reply.')
+    :!c.v1?'Waiting for replies hid the stall, but the clock also started at sending. The question times from the planned moment.'
+    :'The tester did wait for replies, but it was also too weak to keep up. The question keeps a capable tester, so waiting is the only fault.')
+  :!c.v0?'The tester waited for each reply and stopped sending during the stall. The question keeps scheduled arrivals.'
+  :c.v1?(c.v2?'The tester kept up and waits were counted from the planned moment. No delay happened before sending, and none was hidden.'
+    :'The tester fell behind, but timing from the planned moment counted that delay, so it was not hidden.')
+  :'Timing started at sending, but this tester kept up and sent everything on time. There was no tester delay to hide.',
+};

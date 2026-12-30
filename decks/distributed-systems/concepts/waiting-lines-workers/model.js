@@ -43,3 +43,18 @@ async function act(k,c,{dx,frames,holes,people,jobs}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>{const good=c.b===(c.v?1:0);
+  if(c.b===2)return 'Retries filled the database with repeat calls, so '+(c.a===0?'no job got a useful answer.':'only one job got a useful answer.')+' The task asks for no retry flood.';
+  if(c.a===2)return 'Too many workers crowded the database, calls timed out and only one job got a useful answer.'+(good?' The database choice was right.':'');
+  if(c.a===0)return 'One worker did one job while the other places in the database sat empty.'+(good?' The database choice was right, the workers are too few.':'');
+  return c.v?'The workers matched the old limit, so only 3 jobs finished at once. The upgraded database can take 6, and that room is unused.'
+   :'This counts on a faster database with 6 places. The task says it cannot be upgraded, so you must work within its 3.';},
+ adapt:(s,c)=>c.b===2?'Retries filled the database with repeat calls, so '+(c.a===0?'no job got':'only one job got')+' a useful answer. The extra load did not add any capacity.'
+  :c.a===2?(c.b===1?'The database grew to 6 places, but 9 workers still crowded it. Calls timed out and only one job got a useful answer.'
+    :'More workers did not make the database any bigger. They crowded its 3 places, calls timed out and only one job got a useful answer.')
+  :c.a===0?(c.b===1?'The database can now take 6 jobs, but one worker sends only one. The new room sits empty.'
+    :'One worker sends one job, and the database did not grow. No more work gets through than before.')
+  :'The workers fill the database, but it still has only 3 places. A growing workload needs the database itself to be bigger.',
+};

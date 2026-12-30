@@ -35,8 +35,8 @@ export const spec={
   "Replay a setting-based decision"
  ],
  "fixQ": [
-  "Keep the recorded decisions identical even when the outside value changes and set order might differ.",
-  "Keep the recorded decisions identical even when a setting changes and set order might differ."
+  "The outside value has changed before the replay, and set order might differ. Keep the recorded decisions identical.",
+  "A setting has changed before the replay, and set order might differ. Keep the recorded decisions identical."
  ],
  "breakQ": [
   "Stabilize collection order, yet make replay choose a new branch after a live input changes.",
@@ -47,7 +47,7 @@ export const spec={
  "real": "Record outside inputs and use stable decision order, so replay emits the same commands."
 };
 spec.run=simulate;
-spec.breaks=(r,c)=>c.variant===0?c.v0===0&&c.v1===1&&c.v2===1:c.v0===1&&c.v1===0&&c.v2===1;
+spec.breaks=(r,c)=>c.variant===0?c.v0===0&&c.v1===1&&c.v2===1:c.v0===1&&c.v1===0;
 export const {tasks,figures,button,result,settings,controls,judge}=traceModel(spec);
 // Behind: the record of the first run. In front: the replay, filled piece by piece. A place that differs from the record is red.
 const X=[-2.5,-.6,1.3,3.2],OLD=-1.4,NEW=1.7,SIGN=[-4.4,-4.2];
@@ -79,3 +79,29 @@ async function act(k,c,{saved,steps,world,heap}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{
+  const what=c.variant?'setting':'time';
+  if(c.v0&&c.v1)return 'The saved value and fixed order are both right, but this replay saw the same value as before. The question has it changed.';
+  if(!c.v2)return !c.v1?'The loose set can give another order on replay, so commands differ from the record. The outside value also never changed.'
+   :'Replay matched only because the live '+what+' happened to be the same. Once it changes, replay takes another path.';
+  if(c.v0)return 'The saved value kept the same branch, but the loose set gave the items in another order. The commands no longer match the record.';
+  return c.v1?'The order stayed the same, but replay read the new '+what+' instead of the saved one. It chose another branch than the first run.'
+   :'Replay read the new '+what+' and also took the items in another order. Both the branch and the commands differ from the record.';
+ },
+ break:(s,c)=>{
+  if(c.variant===0){
+   if(c.v0)return c.v1?'Replay used the saved value and kept the order, so it matched the record. A live read is needed to see the new value.'
+    :'Replay used the saved value, so no new branch was chosen. Only the order of commands could differ, which is another failure.';
+   if(!c.v2)return c.v1?'The live read returned the same value as the first run, so replay matched by luck. No new branch was chosen.'
+    :'The commands differed only because the order was loose. The live value was the same, so no new branch was chosen.';
+   return 'The new value did change the branch, but the order was also loose. The question asks to keep the order fixed, so only one cause remains.';
+  }
+  if(!c.v0)return !c.v2?(c.v1?'Replay matched by luck: the live value was unchanged and the order was fixed. The input was not recorded either.'
+     :'The order changed, but the outside input was read live instead of recorded. The question asks to show it fails even with a saved input.')
+    :c.v1?'The commands changed because of a live read, not because of order. The question asks for a saved input and a loose set.'
+    :'Replay diverged, but the input was read live. The question asks to show that a loose set breaks replay even when the input is saved.';
+  return 'The fixed order gave the same commands as the first run. An unordered set is needed to make them come out differently.';
+ },
+};

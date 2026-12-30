@@ -76,3 +76,13 @@ export function timeline(g,c){
  const task=tasks[c.task];
  return steps(r,task?task.solved(c,c):!r.harm,first,events,950);
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{
+  const r=sim({...c,freeze:false});
+  if(!r.late)return '';
+  return (c.margin?'A margin of 2 s is too small for a slow clock.':'With no margin, A starts a save too close to the end.')+' It lands at '+Math.max(...r.saves.map(v=>v.land))+' s, after the lease ended at 10 s.';
+ },
+ wrong:(s,c)=>c.freeze?c.fence?'A froze and its save came in B’s turn, but storage saw the old lease and refused it. The late save was not accepted.':''
+  :'Without a freeze, A’s last save lands at '+sim(c).used+' s, before its lease ends at 10 s. Nothing lands in B’s turn.',
+};

@@ -2,7 +2,7 @@ import {C} from '../../../../cards/stage.js';
 import {staged} from '../../../../cards/act.js';
 import {network} from "../../network.js";
 export function simulate(c){const w=c.a+1,r=c.b+1,overlap=w+r>3,available=w<=2&&r<=2;return {overlap,available,w,r,note:!c.mode&&r===3?'No answer: one copy is down':!c.mode&&w===3?'New value read, next write blocked':overlap?'Read got the new value':'Read got the old value'}}
-const spec={controls:[["Write copies", ["one", "two", "three"]], ["Read copies", ["one", "two", "three"]]],sim:simulate,rounds:[{q:s=>`One of three replicas is unavailable after writing ${s.v?'a new price':'a new address'}. Guarantee overlap while reads and writes can still finish.`,ok:(c,r)=>r.overlap&&r.available,why:"Two writes and two reads must share a replica. Requiring all three loses availability when one is down."},{q:s=>`Every write to ${s.v?'item A':'item B'} must finish on just one replica. Choose the only read size that guarantees seeing a confirmed write.`,ok:(c,r)=>r.w===1&&r.overlap,why:"If only one replica stores the write, a guaranteed intersecting read must ask all three. This guarantee does not make concurrent partial writes atomic."}],real:"Quorum intersection concerns confirmed writes, not every possible concurrent history."};
+const spec={controls:[["Write copies", ["one", "two", "three"]], ["Read copies", ["one", "two", "three"]]],sim:simulate,rounds:[{q:s=>`One of three replicas is unavailable after writing ${s.v?'a new price':'a new address'}. Guarantee overlap while reads and writes can still finish.`,ok:(c,r)=>r.overlap&&r.available,why:"Two writes and two reads must share a replica. Requiring all three loses availability when one is down."},{q:s=>`Every write to ${s.v?'item A':'item B'} must finish on just one replica. Set up writes and reads so that a read always sees a confirmed write.`,ok:(c,r)=>r.w===1&&r.overlap,why:"If only one replica stores the write, a guaranteed intersecting read must ask all three. This guarantee does not make concurrent partial writes atomic."}],real:"Quorum intersection concerns confirmed writes, not every possible concurrent history."};
 export const {tasks,figures,button,result,controls,judge}=network(spec);
 // Three copies. The write fills them from the left, the read asks from the right: only a shared one can hand over the new value.
 // In the first round one copy (the left one) is lost after the write.
@@ -41,3 +41,15 @@ async function act(k,c,{w,r,stores,plate,reader,said}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+const shortBy=(w,r)=>r===3?(w===3?'Writing and reading both needed all three copies. With one copy down, neither could finish.'
+   :'The read had to ask all three copies, and one of them is down, so the reader got no answer.')
+ :w===3?'The read got the new value, but every write needs all three copies. With one down, the next write cannot finish.'
+ :'The write reached '+w+' of 3 copies and the read asked '+r+'. The read can miss every updated copy and return the old value.';
+export const miss={
+ repair:(s,c)=>shortBy(c.a+1,c.b+1),
+ adapt:(s,c)=>{const w=c.a+1,r=c.b+1;
+  return w===1?'The write finished on one copy, but the read asked only '+r+' of 3. It can miss that copy and return the old value.'
+   :w+r>3?'The read found the new value, but each write waited for '+w+' copies. The question says a write finishes on just one.'
+   :'Each write waited for '+w+' copies, not just one. Even so, a read of one copy can still hit the one left behind.'},
+};

@@ -70,7 +70,7 @@
    "id": "stuck-loop-hands-adapt",
    "type": "qa",
    "task": "adapt",
-   "q": "Let the same empty search continue despite every call returning quickly and successfully. Alternate situation: Let a useful search continue without a whole-run bound because each step finds something new.",
+   "q": "Let the same empty search continue despite every call returning quickly and successfully. Alternate situation: Keep a guard that watches for repeated work, yet let a useful search run with no end because each step finds something new.",
    "a": "Fast successful individual calls do not bound a repeating run. Progress detection alone never guarantees an end to a long useful run.",
    "why": "Fast successful individual calls do not bound a repeating run.",
    "see": "The model sends the same call round a loop to a search box, and every lap leaves a mark of what came back: an empty one or a new clue. Change the stop rule and the closing message. A per-call timer never ends the loop, a step cap drops a bar after three laps, and a sameness check needs two equal marks. A flag then says what the user is told."

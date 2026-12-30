@@ -96,3 +96,24 @@ async function act(k,c,{racks,leader,next,up,writer,flag}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{
+  if(c.v0===0)return 'The leader said saved while it held the only copy. When it was lost, the write was gone, whoever took over.';
+  if(c.v0===2)return c.v1?'The write survived, but no follower was slow here. Waiting for all copies would hang as soon as one is slow.'
+   :'The leader waits for all copies, so the slow follower holds up the confirmation. The writer is left waiting.';
+  if(c.v2)return 'The write survived, but no follower was slow. The question asks what happens when one follower cannot reply in time.';
+  return 'The write was confirmed by two copies, but the follower without it took over. The confirmed write is gone.';
+ },
+ break:(s,c)=>{
+  if(c.v0===2&&!c.v1)return 'The leader is still waiting for the slow follower, so it never said saved. No confirmed write could be lost.';
+  if(c.variant===0){
+   if(c.v0===2)return 'Both followers had a copy before the leader said saved, so the write survived. Confirm before they have it.';
+   return c.v2?'The leader waited for one follower to save it, and that copy took over. The write survived.'
+    :'The write was lost, but one follower did have a copy at confirmation. The question asks to confirm before either follower has one.';
+  }
+  if(c.v0===0)return 'The write was lost, but the leader did not wait for a majority. It said saved while it held the only copy.';
+  if(c.v0===2)return 'The leader waited for every copy, so whichever follower took over had the write. Nothing was lost.';
+  return 'The follower that already had the write took over, so it survived. The failure needs the one still without a copy.';
+ },
+};

@@ -46,7 +46,7 @@ export const icons={
  'Proposed call':'mail','Program gate':'door','Prompt payload':'page','Output budget':'gauge','Private access':'lock','Outbound gate':'door',
  'Retrieved text':'search','Answer behavior':'spark','Required path':'route','Open search':'search','Source':'database','ID match':'tag',
  'Access scope':'key','Tool rights':'wrench','Validation':'check','Publish rule':'door','Failed request':'bolt','Other request':'clock',
- 'Prompt order':'list','Reuse store':'copies','Approval screen':'eye','After edit':'wrench','Intervention':'wrench','Delivery':'mail',
+ 'Prompt order':'list','Reuse store':'copies','Approval screen':'eye','Before running':'wrench','Intervention':'wrench','Delivery':'mail',
  'Stop rule':'hand','On stop':'flag','Passage selection':'filter','Placement':'layers','Tenant filter':'filter','Shared cache':'copies',
  'Escalation trigger':'bolt','Request route':'route','Routing':'route','Shared brief':'page','Evaluation set':'list','Decision view':'scale',
  'Pair presentation':'mix','Cross-check':'people',

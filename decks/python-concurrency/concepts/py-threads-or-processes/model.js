@@ -81,3 +81,9 @@ export function timeline(g,c){
    :'Two jobs wait for network replies. Can their waits overlap in one process?';
  return steps(r,good,first,events,1300);
 }
+// What went wrong with one wrong setup, for the box on the back. Empty: the last sentence of the run says it.
+export const miss={
+ compute:(s,c)=>s.variant!==1?'':c.policy===0?'The one worker sat through the first wait before starting the second, so the waits did not overlap.'
+  :'The waits did overlap, but separate processes got copies of the data. It had to stay in one process.',
+ copy:(s,c)=>s.variant===0&&c.policy===1?'Threads need a pool to be set up, and these tiny jobs still ran one at a time, so the setup bought nothing.':'',
+};

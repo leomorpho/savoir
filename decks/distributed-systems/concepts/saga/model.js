@@ -64,3 +64,10 @@ export function timeline(g,c){
  const task=tasks[c.task];
  return steps(r,task?task.solved(c,c):r.refunds===1,first,events,1300);
 }
+// What went wrong with one wrong setup, for the box on the back. Empty: the last sentence of the run says it.
+export const miss={
+ repair:(s,c)=>c.a===0?'Nobody asked the airline to cancel, so the flight stays booked and paid, with no refund.'
+  :c.a===1&&c.b===2?'The request was sent again even after it had worked, so the airline refunded the flight twice.':'',
+ adapt:(s,c)=>c.b===1?'The request was sent until the airline confirmed it, so the flight was cancelled. It did not stay booked.'
+  :c.b===2?'The request kept being sent, so it got through, even twice. The flight was cancelled instead of staying booked.':'',
+};

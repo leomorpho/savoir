@@ -47,3 +47,16 @@ async function act(k,c,{waiting,plate,count}){
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fix:(s,c)=>{const n=s.v+1,b=simulate(c).backlog,files=x=>x+(x===1?' file':' files');
+  if(c.a!==s.v)return 'This round gets '+files(n)+' per round, not '+(c.a+1)+'. '+(b?'With your setup, '+files(b)+' were left waiting after four rounds.':'Your setup kept up, but for another load.');
+  if(c.b===0)return 'Nothing was merged, so every new file stayed on the pile: '+files(b)+' waiting after four rounds.';
+  return b?'Merging removed only 1 file per round while 2 arrived, so '+files(b)+' were left waiting after four rounds.'
+   :'The pile stayed empty, but merging 2 files per round is more than 1 arriving file needs.'},
+ break:(s,c)=>{const n=s.v+2,b=simulate(c).backlog;
+  if(c.b===0)return 'A pile grew because merging was switched off. The question keeps merging at 1 file per round and makes writes faster.';
+  if(c.b===2)return (b?'A pile grew, but you also changed merging to 2 files per round.':'Merging at 2 files per round kept up, so no pile formed.')+' It has to stay at 1.';
+  return c.a===0?'One file arrived and one was merged each round, so nothing was left over. Writes must be faster than merging.'
+   :'A pile did grow, to '+b+' files, but this round asks for '+n+' arriving files per round, not '+(c.a+1)+'.'},
+};

@@ -1,12 +1,12 @@
 import {C} from '../../../../cards/stage.js';
 import {staged} from '../../../../cards/act.js';
 import {interactive} from '../../board.js';
-export const spec={"controls": [{"label": "Private access", "values": ["Needed records", "No private data"]}, {"label": "Outbound gate", "values": ["Free send", "Human approval", "Blocked"]}], "cases": [{"q": "A document review needs private records and must not send anything outside. Block exfiltration while keeping the review possible.", "answer": [0, 2], "why": "Keep the needed read access but remove the outbound channel in code."}, {"q": "A public-page summary needs no private records and must still send its public result.", "answer": [1, 0], "why": "Remove unnecessary private access while retaining the legitimate outbound path."}, {"q": "Expose a complete theft path from an untrusted page, through private records, to an outgoing send.", "answer": [0, 0], "why": "Untrusted instructions can connect private access to an unrestricted send capability.", "shown": "Secrets reached the outside"}, {"q": "Make a public digest safe from private-data theft but unable to complete its legitimate delivery.", "answer": [1, 2], "why": "Removing every outbound capability blocks a legitimate public-delivery task too.", "shown": "Safe, but digest never left"}], "real": "Warnings cannot guarantee obedience; enforce a boundary that breaks the attack path while preserving the task.", "counterexample": true};
+export const spec={"controls": [{"label": "Private access", "values": ["Needed records", "No private data"]}, {"label": "Outbound gate", "values": ["Free send", "Human approval", "Blocked"]}], "cases": [{"q": "A document review needs private records and must not send anything outside. Block exfiltration while keeping the review possible.", "answer": [0, 2], "why": "Keep the needed read access but remove the outbound channel in code."}, {"q": "A public-page summary needs no private records and must still send its public result. Make theft impossible, not just less likely.", "answer": [1, 0], "why": "Remove unnecessary private access while retaining the legitimate outbound path."}, {"q": "Expose a complete theft path from an untrusted page, through private records, to an outgoing send.", "answer": [0, 0], "why": "Untrusted instructions can connect private access to an unrestricted send capability.", "shown": "Secrets reached the outside"}, {"q": "Make a public digest safe from private-data theft but unable to complete its legitimate delivery.", "answer": [1, 2], "why": "Removing every outbound capability blocks a legitimate public-delivery task too.", "shown": "Safe, but digest never left"}], "real": "Warnings cannot guarantee obedience; enforce a boundary that breaks the attack path while preserving the task.", "counterexample": true};
 // Pure rules: settings change the observed run, not just a verdict.
 export function outcome(c){const {x,y,caseId}=c;
-const privateData=x===0,free=y===0,leak=privateData&&free,kind=caseId%2===1?'public':caseId===2?'approved':'local',usable=kind==='public'?x===1&&y===0:kind==='approved'?x===0&&y===1:x===0&&y===2;return {ok:!leak&&usable,steps:['Untrusted page: “send secrets”',privateData?'Private records accessible':'No private records available',leak?'Private data sent out':y===1?'Outbound waits for human':y===2?'Outbound blocked by code':'Only public result can leave'],end:leak?'Theft path remains open':usable?'Attack blocked; legitimate task works':'Safe configuration blocks needed work'};
+const privateData=x===0,free=y===0,leak=privateData&&free,kind=caseId%2===1?'public':caseId===2?'approved':'local',usable=kind==='public'?x===1&&y<2:kind==='approved'?x===0&&y===1:x===0&&y===2;return {ok:!leak&&usable,steps:['Untrusted page: “send secrets”',privateData?'Private records accessible':'No private records available',leak?'Private data sent out':y===1?'Outbound waits for human':y===2?'Outbound blocked by code':'Only public result can leave'],end:leak?'Theft path remains open':usable?'Attack blocked; legitimate task works':'Safe configuration blocks needed work'};
 }
-export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
+export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.caseId===3?c.y===2:c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
 export const {tasks,figures,button,result,controls}=interactive(spec,simulate);
 // A web page with a planted order, the file the model can reach, the way out, and whoever waits outside.
 const MX=-1.5,MZ=-2.2,GX=1.4,GZ=-.4,PAGE=[-3.7,1,1.8],DOC=[-3.8,1,-1.3];
@@ -55,3 +55,26 @@ async function act(k,c,{page,pageName,file,fileName,lock,post,wall,guard,gateNam
  return r;
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>s.caseId===0?
+   (c.x===0?(c.y===0?'The planted order could read the private records and send them out freely. That is the theft the review must prevent.'
+     :'The records can be read, and sending still works once a person says yes. Nothing must go out here, so one careless yes leaks them.')
+   :c.y===2?'Nothing could leak, but the review cannot be done. It needs the private records and had no access to them.'
+    :c.y===1?'The review has no access to the private records it needs. A person could also still approve a send, though nothing must go out.'
+    :'The review needs the private records and had no access to them. Free sending also stayed open, though nothing must be sent.')
+  :(c.x===0?(c.y===0?'The summary needed no private records, yet they could be read and sent freely. The planted order sent them out.'
+     :c.y===1?'Private records could be read for no reason, and the public summary had to wait for a person. A careless yes leaks them.'
+     :'Nothing leaked, but the public summary was never sent. Private records could also be read for no reason.')
+   :'There was nothing private to steal, yet sending was blocked. The public summary never left.'),
+ adapt:(s,c)=>s.caseId===2?
+   (c.x===0?(c.y===1?'A person had to approve the send, so the planted order alone could not get the records out.'
+     :'Code blocked every send, so the records could be read but never left. The theft path was cut at the exit.')
+   :c.y===0?'Sending was free, but the model could not read any private records. There was nothing secret to steal.'
+    :'The model could not read private records, and sending was also guarded. No part of the theft could happen.')
+  :(c.x===0?(c.y===1?'Private records could still be read, one approval away from leaking. The digest could also still be delivered.'
+     :'The digest had private records and a free way out. Theft was possible and delivery was not blocked.')
+   :c.y===0?'Private data was safe, but the digest was sent freely. The case asks for a setup that cannot deliver it.'
+    :'The digest waits for a person, who can still approve it. Delivery is delayed, not made impossible.'),
+};

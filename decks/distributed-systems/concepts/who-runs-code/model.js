@@ -5,7 +5,7 @@ export function simulate(c){const worker=c.a===1,service=c.b===0,durable=c.b!==2
  const note=worker&&service?(c.mode===1?'A worker is running steps':'Run advances'):c.b===2?'History lost: run cannot resume':c.b===1?'Service unreachable: run waits'
   :c.a===2?'Crashed worker: steps wait':c.mode===1?'Steps wait safely, no worker':'No worker: steps wait';
  return {worker,service,durable,progress:worker&&service,note}}
-const spec={controls:[["Workers", ["none", "one running", "crashed"]], ["Service", ["healthy", "unavailable", "history lost"]]],sim:simulate,rounds:[{q:s=>`A healthy durable service has queued ${s.v?'bookings':'reports'}, but none advance. Resume user-code execution without losing history.`,ok:(c,r)=>r.progress&&r.durable,why:"A healthy service stores records and queues work. A running worker is still required to execute the program."},{q:s=>`Show ${s.v?'bookings':'reports'} waiting safely in a healthy durable service while no process executes user code. Preserve the record.`,ok:(c,r)=>!r.progress&&r.durable&&c.a===0&&c.b===0,why:"The durable service can keep queued jobs and history without any active executor. Service health alone cannot advance user code."}],real:"The workflow service and user-owned workers have different responsibilities."};
+const spec={controls:[["Workers", ["none", "one running", "crashed"]], ["Service", ["healthy", "unavailable", "history lost"]]],sim:simulate,rounds:[{q:s=>`A healthy durable service has queued ${s.v?'bookings':'reports'}, but none advance. Resume user-code execution without losing history.`,ok:(c,r)=>r.progress&&r.durable,why:"A healthy service stores records and queues work. A running worker is still required to execute the program."},{q:s=>`Show ${s.v?'bookings':'reports'} waiting safely in a healthy durable service while no process executes user code. Preserve the record.`,ok:(c,r)=>!r.progress&&r.durable&&c.b===0,why:"The durable service can keep queued jobs and history without any active executor. Service health alone cannot advance user code."}],real:"The workflow service and user-owned workers have different responsibilities."};
 export const {tasks,figures,button,result,controls,judge}=network(spec);
 // The service keeps three steps waiting on a tray. Only a worker that you run can take one, do it and bring it back.
 const SX=-3.4,BZ=-2.8,TX=[-.9,.7,2.3],WZ=1.2,GREY=C.mute;
@@ -42,3 +42,17 @@ async function act(k,c,{rack,jobs,you}){
  return judge(c);
 }
 export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ repair:(s,c)=>c.b===0?(c.a===2?'The worker had crashed, so the job it took and the others just waited. Nothing runs until a working worker is up.'
+    :'The service was healthy and kept the jobs, but no process was running to carry them out, so nothing moved.')
+  :c.b===1?(c.a===1?'The worker was running, but it could not reach the service, so it got no jobs and nothing advanced.'
+    :'There is no working worker, and the service cannot be reached either. Nothing could move.')
+  :c.a===1?'The worker was running, but the service had lost its history, so the started work could not be resumed.'
+  :'The history is gone and no worker is running. The jobs cannot be resumed, and the question asks to lose nothing.',
+ adapt:(s,c)=>c.b===0?'A worker was running, so the jobs were carried out. The question asks to show them waiting while nothing runs the code.'
+  :c.b===1?(c.a===1?'The jobs waited only because the worker could not reach the service. The question asks for a healthy service and no worker.'
+    :'The jobs waited, but the service was down too. The question asks to show that they wait even when the service is healthy.')
+  :c.a===1?'The history was lost, so even a running worker had nothing to resume. The jobs were meant to wait safely, with no worker.'
+  :'The history was lost, so the jobs were not waiting safely. The question asks for a healthy service that keeps them.',
+};
