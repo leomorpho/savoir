@@ -1,6 +1,6 @@
-import {loop,figures,LIMIT} from './model.js';
-const on=[false,true];
-export const settings=()=>[0,8,4].flatMap(every=>on.flatMap(total=>on.flatMap(order=>on.map(past=>({every,total,order,past})))));
+import {loop,figures,LIMIT,settings as controls} from './model.js';
+export const settings=s=>controls(s).reduce((setups,[key,,values])=>
+ setups.flatMap(setup=>values.map(([value])=>({...setup,[key]:value}))),[{}]);
 const run=(f,c)=>loop({...figures[f],...c});
 export const claims=[
  ['without a fresh start, coming back rereads every round',run('grow').pages===11&&run('grow').slow],

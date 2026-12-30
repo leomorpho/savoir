@@ -61,19 +61,19 @@
    "id": "stale-read-hands-1",
    "type": "qa",
    "task": "repair",
-   "q": "Read your new value with a minimum-version gate. A follower is caught up; offload the read there. Avoid waiting for every copy.",
-   "a": "Use the caught-up follower with a minimum-version gate.",
-   "why": "Route to a caught-up follower and require at least the saved version. A version gate makes the freshness requirement explicit.",
-   "see": "A leader and two followers each show their version, and the lagging follower is one behind. The reader goes to the chosen copy and comes back with the old version, in red, or the new one, in green. A grey follower is down and gives no answer. The learner sets which copy to read and the check: a minimum version makes the read wait for the change, and waiting for every copy leaves it stuck."
+   "q": "How can you read back your saved version right away and check that the copy has reached it? Use a follower if one can answer right away.",
+   "a": "Use the caught-up follower if it is up. Use the leader if that follower is down. Set Check to Minimum version, using the version you saved.",
+   "why": "A minimum version rules out an old answer. A copy that already has your save can pass the check right away.",
+   "see": "A leader and two followers show which version each has. One follower is behind. The round says whether the caught-up follower is down. Set Read from and Check, then watch if the chosen copy can answer right away."
   },
   {
    "id": "stale-read-hands-2",
    "type": "qa",
    "task": "adapt",
-   "q": "A profile write was confirmed. Reproduce a read returning the older value while all servers are healthy.",
-   "a": "Read the lagging follower without a freshness gate.",
-   "why": "A healthy follower can still lag. Reading it without a freshness gate returns old data after the leader confirmed the write.",
-   "see": "A leader and two followers each show their version, and the lagging follower is one behind. The reader goes to the chosen copy and comes back with the old version, in red, or the new one, in green. A grey follower is down and gives no answer. The learner sets which copy to read and the check: a minimum version makes the read wait for the change, and waiting for every copy leaves it stuck."
+   "q": "The leader confirmed your change and all copies are up. Which read would still return the old version?",
+   "a": "Set Read from to Lagging and Check to None.",
+   "why": "A healthy follower can be behind. Without a check, it can return the old version after the leader has saved the new one.",
+   "see": "All three copies are healthy. The reader goes to the copy chosen with Read from. Set Check to decide what version the reader will accept. The scene shows the version it actually gets, if the copy answers."
   }
  ]
 }

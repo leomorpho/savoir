@@ -4,17 +4,17 @@ Some runs last days or weeks. A run is often rebuilt by **replay**: its code run
 
 ## A deploy reaches runs that already started
 
-A run reserved stock, paid, and now waits. You deploy code that checks for fraud before paying. Replay it.
+A run reserved stock, paid, and now waits. You deploy code that checks for fraud before paying. Which kinds of protection let the old run go on?
 
-![Interactive model: the history of a waiting run beside the new code, compared step by step. You set the change, the protection and when the run began.](lab:deploy)
+![Change Protection to see which code matches the waiting run's history. The change adds a fraud check before paying.](lab:deploy)
 
 Trouble comes from adding, removing or reordering steps a run has already passed. It often shows late: a waiting run is only replayed when it next wakes.
 
 ## Keep both paths
 
-A **guard** tells the code which kind of run it is in. On reaching the change, it records a **marker** (◆), a note in the history, and takes the new path. When replaying a history that passed that point without a marker, it takes the old path. Below is a run begun after the deploy. Replay it, then choose a run that began before it.
+A **guard** tells the code which path to take. On first reaching the change, it records a **marker** (◆), a note in the history, and takes the new path. If the history already went past that point without a marker, replay takes the old path. Which path does each run take?
 
-![Interactive model: the same code with a guard. A run begun after the deploy has a marker and takes the new path, an older run takes the old one.](lab:keep)
+![A guard keeps both paths for the fraud check. Change Run began to compare a run that began before the deploy with one that began after.](lab:keep)
 
 Another way is to keep each run on the version of the code it started with, and leave that version running until those runs finish.
 

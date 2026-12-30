@@ -1,6 +1,6 @@
 # Idempotency keys
 
-**An ID makes a repeated request safe only if the ID and the effect are saved together.** The ID, called an **idempotency key**, says "this is the same request as before".
+**Reuse the same ID on every try and save it with the work.** The ID, called an **idempotency key**, says "this is the same request as before".
 
 ## Saving them together
 
@@ -8,17 +8,17 @@ The service that does the work keeps a table of keys it has handled, each with i
 
 A **transaction** is a group of changes that all happen or none do. Write the key and the effect, say the new order, in one transaction. Then "the key is there" means "the work was done".
 
-Save them separately and a crash between leaves a lie. Here the bank charges, then crashes before noting the ID. Run it, then set the bank to write both together.
+With separate writes, a crash can leave just one. The shop always reuses the ID. How should the bank write so the order is charged once after a crash?
 
-![Interactive model: a shop pays a bank and repeats the request with the same ID. The bank charges, crashes, and charges again. You set the ID, how the bank saves ID and charge, and what goes wrong.](lab:crash)
+![The bank crashes while handling the first try. The shop retries with the same ID. Use Bank writes to see which changes survive the crash.](lab:crash)
 
 Noting first is no better: the repeat is told the work is done, and it never was.
 
 ## The network does not do this for you
 
-A reliable connection removes duplicates only within itself. A second click, or a retry on a new connection, is a new request to it. Only the service that does the work can recognise the repeat, and only if the caller sends the same ID. Here it makes a new one for each try. Run it, then reuse the order ID.
+A reliable connection removes duplicates only within itself. A second click or a retry on a new connection looks new. The bank saves the ID and charge together. Can it spot the repeat when its reply is lost?
 
-![Interactive model: the reply to a payment gets lost and the shop tries again with a new ID, so the bank charges twice. With the same ID on every try, it charges once.](lab:reply)
+![The first reply gets lost, so the shop tries again. Change Order ID to see when the bank recognises the same payment.](lab:reply)
 
 ## Checking first is not enough
 

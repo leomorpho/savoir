@@ -1,5 +1,6 @@
 // The conflicting writes model. Pure rules first (check.js tries every setting), then the board.
 import {C} from '../../../../cards/stage.js';
+import {steps,choices,shown,toggle,place} from '../../../../cards/steps.js';
 export const NAMES=['A','B'];
 // merge: latest | both | item. same: both change the milk. skew: whose clock is 10 minutes ahead (-1: nobody). first: who edits first
 export function combine({merge,same,skew,first}){
@@ -9,36 +10,36 @@ export function combine({merge,same,skew,first}){
 const pick=(r,a)=>a[Math.floor(r()*a.length)];
 export const tasks={
  fix:{
-  make(r){const first=pick(r,[0,1]);return {first,skew:pick(r,[-1,first]),same:false,merge:pick(r,['latest','both'])}},
-  q:()=>'Two regions edit one cart while cut off. Set the merge rule so that:',
+  make:r=>({task:'fix',first:pick(r,[0,1]),skew:-1,same:false,merge:pick(r,['latest','both']),show:['merge']}),
+  q:s=>'The clocks agree. Region '+NAMES[s.first]+' edits its item first. Region '+NAMES[1-s.first]+' edits a different item. Choose a Merge rule so that:',
   goals:[
    {t:'no change is silently thrown away, whatever the clocks say',ok:c=>[-1,0,1].every(skew=>[false,true].every(same=>!combine({...c,skew,same}).lost.length))},
    {t:'two different items both arrive without a question',ok:c=>{const r=combine({...c,same:false});return !r.lost.length&&!r.asks}}],
   solved:(s,c)=>tasks.fix.goals.every(g=>g.ok(c)),
   answer:()=>({merge:'item'}),
-  why:()=>'Latest wins throws a whole cart away. Keeping both loses nothing, but asks even when the changes do not touch. Item by item combines different items and asks only where both changed the same one.',
+  why:()=>'Latest wins throws a whole cart away. Keep both asks even when the changes do not touch. Item by item combines different items and asks only when both regions change the same one.',
   real:'Carts, shared documents and databases that accept writes in several regions all face this. Decide which changes can be combined safely before you pick a rule.'},
  lose:{
-  make:r=>({first:pick(r,[0,1]),skew:-1,same:pick(r,[false,true]),merge:pick(r,['both','item'])}),
-  q:s=>'Region '+NAMES[s.first]+' edits first, then region '+NAMES[1-s.first]+'. Make the later edit vanish without a word.',
+  make:r=>({task:'lose',first:pick(r,[0,1]),skew:-1,same:false,merge:pick(r,['both','item']),show:['merge','skew']}),
+  q:s=>'The regions edit different items. Region '+NAMES[s.first]+' goes first. Make the later edit disappear without an error.',
   solved:(s,c)=>combine(c).lost.includes(1-s.first),
   answer:s=>({merge:'latest',skew:s.first}),
-  why:s=>'Latest wins compares time stamps, not what really happened. With region '+NAMES[s.first]+'’s clock ahead, its older edit looks newer, so the later one is thrown away.',
+  why:s=>'With Merge rule set to Latest wins and Fast clock set to Region '+NAMES[s.first]+', the first edit gets the later stamp. The other edit is thrown away.',
   real:'Several databases offer latest-wins by time stamp. A machine with a fast clock then wins arguments it should lose, and no error is raised.'},
 };
 export const figures={
- latest:{merge:'latest',same:false,skew:-1,first:0},
- same:{merge:'item',same:true,skew:-1,first:0},
+ latest:{merge:'latest',same:false,skew:-1,first:0,show:['skew']},
+ same:{merge:'item',same:true,skew:-1,first:0,show:['merge']},
 };
 export const button='Edit, then reconnect';
-import {steps,choices,editable,toggle,place} from '../../../../cards/steps.js';
-export const settings=(s,o)=>editable([
+export const settings=s=>shown([
  choices('merge','Merge rule',{latest:'Latest wins',both:'Keep both',item:'Item by item'}),
  toggle('same','Edits','Two items','Same item'),
  ['skew','Fast clock',[[-1,'None'],[0,'Region A'],[1,'Region B']]]
-],s.fixed,o);
+],s);
 const time=m=>'12:'+String(m).padStart(2,'0');
 export function timeline(g,c){
+ if(c.task)c={...c,same:false,skew:c.task==='fix'?-1:c.skew};
  const r=combine(c),x=i=>i?2.75:-2.75,top=-2.6,low=2.9,w=r.winner,l=1-w;
  const region=i=>'<b class="'+'ab'[i]+'">'+NAMES[i]+'</b>',events=[];
  for(const i of [0,1])g.slab(x(i),top,4.3,2.1,i?C.lilac:C.pale);
@@ -63,17 +64,21 @@ export function timeline(g,c){
   events.push(a=>{carry(carts[w],-x(w),a);return 'The newest stamp is '+time(r.stamp[w])+', so the cart from '+region(w)+' wins.'});
   events.push(a=>{
    for(const o of carts[l]){o.m.color.set(C.red);if(a)g.shake(o)}
-   return 'The '+(l===c.first?'':'later ')+'change from '+region(l)+' is thrown away. No error is raised.';
+   if(l!==c.first)return 'The later edit, from '+region(l)+', is dropped without an error. The fast clock gave the first edit the higher stamp.';
+   return 'The first edit, from '+region(l)+', is dropped without an error.';
   });
  }else if(c.merge==='both'){
   events.push(a=>{for(const i of [0,1])carry(carts[i],(i?1.85:-1.85)-x(i),a);return 'Both carts are kept, side by side.'});
   events.push(()=>'Nothing is lost, but someone must choose between two carts.');
  }else if(c.same){
   events.push(a=>{for(const i of [0,1])carry(carts[i],(i?1.85:-1.85)-x(i),a);return 'Both regions changed the same item.'});
-  events.push(()=>'Nothing is lost, but someone must choose: 2 or 3 milk?');
+  events.push(()=>'Both edits are kept. Someone must pick 2 or 3 bottles of milk.');
  }else{
   events.push(a=>{carry(carts[0],-x(0)-.6,a);return 'The milk is the same in both carts. The bread is new.'});
   events.push(a=>{carry(carts[1].slice(1),1.2-x(1),a);return 'The eggs are added too. Both changes survive, and nobody is asked.'});
  }
- return steps(r,!r.lost.length,'Both carts hold one milk. The regions are cut off from each other.',events,1000);
+ const edits=c.same?'Both regions change the amount of milk.':'A adds bread and B adds eggs.';
+ const first=edits+' '+(c.show.includes('skew')?(c.show.includes('merge')?'They edit while cut off.':'Latest wins keeps one whole cart.'):'The clocks agree.');
+ const ok=c.task==='fix'?tasks.fix.solved(c,c):!r.lost.length&&c.task!=='lose';
+ return steps(r,ok,first,events,1000);
 }

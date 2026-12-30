@@ -4,19 +4,19 @@
 
 ## Why separate limits are not enough
 
-A page calls a service, which calls two others, one after the other, each with its own limit and retries. Every call can stay within its limit while the user waits far longer than any of them.
+A **retry** sends a failed call again. Each call can stay within its own limit while the whole request takes much longer. The user may leave while the calls below keep working.
 
-The caller may give up while those below keep working, for an answer nobody will read.
+![The user waits 10 s. Each service cancels at its limit and checks the time before a retry. Change Time limit to see how long each call gets.](lab:trace)
 
 ## Pass down what is left
 
 The first service sets the time for the whole request. Each call gets only the **time remaining**, and may shorten it, never extend it.
 
-Each service must check it: stop when it runs out, cancel its own calls, and not start a try that cannot finish in time. Nothing stops by itself.
+Each service must stop when time runs out, cancel its own calls, and skip a try that cannot finish in time. Nothing stops by itself.
 
 So there are two limits: one for **each try**, so a stuck try can be abandoned, and one for **the whole job**, so retries end.
 
-![Interactive model: three nested calls on a time axis, and a user who leaves after 10 seconds. A pale bar shows how long each call may run, and the bar on it shows its work. You set whether the limit is shared, what happens when it ends and whether a retry checks the time.](lab:trace)
+![The calls share a 10 s deadline and skip any retry that cannot finish. Change At the limit to see whether work stops when the user leaves.](lab:stop)
 
 ## In Temporal
 

@@ -8,28 +8,30 @@
    "q": "A busy cached page is about to expire. How should you choose between making requests wait for one rebuild and serving them the old copy?",
    "a": "By how old the data may be. If old data is fine, serve the old copy while one request rebuilds. If the page must be current, let one request rebuild and the others wait.",
    "why": "Both defences send the database one query. Waiting costs time, and the old copy costs freshness.",
-   "see": "A cached page on a stand, a database, and eight visitors, shown as blocks. The learner sets the defence: none, one rebuilds while others wait, or serve the old copy. Then the copy expires and the queries pile up at the database. The page is a news or a price page."
+   "see": "Eight visitors arrive as a news or price page expires. Choose On expiry: All rebuild, Wait for one, or Serve old. News may be old. Prices must be current. Watch the queries reach the database."
   },
   {
    "id": "stamp-break",
    "type": "qa",
    "task": "break",
-   "q": "A cache has a stampede defence, or a page that gets little traffic. What can still go wrong when a copy expires?",
+   "q": "What can overload the database when a busy news page expires? What can go wrong even if just one visitor comes for a price?",
    "a": "A popular page without a defence overloads the database. A defence that serves the old copy shows outdated data where it must be current, however quiet the page is.",
    "why": "The load depends on how many arrive during a rebuild. Freshness depends on what the page holds.",
-   "see": "A cached news or price page, a database, and one or eight visitors. The learner changes the defence, the traffic or the page. After the copy expires, many queries turn the database red, or visitors get an old copy of a price. Some settings are fixed."
+   "see": "Choose On expiry in both rounds. On the news page, also change Visitors to try to overload the database. In the one-visitor round, also change Page to try to show an old price."
   },
   {
    "id": "stamp-predict",
    "type": "qa",
    "q": "A popular cached page expires and many requests arrive at once. What happens, and what are two ways to prevent it?",
    "a": "All of them miss and run the same query. Let one request rebuild the copy while the others wait, or serve the old copy during the refresh.",
+   "see": "Eight visitors come as a news page expires. Change On expiry and watch the queries reach the database. Serving the old copy is safe for this page.",
    "lab": {
     "model": "stamp",
     "cfg": {
      "def": "none",
      "old": "ok",
-     "page": "popular"
+     "page": "popular",
+     "show": ["def"]
     }
    }
   },
@@ -62,12 +64,14 @@
     ]
    ],
    "why": "The first three protect a single hot key; jitter only spreads many keys that would expire together.",
+   "see": "Eight visitors come as a news page expires. Use On expiry to compare all rebuilding, waiting for one rebuild, and getting the old copy during the rebuild.",
    "lab": {
     "model": "stamp",
     "cfg": {
      "def": "one",
      "old": "ok",
-     "page": "popular"
+     "page": "popular",
+     "show": ["def"]
     }
    }
   }

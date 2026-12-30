@@ -1,6 +1,6 @@
-import {week,figures} from './model.js';
-const values={mode:['memory','saved'],workers:[1,2,3],waits:[2,4],restart:[false,true]};
-export const settings=s=>Object.keys(values).filter(k=>!s.lock.includes(k)).reduce((all,k)=>all.flatMap(c=>values[k].map(v=>({...c,[k]:v}))),[{}]);
+import {week,figures,settings as controls} from './model.js';
+export const settings=s=>controls(s).reduce((setups,[key,,values])=>
+ setups.flatMap(setup=>values.map(([value])=>({...setup,[key]:value}))),[{}]);
 const run=(f,c)=>week({...figures[f],...c});
 export const claims=[
  ['four waits in memory fill two workers, and new orders are stuck',run('sleep').stuck],

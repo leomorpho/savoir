@@ -1,14 +1,14 @@
 # Saving in two places
 
-A program often has to change its database and also tell another system. **No ordinary step does both or neither, so save the message with the data, and send it afterwards.**
+A program may need to change its database and tell another system. A crash can split those steps. **Save a note to send with the data, then send the message.**
 
 ## The gap
 
 Say an order is saved, then a message is sent through a **broker**, a service that passes messages on. A crash between the two leaves an order nobody hears about. Retrying the send does not help: the program that would retry is gone.
 
-Send first, and the gap turns round: others hear about an order that was then never saved. Place an order, then let the program send first.
+Send first, and others hear about an order that was never saved. What does the crash leave behind in each case?
 
-![Interactive model: a program saves an order and sends a message to a warehouse, and crashes between the two. You set the order of the steps, the crash, and whether the warehouse skips repeats.](lab:gap)
+![Change Program between Save first and Send first. It always crashes between the two steps. The warehouse ships for every message.](lab:gap)
 
 ## The outbox
 
@@ -16,9 +16,9 @@ A **transaction** is a group of database changes that all happen or none do. In 
 
 A separate process, the **relay**, reads the unsent rows, sends them and marks them sent.
 
-The relay can crash after sending and before marking. It will send again. So the message is **sooner or later** delivered, **possibly twice**, and receivers must cope with a repeat. Place an order, then let the warehouse skip repeats.
+The relay can crash after sending and before marking. It will send again. The message arrives **sooner or later**, **possibly twice**. How can the warehouse ship only once?
 
-![Interactive model: the relay crashes after sending and before marking, so it sends again and the warehouse ships twice. A warehouse that skips repeats ships once.](lab:outbox)
+![The relay always crashes after sending but before marking the message sent. Change Repeats between Ship again and Skip and watch the parcels.](lab:outbox)
 
 ## In Temporal
 

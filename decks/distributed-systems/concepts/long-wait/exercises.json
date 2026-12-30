@@ -6,10 +6,10 @@
    "id": "wait-free",
    "type": "qa",
    "task": "fix",
-   "q": "Orders wait days for a manager's approval while new orders keep arriving and new versions get deployed. How should the wait be built?",
-   "a": "Save a record of what each order waits for, and stop the program. The approval or a timer wakes it, on any free worker.",
-   "why": "A saved record holds no worker place and survives a restart. A wait in memory holds its place all week and ends with the program.",
-   "see": "A week of work: workers with two places each, a shelf for saved records, a manager who approves orders, and a deploy switch. The learner sets how waits are kept, the number of workers, how many orders wait and whether a deploy happens. Waits in memory fill places and a deploy wipes them; records sit on the shelf."
+   "q": "Orders wait for approval while new orders arrive. How can you take new orders with as few workers as possible and keep the waits? What if the waits can only stay in memory?",
+   "a": "Save waits to disk if you can. If the waits must stay in memory, run just enough workers to leave a free slot and put off the deploy until the waits end.",
+   "why": "A saved wait holds no worker slot and survives a restart. A wait in memory holds a slot and ends when its worker restarts.",
+   "see": "Each worker has two slots. The round gives the number of orders waiting for approval. Use Workers with Keep waits if a deploy must happen, or with Deploy if waits must stay in memory. Watch for a free slot and check which waits survive."
   },
   {
    "id": "wait-lost",
@@ -18,7 +18,7 @@
    "q": "A system waits for approvals inside running programs. What are two ways this can fail?",
    "a": "The waits fill every place, so new work cannot start. Or a restart or deploy ends the programs, and the waits are forgotten.",
    "why": "A waiting program computes nothing, yet keeps its place. Only the program knows about the wait, so the wait dies with it.",
-   "see": "A week of work: workers with two places each, a shelf for saved records, a manager who approves orders, and a deploy switch. The learner sets how waits are kept, the number of workers, how many orders wait and whether a deploy happens. Waits in memory fill places and a deploy wipes them; records sit on the shelf."
+   "see": "Use Keep waits in every round. When the deploy is fixed, use Workers to test whether waits can be lost even with room for new work. When the worker count is fixed, use Waiting orders to fill every slot without a restart."
   },
   {
    "id": "wait-deploy",
@@ -32,13 +32,15 @@
    ],
    "answer": 0,
    "why": "A sleep in memory ends with the program. Nothing else knows that someone was waiting, unless the deadline was written down and something watches it.",
+   "see": "Two orders are waiting for approval when a deploy restarts three workers. Use Keep waits to see what happens to waits in memory and on disk.",
    "lab": {
     "model": "long-wait",
     "cfg": {
      "mode": "memory",
      "workers": 3,
      "waits": 2,
-     "restart": true
+     "restart": true,
+     "show": ["mode"]
     }
    }
   },

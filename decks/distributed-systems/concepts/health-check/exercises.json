@@ -9,7 +9,7 @@
    "q": "Servers share one database, and some pages need no database. What should a health check ask, so that a stuck server is removed but a database outage does not remove everything?",
    "a": "Whether this server can do its own work. Leave the shared database out of the check, and watch it with alerts instead.",
    "why": "Another server helps with a fault of one server only. A shared fault fails every server at once, so removing them helps nobody.",
-   "see": "Three servers share one database, behind a door that sends six visitors to them. Half want pages that need the database. The learner chooses what the health check asks and can jam a server or stop the database. Failing servers are cut off, and each page turns green or red."
+   "see": "The round starts with a stuck server or a database outage. Choose Probe and watch which servers get visitors. Half the visitors want help pages that need no database. Choose a check that works for both faults."
   },
   {
    "id": "health-wrong",
@@ -18,7 +18,7 @@
    "q": "How can a health check turn a database outage into an outage of every page, and how can one leave a broken server in use?",
    "a": "A check that also tests the database fails all servers together. A check that only asks for a reply lets a stuck server pass.",
    "why": "Too deep a check removes healthy servers, and too shallow a check keeps faulty ones.",
-   "see": "Three servers share one database, behind a door that sends six visitors to them. Half want pages that need the database. The learner chooses what the health check asks and can jam a server or stop the database. Failing servers are cut off, and each page turns green or red."
+   "see": "The question tells you which server is stuck or whether the database is down. Change Probe to send visitors to a stuck server or to stop even help pages from loading, as the round asks."
   },
   {
    "id": "health-db",
@@ -32,12 +32,13 @@
    ],
    "answer": 2,
    "why": "All servers share the database, so all fail the check together. Pages that could have been served are lost because nothing is left to send them to.",
+   "see": "The shared database is down. Change Probe to see which checks let visitors reach the servers and get help pages.",
    "lab": {
     "model": "health-check",
     "cfg": {
      "check": "db",
      "broken": 3,
-     "stuck": 0
+     "show": ["check"]
     }
    }
   },
@@ -53,12 +54,13 @@
    ],
    "answer": 0,
    "why": "The balancer knows only what the check asks. A small reply needs no disk space, so the server looks fine while its real work fails.",
+   "see": "Server 2 fails every page but still answers Ping. Change Probe to see which checks stop sending work to server 2.",
    "lab": {
     "model": "health-check",
     "cfg": {
      "check": "on",
      "broken": 1,
-     "stuck": 1
+     "show": ["check"]
     }
    }
   },

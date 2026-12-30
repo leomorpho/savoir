@@ -1,7 +1,6 @@
 {
  "format": "interactive/1",
  "mistake": "One failed branch means the whole job failed, and the others stop by themselves.",
- "animation_todo": "Show a fan-out of branches of which one fails. The learner picks fail fast or carry on, and whether siblings are cancelled, and sees which work keeps running and which results are kept.",
  "exercises": [
   {
    "id": "branch-gather",
@@ -71,19 +70,19 @@
    "id": "branch-fails-hands-fix",
    "type": "qa",
    "task": "fix",
-   "q": "After one parallel branch fails, how do the policy and recovery differ for one joint booking versus independent letters?",
-   "a": "Cancel siblings for a useless joint result; collect independent outcomes. Reuse successes and reconcile unknown effects.",
-   "why": "Choose cancellation when the combined result is useless, collection when each result matters. Reuse successes and reconcile uncertain outcomes.",
-   "see": "Four workers at desks: one fails and tears its letter, one is still writing, one is done and one has had no reply. Change the policy, what happens to finished work and to the unknown one. The writer is pulled away or finishes, and careless recovery stacks a second copy."
+   "q": "One of several bookings fails and the trip is off. In another case, one of several useful letters fails. Finished work is reused. What should happen to the other branches and to work that got no reply?",
+   "a": "Cancel the bookings still running. Let the letters finish and collect their results. Look up what happened to any booking or letter that got no reply.",
+   "why": "Partial results matter for the letters. A booking for a cancelled trip is wasted. No reply leaves the outcome unknown, so doing the work again can make two copies.",
+   "see": "One branch fails while another is still working. The round says whether the job is a trip or separate letters. Finished work is always reused. Set When one fails and No reply, then watch what gets booked or sent."
   },
   {
    "id": "branch-fails-hands-break",
    "type": "qa",
    "task": "break",
-   "q": "Two bookings are needed for one trip. The waiter raises after one fails, but nobody cancels its sibling. What happens to the sibling?",
-   "a": "It keeps running and may still book or charge, even though the trip cannot be completed.",
-   "why": "An exception ends waiting; it does not automatically cancel work already started. Joint work and independent useful results need different failure policies.",
-   "see": "Four workers at desks: one fails and tears its letter, one is still writing, one is done and one has had no reply. Change the policy, what happens to finished work and to the unknown one. The writer is pulled away or finishes, and careless recovery stacks a second copy."
+   "q": "What can make a booking go through after the trip is off, or stop a useful letter from going out after another letter fails? Finished work should be reused, and work with no reply is always looked up.",
+   "a": "Only raise leaves another booking running. Cancel others stops a letter that was still worth sending. Set Finished work to Reuse in either case.",
+   "why": "An error can end the wait while work runs on. Asking the other branches to stop can also lose a useful result. Neither calls for repeating work that succeeded.",
+   "see": "The round gives you a failed trip booking or a failed letter. No reply is fixed to Look it up. Set When one fails to cause the problem in the question, and set Finished work so no finished booking or letter is done twice."
   }
  ]
 }

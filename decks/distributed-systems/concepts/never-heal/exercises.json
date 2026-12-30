@@ -6,19 +6,19 @@
    "id": "never-sort",
    "type": "qa",
    "task": "sort",
-   "q": "A worker handles requests in order. One failed because the server is busy, one because the address is wrong, one for lack of permission. Which should be retried, so nothing is given up needlessly and the line keeps moving?",
-   "a": "Retry only the busy server. Set the wrong address and the missing permission aside for a person.",
-   "why": "A busy server can answer a moment later. A wrong address and a missing permission stay until someone changes them, and retrying them blocks the line.",
-   "see": "A worker handles a line in order: three failing requests, each with its cause, then three good orders. The learner sets each failing request to be retried or set aside for a person, then runs the line. A request that never heals, retried, blocks everything behind it."
+   "q": "A worker handles two failed requests in order. The server was busy for one. The other had a bad address. How should the worker handle them so both the busy server's request and the good orders get through?",
+   "a": "Retry the request to the busy server. Set the bad address aside for a person.",
+   "why": "A busy server can answer a moment later. A bad address stays wrong until someone fixes it. Retrying it forever blocks the line.",
+   "see": "Two failed requests sit ahead of three good orders. The round gives you the cause of each failure. Choose Retry or Set aside for each. Watch whether the worker saves the request that can still succeed and gets to the good orders."
   },
   {
    "id": "never-break",
    "type": "qa",
    "task": "break",
-   "q": "Requests are handled in order. How can one retry setting per request both give up work that would have succeeded and stop all the work behind it?",
-   "a": "Set aside a request with a passing fault, and retry forever a later one with a permanent fault.",
-   "why": "Giving up loses what a short wait would have fixed. Endless retries of what cannot work block everything behind.",
-   "see": "A worker handles a line in order: three failing requests, each with its cause, then three good orders. The learner sets each failing request to be retried or set aside for a person, then runs the line. A request that never heals, retried, blocks everything behind it."
+   "q": "Requests are handled in order. What retry choices give up work that would have succeeded? How could those choices also block the requests behind it?",
+   "a": "Set aside a request with a passing fault. Set aside the permanent failure too if the line must move. Retry a later permanent failure forever to block the line.",
+   "why": "Giving up loses what a short wait would have fixed. Endless retries of a request that cannot work block everything behind it.",
+   "see": "Two failed requests sit ahead of three good orders. Choose Retry or Set aside for each. Give up on a request that would have worked. The round asks you either to let the good orders through or to leave them stuck."
   },
   {
    "id": "never-kind",
@@ -32,19 +32,19 @@
    ],
    "answer": 1,
    "why": "Longer waits help with things that pass by themselves. Credit comes back only when a person acts, so the retries just hide the problem from that person.",
+   "see": "Change No credit left between Retry and Set aside. Server busy and Link dropped are set to Retry. Watch whether the worker gets past the request that ran out of credit.",
    "lab": {
     "model": "never-heal",
     "cfg": {
-     "kinds": [
+     "requests": [
       "credit",
       "busy",
       "reset"
      ],
-     "r": [
-      1,
-      1,
-      1
-     ]
+     "r0": 1,
+     "r1": 1,
+     "r2": 1,
+     "show": ["r0"]
     }
    }
   },
@@ -78,19 +78,19 @@
    ],
    "wrong": 2,
    "why": "A message that can never succeed blocks every message behind it. Move it aside after a few tries: it is still kept, and the line moves.",
+   "see": "Change Bad address between Retry and Set aside. Server busy and Restarting are set to Retry. Watch whether the worker reaches the requests behind the bad address.",
    "lab": {
     "model": "never-heal",
     "cfg": {
-     "kinds": [
+     "requests": [
       "address",
       "busy",
       "down"
      ],
-     "r": [
-      1,
-      1,
-      1
-     ]
+     "r0": 1,
+     "r1": 1,
+     "r2": 1,
+     "show": ["r0"]
     }
    }
   },

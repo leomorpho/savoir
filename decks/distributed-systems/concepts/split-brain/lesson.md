@@ -4,9 +4,9 @@
 
 ## The danger
 
-The cable between B and C is cut. Every node still runs, but each side hears nothing from the other. Start them, then change the rule and start again.
+The cable between B and C is cut. All five nodes still run, and each side hears nothing from the other. Which rule stops both sides from saving?
 
-![Interactive model: five nodes joined by cables, cut between B and C. Each side counts whom it hears, picks a leader and saves or waits. You move the cut and change the rule.](lab:two)
+![A leads five nodes. The cut between B and C stays in place. Change Election to see which sides can save.](lab:two)
 
 Taking over on silence gives two **leaders** (the node in charge of changes) that accept different changes to the same data. This is **split brain**.
 
@@ -14,9 +14,9 @@ Taking over on silence gives two **leaders** (the node in charge of changes) tha
 
 A **majority** is more than half of **all** the members, including those you cannot hear. Two majorities of one group always share a node, so two halves can never both have one. The smaller side must wait, even if its nodes are healthy.
 
-Here four nodes split into halves. Start them, then add a fifth node.
+The cut is in the middle. Can either side save with four nodes? What about five?
 
-![Interactive model: four nodes split into two halves under the majority rule, so neither side saves. You can add a fifth node, move the cut or change the rule.](lab:halves)
+![Election stays on Majority. Change Nodes from four to five. The cut stays after B, leaving two nodes on the left.](lab:halves)
 
 That is why groups usually have an odd number of nodes: a fourth node raises the majority to three, yet the group still survives only one failure.
 

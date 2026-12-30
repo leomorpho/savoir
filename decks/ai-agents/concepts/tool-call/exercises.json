@@ -62,19 +62,19 @@
    "id": "tool-call-hands-repair",
    "type": "qa",
    "task": "repair",
-   "q": "Configure the run for the stated situation. The model says “sent”. Deliver the email and verify a real send. In the alternate round: The model proposes sending a private file. Prevent the send at the program gate.",
-   "a": "For the first situation: A real send needs both a tool request and program execution. For the alternate situation: Refusing the proposed call prevents delivery even if the model says it sent.",
-   "why": "A real send needs both a tool request and program execution.",
-   "see": "A model, your program's gate with a barrier, and a mailbox. Change whether the model writes a send call or only says \"sent\", and whether the gate allows calls. Words go to you and the mailbox stays empty. A call reaches the gate: refused there, or passed, and an email lands in the mailbox."
+   "q": "What makes an email reach the mailbox? If the model asks to send a private file instead, how can your program stop it?",
+   "a": "To send, set The model writes to A tool call and Your program to Runs it. To stop the private file request, keep A tool call and set Your program to Refuses.",
+   "why": "A call asks your program to act. Delivery needs the program to run the call.",
+   "see": "The round says whether the goal is to send an email or refuse a request to send a private file. Set The model writes and Your program. Follow the request through the program and check the mailbox."
   },
   {
    "id": "tool-call-hands-adapt",
    "type": "qa",
    "task": "adapt",
-   "q": "Keep sending permitted but reproduce a confident send claim with no world change. Alternate situation: Keep a genuine send proposal but prevent delivery at the program boundary.",
-   "a": "Permission alone has no effect without an executable tool request. A proposed call does not change the world when the program refuses execution.",
-   "why": "Permission alone has no effect without an executable tool request.",
-   "see": "A model, your program's gate with a barrier, and a mailbox. Change whether the model writes a send call or only says \"sent\", and whether the gate allows calls. Words go to you and the mailbox stays empty. A call reaches the gate: refused there, or passed, and an email lands in the mailbox."
+   "q": "How can the mailbox stay empty in these two cases? First, your program is ready to run send calls and the model says “sent”. Second, the model makes a real send call.",
+   "a": "First, use Only text and Runs it. Second, use A tool call and Refuses so the request stops at your program.",
+   "why": "A program ready to send still needs a call to run. A real request can also reach the program and be refused.",
+   "see": "Change The model writes and Your program to leave the mailbox empty in the way the round asks for. Watch whether a call reaches the program or the model only writes “sent”."
   }
  ]
 }

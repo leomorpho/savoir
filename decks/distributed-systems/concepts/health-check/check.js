@@ -1,6 +1,6 @@
-import {visit,figures,DB} from './model.js';
-const checks=['on','work','db'];
-export const settings=()=>checks.flatMap(check=>[-1,0,1,2,DB].map(broken=>({check,broken})));
+import {visit,figures,settings as controls} from './model.js';
+export const settings=s=>controls(s).reduce((setups,[key,,values])=>
+ setups.flatMap(c=>values.map(([value])=>({...c,[key]:value}))),[{}]);
 const run=(f,c)=>visit({...figures[f],...c});
 export const claims=[
  ['with the database check a database outage removes all three servers and not one page loads',run('deep').up.length===0&&run('deep').loaded===0],

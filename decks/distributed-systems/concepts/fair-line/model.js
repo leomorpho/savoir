@@ -3,7 +3,7 @@ import {C} from '../../../../cards/stage.js';
 export const SHORT=2,LONG=10,bursts={short:Array(12).fill(SHORT),long:Array(5).fill(LONG)};
 // line: one (first come, first served) | turns (customers take turns). reserved: workers kept for short jobs.
 export function sim({line,reserved,burst}){
- const jobs=bursts[burst].map(len=>({who:'A',len,at:0})).concat({who:'B',len:SHORT,at:1}),free=[0,0,0],steps=[];let last='';
+ const jobs=bursts[burst].map(len=>({who:'A',len,at:0})).concat({who:'B',len:SHORT,at:1}),free=[0,0,0];let last='';
  for(let t=0;jobs.some(j=>j.start===undefined);t++){
   for(let w=0;w<3;w++){
    if(free[w]>t)continue;
@@ -17,41 +17,52 @@ export function sim({line,reserved,burst}){
  return {jobs,wait,soon:wait<=2,done:Math.max(...jobs.filter(j=>j.who==='A').map(j=>j.start+j.len)),end:Math.max(...jobs.map(j=>j.start+j.len))};
 }
 const pick=(r,a)=>a[Math.floor(r()*a.length)];
-const start=s=>({line:'one',reserved:0,burst:'short',lock:'',...s});
+const start=s=>({line:'one',reserved:0,burst:'short',...s});
+const fixBurst=kind=>kind==='long'?'long':'short';
+const starveFixed=s=>s.kind==='turns'?{line:'turns'}:{reserved:1};
 const soon=burst=>c=>sim({...c,burst}).soon;
 export const tasks={
  fix:{
-  make(r){const kind=pick(r,['short','long','both']);return start({kind,burst:kind==='both'?'short':kind,lock:kind==='both'?'':'burst'})},
-  q:s=>({short:'A sends a pile of short jobs. Set it up so that B’s job starts soon and no worker is held back for short jobs.',
-   long:'A sends long jobs that fill the workers. Set it up so that B’s short job starts soon.',
-   both:'You don’t know what A will send. Set it up so that B’s short job starts soon after short jobs and after long ones.'})[s.kind],
+  make(r){const kind=pick(r,['short','long','both']);return start({task:'fix',kind,burst:fixBurst(kind),show:['line','reserved']})},
+  q:s=>({short:'A sends 12 short jobs. Give B a wait of at most 2 seconds and let all workers take any job.',
+   long:'A sends 5 long jobs. Give B a wait of at most 2 seconds.',
+   both:'A may send 12 short jobs or 5 long ones. Give B a wait of at most 2 seconds in both cases using the same settings.'})[s.kind],
   solved:(s,c)=>s.kind==='short'?soon('short')(c)&&!c.reserved:s.kind==='long'?soon('long')(c):soon('short')(c)&&soon('long')(c),
-  answer:s=>({line:'turns',reserved:s.kind==='short'?0:1,burst:s.burst}),
-  why:s=>({short:'Short jobs finish all the time, so a worker is soon free. Taking turns gives it to B, however long A’s pile is.',
-   long:'All workers would be busy with long jobs, and a running job is not interrupted. Only a worker that never takes long jobs is free for B.',
-   both:'Turns decide who goes next, which handles the big pile. A worker kept for short jobs handles the long ones. Neither does the other’s work.'})[s.kind],
+  answer:s=>({line:'turns',reserved:s.kind==='short'?0:1}),
+  why:s=>({short:'Short jobs finish all the time, so a worker is soon free. Set Next job to Turns so B gets that worker. Leave Worker 3 on Any job.',
+   long:'A running job keeps its worker. Set Worker 3 to Short jobs only so someone is free for B.',
+   both:'Set Next job to Turns so B can skip a pile. Set Worker 3 to Short jobs only so someone is free during long jobs.'})[s.kind],
   real:'Shared queues usually need both: a fair order between customers, and separate workers for slow kinds of work.'},
  starve:{
   make(r){const kind=pick(r,['turns','reserved']);
-   return kind==='turns'?start({kind,line:'turns',reserved:1,burst:'short',lock:'line'}):start({kind,line:'turns',reserved:1,burst:'long',lock:'reserved'})},
-  q:s=>s.kind==='turns'?'Customers already take turns. Still make B’s short job wait long.':'One worker is already kept for short jobs. Still make B’s short job wait long.',
-  solved:(s,c)=>!sim(c).soon,
-  answer:s=>s.kind==='turns'?{line:'turns',reserved:0,burst:'long'}:{line:'one',reserved:1,burst:'short'},
-  why:s=>s.kind==='turns'?'Turns only choose the next job when a worker becomes free. Long jobs hold every worker, so B waits anyway.'
-   :'The kept worker takes short jobs in order of arrival, and A’s short jobs are all ahead. Keeping a worker does not decide who goes next.',
+   return kind==='turns'?start({task:'starve',kind,line:'turns',reserved:1,burst:'short',show:['burst','reserved']}):start({task:'starve',kind,line:'turns',reserved:1,burst:'long',show:['burst','line']})},
+  q:s=>s.kind==='turns'?'Next job is fixed to Turns. Make B’s short job wait more than 2 seconds.':'Worker 3 is fixed to Short jobs only. Make B’s short job wait more than 2 seconds.',
+  solved:(s,c)=>!sim({...c,...starveFixed(s)}).soon,
+  answer:s=>s.kind==='turns'?{reserved:0,burst:'long'}:{line:'one',burst:'short'},
+  why:s=>s.kind==='turns'?'Set Customer A to 5 long and Worker 3 to Any job. All workers stay busy, so turns cannot help B yet.'
+   :'Set Customer A to 12 short and Next job to First come. Even Worker 3 takes jobs from A before B.',
   real:'Each fix answers one kind of burst. Test a queue both with very many jobs and with very slow ones.'},
 };
 export const figures={
- burst:{line:'one',reserved:0,burst:'short',lock:''},
- long:{line:'turns',reserved:0,burst:'long',lock:''},
+ burst:{line:'one',reserved:0,burst:'short',show:['line']},
+ long:{line:'turns',reserved:0,burst:'long',show:['reserved']},
 };
 export const button='Send the jobs';
-import {choices,editable} from '../../../../cards/steps.js';
-export const settings=(s,o)=>editable([
+import {choices,shown} from '../../../../cards/steps.js';
+export const settings=s=>shown([
  choices('burst','Customer <b class="a">A</b>',{short:'12 short',long:'5 long'}),choices('line','Next job',{one:'First come',turns:'Turns'}),['reserved','Worker 3',[[0,'Any job'],[1,'Short jobs only']]]
-],s.lock,o);
+],s);
 export function timeline(g,c){
+ if(c.task==='fix')c={...c,burst:fixBurst(c.kind)};
+ if(c.task==='starve')c={...c,...starveFixed(c)};
  const r=sim(c),A='<b class="a">A</b>',B='<b class="b">B</b>',X0=-2.7,U=7.8/Math.max(10,r.end),Z=[-.7,.8,2.3],WZ=4,b=r.jobs.at(-1);
+ const startText=A+' sends '+(c.burst==='short'?'12 short jobs':'5 long jobs')+'. One second later, '+B+' sends one short job.';
+ const task=tasks[c.task],ok=task?task.solved(c,c):r.soon;
+ const waited=B+' waited '+r.wait+' s. ';
+ const finish=c.kind==='both'?waited+'With 5 long jobs, '+B+' waits '+sim({...c,burst:'long'}).wait+' s.'
+  :c.kind==='short'&&c.reserved?waited+'Worker 3 was held for short jobs.'
+  :waited+(r.soon?r.wait===0?'A worker was free when '+B+' arrived.':'Turns gave '+B+' the next free worker.'
+   :c.burst==='short'?A+'’s jobs were already ahead in line.':'Long jobs held the workers.');
  g.label('In line',-4.3,0,-3);
  Z.forEach((z,i)=>{g.slab(X0+3.9,z,7.9,1.2,i===2&&c.reserved?C.sky:C.mist,.12);g.label('Worker '+(i+1),-4.3,0,z)});
  g.label(B+'’s wait',-4.3,0,WZ);
@@ -66,8 +77,8 @@ export function timeline(g,c){
   }
   wait(b.at,Math.max(b.at,Math.min(t,b.start))).m.color.set(started?r.soon?C.green:C.red:C.gold);
   const end=t===r.end;
-  return {ok:r.soon,caption:!t?A+' sends '+(c.burst==='short'?'12 short jobs':'5 long jobs')+'. One second later, '+B+' sends one short job.'
-   :end?B+' waited '+r.wait+' s. '+(r.soon?'The pile from '+A+' did not hold it up.':c.line==='one'&&c.burst==='short'?'The whole pile from '+A+' was served first.':'Long jobs held the workers, and a running job is not interrupted.')
+  return {ok,caption:!t?startText
+   :end?finish
    :t<b.start?B+' has waited '+Math.max(0,t-b.at)+' s so far.':t<b.start+b.len?'A worker is free for '+B+' after '+r.wait+' s.':B+' is done. '+A+'’s other jobs go on.'};
  }};
 }

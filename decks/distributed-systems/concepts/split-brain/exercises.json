@@ -9,7 +9,7 @@
    "q": "A group of five nodes has a leader. How can a network break leave that old leader unable to save, while the group still saves changes without two versions?",
    "a": "Require a majority, and let the break leave the leader with at most one other node. The other side has at least three, so it elects a new leader and only it can save.",
    "why": "Only one side of a break can hold more than half of all members, so only one side decides.",
-   "see": "Four or five nodes stand in a row, joined by cables, with a customer at each end. The learner cuts a cable, sets whether a node takes over on silence or needs a majority, and picks the group size. Each side counts whom it hears, picks a leader or not, and saves or waits."
+   "see": "Five nodes stand in a row. The flag marks the old leader. Use Election and Cut after to leave the old leader on a side that cannot save. Watch whether the other side can still save changes."
   },
   {
    "id": "split-stuck",
@@ -18,7 +18,7 @@
    "q": "A group decides only by majority. When can a single network break leave nobody able to decide?",
    "a": "When it cuts an even group into two halves, such as two and two. Neither half is more than half.",
    "why": "A majority is counted over all members. An odd group always has a larger side when it splits in two.",
-   "see": "Four or five nodes stand in a row, joined by cables, with a customer at each end. The learner cuts a cable, sets whether a node takes over on silence or needs a majority, and picks the group size. Each side counts whom it hears, picks a leader or not, and saves or waits."
+   "see": "Election stays on Majority. Use Nodes and Cut after to find a split that blocks both sides. The flag marks the old leader so you can see whether its side gets to save."
   },
   {
    "id": "split-pair",
@@ -32,13 +32,15 @@
    ],
    "answer": 2,
    "why": "From the spare's side a cut link and a dead server look the same. Nothing tells the main server to stop, and no message can reach it.",
+   "see": "Two nodes stay up when the link between them breaks. A leads at the start. Change Election and watch whether both nodes can accept changes.",
    "lab": {
     "model": "split-brain",
     "cfg": {
-     "n": 4,
-     "cut": 2,
+     "n": 2,
+     "cut": 1,
      "rule": "silence",
-     "lead": 0
+     "lead": 0,
+     "show": ["rule"]
     }
    }
   },
@@ -54,13 +56,14 @@
    ],
    "answer": 0,
    "why": "Two of four is not more than half. Holding the old leader or being quick earns nothing, so the whole group stops deciding rather than risk two answers.",
+   "see": "The cut stays in the middle and Election stays on Majority. Change Nodes and watch whether adding a fifth lets one side keep saving after the cut.",
    "lab": {
     "model": "split-brain",
     "cfg": {
      "n": 4,
-     "cut": 2,
      "rule": "majority",
-     "lead": 0
+     "lead": 0,
+     "show": ["n"]
     }
    }
   },

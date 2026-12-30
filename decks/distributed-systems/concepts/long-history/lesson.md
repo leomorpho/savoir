@@ -4,15 +4,15 @@ A long run keeps a **history**: the record of every step, used to rebuild it by 
 
 ## Why size matters
 
-A longer history is not only more storage. Rebuilding the run means reading all of it, so every restart gets slower. Systems also set a hard limit and end a run that passes it. Watch a loop that never starts fresh, then start fresh every four rounds and compare.
+A longer history takes more time to read on restart. Systems can also end a run that passes a hard limit. How much does a fresh start leave to reread?
 
-![Interactive model: a looping run adds a page per round, then its machine crashes and rereads them. You set how often it starts fresh and what it hands over.](lab:grow)
+![The loop adds a page per round. It carries the total and waiting order forward and leaves old pages behind. Change Start fresh and watch the page count at the crash.](lab:grow)
 
 ## Start fresh, keep what matters
 
-The run ends itself on purpose and starts a new record. The new run knows **only what you hand it**. This one leaves the total behind. Run it, then hand the total over.
+The run ends on purpose and starts a new record. The new run knows **only what you hand it**. What happens if the total stays behind?
 
-![Interactive model: the same loop, starting fresh every 4 rounds without handing over the total. Change what is handed to the new record.](lab:forget)
+![The loop starts fresh every 4 rounds. It keeps the waiting order and leaves old pages behind. Set Total to Drop or Keep and compare the totals at the end.](lab:forget)
 
 Hand over where things stand and what is still to do, such as totals and unhandled requests. Leave out the story of how you got there, and pass a large file as a reference.
 

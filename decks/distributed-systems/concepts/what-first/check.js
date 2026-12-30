@@ -1,10 +1,12 @@
-import {log,figures} from './model.js';
-const all={clock:['right','behind','ahead'],message:[true,false],order:['time','one','each']};
-export const settings=s=>Object.keys(all).filter(k=>!s.lock.includes(k)).reduce((list,k)=>list.flatMap(c=>all[k].map(v=>({...c,[k]:v}))),[{}]);
+import {log,figures,settings as controls} from './model.js';
+export const settings=s=>controls(s).reduce((setups,[key,,values])=>
+ setups.flatMap(c=>values.map(([value])=>({...c,[key]:value}))),[{}]);
+const clocks=['right','behind','ahead'];
 const run=(f,c)=>log({...figures[f],...c});
 export const claims=[
  ['a clock that runs behind stamps the reply before its question',run('stamp').says==='B'],
- ['a counter keeps the question first whatever the clocks do',all.clock.every(clock=>run('stamp',{clock,order:'one'}).ok&&run('stamp',{clock,order:'each'}).ok)],
- ['without a message one counter still names a first one',run('apart').says!=='neither'],
- ['a counter for every machine shows that neither caused the other',run('apart',{order:'each'}).says==='neither'],
+ ['a counter keeps the question first whatever the clocks do',clocks.every(clock=>run('stamp',{clock,order:'one'}).ok&&run('stamp',{clock,order:'each'}).ok)],
+ ['without a message one counter still names a first one',run('apart',{order:'one'}).says!=='neither'],
+ ['a counter for every machine shows that neither caused the other',run('apart').says==='neither'],
+ ['with a message the counters show that the question caused the reply',run('apart',{message:true}).says==='A'&&run('apart',{message:true}).ok],
 ];

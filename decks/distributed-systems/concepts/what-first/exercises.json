@@ -9,16 +9,16 @@
    "q": "Machines log events, and their clocks disagree. What should the log sort by so that a cause comes before its effect, and what more is needed to tell that two events are unrelated?",
    "a": "A counter passed along with messages keeps causes before effects. To tell that two events are unrelated, keep a counter for every machine.",
    "why": "A receiver counts on from the number it got, so effects get larger numbers. One number cannot show whether a smaller one was ever heard of.",
-   "see": "Two machines, A and B, each with one event, and a log that lists both. The learner sets the clock of B (right, behind, ahead), whether A sends B a message, and what the log sorts by: timestamps, one counter, or a counter for every machine. The log then shows its order, green if true and red if not."
+   "see": "The round gives B a clock and says whether A sends B a message. Use Sort the log by to choose Timestamp, One counter or Per machine. Watch which event the log puts first and whether it can show the two are unrelated."
   },
   {
    "id": "order-fool",
    "type": "qa",
    "task": "break",
-   "q": "Name two ways a log that orders events by number or time can mislead.",
-   "a": "A slow clock can stamp a reply before its question. And two unrelated events are still listed one first, as if the order meant something.",
-   "why": "Clocks disagree, and a single timestamp or counter always yields an order, whether or not one event could have affected the other.",
-   "see": "Two machines, A and B, each with one event, and a log that lists both. The learner sets the clock of B (right, behind, ahead), whether A sends B a message, and what the log sorts by: timestamps, one counter, or a counter for every machine. The log then shows its order, green if true and red if not."
+   "q": "How can a wrong clock put a reply before its question or still put it after? Why might a log put one of two unrelated events first?",
+   "a": "A clock far enough behind stamps the reply before its question. A clock ahead can leave the order looking right. A timestamp or single counter can also give unrelated events an order.",
+   "why": "A time stamp comes from one machine's clock. A single counter keeps causes before effects, but a smaller count alone cannot show a cause.",
+   "see": "In the clock rounds, B replies to A and the log sorts by Timestamp. Change Clock of B. In the other round the clocks agree. Change Message and Sort the log by to see whether the log orders unrelated events."
   },
   {
    "id": "order-reply",
@@ -32,12 +32,14 @@
    ],
    "answer": 3,
    "why": "A reply cannot come before its request. Cause settles the order, and the times only show that at least one clock is off.",
+   "see": "A asks and B replies. B's clock is behind. Change Sort the log by to see which choices keep the question before the reply.",
    "lab": {
     "model": "what-first",
     "cfg": {
      "clock": "behind",
      "message": true,
-     "order": "time"
+     "order": "time",
+     "show": ["order"]
     }
    }
   },
@@ -53,12 +55,14 @@
    ],
    "answer": 0,
    "why": "With no path for information, neither event could affect the other. The four seconds between stamps may be real or may be clock error.",
+   "see": "A and B send no message, and B's clock is ahead. Change Sort the log by to see when the log shows the saves side by side.",
    "lab": {
     "model": "what-first",
     "cfg": {
      "clock": "ahead",
      "message": false,
-     "order": "each"
+     "order": "each",
+     "show": ["order"]
     }
    }
   },
@@ -74,12 +78,14 @@
    ],
    "wrong": 3,
    "why": "Two unrelated machines also have numbers, and one is often smaller. The rule runs one way: cause gives smaller, but smaller does not give cause.",
+   "see": "A and B save without a message, and their clocks agree. Change Sort the log by to compare One counter with Per machine.",
    "lab": {
     "model": "what-first",
     "cfg": {
      "clock": "right",
      "message": false,
-     "order": "one"
+     "order": "one",
+     "show": ["order"]
     }
    }
   },

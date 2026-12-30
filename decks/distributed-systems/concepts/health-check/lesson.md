@@ -4,17 +4,17 @@
 
 ## Too deep
 
-A **deep** check also tries what the server depends on, such as the shared database. It sounds safer. The database is down here: guess which pages still load, then try it. Then change what the check asks.
+A **deep** check also tries what the server depends on, such as the shared database. The database is down. Which checks still let visitors reach help pages?
 
-![Interactive model: a door checks three servers that share a database, then sends visitors. The database is down. You change what the check asks and what is broken.](lab:deep)
+![The database is down. Change Probe and see which pages load. The help pages need no database.](lab:deep)
 
 **Every** server fails at once, even for pages that never needed the database. Removing a server only helps if another one is better.
 
 ## Too shallow
 
-A **shallow** check asks only "is the process answering?". Server B is stuck. Send visitors and see who gets them.
+A **shallow** check asks only whether the server answers. Server 2 is stuck. Which checks stop sending it visitors?
 
-![Interactive model: the same three servers with server B stuck and a check that only asks whether each is on. You change the check or what is broken.](lab:shallow)
+![Server 2 is stuck but still answers Ping. Change Probe and watch which servers the visitors are sent to.](lab:shallow)
 
 A full disk or a broken setting can also pass. So the check should try what this server needs for its own work.
 

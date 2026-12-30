@@ -4,19 +4,19 @@ A **worker** is a process doing a job. A **heartbeat** is its repeated message "
 
 ## Why silence is all there is
 
-A dead worker sends nothing, not even "I died". So whoever hands out jobs sets a limit: after this much silence, give the job to another worker.
+A dead worker sends nothing. The monitor sets a **timeout**: after this much silence, it gives the job to another worker.
 
-A frozen process, or a broken network link, is just as silent. It can wake up, not knowing it was replaced, and then two workers do one job. Run the job, then increase the timeout and compare.
+A frozen worker or a broken link is just as silent. A worker can wake up unaware it was replaced. Can a longer timeout keep both workers from doing the same job?
 
-![Interactive model: worker A pauses, the monitor counts the silence and starts worker B, and A wakes up and works too. You set how long the monitor waits, what happens to A, and where B starts.](lab:pause)
+![A pauses for 4 minutes. If called, B resumes from the last report. Change Timeout and watch whether B starts before A reports again.](lab:pause)
 
-So make a second run harmless, or have the storage refuse the old worker's late writes.
+It can for this pause, but the next one may last longer. So make a second run harmless, or have the storage refuse the old worker's late writes.
 
 ## Choosing the limit
 
-A short limit often replaces workers that were only slow. A long one leaves dead jobs waiting. No value is right for certain, because a network delay has no upper limit. So start from the delays you measure, not from a round number. Here A dies. Find a limit that gets the job done in time.
+A short timeout can replace a slow worker. A long one leaves stalled jobs waiting. Start from delays you measure, though a pause can always last longer. Here A stops for good. Can B finish on time using A's last report?
 
-![Interactive model: worker A dies and the monitor waits very long, so worker B starts late and the job misses its due time. A shorter wait, or resuming from the last report, helps.](lab:dead)
+![B takes over after 7 minutes of silence. Set Worker B to Resumes or Restarts and see whether the job finishes by 16 minutes.](lab:dead)
 
 ## What a heartbeat proves
 

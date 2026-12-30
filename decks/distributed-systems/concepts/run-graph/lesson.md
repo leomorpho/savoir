@@ -2,17 +2,17 @@
 
 A job can be a **graph**: steps with arrows saying which needs which. **A step may start when everything it needs has finished, so track which steps have finished, not how many reports arrived.**
 
-![Three branches, the join that keeps their reports and the gate to the next step. Change what the join keeps and the reports, then run.](lab:flow)
-
 ## Fan out, fan in
 
-Several steps can start from one and run at the same time. That is **fan-out**. A later step that needs all of them is the **fan-in**: it waits for every one.
+Several steps can start from one and run at the same time. That is **fan-out**. A later step that needs all of them waits at a **join**, also called **fan-in**.
 
 ## Why counting reports fails
 
 "Three branches, three reports, go" seems right. But a report can be delivered twice, when its sender was not sure it arrived. Then one branch counts for two, and the last step starts while another is still working.
 
 Keep the **names** of finished branches. Hearing the same name again changes nothing.
+
+![A reports twice, B reports once, and C is still running. Change The join keeps and watch when the next step starts.](lab:flow)
 
 ## Finished is not only success
 

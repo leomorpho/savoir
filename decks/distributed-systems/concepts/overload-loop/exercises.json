@@ -63,18 +63,18 @@
    "type": "qa",
    "task": "fix",
    "q": "Recover after a traffic spike, keep retrying a lost reply, and avoid refusing the ordinary small burst.",
-   "a": "Keep retries but skip abandoned work, or bound the queue to work that can finish before the caller leaves.",
-   "why": "Keep retries but skip abandoned work, or bound the queue to work that can finish before the caller leaves.",
-   "see": "Callers send requests to a server through a waiting line. A spike arrives and the line grows. Requests whose caller has given up turn grey. A column for each step shows which answers came in time, green, and which came too late, red. The learner sets whether callers retry, whether the server skips old requests, and how long the line may get."
+   "a": "Keep retries. Skip requests whose callers gave up, or keep the line short enough to serve them in time.",
+   "why": "A retry helps when a reply is lost. Skipping old work or keeping a short line gives the server time for callers who are still waiting.",
+   "see": "A spike follows a small bunch of requests and one lost reply. The question fixes one choice for the round. Use the other two controls to get answers flowing again, help the caller who lost a reply, and let the small bunch into the line."
   },
   {
    "id": "overload-loop-hands-2",
    "type": "qa",
    "task": "stuck",
-   "q": "Make the server keep returning useless late answers long after a spike ends.",
-   "a": "Keep old work in an unbounded queue. Retried requests can keep the server working on abandoned requests.",
-   "why": "Keep old work in an unbounded queue. Retried requests can keep the server working on abandoned requests.",
-   "see": "Callers send requests to a server through a waiting line. A spike arrives and the line grows. Requests whose caller has given up turn grey. A column for each step shows which answers came in time, green, and which came too late, red. The learner sets whether callers retry, whether the server skips old requests, and how long the line may get."
+   "q": "How can you make every answer come too late long after a spike ends, even in a round without retries?",
+   "a": "Keep the line without a limit, and serve every request even after its caller has given up.",
+   "why": "A big spike can leave a long line of requests nobody is waiting for. It takes time to clear even without retries. Retries add to the line and can keep it from shrinking.",
+   "see": "A small or big spike grows the line. The question says whether callers retry. Set Server and Line limit. Grey requests cannot finish in time. Red marks answers that did not reach callers in time. Watch the last five columns."
   }
  ]
 }

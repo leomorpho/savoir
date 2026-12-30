@@ -55,19 +55,19 @@
    "id": "record-answer-hands-1",
    "type": "qa",
    "task": "repair",
-   "q": "A generated plan crashed halfway. Its actions are naturally idempotent and need no IDs. Recover the saved plan and use only the identity mechanism needed.",
-   "a": "Record the actual plan; these naturally idempotent actions need no extra stable IDs.",
-   "why": "Record the actual answer. Non-idempotent effects need stable identities; naturally idempotent effects do not need extra deduplication. Saving only the prompt cannot reproduce the plan.",
-   "see": "A model writes a two-action plan; the worker does the first action and crashes. A new worker reads the saved plan or asks again, then sends the actions. Change what is saved and how actions are identified. A new answer brings different red actions; a fresh ID repeats the first one; a stable ID is turned away."
+   "q": "A worker crashes after the first action in a model's plan. How can the next worker finish the original plan without extra effects or unneeded IDs?",
+   "a": "Save the model's answer. Use the same action ID when a repeat could take effect twice. If the action is safe to repeat, the ID can be new.",
+   "why": "Saving the answer keeps the plan the same. When a repeat can do harm, the same ID lets the receiver spot and skip it.",
+   "see": "A worker does the first of two actions and crashes. The round says whether repeating the first action is harmless. Use What is saved to pick what the next worker can read, and Action IDs to pick how it sends the actions."
   },
   {
    "id": "record-answer-hands-2",
    "type": "qa",
    "task": "adapt",
-   "q": "The original generated plan is saved. Its non-idempotent actions may have completed before a crash. Reproduce duplicate effects without changing the saved plan.",
-   "a": "Keep the saved plan but use fresh IDs for its non-idempotent actions.",
-   "why": "Saving the plan preserves decisions, but does not deduplicate its actions. A fresh action ID can repeat an effect that happened before the result was recorded.",
-   "see": "A model writes a two-action plan; the worker does the first action and crashes. A new worker reads the saved plan or asks again, then sends the actions. Change what is saved and how actions are identified. A new answer brings different red actions; a fresh ID repeats the first one; a stable ID is turned away."
+   "q": "A model's plan is saved. Its first action worked before the worker crashed or lost the reply. How could trying that action again make it take effect twice?",
+   "a": "Give the retry a new action ID. The receiver treats it as a new action and does it again.",
+   "why": "The saved plan still asks for the same actions. A new ID hides the fact that the first action is a repeat.",
+   "see": "The plan stays saved in every round. The first action goes through, then the worker crashes or loses the reply. Use Action IDs to choose what happens on retry. A second box shows a second effect."
   }
  ]
 }

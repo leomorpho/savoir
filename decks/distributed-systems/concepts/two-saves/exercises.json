@@ -9,16 +9,16 @@
    "q": "A program saves an order and tells a warehouse by message. It can crash at any point. How do you make sure every saved order ships exactly once, and nothing ships without an order?",
    "a": "Save the order and an outbox row in one transaction, let a relay send it afterwards, and have the warehouse skip repeats.",
    "why": "The outbox ties the message to the order. The relay may send twice after a crash, so the receiver has to recognise the repeat.",
-   "see": "A program saves an order in its database and sends a message through a queue to a warehouse, which packs parcels. The learner sets whether it saves first, sends first or uses an outbox, where one crash happens, and whether the warehouse skips repeats."
+   "see": "The round sets where the crash happens. Change Program to choose Save first, Send first, or Outbox. Use Repeats to choose what the warehouse does with a repeated message. Your plan has to work at any crash point."
   },
   {
    "id": "outbox-break",
    "type": "qa",
    "task": "break",
-   "q": "A program saves an order, then sends a message. In another version it sends first. What does one crash between the two steps do in each?",
-   "a": "Saving first: the order exists and nobody hears of it. Sending first: others act on an order that was never saved.",
-   "why": "No ordinary step writes to both systems or neither, so a crash can always fall between the two.",
-   "see": "A program saves an order in its database and sends a message through a queue to a warehouse, which packs parcels. The learner sets whether it saves first, sends first or uses an outbox, where one crash happens, and whether the warehouse skips repeats."
+   "q": "What can a crash between saving an order and sending its message leave behind in either order? What can a crash just after the outbox relay sends do?",
+   "a": "If the save comes first, the warehouse may never hear of the order. If the send comes first, it may ship an order that was never saved. The relay can send twice, and the warehouse can ship twice.",
+   "why": "The save and send are separate. So are the relay's send and the mark that records it. A crash in either gap leaves the first step done and the second undone.",
+   "see": "Use Program and Crash to leave an order unsent or ship an order that was never saved. In those rounds the warehouse ships for every message. With Program fixed to Outbox, use Crash and Repeats to try to ship twice."
   },
   {
    "id": "outbox-retry",
@@ -32,12 +32,14 @@
    ],
    "answer": 0,
    "why": "The retry loop lives in the process. If that dies, nothing remembers that a message was due. The database commit is already done and is not undone.",
+   "see": "The program always crashes after its first step. The warehouse ships for every message. Change Program to see what survives when the save or the send comes first.",
    "lab": {
     "model": "two-saves",
     "cfg": {
      "order": "db",
      "crash": "first",
-     "recv": "every"
+     "recv": "every",
+     "show": ["order"]
     }
    }
   },
@@ -53,12 +55,14 @@
    ],
    "answer": 3,
    "why": "A sent message cannot be taken back. If the save then fails or the process dies, receivers have news of something that does not exist.",
+   "see": "The program always crashes after its first step. The warehouse ships for every message. Change Program and compare the saved order with the parcels that go out.",
    "lab": {
     "model": "two-saves",
     "cfg": {
      "order": "msg",
      "crash": "first",
-     "recv": "every"
+     "recv": "every",
+     "show": ["order"]
     }
    }
   },
@@ -75,12 +79,14 @@
    ],
    "wrong": 3,
    "why": "A crash between the broker's confirmation and the mark makes the relay send that row again.",
+   "see": "The relay crashes after sending but before marking the message sent. Change Repeats to see what the warehouse ships when the same message comes again.",
    "lab": {
     "model": "two-saves",
     "cfg": {
      "order": "outbox",
      "crash": "sent",
-     "recv": "every"
+     "recv": "every",
+     "show": ["recv"]
     }
    }
   },

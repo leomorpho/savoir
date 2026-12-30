@@ -7,8 +7,7 @@ Keep this current: update it in the same change as the work. Finished things mov
 - [ ] Music. Check the keyboard comparisons, listening controls and staff layout on a physical phone. Listen to the sounding animations there too. More kinds are planned: chord tower, gravity, pitch clock, song skyline, living sound.
 
 - [ ] **Review the [six learning prototypes](prototypes/README.md).** Test transfer before selecting a pilot.
-- [ ] **Fewer controls on the other 29 timeline cards**: one in a lesson model, two at most in an exercise (see `STYLE.md`). `retry`, `lease` and `ask-around` are done as a trial; wait for the owner's verdict on the phone.
-- [ ] **Move the other 80 models to the timeline** (settings above, playback below; see `STYLE.md`). Take the ones due soonest in Anki first.
+- [ ] **Move the other 80 models to the timeline** (settings above, playback below, one control in a lesson model and two at most in an exercise; see `STYLE.md`). Take the ones due soonest in Anki first.
   - ai-agents (18): `call-cost`, `prompt-injection`, `grounded-answer`, `fixed-or-agent`, `current-facts`, `tool-permission`, `finished-wrong`, `tool-turn`, `prompt-cache`, `approve-action`, `first-word`, `stuck-loop`, `use-evidence`, `keep-apart`, `model-choice`, `hand-off`, `compare-versions`, `model-judge`
   - databases (22): `lost-update`, `index-reach`, `log-first`, `cache-age`, `many-queries`, `saved-not-safe`, `cache-key`, `index-cost`, `sorted-files`, `cache-race`, `missing-row`, `index-order`, `maybe-filter`, `cache-only-copy`, `change-queue`, `wrong-guess`, `file-cleanup`, `cache-hits`, `serial-not-fresh`, `deep-pages`, `silent-damage`, `rows-or-columns`
   - distributed-systems (34): `fence`, `replay`, `crash-window`, `unknown-outcome`, `decide-effect`, `pull-work`, `shared-limit`, `block-loop`, `crash-tests`, `split-data`, `lost-copies`, `slowest-call`, `new-leader`, `log-order`, `correct-or-up`, `add-machine`, `shared-fate`, `events-commands`, `circuit-breaker`, `read-overlap`, `queue-or-log`, `fallback`, `other-key`, `honest-load-test`, `two-phase`, `who-runs-code`, `clock-bounds`, `cause-first`, `who-knew-what`, `lying-nodes`, `retry-together`, `idempotency-new-id`, `code-change-retire`, `waiting-lines-workers`
@@ -30,6 +29,8 @@ Keep this current: update it in the same change as the work. Finished things mov
 - [ ] Move props that several cards still draw themselves into `cards/parts.js`: the stack of discs (`cache-age`, `cache-hits`, `cache-race`, `fallback`, `read-overlap`), flags (`fixed-or-agent`, `replay`, `cache-only-copy`), clocks (`all-not-alone`, `old-versions`, `bulk`, `lease`, `skew`).
 
 ## Done
+
+- 2026-12-30: fewer controls on all 32 timeline cards: one in a lesson model, two at most in an exercise. `cards/models.js` checks it.
 
 - 2026-12-30: the piano keys of the five Music keyboard lessons can be played, with the piano samples. A keyboard shows only the octave or so its question needs, so its keys are wider, and a key sounds as the finger lands.
 

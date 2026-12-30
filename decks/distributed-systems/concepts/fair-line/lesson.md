@@ -4,9 +4,9 @@
 
 ## One customer's burst
 
-Customer A sends twelve jobs, and a moment later B sends one. Send them, then change the line.
+A sends twelve short jobs. A second later, B sends one. All three workers take any job. Who gets the next free worker?
 
-![Interactive model: customer A's burst and customer B's one short job go to three workers. One line or turns, short or long jobs, and a kept worker can be changed.](lab:burst)
+![Change Next job from First come to Turns. All jobs are short, and no worker is held back. Watch how long B waits.](lab:burst)
 
 In a single line, B waits behind them all. Nobody broke a rule.
 
@@ -15,9 +15,9 @@ In a single line, B waits behind them all. Nobody broke a rule.
 
 ## Long jobs
 
-A running job is not interrupted. Now A's jobs are long, and customers already take turns. Send them.
+A running job keeps its worker. A now sends five long jobs, and customers already take turns. Can B's short job start at once?
 
-![Interactive model: the same three workers, where A's long jobs take them all and B waits although lines take turns. Keeping worker 3 for short jobs frees B.](lab:long)
+![Change Worker 3 to Short jobs only. A sends long jobs and Next job stays on Turns. Watch B's wait.](lab:long)
 
 Turns do not help while every worker is busy. **Keep some workers for short jobs only.**
 

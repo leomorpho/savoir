@@ -10,11 +10,11 @@ What it sees of others is a different promise, set by the **isolation level**.
 
 ## A total that never existed
 
-Savings and checking hold 10 coins together. A report reads one, then the other, while a correct transfer moves 2. Run it, then change what the report sees.
+Accounts A and B hold 10 coins together. The report reads A, then B. Two coins move from A to B between reads unless the transfer has to wait.
 
-![Interactive model: savings, checking and a report that reads both while coins move. The total counts 2 coins twice. You set the timing, the direction and the view.](lab:twice)
+![Change View to see what the report adds up. Can it get 10 without making the transfer wait?](lab:twice)
 
-Nothing was half done and nobody read unsaved data. The report simply looked at two moments.
+With Newest, the report looks at two moments. The transfer still commits all at once.
 
 ## What to do
 

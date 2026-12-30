@@ -14,37 +14,70 @@ export function simulate({reader,clean,limit,who}){
  return {ev,peak,left:dead.length,cut,stuck:held,unfinished:cut&&who==='job'};
 }
 const pick=(r,a)=>a[Math.floor(r()*a.length)];
+function fixed(c){
+ if(c.kind==='idle'||c.kind==='lunch')return {reader:'open',who:'analyst'};
+ if(c.kind==='export'||c.kind==='busy')return {clean:'often',who:'job'};
+ if(c.kind==='no-limit')return {limit:false,who:'analyst'};
+ return {};
+}
+const run=c=>simulate({...c,...fixed(c)});
 export const tasks={
  fix:{
-  make(r){return {limit:false,clean:'rare',reader:'open',...pick(r,[{who:'analyst',fixed:['reader']},{who:'analyst',fixed:['limit']},{who:'job',fixed:[]}])}},
-  q:s=>(s.who==='job'?'An export job holds its view while it waits for a slow service.':'An analyst reads once, then leaves the transaction open.')+' Set it up so that:',
+  make(r){
+   const kind=pick(r,['idle','no-limit','export']);
+   const show={idle:['clean','limit'],'no-limit':['reader','clean'],export:['reader','limit']}[kind];
+   const s={task:'fix',kind,limit:false,clean:'rare',reader:'open',show};
+   return {...s,...fixed(s)};
+  },
+  q:s=>({
+   idle:'An analyst goes to lunch and leaves the transaction open. The only way this round can end it is an idle timeout. Set it up so that:',
+   'no-limit':'An analyst reads once and goes to lunch. There is no idle timeout. Set it up so that:',
+   export:'An export waits for a slow service while holding a fixed view. Cleanup runs after each write. Set it up so that:'
+  })[s.kind],
   goals:[
-   {t:'there are never more than 3 old copies at once',ok:c=>simulate(c).peak<=SMALL},
-   {t:'no work is left unfinished',ok:c=>!simulate(c).unfinished}],
+   {t:'there are never more than 3 old copies at once',ok:c=>run(c).peak<=SMALL},
+   {t:'no work is left unfinished',ok:c=>!run(c).unfinished}],
   solved:(s,c)=>tasks.fix.goals.every(g=>g.ok(c)),
-  answer:s=>s.fixed[0]==='reader'?{limit:true,clean:'often'}:{reader:'short',clean:'often'},
-  why:s=>s.fixed[0]==='reader'?'The transaction stays open, so an idle limit has to end it. Then the cleaner can work, and running it often keeps the pile small.'
-   :s.who==='job'?'An idle limit would cut the job off halfway. It has to work in short transactions instead, giving up one view over everything.'
-   :'With no limit, the reader must end its transaction when it has read. Frequent cleaning then keeps the pile small.',
-  real:'Watch for the oldest open transaction, not only the busiest. Set an idle limit, and check that long jobs can cope with it.'},
+  answer:s=>({idle:{limit:true,clean:'often'},'no-limit':{reader:'short',clean:'often'},export:{reader:'short',limit:false}})[s.kind],
+  why:s=>({
+   idle:'Turn Idle timeout On to end the idle transaction. Set Cleanup to Each write to keep the pile small.',
+   'no-limit':'Set Reader to Closes to free the old view. Set Cleanup to Each write to keep the pile small.',
+   export:'Set Reader to Closes so the export ends its transaction before waiting. Leaving it open with Idle timeout On would cut the export short.'
+  })[s.kind],
+  real:'Watch the oldest fixed view. An idle timeout can end a forgotten transaction. A live job may need to do its work in short transactions.'},
  break:{
-  make(r){return {who:'analyst',fixed:[],...pick(r,[{reader:'short',clean:'often',limit:true},{reader:'open',clean:'rare',limit:true},{reader:'short',clean:'rare',limit:false}])}},
-  q:()=>'The cleaner runs often. Make old copies pile up anyway.',
-  solved:(s,c)=>c.clean==='often'&&simulate(c).left>SMALL,
-  answer:()=>({reader:'open',clean:'often',limit:false}),
-  why:()=>'A transaction left open keeps its view. Every copy made old since then might still be asked for, so the cleaner passes and removes none of them.',
-  real:'A forgotten session in a database console is enough. It writes nothing and blocks nobody, so nothing points to it.'},
+  make(r){
+   const lunch=r()<.5,kind=lunch?'lunch':'busy';
+   const s={task:'break',kind,
+    show:lunch?['clean','limit']:['reader','limit']};
+   const start=lunch?pick(r,[{clean:'rare',limit:false},{clean:'often',limit:true}])
+    :pick(r,[{reader:'short',limit:false},{reader:'open',limit:true}]);
+   return {...s,...fixed(s),...start};
+  },
+  q:s=>s.kind==='lunch'
+   ?'The analyst leaves the transaction open. Make more than 3 old copies remain even with Cleanup set to Each write.'
+   :'The export waits for a slow service. Cleanup runs after each write. Make more than 3 old copies remain after the last cleanup.',
+  solved:(s,c)=>({...c,...fixed(s)}).clean==='often'&&run(c).left>SMALL,
+  answer:s=>s.kind==='lunch'?{clean:'often',limit:false}:{reader:'open',limit:false},
+  why:s=>s.kind==='lunch'
+   ?'Set Cleanup to Each write and Idle timeout to Off. Even repeated cleanup has to keep the copies the open view may need.'
+   :'Set Reader to Stays open and Idle timeout to Off. The export keeps its old view, so the copies stay through the last cleanup.',
+  real:'A forgotten session in a database console can hold an old view. Writes keep going and old copies pile up.'},
 };
-export const figures={lunch:{reader:'open',clean:'rare',limit:false,who:'analyst'}};
+export const figures={
+ lunch:{reader:'open',clean:'rare',limit:false,who:'analyst',show:['clean']},
+ close:{reader:'open',clean:'often',limit:false,who:'analyst',show:['reader']}
+};
 export const button='Run the updates';
-import {steps,choices,toggle,editable,place} from '../../../../cards/steps.js';
+import {steps,choices,toggle,shown,place} from '../../../../cards/steps.js';
 import {database} from '../../../../cards/parts.js';
-export const settings=(s,o)=>editable([
+export const settings=s=>shown([
  choices('reader','Reader',{open:'Stays open',short:'Closes'}),
  choices('clean','Cleanup',{rare:'At the end',often:'Each write'}),
  toggle('limit','Idle timeout','Off','On')
-],s.fixed,o);
+],s);
 export function timeline(g,c){
+ c={...c,...fixed(c)};
  const r=simulate(c),reader=g.person(-3.9,-2,C.blue);
  g.label(c.who==='job'?'Export':'Analyst',-3.9,0,-.3);
  const store=database(g,0,-2,C.sky);
@@ -73,14 +106,25 @@ export function timeline(g,c){
   }
   if(e.t==='cut'){
    held=false;reader.m.color.set(C.off);bins.flat().forEach(d=>d.m.color.set(C.mute));
-   return r.unfinished?'The timeout interrupts a live export.':'The timeout releases the idle view.';
+   return r.unfinished?'The timeout ends the export before it finishes.':'The timeout ends the idle transaction.';
   }
   for(const d of e.gone)g.remove(bins[d.row].shift());
   bins.forEach(p=>p.forEach((d,i)=>d.position.y=.25+i*.32));update();
-  return 'Cleanup removed '+e.gone.length+'. '+(held?'The open view protects newer copies.':'No reader needs the old versions.');
+  return 'Cleanup removed '+e.gone.length+' old '+(e.gone.length===1?'copy.':'copies.')+(held?' The open view still holds the rest.':'');
  });
- events.push(()=>r.unfinished?'The timeout cut the export short. '+r.left+' old copies remain.':
-  r.left?'The open view still protects '+r.left+' old copies. Cleanup cannot free them.':
-  'Cleanup freed every old copy. The peak was '+r.peak+' before cleanup.');
- return steps(r,!r.unfinished&&r.peak<=SMALL,'Two old copies predate this view. Watch which copies survive cleanup.',events,550);
+ events.push(()=>{
+  if(r.unfinished)return 'The timeout cut the export short. '+r.left+' old copies remain.';
+  if(c.task==='break'&&c.clean!=='often')return r.left
+   ?r.left+' old copies remain. Cleanup ran only at the end.'
+   :'Cleanup ran only at the end and freed every old copy.';
+  if(r.left)return 'The open view still holds '+r.left+' old copies. Cleanup cannot free them.';
+  return c.task==='break'?'Cleanup freed every old copy, so the pile did not last.'
+   :'Cleanup freed every old copy. The pile reached '+r.peak+' before cleanup.';
+ });
+ const first=c.show.length===2?'Two copies were already old when the view began. Watch what cleanup can take away.'
+  :c.show.includes('clean')?'The reader stays open with no idle timeout. Can more cleanup free the old copies?'
+   :c.show.includes('reader')?'Cleanup runs after each write and there is no idle timeout. What happens if the reader closes?'
+    :'The reader is left open and cleanup runs after each write. Can an idle timeout free the old copies?';
+ const task=tasks[c.task];
+ return steps(r,task?task.solved(c,c):!r.unfinished&&r.peak<=SMALL,first,events,550);
 }

@@ -26,38 +26,39 @@ const returns=c=>c.risky.every(h=>sim({...c,hang:h}).back);
 export const tasks={
  fix:{
   make(r){const a=Math.floor(r()*3),others=[0,1,2].filter(i=>i!==a),one=r()<.5,risky=one?[a]:others;
-   return {kind:'fix',risky,vital:one?others:[a],hang:risky[0],own:-1,timeout:false,busy:-1}},
-  q:s=>list(s.risky).replace(' and ',' or ')+' may hang. '+list(s.vital)+' must keep working. Set it up so that:',
+   return {kind:'fix',risky,vital:one?others:[a],hang:risky[0],own:-1,timeout:false,busy:-1,show:['own','timeout']}},
+  q:s=>list(s.risky).replace(' and ',' or ')+' may hang. '+list(s.vital)+' must keep working. The goals check each hang on its own.',
   goals:[
-   {t:'what must keep working never loses a request',ok:holds},
+   {t:'the services you must protect lose no requests',ok:holds},
    {t:'a service that hung works again after the hang ends',ok:returns}],
   solved:(s,c)=>holds(c)&&returns(c),
-  answer:s=>({own:s.risky.length===1?s.risky[0]:s.vital[0],timeout:true,hang:s.hang}),
-  why:s=>(s.risky.length===1?'Only one service may hang, so give it its own pool: it can fill 2 workers and no more.':'Two services may hang, so give '+names[s.vital[0]]+' its own pool. Whatever fills the shared one cannot touch it.')+' The timeout frees stuck workers, so the service comes back.',
+  answer:s=>({own:s.risky.length===1?s.risky[0]:s.vital[0],timeout:true}),
+  why:s=>(s.risky.length===1?'Only one service may hang, so give it its own pool: it can fill 2 workers and no more.':'Two services may hang, so give '+names[s.vital[0]]+' its own pool. Whatever fills the shared one cannot touch it.')+' Set Timeout to 5 s to free stuck workers so the service can come back.',
   real:'Separate connection or thread pools per dependency are how one broken partner stays one broken feature. Each call still needs a timeout.'},
  find:{
-  make(r){const culprit=Math.floor(r()*3),busy=pick(r,[0,1,2].filter(i=>i!==culprit));return {kind:'find',culprit,busy,hang:culprit,own:-1,timeout:false,ends:TICKS,hidden:true,risky:[culprit],vital:[0,1,2].filter(i=>i!==culprit)}},
-  q:()=>'Requests are being lost and all workers are taken. Run it, then choose the service that causes it.',
+  make(r){const culprit=Math.floor(r()*3),busy=pick(r,[0,1,2].filter(i=>i!==culprit));return {kind:'find',culprit,busy,hang:culprit,own:-1,timeout:false,ends:TICKS,hidden:true,risky:[culprit],vital:[0,1,2].filter(i=>i!==culprit),pick:null,show:['pick']}},
+  q:()=>'Requests are being lost and all workers are taken. Run the traffic, choose the service that causes it, then run again to check.',
   solved:(s,c)=>c.pick===s.culprit,
-  answer:s=>({pick:s.culprit,hang:s.culprit}),
+  answer:s=>({pick:s.culprit}),
   why:s=>names[s.culprit]+' never answers, so every call keeps its worker. '+names[s.busy]+' gets the most calls, but each one comes back and frees the worker.',
   real:'Look for calls that go out and never come back, not for the dependency with the most traffic.'},
 };
 export const figures={
- pool:{own:-1,timeout:false,hang:0,busy:-1,risky:[0,1,2],vital:[0,1,2]},
+ pool:{own:-1,timeout:false,hang:0,busy:-1,show:['own']},
 };
 export const button='Start the traffic';
-import {steps,toggle} from '../../../../cards/steps.js';
-export function settings(s,{open}){
- const three=names.map((n,i)=>[i,n]);
- if(s.hidden&&!open)return [['pick','Which one is the cause?',[[undefined,'Choose'],...three],{keep:true}]];
- const fields=[['own','Own workers for',[[-1,'None'],...three]]],may=s.kind==='fix'&&!open?three.filter(([i])=>s.risky.includes(i)):three;
- if(may.length>1)fields.push(['hang','Hangs',may]);
- return [...fields,toggle('timeout','Timeout','None','5 s')];
-}
+import {steps,shown,toggle} from '../../../../cards/steps.js';
+const three=names.map((n,i)=>[i,n]);
+export const settings=s=>shown([
+ ['own','Own workers for',[[-1,'None'],...three]],
+ ['hang','Hangs',three],
+ toggle('timeout','Timeout','None','5 s'),
+ ['pick','Which service?',[[null,'Choose'],...three]]
+],s);
 // Six workers in the middle. A line shows a call that has not come back; the strips below collect the answers.
-export function timeline(g,c,{open}={}){
- const r=sim(c),X=[-3.7,0,3.7],RZ=-3.3,WZ=-.3,SZ=2.9,hidden=c.hidden&&!open,own=c.own>=0,at=w=>own&&w>3?3.1+(w-4)*1.25:-4.5+w*1.15,vital=c.vital||[0,1,2],down=r.lost.filter(i=>vital.includes(i));
+export function timeline(g,c){
+ if(c.kind==='fix')c={...c,hang:c.risky[0]};
+ const r=sim(c),X=[-3.7,0,3.7],RZ=-3.3,WZ=-.3,SZ=2.9,hidden=c.hidden,own=c.own>=0,at=w=>own&&w>3?3.1+(w-4)*1.25:-4.5+w*1.15,vital=c.vital||[0,1,2],down=r.lost.filter(i=>vital.includes(i));
  const racks=X.map((x,i)=>{g.label(names[i],x,0,-6);g.slab(x,SZ,3.3,.9,C.mist,.12);return g.rack(x,RZ,!hidden&&i===c.hang?C.red:C.blue,{n:1})});
  g.slab(own?-2.78:-1.63,WZ,own?4.7:7,1.3,C.mist,.12);if(own)g.slab(3.72,WZ,2.6,1.3,C.sky,.12);
  g.label('Shared workers',own?-2.78:-1.63,0,1.1);if(own)g.label('Only '+names[c.own],3.72,0,1.1);
@@ -75,10 +76,27 @@ export function timeline(g,c,{open}={}){
    else if(a)g.hop(men[k.w]);
   }
   const n=held();
-  return t===(c.ends??BACK)&&!hidden?names[c.hang]+' answers again. '+(n?n+' workers still wait for old calls.':'No worker is stuck.')
+  return t===(c.ends??BACK)&&!hidden?names[c.hang]+' can answer again. '+(n?n+' workers still wait for old calls.':'No worker is stuck.')
    :n===6?'All six workers wait for an answer. Every new request fails.':n?n+' of 6 workers wait for a call that does not come back.':'Every call comes back, so the workers stay free.';
  });
- events.push(()=>hidden?'Every worker is taken. Which service never gave one back?':down.length?down.map(i=>names[i]).join(' and ')+' lost requests, although '+(down.length>1?'they were':'it was')+' healthy.':
-  r.back?'The others never stopped, and '+names[c.hang]+' came back.':'The others never stopped, but '+names[c.hang]+' stays down: its workers never came back.');
- return steps(r,!down.length&&r.back,'Six workers call three services. What happens when one stops answering?',events,520);
+ const task=tasks[c.kind],ok=task?task.solved(c,c):!down.length&&(!c.timeout||r.back);
+ events.push(()=>{
+  if(hidden){
+   if(ok)return names[c.hang]+' never gave a worker back and filled the pool.';
+   return c.pick==null?'Every worker is taken. Which service never gave one back?'
+    :names[c.pick]+' answered and freed workers. Follow the calls that never came back.';
+  }
+  if(down.length)return list(down)+' lost requests even though '+(down.length>1?'they were':'it was')+' healthy.';
+  if(c.kind==='fix'&&!holds(c)){
+   const other=c.risky.find(hang=>sim({...c,hang}).lost.some(i=>vital.includes(i)));
+   return 'The services you had to protect stayed up here. They would lose requests if '+names[other]+' hung instead.';
+  }
+  if(r.back)return (c.kind==='fix'?'The services you had to protect':'The healthy services')+' stayed up. '+names[c.hang]+' took new calls again.';
+  return 'The healthy services stayed up. '+names[c.hang]+' still has workers stuck on old calls.';
+ });
+ const first=hidden?'All workers share one pool, with no timeout. One service gets twice the calls and another never answers.'
+  :c.kind==='fix'?names[c.hang]+' hangs for 7 s in this run.'+(c.risky.length>1?' The goals also check a hang in '+names[c.risky[1]]+' on its own.':' Watch what happens to '+list(vital)+'.')
+   :names[c.hang]+' hangs for 7 s, and '+(c.timeout?'calls time out after 5 s.':'calls have no timeout.')
+    +(c.busy>=0?' '+names[c.busy]+' gets twice the calls.':' Watch what happens to the other services.');
+ return steps(r,ok,first,events,520);
 }

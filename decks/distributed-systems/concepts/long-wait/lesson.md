@@ -4,13 +4,13 @@
 
 ## Sleeping in memory
 
-A program that waits keeps its place on a worker. Here four orders wait for a manager, and new orders arrive. Run the week.
+A program that waits keeps its place on a worker. Four orders wait in memory all week. How many workers leave room for new work?
 
-![Interactive model: orders wait for a manager on workers with two places each. You set the number of workers, how many orders wait, whether waits are saved records, and whether a deploy happens.](lab:sleep)
+![Four orders wait in memory, and each worker has two slots. Change Workers and see whether a new order can get a slot.](lab:sleep)
 
-A restart or a deploy also ends such a wait, and it is forgotten. Here there is room, but a deploy comes. Run it, then keep the waits as saved records.
+A deploy puts a new version into use and can restart workers. Here there is room to spare. Which waits survive the restart?
 
-![Interactive model: the same workers with room to spare, and a deploy during the wait. Waits in memory are wiped, saved records stay. You can change how waits are kept.](lab:deploy)
+![Two orders wait while a deploy restarts three workers. Set Keep waits to In memory or On disk. Watch which waits survive.](lab:deploy)
 
 ## Save and let go
 

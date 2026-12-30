@@ -122,9 +122,11 @@ def model_card_test(p, build, concept, q, a, tag):
         go = box.locator(".timeline .labgo")
         seek = box.locator(".timeline .transport input[type=range]")
         assert go.count() == 1 and seek.count() == 1, (concept, where, "timeline transport is incomplete")
+        # Pause as soon as the first step is drawn. At test speed a run can end before a tap or a poll from here arrives.
+        p.evaluate("""()=>{const h=document.querySelector('.timeline:not(.still)'),b=h.querySelector('.labgo'),r=h.querySelector('.transport input'),
+ o=new MutationObserver(()=>{if(+r.value<1||b.getAttribute('aria-label')!=='Pause')return;o.disconnect();b.click()});
+ o.observe(h.querySelector('.transport span'),{childList:true,characterData:true,subtree:true})}""")
         go.tap()
-        # Pause inside the page: at test speed a run can end before a tap from here arrives.
-        p.wait_for_function("()=>{const b=document.querySelector('.timeline:not(.still) .labgo'),r=document.querySelector('.timeline:not(.still) .transport input');if(!b||b.getAttribute('aria-label')!=='Pause'||+r.value<1)return false;b.click();return true}", timeout=8000)
         p.wait_for_function("()=>document.querySelector('.timeline:not(.still) .labgo')?.getAttribute('aria-label')==='Resume'")
         seek.evaluate("e=>{e.value='0';e.dispatchEvent(new Event('input',{bubbles:true}))}")
         assert seek.input_value() == "0", (concept, where, "timeline seek did not rewind")

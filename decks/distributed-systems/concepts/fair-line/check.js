@@ -1,6 +1,6 @@
-import {sim,figures,SHORT} from './model.js';
-const L=['one','turns'],R=[0,1],U=['short','long'];
-export const settings=s=>(s.lock==='line'?[s.line]:L).flatMap(line=>(s.lock==='reserved'?[s.reserved]:R).flatMap(reserved=>(s.lock==='burst'?[s.burst]:U).map(burst=>({line,reserved,burst}))));
+import {sim,figures,SHORT,settings as controls} from './model.js';
+export const settings=s=>controls(s).reduce((all,[key,,values])=>
+ all.flatMap(c=>values.map(([value])=>({...c,[key]:value}))),[{}]);
 const run=(f,c={})=>sim({...figures[f],...c});
 export const claims=[
  ['in one line B waits behind the whole burst',!run('burst').soon&&run('burst').jobs.filter(j=>j.who==='A').every(j=>j.start<=run('burst').jobs.at(-1).start)],

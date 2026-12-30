@@ -6,10 +6,10 @@
    "id": "all-fix",
    "type": "qa",
    "task": "fix",
-   "q": "A report adds up two accounts while a transfer between them commits. How can it get a total that really existed without making the transfer wait?",
-   "a": "Give the report one view of the data: a snapshot for the whole transaction, or one query that fetches both accounts. Locking the accounts would be correct too, but the transfer would wait.",
-   "why": "The error comes from looking at two moments. One view looks at one moment and holds nobody up.",
-   "see": "Two boxes of coins, savings and checking, and a report sheet that collects a copy of each balance. The learner sets when the transfer runs, what the report sees and how many queries it uses. The total turns red when coins are counted twice or missed."
+   "q": "A report reads two accounts in two queries while a transfer between them is due to commit. How can it get a total that really existed without making the transfer wait?",
+   "a": "Give the report a snapshot, one fixed view of the data for both queries. Locking the accounts also gives the right total, but makes the transfer wait.",
+   "why": "The error comes from looking at two moments. A snapshot gives both queries the same moment while the transfer goes ahead.",
+   "see": "The report reads A, then B, and the round fixes which account sends the coins. The transfer is due between the reads. Change View and watch both the total and whether the transfer waits."
   },
   {
    "id": "all-break",
@@ -18,7 +18,7 @@
    "q": "A report adds up two accounts inside one transaction. What has to happen for its total to be wrong?",
    "a": "Each query takes the newest committed data, and a transfer commits between the two queries. Moving from the account read first to the other, money is counted twice. The other way round, it goes missing.",
    "why": "All or nothing covers the transfer's own changes. It does not freeze what another transaction reads between its statements.",
-   "see": "Two boxes of five coins and a report sheet. The learner changes when the transfer runs, its direction, what the report sees and whether it reads in one or two queries. Two coins move between the boxes, and the report's total comes out right, too high or too low."
+   "see": "The report reads A, then B, in two queries. The question gives the direction of the two-coin transfer. Use Transfer to pick when it runs and View to pick what each query sees. Watch which coins the report counts."
   },
   {
    "id": "all-report",
@@ -32,13 +32,15 @@
    ],
    "answer": 2,
    "why": "A was read before the money left, B after it arrived. Sharing a transaction does not freeze the data at this setting, and nothing raises an error.",
+   "see": "The report reads A, then B. Two coins are due to move from A to B between the reads. Change View and compare the total.",
    "lab": {
     "model": "all-not-alone",
     "cfg": {
      "when": "between",
      "view": "each",
      "reads": "two",
-     "from": "A"
+     "from": "A",
+     "show": ["view"]
     }
    }
   },
@@ -85,13 +87,15 @@
    ],
    "answer": 0,
    "why": "The transfers may already be all or nothing. The check needs one moment to look at. A default transaction around the queries, or running again, still mixes moments.",
+   "see": "The report reads A, then B. Two coins are due to move from B to A between reads. Change View to find which setting gives the right total without a wait.",
    "lab": {
     "model": "all-not-alone",
     "cfg": {
      "when": "between",
      "view": "one",
      "reads": "two",
-     "from": "B"
+     "from": "B",
+     "show": ["view"]
     }
    }
   }

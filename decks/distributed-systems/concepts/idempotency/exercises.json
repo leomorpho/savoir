@@ -9,16 +9,16 @@
    "q": "A shop retries a payment when it hears no answer. The reply can get lost, and the bank can crash while working. What makes sure the customer is charged exactly once?",
    "a": "Every try carries the same ID, and the bank saves that ID and the charge in one transaction. A repeat is then recognised, and a crash keeps both or neither.",
    "why": "A fresh ID makes a repeat look new. Separate saves let a crash keep the charge without the ID, or the ID without the charge.",
-   "see": "A shop sends a payment to a bank, twice if it hears no answer. The bank keeps a list of noted IDs and a pile of charges. The learner sets which ID the shop sends, how the bank saves the two, and whether the reply is lost or the bank crashes."
+   "see": "The bank shows saved IDs and charges. Use Order ID and Bank writes when shown. The question tells you if one is already set. The first caption tells you which failure this run shows. Your setup must also work for the other failure."
   },
   {
    "id": "idem-break",
    "type": "qa",
    "task": "break",
-   "q": "A shop repeats a payment with the same ID. The bank notes the ID in one step and charges in a second one, and crashes between them. How does this go wrong, in either order of the two steps?",
-   "a": "Charge first: no ID is noted, so the repeat is charged again. ID first: the repeat is told the work is done, and nobody is ever charged.",
-   "why": "The ID is only true if it is there exactly when the work was done. Two separate saves cannot promise that.",
-   "see": "A shop sends a payment to a bank, twice if it hears no answer. The bank keeps a list of noted IDs and a pile of charges. The learner sets which ID the shop sends, how the bank saves the two, and whether the reply is lost or the bank crashes."
+   "q": "A shop repeats a payment after a bank crash or a lost reply. How could the customer pay twice, or pay nothing even though the bank says the payment worked?",
+   "a": "Charge first and crash before saving the ID, or lose the reply and retry without reusing the ID, to charge twice. Save the ID first and crash before charging to get a reply with no charge.",
+   "why": "A retry looks new without a matching saved ID. A saved ID tells the bank to skip the charge even when that charge was never made.",
+   "see": "Choose Failure. If the shop always reuses the ID, use Bank writes to choose what the bank saves first. If the bank always saves both together, use Order ID to choose what the shop sends. Look at the final charge count."
   },
   {
    "id": "idem-race",
@@ -44,12 +44,14 @@
    ],
    "wrong": 1,
    "why": "A crash between the two leaves a key with no money added, and every repeat is told it is done. Both changes belong in one transaction.",
+   "see": "The shop reuses the ID and the bank crashes on the first try. Change Bank writes and watch which changes survive and whether the retry adds a charge.",
    "lab": {
     "model": "idempotency",
     "cfg": {
      "id": "same",
      "save": "note",
-     "fault": "crash"
+     "fault": "crash",
+     "show": ["save"]
     }
    }
   },
@@ -83,12 +85,14 @@
    ],
    "answer": 0,
    "why": "Two stores cannot be updated in one all-or-nothing step. If the order is saved and the key is not, the repeat looks new.",
+   "see": "The bank starts by saving the charge before the ID, then crashes. The shop always reuses the same ID. Use Bank writes to compare separate and shared writes.",
    "lab": {
     "model": "idempotency",
     "cfg": {
      "id": "same",
      "save": "charge",
-     "fault": "crash"
+     "fault": "crash",
+     "show": ["save"]
     }
    }
   }

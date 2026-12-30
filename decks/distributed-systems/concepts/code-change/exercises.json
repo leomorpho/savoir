@@ -6,10 +6,10 @@
    "id": "change-protect",
    "type": "qa",
    "task": "fix",
-   "q": "A run is already waiting, and the code must gain a step before one the run has finished. How can you deploy without breaking it?",
-   "a": "Keep both paths behind a guard, so that old runs take the old one, or keep the old version of the code running until those runs finish.",
+   "q": "A run is already waiting, and the new code changes steps it finished. How can you keep the run going if no spare machines are available? What if each version can keep only one path?",
+   "a": "With no spare machines, use a guard to keep both paths in the same code. With one path per version, keep the old version running until its runs finish.",
    "why": "Replay compares the code's steps with the recorded ones. An old run must be given the old decisions, by its path or by its version.",
-   "see": "The history of one waiting run beside the steps of the new code, compared one by one until the first mismatch. The learner sets the change (a step added in the middle, two steps swapped, a step added after the wait), the protection (none, a guard with both paths, the old version kept running) and whether the run began before."
+   "see": "A waiting run's history sits beside the new code. The round gives you the code change and the limit. Choose Protection: None, Guard, or Keep old version. Watch the replay compare the history with the chosen code."
   },
   {
    "id": "change-where",
@@ -18,7 +18,7 @@
    "q": "A run is waiting. Which code changes make it fail when it is replayed, and which change further on would not?",
    "a": "Adding, removing or reordering steps in the part it has already passed makes it fail. A change in a part it has not reached yet does not.",
    "why": "Replay checks only what was recorded, in order. Nothing is recorded yet for the part the run has not reached.",
-   "see": "The history of one waiting run beside the steps of the new code, compared one by one until the first mismatch. The learner sets the change (a step added in the middle, two steps swapped, a step added after the wait), the protection (none, a guard with both paths, the old version kept running) and whether the run began before."
+   "see": "The run reserved stock and paid before the deploy. It has no protection. Use Change to add a check, swap steps, or add a step after the wait. Watch where the steps first differ, or whether replay reaches the wait."
   },
   {
    "id": "change-waiting",
@@ -32,12 +32,14 @@
    ],
    "answer": 2,
    "why": "Nothing is checked at deploy time. When the signature arrives and the run is rebuilt, the new code meets the old history and they disagree. Starting before the deploy gives no protection.",
+   "see": "A run reserved stock and paid before the deploy. The new code checks for fraud before paying. Change Protection and see if replay can still match the history.",
    "lab": {
     "model": "code-change",
     "cfg": {
      "change": "mid",
      "protect": "none",
-     "run": "before"
+     "run": "before",
+     "show": ["protect"]
     }
    }
   },
@@ -71,12 +73,14 @@
    ],
    "wrong": 1,
    "why": "No marker means that run went past this point under the old code. It must take the old path, or the steps will not match its history.",
+   "see": "The new code adds a fraud check before paying, and a guard keeps both paths. Change Run began to see which path the guard picks.",
    "lab": {
     "model": "code-change",
     "cfg": {
      "change": "mid",
      "protect": "guard",
-     "run": "before"
+     "run": "before",
+     "show": ["run"]
     }
    }
   },

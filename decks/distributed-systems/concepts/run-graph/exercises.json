@@ -51,19 +51,19 @@
    "id": "run-graph-hands-1",
    "type": "qa",
    "task": "repair",
-   "q": "Branches A, B and C feed a join. C is still running; A may report twice. Deliver a duplicate without opening the join.",
-   "a": "Deliver A, A, B and track distinct finished branch names.",
-   "why": "Store finished branch identities. Three reports can represent only two completed branches.",
-   "see": "Three branches, A, B and C, send reports to a join in front of the next step. The learner sets what the join keeps and which reports arrive. A join that counts reports takes the same branch twice and starts too early. A join that ticks off names ignores the repeat, and the next step waits for the missing branch."
+   "q": "A join waits for A, B and C before starting the next step. Only two branches finish, but one reports twice. What should the join keep so it still waits?",
+   "a": "Set The join keeps to Finished names and mark each branch once.",
+   "why": "Three reports can come from two branches. The names show which branch is still missing.",
+   "see": "The round fixes which two branches finish and which one reports twice. Use The join keeps to choose what the join remembers, then see whether the next step waits for the missing branch."
   },
   {
    "id": "run-graph-hands-2",
    "type": "qa",
    "task": "adapt",
-   "q": "Branches may retry reports for a shipment. Configure a join that starts once all three distinct branches report.",
-   "a": "Deliver A, B, C and track distinct finished branch names.",
-   "why": "A set of completed names ignores duplicates but still opens the join when every dependency is present.",
-   "see": "Three branches, A, B and C, send reports to a join in front of the next step. The learner sets what the join keeps and which reports arrive. A join that counts reports takes the same branch twice and starts too early. A join that ticks off names ignores the repeat, and the next step waits for the missing branch."
+   "q": "The next step needs A, B and C. Which reports let it start, and what should the join keep so a repeat cannot stand in for a missing branch?",
+   "a": "Set Reports to A, B, C and The join keeps to Finished names.",
+   "why": "When every name is marked, the next step can start. A second report with a name already marked changes nothing.",
+   "see": "A, B and C send reports to a join that can start the next step. Choose The join keeps and Reports. Watch which reports fill the slots and when the next step starts."
   }
  ]
 }

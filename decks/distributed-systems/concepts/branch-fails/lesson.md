@@ -10,7 +10,9 @@
 
 ## The trap
 
-Code that waits for many branches often raises an error at the first failure. That ends the **waiting**, not the work. Unless something cancels them, the other branches keep running, changing data and costing money, while their results are ignored.
+A wait that raises an error can end while other branches keep working and their results go unread. If one booking fails and the trip is off, what happens to the booking still running?
+
+![Change When one fails for a trip that needs all four bookings. Finished work is reused, and the branch with no reply looks up its booking.](lab:trace)
 
 ## Keep what succeeded
 
@@ -18,7 +20,7 @@ Record each branch's outcome: succeeded, failed or **unknown**. Retry only what 
 
 A step that could not run because an earlier one failed is **blocked**, not failed. Mark it so the real cause stands out.
 
-![Four branches at their desks and what each has sent. Change the policy and the recovery settings, then run.](lab:trace)
+![For separate letters, the program collects all results and reuses finished work. Change No reply to see if one letter gets sent twice.](lab:reply)
 
 ## In Temporal
 

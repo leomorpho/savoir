@@ -8,17 +8,17 @@ A **transient** failure passes by itself: a lost connection, a restarting server
 
 A **permanent** failure stays until someone changes something: bad input, no permission, an account out of credit. Waiting changes nothing.
 
-Sort by the cause, not by how serious it looks. Here all three failing requests are retried. Work through the line, then set aside the ones that can never work.
+Look at what caused the failure. Here the busy server gets another try and the request without permission is set aside. Can retrying a bad address help?
 
-![Interactive model: a worker handles three failing requests and then three good orders, in order. You choose for each failing request to retry it or set it aside. Retrying a permanent failure leaves the line stuck.](lab:all)
+![Change Bad address between Retry and Set aside. Server busy gets a retry and No permission is set aside. Watch whether the good orders get through.](lab:all)
 
 ## Useless retries still cost
 
 Each one takes time, uses capacity others need, and delays the moment a person hears about the problem.
 
-Giving up too early costs too. Here everything is set aside at once. Run it, and see which request would have worked.
+Giving up too early costs too. The bad address and missing permission are set aside. Could you still save the request to the busy server?
 
-![Interactive model: the same line with every failing request set aside. The line moves, but the busy server's request is handed to a person although a retry would have saved it.](lab:none)
+![Change Server busy between Retry and Set aside. Bad address and No permission stay set aside. Watch where the busy server's request goes.](lab:none)
 
 Retries can also block. If messages must be handled in order, one that always fails holds up every message behind it. After a few tries, move it to a **dead-letter queue**: a separate place where failed messages wait for a person. Someone must actually look there.
 

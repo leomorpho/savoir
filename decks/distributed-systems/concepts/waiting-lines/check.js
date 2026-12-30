@@ -1,6 +1,6 @@
-import {sim,figures,loads,work} from './model.js';
-const L=['calm','busy','rush'],K=[2,3,4],D=['quick','slow'];
-export const settings=s=>(s.lock==='load'?[s.load]:L).flatMap(load=>K.flatMap(k=>(s.lock==='db'?[s.db]:D).map(db=>({load,k,db}))));
+import {sim,figures,loads,work,setups,settings as controls} from './model.js';
+export const settings=s=>setups(s);
+const K=controls(figures.slow)[0][2].map(([k])=>k);
 const run=c=>sim({limit:6,...c});
 export const claims=[
  ['a worker busy half the time clears every bunch at once',run({load:'calm',k:2,db:'quick'}).busy===50&&run({load:'calm',k:2,db:'quick'}).wait===0],

@@ -6,9 +6,9 @@ Such changes are called **concurrent**: neither was made knowing about the other
 
 ## "Keep the latest"
 
-Region A adds bread and region B adds eggs. Guess what the cart holds after they reconnect, then try it. Then put A's clock ahead.
+Region A adds bread first. Region B adds eggs later. Latest wins keeps one whole cart. Can a fast clock make the later edit disappear?
 
-![Interactive model: two cut-off regions edit one cart, then reconnect. You choose the edits, set either clock ahead and pick the merge rule.](lab:latest)
+![Choose Fast clock and watch the two stamps. When the regions reconnect, the cart with the higher stamp wins.](lab:latest)
 
 The other write was confirmed to someone, and it is silently thrown away. Clocks on different machines also disagree, so "latest" may not even be the later one.
 
@@ -18,9 +18,9 @@ The other write was confirmed to someone, and it is silently thrown away. Clocks
 - **Keep both** and let the program or the user merge them.
 - **Store changes that combine safely:** a set of added items, or one counter per place that are summed.
 
-Merging item by item is not magic. Here both changed the milk. Try the three rules.
+Here both regions change the milk and their clocks agree. Does merging item by item settle the choice?
 
-![Interactive model: the same two regions, where both change how much milk is in the cart. Item by item still has to ask. You can change the rule, the edits and the clocks.](lab:same)
+![Change Merge rule to see what the cart holds when A wants two bottles of milk and B wants three.](lab:same)
 
 ## Deleting
 

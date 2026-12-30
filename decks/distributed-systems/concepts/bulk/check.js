@@ -1,5 +1,6 @@
-import {sim,figures} from './model.js';
-export const settings=s=>s.hidden?[0,1,2].map(pick=>({pick})):[-1,0,1,2].flatMap(own=>[false,true].flatMap(timeout=>s.risky.map(hang=>({own,timeout,hang}))));
+import {sim,figures,settings as controls} from './model.js';
+export const settings=s=>controls(s).reduce((setups,[key,,values])=>
+ setups.flatMap(c=>values.map(([value])=>({...c,[key]:value}))),[{}]);
 const run=c=>sim({...figures.pool,...c});
 export const claims=[
  ['with one shared pool a hanging service takes every worker and the others fail',run({}).lost.length===2&&run({}).stuck===6],

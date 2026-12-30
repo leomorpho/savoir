@@ -1,6 +1,10 @@
-import {simulate,states} from './model.js';
-export const settings=()=>states();
+import {simulate,figures,settings as controls} from './model.js';
+export const settings=s=>controls(s).reduce((setups,[key,,values])=>
+ setups.flatMap(c=>values.map(([value])=>({...c,[key]:value}))),[{}]);
+const run=(f,c)=>simulate({...figures[f],...c});
 export const claims=[
- ["slow work fills even larger pool",simulate({v0:1,v1:1,v2:0}).steps[1].bad],
- ["admission bounds work",simulate({v0:1,v1:0,v2:1}).ok]
+ ['at the same arrival pace, fast answers leave room and slow answers fill even a larger pool',
+  !run('trace').full&&run('trace',{v0:1}).waiting&&run('trace',{v0:1,slots:8}).waiting],
+ ['limiting starts keeps a slot free when the database is slow',
+  run('limit').full&&run('limit',{v2:1}).active===3&&!run('limit',{v2:1}).waiting]
 ];

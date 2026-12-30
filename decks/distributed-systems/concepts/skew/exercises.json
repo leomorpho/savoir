@@ -8,7 +8,7 @@
    "q": "Two doctors on ward A each check that the other is on call, then leave. How do you keep one on call even if both ask at once, without making other wards start over?",
    "a": "Make just these two collide: lock the ward A rows they read, or have both write a shared row that belongs to ward A. One row for the whole hospital also catches other wards.",
    "why": "The doctors change different rows, so nothing collides by itself. The guard must cover exactly the rows the rule is about.",
-   "see": "Ann and Ben on ward A, Cal on ward B with a colleague. The learner sets the timing, which rows are locked, and whether there is a shared row per ward or for all. Padlocks appear, each doctor looks, and goes home, waits or is rejected and retries. A setting may be fixed."
+   "see": "Ann and Ben ask at once. If they lock only their own rows, choose Shared row. If there is no shared row, choose Lock. Watch who stays on call in ward A and whether Cal on ward B has to compete."
   },
   {
    "id": "skew-break",
@@ -17,19 +17,21 @@
    "q": "Two doctors may each leave only if the other stays on call. How can both end up gone, even though each one checked?",
    "a": "Both check before either has left, and nothing makes them collide. A lock on your own row is not enough, because each changes a different row.",
    "why": "Each check is true when it is made. The other's change makes it false, and the database sees no two writes to one row.",
-   "see": "Ann and Ben on ward A, Cal on ward B. The learner changes the timing, the locks and the shared row. When both look at once with nothing to make them collide, both go home and ward A turns red. A setting may be fixed."
+   "see": "Choose Requests and either Lock or Shared row. The round fixes the other one. Watch when Ann and Ben count the doctors on call and whether either has to check again. Ward A turns red if both leave."
   },
   {
    "id": "skew-order",
    "type": "qa",
    "q": "Two doctors each check that someone else is on call, then leave. How can nobody end up on call, and what prevents it?",
    "a": "If both check before either leaves, both checks pass. Serializable isolation prevents it, or locking the rows that were read.",
+   "see": "Ann and Ben ask at once with no shared row. Change Lock to see whether both leave or one has to wait and check again.",
    "lab": {
     "model": "skew",
     "cfg": {
      "order": "together",
      "lock": "none",
-     "row": "none"
+     "row": "none",
+     "show": ["lock"]
     }
    }
   },
@@ -51,12 +53,14 @@
    ],
    "answer": 1,
    "why": "Each transaction writes its own row. The conflict is a read in one and a write in the other, which this check does not see.",
+   "see": "Ann and Ben ask at once and lock only their own rows. Change Shared row to see what happens when both try to write the same row.",
    "lab": {
     "model": "skew",
     "cfg": {
      "order": "together",
      "lock": "own",
-     "row": "none"
+     "row": "none",
+     "show": ["row"]
     }
    }
   }

@@ -62,18 +62,18 @@
    "type": "qa",
    "task": "fix",
    "q": "Finish every job within its deadline without keeping workers mostly idle.",
-   "a": "Use enough workers to absorb bursts and a database fast enough for the deadline, while keeping at least half the available worker time busy.",
-   "why": "Use enough workers to absorb bursts and a database fast enough for the deadline, while keeping at least half the available worker time busy.",
-   "see": "Jobs arrive in bunches and wait for a free worker. Each row is one job on a time axis: white while it waits, blue while it is worked on, then green if it was in time and red if it was late. A red line marks the time limit. The learner sets the traffic, the number of workers and whether the database is fast or slow."
+   "a": "Choose enough workers to handle jobs that arrive together, and work fast enough to meet the limit. Keep at least half the worker time in use.",
+   "why": "A few spare workers can help when jobs bunch up. Too many workers stand idle, and more workers cannot make a slow job itself faster.",
+   "see": "Jobs arrive in bunches and the round fixes Traffic and the time limit. Set Workers and Database. Each row is a job, white while it waits, then blue while it runs. The work bar turns green if it finishes in time and red if it runs late."
   },
   {
    "id": "waiting-lines-hands-2",
    "type": "qa",
    "task": "late",
-   "q": "Make a job miss its deadline either from a queue or because its work alone is too slow.",
-   "a": "Waiting and working are separate: a slow outside call can miss a deadline even with no queue.",
-   "why": "Waiting and working are separate: a slow outside call can miss a deadline even with no queue.",
-   "see": "Jobs arrive in bunches and wait for a free worker. Each row is one job on a time axis: white while it waits, blue while it is worked on, then green if it was in time and red if it was late. A red line marks the time limit. The learner sets the traffic, the number of workers and whether the database is fast or slow."
+   "q": "How can a job miss its time limit when workers have spare time overall? How can it miss the limit without ever waiting?",
+   "a": "A burst can make a job wait even when workers have time to spare later. Slow work can use up the whole time limit even when a job starts at once.",
+   "why": "The time limit covers both the wait and the work. Spare time later cannot prevent a wait now, and an extra worker cannot shorten the work.",
+   "see": "Jobs have 6 seconds to finish. In one round, traffic stays the same and you choose Workers and Database. In the other, the database stays fast and you choose Workers and Traffic. White bars show waits. Red work bars show jobs that finish late."
   }
  ]
 }

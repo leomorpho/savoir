@@ -9,7 +9,7 @@
    "q": "Two regions edit one shopping cart while cut off. Which merge rule loses no change and combines two different items without asking anyone?",
    "a": "Merge item by item. Different items are simply combined. Only when both changed the same item is there still a conflict to settle.",
    "why": "Latest wins discards a whole cart. Keeping both versions loses nothing, but asks even when the changes do not touch.",
-   "see": "Two regions, A and B, are cut off and each edits the same cart of groceries. The learner sets whether they change two different items or the same one, puts either clock ahead, and picks how to merge. After reconnecting, carts move into one, and a discarded cart turns red."
+   "see": "A adds bread and B adds eggs while cut off. Their clocks agree. Change Merge rule and watch what reaches the merged cart. A discarded cart turns red. Keeping two carts leaves someone with a choice."
   },
   {
    "id": "conf-lose",
@@ -18,7 +18,7 @@
    "q": "The newest write wins, by time stamp. How can the change that was really made later be the one that disappears?",
    "a": "The clock of the place that wrote first runs ahead. Its older change gets the larger time stamp and wins.",
    "why": "The rule compares time stamps from different clocks, not the order in which things happened.",
-   "see": "Two regions, A and B, are cut off and each edits the same cart of groceries. The learner sets whether they change two different items or the same one, puts either clock ahead, and picks how to merge. After reconnecting, carts move into one, and a discarded cart turns red."
+   "see": "A adds bread and B adds eggs while cut off. The question says who edits first. Choose Fast clock and Merge rule. Watch the two stamps to see whether the later edit survives."
   },
   {
    "id": "conf-profile",
@@ -31,14 +31,16 @@
     "One of the two changes disappears"
    ],
    "answer": 3,
-   "why": "The rule compares whole records and keeps one. The losing record still has the old value of the field the winner changed.",
+   "why": "The rule compares whole records and keeps one. The winning record never saw the other edit, so that edit is lost.",
+   "see": "A adds bread and B adds eggs while cut off. The clocks agree. Change Merge rule to see whether the merged cart keeps both items.",
    "lab": {
     "model": "write-conflict",
     "cfg": {
      "merge": "latest",
      "same": false,
      "skew": -1,
-     "first": 0
+     "first": 0,
+     "show": ["merge"]
     }
    }
   },

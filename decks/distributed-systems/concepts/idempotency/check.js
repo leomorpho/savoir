@@ -1,5 +1,6 @@
-import {pay,figures,ids,saves,faults} from './model.js';
-export const settings=s=>(s.lock==='id'?[s.id]:ids).flatMap(id=>(s.lock==='save'?[s.save]:saves).flatMap(save=>faults.map(fault=>({id,save,fault}))));
+import {pay,figures,ids,saves,faults,settings as controls} from './model.js';
+export const settings=s=>controls(s).reduce((setups,[key,,values])=>
+ setups.flatMap(setup=>values.map(([value])=>({...setup,[key]:value}))),[{}]);
 const run=(f,c)=>pay({...figures[f],...c}).charges;
 export const claims=[
  ['charged, then crashed before noting the ID: the repeat acts again',run('crash')===2],

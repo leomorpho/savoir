@@ -4,19 +4,21 @@
 
 ## Why
 
-A request is **in progress**, or **in flight**, from the moment it starts until it is finished. Think of a shop. If the same number of people walk in each minute, but each stays twice as long, about twice as many are inside.
+A request is **in progress**, or **in flight**, from the moment it starts until it is finished. If shoppers stay twice as long and arrive at the same rate, about twice as many are inside.
 
-Requests are the same. While one waits for an answer it keeps hold of something limited: a worker, a connection, some memory. A set of such things, shared and reused, is a **pool**. If a **dependency** (a service or database you call) gets slower, each request holds its place longer, and the pool fills.
+While a request waits for an answer it can hold a worker or a connection. A shared set of these is a **pool**. Each place in the pool is a **slot**. If a database gets slower, each request holds its place longer, and the pool fills.
+
+![One request arrives per step, with four slots and no extra limit. Change Database speed to see whether the pool fills.](lab:trace)
 
 ## The trap
 
-"We ran out of connections, so traffic must have grown." Check both numbers: how many arrive each second, and how long each takes. If only the time grew, look at what got slower, not at your users.
+"We ran out of connections, so traffic must have grown." Check both numbers: how many arrive each second, and how long each takes. If only the time grew, look for what got slower.
 
 ## What helps
 
-Make the slow part fast again, put a time limit on it, or start fewer requests. A bigger pool delays the moment it fills, but lets more requests pile onto a dependency that is already struggling.
+Make the slow part fast again, put a time limit on it, or start fewer requests. A bigger pool delays the moment it fills, but lets more requests pile onto a database that is already struggling.
 
-![Interactive model: one request arrives at each step and takes a slot until the database has answered. With a slow database the slots stay taken, so the pool fills although no more requests arrive. You set the speed of the database, the size of the pool and a limit on requests at work.](lab:trace)
+![One request arrives per step and the database stays slow. Change Limit to see which requests get a slot and which get a quick no.](lab:limit)
 
 ## In Temporal
 

@@ -1,6 +1,6 @@
-import {report,figures} from './model.js';
-const values={when:['before','between','after'],view:['each','one','lock'],reads:['two','one'],from:['A','B']};
-export const settings=s=>Object.entries(values).reduce((all,[k,v])=>all.flatMap(c=>(s.fixed.includes(k)?[s[k]]:v).map(x=>({...c,[k]:x}))),[{}]);
+import {report,figures,settings as controls} from './model.js';
+export const settings=s=>controls(s).reduce((setups,[key,,values])=>
+ setups.flatMap(c=>values.map(([value])=>({...c,[key]:value}))),[{}]);
 const run=c=>report({...figures.twice,...c});
 export const claims=[
  ['two newest reads around the transfer count the money twice',run({}).total===12],

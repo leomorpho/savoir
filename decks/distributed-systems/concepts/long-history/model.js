@@ -11,43 +11,48 @@ export function loop({every,total,order,past,rounds,max=8}){
 }
 const pick=(r,a)=>a[Math.floor(r()*a.length)];
 const rarest=c=>[0,8,4].find(every=>{const l=loop({...c,every,past:false});return !l.ended&&!l.slow});
-const start={every:0,total:false,order:false,past:false};
 export const tasks={
  fix:{
-  make:r=>({...start,...pick(r,[{rounds:11,max:7},{rounds:15,max:7},{rounds:15,max:3},{rounds:14,max:6},{rounds:14,max:3}])}),
-  q:s=>'A run loops '+s.rounds+' rounds, then its machine crashes. Coming back may take '+s.max+' pages of rereading. Set it up so that:',
+  make(r){
+   const field=pick(r,['total','order']),[rounds,max]=pick(r,[[11,7],[15,7],[15,3],[14,6],[14,3]]);
+   return {task:'fix',rounds,max,every:0,past:false,total:field!=='total',order:field!=='order',show:['every',field]};
+  },
+  q:s=>'The run crashes after '+s.rounds+' rounds and may reread up to '+s.max+' pages. A fresh start leaves old pages behind and always keeps the '+(s.show.includes('total')?'waiting order':'total')+'. Set it up so that:',
   goals:[
    {t:'the run comes back within that many pages',ok:c=>{const l=loop(c);return !l.ended&&!l.slow}},
    {t:'the total and the waiting order survive',ok:c=>{const l=loop(c);return !l.ended&&l.sum===c.rounds&&l.handled}},
    {t:'it starts fresh no more often than needed',ok:c=>c.every===rarest(c)}],
   solved:(s,c)=>tasks.fix.goals.every(g=>g.ok(c)),
-  answer:s=>({every:rarest(s),total:true,order:true,past:false}),
+  answer:s=>({every:rarest(s),[s.show[1]]:true}),
   why:s=>'Starting fresh every '+rarest(s)+' rounds leaves '+loop({...s,...tasks.fix.answer(s)}).pages+' pages to reread. The new record needs where things stand (the total) and what is still to do (the order). Old pages would only make it long again.',
   real:'Long-running loops, such as billing or inbox processing, start a new record every so often. The hand-over is a short state, chosen on purpose.'},
  break:{
-  make(r){const want=pick(r,['order','total','ended']);return {...start,want,rounds:want==='ended'?15:pick(r,[11,14,15]),total:true,order:true,every:4}},
-  q:s=>({order:'Make it go wrong: the run comes back quickly with the right total, but the waiting order is gone.',
-   total:'Make it go wrong: the run comes back quickly and handles the waiting order, but its total is wrong.',
-   ended:'The run does start fresh. Make the system end it anyway, for a history that is too long.'})[s.want],
+  make(r){
+   const want=pick(r,['order','total','ended']);
+   return {task:'break',want,rounds:want==='ended'?15:pick(r,[11,14,15]),total:true,order:true,past:false,every:4,show:['every',want==='ended'?'past':want]};
+  },
+  q:s=>({order:'A fresh start leaves old pages behind and keeps the total. Start fresh and come back within 8 pages of replay, with the waiting order gone.',
+   total:'A fresh start leaves old pages behind and keeps the waiting order. Start fresh and come back within 8 pages of replay, with the wrong total.',
+   ended:'A fresh start keeps the total and waiting order. Start fresh at least once and still make the system stop the run for passing 12 pages.'})[s.want],
   solved:(s,c)=>{const l=loop(c);return s.want==='ended'?c.every>0&&l.ended
    :c.every>0&&!l.ended&&!l.slow&&(s.want==='order'?!l.handled&&l.sum===c.rounds:l.handled&&l.sum!==c.rounds)},
-  answer:s=>s.want==='ended'?{past:true}:s.want==='order'?{order:false}:{total:false},
+  answer:s=>({every:4,[s.show[1]]:s.want==='ended'}),
   why:s=>({order:'The order had arrived but was not handled when the run started fresh. It was only in the old record, and the new run does not read that.',
    total:'The new record starts empty. A total that is not handed over starts again from nothing, although the old record still has every page.',
    ended:'Handing over the old pages puts the whole past into the new record. It is as long as before, so starting fresh gained nothing.'})[s.want],
   real:'After a fresh start, a forgotten field shows up as repeated welcome emails, reset counters or lost requests. Handing over everything brings the size problem back.'},
 };
 export const figures={
- grow:{every:0,total:true,order:true,past:false,rounds:11},
- forget:{every:4,total:false,order:true,past:false,rounds:11},
+ grow:{every:0,total:true,order:true,past:false,rounds:11,show:['every']},
+ forget:{every:4,total:false,order:true,past:false,rounds:11,show:['total']},
 };
 export const button='Loop, then crash';
-import {steps,toggle,place} from '../../../../cards/steps.js';
+import {steps,toggle,shown,place} from '../../../../cards/steps.js';
 import {page} from '../../../../cards/parts.js';
-export const settings=()=>[
+export const settings=s=>shown([
  ['every','Start fresh',[[0,'Never'],[8,'Every 8'],[4,'Every 4']]],
  toggle('past','Old pages','Drop','Keep'),toggle('total','Total','Drop','Keep'),toggle('order','Waiting order','Drop','Keep')
-];
+],s);
 export function timeline(g,c){
  const r=loop(c),events=[],pages=[];
  const rack=g.rack(-4,-2,C.blue);
@@ -62,7 +67,7 @@ export function timeline(g,c){
    if(!c.order)mail.visible=false;
    if(!c.total)sum.set('Total 0');
    count.set(pages.length+' pages');
-   return 'Fresh record. '+(c.past?'The old pages came along.':'The old pages stay behind.');
+   return 'Fresh record. '+(!c.total?'The total goes back to zero.':!c.order?'The waiting order is left behind.':c.past?'The old pages came along.':'The old pages stay behind.');
   });
   events.push(a=>{
    const n=pages.length;
@@ -75,11 +80,25 @@ export function timeline(g,c){
  }
  events.push(a=>{
   rack.lamp('bad');if(a)g.shake(rack);
-  return r.ended?'The record exceeded 12 pages. The system ended the run.':'The worker crashes. Recovery must read '+r.pages+' pages.';
+  if(r.ended)return (r.fresh?'The old pages came along.':'The run never started fresh.')+' The system ended the run when it passed 12 pages.';
+  return 'The worker crashes. Recovery must read '+r.pages+' pages.';
  });
  if(!r.ended)events.push(()=>{
   rack.lamp('ok');
-  return 'Recovered '+r.sum+' of '+c.rounds+' in the total. '+(r.handled?'The order survived.':'The order was lost.')+(r.slow?' Replay took too long.':'');
+  if(c.show.length===1){
+   if(c.show.includes('every'))return 'Replay needed '+r.pages+' pages. '+(r.slow?'That was too slow.':'The run came back in time.');
+   return 'The total is '+r.sum+'. '+(r.sum===c.rounds?'It includes all '+c.rounds+' rounds.':'It only includes rounds since the last fresh start.');
+  }
+  if(r.slow)return 'Replay needed '+r.pages+' pages. The limit for recovery was '+(c.max??8)+'.';
+  const keeping=r.sum===c.rounds&&r.handled?'The total and waiting order survived.'
+   :r.handled?'The total is '+r.sum+' instead of '+c.rounds+'. The waiting order survived.':'The waiting order was lost. The total is '+r.sum+'.';
+  if(c.task==='fix'&&r.ok&&c.every!==rarest(c))return keeping+' A fresh start every '+rarest(c)+' rounds would still work.';
+  return keeping;
  });
- return steps(r,r.ok,'Each round adds one page. What survives a fresh start?',events,480);
+ const task=tasks[c.task];
+ const first=c.show.length===1
+  ?c.show.includes('every')?'The loop adds one page per round. It carries the total and order forward and leaves old pages behind.'
+   :'It starts fresh every 4 rounds. The waiting order goes along and old pages stay behind.'
+  :'The loop adds one page per round. Watch what is left when the worker has to recover.';
+ return steps(r,task?task.solved(c,c):r.ok,first,events,480);
 }

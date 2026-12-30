@@ -1,23 +1,23 @@
 # Bulkheads
 
-When services share one pool of workers, a single hanging dependency can take every worker and stop features that never use it. **Give some work its own limited pool**, so that one failure cannot use up the rest.
+When services share one pool of workers, one service that stops answering can take every worker and stop features that never use it. **Give some work its own limited pool**, so that one failure cannot use up the rest.
 
 ## How it works
 
 A server has a limited number of **workers**, such as threads or connections. A worker that calls another service waits until the answer arrives. If that service hangs, the worker is stuck.
 
-Payments hangs. All six workers are shared. Start the traffic and watch Search and Reviews.
+Payments hangs. There is no **timeout** to make workers give up after a set wait. Start with all six workers shared and watch Search and Reviews.
 
-![Interactive model: six workers call Payments, Search and Reviews, and one of them hangs. Its own pool, the timeout and the broken service can be changed.](lab:pool)
+![Payments hangs and calls have no timeout. Change Own workers for to see which services still get answers.](lab:pool)
 
 The stuck calls take every worker, so features that never touch the broken service fail too.
 
-A **bulkhead** gives some work its own limited pool. A hanging service can then only use up that pool. Give Payments one and start again. There are two ways to use it:
+A **bulkhead** gives some work its own limited pool. A hanging service can then only use up that pool. Set Own workers for to Payments and start again. There are two ways to use a bulkhead:
 
 - **Isolate the risk.** Put the one call that may hang in its own pool.
 - **Isolate what matters.** When several calls may hang, give the critical feature its own pool instead.
 
-The price is that a quiet pool sits idle while another is full. Bulkheads also need **timeouts**, because a timeout is what frees a stuck worker.
+A quiet pool can sit idle while another is full. A timeout frees a stuck worker so it can take new calls.
 
 ## How to spot it
 

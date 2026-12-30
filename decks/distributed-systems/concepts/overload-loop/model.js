@@ -1,5 +1,6 @@
 // The overload model: a server does 3 requests a step, callers send 2. A spike passes; does the server recover?
 import {C} from '../../../../cards/stage.js';
+import {steps,choices,toggle,shown} from '../../../../cards/steps.js';
 export const STEPS=20,SPIKE=5,size={small:10,big:24};
 export const holds={tiny:3,short:9,long:Infinity};
 const CAN=3,PATIENCE=3,TRIES=4;   // a caller waits 3 steps; with retries it sends the same thing up to 4 times
@@ -29,46 +30,54 @@ export function sim({retry,old,line,spike='big'}){
  return {steps,late,recovered:late>=10,dead:late===0,wasted,refused,line:q.length,first:callers[0].done===true};
 }
 const pick=(r,a)=>a[Math.floor(r()*a.length)];
-const start=s=>({retry:true,old:'all',line:'long',spike:'big',lock:'',...s});
-const back={t:'users get answers again after the spike',ok:c=>sim(c).recovered};
+const start=s=>({retry:true,old:'all',line:'long',spike:'big',...s});
+function fixed(c){
+ if(c.task==='stuck')return {...c,retry:c.kind!=='noretry'};
+ if(c.kind==='loss')return {...c,retry:true};
+ if(c.kind==='server')return {...c,line:'long'};
+ if(c.kind==='callers')return {...c,old:'all'};
+ return c;
+}
 export const tasks={
  fix:{
   make(r){const kind=pick(r,['loss','server','callers']),spike=pick(r,['big','small']);
-   return start({kind,spike,lock:{loss:'',server:'line',callers:'old'}[kind]})},
-  q:s=>({loss:'A spike is coming. Set it up so that:',server:'The line cannot be limited. Set it up so that:',callers:'The server cannot skip old requests. Set it up so that:'})[s.kind],
+   const show={loss:['old','line'],server:['retry','old'],callers:['retry','line']}[kind];
+   return start({task:'fix',kind,spike,show})},
+  q:s=>({loss:'Callers always retry. Set it up so that:',server:'The line has no limit. Set it up so that:',callers:'The server serves old requests too. Set it up so that:'})[s.kind],
   goals:[
-   {t:'users get answers again after the spike',ok:c=>sim(c).recovered},
-   {t:'a reply lost on the way is asked for again',ok:c=>sim(c).first},
-   {t:'the small bunch before the spike is not refused',ok:c=>!sim(c).refused}],
+   {t:'users get answers again after the spike',ok:c=>sim(fixed(c)).recovered},
+   {t:'the caller whose first reply was lost gets an answer',ok:c=>sim(fixed(c)).first},
+   {t:'the small bunch before the spike is not refused',ok:c=>!sim(fixed(c)).refused}],
   solved:(s,c)=>tasks.fix.goals.every(g=>g.ok(c)),
-  answer:s=>({retry:true,old:s.kind==='callers'?'all':'drop',line:s.kind==='callers'?'short':'long'}),
-  why:s=>(s.kind==='callers'?'A line of 9 is what the server clears before callers give up, so nothing in it goes stale. A line of 3 would refuse even the small bunch.'
-    :'Skipping requests whose caller has given up means every step goes to someone still waiting.')+' Retries stay, so a lost reply is asked for again.',
+  answer:s=>({loss:{old:'drop',line:'long'},server:{retry:true,old:'drop'},callers:{retry:true,line:'short'}})[s.kind],
+  why:s=>(s.kind==='callers'?'Set Line limit to 9 so queued requests get served before callers give up. A limit of 3 turns some callers away even before the spike.'
+    :'Set Server to Skips old so it can spend its time on callers who are still waiting.')+' A retry gets another answer when the first reply is lost.',
   real:'Pass a deadline with each request and check it before starting work, or keep the line no longer than you can clear in time. Limit retries as well.'},
  stuck:{
   make(r){const kind=pick(r,['small','noretry','big']);
-   return start({kind,spike:kind==='small'?'small':'big',lock:kind==='noretry'?'retry':'',retry:kind!=='noretry',old:'drop',line:'short'})},
-  q:s=>({small:'Make even a small spike leave users with no answers at all, long after it.',noretry:'Callers never retry. Still make users get no answers long after the spike.',big:'Make users get no answers at all, long after a big spike.'})[s.kind],
-  solved:(s,c)=>sim(c).dead,
-  answer:s=>({retry:s.kind!=='noretry',old:'all',line:'long'}),
-  why:s=>s.kind==='noretry'?'Without retries the pile does drain, but only one request a step. Until then every answer goes to a caller who left long ago.'
-   :'Requests wait so long that callers give up and send them again. The server works through the abandoned copies, so the new ones are late too. The loop now makes its own load.',
+   return start({task:'stuck',kind,spike:kind==='small'?'small':'big',retry:kind!=='noretry',old:'drop',line:'short',show:['old','line']})},
+  q:s=>({small:'Callers retry after a small spike.',noretry:'Callers never retry after a big spike.',big:'Callers retry after a big spike.'})[s.kind]+' Make every answer come too late in the last five steps.',
+  solved:(s,c)=>sim(fixed(c)).dead,
+  answer:()=>({old:'all',line:'long'}),
+  why:s=>'With Line limit set to None and Server set to Does all, the server keeps working on requests nobody is waiting for. '+(s.kind==='noretry'?
+   'The line shrinks by one each step, but answers still come back late.':'Retries add even more work, so new requests wait too long too.'),
   real:'This is why a service can stay down after traffic is normal again. Restarting or holding back traffic empties the line and breaks the loop.'},
 };
 export const figures={
- loop:{retry:true,old:'all',line:'long',spike:'small',lock:''},
+ loop:{retry:true,old:'all',line:'long',spike:'small',show:['retry']},
+ escape:{retry:true,old:'all',line:'long',spike:'small',show:['line']},
 };
 export const button='Send the spike';
-import {steps,choices,toggle,editable} from '../../../../cards/steps.js';
-export const settings=(s,o)=>editable([
+export const settings=s=>shown([
  toggle('retry','Callers','No retry','Retry'),choices('old','Server',{all:'Does all',drop:'Skips old'}),choices('line','Line limit',{long:'None',short:'9',tiny:'3'})
-],s.lock,o);
+],s);
 // The line is redrawn at every step. Below it, one column a step shows which answers were still wanted.
 export function timeline(g,c){
- const r=sim(c),x=t=>-4.6+t*.485,Z=3.2,SHOWN=72;
+ c=fixed(c);
+ const r=sim(c),limiting=c.show.includes('line')&&!c.task,x=t=>-4.6+t*.485,Z=3.2,SHOWN=72;
  for(const [px,pz] of [[-4.9,-3.4],[-4.3,-2.3],[-4.9,-1.2]])g.person(px,pz,c.retry?C.blue:C.mute);
  const server=g.rack(4.2,-2.2,C.blue,{w:1.5});g.label('Callers',-4.4,0,.1);g.label('Server',4.2,0,-.7);
- g.slab(0,Z,9.9,1,C.mist,.12);g.label('Spike',x(SPIKE),0,4.2);g.label('Answers: green in time, red too late',0,0,5.3);
+ g.slab(0,Z,9.9,1,C.mist,.12);g.label('Spike',x(SPIKE),0,4.2);g.label('Answers: green received, red missed',0,0,5.3);
  const count=g.label('0 in line',-.4,0,.6);let line=[];
  const events=r.steps.map((e,t)=>a=>{
   line.forEach(g.remove);const stale=new Set(e.stale);
@@ -77,9 +86,28 @@ export function timeline(g,c){
   e.served.forEach((s,i)=>{const b=g.group(x(t),.12+i*.42,Z);g.box(b,.38,.38,.6,.06,g.mat(s.ok?C.green:C.red),0,.19,0)});
   if(a&&t===SPIKE)g.shake(server);
   const ok=e.served.filter(s=>s.ok).length,again=e.sent.filter(s=>s.again).length,no=e.sent.filter(s=>s.refused).length;
-  return t===SPIKE?'The spike: '+size[c.spike||'big']+' extra requests at once.'+(no?' '+no+' are refused.':'')
-   :ok+' of '+e.served.length+' answers came in time.'+(again?' '+again+' callers ask again.':e.dropped.length?' '+e.dropped.length+' old requests were skipped.':e.stale.length?' Grey callers have given up.':'');
+  if(t===SPIKE)return size[c.spike]+' extra requests arrive at once.'+(no?' '+no+' are refused.':'');
+  const answers=ok+' of '+e.served.length+' answers came in time.';
+  if(e.served.some(s=>s.lost))return answers+' One reply was lost on the way.';
+  if(no)return answers+' The server refused '+no+' requests.';
+  if(e.dropped.length)return answers+' The server skipped '+e.dropped.length+' old requests.';
+  if(again)return answers+' Callers sent '+again+' retries.';
+  return answers+(e.stale.length?' Grey requests cannot finish in time.':'');
  });
- events.push(()=>r.recovered?'The spike is over, and users get answers again.':r.dead?'The spike is long over, yet every answer still comes too late.':'The spike is long over, but only some answers come in time.');
- return steps(r,r.recovered,'The server handles 3 requests a step, and 2 arrive. Then a spike comes.',events,480);
+ events.push(()=>{
+  if(c.task==='fix'){
+   if(r.recovered&&!r.first)return 'Users got answers again after the spike. The caller whose first reply was lost never got an answer.';
+   if(r.recovered&&r.refused)return 'Users got answers again after the spike. Some requests were refused before it.';
+   if(r.recovered)return 'Users got answers again after the spike. The caller got another answer and the small bunch got into the line.';
+  }
+  if(r.dead)return 'The spike is long over. Every answer in the last five steps came too late.';
+  if(r.recovered)return 'Users got answers again after the spike.'+(r.refused?' Some requests were refused before it.':'');
+  return 'The spike is long over, but only some answers come in time.';
+ });
+ const first=c.task==='fix'?'A '+c.spike+' spike is coming. One reply is lost before it.'
+  :c.task==='stuck'?'Callers '+(c.retry?'retry':'never retry')+' and there is a '+c.spike+' spike. Watch the final five steps.'
+   :c.show.includes('retry')?'The line can grow without limit and the server keeps old requests. Can it recover from a small spike?'
+    :'Callers retry and the server keeps old requests. Can a shorter line help it recover without refusing the small bunch?';
+ const task=tasks[c.task];
+ return steps(r,task?task.solved(c,c):r.recovered&&(!limiting||!r.refused),first,events,480);
 }

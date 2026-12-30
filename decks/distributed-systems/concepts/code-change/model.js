@@ -5,7 +5,8 @@ export const OLD=['Reserve','Pay','wait'];
 export const NEW={mid:['Reserve','Fraud check','Pay','wait'],swap:['Pay','Reserve','wait'],end:['Reserve','Pay','wait','Survey']};
 const before=code=>code.slice(0,code.indexOf('wait'));
 // change = mid | swap | end, protect = none | guard (keep both paths) | old (old version keeps running), run = before | after the deploy
-export function replay({change,protect,run}){
+export function replay(c){
+ const {change,protect,run}={...c,...c.preset};
  const history=before(run==='before'?OLD:NEW[change]);
  // the guard sends a run down the old path only if it already went past the changed place without a marker
  const old=run==='before'&&(protect==='old'||(protect==='guard'&&change!=='end'));
@@ -15,46 +16,50 @@ export function replay({change,protect,run}){
 }
 const pick=(r,a)=>a[Math.floor(r()*a.length)];
 const waiting=c=>replay({...c,run:'before'});
-const SAYS={mid:'A fraud check is added before paying.',swap:'Reserving and paying are swapped.'};
+const SAYS={mid:'The new code checks for fraud before paying.',swap:'The new code pays before reserving.'};
+const LIMIT={machines:'There are no spare machines for the old version.',paths:'The code can keep only one path.'};
 export const tasks={
  fix:{
-  make:r=>({change:pick(r,['mid','swap']),limit:pick(r,['machines','paths']),protect:'none',run:'before'}),
-  q:s=>SAYS[s.change]+' A run is already waiting. '+(s.limit==='machines'?'There are no machines to spare for a second version.':'The code must not carry two paths.')+' Set it up so that:',
+  make(r){const preset={change:pick(r,['mid','swap']),limit:pick(r,['machines','paths']),run:'before'};
+   return {...preset,preset,task:'fix',protect:'none',show:['protect']}},
+  q:s=>SAYS[s.change]+' A run is already waiting. '+LIMIT[s.limit]+' Choose Protection so that:',
   goals:[
-   {t:'the waiting run replays without a mismatch',ok:c=>waiting(c).ok},
-   {t:'the limit above is kept',ok:c=>c.protect!==(c.limit==='machines'?'old':'guard')}],
+   {t:'the waiting run matches the code and can go on',ok:c=>waiting(c).ok},
+   {t:'the chosen protection fits the limit above',ok:c=>c.protect!==(c.preset.limit==='machines'?'old':'guard')}],
   solved:(s,c)=>tasks.fix.goals.every(g=>g.ok(c)),
   answer:s=>({protect:s.limit==='machines'?'guard':'old'}),
   why:s=>s.limit==='machines'
-   ?'The guard finds no marker in the old history, so that run takes the old path, while new runs take the new one. It costs two paths in the code instead of extra machines.'
-   :'The old version stays up until the runs that started on it finish, and new runs use the new version. The code stays simple, but you run both at once.',
-  real:'Both are used for runs that last days or weeks. Either way, remember to remove the old path or version once no run needs it.'},
+   ?'Choose Guard. The old run has no marker, so it takes the old path. Both paths live in the same code on the same machines.'
+   :'Choose Keep old version. Old runs stay on the code they started with. New runs use the new code, so each version keeps one path.',
+  real:'Runs can last days or weeks. Keep the old path or version until all the runs that need it finish.'},
  break:{
-  make(r){const want=pick(r,['first','second','safe']);
-   return {want,run:'before',change:want==='safe'?'mid':want==='first'?'mid':'end',protect:want==='safe'?'guard':'none'}},
-  q:s=>({first:'Make the waiting run fail at its very first step.',second:'Make the waiting run fail at its second step.',
-   safe:'No protection at all: find a change that still lets the waiting run finish.'})[s.want],
-  solved:(s,c)=>{const r=waiting(c);return s.want==='safe'?c.protect==='none'&&r.ok:r.at===(s.want==='first'?0:1)},
-  answer:s=>({protect:'none',change:{first:'swap',second:'mid',safe:'end'}[s.want]}),
-  why:s=>({first:'With the steps swapped, the code asks to pay where the history says reserve. Replay compares step by step, so the order counts, not only which steps exist.',
-   second:'The first step still matches. Then the code asks for a fraud check where the history says pay, and the run cannot go on.',
-   safe:'The waiting run has not reached the added step, so its history has nothing to disagree with. It replays, and then runs the new step.'})[s.want],
-  real:'The failure often appears days after the deploy, when a waiting run wakes and is replayed. Replaying saved histories in a test catches it before the deploy.'},
+  make(r){const want=pick(r,['first','second','safe']),preset={want,run:'before',protect:'none'};
+   return {...preset,preset,task:'break',change:want==='second'?'end':'mid',show:['change']}},
+  q:s=>'The run reserved stock and paid before the new code went live. There is no protection. '+({
+   first:'Use Change to make replay fail at step 1.',second:'Use Change to make replay fail at step 2.',
+   safe:'Use Change to let the run replay and do the new step.'})[s.want],
+  solved:(s,c)=>{const r=waiting(c),{want,protect}=s.preset;return want==='safe'?protect==='none'&&r.ok:r.at===(want==='first'?0:1)},
+  answer:s=>({change:{first:'swap',second:'mid',safe:'end'}[s.want]}),
+  why:s=>({first:'Swap steps puts Pay first, where the history says Reserve. Replay stops at the first difference.',
+   second:'Add a check leaves Reserve first. Then the code asks for a fraud check where the history says Pay.',
+   safe:'Add at end puts the new step after the wait. Replay matches what was recorded, then the run does the new step.'})[s.want],
+  real:'A waiting run might replay days after the change. Replay saved histories in a test to catch differences before the change goes live.'},
 };
 export const figures={
- deploy:{change:'mid',protect:'none',run:'before'},
- keep:{change:'mid',protect:'guard',run:'after'},
+ deploy:{change:'mid',protect:'none',run:'before',show:['protect']},
+ keep:{change:'mid',protect:'guard',run:'after',show:['run']},
 };
 export const button='Replay the run';
-import {steps,choices} from '../../../../cards/steps.js';
+import {steps,choices,shown} from '../../../../cards/steps.js';
 import {clock} from '../../../../cards/parts.js';
-export const settings=()=>[
- choices('change','Change',{mid:'Add a check',swap:'Swap steps',end:'Add at the end'}),
+export const settings=s=>shown([
+ choices('change','Change',{mid:'Add a check',swap:'Swap steps',end:'Add at end'}),
  choices('protect','Protection',{none:'None',guard:'Guard',old:'Keep old version'}),
  choices('run','Run began',{before:'Before',after:'After'})
-];
+],s);
 // The recorded history on the left, the code on the right. Replay compares them row by row.
 export function timeline(g,c){
+ c={...c,...c.preset};
  const r=replay(c),HX=-1.35,CX=1.35,Z=i=>-3+i*1.9,events=[],marked=c.run==='after'&&c.protect==='guard'&&c.change!=='end',mark=c.change==='mid'?1:0;
  const row=(x,i,text,col)=>{const o=text==='wait'?clock(g,x,Z(i),{r:.6}):g.slab(x,Z(i),1.7,1.2,col,.3);return Object.assign(o,{tag:g.label(text==='wait'?'Waits':text,x<0?x-2.4:x+2.4,0,Z(i))})};
  const past=[...r.history,'wait'].map((t,i)=>row(HX,i,t+(marked&&i===mark?' ◆':''),C.mist));
@@ -70,6 +75,19 @@ export function timeline(g,c){
  });
  if(r.ok)events.push(()=>{past.at(-1).m.color.set(C.green);code[r.history.length].m.color.set(C.green);return 'The replay reaches the point where the run was waiting.'});
  for(const [k,t] of r.next.entries())events.push(a=>{const i=r.history.length+1+k;code[i].m.color.set(C.green);const o=row(HX,i,t,C.green);if(a)g.hop(o);return t+' was not reached before, so it simply runs now.'});
- events.push(()=>r.ok?'The run goes on where it stopped.'+(marked?' Its marker ◆ sent it down the new path.':''):'Mismatch at step '+(r.at+1)+'. The run cannot continue.');
- return steps(r,r.ok,'A run began '+c.run+' the deploy. Will its history still fit the code?',events,1150);
+ events.push(()=>{
+  if(!r.ok){
+   const hit='The steps differ at step '+(r.at+1)+'.';
+   if(c.task==='break'&&!tasks.break.solved(c,c)&&c.want!=='safe')return hit+' The goal was step '+(c.want==='first'?1:2)+'.';
+   return hit+' The run cannot go on.';
+  }
+  if(c.task==='fix'&&!tasks.fix.goals[1].ok(c))return 'The run can go on. '+LIMIT[c.limit];
+  if(c.task==='break'&&c.want!=='safe')return 'Replay matched every recorded step. The goal was a difference at step '+(c.want==='first'?1:2)+'.';
+  if(r.next.length)return 'Replay matches the history. '+r.next[0]+' runs after the wait.';
+  return 'The run goes on where it stopped.'+(marked?' Its marker ◆ sent it down the new path.':'');
+ });
+ const began='The run began '+c.run+' the deploy.';
+ const first=c.show.includes('change')?began+' The new code has no protection.':
+  c.show.includes('run')?SAYS[c.change]+' A guard keeps both paths.':began+' '+SAYS[c.change];
+ return steps(r,c.task?tasks[c.task].solved(c,c):r.ok,first,events,1150);
 }

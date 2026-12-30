@@ -1,5 +1,6 @@
-import {place,figures,orders,crashes,recvs} from './model.js';
-export const settings=s=>(s.lock==='order'?[s.order]:orders).flatMap(order=>crashes.flatMap(crash=>(s.lock==='recv'?[s.recv]:recvs).map(recv=>({order,crash,recv}))));
+import {place,figures,crashes,settings as controls} from './model.js';
+export const settings=s=>controls(s).reduce((setups,[key,,choices])=>
+ setups.flatMap(setup=>choices.map(([value])=>({...setup,[key]:value}))),[{}]);
 const run=(f,c)=>place({...figures[f],...c});
 export const claims=[
  ['saved, then crashed: an order nobody hears about',run('gap').saved&&!run('gap').shipped],

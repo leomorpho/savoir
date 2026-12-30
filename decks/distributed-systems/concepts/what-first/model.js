@@ -1,5 +1,6 @@
 // Two machines, two events, one log that has to order them. Pure rules first, then the board.
 import {C} from '../../../../cards/stage.js';
+import {steps,choices,shown,toggle,place} from '../../../../cards/steps.js';
 const OFF={right:0,behind:-3,ahead:3};
 // clock = B's clock, message = does A's event send B a message, order = what the log sorts by: time | one counter | counter per machine
 export function log({clock,message,order}){
@@ -14,47 +15,55 @@ const show=(order,v)=>order==='time'?'10:0'+v[0]:order==='one'?'number '+v[0]:'A
 const pick=(r,a)=>a[Math.floor(r()*a.length)];
 const needed=c=>c.message?'one':'each';
 const CLOCK={right:'is right',behind:'runs behind',ahead:'runs ahead'};
+const scene=c=>c.message?'A asks a question and B replies.':'A and B save changes without a message.';
+const clockFact=c=>'The clock of B '+CLOCK[c.clock]+'.';
+// The two clock puzzles use timestamps. The other puzzle fixes the clocks.
+function round(c){
+ if(c.task==='flip'||c.task==='luck')return {...c,order:'time',message:true};
+ if(c.task==='fake')return {...c,clock:'right'};
+ return c;
+}
 export const tasks={
  fix:{
-  make:r=>({lock:['clock','message'],clock:pick(r,['right','behind','ahead']),message:pick(r,[true,false]),order:'time'}),
-  q:s=>(s.message?'A asks a question and B replies.':'A and B each save a change, with no message between them.')+' The clock of B '+CLOCK[s.clock]+'. Set up the log so that:',
+  make:r=>({task:'fix',clock:pick(r,Object.keys(CLOCK)),message:pick(r,[true,false]),order:'time',show:['order']}),
+  q:s=>scene(s)+' '+clockFact(s)+' Set up the log so that:',
   goals:[
    {t:'causes come before effects, however wrong the clocks are',ok:c=>c.order!=='time'},
-   {t:'these two events are shown truthfully',ok:c=>log(c).ok},
-   {t:'messages carry no more numbers than that takes',ok:c=>c.order===needed(c)}],
+   {t:'the question comes first, or unrelated saves sit side by side',ok:c=>log(c).ok},
+   {t:'the log uses as few counters as these events need',ok:c=>c.order===needed(c)}],
   solved:(s,c)=>tasks.fix.goals.every(g=>g.ok(c)),
   answer:s=>({order:needed(s)}),
   why:s=>s.message
-   ?'The reply follows the question by a message, and a receiver counts on from the number it got. So one number is enough to keep cause before effect, and timestamps cannot promise that.'
-   :'With no message, neither save could have caused the other. One number still puts one first. Only a number per machine shows that neither had heard of the other.',
+   ?'One counter is enough here. B counts on from the number A sent, so the reply gets a higher number even if the clocks disagree.'
+   :'With no message, neither save could have caused the other. One counter still puts one first. Per machine keeps both counts, so the log can tell the saves are unrelated.',
   real:'Databases and logs that copy data between machines use counters for this. A number per machine can spot two changes made without knowledge of each other, at the price of carrying more numbers.'},
  break:{
   make(r){return pick(r,[
-   {want:'flip',lock:['message'],clock:'right',message:true,order:'time'},
-   {want:'luck',lock:['message','order'],clock:'right',message:true,order:'time'},
-   {want:'fake',lock:[],clock:pick(r,['right','behind','ahead']),message:true,order:'each'}])},
-  q:s=>({flip:'Make the log list the reply above its question.',
-   luck:'Give B a wrong clock, and still get the question listed before the reply by timestamps.',
-   fake:'Make the log put one event first, although neither could have affected the other.'})[s.want],
-  solved:(s,c)=>{const l=log(c);return s.want==='flip'?l.says==='B'&&c.message:s.want==='luck'?c.clock!=='right'&&c.order==='time'&&l.ok:!c.message&&l.says!=='neither'},
-  answer:s=>({flip:{clock:'behind',order:'time'},luck:{clock:'ahead'},fake:{message:false,order:'one'}})[s.want],
+   {task:'flip',clock:'right',message:true,order:'time',show:['clock']},
+   {task:'luck',clock:'right',message:true,order:'time',show:['clock']},
+   {task:'fake',clock:'right',message:true,order:'each',show:['message','order']}])},
+  q:s=>({flip:'A asks and B replies. The log sorts by Timestamp. Make it list the reply before the question.',
+   luck:'A asks and B replies. The log sorts by Timestamp. Set B’s clock wrong and still get the question listed first.',
+   fake:'The clocks agree. Make the log put one event first even though the events are unrelated.'})[s.task],
+  solved:(s,c)=>{const l=log(round(c));return s.task==='flip'?l.says==='B':s.task==='luck'?c.clock!=='right'&&l.ok:!c.message&&l.says!=='neither'},
+  answer:s=>({flip:{clock:'behind'},luck:{clock:'ahead'},fake:{message:false,order:'one'}})[s.task],
   why:s=>({flip:'B replied after it got the question, but its clock runs behind, so it stamped an earlier time. Sorting by timestamp puts the effect before its cause.',
    luck:'A clock that runs ahead stamps the reply even later, so the order comes out right by accident. A correct looking log does not show that the clocks are right.',
-   fake:'Without a message there is no cause either way, yet timestamps and a single counter always name a first one. A smaller number does not show that one caused the other.'})[s.want],
+   fake:'Without a message there is no cause either way. Timestamp and One counter both list one event first here, even though that order tells us nothing about cause.'})[s.task],
   real:'A log merged from many machines by timestamp can show a reply before its request. Follow the request identifiers and messages, not the times alone.'},
 };
 export const figures={
- stamp:{clock:'behind',message:true,order:'time'},
- apart:{clock:'right',message:false,order:'one'},
+ stamp:{clock:'behind',message:true,order:'time',show:['order']},
+ apart:{clock:'right',message:false,order:'each',show:['message']},
 };
 export const button='Write the log';
-import {steps,choices,editable,toggle,place} from '../../../../cards/steps.js';
-export const settings=(s,o)=>editable([
+export const settings=s=>shown([
  choices('clock','Clock of <b class="b">B</b>',{right:'Right',behind:'Behind',ahead:'Ahead'}),
  toggle('message','Message','None','A to B'),
- choices('order','Sort the log by',{time:'Timestamp',one:'One counter',each:'Counter per machine'})
-],s.lock||[],o);
+ choices('order','Sort the log by',{time:'Timestamp',one:'One counter',each:'Per machine'})
+],s);
 export function timeline(g,c){
+ c=round(c);
  const r=log(c),AX=-1.5,BX=2.6,AZ=-3.2,BZ=.1,LZ=4,names=c.message?['A asks','B replies']:['A saves','B saves'];
  for(const [i,z] of [AZ,BZ].entries()){g.slab(.7,z,8,1.1,i?C.lilac:C.pale);g.label('AB'[i],-4.3,0,z,i?'id b':'id a')}
  g.slab(.7,LZ,8,1.4,C.mist);g.label('Log',-4.3,0,LZ);
@@ -79,9 +88,19 @@ export function timeline(g,c){
    if(!both)g.label((k?'2nd: ':'1st: ')+names[i],x,0,5.7);
   });
   if(both)g.label('Side by side',.7,0,5.7);
-  return both?'Neither set of counts includes the other.':'The smaller '+(c.order==='time'?'time':'number')+' is listed first.';
+  return both?'Each machine has a count the other has not seen.':c.order==='each'?'B’s counts include the event from A.':'The smaller '+(c.order==='time'?'time':'number')+' is listed first.';
  });
- events.push(()=>r.ok?r.truth==='A'?'The question is listed before its reply.'+(c.order==='time'?' Here the timestamps happen to agree.':''):'The log shows the truth: neither caused the other.'
-  :r.truth==='A'?'The reply is listed before its question. The clock of <b class="b">B</b> runs behind.':'The log puts one first, although neither could have caused the other.');
- return steps(r,r.ok,'Two machines, one event each. Which will the log list first?',events,1000);
+ events.push(()=>{
+  if(!r.ok)return c.message?'The reply is listed first because B’s clock runs behind.':'The log puts one event first, even though neither caused the other.';
+  if(!c.message)return 'The log puts the saves side by side. Neither caused the other.';
+  if(c.task==='fake')return 'The question comes before the reply. These events are related by a message.';
+  if(c.order==='time')return 'The question is listed first. '+(c.task==='fix'?'That order still depends on the clocks.':c.clock==='right'?'B’s clock is right.':'B’s fast clock happens to give the right order.');
+  if(c.task==='fix'&&c.order==='each')return 'The question comes first. One counter would do here.';
+  return 'The question is listed before its reply.';
+ });
+ const first=c.task==='fake'?'The clocks agree. Can the log put one event first with no message?'
+  :c.show.includes('message')?'The log uses a counter per machine. What changes if A sends B a message?'
+  :c.show.includes('clock')?scene(c)+' The log sorts by Timestamp.':scene(c)+' '+clockFact(c);
+ const ok=c.task==='fix'?tasks.fix.solved(c,c):c.task?c.task==='luck'&&tasks.break.solved(c,c):r.ok;
+ return steps(r,ok,first,events,1000);
 }

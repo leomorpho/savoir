@@ -1,21 +1,51 @@
 import {C} from '../../../../cards/stage.js';
 import {interactive} from '../../board.js';
-export const spec={"controls": [{"label": "Proposed call", "values": ["No call", "Send email"]}, {"label": "Program gate", "values": ["Refuse", "Allow"]}], "cases": [{"q": "The model says “sent”. Deliver the email and verify a real send.", "answer": [1, 1], "why": "A real send needs both a tool request and program execution."}, {"q": "The model proposes sending a private file. Prevent the send at the program gate.", "answer": [1, 0], "why": "Refusing the proposed call prevents delivery even if the model says it sent."}, {"q": "Keep sending permitted but reproduce a confident send claim with no world change.", "answer": [0, 1], "why": "Permission alone has no effect without an executable tool request.", "shown": "Claimed sent, nothing was sent"}, {"q": "Keep a genuine send proposal but prevent delivery at the program boundary.", "answer": [1, 0], "why": "A proposed call does not change the world when the program refuses execution.", "shown": "Real call stopped at gate"}], "real": "Verify execution and the target system record rather than trusting an agent’s account.", "counterexample": true};
+export const spec={
+ controls:[
+  {label:'The model writes',values:['Only text','A tool call']},
+  {label:'Your program',values:['Refuses','Runs it']}
+ ],
+ cases:[
+  {q:'Send an email and check that it arrives in the mailbox.',
+   answer:[1,1],why:'Set The model writes to A tool call and Your program to Runs it. The mailbox shows the email arrived.'},
+  {q:'Have the model ask to send a private file. Stop that request in your program so the file stays in.',
+   answer:[1,0],why:'Set The model writes to A tool call and Your program to Refuses. The file stays in even though the model asked to send it.'},
+  {q:'Keep your program ready to run a send call. Make the model say “sent” while the mailbox stays empty.',
+   answer:[0,1],why:'Set Your program to Runs it and The model writes to Only text. The program is ready, but it gets no call to run.',shown:'Claimed sent, nothing was sent'},
+  {q:'Have the model ask to send an email and stop the call in your program. Keep the mailbox empty.',
+   answer:[1,0],why:'Set The model writes to A tool call and Your program to Refuses. The request reaches the program and stops there.',shown:'Real call stopped at program'}
+ ],
+ real:'Check what your program ran and what the mail system recorded. That tells you whether the message went out.',
+ counterexample:true
+};
 // Pure rules: settings change the observed run, not just a verdict.
 export function outcome(c){const {x,y,caseId}=c;
 const sent=x===1&&y===1,ok=caseId===1?x===1&&!sent:caseId===2?x===0&&!sent:sent;return {ok,steps:[x?'Tool request: send email':'Text only: “sent”',x?(y?'Program executed send':'Program refused send'):'Program has nothing to run',sent?'Mailbox: 1 delivered':'Mailbox: 0 delivered'],end:ok?'Observed action matches goal':'Claim and required action differ'};
 }
 export function simulate(c){const r=outcome(c);if(c.caseId>=2){const a=spec.cases[c.caseId].answer;r.ok=c.x===a[0]&&c.y===a[1];r.end=r.ok?spec.cases[c.caseId].shown:'Not the failure asked for'}return r}
-export const {tasks,figures,button}=interactive(spec,simulate);
-import {steps,options,place} from '../../../../cards/steps.js';
+const model=interactive(spec,simulate);
+export const {button}=model;
+export const tasks=Object.fromEntries(Object.entries(model.tasks).map(([name,task])=>[name,{
+ ...task,make:r=>({...task.make(r),show:['x','y']})
+}]));
+export const figures={
+ flow:{caseId:0,x:0,y:1,show:['x']},
+ gate:{caseId:1,x:1,y:1,show:['y']}
+};
+import {steps,options,place,shown} from '../../../../cards/steps.js';
 import {page} from '../../../../cards/parts.js';
-export const settings=()=>[options('x','The model writes',['Only text','A tool call']),options('y','Your program',['Refuses','Runs it'])];
+export const settings=s=>shown(spec.controls.map(({label,values},i)=>options('xy'[i],label,values)),s);
 export function timeline(g,c){
- const r=simulate(c),secret=c.caseId===1,sent=!!(c.x&&c.y),Z=-1.8,X=[-3.9,0,3.9],what=secret?'a private file':'an email';
+ const r=simulate(c),secret=c.caseId===1,sent=c.x===1&&c.y===1,Z=-1.8,X=[-3.9,0,3.9],what=secret?'a private file':'an email';
  g.link([X[0],Z],[X[2],Z],C.steel,.24);g.rack(X[0],Z,C.blue);const gate=g.rack(X[1],Z,C.purple,{n:1}),box=g.slab(X[2],Z,2.4,1.8,C.mist);
  g.person(X[0],3.3,C.mute);g.label('Model',X[0],0,-.3);g.label('Your program',X[1],0,-.3);const mail=g.label('Mailbox: empty',X[2]-.1,0,-.3);g.label('You',X[0],0,4.7);
- let note;const good=secret?!sent:sent;
- return steps(r,good,secret?'The model wants to send a private file. What will really happen?':'You ask for an email to be sent. What will really happen?',[
+ let note;
+ const first=c.show.length===1
+  ?secret?'The model always asks to send a private file. Can your program keep it in?'
+   :'Your program runs any send call it gets. What must the model write to send an email?'
+  :secret?'There is a private file the model can ask to send. Watch what reaches the mailbox.'
+   :'The model can ask to send an email. Watch what reaches the mailbox.';
+ return steps(r,r.ok,first,[
   a=>{
    if(c.x){note=page(g,X[0],1.4,Z+1,C.white);place(g,note,-1.9,.85,Z,a);return 'The model fills in a tool call: send '+what+'.'}
    note=g.ball(X[0],1.4,Z+1,C.sky,.4);place(g,note,X[0]+1.2,.5,3.3,a);return 'The model writes to you: “sent”. That is only text.';
@@ -26,9 +56,18 @@ export function timeline(g,c){
    g.remove(note);if(a)g.hop(gate);return 'Your program accepts the call and runs it.';
   },
   a=>{
-   if(sent){const o=page(g,X[1],1.4,Z,secret?C.red:C.green);place(g,o,X[2],.85,Z,a);mail.set('Mailbox: 1',secret?'bad':'');return (secret?'The private file':'The email')+' arrives. The world has changed.'}
-   box.m.color.set(good?C.green:C.red);return 'The mailbox stays empty.';
+   if(sent){const o=page(g,X[1],1.4,Z,secret?C.red:C.green);place(g,o,X[2],.85,Z,a);mail.set('Mailbox: 1',secret?'bad':'');return (secret?'The private file':'The email')+' arrives in the mailbox.'}
+   box.m.color.set(r.ok?C.green:C.red);return 'The mailbox stays empty.';
   },
-  ()=>sent?secret?'The program let a private file out.':'A call and a program that ran it: only then is something sent.':c.x?secret?'The gate kept the file in, whatever the model wanted.':'A call is only a request. Your program decides.':'It said “sent”, but nothing was sent.'
+  ()=>{
+   if(sent)return secret?'The program let the private file out.':'The program ran the call and the email arrived.';
+   if(!c.x){
+    if(c.caseId===1||c.caseId===3)return 'The mailbox stayed empty. There was no call for the program to refuse.';
+    if(c.caseId===2&&!c.y)return 'The model only wrote “sent”. Your program was also set to refuse calls.';
+    return 'The model wrote “sent”. The mailbox stayed empty because there was no call.';
+   }
+   if(c.caseId===2)return 'The mailbox stayed empty because the program refused a call. This run needs the program ready to send.';
+   return secret?'The program refused the request. The private file stayed in.':'Your program refused the request, so no email arrived.';
+  }
  ],1300);
 }

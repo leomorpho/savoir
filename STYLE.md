@@ -66,8 +66,7 @@ The approved layout for hands-on models. Named settings sit above the scene. Bel
 - Put labels on the plain background. Pale letters vanish on a pale slab in dark mode, and tall things hide what stands behind them.
 - The values choose the control: two make a switch, numbers in order get minus and plus, anything else is a menu. Write short names (`Stops`, not `The worker stops`) and let the first caption explain them.
 - `choices`, `options`, `toggle` and `numbers` in `cards/steps.js` write one setting. A fourth item adds `{at: n}` when it is one place in a list, or `{keep: true}` when it is a guess that must not reset the scene.
-- **One setting in a lesson model, two at most in an exercise.** Each model answers one question; a second idea gets its own small model. Name the visible settings in `show` and end `settings` with `shown(fields, s)`. The round fixes the rest, and the question or the first caption says how. Cards without `show` still have to be reduced.
-- In those older ones, hide a setting that the task fixes: `editable(fields, locked, opts)`.
+- **One setting in a lesson model, two at most in an exercise.** Each model answers one question; a second idea gets its own small model. Name the visible settings in `show` and end `settings` with `shown(fields, s)`. The round fixes the rest, and the question or the first caption says how. `cards/models.js` checks the limit.
 
 Copy `decks/distributed-systems/concepts/lease`.
 

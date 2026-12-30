@@ -1,11 +1,33 @@
 import {C} from '../../../../cards/stage.js';
-import {network} from "../../network.js";
-export function simulate(c){const down=c.mode===0&&!!c.v&&c.a===2,has=c.a!==0&&!down,gate=c.b===1,available=c.b!==2&&!down,monotonic=has||gate;return {has,gate,available,monotonic,note:down&&c.b!==2?'No answer: that follower is down':c.b===2?'Read still waiting for every copy':!monotonic?'Read returned the old value':c.a===0?'Gate held until the copy landed':'Read returned the new value'}}
-const spec={controls:[["Read route", ["lagging follower", "leader", "caught-up follower"]], ["Freshness gate", ["none", "minimum version", "wait for every copy"]]],sim:simulate,rounds:[{q:s=>`Read your new value with a minimum-version gate. ${s.v?'The caught-up follower is down for repair':'A follower is caught up; offload the read there'}. Avoid waiting for every copy.`,ok:(c,r)=>r.gate&&r.available&&c.a===(c.v?1:2),why:"Route to a caught-up follower and require at least the saved version. A version gate makes the freshness requirement explicit."},{q:s=>`A ${s.v?'checkout':'profile'} write was confirmed. Reproduce a read returning the older value while all servers are healthy.`,ok:(c,r)=>c.a===0&&c.b===0&&!r.monotonic&&r.available,why:"A healthy follower can still lag. Reading it without a freshness gate returns old data after the leader confirmed the write."}],real:"Freshness is a routing requirement, not an automatic consequence of acknowledgement."};
-export const {tasks,figures,button}=network(spec);
-import {steps,options,place} from '../../../../cards/steps.js';
+import {steps,options,place,shown} from '../../../../cards/steps.js';
 import {database} from '../../../../cards/parts.js';
-export const settings=()=>[options('a','Read from',['Lagging','Leader','Caught up']),options('b','Check',['None','Minimum version','Every copy'])];
+export function simulate(c){const down=c.mode===0&&!!c.v&&c.a===2,has=c.a!==0&&!down,gate=c.b===1,available=c.b!==2&&!down,monotonic=has||gate;return {has,gate,available,monotonic,note:down&&c.b!==2?'No answer: that follower is down':c.b===2?'Read still waiting for every copy':!monotonic?'Read returned the old value':c.a===0?'Gate held until the copy landed':'Read returned the new value'}}
+export const tasks={
+ repair:{
+  make:r=>({task:'repair',mode:0,v:Math.floor(r()*2),a:0,b:0,show:['a','b']}),
+  q:s=>'Get your saved version right away and have the reader check it. '+(s.v?'The caught-up follower is down.':'Keep the read off the leader if a follower can answer right away.'),
+  solved(s,c){const r=simulate({...c,mode:s.mode,v:s.v});return r.gate&&r.available&&c.a===(s.v?1:2)},
+  answer:s=>({a:s.v?1:2,b:1}),
+  why:s=>(s.v?'Only the leader has your change and is up.':'The caught-up follower already has your change, so the leader can skip the read.')+' Minimum version checks that the copy has reached your save.',
+  real:'Use the saved version as a lower limit for the read. Send it to a copy that can meet that limit.'
+ },
+ adapt:{
+  make:r=>({task:'adapt',mode:1,v:Math.floor(r()*2),a:1,b:0,show:['a','b']}),
+  q:s=>'Your '+(s.v?'checkout':'profile')+' change was confirmed, and every copy is up. Make the read return the old version.',
+  solved(s,c){const r=simulate({...c,mode:s.mode,v:s.v});return r.available&&!r.monotonic},
+  answer:()=>({a:0,b:0}),
+  why:()=>'The lagging follower is up but still has the old version. With Check set to None, it can send that back.',
+  real:'A follower can be healthy and still take time to get the latest write.'
+ }
+};
+export const figures={
+ flow:{a:0,b:0,v:0,mode:0,show:['a']},
+ check:{a:0,b:0,v:0,mode:0,show:['b']}
+};
+export const button='Run';
+export const settings=s=>shown([
+ options('a','Read from',['Lagging','Leader','Caught up']),options('b','Check',['None','Minimum version','Every copy'])
+],s);
 export function timeline(g,c){
  const r=simulate(c),now=c.v?9:5,old=now-1,down=c.mode===0&&!!c.v,X=[-3.8,0,3.8],Z=-2.6,HOME=[0,3],at=[X[c.a]*.72,-.1+.3],events=[];
  X.forEach((x,i)=>{if(i!==1)g.link([0,Z],[x,Z],C.steel,.24);g.link([x,Z],HOME,i===c.a?C.blue:C.steel,i===c.a?.24:.1)});
@@ -16,12 +38,27 @@ export function timeline(g,c){
  events.push(a=>{versions[1].set('v'+now);if(!down)versions[2].set('v'+now);if(a)g.hop(dbs[1]);return 'You save v'+now+', and the leader confirms it. One follower does not have it yet.'});
  events.push(a=>{place(g,reader,at[0],0,at[1],a);return 'You read from '+['the lagging follower','the leader','the follower that caught up'][c.a]+'.'});
  const dead=down&&c.a===2;
- if(!dead&&c.b===1)events.push(a=>{const had=c.a>0;versions[0].set('v'+(had?old:now));if(a)g.hop(dbs[c.a]);return had?'It has at least v'+now+', so it may answer.':'It only has v'+old+'. The read waits until v'+now+' arrives.'});
- if(!dead&&c.b===2)events.push(()=>'The read waits until every copy has v'+now+'. One is far behind.');
+ if(!dead&&c.b===1)events.push(a=>{if(a)g.hop(dbs[c.a]);return r.has?'It has at least v'+now+', so it may answer.':'It only has v'+old+', so the read waits for v'+now+'.'});
+ if(!dead&&c.b===2)events.push(()=>'The read waits until every copy has v'+now+'. '+(down?'One follower is down.':'One follower is far behind.'));
  const good=r.available&&r.monotonic;
  events.push(a=>{
-  if(!r.available){reader.m.color.set(C.red);said.set('No answer','bad');return dead?'That follower is down for repair. No answer comes.':'The slow copy holds up everybody. You are still waiting.'}
-  place(g,reader,...[HOME[0],0,HOME[1]],a);reader.m.color.set(good?C.green:C.red);said.set('Reads v'+(good?now:old),good?'':'bad');
-  return good?'You get v'+now+', the version you saved.':'You get v'+old+'. Your own change seems to be gone.'});
- return steps(r,good,'You save a change and read it back at once. Which copy will answer?',events,1300);
+  if(!r.available){
+   reader.m.color.set(C.red);said.set(dead?'No answer':'Waiting','bad');
+   return dead?'That follower is down for repair. No answer comes.'
+    :down?'One follower is down. The read is still waiting for every copy.':'The read is still waiting for the lagging follower.';
+  }
+  if(r.gate&&!r.has)versions[c.a].set('v'+now);
+  place(g,reader,HOME[0],0,HOME[1],a);reader.m.color.set(good?C.green:C.red);said.set('Reads v'+(good?now:old),good?'':'bad');
+  if(!good)return 'You get v'+old+'. Your own change seems to be gone.';
+  if(!r.has)return 'The copy caught up. You get v'+now+' after a wait.';
+  if(c.task==='repair'&&!r.gate)return 'You get v'+now+'. The read skipped the version check.';
+  if(c.task==='repair'&&!c.v&&c.a===1)return 'The leader gives you v'+now+'. The caught-up follower could have answered.';
+  return 'You get v'+now+', the version you saved.';
+ });
+ const first=c.task==='repair'?(down?'The caught-up follower is down.':'One follower is caught up and the other is behind.')+' Can you get your saved version right away?'
+  :c.task==='adapt'?'All copies are up, but one still has the old version. Can it send that back?'
+   :c.show.includes('a')?'All copies are up, and the reader accepts any version. Which copies have your change?'
+    :'The reader always asks the lagging follower. Can Check keep it from returning the old version?';
+ const task=tasks[c.task];
+ return steps(r,task?task.solved(c,c):good,first,events,1300);
 }

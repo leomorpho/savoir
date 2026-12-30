@@ -6,19 +6,19 @@
    "id": "old-fix",
    "type": "qa",
    "task": "fix",
-   "q": "A transaction that only reads stays open with one view while a table is updated. How can old row versions be kept from piling up without cutting off work halfway?",
-   "a": "End the transaction, or let it work in short ones, and clean often. If nobody has work left in it, a time limit on idle transactions can end it instead.",
-   "why": "The open view holds back cleanup. An idle limit frees it, but also kills a job that still had work to do.",
-   "see": "A table of three rows where each update stacks a new version on the old one. A reader, a clock for the idle limit and a cleaner. The learner lets the reader stay open or end, turns the limit on and sets how often the cleaner runs. Stuck copies turn red."
+   "q": "A transaction keeps one view while a table is updated. How do you keep at most three old copies without cutting a job short? Consider a reader that can close, an idle analyst who forgot to close, and an export that still has work left.",
+   "a": "Close after reading, or use short transactions for the export. An idle timeout can end the forgotten transaction. Once the old view is gone, run cleanup after each write.",
+   "why": "An open view protects old copies. An idle timeout frees that view but can end a job before it finishes.",
+   "see": "Six updates leave copies behind. The question fixes one part of the setup. Change the two controls shown from Reader, Cleanup and Idle timeout. Watch how high the pile gets and whether the reader or export can finish its work."
   },
   {
    "id": "old-break",
    "type": "qa",
    "task": "break",
-   "q": "A cleanup process runs very often. How can old row versions still pile up?",
-   "a": "A transaction is left open with a fixed view. Cleanup must keep every version that became old since that view was taken, however often it runs.",
-   "why": "Cleanup is limited by the oldest view, not by how often it runs.",
-   "see": "A table of three rows collecting old versions while updates run. The learner opens or ends the reader, sets the idle limit and the cleaner. With the reader left open and no limit, the cleaner sweeps again and again but the copies made since the view stay."
+   "q": "Cleanup runs after each write. How can you leave more than three old row copies after the last cleanup?",
+   "a": "Leave the transaction open and turn Idle timeout Off. Even with Cleanup set to Each write, the open view holds all six copies made old during the run.",
+   "why": "Cleanup can remove copies that were already too old for this view. It has to keep the copies the view might need.",
+   "see": "The analyst leaves the transaction open, or the export waits while cleanup runs after each write. The question tells you which fact is fixed. Change the two controls shown so copies left by the six updates stay through the last cleanup, even when cleanup runs after every write."
   },
   {
    "id": "old-lunch",
@@ -38,9 +38,13 @@
      "reader": "open",
      "clean": "often",
      "limit": false,
-     "who": "analyst"
+     "who": "analyst",
+     "show": [
+      "reader"
+     ]
     }
-   }
+   },
+   "see": "Cleanup runs after each write and no idle timeout is set. Use Reader to compare the pile when the analyst stays open and when the transaction closes. The first two copies were already old when the view began."
   },
   {
    "id": "old-help",
@@ -63,10 +67,14 @@
     "cfg": {
      "reader": "open",
      "clean": "often",
-     "limit": true,
-     "who": "analyst"
+     "limit": false,
+     "who": "analyst",
+     "show": [
+      "limit"
+     ]
     }
-   }
+   },
+   "see": "The analyst leaves the transaction open, and cleanup runs after each write. Change Idle timeout to see how ending the idle transaction frees copies that cleanup had to keep."
   },
   {
    "id": "old-after",

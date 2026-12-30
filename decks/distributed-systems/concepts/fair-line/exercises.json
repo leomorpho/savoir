@@ -1,7 +1,6 @@
 {
  "format": "interactive/1",
  "mistake": "First come, first served is fair.",
- "animation_todo": "Show a few workers and jobs from two customers, some long. The learner switches between one line, lines taken in turn, a cap and reserved workers, sends a burst and watches each customer's wait.",
  "exercises": [
   {
    "id": "fair-burst",
@@ -63,19 +62,19 @@
    "id": "fair-hands-fix",
    "type": "qa",
    "task": "fix",
-   "q": "One customer sends a burst, sometimes very many short jobs, sometimes long ones. What lets another customer's short job start soon in both cases?",
-   "a": "A line per customer served in turn, and some workers kept for short jobs. Turns decide who is next; kept workers make sure someone is free.",
-   "why": "Turns skip the big pile but cannot free a busy worker. A kept worker is free, but in one shared line it still takes the pile first.",
-   "see": "Customer A sends a burst and customer B one short job, to three workers. A chart shows what each worker does over time. The learner changes the burst, one line or turns, and whether worker 3 takes only short jobs."
+   "q": "A sends a pile of short jobs or a batch of long ones. B sends one short job a second later. What lets B start soon in each case? Leave all workers free to take any job if you know the jobs are short.",
+   "a": "Set Next job to Turns for a pile of short jobs. Set Worker 3 to Short jobs only for long jobs. Use both if you need one setup for either burst.",
+   "why": "Turns let B skip a pile but cannot free a busy worker. Keeping a worker free for short jobs helps B when the other workers are tied up.",
+   "see": "Three lanes show what the workers do over time. The question fixes what Customer A sends. Set Next job and Worker 3. When your setup must work for either burst, the chart shows the short jobs and the last caption gives both waits."
   },
   {
    "id": "fair-hands-starve",
    "type": "qa",
    "task": "starve",
-   "q": "A queue already has one fairness measure. How can one customer still keep another's short job waiting?",
-   "a": "With turns only, long jobs can hold every worker. With a kept worker only, a pile of short jobs in one line is still served first.",
-   "why": "Each measure covers one kind of burst: turns the long pile, kept workers the long jobs.",
-   "see": "Customer A sends a burst and customer B one short job, to three workers. One measure is fixed, turns or a kept worker. The learner changes the rest until B's job waits long."
+   "q": "A queue already takes turns or keeps one worker for short jobs. How can one customer still make another customer’s short job wait?",
+   "a": "With Next job fixed to Turns, send 5 long jobs and let Worker 3 take any job. With Worker 3 fixed to Short jobs only, send 12 short jobs and set Next job to First come.",
+   "why": "Long jobs can hold every worker. A pile of short jobs can fill the line ahead of B, even with a worker just for short jobs.",
+   "see": "Customer A sends a burst and B sends one short job. The question fixes Next job or Worker 3. Change Customer A and the remaining control so B waits more than 2 seconds."
   }
  ]
 }

@@ -6,10 +6,10 @@
    "id": "hist-fresh",
    "type": "qa",
    "task": "fix",
-   "q": "A run loops for a very long time and keeps a total and unhandled orders. How do you keep it quick to rebuild without losing anything?",
-   "a": "Now and then start a new record, and hand over only where things stand and what is still to do, such as the total and the unhandled orders.",
+   "q": "A run keeps a total and a waiting order. It can only reread a few pages after a crash. How can it keep both and start fresh as rarely as possible?",
+   "a": "Use the longest gap between fresh starts that leaves few enough pages to reread. Carry over the total and the waiting order, and leave the old pages behind.",
    "why": "Rebuilding reads the whole current record. A new record is short, but knows only what it was given.",
-   "see": "A looping run adds one page of history per round, with a limit of 12 pages, and then its machine crashes and rereads the pages. The learner sets how often the run starts fresh and whether the total, a waiting order and the old pages are handed to the new record. What is left behind is gone."
+   "see": "The round gives the most pages the run can reread after a crash. Use Start fresh and either Total or Waiting order. The other item always carries over and the old pages stay behind. Watch the page count and what survives."
   },
   {
    "id": "hist-wrong",
@@ -18,7 +18,7 @@
    "q": "A run starts a new record now and then. What can still go wrong?",
    "a": "Something that was not handed over is lost, such as a total or an unhandled request. Or so much is handed over that the new record is long again.",
    "why": "The new run does not read the old record. Whatever it needs must be passed on, and whatever is passed on adds to its size.",
-   "see": "A looping run adds one page of history per round, with a limit of 12 pages, and then its machine crashes and rereads the pages. The learner sets how often the run starts fresh and whether the total, a waiting order and the old pages are handed to the new record. What is left behind is gone."
+   "see": "Use Start fresh and the one thing the round lets you take or leave behind: Total, Waiting order or Old pages. The question tells you what happens to the others. Watch what the run can recover or whether its record passes 12 pages."
   },
   {
    "id": "hist-cost",
@@ -70,14 +70,16 @@
    "q": "After a fresh start, a run greets every customer as new and sends the welcome email again. What went wrong?",
    "a": "The state handed to the new run did not say who had already been welcomed. Nothing carries over unless it is passed on.",
    "why": "The old history still exists, but the new run does not replay it.",
+   "see": "Here a total stands for work already done. A fresh start happens every 4 rounds, keeps the waiting order and leaves old pages behind. Change Total to see what the new run remembers.",
    "lab": {
     "model": "long-history",
     "cfg": {
      "every": 4,
-     "total": true,
-     "order": false,
+     "total": false,
+     "order": true,
      "past": false,
-     "rounds": 11
+     "rounds": 11,
+     "show": ["total"]
     }
    }
   }

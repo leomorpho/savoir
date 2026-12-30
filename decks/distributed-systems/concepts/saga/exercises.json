@@ -64,19 +64,19 @@
    "id": "saga-hands-1",
    "type": "qa",
    "task": "repair",
-   "q": "The flight was confirmed before the hotel failed. Compensation is guaranteed to finish in one attempt in this scenario. Repair the booking using only the delivery mechanism needed.",
-   "a": "Send a compensation once; this scenario guarantees its delivery.",
-   "why": "Compensation is a new visible action. Guaranteed delivery needs one attempt in this scenario; uncertain delivery needs durable retry. Neither erases the earlier booking.",
-   "see": "A customer holds a flight ticket; the hotel then says no. A list of steps to undo sends an undo back to the flight, sometimes past a hole where it is lost. Change the repair and the delivery. An undone ticket turns grey and a refund arrives; a lost undo leaves it red; blind repeats refund twice."
+   "q": "A hotel fails after a flight was booked. How do you cancel the flight with one refund? When does the cancel request need a retry plan?",
+   "a": "Set Repair to Compensate. Set Send the undo to Once if the first request is sure to arrive, or Until confirmed if it gets lost.",
+   "why": "Cancel the flight by sending a new request. If it can get lost, retry until the airline confirms it and make sure a repeat cannot pay another refund.",
+   "see": "The flight is booked and the hotel has no room. The round says whether the first cancel request arrives. Choose Repair and Send the undo. The flight goes grey when cancelled, and each coin shows a refund."
   },
   {
    "id": "saga-hands-2",
    "type": "qa",
    "task": "adapt",
-   "q": "A customer saw the flight confirmation. The hotel fails and a lost request interrupts compensation. Reproduce a visible booking left unrepaired by a one-shot compensation.",
-   "a": "Attempt compensation once, then lose it without durable retry.",
-   "why": "The forward action was already visible. A failed compensation leaves an unrepaired interval; this is not the atomic invisibility of database rollback.",
-   "see": "A customer holds a flight ticket; the hotel then says no. A list of steps to undo sends an undo back to the flight, sometimes past a hole where it is lost. Change the repair and the delivery. An undone ticket turns grey and a refund arrives; a lost undo leaves it red; blind repeats refund twice."
+   "q": "The program tries to cancel a flight because the hotel has no room. Its first request never reaches the airline. What would leave the flight booked after the attempt?",
+   "a": "Set Send the undo to Once. The failed cancel request is never sent again.",
+   "why": "The airline already made the booking. It needs a cancel request that gets through before it can undo it.",
+   "see": "The program always tries to cancel the flight. The round fixes why the first cancel request fails: a worker crash or a lost request. Set Send the undo and see if the flight stays booked."
   }
  ]
 }

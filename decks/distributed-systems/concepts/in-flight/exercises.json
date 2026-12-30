@@ -1,7 +1,6 @@
 {
  "format": "interactive/1",
  "mistake": "We ran out of connections, so traffic must have grown.",
- "animation_todo": "Show requests arriving at a steady rate, a pool of slots and a dependency with adjustable speed. The learner slows the dependency, watches the pool fill, then tries a time limit, a bigger pool or refusing requests.",
  "exercises": [
   {
    "id": "flight-pool",
@@ -64,19 +63,19 @@
    "id": "in-flight-hands-fix",
    "type": "qa",
    "task": "fix",
-   "q": "How can a pool fill without any traffic increase, and what bounds active work?",
-   "a": "Slower requests keep slots longer. Limit active admissions or restore dependency speed; enlarging the pool only delays saturation.",
-   "why": "At unchanged arrival rate, slower completion keeps work in progress longer. Bound active work or fix the slow dependency; a larger pool only delays filling.",
-   "see": "One request arrives at each step and takes a slot in the pool until the database has answered. With a slow database the slots stay taken, so the pool fills and later requests wait, although no more arrive than before. A larger pool only fills later. With a limit, requests above three are turned away at once. The learner sets the speed of the database, the size of the pool and the limit."
+   "q": "Requests arrive at a steady pace and the database is slow. How can you keep one slot free while letting as many requests start as possible?",
+   "a": "Set a limit of one fewer request at a time than there are slots. Turn the rest away before they take a slot.",
+   "why": "Slow answers keep slots taken longer. Turning some requests away before they start keeps a slot free even when the database is slow.",
+   "see": "One request arrives per step and the database stays slow. Each round fixes the number of slots. Set Limit to choose how many requests can start at once. Requests above that limit are turned away without taking a slot."
   },
   {
    "id": "in-flight-hands-break",
    "type": "qa",
    "task": "break",
-   "q": "Arrival traffic stays flat, but the dependency gets much slower. Even a larger connection pool fills. What explains the saturation?",
-   "a": "Each request holds its connection longer, so more requests overlap in progress.",
-   "why": "Occupancy depends on both arrivals and residence time. Increasing capacity postpones saturation but does not shorten the slow calls.",
-   "see": "One request arrives at each step and takes a slot in the pool until the database has answered. With a slow database the slots stay taken, so the pool fills and later requests wait, although no more arrive than before. A larger pool only fills later. With a limit, requests above three are turned away at once. The learner sets the speed of the database, the size of the pool and the limit."
+   "q": "How can you make a pool fill and leave a request waiting even though arrivals and the number of slots stay the same?",
+   "a": "Slow the database and let requests take all the slots. Slow answers keep slots busy, so later requests have to wait.",
+   "why": "More requests are in progress together when each keeps its slot longer. Even a larger pool can fill at the same arrival rate.",
+   "see": "One request arrives per step and the number of slots is fixed for the round. Set Database speed and Limit. Watch each slow request hold on to its slot, leaving later requests to wait if all slots fill."
   }
  ]
 }

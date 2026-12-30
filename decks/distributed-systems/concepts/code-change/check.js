@@ -1,5 +1,6 @@
-import {replay,figures} from './model.js';
-export const settings=()=>['mid','swap','end'].flatMap(change=>['none','guard','old'].flatMap(protect=>['before','after'].map(run=>({change,protect,run}))));
+import {replay,figures,settings as controls} from './model.js';
+export const settings=s=>controls(s).reduce((setups,[key,,choices])=>
+ setups.flatMap(setup=>choices.map(([value])=>({...setup,[key]:value}))),[{}]);
 const run=(f,c)=>replay({...figures[f],...c});
 export const claims=[
  ['a step added before paying breaks the run that was already past it',run('deploy').at===1],

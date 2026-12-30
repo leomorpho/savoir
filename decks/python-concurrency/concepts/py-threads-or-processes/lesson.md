@@ -2,17 +2,21 @@
 
 **In standard Python, more threads help work that waits, not work that computes in Python. For heavy computing use processes, and count the cost of moving the data.**
 
-![Two worker lanes show sequential or overlapping execution, while a transfer lane delays process work until inputs arrive. Change workload and execution. Python threads take turns, I/O waits overlap, and huge input transfers can dominate a tiny operation.](lab:trace)
-
 ## One lock
 
 It seems that eight threads on eight cores should do eight times the work. But the standard build has a **global interpreter lock** (GIL): only one thread runs Python code at a time.
 
-A thread releases the lock while it waits for a network or a disk, so many waits overlap. Some libraries written in C, for jobs like compression, release it while they compute, and then threads do help.
+## Waiting for replies
+
+A thread releases the lock while it waits for a network or a disk, so waits can overlap. Some libraries release the lock while they compute, so threads can help there too.
+
+![Both jobs wait for network replies. Change Run with to see how they can overlap in one process.](lab:waiting)
 
 ## Processes
 
-A **process** is a separate Python with its own lock, so several compute at once.
+A **process** is a separate Python with its own lock, so several can compute at once.
+
+![Both jobs are heavy Python loops and their inputs are small. Change Run with and see when both jobs compute at once.](lab:trace)
 
     pool = ProcessPoolExecutor()
     with pool:
