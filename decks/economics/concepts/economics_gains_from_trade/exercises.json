@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "If trade benefits the country, it benefits everyone in it.",
+  "animation_todo": "Open trade for a small and a large country. The learner sees total gains, gains to shoppers and concentrated job losses.",
+  "exercises": [
+    {
+      "id": "economics_gains_from_trade-big-and-small",
+      "type": "qa",
+      "q": "Cutting off all trade would hurt Belgium far more than the United States. Why does size make such a difference?",
+      "a": "A very large economy makes most of what it uses at home. A small one relies on imports for much more, so it has more to lose.",
+      "why": "For the United States imports are a small slice of spending, and models put the total gain at a few percent of income. These are estimates that depend on how the models treat variety and cheaper parts."
+    },
+    {
+      "id": "economics_gains_from_trade-quiet-winners",
+      "type": "qa",
+      "q": "A country gains overall from imports. Why might the people who lose make far more noise than the people who win?",
+      "a": "The gains are spread as slightly lower prices for millions, while the losses are whole jobs in particular industries and towns.",
+      "why": "Each shopper hardly notices the benefit, but a closed factory is impossible to miss. A positive total does not show that the losers were made whole."
+    },
+    {
+      "id": "economics_gains_from_trade-shopping-basket",
+      "type": "qa",
+      "q": "Why might cheap imports matter more, in proportion, to a poor family than to a rich one?",
+      "a": "Poorer households spend more of their income on goods, which are widely traded, so lower prices stretch their budgets further.",
+      "why": "The counterargument is that rich and poor buy imports in similar proportions, which would make the benefit about even. Research disagrees on this, though it does not point to the gain being tilted toward the rich."
+    }
+  ]
+}

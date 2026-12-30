@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Raising the tax rate is enough to raise revenue in a mostly informal economy.",
+  "animation_todo": "Send income through employers, firms or cash. The learner changes reporting and watches what the tax office collects at the same rate.",
+  "exercises": [
+    {
+      "id": "economics_tax_capacity-two-taxpayers",
+      "type": "qa",
+      "q": "In Denmark, wages reported by employers are almost never hidden from the tax office, while self-reported income often is. What does this suggest about why poor countries collect so little?",
+      "a": "What matters greatly is whether someone else records the income. Where most people work for cash with no paperwork, the state has little to check against.",
+      "why": "The audits compared income under the same law in the same country, which points to the paper trail. A higher tax rate does little for income the state cannot see."
+    },
+    {
+      "id": "economics_tax_capacity-invoice-chain",
+      "type": "qa",
+      "q": "Under a value-added tax, why would a business want its supplier to put each sale on paper?",
+      "a": "It needs the invoice to claim back the tax paid on its supplies. That same invoice records the supplier's sale where the tax office can find it.",
+      "why": "Each buyer's interest helps expose the seller, so the tax partly polices itself. The chain weakens at the final sale, since an ordinary shopper claims nothing back."
+    },
+    {
+      "id": "economics_tax_capacity-port-and-giants",
+      "type": "qa",
+      "q": "A state with a small tax office and a mostly cash economy wants revenue. Why might it rely heavily on import duties and a few large firms?",
+      "a": "They are easy to see. Goods pass through ports where they can be checked, and large firms keep books, while millions of small cash earnings are hard to find.",
+      "why": "It is a sensible adaptation with costs, since the burden falls on a narrow base. Widening it means building records, one tax and one sector at a time."
+    }
+  ]
+}

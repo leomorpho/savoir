@@ -1,0 +1,49 @@
+{
+  "format": "text/1",
+  "mistake": "Big welfare states are paid mostly by the rich, or can be shrunk mainly by cutting officials.",
+  "animation_todo": "Set taxes, benefits and private provision. The learner compares spending, net redistribution and coverage.",
+  "exercises": [
+    {
+      "id": "economics_welfare_states-where-it-goes",
+      "type": "qa",
+      "q": "A politician vows to shrink a rich country's government dramatically just by cutting officials and soldiers. Why is this unlikely to work?",
+      "a": "Administration and defence are fairly small parts of spending. Most of the money goes on pensions, benefits, health and education.",
+      "why": "Large cuts therefore mean touching things many voters rely on. There may still be waste worth removing, but it cannot carry the whole promise."
+    },
+    {
+      "id": "economics_welfare_states-two-families",
+      "type": "qa",
+      "q": "One rich country's government spends far more, relative to its economy, than another's. Why might families in both end up receiving much the same health care and pensions?",
+      "a": "In one country they are bought through taxes, in the other through employers and private insurance. Only the first counts as government spending.",
+      "why": "The two routes are not identical. They can differ in who is covered, what it costs and how risk is shared, which the single spending figure also hides."
+    },
+    {
+      "id": "economics_welfare_states-war-ratchet",
+      "type": "qa",
+      "q": "A war is a temporary emergency. Why might the taxes raised to fight it still be there long after peace?",
+      "a": "The war leaves debts and benefit promises to pay, and once a tax is in place it rarely goes back all the way. So each crisis can leave the state larger.",
+      "why": "Wars are only part of the story. Much of the long rise comes from richer and older societies asking for more health care, education and pensions."
+    },
+    {
+      "id": "economics_welfare_states-regressive-fair",
+      "type": "qa",
+      "q": "A sales tax takes a bigger slice from a poor family than from a rich one. How can a country that leans heavily on it still end up much more equal?",
+      "a": "What matters is taxes and spending together. A broad tax raises large sums, and the services and payments it funds are worth the most to lower income households.",
+      "why": "Judging one tax at a time can mislead. It still matters which taxes are used, since some discourage work or saving more than others."
+    },
+    {
+      "id": "economics_welfare_states-hidden-pipe",
+      "type": "qa",
+      "q": "America's government spends much less on social programmes than France's. Why can the two countries still look close on total social spending?",
+      "a": "Many American benefits, such as health cover and pensions, come through employers and tax breaks. Counting those, and taxes taken back from benefits, narrows the gap greatly.",
+      "why": "Similar totals do not mean similar results. Private routes tend to pool risk less, so losing a job can also mean losing cover."
+    },
+    {
+      "id": "economics_welfare_states-who-pays",
+      "type": "qa",
+      "q": "A party promises Nordic-style services and says only the rich will have to pay. Why should the way Denmark raises its money make voters doubtful?",
+      "a": "Denmark relies on broad taxes, including a high sales tax on nearly everything and heavy taxes on ordinary earnings. The large sums come from the many, who also get a lot back.",
+      "why": "This does not settle whether taxing the top more is right. It shows that one of the best known large welfare states was not built mainly that way."
+    }
+  ]
+}

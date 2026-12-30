@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A strong historical record shows the strategy works.",
+  "animation_todo": "Run thousands of random rules and show the best, then test on fresh data.",
+  "exercises": [
+    {
+      "id": "economics_backtesting-hidden-search",
+      "type": "qa",
+      "q": "Two strategies have identical impressive historical records. One was specified before testing. The other won a search across thousands of rules. Why is the second record weaker evidence of an advantage?",
+      "a": "Its apparent success may be the extreme lucky result selected from many failures. The record must be judged against the whole search, not as one preplanned test.",
+      "why": "Even economically meaningless rules can generate strong historical winners when enough versions are tried. Choices of dates and definitions count as trials too."
+    },
+    {
+      "id": "economics_backtesting-reused-holdout",
+      "type": "qa",
+      "q": "A researcher keeps five years of market data aside, tests a strategy on it, revises the strategy after a disappointment, and repeats until it succeeds. Why is the final test no longer independent confirmation?",
+      "a": "The reserved data have influenced the strategy through repeated revisions. They are now part of development, so the final result can fit their particular noise.",
+      "why": "Calling observations out of sample does not make them untouched. Credible confirmation needs evidence that was not used directly or indirectly to choose the rule."
+    },
+    {
+      "id": "economics_backtesting-untradeable-history",
+      "type": "qa",
+      "q": "A historical strategy buys shares using annual profits that were published several months after each simulated purchase. What makes the impressive result unpersuasive even before considering transaction costs?",
+      "a": "The strategy uses information unavailable at the purchase date. This look-ahead bias gives the simulation an advantage a real investor could not have had.",
+      "why": "Data must be aligned with publication dates, rather than merely the accounting period they describe. A historically accurate value can still be unusable information at the simulated decision time."
+    }
+  ]
+}

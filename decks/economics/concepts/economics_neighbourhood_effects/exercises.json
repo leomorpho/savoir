@@ -1,0 +1,49 @@
+{
+  "format": "text/1",
+  "mistake": "Poor families stay in poor areas because they choose to, and any correlation shows causation.",
+  "animation_todo": "Draw lots for moving at different ages. The learner sees exposure add up and search help raise moves.",
+  "exercises": [
+    {
+      "id": "economics_neighbourhood_effects-why-lottery",
+      "type": "qa",
+      "q": "Children in richer neighbourhoods earn more as adults. Why does drawing lots for the chance to move tell us something that simply comparing neighbourhoods cannot?",
+      "a": "Families who choose a good area may differ in many ways. A lottery makes winners and losers alike on average, so a later difference can be put down to the move.",
+      "why": "In the US experiment the children who won and moved young did earn more. That shows places matter, beyond the kind of family that picks them."
+    },
+    {
+      "id": "economics_neighbourhood_effects-age-matters",
+      "type": "qa",
+      "q": "A family gets the chance to move to a much better area. Why might this help their five-year-old far more than their sixteen-year-old?",
+      "a": "The benefit builds with each year of childhood spent there. A teenager gets few of those years and pays the cost of losing friends and routine.",
+      "why": "For children moved before 13 in the US experiment, earnings in their twenties were roughly a third higher. Teenagers showed no gain."
+    },
+    {
+      "id": "economics_neighbourhood_effects-stuck-or-choosing",
+      "type": "qa",
+      "q": "Poor American families given housing vouchers often stay in areas where children do badly. Why should we hesitate to say they prefer it?",
+      "a": "Finding and renting a home elsewhere can be hard. When families got help with searching, money and landlords, many more moved to areas with better prospects.",
+      "why": "In a Seattle-area experiment the share moving to such areas rose from about 15 to 53 percent. Some families still stay for good reasons, such as relatives nearby."
+    },
+    {
+      "id": "economics_neighbourhood_effects-same-rank",
+      "type": "qa",
+      "q": "Americans today have about as good a chance of climbing past others as the generation before them, yet are much less likely to earn more than their parents. How can both be true?",
+      "a": "One measures your place in the queue and the other your actual income. If incomes grow slowly for most people, fewer beat their parents even though the order shuffles just as much.",
+      "why": "Relative mobility held fairly steady while the share out-earning their parents fell sharply. Headlines about the American dream often blur the two."
+    },
+    {
+      "id": "economics_neighbourhood_effects-not-just-growth",
+      "type": "qa",
+      "q": "Americans born around 1980 are much less likely to out-earn their parents than those born in 1940. Why is slower economic growth only part of the explanation?",
+      "a": "It also matters who received the growth. Had gains been spread as evenly as for people born in 1940, most of the drop would not have happened.",
+      "why": "Faster growth that goes mainly to the top does little for the typical child. The estimate comes from reworking income records with the earlier pattern of sharing."
+    },
+    {
+      "id": "economics_neighbourhood_effects-curve-caution",
+      "type": "qa",
+      "q": "A chart shows that more unequal countries tend to have children who end up where their parents were. Why can't you conclude from it that cutting inequality would raise mobility?",
+      "a": "Countries differ in many ways at once, such as schools, history and how families live. Those could drive both, so the pattern alone does not show cause.",
+      "why": "There are plausible routes from inequality to stuck families, since richer parents can buy more advantage. The evidence for the pattern is stronger than the evidence for the mechanism."
+    }
+  ]
+}

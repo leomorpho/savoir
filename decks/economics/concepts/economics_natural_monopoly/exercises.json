@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Public ownership, or a price cap, solves the monopoly problem by itself.",
+  "animation_todo": "Choose regulation and ownership and watch cost, upkeep and quality over years.",
+  "exercises": [
+    {
+      "id": "economics_natural_monopoly-cap-skimp",
+      "type": "qa",
+      "q": "A water company is told it may not raise prices above a set limit, and may keep any money it saves. What good and what harm would you expect?",
+      "a": "It has a strong reason to cut waste. It also has a reason to cut upkeep and service, since those savings are profit too, and problems may show only years later.",
+      "why": "A guaranteed return tends to fail the other way, by encouraging too much spending. Regulators use quality rules to limit both, with imperfect information."
+    },
+    {
+      "id": "economics_natural_monopoly-nationalise",
+      "type": "qa",
+      "q": "Fed up with a private water firm's sewage spills, someone says public ownership would fix it. Why might it not?",
+      "a": "Governments face their own temptations, such as keeping bills low before elections and putting off repairs. A public owner still needs money and someone holding it to account.",
+      "why": "Reviews find ownership matters less than the quality of regulation. That leaves room to prefer public ownership for other reasons, such as who should receive any surplus."
+    },
+    {
+      "id": "economics_natural_monopoly-split",
+      "type": "qa",
+      "q": "The electricity wires to your home are a monopoly. How can you still have a choice of electricity company?",
+      "a": "The wires are one business and are regulated. Making power and selling it are separate businesses that many firms can compete in, all using the same network.",
+      "why": "The idea is to keep monopoly only where duplication would be wasteful. It gets harder where the parts need close coordination, as with trains and track."
+    }
+  ]
+}

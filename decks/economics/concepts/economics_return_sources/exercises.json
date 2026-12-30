@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Company profit growth passes straight to shareholders.",
+  "animation_todo": "Change profit, share count, multiple and dividends. The learner watches the return split.",
+  "exercises": [
+    {
+      "id": "economics_return_sources-profit-dilution",
+      "type": "qa",
+      "q": "A company raises annual profit from £100 to £120 while its share count rises from 100 to 120. Why might an existing shareholder see no improvement in the earnings supporting each share?",
+      "a": "Earnings remain £1 per share because profit and share count grow equally. The company grows, but the existing share represents a smaller fraction of it.",
+      "why": "Dilution concerns the claim per share, not just the company total. New shares are not automatically harmful: their proceeds may fund investments that later raise earnings per share."
+    },
+    {
+      "id": "economics_return_sources-earnings-without-gains",
+      "type": "qa",
+      "q": "A company steadily raises earnings per share and pays dividends, yet its shareholders have a disappointing decade. What can reconcile those facts without assuming the accounts are false?",
+      "a": "Investors may end the decade paying a much lower multiple of earnings. That fall in valuation can offset the earnings growth and cash distributions.",
+      "why": "The price-to-earnings multiple connects business earnings with the price investors will pay. An initially demanding valuation can leave owners with poor returns despite operating progress."
+    },
+    {
+      "id": "economics_return_sources-repeat-rerating",
+      "type": "qa",
+      "q": "A fund explains years of gains by saying investors kept paying higher multiples for unchanged earnings. What makes that a fragile basis for forecasting the same return?",
+      "a": "The gains depended on expanding valuation rather than growing earnings or cash distributions. Further expansion requires future buyers to pay still more for each pound earned.",
+      "why": "Multiples reflect assumptions about growth and risk and can change sharply. The explanation is valid for the past, but it supplies no independent reason that the same revaluation should continue."
+    }
+  ]
+}

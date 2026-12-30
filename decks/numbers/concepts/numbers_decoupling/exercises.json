@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "Growth always raises emissions, or once emissions fall anywhere the problem is solved.",
+ "animation_todo": "Four dials for population, income, efficiency and carbon intensity with a result meter.",
+ "exercises": [
+  {
+   "id": "numbers_decoupling_less",
+   "type": "qa",
+   "q": "A country has more and richer people than before yet emits less. What must have changed?",
+   "a": "Less energy per unit of income, or less carbon per unit of energy, or both.",
+   "why": "Improvements outran growth."
+  },
+  {
+   "id": "numbers_decoupling_disagree",
+   "type": "qa",
+   "q": "Two experts agree rich economies cut emissions while growing. Why might one still say stop growing?",
+   "a": "The cuts may be far slower than a tight limit needs.",
+   "why": "Speed, not direction, is the issue."
+  },
+  {
+   "id": "numbers_decoupling_world",
+   "type": "qa",
+   "q": "Many countries cut emissions while growing. Why may world emissions still rise?",
+   "a": "The world total is the sum of all countries, so growth in emissions elsewhere can outweigh the cuts made by the decoupling ones.",
+   "why": "A world total is the sum of all."
+  }
+ ]
+}

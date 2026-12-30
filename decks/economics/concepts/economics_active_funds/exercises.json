@@ -1,0 +1,49 @@
+{
+  "format": "text/1",
+  "mistake": "A winning record proves a manager's skill.",
+  "animation_todo": "Simulate many managers with no skill and a few with it. The learner adds fees and factor tilts.",
+  "exercises": [
+    {
+      "id": "economics_active_funds-arithmetic",
+      "type": "qa",
+      "q": "Imagine every stock picker suddenly became twice as clever. Why would they still, as a group, fail to beat the market after fees?",
+      "a": "Together with the index trackers they are the market. One clever manager's gain over it is another's loss, and fees come out of the total.",
+      "why": "Skill affects who ends up ahead. It cannot lift the whole group above the average that the group itself largely makes up."
+    },
+    {
+      "id": "economics_active_funds-lucky-streak",
+      "type": "qa",
+      "q": "Out of thousands of funds, one has beaten the market five years running. Why is that weak evidence of skill?",
+      "a": "With so many funds, some will have long winning streaks by chance. To show skill you need more wins than luck would produce across all of them.",
+      "why": "Past winners often fail to repeat. A few managers may well be skilled, but picking them out in advance is the hard part."
+    },
+    {
+      "id": "economics_active_funds-paradox",
+      "type": "qa",
+      "q": "Suppose everyone gave up researching companies and simply bought the whole market. Why could that not stay the best choice for every single person?",
+      "a": "Prices would stop reflecting new information, so someone who did the research could find bargains and profit. That would draw some people back.",
+      "why": "Markets need some investors who pay to find out. How many is enough as index funds grow is an open question."
+    },
+    {
+      "id": "economics_active_funds-skill-or-exposure",
+      "type": "qa",
+      "q": "A diversified fund beats the broad market while holding many more low prices relative to earnings and high profitability companies. Why does its performance alone fail to establish its manager’s stock-picking skill?",
+      "a": "The gain may reflect systematic value and profitability exposures rather than selection skill. A suitable comparison must account for those characteristics and their risks.",
+      "why": "Owning many companies removes some company-specific risk while leaving common exposures. Even a factor-adjusted comparison remains uncertain when the record is short or the model incomplete."
+    },
+    {
+      "id": "economics_active_funds-premium-pain",
+      "type": "qa",
+      "q": "A portfolio tilted toward smaller companies lags larger companies for many years. Why does this neither prove nor disprove the existence of a size premium?",
+      "a": "A positive expected return difference does not promise success in every period. But persistent disappointment can also be evidence that the historical premium was overstated or changed.",
+      "why": "A risk premium may be earned precisely because holding the exposure can be painful. Distinguishing that explanation from a disappearing pattern requires more evidence than the losing period alone."
+    },
+    {
+      "id": "economics_active_funds-cheap-risk",
+      "type": "qa",
+      "q": "Shares priced low relative to earnings have earned more than shares priced high relative to earnings in a historical dataset. Why is that insufficient to decide whether investors can earn a free advantage by buying them?",
+      "a": "The difference might compensate for risks, reflect mispricing, or arise from the search used to find it. Trading costs and fees may also absorb the apparent premium.",
+      "why": "A value measure defines an exposure, not its cause. Research portfolios and investable funds may implement it differently, so even a real historical premium need not be fully available to an investor."
+    }
+  ]
+}

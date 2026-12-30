@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "The risk of one event equals the risk a person faces overall.",
+ "animation_todo": "Repeated dice throws. Change risk per throw and number of throws and watch the lifetime total.",
+ "exercises": [
+  {
+   "id": "numbers_maternal_mortality_lifetime",
+   "type": "qa",
+   "q": "Why is the gap in lifetime risk of maternal death even wider than the per-birth gap?",
+   "a": "Where each birth is riskier, women also tend to give birth more often.",
+   "why": "The two disadvantages multiply."
+  },
+  {
+   "id": "numbers_maternal_mortality_emergency",
+   "type": "qa",
+   "q": "Why is it harder to cut deaths in childbirth than deaths from a disease with a vaccine?",
+   "a": "Dangers strike suddenly and need skilled care within hours.",
+   "why": "Delivery needs readiness at all times."
+  },
+  {
+   "id": "numbers_maternal_mortality_checkbox",
+   "type": "qa",
+   "q": "A death certificate gains a pregnancy tick box and reported maternal deaths climb. Why not just say care got worse?",
+   "a": "The box changed what gets counted, including both missed and unrelated deaths.",
+   "why": "A measurement change is mixed with any real change."
+  }
+ ]
+}

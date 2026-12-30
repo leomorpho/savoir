@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Printing a bit less quickly is enough to end runaway inflation.",
+  "animation_todo": "Set a budget gap and tax delay. The learner changes the currency rule and budget and watches expectations.",
+  "exercises": [
+    {
+      "id": "economics_hyperinflation-tax-melts",
+      "type": "qa",
+      "q": "A government prints money to cover a gap, and prices begin to race. Why can this inflation itself make the gap bigger?",
+      "a": "Taxes are worked out before they are paid. By the time the money arrives it buys much less, so the government's real income falls and it prints even more.",
+      "why": "This loop is why hyperinflation accelerates. Stopping it means closing the gap some other way, not just printing more slowly."
+    },
+    {
+      "id": "economics_hyperinflation-overnight",
+      "type": "qa",
+      "q": "Ending ordinary inflation can bring a long slump. On one economist's reading, Germany's runaway inflation of 1923 stopped within weeks without one. What would explain that?",
+      "a": "It was driven by the expectation of endless printing. A new currency, a balanced budget and an end to central bank lending to the government made people stop expecting it.",
+      "why": "Thomas Sargent made this case from the classic episodes. A new currency without the budget change would have been unlikely to be believed."
+    },
+    {
+      "id": "economics_hyperinflation-dollar-swap",
+      "type": "qa",
+      "q": "A country whose money has lost people's trust drops it and starts using US dollars. Why can this stop the inflation, and what does the country give up?",
+      "a": "Its government can no longer print the money people use, so that source of inflation is shut off. It also loses the power to set its own interest rate or print in a crisis.",
+      "why": "Ecuador did this in 2000. The same limit that builds trust can hurt later, when a slump calls for cheaper money."
+    }
+  ]
+}

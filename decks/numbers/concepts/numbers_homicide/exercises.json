@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "A bigger total means a bigger risk or a heavier burden.",
+ "animation_todo": "Two regions of dots with events inside. Toggle count, rate per resident and share of income, and watch the ranking swap.",
+ "exercises": [
+  {
+   "id": "numbers_homicide_cluster",
+   "type": "qa",
+   "q": "A friend is moving to a country with a very high national murder rate. What should you tell them about their own risk?",
+   "a": "It depends heavily on the neighbourhood and group, since killings cluster tightly.",
+   "why": "A national rate averages a few very violent places with many calm ones."
+  },
+  {
+   "id": "numbers_homicide_military",
+   "type": "qa",
+   "q": "World military spending sets a record in money. What else do you need before judging how heavy the burden is, and why?",
+   "a": "Spending as a share of world output, compared with earlier periods. Economies grow, so more money can still be a smaller slice of what a society produces.",
+   "why": "A money record and a light or heavy burden are different claims."
+  },
+  {
+   "id": "numbers_homicide_smaller",
+   "type": "qa",
+   "q": "Country A spends far more on its army than country B. When can B be carrying the heavier load?",
+   "a": "When B spends a much larger share of its economy on it.",
+   "why": "Load is spending relative to the size of the economy, not the size of the bill."
+  },
+  {
+   "id": "numbers_homicide_more_events",
+   "type": "qa",
+   "q": "A city has more road injuries this year than ten years ago. Its population grew by half. What is the fair comparison of risk?",
+   "a": "Injuries per resident or per trip in each year.",
+   "why": "A rate adjusts for how many people could have been hurt."
+  }
+ ]
+}

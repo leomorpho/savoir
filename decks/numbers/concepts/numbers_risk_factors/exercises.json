@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "Deaths attributed to different risks can be added into a total.",
+ "animation_todo": "Overlapping circles of deaths that two risks could prevent. Remove one and watch the other circle still include them.",
+ "exercises": [
+  {
+   "id": "numbers_risk_factors_sum",
+   "type": "qa",
+   "q": "Summing the deaths blamed on each risk gives more deaths than occurred. Why is that not a mistake?",
+   "a": "A death with several causes counts under each one that could have prevented it.",
+   "why": "The questions overlap by design."
+  },
+  {
+   "id": "numbers_risk_factors_certificate",
+   "type": "qa",
+   "q": "No death certificate lists air pollution. How can anyone link it to millions of deaths?",
+   "a": "Studies estimate how much it raises disease risk, then apply that to deaths.",
+   "why": "It is a statistical estimate of preventable deaths."
+  },
+  {
+   "id": "numbers_risk_factors_years",
+   "type": "qa",
+   "q": "High blood pressure is linked to more deaths than air pollution, yet pollution can come out ahead in lost healthy years. Why?",
+   "a": "Pollution also harms newborns and children, who lose many more years.",
+   "why": "Age at death changes the years lost."
+  }
+ ]
+}

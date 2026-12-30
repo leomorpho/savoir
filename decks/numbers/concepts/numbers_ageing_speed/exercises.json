@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "Ageing is only a problem for rich countries with long lives.",
+ "animation_todo": "A population pyramid moving forward. Set how fast births fell and watch how sharply the top widens.",
+ "exercises": [
+  {
+   "id": "numbers_ageing_speed_two_speeds",
+   "type": "qa",
+   "q": "Two countries each see the share of old people double, one over a century and one in twenty years. Why is the second harder?",
+   "a": "Pensions, care and savings take decades to build and must be done in one working life.",
+   "why": "Speed leaves little time to adjust institutions."
+  },
+  {
+   "id": "numbers_ageing_speed_predict",
+   "type": "qa",
+   "q": "A country's birth rate fell very suddenly thirty years ago. What does that predict about its old age?",
+   "a": "It will age suddenly too, with small generations behind a large one.",
+   "why": "The large group born before the drop ages together."
+  },
+  {
+   "id": "numbers_ageing_speed_middle",
+   "type": "qa",
+   "q": "Why can a middle-income country face sharper ageing than a rich one?",
+   "a": "A very fast birth decline raises its old share quickly, with less money to prepare.",
+   "why": "Ageing depends on the age mix, not on wealth."
+  }
+ ]
+}

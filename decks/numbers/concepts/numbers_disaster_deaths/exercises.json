@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "Rising damage shows storms are stronger, and deaths depend only on the strength of the hazard.",
+ "animation_todo": "A storm heading to a coast: build homes or shelters and see damage and deaths change separately.",
+ "exercises": [
+  {
+   "id": "numbers_disaster_deaths_cyclone",
+   "type": "qa",
+   "q": "A country hit by similar cyclones had far fewer deaths decades later. What most likely changed?",
+   "a": "Most likely warnings, evacuation and shelters, which let people get out of the way. The hazard stayed while vulnerability fell.",
+   "why": "Vulnerability, not just hazard, decides deaths."
+  },
+  {
+   "id": "numbers_disaster_deaths_record",
+   "type": "qa",
+   "q": "A storm sets a damage record. Why is that weak proof storms grew stronger?",
+   "a": "Richer coasts hold more costly property to destroy.",
+   "why": "Exposure drives losses."
+  },
+  {
+   "id": "numbers_disaster_deaths_famine",
+   "type": "qa",
+   "q": "Why did droughts and floods cause much of the early twentieth century's disaster toll?",
+   "a": "Many became famines when relief could not reach people.",
+   "why": "Failed harvests kill over months."
+  }
+ ]
+}

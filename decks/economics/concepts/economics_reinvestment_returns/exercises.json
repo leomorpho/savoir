@@ -1,0 +1,49 @@
+{
+  "format": "text/1",
+  "mistake": "Any profit-raising expansion, or a great past record, justifies reinvesting.",
+  "animation_todo": "Choose among a new branch, debt paydown and an outside fund with risks. The learner sees marginal returns fall as sites are used.",
+  "exercises": [
+    {
+      "id": "economics_reinvestment_returns-profitable-destruction",
+      "type": "qa",
+      "q": "A new shop raises company profit every year. Why might opening it nevertheless reduce the value belonging to shareholders?",
+      "a": "Its expected return may fall below the return required for investments of that risk. The extra profit then fails to compensate for the capital tied up.",
+      "why": "The comparison is with the opportunity cost of the money. Positive profit alone does not show that the shop is worth its investment."
+    },
+    {
+      "id": "economics_reinvestment_returns-delayed-ramp",
+      "type": "qa",
+      "q": "A new factory earns little in its first year while workers train and production ramps up. Why would comparing that year’s return with the cost of capital be an unreliable verdict on the investment?",
+      "a": "The investment must be judged using expected cash over its life. Weak early returns may be followed by enough later cash to justify the initial spending and risk.",
+      "why": "A single accounting period can mismatch the investment outlay with the benefits it creates. This does not excuse losses indefinitely: the later cash must still compensate for waiting and risk."
+    },
+    {
+      "id": "economics_reinvestment_returns-old-assets",
+      "type": "qa",
+      "q": "A company earns excellent returns on its established locations and plans rapid expansion. Why is that historical return insufficient to justify retaining all its profits?",
+      "a": "The next locations may be less attractive than the established ones. Value depends on the expected return on additional capital compared with its cost.",
+      "why": "Past assets may benefit from scarce sites, old purchase prices, or advantages that cannot be repeated. Retention finances more investment. It does not guarantee worthwhile investment."
+    },
+    {
+      "id": "economics_reinvestment_returns-past-success",
+      "type": "qa",
+      "q": "A founder’s existing business earns excellent returns. Why does that fail to establish that opening another branch is the best use of spare cash?",
+      "a": "The new branch has its own extra costs, demand and risks, and may divert customers from existing branches. Its additional return must beat realistic alternatives for that cash.",
+      "why": "An average return on earlier investment describes past opportunities. Expansion can exhaust the best locations or require more management, so the next dollar can perform differently."
+    },
+    {
+      "id": "economics_reinvestment_returns-household-exposure",
+      "type": "qa",
+      "q": "A founder expects a business expansion to outperform a broad investment fund. Why might investing some money outside the business still be reasonable?",
+      "a": "The founder’s income and existing wealth already depend on the business. An outside investment can reduce the chance that one business setback damages every source of household support.",
+      "why": "A broad fund spreads ownership across many firms, though it can still lose value. A higher forecast return does not by itself settle whether the extra concentration is bearable."
+    },
+    {
+      "id": "economics_reinvestment_returns-debt-alternative",
+      "type": "qa",
+      "q": "A founder compares an expansion’s forecast annual cash benefit with the interest saved by repaying debt. What makes a comparison of the two headline percentages incomplete?",
+      "a": "The expansion’s benefits are uncertain and may omit taxes, extra work or future replacement costs. Avoided interest follows the loan’s terms and can be much more predictable.",
+      "why": "Both alternatives should use the same time horizon and complete cash consequences. Liquidity also matters: debt repayment may be hard to reverse, while expansion can tie up money for years."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "There is one true conversion from methane to CO2, and fixing gas leaks would end most methane.",
+ "animation_todo": "Two decaying blobs of gas after a pulse. Slide the time horizon and compare.",
+ "exercises": [
+  {
+   "id": "numbers_methane_gases_spans",
+   "type": "qa",
+   "q": "One report says methane is about 80 times CO2 and another about 30. Why can both be right?",
+   "a": "They average over different spans. Methane mostly disappears within a few decades, so over a short window it looks far stronger than over a century.",
+   "why": "A short-lived gas looks stronger over a short window."
+  },
+  {
+   "id": "numbers_methane_gases_cool",
+   "type": "qa",
+   "q": "Why can cutting methane lower temperatures within decades while cutting CO2 mostly only stops rises?",
+   "a": "Methane breaks down fast, so its level falls when less is added.",
+   "why": "Lifetime sets how fast warming responds."
+  },
+  {
+   "id": "numbers_methane_gases_leaks",
+   "type": "qa",
+   "q": "A country seals every oil and gas leak. Why is most human-caused methane untouched?",
+   "a": "Farming and waste contribute most of the rest.",
+   "why": "Fossil fuels are about a third."
+  }
+ ]
+}

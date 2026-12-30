@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "Food miles and supermarket waste are the main drivers of food's impact.",
+ "animation_todo": "A food's emissions split into farm, processing and transport bars. Switch food and distance.",
+ "exercises": [
+  {
+   "id": "numbers_food_footprint_local",
+   "type": "qa",
+   "q": "A shopper chooses local beef over shipped peas to help the climate. What is wrong?",
+   "a": "Beef's production emits far more than shipping the peas.",
+   "why": "Production usually dwarfs transport."
+  },
+  {
+   "id": "numbers_food_footprint_dairy",
+   "type": "qa",
+   "q": "Why can beef from a dairy cow have a smaller footprint than beef from a beef herd?",
+   "a": "Much of the dairy cow's feed and methane is counted against its milk.",
+   "why": "Shared production splits the cost."
+  },
+  {
+   "id": "numbers_food_footprint_waste",
+   "type": "qa",
+   "q": "A campaign against food waste targets only supermarkets. What does it miss?",
+   "a": "Homes, which waste far more than shops do.",
+   "why": "Target where the quantity is."
+  },
+  {
+   "id": "numbers_food_footprint_farms",
+   "type": "qa",
+   "q": "Two farms grow the same food at the same distance. Why might one be far better for the climate?",
+   "a": "Feed, land clearing, fertiliser and handling vary widely between producers.",
+   "why": "Method matters as much as the food."
+  }
+ ]
+}

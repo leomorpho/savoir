@@ -1,0 +1,49 @@
+{
+  "format": "text/1",
+  "mistake": "Every market crash harms the economy equally, and a bubble is easy to profit from.",
+  "animation_todo": "Drop asset prices with varying debt. The learner watches spending, jobs and a short seller who runs out of funds.",
+  "exercises": [
+    {
+      "id": "economics_bubbles_credit-two-crashes",
+      "type": "qa",
+      "q": "The American internet share crash and the later housing crash each destroyed trillions of dollars of wealth. Why did only the second bring a deep financial crisis?",
+      "a": "Houses were bought largely with borrowed money. Falling prices left households and banks unable to cover debts, while share losses mostly stayed with the owners.",
+      "why": "Borrowing carries a loss on to other people. Housing also matters because it is where many middle income families hold their wealth, and they cut spending sharply when it falls."
+    },
+    {
+      "id": "economics_bubbles_credit-right-but-broke",
+      "type": "qa",
+      "q": "A trader is completely right that a stock is wildly overpriced and bets on it falling. How can being right still ruin her?",
+      "a": "The price can keep rising long before it falls. Her losses mount, she must put up more money, and she may be forced to close the bet before the crash arrives.",
+      "why": "This is one reason obvious looking bubbles can survive. The people best placed to correct them cannot afford to wait indefinitely."
+    },
+    {
+      "id": "economics_bubbles_credit-sell-early",
+      "type": "qa",
+      "q": "An industry's shares have more than doubled in two years, and a crash is now much more likely than usual. Why might selling at once still not pay off on average?",
+      "a": "The boom may continue for a long while before it breaks, and the gains missed can offset the crash avoided. Higher risk does not tell you the timing.",
+      "why": "This gives something to both sides of an old quarrel: prices can look stretched, as doubters of markets say, without offering an easy profit, as defenders of markets say."
+    },
+    {
+      "id": "economics_bubbles_credit-deeper-faster",
+      "type": "qa",
+      "q": "America lost far more jobs in 2020 than in 2008, yet won them back much faster. What does that suggest decides the speed of a recovery, apart from the size of the fall?",
+      "a": "The state of finances and the kind of shock. In 2020 support protected households and many layoffs were temporary. After 2008 heavy debts and damaged banks held spending back.",
+      "why": "No single factor gets all the credit. The two episodes differ in several ways at once, so economists still argue about how much each one mattered."
+    },
+    {
+      "id": "economics_bubbles_credit-house-price-fall",
+      "type": "qa",
+      "q": "Two families lose the same amount of wealth when prices fall. One owns its home outright, the other has a large mortgage. Why might the second matter more for the whole economy?",
+      "a": "Its debt stays the same while its cushion disappears, so it is likely to cut spending sharply to repay. Many such families cutting at once costs other people their jobs.",
+      "why": "One household saving is prudent, but everyone saving at once shrinks incomes. American counties with bigger falls in home equity cut spending more and lost more local jobs."
+    },
+    {
+      "id": "economics_bubbles_credit-blame-banks",
+      "type": "qa",
+      "q": "After 2008, both lending and spending in America fell. How could comparing places within the country help tell whether household debt mattered apart from troubled banks?",
+      "a": "See whether places where home equity fell most cut spending and jobs more, even when their banks were in similar shape. That would point to households themselves.",
+      "why": "Such comparisons did find a household effect. They do not say banks were harmless: firms tied to weaker banks also cut more jobs, so the fight is over relative weight."
+    }
+  ]
+}

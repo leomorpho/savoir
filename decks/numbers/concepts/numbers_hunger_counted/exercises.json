@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "Hunger is counted person by person, and all measures show the same thing.",
+ "animation_todo": "One household checked by three measures. Change income, diet quality and season and see which flags turn on.",
+ "exercises": [
+  {
+   "id": "numbers_hunger_counted_model",
+   "type": "qa",
+   "q": "A report says hundreds of millions of people were undernourished last year, although nobody weighed them one by one. How can such a number be produced, and what does it assume?",
+   "a": "It is modelled from a country's food supply, an assumption about how unequally that food is eaten and the energy people need. Each of these can be wrong, so it is an estimate.",
+   "why": "It is a model, not a headcount."
+  },
+  {
+   "id": "numbers_hunger_counted_mother",
+   "type": "qa",
+   "q": "A mother usually gets enough calories but often does not know whether she can buy food and sometimes skips meals. Why could one hunger measure catch this and another miss it?",
+   "a": "A food insecurity survey asks about worry and skipped meals directly. An undernourishment estimate looks at dietary energy over time, and may show her as fed.",
+   "why": "Each measure sees a different problem."
+  },
+  {
+   "id": "numbers_hunger_counted_height",
+   "type": "qa",
+   "q": "Why does a child's height for age tell more than weight about long undernutrition?",
+   "a": "Height builds up slowly, while weight can fall and recover within weeks.",
+   "why": "A shortfall in height records what the child has been through."
+  },
+  {
+   "id": "numbers_hunger_counted_same_pot",
+   "type": "qa",
+   "q": "A toddler is very short for her age and her mother has obesity. How can one diet do both?",
+   "a": "Cheap food can be rich in calories yet poor in protein, vitamins and minerals.",
+   "why": "Growth needs nutrients, not just energy."
+  }
+ ]
+}

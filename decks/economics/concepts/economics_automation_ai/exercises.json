@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Either machines end work, or because totals recover no one is harmed.",
+  "animation_todo": "Automate tasks and watch displaced workers move slowly to new ones, including new entrants.",
+  "exercises": [
+    {
+      "id": "economics_automation_ai-not-the-total",
+      "type": "qa",
+      "q": "Machines wiped out most farm work, yet the country did not end up mostly unemployed. Why can that be true and still leave many people badly hurt?",
+      "a": "New kinds of work appeared, but often for other people, in other places and later. Someone whose skill is replaced may never move into the new jobs.",
+      "why": "The total number of jobs says little about the path. In early industrial Britain output rose for decades before ordinary wages caught up much."
+    },
+    {
+      "id": "economics_automation_ai-no-firing",
+      "type": "qa",
+      "q": "Germany brought in many factory robots in recent decades and lost no jobs on net. Who might still have paid for the change?",
+      "a": "Workers who kept their jobs often earned less than they might have, and fewer young people entered manufacturing. New service jobs made up the total.",
+      "why": "The same kind of robot cost jobs in the American areas that adopted more of them, so how firms and workers adjust matters."
+    },
+    {
+      "id": "economics_automation_ai-beginner-paradox",
+      "type": "qa",
+      "q": "An artificial intelligence (AI) helper makes new employees much more productive and barely changes what veterans do. Why is that still no guarantee that it is good news for beginners?",
+      "a": "If the tool does what beginners were hired to do, or lets fewer staff handle the work, firms may hire fewer of them. Higher output per person and more jobs are different things.",
+      "why": "Early evidence on hiring is descriptive, so it cannot say how much of any change the tool caused."
+    }
+  ]
+}

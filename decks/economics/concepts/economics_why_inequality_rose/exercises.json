@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A single force, such as computers, explains rising inequality.",
+  "animation_todo": "Turn forces on in two countries with different rules. The learner compares pay spreads.",
+  "exercises": [
+    {
+      "id": "economics_why_inequality_rose-same-tools",
+      "type": "qa",
+      "q": "After 1980 computers spread through America and France alike, but inequality rose much more in America. What does that tell you about blaming the computers?",
+      "a": "Technology may well be part of it, but it cannot be the whole story. Something that differs between the countries, such as unions, wage rules or taxes, shaped what it did to pay.",
+      "why": "Comparing countries is a way to test a cause. A force they share cannot by itself explain a difference between them."
+    },
+    {
+      "id": "economics_why_inequality_rose-which-employer",
+      "type": "qa",
+      "q": "Imagine every American firm had kept pay perfectly equal among its own staff. Why might much of the rise in pay inequality since around 1980 still have happened?",
+      "a": "Much of the rise is between firms. High-paying employers pulled away from low-paying ones, so where you work has come to matter more.",
+      "why": "Some of this is skilled people clustering in the same companies, and some is firms paying differently. Gaps inside firms also grew, but they are the smaller part."
+    },
+    {
+      "id": "economics_why_inequality_rose-bigger-stage",
+      "type": "qa",
+      "q": "A star performer or a leading firm once served mostly one country and can now sell to the whole world. Why would that alone stretch the gap between the top and the rest?",
+      "a": "The best can now capture customers everywhere that others used to serve. Their earnings grow with the size of the market, while everyone else's need not.",
+      "why": "This is often called the superstar effect. It helps with the very top, which a shortage of graduates explains poorly."
+    }
+  ]
+}

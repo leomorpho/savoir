@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "More years in school automatically mean more learning.",
+ "animation_todo": "A classroom where attendance and reading level fill separately.",
+ "exercises": [
+  {
+   "id": "numbers_learning_poverty_story",
+   "type": "qa",
+   "q": "Nearly every child is in primary school but many cannot read a short story. How?",
+   "a": "Enrolment does not guarantee teaching that reaches those behind.",
+   "why": "Learning is a separate outcome."
+  },
+  {
+   "id": "numbers_learning_poverty_rescaled",
+   "type": "qa",
+   "q": "A child can expect eight years of school counted as under five years of learning. Where do the years go?",
+   "a": "Test results rescale years to the knowledge they actually deliver.",
+   "why": "Time in school is not learning."
+  },
+  {
+   "id": "numbers_learning_poverty_measure",
+   "type": "qa",
+   "q": "A ministry reports rising enrolment as proof that children learn more. What measure would test it?",
+   "a": "A reading test of ten-year-olds, including those out of school, such as the share who cannot read and understand a short text.",
+   "why": "Measure the outcome, not the input."
+  }
+ ]
+}

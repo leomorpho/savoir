@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "This year's fertility rate is the number of children women are actually having over their lives.",
+ "animation_todo": "A timeline of one group of women's births. Shift them later and watch the yearly bars dip while the lifetime total stays.",
+ "exercises": [
+  {
+   "id": "numbers_fertility_rate_measure_postpone",
+   "type": "qa",
+   "q": "A country's yearly fertility rate crashes during a decade when young women start families later. What might be true?",
+   "a": "Those women may still end up with nearly as many children as their mothers.",
+   "why": "Births moved later are missing from the current years."
+  },
+  {
+   "id": "numbers_fertility_rate_measure_rebound",
+   "type": "qa",
+   "q": "A government celebrates a rising fertility rate just as mothers' average age stops climbing. Why might nobody be having more children?",
+   "a": "Years no longer lose births to postponing, so the rate rises with family size unchanged.",
+   "why": "The end of delay removes an artificial dip."
+  },
+  {
+   "id": "numbers_fertility_rate_measure_replacement",
+   "type": "qa",
+   "q": "Two parents with two children seem to replace themselves exactly. Without migration, why does a population need somewhat more than two births per woman to hold its size in the long run?",
+   "a": "Slightly more boys than girls are born, and some girls die before they have children. So it takes more than two births to produce one future mother for each mother. Higher death rates or a sex-selective birth ratio raise the level needed.",
+   "why": "Replacement is about the next generation of mothers, and the exact level differs between places."
+  },
+  {
+   "id": "numbers_fertility_rate_measure_lifetime",
+   "type": "qa",
+   "q": "A yearly fertility rate is very low. What figure would tell you how many children a particular generation of women really had, and why must you wait for it?",
+   "a": "Their completed fertility, counted once childbearing has ended. The yearly rate mixes women at different stages and can be pushed down by delayed births.",
+   "why": "Only a finished life history gives the real total."
+  }
+ ]
+}

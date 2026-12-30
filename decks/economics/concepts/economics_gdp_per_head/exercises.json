@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Higher GDP per head means the typical resident is that much better off.",
+  "animation_todo": "Let profits, commuters and income shares flow across a border. The learner compares the average, national income and the middle household.",
+  "exercises": [
+    {
+      "id": "economics_gdp_per_head-irish-jump",
+      "type": "qa",
+      "q": "Ireland's gross domestic product (GDP) shot up by about a quarter in 2015, yet Irish shops and workplaces hardly felt it. How is that possible?",
+      "a": "Multinationals moved assets such as patents onto Irish books, so the output tied to them was recorded in Ireland. Much of that income belongs to foreign owners.",
+      "why": "Ireland now publishes a measure of national income that removes such flows. Production location and ownership can be very far apart."
+    },
+    {
+      "id": "economics_gdp_per_head-commuters",
+      "type": "qa",
+      "q": "A tiny country has many workers who drive in each morning and drive home abroad each night. Why does its output per head look so high?",
+      "a": "Their work counts in the country's output, but they are not counted in its population. The total is divided among fewer people than produced it.",
+      "why": "Part of that output leaves as the commuters' wages, so residents do not receive all of it."
+    },
+    {
+      "id": "economics_gdp_per_head-average-middle",
+      "type": "qa",
+      "q": "A country's gross domestic product (GDP) per head rises steadily for years, yet the typical family feels no richer. How can both be true?",
+      "a": "GDP per head is an average of all output, including profits and the very top incomes. Gains going mostly to a few, or to foreign owners, lift it without lifting the middle.",
+      "why": "The income of the middle household after taxes and transfers answers a different and often more useful question."
+    }
+  ]
+}

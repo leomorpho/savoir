@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A big market share proves abuse, or a free market share shows none.",
+  "animation_todo": "Let firms compete, buy rivals or restrict workers. The learner tracks prices, pay and entry.",
+  "exercises": [
+    {
+      "id": "economics_market_power-superstar",
+      "type": "qa",
+      "q": "A few firms have taken a much larger share of their industry. Why is that alone not proof that competition has failed?",
+      "a": "They may have won because they make things better or cheaper, and customers moved to them. You need to check whether rivals can still challenge them and how prices behave.",
+      "why": "Winning fairly and then using the position to block others can happen in sequence. So the same large share may be harmless in one decade and harmful later."
+    },
+    {
+      "id": "economics_market_power-buy-to-shelve",
+      "type": "qa",
+      "q": "A big drug company pays well for a small rival's promising treatment and then stops developing it. Why might a company spend money to do nothing with it?",
+      "a": "The treatment threatened sales of something it already sells. Removing the future competitor protects those profits, even though patients never get the new option.",
+      "why": "This is called a killer acquisition. It is hard to catch because the rival may be small and have no sales yet, so market shares barely change."
+    },
+    {
+      "id": "economics_market_power-cannot-leave",
+      "type": "qa",
+      "q": "A contract stops a sandwich shop worker from taking a job at a competing shop. Why could this hold down pay even if the worker never tries to leave?",
+      "a": "The employer knows rivals cannot bid for the worker, so it has less reason to raise wages to keep them.",
+      "why": "It is market power over workers. Studies of a ban for hourly workers in Oregon found their wages rose by a few percent."
+    }
+  ]
+}

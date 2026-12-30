@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Reaching a multiple of spending makes you permanently secure.",
+  "animation_todo": "Choose a withdrawal rule and market path. The learner sees income and balance over decades.",
+  "exercises": [
+    {
+      "id": "economics_sustainable_withdrawals-target-not-proof",
+      "type": "qa",
+      "q": "A household reaches a portfolio equal to twenty-five times its annual spending and declares itself permanently financially independent. What remains unresolved?",
+      "a": "Whether withdrawals can support its actual lifetime spending under uncertain returns, inflation and longevity, after taxes and fees. The balance-to-spending ratio does not establish a guaranteed sustainable policy.",
+      "why": "The ratio implies a four percent initial withdrawal, but later spending rules and the retirement horizon still matter. Dependable income and realistic spending adjustments can change the result."
+    },
+    {
+      "id": "economics_sustainable_withdrawals-percentage-tradeoff",
+      "type": "qa",
+      "q": "A retiree withdraws the same percentage of the remaining portfolio every year. Why can the account remain positive while the retirement plan still fails?",
+      "a": "The dollar withdrawal shrinks with the portfolio and may become too small to fund essential spending. Preserving a positive balance is different from sustaining a living standard.",
+      "why": "An inflation-adjusted dollar rule protects spending more directly but places more pressure on assets after losses. Each policy shifts risk between future wealth and the income available now."
+    },
+    {
+      "id": "economics_sustainable_withdrawals-flexibility-real",
+      "type": "qa",
+      "q": "Two retirees have equal assets and expected returns, but one can cut a large travel budget while the other spends almost everything on essential care. Why might the same initial withdrawal rate carry different risks?",
+      "a": "The retiree with discretionary spending can reduce withdrawals after losses without sacrificing essentials. The other has less room to adapt, so weak returns are more likely to create an unacceptable shortfall.",
+      "why": "Flexibility is valuable only when reductions are feasible. A sustainable policy must identify what can change and what dependable income covers, rather than assuming spending can shrink indefinitely."
+    }
+  ]
+}

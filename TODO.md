@@ -22,6 +22,8 @@ Keep this current: update it in the same change as the work. Finished things mov
 | Security | 20 |
 | Language Internals | 16 |
 | Data Platforms | 7 |
+| Economics | 97 |
+| Numbers | 69 |
 
 ## Later
 
@@ -29,6 +31,8 @@ Keep this current: update it in the same change as the work. Finished things mov
 - [ ] Move props that several cards still draw themselves into `cards/parts.js`: the stack of discs (`cache-age`, `cache-hits`, `cache-race`, `fallback`, `read-overlap`), flags (`fixed-or-agent`, `replay`, `cache-only-copy`), clocks (`all-not-alone`, `old-versions`, `bulk`, `lease`, `skew`).
 
 ## Done
+
+- 2026-12-30: Economics (105 concepts) and Numbers (77), each with 8 hands-on cards. `push.py` refuses to add them beside older notes for the same deck.
 
 - 2026-12-30: slower stepping through the timeline cards. The caption sits above the picture in a space that never changes height, two buttons go one step back or forward, and names of controls look different from the sentence around them.
 

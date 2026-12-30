@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Tough sanctions quickly force a government to change course.",
+  "animation_todo": "Choose target size, goal and number of senders. The learner watches leakage and slow capacity damage.",
+  "exercises": [
+    {
+      "id": "economics_sanctions-small-friend",
+      "type": "qa",
+      "q": "Why might sanctions work better against a small friendly country than against a large hostile one?",
+      "a": "A small friend depends more on the relationship and has more to lose by breaking it, while a large rival can withstand pressure and will not want to be seen yielding.",
+      "why": "Success was also likelier when the goal was modest and the senders acted together. Every gap in that unity gives the target another door to trade through."
+    },
+    {
+      "id": "economics_sanctions-forecast-miss",
+      "type": "qa",
+      "q": "Russia faced sweeping sanctions in 2022, yet its economy shrank far less that year than forecast. What cushioned it?",
+      "a": "It was still earning a great deal from energy at high prices, the state restricted money leaving, and war spending supported demand.",
+      "why": "The main European oil ban and price cap began only late that year. Rerouting through other countries mattered mostly afterwards."
+    },
+    {
+      "id": "economics_sanctions-failed-or-not",
+      "type": "qa",
+      "q": "A sanctioned government has not changed its policy. Why is that not enough to call the sanctions worthless?",
+      "a": "They may still slow its technology, investment and earnings, which limits what it can do later even if it does not back down.",
+      "why": "The catch is that an aim discovered after the first one fails can excuse any result, and sanctions cost the senders too. The goal should be stated before judging."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A determined government can keep all three.",
+  "animation_todo": "Pick any two and move a foreign rate. The learner sees what breaks or deepens a slump.",
+  "exercises": [
+    {
+      "id": "economics_trilemma-forced-rate",
+      "type": "qa",
+      "q": "A small country fixes its currency to the dollar and lets money move freely. It is in a slump just as America raises rates. Why is it stuck?",
+      "a": "If it does not follow, money leaves for the higher American return and strains the fixed rate. So it has to raise its own rate, deepening the slump.",
+      "why": "Its other exits are to drop the peg or to restrict money flows. Each throws away something it chose the system to get."
+    },
+    {
+      "id": "economics_trilemma-britain-peg",
+      "type": "qa",
+      "q": "In 1992 Britain raised interest rates sharply to defend its currency, and traders kept selling. Why did higher rates not reassure them?",
+      "a": "A likely reason is that rates that high hurt borrowers and the economy, so traders could doubt the government would keep them there. They bet it would give up the peg, and it did.",
+      "why": "A defence works only if people believe it will be maintained. Here even a sharp rise announced in a single day did not hold."
+    },
+    {
+      "id": "economics_trilemma-float-shield",
+      "type": "qa",
+      "q": "A poorer country lets its currency float, so in theory it sets its own rates. Why might decisions in Washington still shake it?",
+      "a": "Global money tends to flood in when US conditions are easy and rush out when they tighten. A floating currency may not absorb all of that.",
+      "why": "Some argue that only limits on money flows give real independence. Others find that floating still helps a good deal, and the question is open."
+    }
+  ]
+}

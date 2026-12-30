@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "A long peace proves war has become less likely, and more conflicts mean deadlier war.",
+ "animation_todo": "A random sequence of wars with rare giants. Run many times and see long quiet gaps by chance.",
+ "exercises": [
+  {
+   "id": "numbers_war_deaths_trend_peace",
+   "type": "qa",
+   "q": "Seventy years pass without a great-power war. Why does a statistician call that weak evidence?",
+   "a": "Huge wars are rare, so long gaps happen by chance.",
+   "why": "Rare events give little information."
+  },
+  {
+   "id": "numbers_war_deaths_trend_count",
+   "type": "qa",
+   "q": "There are more conflicts than at any time in decades. Why does that not show war is deadlier than ever?",
+   "a": "A count says nothing about each conflict's size.",
+   "why": "Numbers and deaths differ."
+  },
+  {
+   "id": "numbers_war_deaths_trend_surprise",
+   "type": "qa",
+   "q": "Someone learned in 2005 that war was dying out and has not checked since. What would surprise them?",
+   "a": "Battle deaths per person turned upward with large spikes.",
+   "why": "Trends can reverse."
+  }
+ ]
+}

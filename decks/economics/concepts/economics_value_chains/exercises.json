@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Bilateral trade values show where goods are really made and how exposed a country is.",
+  "animation_todo": "Build a product from parts across countries and move assembly. The learner compares gross exports with value added and finds a single point of failure.",
+  "exercises": [
+    {
+      "id": "economics_value_chains-phone-label",
+      "type": "qa",
+      "q": "A phone assembled in China is sold in America, and trade figures book its whole factory price as a Chinese export. Why does this mislead?",
+      "a": "Much of that value is parts made in other countries. China is credited with all of it, though its assembly added only a small slice.",
+      "why": "The designer's profit is a further piece that does not show up in that factory price at all. Counting value added by each country gives a smaller gap between America and China."
+    },
+    {
+      "id": "economics_value_chains-moved-assembly",
+      "type": "qa",
+      "q": "A company moves final assembly from China to Vietnam to reduce its exposure to China. Why might it be more exposed than it looks?",
+      "a": "The Vietnamese plant may still depend on parts from China, so a disruption there would still reach the product.",
+      "why": "As American imports shifted toward Vietnam and Mexico, those countries bought more from China. Diversifying the deeper stages is slower and dearer than moving the last one."
+    },
+    {
+      "id": "economics_value_chains-one-maker",
+      "type": "qa",
+      "q": "A government wants to know which imports could hurt most if cut off. Why is the value of trade with each country a poor guide?",
+      "a": "It shows where goods were last handled, not where hard-to-replace parts come from. A small part with very few makers can halt a large product.",
+      "why": "Advanced chips made in Taiwan are a standard worry. The measurement problem is clear, while how much to pay for safer supply is a matter of judgement."
+    }
+  ]
+}

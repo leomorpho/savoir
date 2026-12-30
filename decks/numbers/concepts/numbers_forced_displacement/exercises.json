@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "Most uprooted people are refugees in rich countries, and exile is short.",
+ "animation_todo": "A map with flows from a conflict zone: most stop inside the country, many in a neighbouring one, few further.",
+ "exercises": [
+  {
+   "id": "numbers_forced_displacement_internal",
+   "type": "qa",
+   "q": "Why is a family that flees to another town in its own country in a weaker legal position than one that crosses the border?",
+   "a": "They are not refugees, so their own government remains responsible for them.",
+   "why": "The Refugee Convention applies to people outside their country."
+  },
+  {
+   "id": "numbers_forced_displacement_neighbour",
+   "type": "qa",
+   "q": "Why do most refugees end up in neighbouring, often poorer, countries?",
+   "a": "They flee with little money to the nearest safe place and hope to return.",
+   "why": "Distance and cost matter, and wars are mostly in poorer regions."
+  },
+  {
+   "id": "numbers_forced_displacement_years",
+   "type": "qa",
+   "q": "Fleeing sounds like a brief emergency. Why do so many refugees stay abroad for years?",
+   "a": "Wars can last decades and few are offered permanent settlement elsewhere.",
+   "why": "Return waits on safety."
+  }
+ ]
+}

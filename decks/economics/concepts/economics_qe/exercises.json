@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Creating reserves to buy bonds must cause runaway inflation.",
+  "animation_todo": "Swap bonds for reserves and move rates. The learner watches asset prices, spending and central bank profits.",
+  "exercises": [
+    {
+      "id": "economics_qe-no-boom",
+      "type": "qa",
+      "q": "A central bank creates trillions and buys government bonds with it. Why need this not send shop prices soaring?",
+      "a": "The sellers swap bonds for money of about the same value, so they are not much richer and households get nothing directly. The effect on spending works mainly through cheaper long-term credit.",
+      "why": "In the 2010s huge purchases came with inflation below target. The case of 2020 to 2022 is disputed, because large government payments to households arrived at the same time."
+    },
+    {
+      "id": "economics_qe-who-gains",
+      "type": "qa",
+      "q": "A central bank says its bond buying is meant to help the whole economy. Why might someone who owns shares and a house gain most directly?",
+      "a": "Quantitative easing (QE) lowers long-term yields and pushes investors into other assets, which raises their prices. People who already own those assets become wealthier.",
+      "why": "Others may still benefit if cheaper credit protects jobs. How large each effect is remains debated."
+    },
+    {
+      "id": "economics_qe-qe-bill",
+      "type": "qa",
+      "q": "A central bank buys bonds paying very little interest, using new reserves. Years later, interest rates jump. Why does it start losing money?",
+      "a": "Its income from the old bonds stays low and fixed. The interest it pays banks on their reserves rises with the new rates, and can exceed that income.",
+      "why": "The US Federal Reserve and the Bank of England both booked large losses after 2022. So quantitative easing (QE) leaves a central bank exposed to the same rate risk as any holder of long bonds."
+    }
+  ]
+}

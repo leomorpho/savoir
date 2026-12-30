@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "A wildlife index down 70% means 70% of animals are gone.",
+ "animation_todo": "Several populations of different sizes. Shrink a small one and watch the average move as much as for a big one.",
+ "exercises": [
+  {
+   "id": "numbers_wildlife_index_rise",
+   "type": "qa",
+   "q": "An index reports a steep average decline while the total number of monitored animals rises. How?",
+   "a": "It averages each population's percentage change, so small collapses count fully.",
+   "why": "The average is not weighted by animals."
+  },
+  {
+   "id": "numbers_wildlife_index_typical",
+   "type": "qa",
+   "q": "Why can an average decline over half be true while most populations show no overall trend?",
+   "a": "A few very steep falls pull the average down.",
+   "why": "The typical case differs from the average."
+  },
+  {
+   "id": "numbers_wildlife_index_warn",
+   "type": "qa",
+   "q": "What can such an index still warn you about?",
+   "a": "Where steep declines cluster, such as freshwater life.",
+   "why": "It flags concentrated losses."
+  },
+  {
+   "id": "numbers_wildlife_index_weight",
+   "type": "qa",
+   "q": "Wild mammals are about 5% of mammal weight. What does that tell you about mammal species?",
+   "a": "Very little, since weight follows numbers and size of a few farmed kinds.",
+   "why": "Weight and species are different units."
+  }
+ ]
+}

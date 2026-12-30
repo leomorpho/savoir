@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Any big invention must have made ordinary people permanently richer.",
+  "animation_todo": "A plot of fixed size with a population that responds to food. The learner adds technology, a plague or a falling birth rate and watches income per head and numbers.",
+  "exercises": [
+    {
+      "id": "economics_malthusian_world-better-crop",
+      "type": "qa",
+      "q": "A village with a fixed amount of land learns to grow twice as much food. Why might its great-grandchildren eat no better than the villagers did before?",
+      "a": "With more food, more children survive and people marry earlier. The population grows while the land stays the same, so the extra harvest gets shared among more mouths until each person is back near the old level.",
+      "why": "The gain is real, and it shows up as a bigger village. Around the world up to 1500, places with better technology or land held more people without being measurably richer per head."
+    },
+    {
+      "id": "economics_malthusian_world-after-plague",
+      "type": "qa",
+      "q": "Plague and famine killed about half of England's people between 1300 and 1450. Why did the wages of those who survived buy much more than before?",
+      "a": "The same land was now shared among far fewer people. Workers were scarce, so they could bargain for more, and each one had better land to work with.",
+      "why": "This is the harsh logic of the trap: a catastrophe could raise living standards for survivors. The gain did not last. As the population recovered over the following century and a half, wages fell again."
+    },
+    {
+      "id": "economics_malthusian_world-two-locks",
+      "type": "qa",
+      "q": "A society invents one brilliant new technique, then nothing more for centuries, and families stay large. What would it take instead for people to get richer and stay richer?",
+      "a": "Improvements have to keep coming faster than the population grows, and families have to start having fewer children so that gains stop turning into extra people.",
+      "why": "A single leap is soon absorbed. Both changes arrived together only in the nineteenth century. How strict the trap was before then is debated, because some places enjoyed long spells of rising income."
+    }
+  ]
+}

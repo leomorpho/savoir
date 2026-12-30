@@ -1,0 +1,49 @@
+{
+  "format": "text/1",
+  "mistake": "Very high investment and rapid input growth can continue indefinitely at the same speed.",
+  "animation_todo": "Add workers, schooling and projects one at a time, each with smaller returns. The learner watches output, debt and household consumption.",
+  "exercises": [
+    {
+      "id": "economics_china_growth_model-two-track",
+      "type": "qa",
+      "q": "A planned economy wants to introduce markets without provoking a revolt. Why might letting farmers sell only their surplus at market prices be a clever first step?",
+      "a": "The state still gets its old quota, so those relying on it lose little, while farmers gain from producing more. Reform creates winners before it creates many losers.",
+      "why": "China ran old and new systems side by side and dealt with many weak state firms later. Running two prices for the same goods also invites corruption, so it is not free."
+    },
+    {
+      "id": "economics_china_growth_model-savers-pay",
+      "type": "qa",
+      "q": "Bank savers in China were long paid very little interest. Why did that matter for how much Chinese households as a whole could spend?",
+      "a": "Income that could have gone to savers stayed with borrowers, especially state firms and local governments, which used cheap loans to build. Households had less to spend, so investment ran high and consumption low.",
+      "why": "Low wages for migrant workers worked the same way. This fuelled rapid building, and it left consumption unusually low."
+    },
+    {
+      "id": "economics_china_growth_model-one-more-bridge",
+      "type": "qa",
+      "q": "A country's first motorways transformed trade, and it keeps building at the same furious pace for decades. Why can the same spending that once made it richer start to make it weaker?",
+      "a": "The most useful projects get done first. Later ones earn little, but the loans taken to build them still have to be repaid, so debt rises faster than income.",
+      "why": "China's property slump and heavy local government debt are signs of this, though plenty of its investment remains useful. How hard the landing will be is disputed."
+    },
+    {
+      "id": "economics_china_growth_model-limits",
+      "type": "qa",
+      "q": "An economy grows very fast mainly because more people take jobs, stay in school longer and invest more. Why should you expect that pace to slow even if nothing goes wrong?",
+      "a": "Those sources run out. Employment and schooling cannot rise forever, and each extra machine adds less than the last. Lasting fast growth would need better ways of using them.",
+      "why": "This was the argument drawn from East Asia's accounts in the 1990s. The measured size of productivity growth is disputed, so how ordinary it really was is not fully settled."
+    },
+    {
+      "id": "economics_china_growth_model-export-test",
+      "type": "qa",
+      "q": "South Korea's government helped favoured firms generously. Why might tying that help to export success have stopped it being wasted?",
+      "a": "Foreign buyers cannot be pressured into buying. Export figures show whether a firm can compete, so support can go to those that perform and be withdrawn from those that don't.",
+      "why": "Subsidies at home can keep weak firms alive for years. Whether state direction was essential to Korea's success or merely went along with it is still debated."
+    },
+    {
+      "id": "economics_china_growth_model-fewer-children",
+      "type": "qa",
+      "q": "Birth rates fell quickly in East Asia. Why could that alone raise income per head for a few decades, even if no worker became any better at the job?",
+      "a": "For a while a larger share of people were of working age, with fewer children to support, so there were more earners for each mouth. The boost fades as that large generation retires.",
+      "why": "One estimate credits this with up to about a third of East Asian growth. It is an opening that has to be used, since extra adults add little without work for them to do."
+    }
+  ]
+}

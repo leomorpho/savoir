@@ -1,0 +1,63 @@
+{
+ "format": "interactive/1",
+ "mistake": "A change in the count of poor people always means lives changed, and any sensible line would tell the same story.",
+ "exercises": [
+  {
+   "id": "numbers_poverty_line-report",
+   "type": "qa",
+   "task": "report",
+   "q": "The number of poor households in a past year is revised, though the year is over. How can that happen?",
+   "a": "The count is an estimate from a line, price comparisons and surveys. When any of them changes, the past is recalculated although nobody lived differently.",
+   "why": "A revision can push a household across the line without any change in what it earns or eats.",
+   "see": "Ten households are bars of daily income, and a line crosses them. You can move the line and switch between old and new price data. Households below the line turn red and are counted."
+  },
+  {
+   "id": "numbers_poverty_line-trend",
+   "type": "qa",
+   "task": "trend",
+   "q": "Using one poverty line, the count of poor households falls between two years. Could a different line, also applied to both years, show a rise?",
+   "a": "Yes. Some households may rise past a low line while others slip from just above a higher line to below it.",
+   "why": "A line only counts who is on each side. Where incomes move decides which line records gains or losses.",
+   "see": "Ten households are shown last year, then this year. You choose the line used in each year. Using one line for both shows a fall at one level and a rise at another."
+  },
+  {
+   "id": "numbers_poverty_line-standard",
+   "type": "mcq",
+   "q": "A very low world poverty line is built from the national lines of the poorest countries. What does being below it mostly mean?",
+   "options": [
+    "Living below what richer countries call a decent life",
+    "Being poor even by the standard of the poorest countries, a very low floor",
+    "Earning less than the average household in the world",
+    "Lacking a job, whatever the household consumes"
+   ],
+   "answer": 1,
+   "why": "The content of such a line comes from what low-income places judge is needed to get by."
+  },
+  {
+   "id": "numbers_poverty_line-compare",
+   "type": "mcq",
+   "q": "A new release shows 40 million poor last year. An older release showed 45 million the year before. What can you conclude?",
+   "options": [
+    "Poverty fell by 5 million",
+    "Poverty fell, though by less than 5 million",
+    "Little, until both years are read from the same release and line",
+    "Poverty rose, since newer figures are higher quality"
+   ],
+   "answer": 2,
+   "why": "Releases can differ in line, prices and surveys. The gap between them mixes method with change."
+  },
+  {
+   "id": "numbers_poverty_line-gap",
+   "type": "mcq",
+   "q": "A large country runs no household survey for many years. Why does that weaken a world poverty total?",
+   "options": [
+    "Its people are counted as not poor until a survey appears",
+    "The poverty line cannot be set without that country",
+    "Prices everywhere must be recalculated when it is missing",
+    "Its share must be modelled from other information, with more doubt"
+   ],
+   "answer": 3,
+   "why": "Gaps are filled by estimates. A later survey can change the figure for past years."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A policy that costs the public more than it gives its winners will soon be repealed.",
+  "animation_todo": "Spread the same total cost over few or many people and benefits likewise. The learner sees who finds it worth organising as each person's stake changes.",
+  "exercises": [
+    {
+      "id": "economics_concentrated_benefits-ten-dollars",
+      "type": "qa",
+      "q": "A rule costs each American about ten dollars a year and benefits a small set of sugar producers. Why can it survive even if consumers lose more in total than producers gain?",
+      "a": "No single consumer gains enough from repealing it to spend time fighting. Each producer has a great deal at stake, so producers organise and lobby.",
+      "why": "This is Mancur Olson's logic: what moves people is their own stake, and totals don't knock on a legislator's door. Food companies that buy lots of sugar have larger stakes and are a more likely source of opposition."
+    },
+    {
+      "id": "economics_concentrated_benefits-watchdog",
+      "type": "qa",
+      "q": "A new agency is set up to police an industry in the public's interest. Years later it seems to see things the industry's way. How could that happen without any bribes?",
+      "a": "The industry follows every decision closely, supplies information and objects when harmed. The public has a small stake in any one ruling and rarely turns up.",
+      "why": "George Stigler made this argument about regulation. It describes a pull on regulators and does not mean every one of them ends up serving the industry."
+    },
+    {
+      "id": "economics_concentrated_benefits-trucking-lost",
+      "type": "qa",
+      "q": "The United States removed many rules on trucking against the wishes of much of the industry. Does that sink the idea that small groups with big stakes shape policy?",
+      "a": "It sinks only the strong version, that they always win. As a tendency the idea survives: a big stake makes organising more likely and tilts outcomes, but other forces can outweigh it.",
+      "why": "The softer claim is useful because it tells you where to look for pressure. It is also harder to test, so a defender should say in advance what would count against it."
+    }
+  ]
+}

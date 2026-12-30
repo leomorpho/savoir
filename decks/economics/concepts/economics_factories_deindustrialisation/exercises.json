@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Any export industry can do for a poor economy what factories once did.",
+  "animation_todo": "Choose a factory or a software sector and set automation and market access. The learner sees how many jobs each creates.",
+  "exercises": [
+    {
+      "id": "economics_factories_deindustrialisation-escalator",
+      "type": "qa",
+      "q": "A poor country's people cannot afford to buy much. Why could a shoe factory there still grow to employ thousands, when a chain of hair salons would find it much harder?",
+      "a": "The factory can sell abroad, so it is not limited by what local people can spend. A haircut has to be sold where it is made.",
+      "why": "Manufacturing also takes workers with little schooling and tends to become more productive over time. Together these made it a route out of poverty that few services can match."
+    },
+    {
+      "id": "economics_factories_deindustrialisation-shorter-ladder",
+      "type": "qa",
+      "q": "Factory jobs in many developing countries have started shrinking while those countries are still fairly poor. What might cause that, when rich countries got much further first?",
+      "a": "Modern factories need fewer workers for the same output, and China and a few other big exporters already supply much of the world. A newcomer has less room to expand and hire.",
+      "why": "Jobs in factories fall in every country eventually, as spending moves to services. The new thing is how early it happens. The share of blame between technology and trade is hard to separate."
+    },
+    {
+      "id": "economics_factories_deindustrialisation-software-hope",
+      "type": "qa",
+      "q": "A government says software exports will do for its economy what textile mills once did for others. What is the main reason for doubt?",
+      "a": "Software can bring in a lot of money while hiring relatively few, mostly well educated people. Mills could absorb huge numbers with little schooling.",
+      "why": "Some economists think tradable services could still carry much of the load, through their spending and spread of skills. It is an open question, since the large countries that got rich in the past mostly went through factories first."
+    }
+  ]
+}

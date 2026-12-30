@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "If one pollution problem was solved, others will be solved the same way, or pollution can only fall if the economy shrinks.",
+ "animation_todo": "A pollutant card with toggles for number of sources, substitutes and visible harm, and a chance of success.",
+ "exercises": [
+  {
+   "id": "numbers_solved_problems_slow_heal",
+   "type": "qa",
+   "q": "A ban on ozone-destroying chemicals worked, yet the ozone hole heals slowly. Why?",
+   "a": "The chemicals survive for decades in the air. Those already released keep destroying ozone long after new releases have largely stopped.",
+   "why": "A stock of pollutant lingers."
+  },
+  {
+   "id": "numbers_solved_problems_co2_hard",
+   "type": "qa",
+   "q": "Why is CO2 much harder than lead in petrol or ozone chemicals?",
+   "a": "It comes from nearly all fossil use and its harm is delayed and spread.",
+   "why": "The easy conditions are missing."
+  },
+  {
+   "id": "numbers_solved_problems_growth",
+   "type": "qa",
+   "q": "Someone says pollution can only fall if the economy shrinks. What does the clean-up of air in rich countries suggest?",
+   "a": "Cleaner fuels and filters can cut pollution while the economy grows.",
+   "why": "Substitution breaks the link."
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "format": "interactive/1",
+ "mistake": "Cutting emissions enough to slow the rise is the same as stopping it.",
+ "exercises": [
+  {
+   "id": "numbers_carbon_budget-keep",
+   "type": "qa",
+   "task": "keep",
+   "q": "A temperature limit allows only a certain total of CO2. What makes one plan fit within it while another does not?",
+   "a": "The sum of everything emitted: how soon the cuts start and how deep they go. Later or smaller cuts use more of the fixed total.",
+   "why": "Warming follows the running total, so the path matters only through the amount it adds up to.",
+   "see": "Each decade's emissions pile into a running total next to a budget line. You choose how deep to cut and whether to start now or later."
+  },
+  {
+   "id": "numbers_carbon_budget-stop",
+   "type": "qa",
+   "task": "stop",
+   "q": "What has to happen to emissions for the temperature to stop rising, and what else does a budget require?",
+   "a": "Net emissions must reach about zero. The total emitted before then must also stay within the budget, so later cuts leave less room.",
+   "why": "Any remaining net emissions keep adding to the total that sets the warming.",
+   "see": "Columns show six decades of emissions that add into one total, with a budget line and a warming marker. You choose the depth and start of the cut."
+  },
+  {
+   "id": "numbers_carbon_budget-netzero",
+   "type": "mcq",
+   "q": "A region reports net zero although some of its factories still emit CO2. How can both be true?",
+   "options": [
+    "What is still emitted is matched by removing the same amount",
+    "Factory emissions do not count toward warming",
+    "Net zero means emissions have stopped rising",
+    "Emissions from industry are absorbed by the sea automatically"
+   ],
+   "answer": 0,
+   "why": "Net zero is a balance between what is added and what is removed."
+  },
+  {
+   "id": "numbers_carbon_budget-halve",
+   "type": "mcq",
+   "q": "Emissions are halved and then held for a century. What happens to warming from CO2?",
+   "options": [
+    "It stops soon after the halving",
+    "It keeps rising, more slowly",
+    "It falls back toward the start",
+    "It rises faster, since sinks vanish"
+   ],
+   "answer": 1,
+   "why": "Each year still adds to the total, only at half the pace."
+  },
+  {
+   "id": "numbers_carbon_budget-delay",
+   "type": "mcq",
+   "q": "Two countries end at the same low emission level. One cuts early and the other waits. Which has added more to warming?",
+   "options": [
+    "Neither, since they end at the same level",
+    "The early one, since its cuts lasted longer",
+    "The waiting one, since it emitted more in total",
+    "It depends only on the final year's emissions"
+   ],
+   "answer": 2,
+   "why": "The area under the whole path counts, not where it ends."
+  }
+ ]
+}

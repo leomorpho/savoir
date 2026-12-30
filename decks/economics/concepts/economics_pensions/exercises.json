@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Contributions sit in an account waiting for each worker, or saving alone escapes ageing.",
+  "animation_todo": "Change workers per retiree and the four levers. The learner compares pay-as-you-go and funded output claims.",
+  "exercises": [
+    {
+      "id": "economics_pensions-where-is-money",
+      "type": "qa",
+      "q": "A worker has paid into a state pension for thirty years and assumes her money is set aside for her. In a typical pay as you go system, where has it gone?",
+      "a": "It was mostly paid out to people who were retired at the time. Her own pension will depend on what workers are paying when she retires.",
+      "why": "Some systems hold a buffer fund, but not a pot holding what each person paid. This is why the number and pay of future workers matter so much."
+    },
+    {
+      "id": "economics_pensions-four-levers",
+      "type": "qa",
+      "q": "A country has fewer workers for each retiree every year. A minister promises to keep pensions, pension age and contributions exactly as they are. What is left to adjust?",
+      "a": "Only the number of workers: more migration, or more women and older people in jobs. Otherwise one of the three promises has to give, or the gap is borrowed.",
+      "why": "Faster growth in pay per worker would also ease the strain, though it cannot be ordered up. Borrowing delays the choice and passes it to later taxpayers."
+    },
+    {
+      "id": "economics_pensions-savings-escape",
+      "type": "qa",
+      "q": "Suppose everyone saved for their own retirement in funds instead of relying on younger taxpayers. Why would an ageing society still not be off the hook?",
+      "a": "Retirees live on goods and services made at the time. If few people are working, savings buy claims on a smaller output, and returns may suffer.",
+      "why": "Funded saving does differ: what each person gets depends on market returns and on how long they live, so individuals carry more of the risk."
+    }
+  ]
+}

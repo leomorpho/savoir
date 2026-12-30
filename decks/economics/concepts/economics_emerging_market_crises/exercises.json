@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A country with a balanced budget cannot face a currency crisis.",
+  "animation_todo": "Add dollar debt and lenders leaving. The learner adds reserves and local-currency borrowing.",
+  "exercises": [
+    {
+      "id": "economics_emerging_market_crises-debt-swells",
+      "type": "qa",
+      "q": "A company earns in its local currency and has borrowed in dollars. Its sales are steady, but the currency suddenly loses half its value. Why could it go bankrupt?",
+      "a": "Each dollar now costs twice as much local money, so the debt has doubled in the terms it earns. Its income has not changed, so it may be unable to pay.",
+      "why": "When many firms and banks are in the same position, their failures push the currency down further. A weak currency can help exporters, but it crushes anyone who owes dollars."
+    },
+    {
+      "id": "economics_emerging_market_crises-sound-budget",
+      "type": "qa",
+      "q": "Before 1997 Thailand and South Korea had government budgets in good shape. Why did that not protect them from a severe crisis?",
+      "a": "The danger sat with private firms and banks that had borrowed short-term in dollars. When lenders stopped renewing and currencies fell, those debts became unpayable.",
+      "why": "The usual story of a currency crisis blames a spendthrift government. That fits some cases, but looking only at the budget would have missed this one."
+    },
+    {
+      "id": "economics_emerging_market_crises-never-again",
+      "type": "qa",
+      "q": "After the 1997 crisis, several Asian governments piled up huge stores of dollars instead of spending them at home. Why might that make sense?",
+      "a": "The reserves act as self-insurance. If foreign money suddenly leaves, the country can meet the demand for dollars itself instead of turning to the International Monetary Fund (IMF) and accepting its terms.",
+      "why": "Another reading is that buying dollars also kept their currencies cheap, which helped exporters. Both motives may have been at work, and economists disagree on the balance."
+    }
+  ]
+}

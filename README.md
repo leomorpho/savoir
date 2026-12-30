@@ -21,6 +21,11 @@ They still work like Anki. The first time you see a card, it shows a one-page le
 
 All 230 software cards work as text. The first four decks also include interactive models on all 112 cards.
 
+| World deck | What you learn | State |
+|---|---|---|
+| [Economics](decks/economics) | how prices, money, growth, work, housing and investing work, and what people get wrong about them | 8 hands-on cards, 97 text cards |
+| [Numbers](decks/numbers) | how to read figures about people, health, income, energy, nature and climate | 8 hands-on cards, 69 text cards |
+
 [Music](decks/music) has 320 cards in seven subjects. Compare voicings on playable keyboards, practise 2,000 listening prompts and read staff notation. The [music build](decks/music#build) needs a local media library.
 
 ## Get a deck

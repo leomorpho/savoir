@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A long expansion is overdue for a recession, or one miss proves a forecaster useless.",
+  "animation_todo": "Draw many years with random shocks and a reacting policy. The learner sees probabilities only make sense over many runs.",
+  "exercises": [
+    {
+      "id": "economics_recession_forecasts-forecast-undoes",
+      "type": "qa",
+      "q": "Suppose a perfectly trusted forecaster announces that a recession will begin exactly one year from today. Why would the announcement itself make it hard to be right?",
+      "a": "Firms and households would react at once by cutting spending, and policymakers would try to head it off. The slump might start early, shrink or never happen.",
+      "why": "A weather forecast does not change the weather, but an economic forecast can change behaviour. That is only part of the story: many recessions also begin with shocks nobody could have timed."
+    },
+    {
+      "id": "economics_recession_forecasts-old-boom",
+      "type": "qa",
+      "q": "A country's economy has grown for ten years straight, and a commentator says a recession is now overdue. What is wrong with that reasoning?",
+      "a": "An expansion does not wear out with age. In postwar American data, a long one was no more likely to end in any given month than a short one. Something has to knock it over.",
+      "why": "It feels right because we think of growth as a cycle with a rhythm. A long expansion may still have built up risks such as heavy borrowing, but those are the things to look for, not the age."
+    },
+    {
+      "id": "economics_recession_forecasts-two-in-three",
+      "type": "qa",
+      "q": "In late 2022 many economists put the odds of an American recession within a year at about two in three. None came. Why does that alone not show they reasoned badly?",
+      "a": "A two in three chance leaves one in three that nothing happens. A probability can only be judged over many calls, by whether such events happen about as often as claimed.",
+      "why": "The longer record is less kind: forecasters have missed nearly all the recessions that did happen. So one miss proves little, while a pattern of misses says a lot."
+    }
+  ]
+}

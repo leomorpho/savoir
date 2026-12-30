@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "Any loss of trees is deforestation, and a neutral net figure means nothing was lost.",
+ "animation_todo": "A forest tile map: cut, burn or replant tiles, and watch three different counters.",
+ "exercises": [
+  {
+   "id": "numbers_deforestation_fire",
+   "type": "qa",
+   "q": "Satellite tree-cover loss jumps one year and falls the next. Why might neither swing say much about clearing?",
+   "a": "Loss includes fires, which vary from year to year.",
+   "why": "Canopy loss is not all conversion."
+  },
+  {
+   "id": "numbers_deforestation_yields",
+   "type": "qa",
+   "q": "Why might better yields and less food demand still leave part of tropical clearing?",
+   "a": "Much cleared land was burned, abandoned or held, not used for crops.",
+   "why": "Demand is only part of the story."
+  },
+  {
+   "id": "numbers_deforestation_net",
+   "type": "qa",
+   "q": "A country clears old forest and plants the same area elsewhere. What can its net figure hide?",
+   "a": "Young planted forest is not the same as the old forest removed.",
+   "why": "Net numbers cancel unlike things."
+  }
+ ]
+}

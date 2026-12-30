@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A low unemployment rate means nearly everyone who could work is working.",
+  "animation_todo": "Workers move between employed, searching, idle on payroll and not looking. The learner moves them and compares the unemployment rate with the employment share.",
+  "exercises": [
+    {
+      "id": "economics_unemployment_hides-gave-up-looking",
+      "type": "qa",
+      "q": "A town loses its main factory. A year later the unemployment rate is back to normal, yet almost nobody new has been hired. How can both be true?",
+      "a": "People who stopped looking for work are no longer counted as unemployed. They leave both sides of the fraction, so the rate can fall without anyone finding a job.",
+      "why": "The share of working-age people who have jobs catches this, because it counts them whether or not they are searching. Among American men in their prime, the share working or looking has slid for decades, and the headline rate does not show it."
+    },
+    {
+      "id": "economics_unemployment_hides-same-blow-two-numbers",
+      "type": "qa",
+      "q": "In spring 2020 Germany and the United States both saw work collapse. American unemployment leapt while German unemployment barely moved. What was Germany's number not showing?",
+      "a": "Millions were working few hours or none but stayed on their employer's books, with the state paying part of their wages. They did not count as unemployed.",
+      "why": "The scheme is called Kurzarbeit. The lost work was real in both countries, but it showed up in different places, so comparing unemployment rates alone would mislead you."
+    },
+    {
+      "id": "economics_unemployment_hides-speed-limit",
+      "type": "qa",
+      "q": "A central bank decides unemployment has fallen to the lowest safe level and raises interest rates to head off inflation. What is the risk in trusting that level?",
+      "a": "The level cannot be observed, only estimated, and the estimate can easily be off by a point or more. The bank may be stopping job growth while there is still room.",
+      "why": "In 2019 American unemployment ran below what many had thought safe and inflation did not pick up. Whether the safe level had fallen or inflation had simply become less sensitive is still argued."
+    }
+  ]
+}

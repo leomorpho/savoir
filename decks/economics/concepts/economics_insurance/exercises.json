@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A study showing no clear blood pressure change shows insurance does nothing.",
+  "animation_todo": "Let people join or leave as price tracks the average cost. The learner adds a mandate and sees the spiral stop.",
+  "exercises": [
+    {
+      "id": "economics_insurance-spiral",
+      "type": "qa",
+      "q": "An employer's generous health plan gets a price rise, and soon the price rises again and again until nobody buys it. What could drive that spiral?",
+      "a": "Each rise pushes out the healthiest members, who gain least from staying. Those left cost more on average, so the price has to rise again.",
+      "why": "Requiring everyone to join, or spreading the cost across a whole workforce, stops the exit. The price is that some people pay for more cover than they would choose."
+    },
+    {
+      "id": "economics_insurance-no-change",
+      "type": "qa",
+      "q": "A study gives some people health insurance by lottery and, two years later, finds no clear change in their blood pressure. Why not conclude that insurance does nothing for health?",
+      "a": "A modest effect can be too small for that study to detect, and two years is short. The same study found less depression and far fewer crushing medical bills.",
+      "why": "Larger studies of American public insurance expansions found fewer deaths. How much the extra care is worth compared with its cost is still argued."
+    },
+    {
+      "id": "economics_insurance-free-care",
+      "type": "qa",
+      "q": "When care is completely free, people use noticeably more of it. Why does that alone not tell us whether charging patients is a good idea?",
+      "a": "It depends on whether the extra care helps. In one large experiment average health differed little, but poorer and sicker people gained from free care.",
+      "why": "Charges can deter useful visits as well as needless ones, since patients cannot always tell which is which. Where to set them involves health, money and fairness."
+    }
+  ]
+}

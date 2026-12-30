@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Something already owned, or given without a bill, costs nothing to use.",
+  "animation_todo": "Assign one plot, one worker and one week to competing uses. The learner picks a use and sees the best forgone one appear as its cost, while adding more weak alternatives leaves the cost unchanged.",
+  "exercises": [
+    {
+      "id": "economics_opportunity_cost-owned-land",
+      "type": "qa",
+      "q": "A family owns a shop building outright and says running their café there costs no rent. What is missing?",
+      "a": "The rent another tenant would pay, or what selling and investing the money would earn. Using the building gives that up.",
+      "why": "Ownership removes the bill, not the alternative. The café should earn enough to beat the best other use."
+    },
+    {
+      "id": "economics_opportunity_cost-free-time",
+      "type": "qa",
+      "q": "A free concert requires three hours of queueing. Two people value the concert equally. Why can it be a good deal for one and a bad one for the other?",
+      "a": "Their three hours have different alternative uses. One gives up paid work or urgent care, the other little.",
+      "why": "The price is zero for both, but the cost is what each forgoes."
+    },
+    {
+      "id": "economics_opportunity_cost-best-not-sum",
+      "type": "qa",
+      "q": "A manager adds up the value of four other projects the same team could have done and calls the total the cost of the chosen one. Why is that wrong?",
+      "a": "The team could only have done one of them. The cost is the value of the best single alternative forgone.",
+      "why": "Adding mutually exclusive options counts benefits that could never have been had together."
+    }
+  ]
+}

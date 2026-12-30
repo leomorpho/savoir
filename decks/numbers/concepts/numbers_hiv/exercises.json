@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "A rising number of people with a disease means the fight is failing.",
+ "animation_todo": "A tank of living patients with new infections flowing in and deaths flowing out. Turn treatment on and watch the level rise.",
+ "exercises": [
+  {
+   "id": "numbers_hiv_rising",
+   "type": "qa",
+   "q": "More people live with HIV than ever. Why can that be a good sign?",
+   "a": "Treatment keeps them alive for decades, while deaths and new infections fall.",
+   "why": "The total is a stock fed by new cases and drained by deaths."
+  },
+  {
+   "id": "numbers_hiv_protect",
+   "type": "qa",
+   "q": "Drugs do not cure HIV. How can treating one person protect others?",
+   "a": "Suppressing the virus below detection stops sexual transmission.",
+   "why": "An undetectable virus is not passed on sexually."
+  },
+  {
+   "id": "numbers_hiv_funding",
+   "type": "qa",
+   "q": "Money stops for a childhood vaccine drive and an HIV treatment programme together. Why is the HIV gain lost faster?",
+   "a": "Vaccinated children stay protected, but the drugs only work while taken.",
+   "why": "Treatment is ongoing. Vaccination is lasting."
+  }
+ ]
+}

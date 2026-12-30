@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "Switching a factory's energy to renewables makes its product clean.",
+ "animation_todo": "A kiln with two smoke sources: fuel and rock. Swap the fuel and watch only one stream vanish.",
+ "exercises": [
+  {
+   "id": "numbers_hard_to_clean_wind_cement",
+   "type": "qa",
+   "q": "A kiln now runs on wind power. Why should a buyer still expect a large carbon footprint?",
+   "a": "Heating limestone releases carbon dioxide from the rock itself.",
+   "why": "Process emissions remain."
+  },
+  {
+   "id": "numbers_hard_to_clean_coke",
+   "type": "qa",
+   "q": "Why is another heat source for a blast furnace not enough to make its steel clean?",
+   "a": "The coke also pulls oxygen from the ore, releasing carbon dioxide.",
+   "why": "The chemical job needs another way."
+  },
+  {
+   "id": "numbers_hard_to_clean_scrap",
+   "type": "qa",
+   "q": "Scrap steel is much cleaner. Why can't the world make all steel that way now?",
+   "a": "Too little scrap exists, since most steel is still in use.",
+   "why": "Old stock was smaller than current demand."
+  },
+  {
+   "id": "numbers_hard_to_clean_feedstock",
+   "type": "qa",
+   "q": "Factories get all heat from clean electricity. Why might plastics still depend on fossil fuels?",
+   "a": "Oil and gas supply the material itself, not only heat.",
+   "why": "Fossil fuels can be ingredients."
+  }
+ ]
+}

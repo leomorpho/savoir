@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "A world trend describes what is happening everywhere.",
+ "animation_todo": "A stack of regions making up world poverty. Remove one region and watch the shape of the fall change.",
+ "exercises": [
+  {
+   "id": "numbers_poverty_long_fall_china",
+   "type": "qa",
+   "q": "A speaker credits a set of global policies after 1981 for lifting people everywhere. What happens to the story without China?",
+   "a": "It weakens, since outside China the count rose until about 2000.",
+   "why": "One country accounts for much of the fall."
+  },
+  {
+   "id": "numbers_poverty_long_fall_stall",
+   "type": "qa",
+   "q": "World extreme poverty plunged and then almost stopped. What shifted under the average?",
+   "a": "Asia's fast-growing countries ran out of extremely poor people.",
+   "why": "The remainder live where rates stay flat."
+  },
+  {
+   "id": "numbers_poverty_long_fall_flat",
+   "type": "qa",
+   "q": "A region's share of extreme poverty is unchanged for ten years. How can things be getting worse in one sense?",
+   "a": "With a growing population the same share means more people.",
+   "why": "Rates and counts can move differently."
+  },
+  {
+   "id": "numbers_poverty_long_fall_commons",
+   "type": "qa",
+   "q": "A village loses common land for fuel and grazing, and people take small cash wages. Why might an income chart show progress?",
+   "a": "Free food and fuel were barely counted, while new cash is.",
+   "why": "A money measure misses what has no price."
+  }
+ ]
+}

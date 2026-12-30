@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "Growing more food requires proportionally more land, and a low yield shows poor soil.",
+ "animation_todo": "A field whose harvest rises with seed, water and fertiliser. A second field appears or not depending on a price lever.",
+ "exercises": [
+  {
+   "id": "numbers_yields_tripled",
+   "type": "qa",
+   "q": "World grain output multiplied since the early 1960s while harvested land grew only a little. Explain what made that possible and why it says little about soil alone.",
+   "a": "Each hectare came to produce far more through better seed, fertiliser, irrigation, pest control and machines. Gaps between places mostly track access to these, which can change.",
+   "why": "Yield, not area, carried the growth."
+  },
+  {
+   "id": "numbers_yields_gap",
+   "type": "qa",
+   "q": "A maize field yields five times less than one in another country. Why not conclude the soil is poor?",
+   "a": "Most of the gap usually tracks inputs, water control, roads and credit.",
+   "why": "Missing inputs can change."
+  },
+  {
+   "id": "numbers_yields_gas",
+   "type": "qa",
+   "q": "A conflict makes natural gas prices soar, and later bread costs more. What links them?",
+   "a": "Nitrogen fertiliser is mostly made with hydrogen from natural gas.",
+   "why": "A raw input price passes down the chain."
+  },
+  {
+   "id": "numbers_yields_forest",
+   "type": "qa",
+   "q": "Farmers by a forest get far bigger harvests. When could the forest be more at risk?",
+   "a": "When bigger harvests make each cleared field more profitable and land rules allow more clearing. If demand for food is fixed, they can instead spare land.",
+   "why": "Efficiency can increase use of a resource."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Adding lanes permanently solves congestion.",
+  "animation_todo": "Widen a road or charge entry and watch trip demand adapt.",
+  "exercises": [
+    {
+      "id": "economics_congestion_pricing-jam-returns",
+      "type": "qa",
+      "q": "A city widens its worst highway, and drivers enjoy a fast commute. Some years later it is jammed again. Why does the extra space not stay empty?",
+      "a": "Rush-hour road space is free, so the delay is what holds people back. A wider road cuts the delay, which draws new trips and new drivers until the queue is costly again.",
+      "why": "The traffic comes from residents driving more, businesses shipping more by road and people moving in. The delay had been holding those trips back."
+    },
+    {
+      "id": "economics_congestion_pricing-price-works",
+      "type": "qa",
+      "q": "A new lane and a rush-hour charge both aim to thin out traffic. Why can the charge succeed where the lane tends to fail?",
+      "a": "The lane lowers the cost of driving in time, which invites more trips. The charge adds a cost that does not go away as the road empties, so some drivers change their time, route or mode.",
+      "why": "Without a charge, road space goes to whoever will sit in the queue. With one, it goes to those who value the trip most. Stockholm and New York saw less traffic into their charged zones."
+    },
+    {
+      "id": "economics_congestion_pricing-vote-flip",
+      "type": "qa",
+      "q": "A city's residents mostly oppose a charge for driving into the centre. After a trial run, a vote there keeps it. What could make people change their minds?",
+      "a": "Before the trial, people can picture the fee clearly but not the faster streets. Living with it lets them weigh what they pay against what they actually get.",
+      "why": "This happened in Stockholm, where opinion moved toward support after the trial. The reason offered here is a likely one. One city's experience does not guarantee the same turn everywhere."
+    }
+  ]
+}

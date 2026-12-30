@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A struggling region just needs people to leave, or any subsidy that adds local jobs helps.",
+  "animation_todo": "Move people or subsidise a zone and track neighbouring areas.",
+  "exercises": [
+    {
+      "id": "economics_left_behind_places-why-not-move",
+      "type": "qa",
+      "q": "A town's main employer has closed and a booming city a few hundred miles away is hiring. Why might many residents stay anyway, without being foolish?",
+      "a": "City rents may eat the higher pay, especially for jobs that need no degree. Family, friends and a home that is hard to sell are real costs of leaving.",
+      "why": "The old expectation that people would move and even things out has weakened. That is what revived the argument for helping places directly."
+    },
+    {
+      "id": "economics_left_behind_places-across-the-line",
+      "type": "qa",
+      "q": "A government gives tax breaks to firms inside a struggling zone, and jobs there go up. Why might the country have gained nothing?",
+      "a": "Firms may simply have moved jobs in from just outside the zone to collect the break. Local numbers rise while the total stays about the same.",
+      "why": "This has been seen in some zone schemes but not all. To judge one, you need to look at neighbouring areas and at whether residents got the work."
+    },
+    {
+      "id": "economics_left_behind_places-what-sticks",
+      "type": "qa",
+      "q": "Two poor regions receive similar development money, and only one grows noticeably faster. What might explain the difference?",
+      "a": "One may be better able to use it, with the skills and institutions to turn funds into projects and firms. Money alone does not guarantee that.",
+      "why": "Evidence on European regional funds points this way. It creates an awkward problem, since the places most in need may be the least able to absorb help."
+    }
+  ]
+}

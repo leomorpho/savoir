@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A country or person that is better at everything has nothing to gain from trading.",
+  "animation_todo": "Set each partner's output per hour for two goods. The learner shifts hours between them and sees total output rise when each specialises by lower opportunity cost, even if one is better at both.",
+  "exercises": [
+    {
+      "id": "economics_comparative_advantage-better-at-both",
+      "type": "qa",
+      "q": "One country can make both wine and cloth with fewer workers than its neighbour. Why might it still import cloth?",
+      "a": "Making cloth costs it more forgone wine than it costs the neighbour. Buying cloth with wine gets more of both.",
+      "why": "Absolute skill does not decide who should produce what. Relative sacrifice does."
+    },
+    {
+      "id": "economics_comparative_advantage-identical-costs",
+      "type": "qa",
+      "q": "Two producers give up exactly the same amount of one good to make another. What gain remains from specialising on comparative advantage?",
+      "a": "None from differences in cost. Other gains, such as scale or variety, would need their own argument.",
+      "why": "Comparative advantage rests on differing opportunity costs."
+    },
+    {
+      "id": "economics_comparative_advantage-two-services",
+      "type": "qa",
+      "q": "In a day, Ana can translate six pages or design six layouts. Ben can translate two pages or design four layouts. Ana is faster or equal at both, and both jobs can be split. Who should shift toward which work, and why?",
+      "a": "Ben toward layouts and Ana toward translation. A translated page costs Ben two layouts but costs Ana only one, so Ben gives up less translation for each layout.",
+      "why": "Specialisation follows the lower opportunity cost, even when one person is at least as fast at everything. Moving work this way can raise the output of both."
+    }
+  ]
+}

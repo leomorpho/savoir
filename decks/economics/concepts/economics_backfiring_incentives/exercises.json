@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A reward or fine changes only the behaviour its designer had in mind.",
+  "animation_todo": "Set a rule and its measured target. The learner picks a cheap response, and sees the measure improve while the real goal stays or worsens.",
+  "exercises": [
+    {
+      "id": "economics_backfiring_incentives-second-car",
+      "type": "qa",
+      "q": "From 1989 Mexico City kept each car off the road one day a week to clean the air. Why might that add dirty cars to the city?",
+      "a": "A household that must drive daily can get a second car with a different plate. A cheap old one does the job and may pollute more than the first.",
+      "why": "The study of this ban found no sign of cleaner air. The designer counted cars resting on a given day and missed what families would do to keep driving."
+    },
+    {
+      "id": "economics_backfiring_incentives-late-parents",
+      "type": "qa",
+      "q": "In the late 1990s, some day-care centres in Israel started fining parents for late pick-up, and lateness went up. How can a penalty encourage the thing it punishes?",
+      "a": "Before the fine, being late meant imposing on a teacher and feeling bad. The fine turned it into a service with a price, which parents could buy without guilt.",
+      "why": "Lateness stayed high after the fine was removed, so the old feeling did not simply return. It was a small study, and it does not show that every fine backfires."
+    },
+    {
+      "id": "economics_backfiring_incentives-rat-tails",
+      "type": "qa",
+      "q": "A colonial city wants fewer rats and pays for every tail brought in. What would make officials start seeing tailless rats running around?",
+      "a": "Catchers earn from tails, so a live rat without one can breed more paying tails. The reward was for a token of the goal, which can be had without the goal.",
+      "why": "This happened in Hanoi. Any measured stand-in, a test score or a waiting time, invites effort to move the number while the real aim stays put."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "If solar is cheapest per unit, a grid made of solar must be the cheapest grid.",
+ "animation_todo": "A day of demand with solar peaking at noon. Add storage, lines and backup and watch the cost and gaps.",
+ "exercises": [
+  {
+   "id": "numbers_grid_cost_solar_only",
+   "type": "qa",
+   "q": "A voter reasons that solar is cheapest per unit, so an all-solar grid is cheapest. What is wrong?",
+   "a": "It ignores the storage, backup or lines needed for nights and dull weeks.",
+   "why": "One plant's price is not the system's cost."
+  },
+  {
+   "id": "numbers_grid_cost_negative",
+   "type": "qa",
+   "q": "Why might electricity have a price below zero on a sunny day?",
+   "a": "Supply swamps demand, and some producers find stopping costlier than paying.",
+   "why": "Power must be used or stored at once."
+  },
+  {
+   "id": "numbers_grid_cost_still_week",
+   "type": "qa",
+   "q": "Why is a cold, still winter week awkward for a mostly wind and solar grid?",
+   "a": "Backup is needed yet sits idle most of the year and must still be paid for.",
+   "why": "Rare gaps are expensive to cover."
+  }
+ ]
+}

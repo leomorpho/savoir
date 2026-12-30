@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "Life expectancy says how long a typical person lives, so a figure of 35 means adults were old at 30.",
+ "animation_todo": "Survival curves with the average marked. Add deaths at age 2 or age 80 and compare how far the marker moves.",
+ "exercises": [
+  {
+   "id": "numbers_life_expectancy_snapshot_museum",
+   "type": "qa",
+   "q": "A sign says an ancient town had life expectancy of 35. A visitor says someone aged 30 was nearly old. What is wrong?",
+   "a": "Many child deaths pull the average down, while survivors could live much longer.",
+   "why": "An average at birth is not an age at which adults die."
+  },
+  {
+   "id": "numbers_life_expectancy_snapshot_babies",
+   "type": "qa",
+   "q": "A country's figure is 73 and health care keeps improving. Why will babies born this year probably average more?",
+   "a": "They will face the death rates of later years, not this year's.",
+   "why": "The snapshot freezes this year's risks for a whole life."
+  },
+  {
+   "id": "numbers_life_expectancy_snapshot_us_gap",
+   "type": "qa",
+   "q": "A country lags peers in life expectancy, but its 80-year-olds do as well as anyone's. Where is the gap mainly?",
+   "a": "In deaths at younger ages, such as before 65.",
+   "why": "Midlife deaths remove many years each."
+  },
+  {
+   "id": "numbers_life_expectancy_snapshot_pandemic",
+   "type": "qa",
+   "q": "A pandemic cuts world life expectancy by almost two years, and soon it is back. How?",
+   "a": "It summarises one year's death rates, which returned to normal.",
+   "why": "Nobody's personal lifespan was shortened by that amount."
+  }
+ ]
+}

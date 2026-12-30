@@ -1,0 +1,63 @@
+{
+ "format": "interactive/1",
+ "mistake": "Recycling everything we throw away would end the need for new raw material.",
+ "exercises": [
+  {
+   "id": "numbers_recycling_limits-share",
+   "type": "qa",
+   "task": "share",
+   "q": "In a growing economy, what decides how much of current production old scrap can supply?",
+   "a": "How much was built when today's scrap was made, set by growth and product life, and how much of it is recovered.",
+   "why": "Longer lives reach further back to smaller output. Losses in recovery cut what returns.",
+   "see": "Bars show what earlier periods built. You choose how long products last and how much is recovered. Scrap, losses and new ore flow toward what is needed now."
+  },
+  {
+   "id": "numbers_recycling_limits-ore",
+   "type": "qa",
+   "task": "ore",
+   "q": "A country recovers all of its steel scrap but is still building new towns. Why does it still need ore?",
+   "a": "Today's scrap was made when output was smaller than now. Growth adds more to the stock than the old products give back.",
+   "why": "Full recovery closes the gap only when the stock stops growing and early products retire.",
+   "see": "Bars show what earlier periods built. You change whether production grows or stays steady, and how much scrap is recovered. New ore fills whatever the returning scrap cannot."
+  },
+  {
+   "id": "numbers_recycling_limits-regions",
+   "type": "mcq",
+   "q": "One region built most of its buildings recently and another has a very old stock. Both recover scrap equally well. Which gets a larger share of its new metal from scrap?",
+   "options": [
+    "The recent one, since new buildings are easier to recycle",
+    "Both, since equal recovery gives equal shares",
+    "The older one, since more of its stock is ready to retire",
+    "The recent one, since it built more in total"
+   ],
+   "answer": 2,
+   "why": "Scrap supply follows what was built long ago."
+  },
+  {
+   "id": "numbers_recycling_limits-wrapper",
+   "type": "mcq",
+   "q": "A clean metal can often becomes good new metal, while a mixed plastic wrapper usually does not become a wrapper again. Why?",
+   "options": [
+    "Plastics are thrown away less often than cans",
+    "Metal cans are always sorted by hand",
+    "Plastic cannot be melted at all",
+    "Mixed materials and dirt leave the plastic in a lower grade"
+   ],
+   "answer": 3,
+   "why": "Recycling keeps value when material stays clean and pure."
+  },
+  {
+   "id": "numbers_recycling_limits-lifetime",
+   "type": "mcq",
+   "q": "A town makes its products last twice as long while its output keeps rising. What happens to the share of new material that scrap can supply for a time?",
+   "options": [
+    "It can fall, since today's returns come from further back",
+    "It rises, since longer life means less waste",
+    "It stays the same, since recovery is unchanged",
+    "It becomes complete, since nothing is thrown away"
+   ],
+   "answer": 0,
+   "why": "Longer lives still save material overall, but they delay scrap from the growing stock."
+  }
+ ]
+}

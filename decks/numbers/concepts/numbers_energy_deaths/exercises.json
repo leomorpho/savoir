@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "The source with the most frightening accidents is the most dangerous.",
+ "animation_todo": "Deaths per unit of electricity as stacked bars, with accident and daily-pollution parts.",
+ "exercises": [
+  {
+   "id": "numbers_energy_deaths_town",
+   "type": "qa",
+   "q": "A town prefers coal to nuclear because nuclear accidents frighten people. What is left out?",
+   "a": "Coal harms people every day through its smoke.",
+   "why": "Routine harm can outweigh rare accidents."
+  },
+  {
+   "id": "numbers_energy_deaths_fukushima",
+   "type": "qa",
+   "q": "After Fukushima, what was linked to far more deaths than radiation?",
+   "a": "The evacuation and disruption around it. It shows that the response to a feared danger carries risks that must be weighed against the danger.",
+   "why": "The response to a feared danger carries its own risks."
+  },
+  {
+   "id": "numbers_energy_deaths_uncertain",
+   "type": "qa",
+   "q": "Estimates of yearly deaths from fossil air pollution differ several-fold. Why can we still say coal is far deadlier than solar?",
+   "a": "Even the lowest estimate leaves an enormous gap.",
+   "why": "Uncertainty changes the size, not the ranking."
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "format": "interactive/1",
+ "mistake": "Replacing fuel needs the same amount of clean energy as the fuel contained.",
+ "exercises": [
+  {
+   "id": "numbers_primary_final_useful-drive",
+   "type": "qa",
+   "task": "drive",
+   "q": "Why might an electric car need less energy at the start than a petrol car for the same trip, even if its electricity comes from burning fuel?",
+   "a": "The engine wastes most of its fuel as heat, while an electric motor wastes little. The power station loses some, but usually less overall.",
+   "why": "Each step that turns heat into motion loses energy, and the chain's losses multiply.",
+   "see": "Bars show energy at the start, delivered to the car and used for motion. You choose an engine or electric motor and where electricity comes from. Red shows losses."
+  },
+  {
+   "id": "numbers_primary_final_useful-heat",
+   "type": "qa",
+   "task": "heat",
+   "q": "Why can a heat pump heat a home with less energy at the start than a fuel boiler?",
+   "a": "It moves warmth from outdoors instead of making all of it, so it delivers several units of heat for each unit of electricity.",
+   "why": "The extra heat comes from the surroundings. Power station losses reduce the gain but can leave a net saving.",
+   "see": "Bars show energy at the start, delivered to the home and useful heat. You choose a boiler, electric coil or heat pump, and where electricity comes from."
+  },
+  {
+   "id": "numbers_primary_final_useful-shares",
+   "type": "mcq",
+   "q": "Two reports of the same year give wind very different shares of energy, and both sums are correct. What could explain it?",
+   "options": [
+    "One report counts only wind that was wasted",
+    "One counts wind's electricity as it is, the other as the fuel it would replace",
+    "One report measures capacity and the other measures useful heat",
+    "Wind's share cannot vary if both are correct"
+   ],
+   "answer": 1,
+   "why": "A counting method chooses where in the chain to measure, which changes every share."
+  },
+  {
+   "id": "numbers_primary_final_useful-replace",
+   "type": "mcq",
+   "q": "A planner sizes clean electricity to equal all the energy now held in the fuel used by a country's cars. What is the main error?",
+   "options": [
+    "Clean electricity cannot run a car",
+    "The fuel's energy is zero once burned",
+    "Most of that fuel energy was lost as heat, so the service needs less",
+    "Cars need more electricity than the fuel held"
+   ],
+   "answer": 2,
+   "why": "The target is the distance driven, not the fuel poured in."
+  },
+  {
+   "id": "numbers_primary_final_useful-source",
+   "type": "mcq",
+   "q": "An electric coil replaces a fuel boiler, and its electricity comes from a fuel power station. Compared with the boiler, how much fuel is likely used?",
+   "options": [
+    "Less, since electricity is always more efficient",
+    "The same, since heat is heat",
+    "None, since the home burns nothing",
+    "More, since the station loses energy before the coil"
+   ],
+   "answer": 3,
+   "why": "The coil turns electricity into heat one for one, but the station already lost much of the fuel."
+  }
+ ]
+}

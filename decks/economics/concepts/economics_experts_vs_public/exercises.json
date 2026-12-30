@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "If experts agree, the policy question is settled. If they disagree with you, they or you are ignoring facts.",
+  "animation_todo": "Split an argument into an effect claim and a value weight. The learner toggles each and sees which one changes the decision.",
+  "exercises": [
+    {
+      "id": "economics_experts_vs_public-told-and-unmoved",
+      "type": "qa",
+      "q": "Americans in a study were told that economists overwhelmingly disagreed with them, and very few changed their minds. Why needn't this mean they simply ignore facts?",
+      "a": "They may doubt assumptions buried in the expert answer, such as whether a government would really hand tax money back. Without that trust, the conclusion doesn't follow for them.",
+      "why": "Stubbornness may also play a part. The researchers' reading suggests the useful conversation is about those assumptions, since repeating the verdict did little."
+    },
+    {
+      "id": "economics_experts_vs_public-panel-agrees",
+      "type": "qa",
+      "q": "A panel of leading economists agrees almost unanimously that a trade rule will raise prices. Why doesn't that settle whether to adopt it?",
+      "a": "The agreement is about what happens. Adopting it also means weighing who gains, who loses and what else people care about, such as a town's jobs.",
+      "why": "The effect still matters: supporters should own the cost. A critic could also ask how representative a small, mostly elite academic panel is."
+    },
+    {
+      "id": "economics_experts_vs_public-forecast-record",
+      "type": "qa",
+      "q": "Someone says economists failed to see a major financial crisis coming, so their agreement about a tariff's effects is worthless. Why is that too quick?",
+      "a": "Weak forecasting of big turns does justify some doubt. But predicting when a crisis will hit is a different task from judging what one policy tends to do, where there may be much research.",
+      "why": "It remains fair to ask how strong the evidence is on each question. Agreement is closest where research is deep, and less informative where it is thin."
+    }
+  ]
+}

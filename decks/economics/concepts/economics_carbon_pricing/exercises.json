@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Requiring the same cut from everyone is the cheapest way to reduce emissions.",
+  "animation_todo": "Give factories different cutting costs and set one price or one quota. The learner compares total cost and sees the effect of a rebate.",
+  "exercises": [
+    {
+      "id": "economics_carbon_pricing-cheapest-cut",
+      "type": "qa",
+      "q": "A rule orders every factory to cut pollution by the same amount. Why might a price on each tonne get the same total cut more cheaply?",
+      "a": "Factories that can cut easily do a lot to avoid paying, and those for which cutting is very costly pay instead. The effort goes where it is cheapest.",
+      "why": "A price does not say how much total pollution will fall, unless it comes as a cap with tradable permits. It can also hit poorer households hard without rebates."
+    },
+    {
+      "id": "economics_carbon_pricing-rebate-backlash",
+      "type": "qa",
+      "q": "A government taxes fuel to cut emissions and sends the money back to households. Why might voters still turn against it?",
+      "a": "The extra cost at the pump is seen every week, while the rebate can be easy to miss. The climate benefit is spread worldwide and arrives much later.",
+      "why": "Canada scrapped its consumer charge despite rebates. How much this reflects poor communication, real hardship or distrust of government is open to argument."
+    },
+    {
+      "id": "economics_carbon_pricing-future-weight",
+      "type": "qa",
+      "q": "Two experts agree on the science of climate change but name very different prices for a tonne of carbon. What judgment could explain the gap?",
+      "a": "How much a harm far in the future counts compared with one today. Giving distant damage more weight makes today's emissions look far more costly.",
+      "why": "This is partly an ethical choice about people not yet born, and partly about money and risk. Estimates of the damage itself also differ."
+    }
+  ]
+}

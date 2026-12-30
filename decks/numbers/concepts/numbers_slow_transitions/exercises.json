@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "When a source's share falls, the world is using less of it.",
+ "animation_todo": "A growing pie of energy with a shrinking coal slice whose area keeps growing.",
+ "exercises": [
+  {
+   "id": "numbers_slow_transitions_share",
+   "type": "qa",
+   "q": "Coal's share of world energy is much lower than a century ago, yet burning is at a record. How?",
+   "a": "Total energy use grew, so a smaller slice is still a larger amount.",
+   "why": "Share and amount are different measures."
+  },
+  {
+   "id": "numbers_slow_transitions_shock",
+   "type": "qa",
+   "q": "Oil demand falls after a shipping route is closed. Why is that weak proof demand has peaked?",
+   "a": "A sudden cut in supply can fall away when oil flows again.",
+   "why": "A peak is about the long-run trend in demand."
+  },
+  {
+   "id": "numbers_slow_transitions_evs",
+   "type": "qa",
+   "q": "Many electric vehicles are on the road, yet oil demand set a record. Why?",
+   "a": "They displace only a small slice of use, and oil also goes into other things.",
+   "why": "Small shares of a fleet cannot yet turn a large total."
+  },
+  {
+   "id": "numbers_slow_transitions_different",
+   "type": "qa",
+   "q": "What is the strongest reason this energy shift might go faster than past ones?",
+   "a": "Governments push it and clean technologies have fallen in cost fast.",
+   "why": "The forces differ from earlier shifts."
+  }
+ ]
+}

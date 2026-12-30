@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Any wage floor destroys jobs, or any floor is harmless everywhere.",
+  "animation_todo": "Set employer power and floor height in two regions. The learner sees pay and employment.",
+  "exercises": [
+    {
+      "id": "economics_minimum_wage-floor-no-cuts",
+      "type": "qa",
+      "q": "The simple argument says a legal minimum wage makes some workers too costly to keep. Why can that fail when workers find it hard to switch jobs?",
+      "a": "An employer can then pay less than a worker brings in. A floor takes part of that gap, and employing the person is still profitable.",
+      "why": "Economists call this employer wage-setting power. Push the floor past what the worker adds and the job is at risk again."
+    },
+    {
+      "id": "economics_minimum_wage-missing-jobs",
+      "type": "qa",
+      "q": "After a minimum wage rise, the number of jobs paying below the new floor drops sharply. Why is that drop alone no sign that jobs were destroyed?",
+      "a": "Those jobs may simply have been given a raise. You have to check whether jobs paying at or just above the new floor grew by a similar amount.",
+      "why": "Across 138 US state increases they mostly did, and the mix of workers by age and schooling did not change. Critics reply that some designs look at too short a period or too narrow a group."
+    },
+    {
+      "id": "economics_minimum_wage-same-number",
+      "type": "qa",
+      "q": "A wage floor that did little harm in an expensive big city is proposed for a poor rural region. Why might the same number work very differently there?",
+      "a": "What matters is how high the floor is compared with local wages. Where typical pay is low, the same number cuts much deeper and may make some jobs not worth offering.",
+      "why": "The evidence of little job loss covers moderate floors, up to about 60 percent of the middle wage. Beyond that range there is much less to go on, and economists disagree."
+    }
+  ]
+}

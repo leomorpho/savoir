@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Most cheap power should mean most bills are cheap.",
+  "animation_todo": "Stack plants by cost against demand. The learner raises gas price and adds wind.",
+  "exercises": [
+    {
+      "id": "economics_merit_order-fifth-sets-all",
+      "type": "qa",
+      "q": "Most of one evening's electricity comes from cheap sources, with a little from gas to cover the last bit of demand. Why can all of it sell at the gas price?",
+      "a": "The market pays one price for the same product, set by the most expensive station still needed. Without that last gas station, demand would not be met.",
+      "why": "Electricity is hard to store cheaply, so supply must match demand moment by moment. When enough wind or sun removes the need for gas, the price falls."
+    },
+    {
+      "id": "economics_merit_order-pay-your-bid",
+      "type": "qa",
+      "q": "Someone proposes paying each power station exactly what it bids, so cheap stations cannot collect the high price. Why might bills barely fall?",
+      "a": "Cheap stations would stop bidding their low costs and bid near the price they expect the dearest one to get. Changing the payment rule changes the bids.",
+      "why": "A seller has no reason to ask for less than the market will bear. Forcing payments down to running costs would also leave little to repay construction."
+    },
+    {
+      "id": "economics_merit_order-windfall",
+      "type": "qa",
+      "q": "A wind farm's costs stay the same while gas prices triple. Why does it suddenly make far more money, and why is that politically awkward?",
+      "a": "It receives the price set by gas. The extra has nothing to do with anything its owner did, while households are paying much higher bills.",
+      "why": "Governments could tax or cap the gain, but investors count on good years to fund building. Long fixed-price contracts are one way to limit both windfalls and slumps."
+    }
+  ]
+}

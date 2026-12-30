@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "More cars mean more deaths, and safer cars solve the problem.",
+ "animation_todo": "A street with walkers, riders and cars. Toggle speed, separation and car safety.",
+ "exercises": [
+  {
+   "id": "numbers_road_deaths_cars_only",
+   "type": "qa",
+   "q": "A government focuses only on making cars protect occupants. Why would it miss much of the problem?",
+   "a": "About half the dead are walkers, cyclists and motorcycle riders.",
+   "why": "Protection must reach the exposed."
+  },
+  {
+   "id": "numbers_road_deaths_split",
+   "type": "qa",
+   "q": "Two rich regions had similar death rates and then diverged. What does that suggest?",
+   "a": "Choices about design, speed and rules matter, not income alone.",
+   "why": "Policy separates peers."
+  },
+  {
+   "id": "numbers_road_deaths_few_cars",
+   "type": "qa",
+   "q": "Poor countries have few cars yet high road death rates. Why?",
+   "a": "Unprotected people mix with vehicles with few safeguards.",
+   "why": "Each vehicle is more dangerous without protection."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A weaker currency quickly boosts exports, and experts can predict it.",
+  "animation_todo": "Price trade in local or dominant currency and depreciate. The learner also unwinds a borrowing trade.",
+  "exercises": [
+    {
+      "id": "economics_exchange_rates-dollar-tags",
+      "type": "qa",
+      "q": "Suppose Brazil's currency drops sharply against the dollar, yet a buyer in Europe finds Brazilian goods no cheaper. How can that be?",
+      "a": "Many exports are priced in dollars, and that price does not move just because the seller's currency did. Brazil's imports, also billed in dollars, cost more at once.",
+      "why": "Exporters now earn more in local money on each sale, which may draw them to sell more over time. The quick boost that the textbook expects is often small."
+    },
+    {
+      "id": "economics_exchange_rates-carry-snap",
+      "type": "qa",
+      "q": "Investors borrow cheaply in Japanese yen and lend where interest rates are high. Why can a small rise in Japan's rate set off a stampede?",
+      "a": "The trade relies on cheap borrowing and a yen that does not jump. When that looks doubtful, many sell their investments to repay at once, pushing the yen up and hurting the rest.",
+      "why": "This happened in August 2024, and share markets around the world fell sharply. Years of small gains can be lost in days."
+    },
+    {
+      "id": "economics_exchange_rates-bank-forecast",
+      "type": "qa",
+      "q": "A bank tells you where the euro will be against the dollar in six months, with charts on trade and interest rates. Why should you stay doubtful?",
+      "a": "Over horizons of a year or less, models built on such things have rarely done better than assuming the rate stays where it is.",
+      "why": "A detailed story can sound convincing and still forecast poorly. Over several years, differences in price levels between countries do pull rates back and give some guidance."
+    }
+  ]
+}

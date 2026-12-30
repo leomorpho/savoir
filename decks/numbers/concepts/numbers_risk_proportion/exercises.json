@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "How often something is in the news shows how often it happens, and a falling trend means the problem is solved.",
+ "animation_todo": "A wall of headlines beside a grid of actual deaths by cause. Slide the trend and level of a cause and compare.",
+ "exercises": [
+  {
+   "id": "numbers_risk_proportion_truthful",
+   "type": "qa",
+   "q": "A newspaper only prints true stories. Why can its readers still have a badly wrong picture of what kills people?",
+   "a": "It selects rare, dramatic events and passes over common quiet ones.",
+   "why": "Selection, not falsehood, produces the distorted picture."
+  },
+  {
+   "id": "numbers_risk_proportion_terror",
+   "type": "qa",
+   "q": "Where does most of the world's terrorism death toll fall?",
+   "a": "Overwhelmingly in countries already in armed conflict, so it is not a danger spread evenly across the world.",
+   "why": "The risk is highly concentrated, so it is not a general danger spread evenly."
+  },
+  {
+   "id": "numbers_risk_proportion_quiz",
+   "type": "qa",
+   "q": "A quiz shows people badly underrate world progress. How could a different quiz make pessimists look wise?",
+   "a": "By asking mostly about things that stayed flat or worsened.",
+   "why": "The score depends on which topics the authors chose."
+  },
+  {
+   "id": "numbers_risk_proportion_solved",
+   "type": "qa",
+   "q": "Child deaths have fallen sharply over decades. Someone says the problem is basically solved. What has gone wrong?",
+   "a": "A trend shows direction, while the level can still be very high.",
+   "why": "Better than before is not the same as good."
+  }
+ ]
+}

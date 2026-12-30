@@ -258,6 +258,28 @@ class PushTests(unittest.TestCase):
                 self.assertFalse(any(a in self.fake.writes for a, _ in self.fake.actions))
                 self.patch.stop(); self.patch = patch.object(push, "call", self.fake); self.patch.start()
 
+    def test_old_notes_beside_the_new_type_mean_no_write_at_all(self):
+        u = json.loads((self.out / "update.json").read_text())
+        u.update(model="Savoir Numbers v1", deck="Knowledge::World::Numbers")
+        u["notes"][0]["Concept"] = "numbers_a"
+        (self.out / "update.json").write_text(json.dumps(u))
+        calls = []
+
+        def mixed(action, **p):
+            calls.append((action, p))
+            return {"modelNames": ["Savoir Numbers v1", "Random Exercises"], "findNotes": [1]}[action]
+
+        with patch.object(push, "call", mixed), self.assertRaisesRegex(SystemExit, "nothing was written"):
+            self.run_push()
+        self.assertEqual([a for a, _ in calls], ["modelNames", "findNotes"])   # reads only, not even a sync
+        self.assertEqual(calls[1][1]["query"], r'"note:Random Exercises" ("deck:Knowledge::World::Numbers" OR "Concept:numbers\_a")')
+
+    def test_old_note_type_without_notes_here_or_another_deck_does_not_block(self):
+        with patch.object(push, "call", lambda action, **p: ["Random Exercises"] if action == "modelNames" else []):
+            push.refuse_beside_old_notes("Savoir Economics v1", "Knowledge::World::Economics", ["economics_a"])
+        push.refuse_beside_old_notes("Test Model", "Distributed Systems", ["Retry"])   # not guarded: asks Anki nothing
+        self.assertEqual(self.fake.actions, [])
+
     def test_schedule_change_stops_before_final_sync(self):
         self.fake.change_schedule = True
         with self.assertRaises(SystemExit): self.run_push()

@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "Poverty alone drives emigration, so the poorest send the most people, mostly to the richest countries.",
+ "animation_todo": "Dots for households with money and distance. Raise income and see which destinations become affordable.",
+ "exercises": [
+  {
+   "id": "numbers_migration_hump_middle",
+   "type": "qa",
+   "q": "If poverty drove people abroad, the poorest countries should send the largest share. Why do middle-income countries send more?",
+   "a": "Leaving takes money and contacts, and development brings more schooled young adults.",
+   "why": "Being able to move matters as well as wanting to."
+  },
+  {
+   "id": "numbers_migration_hump_paradox",
+   "type": "qa",
+   "q": "Comparing countries, richer developing ones send more emigrants. Following each over time, growth is followed by fewer departures. How can both be true?",
+   "a": "One compares different places, the other what growth does within a place.",
+   "why": "Cross-section patterns are not the effect of change."
+  },
+  {
+   "id": "numbers_migration_hump_nearby",
+   "type": "qa",
+   "q": "News images suggest most African emigrants head to Europe. Why do most stay in Africa?",
+   "a": "A nearby move is what people can afford, and refugees arrive there first.",
+   "why": "Distance adds cost and barriers."
+  }
+ ]
+}

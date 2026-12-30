@@ -1,0 +1,70 @@
+{
+  "format": "text/1",
+  "mistake": "New expensive homes only raise rents, or immigration alone explains price rises.",
+  "animation_todo": "Add demand under flexible and tight supply and watch a chain of moves. The learner changes rules and voters.",
+  "exercises": [
+    {
+      "id": "economics_zoning_supply-price-over-cost",
+      "type": "qa",
+      "q": "In one city a home sells for about what it costs to build. In another it sells for several times that, and builders there are profit-seeking too. What does this suggest?",
+      "a": "Something is stopping builders from adding homes where the reward is large, such as restrictive rules or a shortage of usable land. Scarcity is being priced in.",
+      "why": "Without a barrier, builders would keep adding homes until prices came down toward cost. Zoning is a common barrier, and steep land or water can be another."
+    },
+    {
+      "id": "economics_zoning_supply-who-votes",
+      "type": "qa",
+      "q": "A plan for new flats would house hundreds of people who badly want to live in a district. Why might the district still vote it down?",
+      "a": "The people who would move in mostly do not live or vote there yet. Current owners bear the disruption and may fear for the value of their homes.",
+      "why": "This is the homevoter idea. Their worries can be reasonable, but the costs of saying no fall on people who are missing from the meeting."
+    },
+    {
+      "id": "economics_zoning_supply-national-cost",
+      "type": "qa",
+      "q": "A city with very high wages builds few homes. Why could that matter to people who never want to own a flat there?",
+      "a": "Workers who would be more productive there are priced out and stay in lower-paying places, which can lower the whole country's output.",
+      "why": "The size is disputed. One well-known estimate was large, and a later critic found it about a hundred times smaller. The authors reject that correction."
+    },
+    {
+      "id": "economics_zoning_supply-chain",
+      "type": "qa",
+      "q": "A new building rents only to well-paid people. How could it still help a family on a modest income across town?",
+      "a": "Its tenants leave other homes, others move into those, and the chain can reach cheaper neighbourhoods. Each step frees a place or eases competition for it.",
+      "why": "Studies of real moving records find these chains reach lower-income areas within a few years. The help is indirect and partial."
+    },
+    {
+      "id": "economics_zoning_supply-next-door",
+      "type": "qa",
+      "q": "Rents on one street rise just after a smart new block opens there. Why is that not enough to show that new building raises rents?",
+      "a": "The block may have gone up where demand was already rising, or made the street more attractive, while still lowering rents across the wider city from what they would have been.",
+      "why": "The right comparison is with what would have happened without it, which nobody can observe directly. That is why researchers argue over comparison areas."
+    },
+    {
+      "id": "economics_zoning_supply-ban-it",
+      "type": "qa",
+      "q": "A city blocks all expensive new flats to protect existing tenants. What might the well-paid newcomers do instead, and why does that matter?",
+      "a": "Many still come and compete for older homes, pushing up what others pay. Blocking the building does not remove their demand.",
+      "why": "Some might go elsewhere, so the effect is not one for one. Those on the lowest incomes may need subsidies or social housing whatever gets built."
+    },
+    {
+      "id": "economics_zoning_supply-big-but-cheap",
+      "type": "qa",
+      "q": "A huge, popular city keeps house prices fairly steady for many years. How could that happen when so many people want to live there?",
+      "a": "If homes can be added quickly, extra demand turns into more buildings more than into higher prices. Rules that let compliant projects go ahead make that possible.",
+      "why": "Tokyo is the usual example, helped by national zoning. Japan's shrinking population mattered too, and Tokyo's prices have risen steeply since the early 2010s."
+    },
+    {
+      "id": "economics_zoning_supply-land-not-bricks",
+      "type": "qa",
+      "q": "A modest old house in a sought-after city sells for a fortune. If building costs explain little of that, what are buyers mostly paying for, and why does it rise?",
+      "a": "They are paying for the land, meaning the location. More bricks can be made, but good locations are limited, so rising demand pushes up their price.",
+      "why": "Long-run records across rich countries show land driving most of the increase. Allowing more homes on the same land is one way to spread that cost."
+    },
+    {
+      "id": "economics_zoning_supply-several-causes",
+      "type": "qa",
+      "q": "Two countries both took in many new residents, but prices rose much faster in one. Why is immigration alone a poor explanation for the difference?",
+      "a": "Prices depend on demand against supply. The other country may build more quickly, or have different borrowing costs or more social housing.",
+      "why": "New residents do add to demand, especially where building is slow. The honest account weighs several forces, and their shares differ by country."
+    }
+  ]
+}

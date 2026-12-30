@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "A species that is threatened is already lost, so a high rate today means a mass extinction has happened.",
+ "animation_todo": "A grid of species with a few assessed. Extrapolate the at-risk share and watch the uncertainty band.",
+ "exercises": [
+  {
+   "id": "numbers_extinction_risk_million",
+   "type": "qa",
+   "q": "Only a small fraction of species has been assessed. How can anyone say about a million are threatened?",
+   "a": "By applying the at-risk share of studied groups to an estimate of all species.",
+   "why": "It is an extrapolation showing scale."
+  },
+  {
+   "id": "numbers_extinction_risk_recorded",
+   "type": "qa",
+   "q": "Few extinctions are recorded compared with threatened species. Why does that not show alarm is overblown?",
+   "a": "Threatened species are mostly still alive, and confirming extinction is slow.",
+   "why": "The two counts measure different moments."
+  },
+  {
+   "id": "numbers_extinction_risk_mass",
+   "type": "qa",
+   "q": "Species vanish much faster than the usual fossil rate. Why is this not yet a mass extinction?",
+   "a": "A mass extinction is defined by losing more than three quarters of species.",
+   "why": "Rate and total loss differ."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A free service cannot harm its users.",
+  "animation_todo": "Set who joins free and let users multi-home. The learner watches fees and lock-in.",
+  "exercises": [
+    {
+      "id": "economics_platforms-who-pays",
+      "type": "qa",
+      "q": "A dating or shopping app lets one group join free and charges the other. What decides which group gets the free ride?",
+      "a": "The free side is the one whose presence the other side values most, or the one that would stay away if charged. Its numbers are what the platform can sell.",
+      "why": "Cost of serving each side matters less than usual here. A platform needs both on board, so it subsidises one to attract the other."
+    },
+    {
+      "id": "economics_platforms-two-apps",
+      "type": "qa",
+      "q": "Suppose drivers and riders all keep two ride apps on their phones. Why does that make it harder for one app to take over and then squeeze everyone?",
+      "a": "Either side can shift to the other app without losing access to the other side. Raising fees sends some drivers or riders across.",
+      "why": "Apps may try to reward loyalty so people stick to one. That is worth watching, because it weakens the main check on their power."
+    },
+    {
+      "id": "economics_platforms-free-harm",
+      "type": "qa",
+      "q": "A service has always been free and one company dominates it. How could its users still be worse off for the lack of rivals?",
+      "a": "It can show more adverts, collect more personal data or let quality slide, because users have nowhere else to go. It can also charge businesses more.",
+      "why": "These harms are harder to measure than a price rise, which makes cases harder to prove. Some argue users still gain a great deal from a free service."
+    }
+  ]
+}

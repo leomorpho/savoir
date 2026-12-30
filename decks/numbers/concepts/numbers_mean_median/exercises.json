@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "The average tells you what a typical member of the group has or experiences.",
+ "animation_todo": "Drag one household in a row of ten ever higher and watch the mean marker slide while the median stays put.",
+ "exercises": [
+  {
+   "id": "numbers_mean_median_village",
+   "type": "qa",
+   "q": "A report says average income in a region rose 15% in a year. Describe what you would need to find to conclude that most households gained little, and why the average alone cannot tell you.",
+   "a": "Median income, or the incomes of the lower and middle groups, barely moved while the highest incomes jumped. The mean adds everything up, so a few large gains can raise it.",
+   "why": "A rise at the top lifts the mean without touching the household in the middle."
+  },
+  {
+   "id": "numbers_mean_median_births",
+   "type": "qa",
+   "q": "Across all countries taken together, births per woman average a little over two. Why does that not mean the typical person lives in a country near two?",
+   "a": "The average blends many countries well below two with fewer far above it.",
+   "why": "A middle value can come from two groups on either side of it."
+  },
+  {
+   "id": "numbers_mean_median_budget",
+   "type": "qa",
+   "q": "A health insurer must set next year's total budget, and a few claims are enormous. Should they plan from the typical (median) claim? Explain.",
+   "a": "No. A total is the mean cost per member times the number of members, so the rare huge claims must be in it. The median describes a typical member and would badly understate the total.",
+   "why": "The median is better for a typical case. A total needs the mean."
+  }
+ ]
+}

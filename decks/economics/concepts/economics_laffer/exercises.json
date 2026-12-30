@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Cutting any high rate raises revenue.",
+  "animation_todo": "Slide a tax rate with escape routes open or closed. The learner sees revenue and the location of the peak.",
+  "exercises": [
+    {
+      "id": "economics_laffer-both-ends",
+      "type": "qa",
+      "q": "A 0 percent tax raises nothing, and a 100 percent tax raises almost nothing. Why doesn't that show that cutting today's taxes would bring in more money?",
+      "a": "It only shows that a peak exists somewhere. A cut raises revenue only if the current rate is above that peak, and below it the cut loses money.",
+      "why": "The argument is often told as if the curve settled the matter. Everything depends on evidence about where the peak is for that particular tax."
+    },
+    {
+      "id": "economics_laffer-some-growth",
+      "type": "qa",
+      "q": "After a tax cut, a state's economy gets a lift and some extra revenue comes in from it. Why can the cut still leave the budget worse off?",
+      "a": "The extra revenue from growth can be much smaller than what was given up by lowering the rate. Paying for itself requires recovering the whole cost.",
+      "why": "In Kansas growth recovered only a minor share. The United States corporate tax cut of 2017 did raise investment, and still recovered only a minority of its cost."
+    },
+    {
+      "id": "economics_laffer-loopholes",
+      "type": "qa",
+      "q": "Two countries charge top earners the same rate. One lets them easily relabel salary as another kind of income. Why might raising the rate bring it much less money?",
+      "a": "Top earners can move income into the lower taxed label, so revenue leaks away. With fewer escape routes, the same rise would collect more before reaching the peak.",
+      "why": "So the peak is partly something governments shape through the tax law. People may still work or invest less at high rates, which closing loopholes does not remove."
+    }
+  ]
+}

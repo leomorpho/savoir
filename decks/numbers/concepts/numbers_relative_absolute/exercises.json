@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "A large percentage change means a large effect.",
+ "animation_todo": "Two bars with a slider for the starting level. The same relative change shows as a tiny or a vast absolute step.",
+ "exercises": [
+  {
+   "id": "numbers_relative_absolute_doubled",
+   "type": "qa",
+   "q": "A headline says a food additive doubles the risk of a rare disease. What do you most need to know before deciding whether it matters to you?",
+   "a": "The starting risk, so the extra cases per person can be worked out.",
+   "why": "Doubling a tiny risk adds a tiny amount. Doubling a common one adds a lot."
+  },
+  {
+   "id": "numbers_relative_absolute_points",
+   "type": "qa",
+   "q": "Turnout rose from 40% to 50% of an unchanged electorate. Describe this rise in two correct ways and explain how they differ.",
+   "a": "It rose by 10 percentage points, the gap between the two shares. It is also a 25% increase in the number of voters, because 10 is a quarter of 40.",
+   "why": "Points are a difference between shares. A percentage change is measured against the start."
+  },
+  {
+   "id": "numbers_relative_absolute_halved",
+   "type": "qa",
+   "q": "A fund falls 50% one year and rises 50% the next. Where does it end?",
+   "a": "Below its start, because the rise applies to a smaller amount.",
+   "why": "Half of 100 is 50, and 50% more than 50 is 75."
+  },
+  {
+   "id": "numbers_relative_absolute_gap",
+   "type": "qa",
+   "q": "A rich and a poor household both see income double. What happened to the gap between them?",
+   "a": "The ratio is unchanged, but the gap in money doubled.",
+   "why": "Equal relative growth keeps the ratio and widens the absolute gap. Which one you call inequality is a choice."
+  }
+ ]
+}

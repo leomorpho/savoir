@@ -1,0 +1,49 @@
+{
+  "format": "text/1",
+  "mistake": "One obvious advantage explains a historic lead, and seeing it first is proof.",
+  "animation_todo": "Place candidate causes on a timeline next to the gap. The learner slides the start date and sees which causes still come first.",
+  "exercises": [
+    {
+      "id": "economics_great_divergence-why-date",
+      "type": "qa",
+      "q": "Two historians agree that Europe ended up far richer than China. One says the gap opened around 1800, the other before 1700. Why does that disagreement matter so much?",
+      "a": "A cause has to come before its effect. A late gap points to things like handy coal and overseas land, while an early one points to older differences in markets, wages or institutions.",
+      "why": "So dating works as a filter on explanations. The evidence does not all agree: comparisons of consumption and farm output favour a later start, while wage studies and national income estimates favour an earlier one."
+    },
+    {
+      "id": "economics_great_divergence-one-region",
+      "type": "qa",
+      "q": "You find that China's richest region lived about as well as England in the mid 1700s. Why does this not yet show that China and Britain were level?",
+      "a": "One rich region can be far above the national average. To compare countries you need the poorer regions too, or a reason to compare Britain with just that part of China.",
+      "why": "Defenders of the comparison say a huge, rich region is a fairer match for England than all of China. Critics using national estimates reply that China was too far behind by then for regional differences to close the gap."
+    },
+    {
+      "id": "economics_great_divergence-dear-labour",
+      "type": "qa",
+      "q": "British wages were high in the 1700s, and some say this is why machines replaced workers there first. Why could high wages alone fail to make British labour expensive for employers?",
+      "a": "What matters to an employer is pay compared with what a worker produces. If British workers produced more as well as earning more, each unit of output might cost no extra in wages.",
+      "why": "This is the main objection to the high wage explanation. If it is right, the incentive to replace workers was weaker than the wage figures suggest, though cheap coal would still favour some machines."
+    },
+    {
+      "id": "economics_great_divergence-rare-prediction",
+      "type": "qa",
+      "q": "Britain had cheap coal, inventive craftsmen, a creditworthy government and colonies. Since all four are true, how could you work out which mattered most?",
+      "a": "Look for what each explanation predicts and the others do not, such as borrowing costs falling after political change, or industry clustering where coal or overseas wealth was. Also check places that had one ingredient without industrialising.",
+      "why": "Such tests have bitten. Interest rates did not clearly fall after 1688 when a simple property story would expect it. The weights remain disputed, and the causes may have needed each other."
+    },
+    {
+      "id": "economics_great_divergence-slavery-weight",
+      "type": "qa",
+      "q": "Suppose places in Britain with more wealth from owning enslaved people turn out to have industrialised faster. Why is that comparison alone not enough to show the wealth caused it?",
+      "a": "Those places might have had other advantages, or already have been growing, which also drew investment in slavery. To isolate the effect you need something that changed owners' wealth by chance, unconnected to local prospects.",
+      "why": "One study did this using chance losses at sea and still found an effect, estimated at about a decade of national growth. That is substantial, and still only one part of why British industry rose."
+    },
+    {
+      "id": "economics_great_divergence-still-widening",
+      "type": "qa",
+      "q": "Someone says the rich world has pulled further away from the poor world without pause for two centuries. What has happened in recent decades that complicates this?",
+      "a": "The gap between rich and poor groups of countries stopped widening around 1990, largely because China and then India grew faster than rich countries.",
+      "why": "The gap is still very large, and some poor countries have closed much of the distance while others have closed little. Averages hide a lot."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "Adult schooling shows how schools are doing now, and a world average of equality means equality everywhere.",
+ "animation_todo": "Cohorts of adults marching forward with different schooling. Improve only the youngest and watch the average.",
+ "exercises": [
+  {
+   "id": "numbers_years_of_schooling_still",
+   "type": "qa",
+   "q": "No school improves from today. Why would average adult schooling still rise for thirty years?",
+   "a": "Young adults have more schooling than the old who leave.",
+   "why": "Cohort replacement moves the average."
+  },
+  {
+   "id": "numbers_years_of_schooling_reform",
+   "type": "qa",
+   "q": "A reform raises access but adult average schooling hardly moves. Why is that no proof it failed?",
+   "a": "Only the newest leavers carry the effect and they are few at first.",
+   "why": "The stock changes slowly."
+  },
+  {
+   "id": "numbers_years_of_schooling_over",
+   "type": "qa",
+   "q": "How can a tertiary enrolment ratio exceed 100% without an error?",
+   "a": "Students of all ages are divided by one five-year age group.",
+   "why": "Numerator and denominator cover different people."
+  },
+  {
+   "id": "numbers_years_of_schooling_average",
+   "type": "qa",
+   "q": "Girls and boys are enrolled about equally worldwide. Why is that not equal access everywhere?",
+   "a": "The average can cancel places where girls are ahead against places behind.",
+   "why": "Opposite gaps net out."
+  }
+ ]
+}

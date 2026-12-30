@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A sovereign can simply walk away, or debt ratios alone say who is in danger.",
+  "animation_todo": "Set currency, tax capacity and bank holdings. The learner decides to repay or default and sees each cost.",
+  "exercises": [
+    {
+      "id": "economics_sovereign_default-no-bailiff",
+      "type": "qa",
+      "q": "No court can repossess a country. So why does a government facing a painful bill to foreign lenders usually pay anyway?",
+      "a": "Default carries its own costs. Credit dries up for a time, the country's own banks holding its bonds can be badly damaged, and the economy tends to fall into recession.",
+      "why": "These costs do the work a court would do, though imperfectly. When paying becomes more painful than the fallout, governments do default, and history has many cases."
+    },
+    {
+      "id": "economics_sovereign_default-two-debtors",
+      "type": "qa",
+      "q": "A rich country and a poor one owe the same amount relative to the size of their economies. Why might only the poor one be in serious trouble?",
+      "a": "The poor government collects less tax and often owes foreigners in foreign currency. The rich one may borrow at home in its own money, which it can create if pressed.",
+      "why": "Creating money is no free exit, since inflation quietly shortchanges bondholders. But it avoids running out of the currency the debt is written in."
+    },
+    {
+      "id": "economics_sovereign_default-holdout",
+      "type": "qa",
+      "q": "A government offers its lenders new bonds worth less, and most accept. Why might one fund refuse, and why does that trouble everyone else?",
+      "a": "It can sue for full payment and hope to be paid to go away. If that works, others wonder why they accepted a loss, so future deals get slower and harder.",
+      "why": "Holdouts argue that they are only enforcing the contract, and that the threat of lawsuits keeps governments honest. In Argentina's case a court fight ended in a large payment to them."
+    }
+  ]
+}

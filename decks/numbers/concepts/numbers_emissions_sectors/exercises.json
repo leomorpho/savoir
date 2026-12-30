@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "A sector chart shows one fixed ranking of where emissions come from.",
+ "animation_todo": "Bars by sector with a switch that moves electricity to its users.",
+ "exercises": [
+  {
+   "id": "numbers_emissions_sectors_charts",
+   "type": "qa",
+   "q": "One chart shows power as biggest. Another, from the same data, shows industry. How?",
+   "a": "They place electricity differently. One counts its emissions at the power station, the other hands them to the users, and industry uses a great deal.",
+   "why": "Allocation changes the ranking."
+  },
+  {
+   "id": "numbers_emissions_sectors_cement",
+   "type": "qa",
+   "q": "If every power station ran without fossil fuel, why would cement still release CO2?",
+   "a": "Part comes from the raw material during the chemistry.",
+   "why": "Process emissions are not energy emissions."
+  },
+  {
+   "id": "numbers_emissions_sectors_jet",
+   "type": "qa",
+   "q": "A truck and a jet burn the same fuel. Why can the jet warm the climate more?",
+   "a": "High up it forms contrails and releases nitrogen oxides.",
+   "why": "Effects beyond CO2 matter at altitude."
+  }
+ ]
+}

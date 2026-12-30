@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "All technologies get cheaper with time at about the same pace.",
+ "animation_todo": "Cost against cumulative production for a small module and a large plant, on doubling axes.",
+ "exercises": [
+  {
+   "id": "numbers_learning_curves_panel_reactor",
+   "type": "qa",
+   "q": "Why would solar panels be expected to get cheaper with practice more readily than big reactors?",
+   "a": "Panels are small, identical and made in huge numbers.",
+   "why": "Repetition lets lessons carry over."
+  },
+  {
+   "id": "numbers_learning_curves_planner",
+   "type": "qa",
+   "q": "A planner uses today's battery price for the next twenty years. In which direction is the likely error?",
+   "a": "Batteries will probably look dearer than they turn out.",
+   "why": "Learning tends to lower price."
+  },
+  {
+   "id": "numbers_learning_curves_korea",
+   "type": "qa",
+   "q": "Costs rose for one country's reactors. What would make you doubt that nuclear always gets dearer?",
+   "a": "Other countries built more cheaply or held costs flat, though with caveats.",
+   "why": "One record is not the rule."
+  }
+ ]
+}

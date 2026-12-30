@@ -1,0 +1,49 @@
+{
+  "format": "text/1",
+  "mistake": "Zero tariffs mean trade is as easy as inside a shared market, and agreements only remove tariffs.",
+  "animation_todo": "Negotiate tariffs between large countries and then add border checks. The learner sees retaliation deter cheating and paperwork cut trade at zero tariffs.",
+  "exercises": [
+    {
+      "id": "economics_trade_agreements-why-bargain",
+      "type": "qa",
+      "q": "Lowering its own tariffs would help a large country's shoppers. Why might it still refuse to do so without a promise from others?",
+      "a": "A large buyer can push part of a tariff's cost onto foreign sellers, so it is tempted to keep tariffs. Bargaining lets all give up that temptation together.",
+      "why": "If each large country taxes the others, most end up worse off than with mutual cuts. Governments also find it easier to face down protected firms when exporters stand to gain."
+    },
+    {
+      "id": "economics_trade_agreements-tied-hands",
+      "type": "qa",
+      "q": "A government privately wants low tariffs but faces a powerful industry demanding protection. How can signing a treaty help it?",
+      "a": "Breaking the treaty would bring retaliation against the country's exporters, so the government can credibly refuse and exporters have reason to back it.",
+      "why": "The promise is useful because it is costly to break. It works only if partners would in fact retaliate."
+    },
+    {
+      "id": "economics_trade_agreements-into-the-void",
+      "type": "qa",
+      "q": "A country loses a ruling at the World Trade Organization and appeals, knowing the appeals court cannot sit. Why does that matter for the whole system?",
+      "a": "The ruling never takes effect, so the loser faces no authorised consequence. Rules become much easier to ignore.",
+      "why": "The United States blocked new appeal judges, which stalled the court from 2019. Some members agreed an interim arrangement among themselves, which does not cover everyone."
+    },
+    {
+      "id": "economics_trade_agreements-free-but-costly",
+      "type": "qa",
+      "q": "After Britain left the European Union's single market, its goods still faced no tariffs there. Why did selling to Europe get harder anyway?",
+      "a": "Firms now faced customs checks, forms, proof of where parts came from and separate product rules, all of which cost time and money.",
+      "why": "These barriers bear especially on firms for which the fixed effort is large relative to their sales. It shows that much of the value of a single market lies beyond tariffs."
+    },
+    {
+      "id": "economics_trade_agreements-missing-twin",
+      "type": "qa",
+      "q": "To measure what Brexit cost, researchers compare Britain with a blend of similar countries. Why can honest people get different answers from this?",
+      "a": "No one can observe a Britain that stayed. The result depends on which countries go into the comparison and on how shocks hit each of them.",
+      "why": "The pandemic and the energy price shock affected countries differently. Estimates agree that there was a loss more than they agree on how big it was."
+    },
+    {
+      "id": "economics_trade_agreements-before-leaving",
+      "type": "qa",
+      "q": "Some estimates of Brexit's cost start counting from the 2016 vote, years before the trade rules changed. What damage could happen in between?",
+      "a": "Uncertainty about future rules can lead firms to delay or cancel investment, so the economy loses ground before any border changes.",
+      "why": "That makes such estimates answer a wider question than the cost of border frictions alone. Comparing figures without checking their starting point can mislead."
+    }
+  ]
+}

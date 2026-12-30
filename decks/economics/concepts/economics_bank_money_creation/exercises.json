@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Banks lend out savers' money, or more reserves automatically mean more lending.",
+  "animation_todo": "Show a balance sheet growing on a loan and shrinking on repayment. The learner floods reserves and sees lending unchanged without borrowers.",
+  "exercises": [
+    {
+      "id": "economics_bank_money_creation-loan-from-where",
+      "type": "qa",
+      "q": "A bank lends a baker 10,000 and takes nothing out of any saver's account. Where does the money in the baker's account come from?",
+      "a": "The bank creates it by entering a new deposit in her account. The loan is the bank's asset and the deposit is its promise to pay, so both appear at once.",
+      "why": "Deposits are money because people accept them in payment. The same process runs backwards on repayment: the deposit is deleted and that money is gone."
+    },
+    {
+      "id": "economics_bank_money_creation-empty-reserves",
+      "type": "qa",
+      "q": "A central bank floods commercial banks with extra reserves, hoping they will lend far more. Why might very little happen?",
+      "a": "Banks are not waiting for reserves before they lend. They need borrowers who want loans and can repay them, enough capital, and a profitable interest rate.",
+      "why": "Central banks created very large reserves after 2008 without a lending boom. If households and firms are busy paying down debt, spare reserves give them no reason to borrow."
+    },
+    {
+      "id": "economics_bank_money_creation-repay-shrink",
+      "type": "qa",
+      "q": "Suppose nearly everyone in a country decides to pay off their loans early and borrow nothing new. What happens to the amount of money, and why?",
+      "a": "It shrinks. Repaying a loan cancels the deposit used to repay it, and without new lending nothing replaces that money.",
+      "why": "This is why a wave of debt repayment can weigh on a whole economy, even though paying off a debt is sensible for each household. Spending money disappears unless someone else borrows."
+    }
+  ]
+}

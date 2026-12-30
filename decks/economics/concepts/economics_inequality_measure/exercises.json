@@ -1,0 +1,49 @@
+{
+  "format": "text/1",
+  "mistake": "One inequality or pay chart settles the matter without checking what it measures.",
+  "animation_todo": "Change income definitions, price indexes and average versus median. The learner sees the trend shift.",
+  "exercises": [
+    {
+      "id": "economics_inequality_measure-same-records",
+      "type": "qa",
+      "q": "Two honest experts use the very same tax records. One says the richest now take a much bigger share of income, and the other says hardly any bigger. How is that possible?",
+      "a": "Tax records have gaps, such as business profit no one reports personally and the value of public spending. Each expert has to assign these, and reasonable rules give different trends.",
+      "why": "The records themselves are not the quarrel. The assumptions are, and they are large enough to change the story. Before tax, both sides see some rise."
+    },
+    {
+      "id": "economics_inequality_measure-who-gets-the-road",
+      "type": "qa",
+      "q": "A government spends heavily on roads, schools and defence. Why does the way you credit that spending to households change how unequal a country looks?",
+      "a": "Giving everyone an equal slice raises poorer people's incomes a lot in relative terms. Splitting it in proportion to income leaves the gap between rich and poor as it was.",
+      "why": "No receipt says who benefits from a defence budget, so a researcher has to choose. That is one of the places where estimates of the top share drift apart."
+    },
+    {
+      "id": "economics_inequality_measure-school-premium",
+      "type": "qa",
+      "q": "Much of Latin America became less unequal between 2000 and 2015, a time when more people were finishing school. How could that spread of schooling narrow the gap in pay?",
+      "a": "When educated workers become less scarce, employers need not pay so much extra for them. The gap between more and less schooled workers shrinks.",
+      "why": "Cash support reaching poor families also helped, and studies differ on how much each mattered."
+    },
+    {
+      "id": "economics_inequality_measure-average-middle",
+      "type": "qa",
+      "q": "Picture a firm where output per hour keeps rising and the total pay bill rises just as fast. How could the worker in the middle of the pay ladder still get almost nothing extra?",
+      "a": "The raises can all go to people near the top. The total and the average rise, while the person in the middle stays where they were.",
+      "why": "Comparing average output with median pay mixes two things: how much the whole pie grew and how it was split. That is one reason the famous chart shows such a wide gap."
+    },
+    {
+      "id": "economics_inequality_measure-link-alive",
+      "type": "qa",
+      "q": "Typical American pay has lagged far behind productivity for decades. Why does that not show that higher productivity has stopped helping pay?",
+      "a": "Over short spans, faster productivity growth still goes with faster pay growth. Other forces, such as weaker unions and stronger employers, can push down at the same time and widen the long-run gap.",
+      "why": "Think of rowing against a current. The oars still work even if the boat drifts back. How strong each opposing force has been is debated."
+    },
+    {
+      "id": "economics_inequality_measure-tight-market",
+      "type": "qa",
+      "q": "In the United States, pay at the bottom lagged for years. Then in the early 2020s employers struggled to fill jobs, and the lowest wages grew fastest. What does that suggest about how pay gets set?",
+      "a": "Output alone does not decide pay. It also depends on whether workers can walk off to a better offer, which pushes employers to share what gets produced.",
+      "why": "This jump undid about a third of four decades of widening between high and low earners. Concentrated employers or few nearby jobs work the other way."
+    }
+  ]
+}

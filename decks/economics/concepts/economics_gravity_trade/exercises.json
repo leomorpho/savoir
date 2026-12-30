@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Countries only trade because they are different, and cheap shipping makes distance irrelevant.",
+  "animation_todo": "Set the size and distance between pairs of economies. The learner sees trade volume change and variety emerge from longer runs.",
+  "exercises": [
+    {
+      "id": "economics_gravity_trade-cars-both-ways",
+      "type": "qa",
+      "q": "Two equally rich countries with the same skills both make cars. Why would they still gain by selling cars to each other?",
+      "a": "Each can make fewer models in longer runs, which lowers costs, and buyers in both get more choice by importing the rest.",
+      "why": "The older idea of trade needs countries to differ in what they are relatively good at. This explanation works even between near twins, so long as size brings savings and people like variety."
+    },
+    {
+      "id": "economics_gravity_trade-far-but-connected",
+      "type": "qa",
+      "q": "Ships and phone calls are vastly cheaper than a century ago. Why might two distant countries still trade much less than two neighbours of the same size?",
+      "a": "Distance carries costs beyond freight: time differences, language, trust, contracts and simply knowing whom to deal with.",
+      "why": "Across many studies the drag of distance has not faded. Cheaper transport helps both near and far partners, so it does not by itself remove the advantage of being close."
+    },
+    {
+      "id": "economics_gravity_trade-hostile-neighbour",
+      "type": "qa",
+      "q": "A government dislikes its large next-door neighbour and wants to shift trade to a friendly country across the world. What will it be pushing against?",
+      "a": "The pull of size and distance. A big, close economy is a natural partner, and a faraway one carries extra costs that goodwill does not remove.",
+      "why": "Tariffs and agreements can shift trade, so politics is not powerless. But the shift usually has a price, because the new partner is harder and dearer to deal with."
+    }
+  ]
+}

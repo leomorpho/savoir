@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "There is one correct ranking of the biggest emitter.",
+ "animation_todo": "A country ranking with a selector: yearly, per person, historical, consumption.",
+ "exercises": [
+  {
+   "id": "numbers_who_emits_history",
+   "type": "qa",
+   "q": "One country emits much more yearly than another, yet the second caused more warming. How?",
+   "a": "Warming follows the total over time, and the second emitted for far longer.",
+   "why": "History is part of responsibility."
+  },
+  {
+   "id": "numbers_who_emits_per_head",
+   "type": "qa",
+   "q": "A large country emits far more in total than a smaller one. Why might its citizens feel unfairly singled out?",
+   "a": "The total is shared among many more people.",
+   "why": "Per person is a different question."
+  },
+  {
+   "id": "numbers_who_emits_import",
+   "type": "qa",
+   "q": "A rich country cuts emissions by closing factories and importing the goods. What may be true?",
+   "a": "Emissions moved abroad, so the atmosphere may gain little.",
+   "why": "Consumption accounting follows the goods."
+  },
+  {
+   "id": "numbers_who_emits_within",
+   "type": "qa",
+   "q": "Why may a person's country tell you little about their own emissions?",
+   "a": "Rich and poor people in the same country differ greatly, so most inequality in individual emissions lies within countries, not between their averages.",
+   "why": "Averages hide individual variation."
+  }
+ ]
+}

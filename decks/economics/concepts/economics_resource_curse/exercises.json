@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Finding a valuable resource simply makes a country richer.",
+  "animation_todo": "Turn resource revenue up, then choose to spend or save it. The learner watches the currency, other exports, taxes and budget volatility.",
+  "exercises": [
+    {
+      "id": "economics_resource_curse-no-taxes",
+      "type": "qa",
+      "q": "A government can pay all its bills from oil sales and barely needs to tax anyone. Why might that be bad for the people, even though low taxes sound pleasant?",
+      "a": "Rulers who need taxes must keep citizens productive and somewhat willing to pay, which gives people leverage. Oil money removes much of that need, so rulers can ignore or buy off critics.",
+      "why": "Whether this actually keeps dictators in power is disputed, with long run studies disagreeing. It is one channel, and strong institutions in place before the oil may block it."
+    },
+    {
+      "id": "economics_resource_curse-other-exports",
+      "type": "qa",
+      "q": "A country finds a vast gas field and money floods in from abroad. Why might its manufacturers suddenly find themselves in trouble?",
+      "a": "Foreign demand for its gas pushes up the value of its currency. Its other goods then cost more to foreign buyers, and imports become cheaper at home.",
+      "why": "This is known as Dutch disease. It matters most if the lost industries were where people learned skills that are hard to rebuild once the resource runs low."
+    },
+    {
+      "id": "economics_resource_curse-spend-the-return",
+      "type": "qa",
+      "q": "Norway puts its oil income into a fund and spends only about what the fund is expected to earn. Why is that safer than spending each year's oil money as it arrives?",
+      "a": "The budget follows a steady expected return, so it does not leap and crash with the oil price. The savings also remain after the oil is gone.",
+      "why": "The rule works only if governments obey it, which depends on trust and institutions. A poor country with urgent needs may also have good reason to invest more of the money now."
+    }
+  ]
+}

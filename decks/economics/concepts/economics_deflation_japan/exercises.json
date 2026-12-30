@@ -1,0 +1,70 @@
+{
+  "format": "text/1",
+  "mistake": "Cheaper prices are always good news, and lower inflation makes things cheap again.",
+  "animation_todo": "Give households debt and let prices and banks change. The learner compares productivity-driven price falls with a debt crash and tries monetary responses.",
+  "exercises": [
+    {
+      "id": "economics_deflation_japan-heavier-debt",
+      "type": "qa",
+      "q": "Shops keep getting cheaper, and so does your pay. Your loan contract never changes. Why are you worse off?",
+      "a": "The debt is fixed in money while your income falls, so each payment takes a bigger share of it.",
+      "why": "If many borrowers cut spending to keep up, prices fall further and debts grow heavier still. Savers and lenders gain, but they may not spend enough to make up the gap."
+    },
+    {
+      "id": "economics_deflation_japan-small-team",
+      "type": "qa",
+      "q": "Japan's total economy grew much more slowly than America's after 1990. Why can that mislead you about how Japan did?",
+      "a": "Japan's working-age population shrank while America's grew. Per working-age adult, the two grew at fairly similar rates.",
+      "why": "Total output still matters, for instance for carrying public debt. The per-adult figure answers a different question, about how productive the working population became."
+    },
+    {
+      "id": "economics_deflation_japan-cheap-or-crash",
+      "type": "qa",
+      "q": "Prices fall in two countries. In one, goods get cheaper because they are cheaper to make. In the other, property has crashed and people are deep in debt. Why is the second in more danger?",
+      "a": "In the second, people owe more than before relative to what they own, so they cut spending and banks take losses. Cheaper production does not wreck anyone's balance sheet that way.",
+      "why": "Research across many countries found goods-price falls only weakly tied to slumps. Debt-laden asset crashes did much more harm."
+    },
+    {
+      "id": "economics_deflation_japan-cheaper-prices",
+      "type": "qa",
+      "q": "In the early 1930s prices in America fell by about a quarter, so a dollar bought much more. Why did that deepen the misery instead of easing it?",
+      "a": "Debts stayed fixed in dollars while incomes fell with prices. Borrowers had to cut spending or default, which hit banks and dragged the economy down further.",
+      "why": "Savers with safe jobs did gain. The trouble is that people squeezed by debt tend to cut back more than lenders spend extra."
+    },
+    {
+      "id": "economics_deflation_japan-gold-clue",
+      "type": "qa",
+      "q": "In the 1930s many countries suffered the same worldwide slump, but they dropped the gold standard in different years. Why is that such a useful clue about what went wrong?",
+      "a": "Those that left earlier could create money earlier, and they recovered earlier. With the shock shared, the different timing points to monetary policy.",
+      "why": "It works like a natural experiment. It cannot isolate everything, since countries differed in other ways, but the ordering is hard to explain if money did not matter."
+    },
+    {
+      "id": "economics_deflation_japan-lost-banker",
+      "type": "qa",
+      "q": "A healthy shop in a small 1930s American town loses its only bank. Plenty of banks survive elsewhere. Why might the shop still be unable to borrow?",
+      "a": "The failed bank knew the shop and its owner. A distant bank does not, and cannot easily tell a good borrower from a bad one, so it holds back.",
+      "why": "Credit rests on information as well as money. It mattered more in America because rules limiting branches had kept most banks small and local."
+    },
+    {
+      "id": "economics_deflation_japan-not-zero",
+      "type": "qa",
+      "q": "Stable prices sound ideal, yet central banks usually aim for them to rise a little each year. What can go wrong with a target of zero?",
+      "a": "Interest rates would tend to be lower, leaving less room to cut in a slump. It would also be harder to lower anyone's real pay, since actual pay cuts are rare.",
+      "why": "A third reason is that measured inflation tends to overstate the true figure. The case for a little inflation is broad, but the exact number 2 is a convention."
+    },
+    {
+      "id": "economics_deflation_japan-still-expensive",
+      "type": "qa",
+      "q": "A minister announces that inflation has been beaten, and shoppers are furious that food still costs so much. Why can both be telling the truth?",
+      "a": "Lower inflation means prices are rising more slowly. The earlier rises are still built into every price tag, and only falling prices would take them back.",
+      "why": "People tend to judge the level of prices, while officials report the rate of change. Wages may catch up over time, but that can feel like a separate matter."
+    },
+    {
+      "id": "economics_deflation_japan-raise-feels",
+      "type": "qa",
+      "q": "Over a year, your salary and the prices you pay both rise by the same amount. Why might many people in that position still feel cheated?",
+      "a": "They tend to see the raise as something they earned and the higher prices as something done to them. Without inflation, they imagine, they would have kept the raise and gained.",
+      "why": "That hope is often mistaken, since part of the raise may only have happened because prices rose. Some workers really do fall behind, so the complaint is not always an illusion."
+    }
+  ]
+}

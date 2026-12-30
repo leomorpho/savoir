@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "A projection is a single forecast of what will happen, and temperature levelling off ends the effects.",
+ "animation_todo": "A fan of warming paths with toggles for current policy or full pledges, and a slower sea-level curve.",
+ "exercises": [
+  {
+   "id": "numbers_warming_outlook_two_headlines",
+   "type": "qa",
+   "q": "One headline says 2.8 °C and another 2.3 °C. How can neither be wrong?",
+   "a": "They assume different things about policy and pledges.",
+   "why": "Projections are conditional."
+  },
+  {
+   "id": "numbers_warming_outlook_old",
+   "type": "qa",
+   "q": "A 2015 forecast was higher than a similar one ten years later. Was the old one badly wrong?",
+   "a": "Not necessarily. Projections say what follows from the policies of their day, and governments have since adopted more, which lowers the figure.",
+   "why": "The conditions differ."
+  },
+  {
+   "id": "numbers_warming_outlook_sea",
+   "type": "qa",
+   "q": "Temperature stops rising at a projected level in 2100. Why is that not the end of effects?",
+   "a": "Slow parts such as the sea keep changing for centuries.",
+   "why": "Some systems lag far behind."
+  }
+ ]
+}

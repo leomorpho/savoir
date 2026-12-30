@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "A single hot or cool year tells you where warming stands.",
+ "animation_todo": "A jagged yearly line over a smooth trend. Toggle one-year, trend and long-average views against a limit.",
+ "exercises": [
+  {
+   "id": "numbers_warmth_levels_limit",
+   "type": "qa",
+   "q": "A single year is more than 1.5 °C warmer than the late 1800s. Why has the Paris limit not necessarily been broken?",
+   "a": "It is read as an average over many years, and one year has natural wobble.",
+   "why": "Trend and single year are different."
+  },
+  {
+   "id": "numbers_warmth_levels_cooler",
+   "type": "qa",
+   "q": "A record year is followed by a cooler one and a friend says warming stopped. What is mixed up?",
+   "a": "The yearly temperature with the underlying trend. Natural swings lift or lower single years while the human-caused part keeps climbing underneath.",
+   "why": "Natural swings move single years."
+  },
+  {
+   "id": "numbers_warmth_levels_inland",
+   "type": "qa",
+   "q": "The world has warmed by a certain amount. Why might someone far inland have warmed more?",
+   "a": "The average is mostly ocean, and land heats faster.",
+   "why": "Over water much heat goes into evaporation."
+  }
+ ]
+}

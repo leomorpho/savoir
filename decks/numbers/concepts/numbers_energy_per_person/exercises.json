@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "More energy always lengthens lives by the same amount, or the world as a whole must simply use less.",
+ "animation_todo": "A curve of life against energy use with two places on it. Add the same amount to each.",
+ "exercises": [
+  {
+   "id": "numbers_energy_per_person_village",
+   "type": "qa",
+   "q": "The same extra energy goes to a poor village and a rich suburb. Why does it buy more life in the village?",
+   "a": "The first energy goes to essentials such as clinics and safe water.",
+   "why": "Returns diminish once basics are covered."
+  },
+  {
+   "id": "numbers_energy_per_person_both",
+   "type": "qa",
+   "q": "One campaigner says use less energy, another says billions need more. Can both be right?",
+   "a": "Both can be right if they mean different people. Some countries use far more than a long, healthy life seems to require, while billions live well below that.",
+   "why": "Use per head varies enormously."
+  },
+  {
+   "id": "numbers_energy_per_person_chart",
+   "type": "qa",
+   "q": "Countries using more energy live longer. A minister concludes burning more fuel will lengthen lives. What is missing?",
+   "a": "Richer countries also afford better health care, food and water.",
+   "why": "Shared causes can make two things rise together."
+  },
+  {
+   "id": "numbers_energy_per_person_rich_flat",
+   "type": "qa",
+   "q": "Rich countries hold their energy use flat. Why might world use still climb?",
+   "a": "Growth has come from places that still use little per person.",
+   "why": "The total follows where use is growing."
+  }
+ ]
+}

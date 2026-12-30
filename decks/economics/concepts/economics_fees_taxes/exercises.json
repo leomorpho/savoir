@@ -1,0 +1,50 @@
+{
+ "format": "interactive/1",
+ "mistake": "A yearly fee costs only the fees paid, and a bigger tax-deferred balance is all yours.",
+ "exercises": [
+  {
+   "id": "economics_fees_taxes_fee",
+   "type": "qa",
+   "task": "fee",
+   "q": "A costlier fund earns somewhat more before fees than a cheap one. When is it worth paying for?",
+   "a": "Only when the extra return is larger than the extra fee, since the fee compounds too.",
+   "why": "The comparison is what you keep. A higher gross return can be eaten by a yearly charge and by the growth that charge would have earned.",
+   "see": "A costlier fund earns a little more before fees. Change the size of its extra fee and follow thirty years of growth. The blue part is what stays, gold is extra fees and red is growth lost on those fees."
+  },
+  {
+   "id": "economics_fees_taxes_defer",
+   "type": "qa",
+   "task": "defer",
+   "q": "Deferring tax means paying a somewhat higher rate at the end. Can it still beat paying yearly, and what decides it?",
+   "a": "Yes, over a long period the untaxed money can earn enough to outweigh the higher rate. Over a short period it often cannot.",
+   "why": "Deferred tax stays invested until due. The longer it stays, the more the extra growth matters.",
+   "see": "Two accounts start with the same money. Change the tax rate at the end and the number of years. Compare the yearly-taxed balance with what the deferred account leaves after paying its final tax."
+  },
+  {
+   "id": "economics_fees_taxes_larger_balance",
+   "type": "mcq",
+   "q": "An account that defers tax shows a larger balance than one taxed every year. What tells you whether the saver is ahead?",
+   "options": [
+    "The larger balance shown",
+    "The yearly return of each account",
+    "What each leaves to spend after all taxes and costs, from the same starting money",
+    "The number of tax payments made"
+   ],
+   "answer": 2,
+   "why": "Part of the deferred balance may be a tax bill not yet paid."
+  },
+  {
+   "id": "economics_fees_taxes_early",
+   "type": "mcq",
+   "q": "Two equal fees are charged, one in the first year and one in the last year of a long, growing investment. Which costs more at the end?",
+   "options": [
+    "The first-year fee",
+    "The last-year fee",
+    "They cost exactly the same",
+    "Neither matters if returns are positive"
+   ],
+   "answer": 0,
+   "why": "The early fee also removes every later return on that money."
+  }
+ ]
+}

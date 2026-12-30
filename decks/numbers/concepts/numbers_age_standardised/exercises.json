@@ -1,0 +1,63 @@
+{
+ "format": "interactive/1",
+ "mistake": "A higher overall death rate means a place is more dangerous to live in.",
+ "exercises": [
+  {
+   "id": "numbers_age_standardised-flip",
+   "type": "qa",
+   "task": "flip",
+   "q": "One town has a lower risk of death at every age than another. How can it still record more deaths per resident each year?",
+   "a": "It has many more old residents. Old age carries higher risk everywhere, so the age mix outweighs the lower risk at each age.",
+   "why": "An overall rate is each age's risk weighted by the share of people at that age.",
+   "see": "Each town is a pair of blocks: width is the share of young or old people, depth is their risk, and the area is deaths. You choose the share of old people in both towns."
+  },
+  {
+   "id": "numbers_age_standardised-fair",
+   "type": "qa",
+   "task": "fair",
+   "q": "Two towns differ in their age mix. How would you compare how risky they are, using their death rates at each age?",
+   "a": "Apply both towns' death rates at each age to one shared age mix, then compare the results.",
+   "why": "With identical age mixes, a remaining gap comes from risk rather than from one town being older.",
+   "see": "Two towns are shown as young and old blocks whose areas are deaths. Town A is fixed. You change the share of old people in town B and watch how the overall bars compare."
+  },
+  {
+   "id": "numbers_age_standardised-load",
+   "type": "mcq",
+   "q": "A region's age-adjusted rate of a disease falls, while the number of patients in its hospitals rises. What fits best?",
+   "options": [
+    "The adjusted rate must be wrong, since patients are rising",
+    "Risk at each age can fall while more people live to ages where the disease is common",
+    "The rise in patients proves risk at each age is rising",
+    "The adjustment removes real patients, so hospitals should ignore it"
+   ],
+   "answer": 1,
+   "why": "The adjusted rate answers how risky it is at a given age. The patient count answers how much care is needed."
+  },
+  {
+   "id": "numbers_age_standardised-counts",
+   "type": "mcq",
+   "q": "An insurer asks how many claims to expect from two member groups next year. One group is much older. Which figure should drive the estimate?",
+   "options": [
+    "The age-adjusted rates, since they are fairer",
+    "The overall death rate of the country, applied to both",
+    "Each group's risk at each age, applied to its own age mix",
+    "Each group's risk at each age, applied to one shared mix"
+   ],
+   "answer": 2,
+   "why": "Planning for actual load needs the actual ages. Shared mixes are for comparing risk."
+  },
+  {
+   "id": "numbers_age_standardised-narrow",
+   "type": "mcq",
+   "q": "Two countries report the death rate among children under five. When is age adjustment least needed?",
+   "options": [
+    "It is essential, since one country may have far more old people",
+    "It is needed only when the countries differ in size",
+    "Least here, since the comparison already covers one narrow age band",
+    "It is needed only when one rate is more than double the other"
+   ],
+   "answer": 2,
+   "why": "A rate for a narrow age group already compares people of similar age. The number of old people does not enter it."
+  }
+ ]
+}

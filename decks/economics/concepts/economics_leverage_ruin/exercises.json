@@ -1,0 +1,50 @@
+{
+ "format": "interactive/1",
+ "mistake": "If the price eventually recovers, a borrowed investment recovers with it.",
+ "exercises": [
+  {
+   "id": "economics_leverage_ruin_boost",
+   "type": "qa",
+   "task": "boost",
+   "q": "A price will dip before it recovers. Why can borrowing a moderate amount help, while borrowing much more can ruin you?",
+   "a": "Moderate debt magnifies the gain and survives the dip. Heavy debt leaves too little of your own money, so the lender sells before the recovery.",
+   "why": "The loan is fixed while the price moves, so your share takes the whole swing. The path decides whether you still own the asset at the end.",
+   "see": "A price falls and then recovers above its start. Change how much of the purchase is borrowed. Gold shows the loan and green your own money. Heavy borrowing triggers a sale during the dip and loses the recovery."
+  },
+  {
+   "id": "economics_leverage_ruin_owe",
+   "type": "qa",
+   "task": "owe",
+   "q": "How can a lender sell your whole investment and leave you still owing money?",
+   "a": "If the price drops too fast to sell earlier, the sale raises less than the loan, and you may owe the difference.",
+   "why": "A lender cannot always sell at the level that covers the debt. A sudden fall skips past it.",
+   "see": "Change how much is borrowed and whether the price falls in steps or all at once. A heavy loan with a sudden drop leaves a red debt after the asset is sold, even though the price later recovers."
+  },
+  {
+   "id": "economics_leverage_ruin_two_buyers",
+   "type": "mcq",
+   "q": "Two investors hold the same asset and expect the same final price. One borrowed most of the money. What is the key difference in risk?",
+   "options": [
+    "The borrower will earn a lower return if the price rises",
+    "The borrower can be forced to sell before the price recovers",
+    "The cash buyer cannot lose money",
+    "There is no difference if the final price is the same"
+   ],
+   "answer": 1,
+   "why": "Debt brings repayment claims and sale triggers that act along the way. The cash buyer can still lose money but usually can wait."
+  },
+  {
+   "id": "economics_leverage_ruin_recover",
+   "type": "mcq",
+   "q": "Debt doubles your exposure to an asset. The asset falls 30 percent. Roughly what must your own money now do to get back to its start, ignoring interest?",
+   "options": [
+    "Gain 30 percent",
+    "Gain 60 percent",
+    "Gain about 150 percent",
+    "Nothing, the loan absorbs the fall"
+   ],
+   "answer": 2,
+   "why": "A 30 percent fall on doubled exposure loses 60 percent of your money. Recovering from 40 back to 100 takes a 150 percent gain."
+  }
+ ]
+}

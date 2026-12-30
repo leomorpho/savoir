@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Expensive health systems are expensive mainly because people use too much care.",
+  "animation_todo": "Separate price, volume and administration. The learner rations by price or by queue and sees who bears it.",
+  "exercises": [
+    {
+      "id": "economics_health_care-same-visits",
+      "type": "qa",
+      "q": "Americans spend far more on health care than people in other rich countries, yet visit doctors no more often. Where does the extra money go?",
+      "a": "Mostly into higher prices for each drug, procedure and hospital service, higher pay, and heavier administration.",
+      "why": "This matters for reform: telling patients to use less care would miss much of the gap. Lowering prices means lower income for someone, so it is fought hard."
+    },
+    {
+      "id": "economics_health_care-cannot-shop",
+      "type": "qa",
+      "q": "Shopping around usually keeps prices down. Why does it work so poorly for someone rushed to hospital?",
+      "a": "They cannot wait or compare, often do not know what treatment they need, and an insurer pays much of the bill. The seller has unusual power.",
+      "why": "Some care, such as a planned routine procedure, is easier to shop for. That leaves room to argue how far competition can go and where rules are needed."
+    },
+    {
+      "id": "economics_health_care-how-ration",
+      "type": "qa",
+      "q": "A country spends much less on health by holding down hospital budgets. A visitor calls it free of rationing because patients pay nothing at the desk. What might the visitor be missing?",
+      "a": "Limits can show up as waiting instead of bills. Every system holds spending back somehow, and the cost can be paid in time.",
+      "why": "Charging patients limits use through money, which falls hardest on the poor. Choosing a system is partly choosing which kind of limit seems fairest."
+    }
+  ]
+}

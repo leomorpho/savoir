@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "One visible policy or condition, such as wealth or a famous rule, explains the whole change.",
+ "animation_todo": "A falling line with policy markers on it. Toggle each marker on and see whether the drop started before or after.",
+ "exercises": [
+  {
+   "id": "numbers_fertility_fall_causes_timing",
+   "type": "qa",
+   "q": "A country brought in a strict birth limit after most of its fertility decline had happened. What does the timing show?",
+   "a": "The rule cannot explain the earlier fall, whatever it did later.",
+   "why": "A cause that arrives later cannot produce an earlier change."
+  },
+  {
+   "id": "numbers_fertility_fall_causes_access",
+   "type": "qa",
+   "q": "Villages given free contraception had about a sixth fewer births than neighbours. The national rate fell from seven to two. What follows?",
+   "a": "Access lowers births, but much else must also have changed.",
+   "why": "A real effect can be much smaller than the total change."
+  },
+  {
+   "id": "numbers_fertility_fall_causes_mortality",
+   "type": "qa",
+   "q": "Why can fewer children dying lead parents to have fewer births?",
+   "a": "They no longer need extra births to be sure some will survive.",
+   "why": "Together with schooling and costs, survival makes small families a safe choice."
+  },
+  {
+   "id": "numbers_fertility_fall_causes_police",
+   "type": "qa",
+   "q": "Murder fell steeply over centuries in Europe, beginning long before modern police. A speaker credits police. What is the best reply?",
+   "a": "Police cannot explain a fall already under way, though they may add to it.",
+   "why": "Stronger states and changing norms are leading explanations, and they are hard to separate."
+  }
+ ]
+}

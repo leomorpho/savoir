@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "A newer, different figure for the same year means conditions changed.",
+ "animation_todo": "A past-year estimate with a shaded range. Switch edition and watch the whole line move without time passing.",
+ "exercises": [
+  {
+   "id": "numbers_modelled_estimates_revision",
+   "type": "qa",
+   "q": "An agency now reports a higher death count for a year long past than it did before. What is the first explanation to check?",
+   "a": "A revision of data or methods, since the year itself cannot change.",
+   "why": "Past years are recalculated when sources or methods change."
+  },
+  {
+   "id": "numbers_modelled_estimates_circular",
+   "type": "qa",
+   "q": "A researcher uses estimated health figures for countries with no health records to show that richer countries are healthier. Why is that shaky?",
+   "a": "Those estimates may have been predicted from income in the first place.",
+   "why": "Finding the link again may just read back the model's own assumption."
+  },
+  {
+   "id": "numbers_modelled_estimates_census",
+   "type": "qa",
+   "q": "Why might a government postpone a census or contest its result?",
+   "a": "Head counts can decide how political seats and public money are shared.",
+   "why": "A new count can move power between regions or groups."
+  },
+  {
+   "id": "numbers_modelled_estimates_overlap",
+   "type": "qa",
+   "q": "Two countries have estimated maternal death rates of 210 and 240, each with a wide range that overlaps heavily. What can you fairly say?",
+   "a": "The data do not clearly show which rate is higher.",
+   "why": "Ranking them from the central values overstates what is known."
+  }
+ ]
+}

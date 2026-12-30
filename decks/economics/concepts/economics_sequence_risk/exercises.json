@@ -1,0 +1,50 @@
+{
+ "format": "interactive/1",
+ "mistake": "Only the average return matters, not the order in which it arrives.",
+ "exercises": [
+  {
+   "id": "economics_sequence_risk_same",
+   "type": "qa",
+   "task": "same",
+   "q": "Two savers get identical returns in opposite order. When will they end with the same amount, and why?",
+   "a": "When no money is added or removed. The same growth factors multiply to the same result in either order.",
+   "why": "A withdrawal between returns changes the amount that later returns apply to. Without it, only the set of returns matters.",
+   "see": "Two rows of money receive the same four returns, with the loss first on one side and last on the other. Change how much is spent each year. With nothing spent the rows finish level, and spending pulls the early-loss row below."
+  },
+  {
+   "id": "economics_sequence_risk_survive",
+   "type": "qa",
+   "task": "survive",
+   "q": "A retiree faces a large loss in the first year of spending. Which changes to the plan reduce the harm, and what can a cash reserve not do?",
+   "a": "Selling less after the loss helps, either by spending less or by drawing on a cash reserve. A reserve is finite and cannot make up a lasting shortfall.",
+   "why": "Selling less at low prices keeps more money invested for the rebound. A reserve is finite, and money set aside misses any gains the invested money makes.",
+   "see": "A saver loses in the first year and then gains. Change whether a year of spending is kept in cash and whether spending is halved after a loss. The rows compare your plan with plain spending."
+  },
+  {
+   "id": "economics_sequence_risk_saver",
+   "type": "mcq",
+   "q": "Someone still saving adds money every year. Which market order leaves them more at the end, with the same set of returns?",
+   "options": [
+    "Gains early, losses late",
+    "Losses early, gains late",
+    "The order makes no difference when money is added",
+    "Only the average matters for savers"
+   ],
+   "answer": 1,
+   "why": "Money added after early losses buys at lower levels and joins the later gains. The cash flow reverses the retiree's problem."
+  },
+  {
+   "id": "economics_sequence_risk_average",
+   "type": "mcq",
+   "q": "A retirement plan is judged only by its average expected return. What is it missing?",
+   "options": [
+    "Nothing, the average already includes bad years",
+    "Whether losses could arrive while spending has just begun",
+    "The exact date of each gain",
+    "Whether returns are measured monthly or yearly"
+   ],
+   "answer": 1,
+   "why": "A plan can have a good average and still fail if the first years are bad and money keeps leaving."
+  }
+ ]
+}

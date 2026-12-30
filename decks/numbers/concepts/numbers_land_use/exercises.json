@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "Food production is mostly crops for people, and cities are what is using up the land.",
+ "animation_todo": "A harvest split into bowls for people, animals and fuel. Move shares and see food delivered.",
+ "exercises": [
+  {
+   "id": "numbers_land_use_cities",
+   "type": "qa",
+   "q": "Someone worried about running out of land blames cities. Where is the much bigger claim?",
+   "a": "Farming, above all pasture and feed for livestock.",
+   "why": "Built-up land is a tiny fraction."
+  },
+  {
+   "id": "numbers_land_use_feed",
+   "type": "qa",
+   "q": "Grain fed to animals returns as meat and milk. Why is it still a large loss of food energy?",
+   "a": "The animal uses most of the energy to live and move.",
+   "why": "Only a share returns as food."
+  },
+  {
+   "id": "numbers_land_use_grazing",
+   "type": "qa",
+   "q": "Someone proposes ending all grazing and growing vegetables on that land. What is the snag?",
+   "a": "Much of it is too dry, steep or rough to plough.",
+   "why": "Land quality limits the swap."
+  },
+  {
+   "id": "numbers_land_use_fuel",
+   "type": "qa",
+   "q": "Why can a rule about car fuel change how much of a harvest is left for food?",
+   "a": "Crops turned into fuel are unavailable for eating or feeding in the same form.",
+   "why": "Demand for fuel competes with food and feed."
+  }
+ ]
+}

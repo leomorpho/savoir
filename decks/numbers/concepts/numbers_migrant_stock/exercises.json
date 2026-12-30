@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "A change in this year's inflow is a change of similar size in the total.",
+ "animation_todo": "A tank with an inflow tap and an outflow drain. Set both and watch the level lag behind the taps.",
+ "exercises": [
+  {
+   "id": "numbers_migrant_stock_closed",
+   "type": "qa",
+   "q": "Every border closed for one year. What happens to the count of people living outside their country of birth?",
+   "a": "It changes only slightly, since it includes decades of earlier moves.",
+   "why": "Deaths and returns still remove some, but the stock was built over many years."
+  },
+  {
+   "id": "numbers_migrant_stock_arsenal",
+   "type": "qa",
+   "q": "The total number of nuclear warheads in the world fell last year, yet analysts say more are ready for use. How can both be true?",
+   "a": "Retired warheads were dismantled faster than new ones were added to the usable stock.",
+   "why": "A total can mix parts that move in opposite directions."
+  },
+  {
+   "id": "numbers_migrant_stock_flat_world",
+   "type": "qa",
+   "q": "A rich country's share of foreign-born residents has doubled, yet the world's share of people living abroad barely changed. What explains it?",
+   "a": "Migrants became concentrated in some countries while their share fell elsewhere.",
+   "why": "A flat world average can contain sharp, opposite local changes."
+  },
+  {
+   "id": "numbers_migrant_stock_inflow_falls",
+   "type": "qa",
+   "q": "New arrivals in a country fall by a third, yet more foreign-born people live there than the year before. Explain how, and what would have to happen for the number to fall.",
+   "a": "Arrivals, though lower, still exceed departures and deaths among foreign-born residents, so the stock keeps rising. It falls only when those outflows exceed arrivals.",
+   "why": "The level changes by the difference between what comes in and what leaves."
+  }
+ ]
+}

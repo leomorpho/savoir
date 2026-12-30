@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A country's budget, or its stock of jobs, behaves like a single household's.",
+  "animation_todo": "A ring of households passes money around. The learner raises everyone's saving rate, then only one household's, and compares total saving and income.",
+  "exercises": [
+    {
+      "id": "economics_fallacy_of_composition-all-save",
+      "type": "qa",
+      "q": "Times look grim, so every household decides to spend less and save more. Why might the country end up saving no extra at all?",
+      "a": "One family's spending is another's income. When all cut back, sales and pay fall, so there is less to save from. Unless firms invest more, the extra thrift mostly shrinks incomes.",
+      "why": "John Maynard Keynes called this the paradox of thrift. For a single family the same choice works, because its cutback barely touches its own income."
+    },
+    {
+      "id": "economics_fallacy_of_composition-retire-early",
+      "type": "qa",
+      "q": "A government pays older workers to retire early so that young people can have their jobs. Why might youth employment not budge?",
+      "a": "The number of jobs isn't fixed. Older workers' earnings become spending that supports other work, so removing them can remove demand as well as filling a desk.",
+      "why": "Comparisons across rich countries found no sign that early retirement helped the young. A particular job can still pass from old to young inside one firm."
+    },
+    {
+      "id": "economics_fallacy_of_composition-family-budget",
+      "type": "qa",
+      "q": "A politician says the government must tighten its belt just like any family would. Where can that comparison break down?",
+      "a": "Government spending is part of people's income, and that income is taxed. Cutting it can shrink what the government collects. A family's cuts don't reduce its own salary much.",
+      "why": "The difference narrows when a government owes foreigners or borrows in a foreign currency. Then it looks more like a household with outside creditors."
+    }
+  ]
+}

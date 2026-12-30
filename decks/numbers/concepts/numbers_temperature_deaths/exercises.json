@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "Heat deaths are what certificates say, and a warmer world saves lives because cold kills more today.",
+ "animation_todo": "Deaths by daily temperature, with the climate shifting the distribution in a cool and a hot place.",
+ "exercises": [
+  {
+   "id": "numbers_temperature_deaths_heatwave",
+   "type": "qa",
+   "q": "A severe heatwave passes and few certificates mention heat. Why might the true toll be large?",
+   "a": "Heat mostly worsens other illness, visible only against expected deaths.",
+   "why": "Excess deaths reveal the toll."
+  },
+  {
+   "id": "numbers_temperature_deaths_chilly",
+   "type": "qa",
+   "q": "Why can ordinary chilly days add up to more deaths than the bitterest ones?",
+   "a": "There are far more of them, each with a small rise in risk.",
+   "why": "Frequency times small risk adds up."
+  },
+  {
+   "id": "numbers_temperature_deaths_warmer",
+   "type": "qa",
+   "q": "Cold kills more than heat today. Why does that not mean a warmer world saves lives everywhere?",
+   "a": "Hot, poor places may add far more heat deaths than they save.",
+   "why": "The trade differs by place."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "A fall in the average means pupils learned less, and one event explains it.",
+ "animation_todo": "A row of pupils with scores. Change who sits the test and watch the average.",
+ "exercises": [
+  {
+   "id": "numbers_pisa_decline_closures",
+   "type": "qa",
+   "q": "Scores fell sharply after pandemic closures. Why doubt that closures explain it all?",
+   "a": "Some scores were slipping before and fell again after reopening.",
+   "why": "A single temporary shock fits poorly."
+  },
+  {
+   "id": "numbers_pisa_decline_drop",
+   "type": "qa",
+   "q": "A country's average drops although no pupil learns less. How?",
+   "a": "More weaker students now stay and are tested.",
+   "why": "The sample changed."
+  },
+  {
+   "id": "numbers_pisa_decline_check",
+   "type": "qa",
+   "q": "Before blaming teaching for a lower average, what should you check?",
+   "a": "Whether the mix of pupils who sat the test changed.",
+   "why": "Composition can move an average."
+  }
+ ]
+}

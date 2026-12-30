@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "Fishing harder can keep raising the catch.",
+ "animation_todo": "A fish population that regrows each season. Set the catch and watch the stock hold or collapse.",
+ "exercises": [
+  {
+   "id": "numbers_fish_flat",
+   "type": "qa",
+   "q": "The world eats far more fish but the wild catch hardly changed. Where did the rest come from?",
+   "a": "From fish farming, since each wild stock replaces only so much.",
+   "why": "Wild harvest has a ceiling."
+  },
+  {
+   "id": "numbers_fish_counts",
+   "type": "qa",
+   "q": "One report: more stocks overfished. Another: most fish landed is sustainably caught. How can both be true?",
+   "a": "One counts stocks and the other counts tonnage.",
+   "why": "Unit of count changes the picture."
+  },
+  {
+   "id": "numbers_fish_salmon",
+   "type": "qa",
+   "q": "A diner picks farmed salmon to spare wild fish. Why does that only partly work?",
+   "a": "Its feed includes meal and oil made partly from wild fish.",
+   "why": "Farming can draw on the sea indirectly."
+  }
+ ]
+}

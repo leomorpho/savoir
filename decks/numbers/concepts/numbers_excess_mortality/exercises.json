@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "There is one death toll, and differing figures mean someone is mistaken.",
+ "animation_todo": "All deaths in a year as a column over a normal-year baseline. Move the baseline and watch the excess change.",
+ "exercises": [
+  {
+   "id": "numbers_excess_mortality_untested",
+   "type": "qa",
+   "q": "A country tested very few people during an epidemic. How can its toll still be estimated?",
+   "a": "Compare all deaths with how many would normally be expected.",
+   "why": "Excess deaths need no test, only deaths and a baseline."
+  },
+  {
+   "id": "numbers_excess_mortality_perfect",
+   "type": "qa",
+   "q": "Suppose every death from a disease was recorded correctly. Why could the excess death figure still differ?",
+   "a": "It also counts indirect deaths added and other deaths avoided.",
+   "why": "Excess deaths measure the net change from all causes."
+  },
+  {
+   "id": "numbers_excess_mortality_floor",
+   "type": "qa",
+   "q": "Monitors publish a civilian death count they know is too low. Why is that still useful?",
+   "a": "Every entry is checked, so it is a defensible minimum.",
+   "why": "A floor is solid even when the ceiling is unknown."
+  },
+  {
+   "id": "numbers_excess_mortality_two_teams",
+   "type": "qa",
+   "q": "In a war most extra deaths come from hunger and disease. Why can two honest teams differ by millions?",
+   "a": "Each must assume what deaths would have been in peace and subtract that.",
+   "why": "Nobody can observe the peace that did not happen."
+  }
+ ]
+}

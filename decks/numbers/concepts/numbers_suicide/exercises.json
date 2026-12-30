@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "A determined person will always find another way, so restriction is useless.",
+ "animation_todo": "A crisis curve that rises and falls over time, with a barrier that delays access.",
+ "exercises": [
+  {
+   "id": "numbers_suicide_lethal",
+   "type": "qa",
+   "q": "Someone says restricting a very lethal means cannot help, as people find another way. Why is that often wrong?",
+   "a": "Many crises pass, and delay lets many people survive.",
+   "why": "Time and lower lethality both matter."
+  },
+  {
+   "id": "numbers_suicide_records",
+   "type": "qa",
+   "q": "Why might part of the gap between two countries' suicide rates come from paperwork?",
+   "a": "Stigma or weak records can lead deaths to be recorded otherwise.",
+   "why": "Figures are estimates."
+  },
+  {
+   "id": "numbers_suicide_picture",
+   "type": "qa",
+   "q": "Suicide is often seen as a rising problem of rich societies. What does the world picture from 2000 to 2021 show?",
+   "a": "Most deaths are in low- and middle-income countries and the world rate fell.",
+   "why": "Local experience can differ from the global trend."
+  }
+ ]
+}

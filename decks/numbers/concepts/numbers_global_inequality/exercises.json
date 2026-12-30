@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "If inequality rose in your country, inequality among the world's people must have risen.",
+ "animation_todo": "Two countries' income distributions moving toward or apart, with a toggle for within, between and whole-world views.",
+ "exercises": [
+  {
+   "id": "numbers_global_inequality_both",
+   "type": "qa",
+   "q": "A politician says inequality is soaring. A researcher says global inequality fell. How can both be right?",
+   "a": "Gaps widened inside countries while poor countries caught up between them.",
+   "why": "The between-country effect can outweigh the within-country one."
+  },
+  {
+   "id": "numbers_global_inequality_china_more",
+   "type": "qa",
+   "q": "China's growth narrowed world inequality. Why could more of the same now work the other way?",
+   "a": "Most Chinese are now above the world's middle, so their gains widen the gap to the poorer half.",
+   "why": "Where people sit in the world distribution decides the effect."
+  },
+  {
+   "id": "numbers_global_inequality_ratio_gap",
+   "type": "qa",
+   "q": "One person lives on 5 dollars a day and another on 50. Both double. What changed?",
+   "a": "The ratio stayed ten to one while the money gap doubled.",
+   "why": "Relative and absolute inequality answer different questions."
+  }
+ ]
+}

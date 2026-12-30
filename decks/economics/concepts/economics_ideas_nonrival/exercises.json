@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Growth must stop once resources are limited, or private firms will research exactly as much as society wants.",
+  "animation_todo": "Add workers to one field, then add users to one design. The learner changes research staffing and the share of benefit the inventor keeps.",
+  "exercises": [
+    {
+      "id": "economics_ideas_nonrival-field-design",
+      "type": "qa",
+      "q": "Adding more farmers to one field gives less and less extra food for each. Why doesn't adding more users to a good design run into the same limit?",
+      "a": "The field has to be shared, but a design does not. Every extra worker can use all of it without leaving less for the others, so it raises output wherever it is applied.",
+      "why": "This is why ideas can keep growth going. The limit moves elsewhere: using an idea is nearly free, while finding the next one takes people, time and money."
+    },
+    {
+      "id": "economics_ideas_nonrival-steady-pace",
+      "type": "qa",
+      "q": "Computer chips have improved at a steady pace for about fifty years. Why could that steady pace still be a sign that new ideas are getting harder to find?",
+      "a": "The pace held only because far more researchers were put on the job. If it takes many more people to get the same progress, each person is finding less.",
+      "why": "Keeping chip density doubling now takes more than 18 times the researchers of the early 1970s. New fields might prove easier, so this does not settle whether ideas are running out."
+    },
+    {
+      "id": "economics_ideas_nonrival-give-away",
+      "type": "qa",
+      "q": "A firm spends heavily on research and patents what it finds. Why might society still want it to have spent more?",
+      "a": "Other people learn from the discovery and build on it without paying the firm. The firm decides based on its own gain, which is smaller than the gain to everyone.",
+      "why": "Estimates put the return to society well above the return to the firm, which is the main case for research subsidies. Stronger patents would capture more, but they also raise prices and can block follow-on work."
+    }
+  ]
+}

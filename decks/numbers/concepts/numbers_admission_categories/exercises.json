@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "Dividing two yearly totals gives the share of applicants who succeed.",
+ "animation_todo": "A queue of applications entering and decisions leaving years later. Slide the delay and watch the naive ratio mislead.",
+ "exercises": [
+  {
+   "id": "numbers_admission_categories_ratio",
+   "type": "qa",
+   "q": "This year 100 people applied for asylum and 40 were granted it. Why can't you say 60% were refused?",
+   "a": "The grants mostly answer applications made in earlier years.",
+   "why": "Flows from different years do not share a population."
+  },
+  {
+   "id": "numbers_admission_categories_chain",
+   "type": "qa",
+   "q": "A government recruits foreign workers for a few years and then stops. Why might related immigration continue?",
+   "a": "Those who settle can bring partners and relatives.",
+   "why": "Earlier admissions create rights for later ones."
+  },
+  {
+   "id": "numbers_admission_categories_work_door",
+   "type": "qa",
+   "q": "Work visas look like a small share of arrivals. Why might work still explain many more?",
+   "a": "Accompanying families and free-movement workers are filed elsewhere.",
+   "why": "The label shows the legal route, not the motive."
+  }
+ ]
+}

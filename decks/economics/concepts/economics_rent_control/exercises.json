@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A rent cap helps renters as a whole.",
+  "animation_todo": "Cap rents with or without new-building exemptions. The learner tracks sitting tenants, newcomers and supply.",
+  "exercises": [
+    {
+      "id": "economics_rent_control-inside-outside",
+      "type": "qa",
+      "q": "A city caps rents and existing tenants are delighted. Why might someone arriving a few years later be worse off because of the same law?",
+      "a": "Some landlords sell, convert or stop building, so fewer rentals are on offer. The newcomer competes for a smaller uncapped pool at higher rents.",
+      "why": "San Francisco showed both sides: tenants stayed longer, and the supply of rentals fell. Tenants who never move also free up fewer flats."
+    },
+    {
+      "id": "economics_rent_control-case-for",
+      "type": "qa",
+      "q": "Many economists are wary of rent caps, yet plenty of sensible people support them. What good can a cap do that a promise of more building in future cannot?",
+      "a": "It protects people from sudden large rises now, so they can stay near work, school and friends. New homes take years and may not arrive where they are needed.",
+      "why": "The disagreement is often about which harm weighs more, forced moves today or a tighter market later. Evidence informs that choice without making it."
+    },
+    {
+      "id": "economics_rent_control-design",
+      "type": "qa",
+      "q": "One city caps all rents, including in buildings not yet built. Another exempts new buildings. Why would you expect building to differ between them?",
+      "a": "A builder weighs expected rents against costs. If future rents are capped, fewer projects pay off, while exempting new buildings removes much of that deterrent.",
+      "why": "An exemption helps only if builders trust it to last. In St Paul, Minnesota, a 2021 cap with no exemption was followed by a sharp fall in permit requests, and the rule was later changed."
+    }
+  ]
+}

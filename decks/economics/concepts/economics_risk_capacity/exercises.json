@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "If you are comfortable with risk you can afford it.",
+  "animation_todo": "Set deadline, income and temperament. The learner drops the market and sees who must sell.",
+  "exercises": [
+    {
+      "id": "economics_risk_capacity-calm-deadline",
+      "type": "qa",
+      "q": "Someone welcomes market swings but needs their invested money for an essential payment in six months. Why does their confidence give an incomplete picture of suitable risk?",
+      "a": "They may be willing to bear losses without being financially able to bear them. A fixed payment can force a sale before any recovery.",
+      "why": "Tolerance concerns willingness. Capacity concerns consequences. Confidence cannot change the payment date or ensure the investment will be worth enough when it arrives."
+    },
+    {
+      "id": "economics_risk_capacity-retirement-age",
+      "type": "qa",
+      "q": "Two households need the same amount for tuition next year and have identical savings. One signs a contract that will cover the tuition from guaranteed income. How does this change the risk each can afford in its savings?",
+      "a": "The household with the contract no longer depends on selling investments to pay tuition. That gives it more room to absorb a loss, assuming the same other obligations.",
+      "why": "Risk capacity depends on which bills the investments must cover. A dependable outside payment can change that capacity even when the account balance and the spending deadline stay the same."
+    },
+    {
+      "id": "economics_risk_capacity-ample-cushion",
+      "type": "qa",
+      "q": "A household could afford a large investment loss but repeatedly sells during market falls. Why is its strong financial position insufficient to make an aggressive strategy workable?",
+      "a": "Its capacity is high, but its tolerance may be low. A strategy that provokes repeated abandonment can fail in practice despite being financially affordable.",
+      "why": "Ability and willingness impose separate constraints. Assessing both helps distinguish a financial shortfall from a mismatch between the strategy and the investor’s likely behavior."
+    }
+  ]
+}

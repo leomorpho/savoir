@@ -1,0 +1,40 @@
+{
+ "format": "text/1",
+ "mistake": "A jump in births after a new payment proves families are becoming larger.",
+ "animation_todo": "A row of planned births that a bonus pulls forward. Watch the peak and the later gap, with the lifetime total unchanged.",
+ "exercises": [
+  {
+   "id": "numbers_low_fertility_policy_bonus",
+   "type": "qa",
+   "q": "Births jump right after a generous baby bonus. What would show that it added children rather than moving them?",
+   "a": "Higher completed family size among the affected generation.",
+   "why": "Only lifetime totals separate extra births from earlier ones."
+  },
+  {
+   "id": "numbers_low_fertility_policy_support",
+   "type": "qa",
+   "q": "A country with generous leave and childcare still has very low fertility. What is the sensible reading?",
+   "a": "Money and care support may not be the only limit on family size.",
+   "why": "Something beyond cost, such as partnering or preferences, is likely involved."
+  },
+  {
+   "id": "numbers_low_fertility_policy_sharing",
+   "type": "qa",
+   "q": "In two countries most women work for pay. In one, fathers share housework. In the other they do little. Why might births be lower in the second?",
+   "a": "A child costs the mother more there, often her career.",
+   "why": "The load of raising a child lands on top of a job."
+  },
+  {
+   "id": "numbers_low_fertility_policy_reasoning",
+   "type": "find_error",
+   "q": "One step in this reasoning is wrong. Which, and why?",
+   "steps": [
+    "A new allowance is introduced.",
+    "Births rise the following year.",
+    "So each woman will have more children over her life."
+   ],
+   "wrong": 2,
+   "why": "A rise in one year can be births brought forward, not extra births."
+  }
+ ]
+}

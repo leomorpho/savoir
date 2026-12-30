@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "A large young population is automatically an economic advantage.",
+ "animation_todo": "An age pyramid with a bar for dependants per worker. Lower births and watch the ratio fall, then rise again.",
+ "exercises": [
+  {
+   "id": "numbers_demographic_dividend_open",
+   "type": "qa",
+   "q": "Why does a sharp fall in births give a country an economic opportunity, and why does it end?",
+   "a": "Fewer children leave each worker supporting fewer people, until the workers retire.",
+   "why": "The ratio of workers to dependants rises and later falls."
+  },
+  {
+   "id": "numbers_demographic_dividend_young",
+   "type": "qa",
+   "q": "Someone says a country full of children has a great advantage over an ageing one right now. What is wrong?",
+   "a": "Children depend on workers, so the young country carries a heavy load now.",
+   "why": "The advantage comes later, if births fall and those children find work."
+  },
+  {
+   "id": "numbers_demographic_dividend_same",
+   "type": "qa",
+   "q": "Two countries have the same age structure. One booms and one stagnates. What explains it best?",
+   "a": "Age structure does not supply skills or jobs.",
+   "why": "A dividend is an opportunity, not a guarantee."
+  }
+ ]
+}

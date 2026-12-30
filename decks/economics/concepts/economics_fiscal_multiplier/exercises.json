@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A cut of the same size always reduces output by the same amount.",
+  "animation_todo": "Choose boom or slump and central bank response. The learner sees ripple rounds change.",
+  "exercises": [
+    {
+      "id": "economics_fiscal_multiplier-same-cut",
+      "type": "qa",
+      "q": "Two governments make identical spending cuts. One does so in a boom, the other in a slump with interest rates already at zero. Why is the second likely to lose far more output?",
+      "a": "In a boom the central bank can lower rates and private demand fills the gap. In the slump it has little room and resources are idle, so the lost spending is not replaced.",
+      "why": "One person's spending is another's income, so an unreplaced cut ripples on. How large the effect is in any particular case remains an estimate, not a constant."
+    },
+    {
+      "id": "economics_fiscal_multiplier-one-state",
+      "type": "qa",
+      "q": "Sending extra federal money to one American state seems to raise its output quite a lot. Why might spending the same way across the whole country in normal times do less?",
+      "a": "The central bank does not raise interest rates because of one state, but it may respond to a nationwide boost. That offsets part of the effect.",
+      "why": "A member of a currency union is in a similar position to a state, since the shared central bank does not react to one budget. Separately, where much extra income goes on imports, the effect is smaller."
+    },
+    {
+      "id": "economics_fiscal_multiplier-forecast-miss",
+      "type": "qa",
+      "q": "After 2010, European countries that had planned bigger budget cuts fell further short of their growth forecasts. What did that suggest the forecasters had got wrong?",
+      "a": "They had underestimated how much output each cut would cost. If their assumption had been right, the size of the cuts would not predict the size of the miss.",
+      "why": "Countries cutting hardest may have had other troubles too, so the pattern needs care. Still, the finding led the International Monetary Fund (IMF) to conclude its earlier assumption had been too low."
+    }
+  ]
+}

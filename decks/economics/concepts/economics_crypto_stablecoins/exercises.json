@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A legal mandate or a promise of one dollar makes something dependable money.",
+  "animation_todo": "Give a token reserves, price swings and a number of users. The learner sees holders switch or run as each changes.",
+  "exercises": [
+    {
+      "id": "economics_crypto_stablecoins-bonus-gone",
+      "type": "qa",
+      "q": "El Salvador made bitcoin legal tender and paid people to try it, yet many stopped once the bonus was spent. Why is a law not enough to make something work as money?",
+      "a": "People want money that holds its value and that others readily use. Bitcoin's price swings made saving and pricing risky, and the US dollar already did the job.",
+      "why": "A law can require acceptance but cannot make people choose to hold something. Habit and what everyone else uses count for a lot."
+    },
+    {
+      "id": "economics_crypto_stablecoins-first-out",
+      "type": "qa",
+      "q": "A digital token promises to be worth exactly one dollar. Why might its holders still rush to sell on a rumour about where its reserves are kept?",
+      "a": "If the reserves may not cover every token, those who redeem first get a full dollar and latecomers may not. With no insurance, waiting is risky.",
+      "why": "This is the logic of a bank run. It happened to USD Coin in 2023, when a bank holding some of its reserves failed."
+    },
+    {
+      "id": "economics_crypto_stablecoins-network-choice",
+      "type": "qa",
+      "q": "A new currency is technically excellent but almost no shop accepts it. Why might people keep using the old one?",
+      "a": "Money is useful because others take it. Switching alone leaves you with something hard to spend.",
+      "why": "Network effects let an established money persist even when a rival has merits."
+    }
+  ]
+}

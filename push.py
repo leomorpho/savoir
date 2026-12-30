@@ -11,6 +11,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 APP_ONLY_TAG = "app-only"
 FIELDS = ("Concept", "Title", "Items", "Lesson")
+# Decks that continue an older note type: note type here -> older one. Adding beside its notes would make second copies.
+TAKES_OVER = {"Savoir Economics v1": "Random Exercises", "Savoir Numbers v1": "Random Exercises"}
 
 
 def call(action, **params):
@@ -27,6 +29,23 @@ def norm(concept):
 
 def note_rows(model):
     return call("notesInfo", notes=call("findNotes", query='"note:%s"' % model))
+
+
+def literal(text):
+    """A value inside an Anki search, where quotes, * and _ would otherwise mean something."""
+    return "".join("\\" + c if c in '\\"*_' else c for c in text)
+
+
+def refuse_beside_old_notes(model, deck, concepts):
+    """Stop, before anything is written, while the older note type still has notes in this deck or for these concepts."""
+    old = TAKES_OVER.get(model)
+    if not old or old not in call("modelNames"):
+        return
+    either = " OR ".join([f'"deck:{literal(deck)}"', *(f'"Concept:{literal(c)}"' for c in concepts)])
+    left = call("findNotes", query=f'"note:{old}" ({either})')
+    if left:
+        sys.exit(f"{len(left)} {old!r} notes for this deck are still in Anki, nothing was written. "
+                 "Move them to the new note type or remove them first, or they would be duplicated.")
 
 
 def note_fields(note):
@@ -70,6 +89,7 @@ def main(argv=None):
     for name in assets:
         if Path(name).name != name or not (out / "media" / name).is_file():
             sys.exit("Missing media. Stage the files and rebuild.")
+    refuse_beside_old_notes(model, u["deck"], concepts)
     call("sync")
     models = call("modelNames")
     if model not in models:

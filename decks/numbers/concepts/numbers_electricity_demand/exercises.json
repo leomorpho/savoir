@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "Something small worldwide cannot matter much anywhere, or must be the main driver if it is in the news.",
+ "animation_todo": "A world bar with a tiny slice and a zoomed map where that slice sits in one spot.",
+ "exercises": [
+  {
+   "id": "numbers_electricity_demand_local",
+   "type": "qa",
+   "q": "Data centres use a couple of percent of world electricity. Why can one region scramble to build lines?",
+   "a": "They concentrate in a few places, making a large local load.",
+   "why": "Concentration changes the local picture."
+  },
+  {
+   "id": "numbers_electricity_demand_driver",
+   "type": "qa",
+   "q": "A friend says AI is surely the main reason the world will need more electricity. What would you point to?",
+   "a": "Ordinary growth in appliances, vehicles and industry across billions.",
+   "why": "Current forecasts put them as a minor part of growth."
+  },
+  {
+   "id": "numbers_electricity_demand_two_figures",
+   "type": "qa",
+   "q": "Two respected bodies give different figures for data-centre use. Why might neither be wrong?",
+   "a": "They can cover different years and draw the boundary differently.",
+   "why": "Estimates depend on definitions and timing."
+  }
+ ]
+}

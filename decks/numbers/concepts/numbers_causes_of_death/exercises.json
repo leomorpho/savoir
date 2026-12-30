@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "A low rank for a disease shows that people in that country are protected from it.",
+ "animation_todo": "A bar of deaths by cause with a lever that removes early infections. Later diseases rise into view.",
+ "exercises": [
+  {
+   "id": "numbers_causes_of_death_dementia",
+   "type": "qa",
+   "q": "In a very poor country dementia is far down the list of causes of death. Why is that weak evidence of protection?",
+   "a": "Many people die before the ages when dementia usually strikes.",
+   "why": "Competing causes remove people before later diseases can."
+  },
+  {
+   "id": "numbers_causes_of_death_grouping",
+   "type": "qa",
+   "q": "One report names heart disease the top killer, another cancer, from the same data. How can both be right?",
+   "a": "Each grouped causes differently. Heart disease from blocked arteries can beat any single cancer, while all cancers added together outweigh it.",
+   "why": "Totals depend on what is added together."
+  },
+  {
+   "id": "numbers_causes_of_death_poor_heart",
+   "type": "qa",
+   "q": "A planner assumes heart disease matters only in rich countries. What is wrong?",
+   "a": "Stroke and heart disease are leading killers even in low-income countries.",
+   "why": "As infections fall, chronic disease takes a larger share."
+  }
+ ]
+}

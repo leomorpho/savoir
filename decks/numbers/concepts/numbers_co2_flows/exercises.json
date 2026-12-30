@@ -1,0 +1,63 @@
+{
+ "format": "interactive/1",
+ "mistake": "Once emissions stop growing, the amount of CO2 in the air stops growing too.",
+ "exercises": [
+  {
+   "id": "numbers_co2_flows-hold",
+   "type": "qa",
+   "task": "hold",
+   "q": "Sinks remove about half of what people emit each year, and emissions stay level. What happens to the amount in the air, and what would stop it?",
+   "a": "It keeps rising, since only part is removed. It stops only when emissions fall to what the sinks take up.",
+   "why": "The level follows the difference between what goes in and what comes out.",
+   "see": "A bar shows extra CO2 in the air. Each period, emissions add to it and sinks take a share of what is there. You choose the emissions that keep it level."
+  },
+  {
+   "id": "numbers_co2_flows-fall",
+   "type": "qa",
+   "task": "fall",
+   "q": "Can the amount of CO2 in the air fall while people still emit some? When?",
+   "a": "Yes, when uptake by sea and plants is larger than the emissions. As the excess shrinks, uptake shrinks and the fall slows.",
+   "why": "Uptake depends on the extra already in the air, so it does not follow this year's emissions.",
+   "see": "A bar shows extra CO2, with each period's emissions and uptake moving around it. You choose emissions above zero and watch whether the bar shrinks."
+  },
+  {
+   "id": "numbers_co2_flows-bath",
+   "type": "mcq",
+   "q": "A bath fills from a tap while the drain removes part of the flow. The tap stays steady and faster than the drain. What happens?",
+   "options": [
+    "The level holds, since the tap does not change",
+    "The level rises at a slower pace until it stops on its own",
+    "The level keeps rising, though the drain works",
+    "The level falls, since the drain takes a share"
+   ],
+   "answer": 2,
+   "why": "A constant surplus keeps adding to the stock. In reality the drain can also speed up as the level rises, but not enough to stop a large surplus at once."
+  },
+  {
+   "id": "numbers_co2_flows-sinks",
+   "type": "mcq",
+   "q": "Emissions are cut to what sinks take today and held there. Over many decades, which is most likely for the level of CO2 in the air?",
+   "options": [
+    "It stays exactly fixed for ever",
+    "It returns quickly to its original level",
+    "It doubles, since cuts have no lasting effect",
+    "It creeps up again as sinks take less than before"
+   ],
+   "answer": 3,
+   "why": "As the air, sea and plants adjust, uptake weakens. Stopping the warming takes net zero."
+  },
+  {
+   "id": "numbers_co2_flows-news",
+   "type": "mcq",
+   "q": "A headline says emissions have peaked and are now flat. What does this mean for the air?",
+   "options": [
+    "CO2 is still building up, at about a steady pace",
+    "The CO2 level has peaked too",
+    "Removal now equals emission",
+    "The level will fall unless emissions rise again"
+   ],
+   "answer": 0,
+   "why": "A peak in the flow is not a peak in the stock."
+  }
+ ]
+}

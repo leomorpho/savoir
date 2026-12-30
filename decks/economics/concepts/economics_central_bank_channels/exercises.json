@@ -1,0 +1,49 @@
+{
+  "format": "text/1",
+  "mistake": "The headline rate alone shows how tight policy is, and it works at once.",
+  "animation_todo": "Set policy rate, expected inflation and neutral rate. The learner watches delayed effects on spending and prices.",
+  "exercises": [
+    {
+      "id": "economics_central_bank_channels-speech-moves",
+      "type": "qa",
+      "q": "A central bank changes nothing today, but its head hints that rates will stay high for longer. Why can fixed mortgage rates rise that same afternoon?",
+      "a": "A long-term rate reflects where people expect the short rate to be over many years. New information about the future changes that price at once, before the central bank does anything.",
+      "why": "This is why central bankers choose words so carefully. The expected path of rates usually matters more than a single step."
+    },
+    {
+      "id": "economics_central_bank_channels-cheap-five",
+      "type": "qa",
+      "q": "Your loan costs 5 percent a year, and people expect prices and wages to rise 7 percent. Why might a central banker call that cheap money?",
+      "a": "After inflation, you repay less purchasing power than you borrowed. The real rate is about minus 2 percent, so borrowing and spending are still rewarded.",
+      "why": "The same 5 percent would be tight if expected inflation were 1 percent. A headline rate says little until you set it against expected inflation."
+    },
+    {
+      "id": "economics_central_bank_channels-late-stop",
+      "type": "qa",
+      "q": "A central bank decides to keep raising rates until it sees inflation safely back to normal. Why is that likely to go too far?",
+      "a": "Rate rises take a year or more to work through. When inflation finally looks normal, many earlier rises are still on their way and will keep cooling the economy.",
+      "why": "So the bank has to stop based on a forecast, before the proof arrives. Stopping early carries the opposite risk that inflation comes back."
+    },
+    {
+      "id": "economics_central_bank_channels-ageing-savers",
+      "type": "qa",
+      "q": "People in many countries expect to live far longer in retirement. Why would that tend to push interest rates down, with no central bank deciding anything?",
+      "a": "They save more to pay for those years. More money looking for borrowers, with no matching rise in investment, lowers the price of borrowing.",
+      "why": "Ageing is one of several proposed causes, alongside slower growth, large foreign surpluses and rising inequality. Economists disagree about how much each one matters."
+    },
+    {
+      "id": "economics_central_bank_channels-same-three",
+      "type": "qa",
+      "q": "Two countries with the same inflation both set a policy rate of 3 percent. Why might that be squeezing one economy while boosting the other?",
+      "a": "What counts is the rate compared with each country's neutral rate. Above it, policy restrains spending. Below it, policy encourages spending, even though the headline number is the same.",
+      "why": "The difficulty is that the neutral rate is only estimated. A central bank can believe it is pressing the brake and learn later that it was barely touching it."
+    },
+    {
+      "id": "economics_central_bank_channels-deficit-pull",
+      "type": "qa",
+      "q": "Governments start borrowing far more to pay for defence and energy projects. Why might this raise everyone else's borrowing costs for years?",
+      "a": "They compete for the same pool of savings. If demand for funds rises and saving does not, the rate that balances them goes up.",
+      "why": "Whether this has already happened since 2022 is an open question. Forces such as ageing could still hold rates down."
+    }
+  ]
+}

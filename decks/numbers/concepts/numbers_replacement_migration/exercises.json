@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "Admitting young workers once is enough to keep a society young.",
+ "animation_todo": "Arrows of new arrivals joining a moving age pyramid. Keep the ratio fixed and watch the arrow grow each year.",
+ "exercises": [
+  {
+   "id": "numbers_replacement_migration_grows",
+   "type": "qa",
+   "q": "A country plans to stay young by admitting young workers. Why would the number needed keep rising?",
+   "a": "Each wave eventually retires and needs further workers to offset it.",
+   "why": "Migrants age like everyone else."
+  },
+  {
+   "id": "numbers_replacement_migration_two_aims",
+   "type": "qa",
+   "q": "One politician wants immigration to stop population decline. Another wants to keep workers per retiree constant. Why do these differ hugely?",
+   "a": "The first fills a gap in numbers, the second must offset all ageing, even of migrants.",
+   "why": "Stabilising size is much cheaper than stabilising age."
+  },
+  {
+   "id": "numbers_replacement_migration_young_case",
+   "type": "qa",
+   "q": "Why would keeping the ratio of workers to old people need an implausible number of migrants in a very young country?",
+   "a": "It starts with an unusually high ratio that ageing will erode fast.",
+   "why": "Preserving an unusual balance while large cohorts age is extremely hard."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "format": "interactive/1",
+ "mistake": "A portfolio that is not traded keeps its original risk, and rebalancing means predicting a fall.",
+ "exercises": [
+  {
+   "id": "economics_rebalancing_risk",
+   "type": "qa",
+   "task": "risk",
+   "q": "Shares rise sharply for years and the owner makes no trades. Why can the portfolio now be riskier than planned, and what fixes it without guessing the market?",
+   "a": "Shares have become a larger slice. Trading back to the chosen mix restores the intended exposure.",
+   "why": "Weights follow current values, not the amounts first invested. Restoring them is risk control, not a forecast.",
+   "see": "Shares and bonds rise and then crash. Change the share held at the start and whether the portfolio is reset each year. The blue part shows shares, gold shows bonds, and labels give the share of shares."
+  },
+  {
+   "id": "economics_rebalancing_contribute",
+   "type": "qa",
+   "task": "contribute",
+   "q": "Selling winners would cost tax. How can ongoing savings bring the mix back, and what limits this?",
+   "a": "Send new money to the underweight part. It works only as far as the savings are large compared with the drift.",
+   "why": "New money changes the weights without a sale, but small contributions cannot undo a large drift.",
+   "see": "After two strong years for shares, change how much is saved each year and where it goes. The mix returns toward the plan only when enough new money is sent to the smaller part."
+  },
+  {
+   "id": "economics_rebalancing_why_sell",
+   "type": "mcq",
+   "q": "An investor sells some shares after a rally to restore a chosen mix. What justifies it?",
+   "options": [
+    "They know shares will fall next",
+    "It keeps the risk they chose",
+    "It reliably raises returns",
+    "It avoids all taxes"
+   ],
+   "answer": 1,
+   "why": "It may lag if the rise continues. Its case is control of exposure."
+  },
+  {
+   "id": "economics_rebalancing_boom",
+   "type": "mcq",
+   "q": "Shares keep rising for years. Compared with never touching the portfolio, a yearly-rebalanced one will most likely:",
+   "options": [
+    "Earn more",
+    "Earn less, while carrying less share risk",
+    "Earn the same",
+    "Lose money"
+   ],
+   "answer": 1,
+   "why": "It keeps trimming the faster-growing part. That is the price of keeping risk steady."
+  }
+ ]
+}

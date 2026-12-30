@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "Sensitivity of 3 degrees means the world will be 3 degrees warmer in 2100.",
+ "animation_todo": "A CO2 lever and a temperature that creeps to its long-run value, with feedbacks switched on one at a time.",
+ "exercises": [
+  {
+   "id": "numbers_climate_sensitivity_feedback",
+   "type": "qa",
+   "q": "CO2 doubled alone would warm little over one degree. Why expect much more?",
+   "a": "Warming changes ice and water vapour, which amplify it.",
+   "why": "Feedbacks multiply the push."
+  },
+  {
+   "id": "numbers_climate_sensitivity_ice_age",
+   "type": "qa",
+   "q": "Why can an ice age tell us something about how much today's CO2 will warm us?",
+   "a": "It shows how strongly the planet responds to a push through feedbacks.",
+   "why": "Past response calibrates future response."
+  },
+  {
+   "id": "numbers_climate_sensitivity_2100",
+   "type": "qa",
+   "q": "Someone reads sensitivity is about 3 °C and concludes 2100 will be 3 °C warmer. What is wrong?",
+   "a": "It is a long-run figure for a doubling, and 2100 depends on emissions.",
+   "why": "Scenario and time matter."
+  }
+ ]
+}

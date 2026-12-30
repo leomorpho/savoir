@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A sincere promise by politicians is as good as independence.",
+  "animation_todo": "Give a government a timed election and a choice to delegate. The learner sees expectations react before any policy change.",
+  "exercises": [
+    {
+      "id": "economics_cb_independence-election-boom",
+      "type": "qa",
+      "q": "A government that controls interest rates promises not to cut them just to win the next election. Why might inflation run high even if it means it?",
+      "a": "People know the government will be tempted and can give in. They build higher inflation into wages and prices ahead of time, unless something stops the government acting.",
+      "why": "Handing rates to an independent bank makes the promise believable. The value lies in what the government cannot do."
+    },
+    {
+      "id": "economics_cb_independence-turkey-cut",
+      "type": "qa",
+      "q": "Turkey cut interest rates in 2021 and 2022 while prices were already rising fast. Why did this push inflation even higher?",
+      "a": "Holding Turkish lira paid too little to make up for inflation, so money moved out and the lira fell. Imports then cost much more, which fed back into prices.",
+      "why": "The president had argued that high rates cause inflation and had replaced several governors. Policy was reversed after the 2023 election."
+    },
+    {
+      "id": "economics_cb_independence-who-decides",
+      "type": "qa",
+      "q": "A central bank raises rates, people lose their jobs, and voters cannot remove those who decided. Why is it still argued whether this is acceptable?",
+      "a": "Each side has a real point. Politicians facing elections are tempted to let inflation run, yet decisions that shape jobs and debt are political, and voters cannot punish those making them.",
+      "why": "A common middle position is that elected governments set the goal and officials choose how to reach it. How far that answers the objection is argued."
+    }
+  ]
+}

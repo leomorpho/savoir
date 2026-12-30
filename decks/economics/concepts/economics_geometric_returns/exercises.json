@@ -1,0 +1,50 @@
+{
+ "format": "interactive/1",
+ "mistake": "An average annual return of zero leaves the money where it started.",
+ "exercises": [
+  {
+   "id": "economics_geometric_returns_lift",
+   "type": "qa",
+   "task": "lift",
+   "q": "An investment averages zero percent a year but swings widely. What must the average return do for the money to at least stay even over several years?",
+   "a": "It must be clearly positive, large enough to cover the drag that the swings create. A larger swing needs a larger average.",
+   "why": "Losses and gains fall on different balances. Uneven returns pull the compound rate below the plain average, so the average has to rise to make up the difference.",
+   "see": "Two rows of money start at 100 dollars. Change the average return while each year swings widely above and below it. Watch the swinging row fall behind the steady row, then find an average high enough to return to the start."
+  },
+  {
+   "id": "economics_geometric_returns_keep",
+   "type": "qa",
+   "task": "keep",
+   "q": "A portfolio averages zero percent with no money added or removed. Would starting with the gain instead of the loss protect it? What would?",
+   "a": "Starting with the gain changes nothing, because the multiplications give the same result in either order. Smaller swings keep more of the money.",
+   "why": "Without money moving in or out, order cannot matter. The size of the swings decides how far the compound rate falls below the average.",
+   "see": "The average return is zero over four years. Change whether a gain or loss comes first, and how large the swings are. The final amount stays the same when only the order changes, and improves only when the swings shrink."
+  },
+  {
+   "id": "economics_geometric_returns_two_funds",
+   "type": "mcq",
+   "q": "Fund A returns the same amount every year. Fund B has a higher average return but swings a lot. What can you conclude about which ends with more money?",
+   "options": [
+    "Fund A, because swings always lose money",
+    "Fund B, because a higher average always wins",
+    "It depends on how much higher B's average is compared with its swings",
+    "They end equal, because swings cancel out over many years"
+   ],
+   "answer": 2,
+   "why": "Volatility lowers the compound rate below the average, but a large enough average can more than cover that gap. Both numbers are needed."
+  },
+  {
+   "id": "economics_geometric_returns_recover",
+   "type": "mcq",
+   "q": "A balance falls by 40 percent. What gain would bring it back to where it began?",
+   "options": [
+    "Exactly 40 percent",
+    "More than 40 percent, because the gain applies to a smaller balance",
+    "Less than 40 percent, because of compounding",
+    "No gain can bring it back"
+   ],
+   "answer": 1,
+   "why": "After a fall the base is smaller, so the same percentage earns fewer dollars. The gain needed is larger than the loss."
+  }
+ ]
+}

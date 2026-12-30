@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "The biggest economy or exporter automatically controls the world's currency.",
+  "animation_todo": "Add traders and safe assets to rival currencies. The learner watches trading costs and switching, then freezes reserves.",
+  "exercises": [
+    {
+      "id": "economics_dollar_role-middleman",
+      "type": "qa",
+      "q": "A trader wants to swap one small country's currency for another's. Why might it be cheaper to go through US dollars than to swap them directly?",
+      "a": "Very few people trade that pair, but huge numbers trade each currency against the dollar. More buyers and sellers mean a better price.",
+      "why": "Each new user makes the dollar market deeper, which attracts the next. That makes a leading currency hard to dislodge even if a rival looks sound."
+    },
+    {
+      "id": "economics_dollar_role-rival-money",
+      "type": "qa",
+      "q": "A large country wants its currency to replace the dollar. Why is being a huge exporter not enough?",
+      "a": "Foreigners also need plenty of safe assets in that currency that they can buy and sell freely, and confidence that the law will protect them.",
+      "why": "And they need others already using it. A country that limits money flows holds back exactly the freedom a world currency requires."
+    },
+    {
+      "id": "economics_dollar_role-freeze-risk",
+      "type": "qa",
+      "q": "Washington can freeze dollar assets held by a foreign government. Why is that both a source of power and a possible weakness for the dollar?",
+      "a": "It can punish an opponent without force. It also gives other governments a reason to hold gold or other money, in case they are next.",
+      "why": "The alternatives have limits of their own, so a wish to leave the dollar is easier than leaving it."
+    }
+  ]
+}

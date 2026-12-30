@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Because much has been spent, the project must be continued to avoid wasting it.",
+  "animation_todo": "A project bar shows spent money greyed out. The learner changes the cost to finish, the value when finished and the salvage value, and sees the verdict ignore the grey part.",
+  "exercises": [
+    {
+      "id": "economics_marginal_decisions-ticket-storm",
+      "type": "qa",
+      "q": "Someone paid a lot for a non-refundable ticket, and on the day a dangerous storm makes the trip miserable. They say they must go or the money is wasted. What should decide?",
+      "a": "Whether going now is better than staying home. The ticket money is gone either way.",
+      "why": "A past payment cannot be recovered by adding a further loss to it."
+    },
+    {
+      "id": "economics_marginal_decisions-one-more-shift",
+      "type": "qa",
+      "q": "A café makes a good profit across the day. Its last opening hour brings in less than the wages and power it uses. Why keep or drop that hour?",
+      "a": "Judge the hour by what it alone adds and costs, including any custom it brings at other times. The profitable average does not justify it.",
+      "why": "Averages hide the difference between units that pay for themselves and units that do not."
+    },
+    {
+      "id": "economics_marginal_decisions-salvage",
+      "type": "qa",
+      "q": "A firm can finish a half-built machine or scrap it for parts. Which past and future amounts matter?",
+      "a": "The future cost to finish, the value of the finished machine and the scrap value now. The amount already spent does not.",
+      "why": "Scrap value matters because it is still available. Spending already made is not."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "format": "text/1",
+  "mistake": "Any tax falls where the law points, and a raise into a higher bracket can lower take-home pay.",
+  "animation_todo": "Tax land, profit and wealth while money moves to exemptions and havens. The learner adds a minimum tax and a benefit withdrawal.",
+  "exercises": [
+    {
+      "id": "economics_what_to_tax-land-stays",
+      "type": "qa",
+      "q": "A government can raise the same sum by taxing factory profits or the value of bare land. Why do many economists expect the land tax to do less harm?",
+      "a": "Land cannot move or shrink, so taxing it does not reduce how much there is. Firms can invest less or shift profits abroad to escape a profit tax.",
+      "why": "Fairness and politics still bite. A person with valuable land and little cash may struggle to pay, and valuing bare land apart from buildings takes work."
+    },
+    {
+      "id": "economics_what_to_tax-raise-fear",
+      "type": "qa",
+      "q": "A worker turns down a raise because it would tip him into a higher income tax bracket. What has he misunderstood?",
+      "a": "Only the income above the threshold is taxed at the higher rate. Everything below is taxed as before, so the raise still leaves him with more.",
+      "why": "There can be real exceptions when a benefit is withdrawn as income rises. Those come from the benefit rules, not from the tax brackets themselves."
+    },
+    {
+      "id": "economics_what_to_tax-poor-trap",
+      "type": "qa",
+      "q": "A low paid parent takes extra shifts and finds she keeps surprisingly little of the money. How can that happen when her income tax rate is low?",
+      "a": "As her earnings rise she loses means tested benefits and credits, on top of paying tax. The combined bite can exceed the rate the very rich face.",
+      "why": "Phasing benefits out more slowly softens the trap, but then the support reaches more people and costs more. There is no free way to target help."
+    },
+    {
+      "id": "economics_what_to_tax-patent-fee",
+      "type": "qa",
+      "q": "A firm has shops and staff in a high tax country but shows almost no profit there. It owns its brand through a tiny office in a low tax one. How might that happen?",
+      "a": "The shops pay the tiny office large fees for using the brand. The fees count as costs in the high tax country and as profit in the low tax one.",
+      "why": "This is called transfer pricing, the price one part of a group charges another. A unique brand has no obvious market price, which leaves room to choose."
+    },
+    {
+      "id": "economics_what_to_tax-holes-in-base",
+      "type": "qa",
+      "q": "A country taxes wealth but exempts family businesses to protect jobs. Why might that one kind exemption weaken the whole tax?",
+      "a": "The rich can move wealth into whatever is exempt. Revenue shrinks and the burden falls on those less able to rearrange what they own.",
+      "why": "Each exemption can have a decent reason on its own. Together they hollowed out several European taxes, which is why new proposals often insist on none."
+    },
+    {
+      "id": "economics_what_to_tax-value-it",
+      "type": "qa",
+      "q": "Taxing a salary is fairly easy. Why is taxing the same person's ownership of a private company every year so much harder?",
+      "a": "A salary is a payment you can see. A private company has no daily market price, so its value must be estimated, which invites low figures and disputes.",
+      "why": "Listed shares are easier to price than private firms, art or farmland. Rules of thumb for valuation are simple to run but can be gamed."
+    },
+    {
+      "id": "economics_what_to_tax-try-again",
+      "type": "qa",
+      "q": "Many European wealth taxes were dropped. Why do some economists argue that this does not show a new one must fail?",
+      "a": "The old ones often had many exemptions and weak guards against avoidance. A tax on only huge fortunes, with no exemptions and an exit charge, is a different design.",
+      "why": "Valuation stays hard and the very rich can pay skilled advisers. A new design has to be judged on whether it survives both, which the old record cannot fully show."
+    },
+    {
+      "id": "economics_what_to_tax-floor",
+      "type": "qa",
+      "q": "Why can a minimum company tax rate agreed by many countries work even if one tax haven wants to keep charging almost nothing?",
+      "a": "Other countries can collect the missing amount from the group as a top-up. The haven's low rate then saves the company much less.",
+      "why": "A floor's reach depends on which firms and countries take part and which exceptions are allowed."
+    }
+  ]
+}

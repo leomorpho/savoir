@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "Famine happens when there is not enough food in the country.",
+ "animation_todo": "Markets full of food, households with shrinking incomes and blocked roads. Unblock or restore income and see hunger change.",
+ "exercises": [
+  {
+   "id": "numbers_famines_political_markets",
+   "type": "qa",
+   "q": "During a famine there is food in other markets. How can people starve?",
+   "a": "They have lost the means to get it, or supply to them is blocked.",
+   "why": "Access depends on money, roads and authority."
+  },
+  {
+   "id": "numbers_famines_political_drought",
+   "type": "qa",
+   "q": "Droughts still occur but famine deaths are far lower than decades ago. What changed most?",
+   "a": "Food and relief can now usually reach stricken areas.",
+   "why": "Transport, trade, forecasting and relief broke the link."
+  },
+  {
+   "id": "numbers_famines_political_waste",
+   "type": "qa",
+   "q": "If every home stopped wasting food, why would hunger not automatically end?",
+   "a": "Hungry people lack money or access, and saved food does not reach them.",
+   "why": "Hunger is mainly about access."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "Renewable electricity means renewable energy overall.",
+ "animation_todo": "A pie of energy use with electricity as one slice. Clean the grid, then electrify cars and heat.",
+ "exercises": [
+  {
+   "id": "numbers_electricity_not_energy_mayor",
+   "type": "qa",
+   "q": "A mayor says the city's power is now entirely renewable so the climate work is finished. What remains?",
+   "a": "Fuel burned directly in cars, boilers and furnaces.",
+   "why": "Electricity is one slice of energy."
+  },
+  {
+   "id": "numbers_electricity_not_energy_two_cars",
+   "type": "qa",
+   "q": "Identical electric cars are driven in a hydropower country and a coal country. Why does one cut far more carbon?",
+   "a": "The electricity is only as clean as the grid.",
+   "why": "Upstream power sets the footprint."
+  },
+  {
+   "id": "numbers_electricity_not_energy_heating",
+   "type": "qa",
+   "q": "A country triples its solar power. Name two kinds of emissions this leaves untouched and say why.",
+   "a": "Fuel burned in vehicles, boilers and factory furnaces. They do not use electricity, so a cleaner grid changes nothing until they switch to it.",
+   "why": "Only users of electricity gain from a cleaner grid."
+  }
+ ]
+}

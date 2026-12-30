@@ -1,0 +1,63 @@
+{
+ "format": "interactive/1",
+ "mistake": "A population stops growing or shrinking as soon as families reach replacement size.",
+ "exercises": [
+  {
+   "id": "numbers_population_momentum-shape",
+   "type": "qa",
+   "task": "shape",
+   "q": "Families average exactly enough children to replace the parents. What about the ages of the population decides whether it grows, holds or shrinks over the next generation?",
+   "a": "How large the group about to become parents is, compared with the group about to die. More young than old gives growth, fewer gives decline, and equal groups hold.",
+   "why": "Replacement fixes the size of each new group against its parents. The total also depends on how many are leaving at the top.",
+   "see": "Three bars show children, working-age adults and old people. Each step moves them up a generation. You choose young, even or old starting ages and the number of children per two adults, then watch the total."
+  },
+  {
+   "id": "numbers_population_momentum-births",
+   "type": "qa",
+   "task": "births",
+   "q": "The number of babies born each generation stays exactly level. Does that mean the total population is level too?",
+   "a": "No. The total still changes while older age groups are unequal: large groups replace small ones at the top, or small ones replace large ones.",
+   "why": "Level births only describe the bottom of the age mix. The whole total settles once every age group has the same size.",
+   "see": "Three bars show children, adults and old people. The starting ages are fixed each round. You choose how many children two adults have and watch whether newborns rise, fall or stay level."
+  },
+  {
+   "id": "numbers_population_momentum-recovery",
+   "type": "mcq",
+   "q": "A country had very few births for a generation. Families now return to two children per couple. What happens to the population next, leaving migration aside?",
+   "options": [
+    "It can keep shrinking for some time, since few people are reaching parent age",
+    "It stops shrinking at once, since each couple now replaces itself",
+    "It grows at once, since more babies are born per couple than before",
+    "It stays level until the old generation has grown smaller, then grows"
+   ],
+   "answer": 0,
+   "why": "The small generation becomes the parents. Even at two children each, they add few babies while larger older groups die."
+  },
+  {
+   "id": "numbers_population_momentum-peak",
+   "type": "mcq",
+   "q": "A report says the world's number of children has stopped rising, while the total population is still expected to grow for decades. Which explanation fits?",
+   "options": [
+    "Newborn numbers are sure to rise again soon",
+    "Large young groups are aging into ages once held by small groups",
+    "The count of children must be wrong if the total is still rising",
+    "Only migration between countries can raise a total with level births"
+   ],
+   "answer": 1,
+   "why": "The bottom of the age mix can level off while adults and older ages keep filling. Longer lives add to this."
+  },
+  {
+   "id": "numbers_population_momentum-firm",
+   "type": "mcq",
+   "q": "Which statement about a population a few decades ahead is on the firmest ground?",
+   "options": [
+    "The number of working-age people, since most of them are already born",
+    "The number of newborns, since family size rarely changes",
+    "The number of migrants, since borders are recorded",
+    "The exact total, since today's birth rate fixes it"
+   ],
+   "answer": 0,
+   "why": "People already born can be aged forward with fewer assumptions. Future births and migration are guesses."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Renting throws money away, and buying is better whenever the payment equals rent.",
+  "animation_todo": "Set stay length, upkeep, returns and price changes. The learner compares wealth at the end.",
+  "exercises": [
+    {
+      "id": "economics_rent_or_buy-payment-parity",
+      "type": "qa",
+      "q": "A renter and a buyer each pay $1,500 monthly for similar homes. Why can that comparison mislead in both directions?",
+      "a": "Part of the mortgage payment builds equity, while ownership adds expenses outside the mortgage and ties up capital. Equal payments therefore reveal neither equal costs nor equal wealth changes.",
+      "why": "Interest buys financing. Principal repayment reduces debt. Repairs and forgone investment returns can reverse the impression created by looking only at the monthly payment."
+    },
+    {
+      "id": "economics_rent_or_buy-short-stay",
+      "type": "qa",
+      "q": "Two households buy identical homes at the same price, but one expects to move after two years and the other after twenty. Why can their rent-or-buy calculations differ even with identical mortgage terms?",
+      "a": "Buying and selling fees are spread over very different periods, and an early sale leaves less time to absorb a price fall. Mobility has different value for the two households.",
+      "why": "The full comparison uses the period each household will actually occupy the home. A long stay does not guarantee ownership wins, because upkeep, alternative returns and future prices still matter."
+    },
+    {
+      "id": "economics_rent_or_buy-equity-charge",
+      "type": "qa",
+      "q": "A buyer has enough savings to purchase a home without borrowing. Why does eliminating mortgage interest fail to make the home’s financing economically free?",
+      "a": "The savings could earn a return elsewhere. Tying them up in the home sacrifices that alternative and may reduce access to emergency cash.",
+      "why": "The relevant alternative should reflect taxes and risk. Adding a forgone return is legitimate, but counting both that return and the full purchase price as annual consumption would double-count the capital."
+    }
+  ]
+}

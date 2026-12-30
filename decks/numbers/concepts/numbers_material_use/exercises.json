@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "Using less material per dollar, or producing less at home, means the world uses less.",
+ "animation_todo": "A stock of buildings filling up, with a drip of replacement. Add a second, emptier country.",
+ "exercises": [
+  {
+   "id": "numbers_material_use_steel",
+   "type": "qa",
+   "q": "A country builds its cities for thirty years, then keeps getting richer. Why might new steel demand stop rising?",
+   "a": "Much steel lasts, so later it mainly replaces what wears out.",
+   "why": "The stock in use levels off."
+  },
+  {
+   "id": "numbers_material_use_per_dollar",
+   "type": "qa",
+   "q": "Material used per dollar of output falls. How can total use still rise?",
+   "a": "Output grows faster than the per-dollar need shrinks.",
+   "why": "Totals multiply units by intensity."
+  },
+  {
+   "id": "numbers_material_use_imports",
+   "type": "qa",
+   "q": "A rich country smelts less while buying as much. Why may that be no saving for the planet?",
+   "a": "The heavy work may have moved abroad and show up in imports.",
+   "why": "Territorial counts can miss embodied materials."
+  },
+  {
+   "id": "numbers_material_use_world",
+   "type": "qa",
+   "q": "Rich countries level off their material use. Why could world totals keep climbing?",
+   "a": "People elsewhere still need homes and roads built.",
+   "why": "Much of the world has a small stock."
+  }
+ ]
+}

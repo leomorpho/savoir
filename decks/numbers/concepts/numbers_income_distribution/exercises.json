@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "The world is split into a rich group and a poor group with almost nobody between.",
+ "animation_todo": "A histogram of world incomes with a toggle between equal steps and doubling steps.",
+ "exercises": [
+  {
+   "id": "numbers_income_distribution_two_camps",
+   "type": "qa",
+   "q": "A teacher draws the world as rich and poor with nobody between. Why is that outdated?",
+   "a": "Very large poor countries grew and moved many people into the middle.",
+   "why": "The gap filled in."
+  },
+  {
+   "id": "numbers_income_distribution_nurse",
+   "type": "qa",
+   "q": "A nurse with a middling income in a rich country wonders how they compare with all humanity. Where are they likely to be?",
+   "a": "Near the top of the world spread, perhaps in the top tenth, because most people live on far less than a middling rich-country income.",
+   "why": "Rich-country incomes lie far to the right of most people's."
+  },
+  {
+   "id": "numbers_income_distribution_scale",
+   "type": "qa",
+   "q": "Why might a chart space one, two, four and eight dollars equally?",
+   "a": "Life changes with multiples of income, not fixed sums.",
+   "why": "Each step doubles what a person can buy."
+  }
+ ]
+}

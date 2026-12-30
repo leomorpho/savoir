@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "Rising school or hospital bills prove only waste, or nothing can be done.",
+  "animation_todo": "Raise factory productivity while a string quartet stays fixed. The learner compares wages and prices.",
+  "exercises": [
+    {
+      "id": "economics_baumol-quartet-pay",
+      "type": "qa",
+      "q": "A string quartet plays no faster than it did two hundred years ago. Why has the cost of hiring one still risen a great deal?",
+      "a": "Its players could take other jobs, where output and pay have climbed. To keep them, pay must rise too, even though they produce the same performance.",
+      "why": "The same logic reaches nursing and teaching. It is about relative prices: services grow dearer compared with goods that are now made with far less labour."
+    },
+    {
+      "id": "economics_baumol-not-poorer",
+      "type": "qa",
+      "q": "Over decades a country spends a growing share of its income on health and schooling. Why is that not necessarily a sign that it is getting poorer?",
+      "a": "Goods have become much cheaper to make, so the same income buys plenty of them and leaves more for services. Spending more of it on services can come with being richer.",
+      "why": "It does not show that every rise is healthy. Waste, weak competition or heavy administration can push prices up too, and the shares are argued over."
+    },
+    {
+      "id": "economics_baumol-not-all-disease",
+      "type": "qa",
+      "q": "American hospital prices roughly tripled in about twenty years. A hospital chief says this is just the price of hands-on work, so nothing can be done. Why is that too quick?",
+      "a": "Slow productivity gives one reason for hospital prices to rise, but not proof that it explains the whole rise. Insurance, administration and demand may also push prices up, and some of that could be changed.",
+      "why": "Economists disagree about the shares. The useful test is whether the same care could be given with much less labour, and whether something other than wages is driving the bill."
+    }
+  ]
+}

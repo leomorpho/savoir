@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "When a country is promoted to middle-income, its poor people have stopped being poor.",
+ "animation_todo": "Households under a country's average bar. Raise the bar over the line and watch individuals stay.",
+ "exercises": [
+  {
+   "id": "numbers_income_groups_promoted",
+   "type": "qa",
+   "q": "A country is promoted to middle-income. Why might a very poor family notice nothing?",
+   "a": "The label follows the average crossing a line, not any one household.",
+   "why": "An average can rise while many stay poor."
+  },
+  {
+   "id": "numbers_income_groups_charity",
+   "type": "qa",
+   "q": "A charity helps only in low-income countries to reach the extremely poor. What does it miss?",
+   "a": "About half of them, who live in middle-income countries.",
+   "why": "Averages hide who is poor."
+  },
+  {
+   "id": "numbers_income_groups_rank",
+   "type": "qa",
+   "q": "Why can a fixed income bar tell you something a bottom-quarter ranking cannot?",
+   "a": "The group can shrink or empty if incomes really rise.",
+   "why": "Ranks are relative. A bar is absolute."
+  }
+ ]
+}

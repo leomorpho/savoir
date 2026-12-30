@@ -1,0 +1,28 @@
+{
+  "format": "text/1",
+  "mistake": "A tariff saves jobs without hurting other domestic firms.",
+  "animation_todo": "Put a tariff on one input. The learner follows costs to users, retaliation, exchange rates and switched suppliers.",
+  "exercises": [
+    {
+      "id": "economics_tariff_side_effects-steel-users",
+      "type": "qa",
+      "q": "A tariff is meant to save factory jobs by protecting steel. How could it end up reducing factory jobs overall?",
+      "a": "Many more factories use steel than make it. Dearer steel raises their costs, and other countries may retaliate against their exports.",
+      "why": "Research on the American tariffs of 2018 as a whole found a net loss of manufacturing employment. The protected jobs are easy to see, while the lost ones are scattered."
+    },
+    {
+      "id": "economics_tariff_side_effects-tax-on-exports",
+      "type": "qa",
+      "q": "A tariff only taxes what comes in. How can it also hurt firms that sell abroad?",
+      "a": "It can push up the home currency, making exports dearer, and draws workers and materials into protected industries, raising exporters' costs.",
+      "why": "Retaliation adds a further, more visible blow. How strongly the currency moves varies, so the size of this effect is less certain than its direction."
+    },
+    {
+      "id": "economics_tariff_side_effects-other-door",
+      "type": "qa",
+      "q": "A country puts heavy tariffs on one big supplier, and imports from it drop. Why might the country's total trade deficit barely change?",
+      "a": "Buyers switch to other foreign suppliers. The gap between what the country spends and what it produces has not been touched.",
+      "why": "After 2018, American imports shifted from China toward places such as Vietnam and Mexico. Supporters may still value depending less on one rival, which is a different goal from closing the deficit."
+    }
+  ]
+}

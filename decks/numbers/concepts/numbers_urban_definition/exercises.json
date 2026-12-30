@@ -1,0 +1,35 @@
+{
+ "format": "text/1",
+ "mistake": "A single published figure measures a fact of nature that does not depend on the cut-off.",
+ "animation_todo": "Settlements of different sizes on a map. Move the urban threshold and watch the national urban share jump.",
+ "exercises": [
+  {
+   "id": "numbers_urban_definition_compare",
+   "type": "qa",
+   "q": "Country X reports 40% urban and country Y 70%. What could make the comparison meaningless?",
+   "a": "They use different minimum sizes or densities for calling a place urban.",
+   "why": "A settlement can be a town in one system and a village in another."
+  },
+  {
+   "id": "numbers_urban_definition_tap",
+   "type": "qa",
+   "q": "A family has a tap in the kitchen. Why might statistics still count them as lacking safe drinking water?",
+   "a": "The top standard also requires water that is there when needed and free of contamination.",
+   "why": "The rung used as the pass mark decides who is counted."
+  },
+  {
+   "id": "numbers_urban_definition_flush",
+   "type": "qa",
+   "q": "A house has a flush toilet yet fails the highest sanitation standard. What is the most likely reason?",
+   "a": "The waste is discharged untreated, so it can still spread disease.",
+   "why": "The higher standard looks at what happens after the flush."
+  },
+  {
+   "id": "numbers_urban_definition_density",
+   "type": "qa",
+   "q": "A rule that calls every dense cluster a town makes countries comparable. What might it misdescribe?",
+   "a": "A packed farming settlement whose work and services are those of a village.",
+   "why": "Density captures closeness, not how people make a living."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "format": "text/1",
+ "mistake": "Ranking health problems by deaths shows what matters most, and the weights in DALYs are measurements.",
+ "animation_todo": "Bars of deaths and of lost healthy years side by side. Change the age at death and the weight and watch ranks swap.",
+ "exercises": [
+  {
+   "id": "numbers_daly_back",
+   "type": "qa",
+   "q": "Back pain kills almost no one yet ranks among major health problems. What must be counted besides deaths?",
+   "a": "Years lived in poor health, each as a fraction of a lost healthy year.",
+   "why": "Common, long-lasting problems add up."
+  },
+  {
+   "id": "numbers_daly_newborn",
+   "type": "qa",
+   "q": "Fewer die from newborn problems than from stroke, yet newborn problems rank higher in DALYs. Why?",
+   "a": "Each newborn death loses nearly a whole lifetime of years.",
+   "why": "Early deaths carry many more lost years."
+  },
+  {
+   "id": "numbers_daly_weights",
+   "type": "qa",
+   "q": "Why might a blind person object to the DALY weight for blindness?",
+   "a": "Those living with a condition often rate it less badly than outsiders do.",
+   "why": "The weight is a survey-based judgement."
+  }
+ ]
+}
