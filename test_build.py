@@ -23,10 +23,12 @@ class BuildAppOnlyTests(unittest.TestCase):
 
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
+        self.old_places, build.PLACES = build.PLACES, Path(self.temp.name) / "decks.json"
         self.old_markdown = sys.modules.get("markdown")
         sys.modules["markdown"] = types.SimpleNamespace(markdown=lambda text, **kwargs: text)
 
     def tearDown(self):
+        build.PLACES = self.old_places
         if self.old_markdown is None:
             sys.modules.pop("markdown", None)
         else:
@@ -66,6 +68,16 @@ class BuildAppOnlyTests(unittest.TestCase):
         (bad / "concepts" / "one" / "exercises.json").write_text(json.dumps({"app_only": 1, "exercises": [{"id": "one"}]}))
         with self.assertRaises(AssertionError):
             list(build.Deck(bad).notes())
+
+    def test_personal_places(self):
+        self.assertEqual(build.place("Software::Databases"), "Software::Databases")
+        build.PLACES.write_text(json.dumps({"Software": "Work::Software", "Software::Databases": "Data"}))
+        self.assertEqual(build.place("Software::Security"), "Work::Software::Security")
+        self.assertEqual(build.place("Software::Databases"), "Data")
+        self.assertEqual(build.place("Software Tools"), "Software Tools")
+        deck = build.Deck(self.make_deck(self.base(name="Software::Security", subjects={"1 Risk": ["one"]})))
+        self.assertEqual(deck.home, {"one": "Work::Software::Security::1 Risk"})
+        self.assertEqual(deck.name, "Software::Security")
 
 
 if __name__ == "__main__":

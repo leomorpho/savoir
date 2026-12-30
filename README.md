@@ -34,7 +34,7 @@ uv run --with genanki --with markdown python build.py distributed-systems
 
 For a different deck, replace `distributed-systems` with its folder name from the table. Then import `build/distributed-systems/distributed-systems.apkg` into Anki.
 
-To update a deck you already have, build it again, keep Anki open with the AnkiConnect add-on and run `python3 push.py distributed-systems`. It updates the text and models, leaves your schedule alone, then syncs. New concepts are added as new cards in the deck. It stops without changing anything if it cannot tell which note is which. You can move or reorder the cards; updates still reach them. Some decks group subjects into subdecks you can study or pause separately.
+To update a deck you already have, build it again, keep Anki open with the AnkiConnect add-on and run `python3 push.py distributed-systems`. It updates the text and models, leaves your schedule alone, then syncs. New concepts are added as new cards in the deck. It stops without changing anything if it cannot tell which note is which. You can move or reorder the cards; updates still reach them. To keep decks under another parent in your own Anki, write it in `~/.config/savoir/decks.json`, for example `{"Software": "Work::Software"}`, and build again. Some decks group subjects into subdecks you can study or pause separately.
 
 ## What is where
 

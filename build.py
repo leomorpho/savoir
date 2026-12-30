@@ -11,6 +11,17 @@ HERE = Path(__file__).resolve().parent
 CARDS = HERE / "cards"
 FIELDS = ("Concept", "Title", "Items", "Lesson")
 APP_ONLY_TAG = "app-only"
+PLACES = Path.home() / ".config/savoir/decks.json"   # optional and personal: {"Software": "Work::Software"}
+
+
+def place(name):
+    """Where a deck sits in this person's Anki. The longest matching parent wins; without the file it is the public name."""
+    places = json.loads(PLACES.read_text()) if PLACES.exists() else {}
+    parts = name.split("::")
+    for n in range(len(parts), 0, -1):
+        if "::".join(parts[:n]) in places:
+            return "::".join([places["::".join(parts[:n])], *parts[n:]])
+    return name
 
 
 def bool_option(value, where):
@@ -42,7 +53,8 @@ class Deck:
         unknown_subjects = set(self.subject_options) - set(subjects)
         if unknown_subjects:
             raise AssertionError(f"subject_options has unknown subjects: {', '.join(sorted(unknown_subjects))}")
-        self.home = {c: f"{self.name}::{s}" for s, cs in subjects.items() for c in cs} or dict.fromkeys(self.concepts, self.name)
+        self.place = place(self.name)   # the card itself always shows the public name
+        self.home = {c: f"{self.place}::{s}" for s, cs in subjects.items() for c in cs} or dict.fromkeys(self.concepts, self.place)
         assert sorted(self.home) == sorted(self.concepts) and sum(map(len, subjects.values())) in (0, len(self.concepts)), "every concept needs exactly one subject"
         self.lab = "".join(w.capitalize() for w in self.slug.split("-"))   # one global per deck: Anki shows cards of several decks in one page
         self.js = f"_{self.slug.replace('-', '_')}_v{self.version}.js"   # a new name per version: a running Anki keeps the script it has loaded
@@ -122,17 +134,17 @@ class Deck:
             if not referenced <= set(assets):
                 sys.exit("New audio clips are required. Stage the local media again.")
         # what push.py needs to update an installed deck in place
-        (self.out / "update.json").write_text(json.dumps({"deck": self.name, "tags": tags, "model": self.note_type, "template": "Play", "front": front, "back": back, "css": css, "media": self.js, "assets": assets, "home": self.home, "notes": data}, ensure_ascii=False))
+        (self.out / "update.json").write_text(json.dumps({"deck": self.place, "tags": tags, "model": self.note_type, "template": "Play", "front": front, "back": back, "css": css, "media": self.js, "assets": assets, "home": self.home, "notes": data}, ensure_ascii=False))
         model = genanki.Model(self.note_type_id, self.note_type, fields=[{"name": f} for f in FIELDS], templates=[{"name": "Play", "qfmt": front, "afmt": back}], css=css)
         names = list(dict.fromkeys(self.home.values()))
-        decks = {name: genanki.Deck(self.deck_id if name == self.name else self.deck_id + 1 + i, name) for i, name in enumerate(names)}
+        decks = {name: genanki.Deck(self.deck_id if name == self.place else self.deck_id + 1 + i, name) for i, name in enumerate(names)}
         for i, n in enumerate(data):   # "due" is the place in the queue of new cards
             note_tags = tags + ([APP_ONLY_TAG] if n.get("app_only") else [])
             decks[self.home[n["Concept"]]].add_note(genanki.Note(model=model, fields=[n[f] for f in FIELDS], guid=genanki.guid_for(self.note_type, n["Concept"]), tags=note_tags, due=i + 1))
         p = genanki.Package(list(decks.values()))
         p.media_files = [str(self.out / self.js)] + [str(self.out / "media" / f) for f in assets]
         p.write_to_file(str(self.package))
-        print(f"{self.name}: {len(data)} concepts -> {self.package.relative_to(HERE)}")
+        print(f"{self.place}: {len(data)} concepts -> {self.package.relative_to(HERE)}")
 
 
 if __name__ == "__main__":

@@ -30,6 +30,8 @@ Keep this current: update it in the same change as the work. Finished things mov
 
 ## Done
 
+- 2026-12-30: decks can sit under another parent in your own Anki, set in `~/.config/savoir/decks.json` (see `README.md`).
+
 - 2026-12-30: fewer controls on all 32 timeline cards: one in a lesson model, two at most in an exercise. `cards/models.js` checks it.
 
 - 2026-12-30: the piano keys of the five Music keyboard lessons can be played, with the piano samples. A keyboard shows only the octave or so its question needs, so its keys are wider, and a key sounds as the finger lands.
