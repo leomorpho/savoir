@@ -43,8 +43,8 @@ def folder():
         except FileExistsError:   # from before, or from a part that runs beside this one
             pass
     js = lambda x: json.dumps(x, ensure_ascii=False).replace("</", "<\\/")
-    notes = {n["Concept"]: n for n in data["notes"] if "data-anim" in n["Lesson"] or n["Concept"].startswith("ear-")}
-    pick = '<select id=pick onchange="show(this.value)">' + "".join(f"<option value={c}>{n['Title']}" for c, n in notes.items() if "data-anim" in n["Lesson"]) + "</select>"
+    notes = {n["Concept"]: n for n in data["notes"] if re.search("data-(anim|lab)", n["Lesson"]) or n["Concept"].startswith("ear-")}
+    pick = '<select id=pick onchange="show(this.value)">' + "".join(f"<option value={c}>{n['Title']}" for c, n in notes.items() if re.search("data-(anim|lab)", n["Lesson"])) + "</select>"
     html = PAGE.replace("@@CSS@@", data["css"]).replace("@@PICK@@", pick).replace("@@NOTES@@", js(notes)).replace("@@FRONT@@", js(data["front"])).replace("@@BACK@@", js(data["back"]))
     page = site / f"{os.getpid()}.html"
     page.write_text(html + "<script>show(document.querySelector('#pick').value)</script>")

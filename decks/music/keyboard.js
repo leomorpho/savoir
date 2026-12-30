@@ -1,27 +1,37 @@
-// Pitch offsets from C4. Each pair of keyboards uses the same C3–C5 axis.
+// Pitch offsets from C4. Both keyboards of a pair show the same keys.
 // Strike only on a deliberate tap. Scrubbing or showing the answer stays quiet.
 import {C} from '../../cards/stage.js';
 import {steps} from '../../cards/steps.js';
-import {start, preload} from '../../cards/sound.js';
+import {awake, strike, warm} from '../../cards/sound.js';
 
-const LAST = 1.4;
-const score = pitches => ({notes: pitches.map(n => ({t: 0, d: LAST, p: 60 + n})), end: LAST});
-async function strike(pitches) {
-  const sound = await start(score(pitches));
-  if (sound) setTimeout(() => sound.stop(), LAST * 1000 + 300);
+const play = pitches => strike(pitches.map(n => 60 + n));
+const black = n => [1, 3, 6, 8, 10].includes((n + 24) % 12);
+const WIDE = 11.1, LONG = 5.2, SHORT = 3.1;   // a whole keyboard, a white key, a black key
+const FEWEST = 8;   // white keys: enough to see where the groups of black keys lie
+
+// Only the keys a question needs, whatever the choice: fewer keys are wider keys.
+function span(chords) {
+  const used = chords.flatMap(([, notes]) => notes);
+  let low = Math.min(...used), high = Math.max(...used);
+  if (black(low)) low--;
+  if (black(high)) high++;
+  const whites = () => range(low, high).filter(n => !black(n)).length;
+  for (let up = true; whites() < FEWEST; up = !up) {
+    if (up) high += black(high + 1) ? 2 : 1;
+    else low -= black(low - 1) ? 2 : 1;
+  }
+  return range(low, high);
 }
+const range = (low, high) => Array.from({length: high - low + 1}, (_, i) => low + i);
 
-const PITCHES = Array.from({length: 25}, (_, i) => i - 12);
-const black = n => [1, 3, 6, 8, 10].includes((n + 12) % 12);
-const STEP = .74, LONG = 4.5, SHORT = 2.7;   // width of a white key, length of a white and of a black one
-
-function keyboard(g, z, notes, title, color) {
+function keyboard(g, z, pitches, notes, title, color) {
   const back = z - LONG / 2, keys = new Map();
+  const whites = pitches.filter(n => !black(n)).length, step = WIDE / whites;
   let index = 0;
-  for (const n of PITCHES) {
+  for (const n of pitches) {
     const sharp = black(n);
-    const x = (index - 7 - (sharp ? .5 : 0)) * STEP;
-    const key = g.slab(x, sharp ? back + SHORT / 2 - .05 : z, sharp ? .44 : STEP - .025,
+    const x = (index - (whites - 1) / 2 - (sharp ? .5 : 0)) * step;
+    const key = g.slab(x, sharp ? back + SHORT / 2 - .05 : z, sharp ? step * .6 : step - .025,
       sharp ? SHORT : LONG, sharp ? C.dark : C.white, sharp ? .5 : .24);
     if (!sharp) index++;
     if (n % 12 === 0) g.label('C' + (4 + n / 12), x, .25, z + LONG / 2 - .5, 'on2');
@@ -32,11 +42,11 @@ function keyboard(g, z, notes, title, color) {
     const near = sharp => [...keys].filter(([, k]) => k.sharp === sharp)
       .reduce((a, b) => Math.abs(b[1].x - x) < Math.abs(a[1].x - x) ? b : a);
     const [n, k] = near(true);
-    return depth < back + SHORT && Math.abs(k.x - x) < .3 ? n : near(false)[0];
+    return depth < back + SHORT && Math.abs(k.x - x) < step * .38 ? n : near(false)[0];
   }
   function press(n) {
     const k = keys.get(n);
-    strike([n]);
+    play([n]);
     g.tween(320, q => {
       const down = Math.sin(Math.PI * Math.sqrt(q));
       k.key.position.y = -.16 * down;
@@ -44,14 +54,25 @@ function keyboard(g, z, notes, title, color) {
     });
   }
   // One surface for all keys. A tap without a place, from a keyboard or a screen reader, plays the marked notes.
-  const all = g.button(0, .24, z, 15 * STEP, LONG * .66, 'Piano keys', e =>
-    e.clientX || e.clientY ? press(under(g.at(e, .24))) : strike(notes));
-  all.el.classList.add('surface');
+  // Once the sound is awake a key answers when the finger lands. Only a finished tap may wake it.
+  let answered = false;
+  const {el} = g.button(0, .24, z, WIDE, LONG * .66, 'Piano keys', e => {
+    if (answered) answered = false;
+    else if (e.clientX || e.clientY) press(under(g.at(e, .24)));
+    else play(notes);
+  });
+  el.onpointerdown = e => {
+    answered = awake();
+    if (answered) press(under(g.at(e, .24)));
+  };
+  el.onpointercancel = () => { answered = false; };
+  el.classList.add('surface');
+  el.dataset.keys = [pitches[0], pitches.at(-1)].map(n => 60 + n).join(' ');
   const top = back - 1.2;
   g.label('▶  ' + title, 0, 0, top, 'pill blue');
-  const hit = g.button(0, 0, top, 7, 1.2, 'Hear ' + title, () => strike(notes));
+  const hit = g.button(0, 0, top, 7, 1.2, 'Hear ' + title, () => play(notes));
   hit.el.setAttribute('title', 'Hear ' + title);
-  preload(score(PITCHES));
+  warm(pitches.map(n => 60 + n));
   return (animate, shared = []) => {
     for (const pitch of notes) {
       const k = keys.get(pitch);
@@ -81,14 +102,14 @@ export function comparison(label, rounds, real) {
   }
   function timeline(g, s, {open} = {}) {
     const ex = row(s), selected = ex.choices[s.pick];
-    const [name, notes] = ex.reference;
-    const first = keyboard(g, -2.8, notes, name, C.cyan);
+    const [name, notes] = ex.reference, keys = span([ex.reference, ...ex.choices]);
+    const first = keyboard(g, -3, keys, notes, name, C.cyan);
     first(false);
     const events = [a => { first(a); return ex.watch; }];
     if (selected) {
       const [next, pitches] = selected;
       const caption = label === 'Missing note' ? 'Add ' + next : next;
-      const second = keyboard(g, 4.6, pitches, caption, C.blue);
+      const second = keyboard(g, 4.4, keys, pitches, caption, C.blue);
       const shared = notes.filter(p => pitches.includes(p));
       events.push(a => { second(a); return 'Compare the highlighted keys. Tap a blue label to hear them together, or any key to play it.'; });
       events.push(a => {

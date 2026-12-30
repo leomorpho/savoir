@@ -10,7 +10,7 @@ from cards.checks import SHOW, run
 from cards.play import model_cards_test, NEXT
 
 build = Deck(ROOT / "decks/music")
-PARTS = ("play", "keys", "day1", "day2", "night1", "night2", "media", "anim1", "anim2", "anim3", "anim4")
+PARTS = ("play", "keys1", "keys2", "day1", "day2", "night1", "night2", "media", "anim1", "anim2", "anim3", "anim4")
 part = sys.argv[1] if len(sys.argv) > 1 else "day1"
 
 
@@ -30,32 +30,7 @@ def media_test(page):
     print(len(files), "non-silent audio files decoded")
 
 
-def keys_test(page, front):
-    """Tap all 25 keys of both keyboards where they are seen. Each must sound its own pitch and nothing else."""
-    page.evaluate(SHOW, front)
-    page.locator(".surface").first.wait_for()
-    page.evaluate("window.struck=[];const v=window.__mcatSound.voice;window.__mcatSound.voice=(ac,out,f,...x)=>{struck.push(Math.round(69+12*Math.log2(f/440)));return v(ac,out,f,...x)};true")
-    for i in range(page.locator(".surface").count()):
-        piano = page.locator(".surface").nth(i)
-        b, white = piano.bounding_box(), 0
-        for pitch in range(48, 73):
-            sharp = pitch % 12 in (1, 3, 6, 8, 10)
-            x, y = b["x"] + b["width"] * (white + (0 if sharp else .5)) / 15, b["y"] + b["height"] * (.3 if sharp else .8)
-            white += not sharp
-            page.evaluate("struck.length=0")
-            page.touchscreen.tap(x, y)
-            page.wait_for_function("()=>struck.length>0", timeout=8000)
-            assert page.evaluate("struck") == [pitch], ("keyboard", i + 1, "key", pitch, "played", page.evaluate("struck"))
-            if pitch in (61, 64):
-                page.wait_for_timeout(60)
-                page.screenshot(path=str(build.out / f"key-{i + 1}-{pitch}.png"))
-    print("50 piano keys tapped, each sounds its own pitch")
-
-
 def main(new_page, cards):
-    if part == "keys":
-        keys_test(new_page(375, 1700, 1), next(front for name, front, _ in cards if name == "harmony-common-tones"))
-        return
     if part.startswith("play"):
         model_cards_test(build, new_page, cards, [False, True], only=part.partition(":")[2] or None)
         return
@@ -130,7 +105,10 @@ def main(new_page, cards):
     print(part, count, "reviews")
 
 
-if part.startswith("anim"):   # it brings its own page, with the media over http, so that the real samples play
+if part.startswith("keys"):
+    from keys import main as keys
+    keys(int(part[4:]) - 1, 2)
+elif part.startswith("anim"):   # it brings its own page, with the media over http, so that the real samples play
     from anim import main as animations
     animations([], int(part[4:]) - 1, 4)
 else:

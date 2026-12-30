@@ -62,3 +62,37 @@ export async function start(score,from=0){
  }
  return {time:()=>ac.currentTime-zero-(ac.outputLatency||0),on,stop(){if(on())S.halt()}};
 }
+
+// Keys under a finger. There is no clock here, and no wait once the sound is awake. A new note ends the one before.
+// The phone's audio stays on for a moment between notes: switching it on again for each one is what a finger notices.
+const decoded={},REST=10000,LEAD=.025;   // LEAD: the silence at the start of every sample, in seconds
+let keys=null,last=null,rest=0;
+const sampleOf=(S,p)=>{const m=S.near(p);return m==null?null:S.sample('piano',m)};
+export function warm(pitches){
+ const S=page();if(!S||typeof fetch!=='function')return Promise.resolve();
+ return Promise.all([...new Set(pitches.map(p=>sampleOf(S,p)))].filter(n=>n&&!decoded[n]).map(n=>S.load(n,null).then(b=>{decoded[n]=b},()=>{})));
+}
+export const awake=()=>page()?.ctx()?.state==='running';
+// Must be called from a tap, unless the sound is awake already.
+export async function strike(pitches){
+ const S=page();let ac=S&&S.ctx();if(!ac)return;
+ if(!keys||S.AU.cur!==keys||!keys.playing){S.halt();keys=S.AU.cur={key:'keys',playing:true}}
+ const me=keys,on=()=>S.AU.cur===me&&me.playing;
+ S.unmute();clearTimeout(rest);rest=setTimeout(()=>{if(on())S.halt()},REST);
+ if(ac.state!=='running'){
+  if(ac.state!=='suspended')ac=S.ctx(true)||ac;
+  await Promise.race([ac.resume().catch(()=>{}),pause(600)]);
+ }
+ if(pitches.some(p=>sampleOf(S,p)&&!decoded[sampleOf(S,p)]))await Promise.race([warm(pitches),pause(800)]);
+ if(!on()||ac.state!=='running')return;
+ const t=ac.currentTime,out=ac.createGain(),loud=.85/Math.sqrt(pitches.length);
+ if(last&&last.ac===ac){last.out.gain.cancelScheduledValues(t);last.out.gain.setTargetAtTime(0,t,.02);for(const n of S.AU.nodes)try{n.stop(t+.15)}catch(e){}}
+ last={ac,out};S.AU.masters=[out];S.AU.nodes=[];
+ out.connect(ac.destination);out.gain.setValueAtTime(loud,t);out.gain.setValueAtTime(loud,t+1.1);out.gain.linearRampToValueAtTime(.0001,t+1.45);
+ for(const p of pitches){
+  const buf=decoded[sampleOf(S,p)];
+  if(!buf){S.voice(ac,out,440*2**((p-69)/12),t,1.4,'piano');continue}
+  const src=ac.createBufferSource();src.buffer=buf;src.playbackRate.value=2**((p-S.near(p))/12);
+  src.connect(out);src.start(t,LEAD);S.AU.nodes.push(src);
+ }
+}

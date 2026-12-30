@@ -12,7 +12,10 @@ CARDS="uv run --with genanki --with markdown --with anki==26.9.4 --with playwrig
 names=(content $(sed -n 's/^PARTS = //p' "$checks/cards.py" | tr -d '(",)'))
 pids=()
 { node "$checks/content.js" && node cards/models.js "$dir"; } >"$logs/check-content.log" 2>&1 & pids+=($!)
-for part in "${names[@]:1}"; do $CARDS "$part" >"$logs/check-$part.log" 2>&1 & pids+=($!); done
+for part in "${names[@]:1}"; do
+  while [ "$(jobs -rp | wc -l)" -ge 8 ]; do sleep .3; done   # more browsers than cores only makes them miss their deadlines
+  $CARDS "$part" >"$logs/check-$part.log" 2>&1 & pids+=($!)
+done
 bad=0
 for i in "${!names[@]}"; do
   if wait "${pids[$i]}"; then echo "ok      ${names[$i]}"; else bad=1; echo "FAILED  ${names[$i]}"; tail -12 "$logs/check-${names[$i]}.log"; fi

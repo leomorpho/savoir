@@ -31,7 +31,7 @@ Keep this current: update it in the same change as the work. Finished things mov
 
 ## Done
 
-- 2026-12-30: the piano keys of the five Music keyboard lessons can be played, with the piano samples.
+- 2026-12-30: the piano keys of the five Music keyboard lessons can be played, with the piano samples. A keyboard shows only the octave or so its question needs, so its keys are wider, and a key sounds as the finger lands.
 
 - 2026-12-30: sounding animations in Music: voice threads, motif, rhythm wheel and the replay of listening exercises. One lever at most.
 
