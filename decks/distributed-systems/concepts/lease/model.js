@@ -14,38 +14,39 @@ export function sim({margin,slow,freeze,fence}){
 const pick=(r,a)=>a[Math.floor(r()*a.length)];
 export const tasks={
  fix:{
-  make(r){const slow=r()<.5;return {slow,margin:pick(r,[0,slow?2:4]),freeze:false,fence:false,fixed:['slow']}},
+  make(r){const slow=r()<.5;return {task:'fix',slow,margin:pick(r,[0,slow?2:4]),freeze:false,fence:false,show:['margin','fence']}},
   q:s=>'Worker A’s clock '+(s.slow?'runs slow':'is right')+'. Set it up so that:',
   goals:[
    {t:'without a freeze, no save lands after the lease',ok:c=>!sim({...c,freeze:false}).late},
    {t:'A still gets 8 of its 10 seconds of work',ok:c=>sim({...c,freeze:false}).used>=8},
    {t:'even a freeze does no harm',ok:c=>!sim({...c,freeze:true}).harm}],
   solved:(s,c)=>tasks.fix.goals.every(g=>g.ok(c)),
-  answer:s=>({margin:s.slow?4:2,fence:true,freeze:true}),
-  why:s=>(s.slow?'A’s slow clock shows 8 when 10 seconds have passed, so with 2 s of margin a save still starts at 9. It needs 4. (Drawn far slower than a real clock.)':'A save takes 2 s, so A may start one only while its clock says at most 8. Stopping 4 s early would throw away too much of the lease.')+' No margin covers a freeze after the check, so the storage has to refuse the old lease.',
+  answer:s=>({margin:s.slow?4:2,fence:true}),
+  why:s=>(s.slow?'With 2 s of margin, A’s slow clock still lets it start a save at 9 s. Use 4 s.':'With an accurate clock, 2 s gives a save time to finish. Stopping 4 s early wastes too much time.')+' A freeze can outlast the margin, so storage must refuse the old lease.',
   real:'Long memory clean-up pauses and suspended virtual machines can freeze a program for many seconds. Where a late save would do harm, each lease gets a rising number and the storage rejects older ones.'},
  wrong:{
-  make(r){const [slow,margin]=pick(r,[[false,2],[false,4],[true,4]]);return {slow,margin,freeze:false,fence:r()<.5,fixed:['slow','margin']}},
-  q:s=>'A stops '+s.margin+' s early, so it looks safe. Still make one of its saves land in B’s turn and be accepted.',
+  make(r){const [slow,margin]=pick(r,[[false,2],[false,4],[true,4]]);return {task:'wrong',slow,margin,freeze:false,fence:r()<.5,show:['freeze','fence']}},
+  q:s=>'A’s clock '+(s.slow?'runs slow':'is right')+'. On that clock, A stops '+s.margin+' s early. Make a save land in B’s turn and have storage accept it.',
   solved:(s,c)=>sim(c).harm,
   answer:()=>({freeze:true,fence:false}),
-  why:s=>'A checked its clock and had time left. Then it froze, and the save left long after the check. '+(s.margin===4?'Even 4 s of margin cannot help, because ':'No margin helps, because ')+'A does not look again before the save lands.',
+  why:()=>'A had time left when it checked. Then it froze long enough for the save to land in B’s turn. Storage accepts the save when set to Allow late.',
   real:'A check in your own code only says what was true when it ran. The same gap exists between reading a lock and writing under it.'},
 };
 export const figures={
- late:{margin:0,slow:false,freeze:false,fence:false},
- freeze:{margin:2,slow:false,freeze:true,fence:false},
+ late:{margin:0,slow:false,freeze:false,fence:false,show:['margin']},
+ freeze:{margin:2,slow:false,freeze:true,fence:false,show:['fence']},
 };
 export const button='Start the lease';
-import {steps,choices,editable,toggle} from '../../../../cards/steps.js';
+import {steps,shown,toggle} from '../../../../cards/steps.js';
 import {clock,flag} from '../../../../cards/parts.js';
-export const settings=(s,o)=>editable([
+export const settings=s=>shown([
  ['margin','Margin',[[0,'0 s'],[2,'2 s'],[4,'4 s']]],
  toggle('slow','Clock','Accurate','Slow'),toggle('freeze','Worker <b class="a">A</b>','Runs','Freezes'),
  toggle('fence','Storage','Allow late','Fence')
-],s.fixed,o);
+],s);
 export function timeline(g,c){
- const r=sim(c),x=t=>-4.8+t*.48;
+ const fixing=c.task==='fix';
+ const r=sim(fixing?{...c,freeze:false}:c),x=t=>-4.8+t*.48;
  const watch=clock(g,-3.9,-2.7);
  const readout=g.label('',2.6,0,-2.7);
  for(const i of [0,1]){
@@ -61,8 +62,17 @@ export function timeline(g,c){
   if(v.start!==v.check)g.link([x(v.check),1.45],[x(v.start),1.45],C.gold,.12);
   const block=g.slab(x(v.start+1),2.5,.91,.85,v.late?c.fence?C.mute:C.red:C.green,.32);
   if(a)g.hop(block);
-  return 'Checked at '+v.check+' s. '+(v.start!==v.check?'A freeze delays the write. ':'')+'Save arrives at '+v.land+' s.';
+  return 'A checks at '+v.check+' s. '+(v.start!==v.check?'A freeze delays the save until '+v.land+' s.':'The save arrives at '+v.land+' s.');
  });
- events.push(()=>r.harm?'A late save crosses into <b>B</b>’s lease. Storage accepts it.':r.late?'Storage refuses the late save from <b>A</b>.':'The last save arrives at '+r.used+' s, within the lease.');
- return steps(r,!r.harm,'The flag marks expiry at 10 seconds. Each bar is a two-second save.',events,950);
+ events.push(()=>{
+  if(fixing){
+   if(r.late)return 'A save arrives after the lease ends.';
+   if(r.used<8)return 'The last save arrives at '+r.used+' s. A stops too early.';
+   return c.fence?'A uses enough of the lease. Storage would refuse a late save after a freeze.':'The saves arrive in time. A freeze could still lead to a late save that storage accepts.';
+  }
+  return r.harm?'A late save lands in <b>B</b>’s turn. Storage accepts it.':r.late?'Storage refuses the late save from <b>A</b>.':'The last save arrives at '+r.used+' s, within the lease.';
+ });
+ const first=fixing?'Watch when the saves arrive. A can also freeze after its last check.':'The flag marks the end of A’s lease at 10 seconds. Each bar is a two-second save.';
+ const task=tasks[c.task];
+ return steps(r,task?task.solved(c,c):!r.harm,first,events,950);
 }

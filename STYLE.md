@@ -66,9 +66,10 @@ The approved layout for hands-on models. Named settings sit above the scene. Bel
 - Put labels on the plain background. Pale letters vanish on a pale slab in dark mode, and tall things hide what stands behind them.
 - The values choose the control: two make a switch, numbers in order get minus and plus, anything else is a menu. Write short names (`Stops`, not `The worker stops`) and let the first caption explain them.
 - `choices`, `options`, `toggle` and `numbers` in `cards/steps.js` write one setting. A fourth item adds `{at: n}` when it is one place in a list, or `{keep: true}` when it is a guess that must not reset the scene.
-- Hide a setting that the task fixes: `editable(fields, locked, opts)`.
+- **One setting in a lesson model, two at most in an exercise.** Each model answers one question; a second idea gets its own small model. Name the visible settings in `show` and end `settings` with `shown(fields, s)`. The round fixes the rest, and the question or the first caption says how. Cards without `show` still have to be reduced.
+- In those older ones, hide a setting that the task fixes: `editable(fields, locked, opts)`.
 
-Copy `decks/distributed-systems/concepts/write-conflict`.
+Copy `decks/distributed-systems/concepts/lease`.
 
 ## The parts to build from
 
@@ -140,7 +141,7 @@ When the model is written, the concept moves to `interactive/1` and keeps its ex
 ## Adding or changing a concept
 
 1. Write `lesson.md` and `exercises.json`. Read them without a model: if they make no sense, the concept is not ready.
-2. Write `model.js` as a timeline. Copy `decks/distributed-systems/concepts/write-conflict`.
+2. Write `model.js` as a timeline. Copy `decks/distributed-systems/concepts/lease`.
 3. Add the model to the deck's `deck.js`, and the concept to `concepts` in its `deck.json`, in the order it should be learned, and to one subject in `subjects`.
 4. After any change to JavaScript, raise `version` in the `deck.json` of every deck it affects. A change in `cards/` affects all of them. A running Anki keeps the script it already loaded.
 5. While you work on one card, `python decks/<deck>/checks/cards.py play:<concept>` plays only that one. At the end run `./check.sh <deck>`, then look at the screenshots in `build/<deck>/`, light and dark. The checks do not see an ugly or confusing card.

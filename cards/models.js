@@ -14,6 +14,7 @@ for(const id of fs.readdirSync(dir)){
  const {tasks,figures,button}=await load('model.js'),{settings,claims}=await load('check.js');
  const {exercises}=JSON.parse(fs.readFileSync(at('exercises.json'))),lesson=fs.readFileSync(at('lesson.md'),'utf8');
  const used=new Set([...lesson.matchAll(/\(lab:([a-z0-9-]+)\)/g)].map(m=>m[1]));
+ for(const f in figures)if(figures[f].show&&figures[f].show.length!==1)fail(id,f,'a lesson model shows one setting');
  for(const f of used)if(!figures[f])fail(id,'the lesson uses a model that does not exist:',f);
  for(const f in figures)if(!used.has(f))fail(id,'the lesson never shows',f);
  for(const x of exercises)if(x.task&&!tasks[x.task])fail(id,x.id,'no task',x.task);
@@ -27,6 +28,7 @@ for(const id of fs.readdirSync(dir)){
    const s=t.make(rng(n*7919+13)),k=JSON.stringify(s);
    if(seen.has(k))continue;
    seen.add(k);
+   if(s.show&&s.show.length>2)fail(id,name,'an exercise shows two settings at most',k);
    if(t.solved(s,s))fail(id,name,'starts solved',k);
    const a=t.answer(s),goals=t.goals||[];
    answers.add(JSON.stringify(a));

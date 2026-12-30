@@ -4,7 +4,9 @@ You send a message and hear nothing. **One observer cannot tell a dead machine f
 
 ## A second opinion
 
-If another machine gets an answer, the target is alive and the trouble was on your path. If none does, its death is more likely, though still not certain.
+A reply from another machine shows the target is alive. Your path may be broken. Even if nobody gets a reply, the target may still be alive.
+
+![Your link to the target is cut. There is no wait after two misses. Send the second probe on the same path or through a helper.](lab:link)
 
 ## Who checks whom
 
@@ -18,7 +20,7 @@ The price: for a moment, members disagree about who is alive.
 
 A busy or briefly stalled machine also fails to answer. So mark it **suspected** first and spread that. If it hears this, it can object and stay. Only if no objection comes in time is it declared **dead**. This is not proof: a longer pause or network split can still cause a false removal.
 
-![A direct probe gets no answer. Change whether the next probe follows the same path or goes through a helper, whether the target has a broken local link or is briefly frozen, and whether removal waits for suspicion to expire. A helper bypasses the broken link; a frozen target needs time to wake and object.](lab:trace)
+![The target is frozen, and the second probe goes through the helper. Choose whether to remove the target now or give it time to wake and reply.](lab:frozen)
 
 ## In HashiCorp Consul
 

@@ -1,6 +1,10 @@
-import {simulate,states} from './model.js';
-export const settings=()=>states();
+import {figures,simulate,setups} from './model.js';
+export const settings=s=>setups(s);
+const {link,frozen}=figures;
+const failed=(c,step)=>simulate(c).steps[step].bad;
 export const claims=[
- ["indirect probe bypasses a local cut",simulate({variant:0,v0:1,v1:0,v2:0}).steps[1].text==='target replies'],
- ["a temporary stall needs suspicion",simulate({v0:1,v1:0,v2:1}).steps[2].bad&&!simulate({v0:1,v1:1,v2:1}).steps[2].bad]
+ ["the same path misses twice and the healthy target is removed",failed(link,0)&&failed(link,1)&&failed(link,2)],
+ ["the helper bypasses a cut link and keeps the target",simulate({...link,v0:1}).steps[1].text==='target replies'&&!failed({...link,v0:1},2)],
+ ["neither probe gets a reply from the frozen target",failed(frozen,0)&&failed(frozen,1)],
+ ["only suspicion gives the frozen target time to stay",failed(frozen,2)&&!failed({...frozen,v1:1},2)]
 ];

@@ -5,10 +5,10 @@
    "id": "retry-fix",
    "type": "qa",
    "task": "fix",
-   "q": "An order passes through three services to a database. One of them charges a card. Where should retries go, so that a dropped call doesn't lose the order, the card is charged once, and an outage doesn't flood the database?",
-   "a": "In one layer only, at or below the step that charges the card. Retries in several layers multiply, and a retry above the charge can charge twice.",
+   "q": "An order passes through Website, Orders and Billing to a database. One service charges the card. Where should retries go so the order survives one dropped call, the card is charged once, and an outage sends at most 3 calls to the database?",
+   "a": "Give one service 2 or 3 tries. Pick the service that charges the card or one below it. Retries in several layers multiply, and a retry above the charge can charge twice.",
    "why": "Each try in one layer repeats all the tries below it, so three layers with 3 tries give 27 calls. A retry at or below the charge never repeats the charge.",
-   "see": "A chain of three services, Website, Orders and Billing, in front of a database. Every call leaves a block, green if it worked and red if it failed. One service charges the card, and one may be fixed at 1 try. The learner sets 1 to 3 tries per service, sets the database to healthy, drops one call or down, and sends orders. The board counts database calls and charges."
+   "see": "Website, Orders and Billing pass an order to the database. The board marks which service charges the card. Choose who retries and how many tries they get. The other services try once. The database drops one call, and the board counts calls and charges."
   },
   {
    "id": "retry-find",
@@ -17,7 +17,7 @@
    "q": "One service in a chain is retrying during an outage. How do you find it?",
    "a": "Compare calls in with calls out. The first service that sends more than it receives is the one retrying. Those after it only pass on what they get.",
    "why": "A service that does not retry passes on exactly what it receives. Retries only show while something fails.",
-   "see": "A chain of three services, Website, Orders and Billing, in front of a database. Every call leaves a block, green if it worked and red if it failed. The database is down and one service tries 3 times, but the tries are hidden. The learner sends an order, sees calls such as 1, 1, 3, 3, and picks the service where the number jumps."
+   "see": "The database is down, and one of Website, Orders and Billing tries 3 times. Send an order to see counts such as 1, 1, 3, 3. Use Who retries? to guess where the retries happen. The call counts stay on the board as you choose."
   },
   {
    "id": "retry-twice",
@@ -26,7 +26,7 @@
    "q": "How can one order charge a card more than once?",
    "a": "A call fails after the charge, and a service above the charging step retries. That runs the charge again.",
    "why": "The caller cannot tell whether the first attempt worked. The charge had already gone through when the later call failed.",
-   "see": "A chain of three services, Website, Orders and Billing, in front of a database. Every call leaves a block, green if it worked and red if it failed. Everything is healthy, every service tries once, and one service charges the card. The learner changes tries and database until one order charges the card twice."
+   "see": "Website, Orders and Billing pass an order to the database. The board marks which service charges the card. Choose who retries and whether the database is healthy or drops one call. A service that retries gets up to 3 tries. The board counts the charges."
   },
   {
    "id": "multiply-chain",
@@ -40,16 +40,15 @@
    ],
    "wrong": 1,
    "why": "Each of the 3 calls at B makes its own 3 attempts at C, so C sees 9, not 6. Attempts multiply down the chain instead of adding.",
+   "see": "A, B and C call down a chain to a database that is down. Each layer that retries tries 3 times. Change Layers that retry and watch the call counts. C retries at 1, B joins at 2, and A joins at 3.",
    "lab": {
     "model": "retry",
     "cfg": {
-     "att": [
-      3,
-      3,
-      3
-     ],
-     "db": "down",
+     "layers": 3,
+     "tries": 3,
+     "database": "down",
      "charge": -1,
+     "show": ["layers"],
      "names": [
       "A",
       "B",

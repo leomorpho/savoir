@@ -108,9 +108,13 @@ def model_test(new_page, cards, themes):
 
         def put(box, title, value):
             """Set one control: a menu by its words, a stepper by tapping until it shows the value."""
-            menu = box.locator(".menu").filter(has_text=title).locator("select")
+            menu = box.locator(f'.menu:has(span:text-is("{title}")) select')
             if menu.count():
                 menu.select_option(label=value)
+                return
+            switch = box.locator(f'.switch[aria-label="{title}"]')
+            if switch.count():
+                switch.get_by_text(value, exact=True).tap()
                 return
             step = box.locator(f'.stepper[aria-label="{title}"]')
             for _ in range(3):
@@ -156,12 +160,10 @@ def model_test(new_page, cards, themes):
         fig(0, "Billing tries", "2")
         assert "went through" in go(0)
         assert "27 database calls" in go(1)
-        fig(1, "Website tries", "1")
-        fig(1, "Orders tries", "1")
+        fig(1, "Layers that retry", "1")
         assert "3 database calls" in go(1)
         assert "charged 2 times" in go(2)
-        fig(2, "Website tries", "1")
-        fig(2, "Billing tries", "2")
+        fig(2, "Who retries?", "Billing")
         out = go(2)
         assert "went through" in out and "charged" not in out
         assert "Charged 1×" in p.locator(".labfig").nth(2).inner_text()
@@ -183,7 +185,7 @@ def model_test(new_page, cards, themes):
             if item == "multiply-chain":
                 p.evaluate(SHOW, a)
                 p.wait_for_function("()=>/is lost after 27/.test(document.querySelector('.labout').textContent)", timeout=20000)
-                put(p.locator(".labslot"), "B tries", "1")   # the back stays touchable
+                put(p.locator(".labslot"), "Layers that retry", "2")   # the back stays touchable
                 assert "9 database calls" in send()
                 if turn < 4:
                     shot(item + "-back")
@@ -196,18 +198,19 @@ def model_test(new_page, cards, themes):
                 if item == "retry-find":
                     before = send()
                     assert "3 database calls" in before
-                    put(p.locator(".labslot"), "Who retries?", names[want["pick"]] if want else names[(t["s"]["culprit"] + 1) % 3])
+                    put(p.locator(".labslot"), "Who retries?", names[want["pick"]] if want else names[(t["s"]["who"] + 1) % 3])
                     assert p.locator(".labout").inner_text() == before, "marking a suspect keeps the evidence"
                 elif want:
-                    for i, n in enumerate(names):
-                        if i != t["s"]["lock"]:
-                            put(p.locator(".labslot"), n + " tries", str(want["att"][i]))
-                    put(p.locator(".labslot"), "Database", {"up": "Healthy", "blip": "Drops one call", "down": "Down"}[want["db"]])
+                    put(p.locator(".labslot"), "Who retries?", names[want["who"]])
+                    if "tries" in want:
+                        put(p.locator(".labslot"), "Tries", str(want["tries"]))
+                    else:
+                        put(p.locator(".labslot"), "Database", "Drops one call")
                     out = send()
                     if item == "retry-twice":
                         assert "charged 2 times" in out
                 else:
-                    put(p.locator(".labslot"), "Database", "Down")
+                    put(p.locator(".labslot"), "Who retries?", "Website")
                     send()
                 fits()
             if turn < 4:
@@ -218,7 +221,7 @@ def model_test(new_page, cards, themes):
             v = p.locator(".verdict").inner_text()
             assert v == {"right": "Correct", "wrong": "Not quite", "untouched": "Not answered"}[mode], (item, mode, v)
             p.wait_for_function("()=>/The order (went through|is lost)/.test(document.querySelector('.labout').textContent)", timeout=20000)
-            assert p.locator(".labwhy").count() == 1 and p.locator(".labslot .settings>*").count() >= 2
+            assert p.locator(".labwhy").count() == 1 and p.locator(".labslot .settings>*").count() in (1, 2)
             assert p.locator(".labbtns").count() == (1 if mode == "wrong" and item != "retry-find" else 0)
             assert p.locator(".why").count() == 1, "one reason, then In practice"
             if item == "retry-fix":

@@ -4,23 +4,23 @@ A **retry** sends a failed call again. One layer of retries saves orders. Severa
 
 ## One retry saves the order
 
-The database drops one call, and nobody tries again. Send an order: it is lost. Each block is one call, green if it worked and red if it failed. Give Billing more tries, then send again.
+The database drops one call. Send an order with one Billing try, then give Billing a second try. Does it go through?
 
-![Interactive model: an order goes from Website to Orders to Billing to Database. Each call is a block, green if it worked and red if it failed. You set how often each service tries, and whether the database is healthy, drops one call or is down.](lab:one)
+![Change Billing tries. Website and Orders try once. Each block shows a call, green if it worked and red if it failed.](lab:one)
 
 ## Retries in several layers multiply
 
-Now the database is down and every service tries 3 times. Guess how many calls the database gets, then send.
+The database is down. Each layer that retries tries 3 times. How many calls reach it?
 
-![Interactive model: the same chain with 3 tries in each service and the database down. The calls pile up as 1, 3, 9 and 27. With only one service retrying, the database gets 3.](lab:storm)
+![Change Layers that retry. Billing retries at 1, Orders joins at 2, and Website joins at 3.](lab:storm)
 
-Each try repeats all the tries below it: 3 × 3 × 3 = 27. This is a **retry storm**. Set the tries so that only one service retries, and the database gets 3.
+Each try repeats all the tries below it. With three layers, the database gets 3 × 3 × 3 = 27 calls. This is a **retry storm**. With one layer, it gets 3.
 
 ## A retry repeats everything below it
 
-Billing charges the card and Website retries. When the database drops one call, the customer pays twice. Move the retry to Billing and send again.
+Billing charges the card and the database drops one call. Website gets up to 3 tries and the customer pays twice. What if Billing retries?
 
-![Interactive model: the same chain, where Billing charges the card. With the retry in Website, one dropped call charges the card twice. With the retry in Billing, it is charged once.](lab:twice)
+![Choose which service gets up to 3 tries. Watch how many times Billing charges the card.](lab:twice)
 
 Retry at or below the step that must not repeat. If the retry has to sit above it, use an **idempotency key**: an ID that lets the receiver recognise a request it has already handled.
 

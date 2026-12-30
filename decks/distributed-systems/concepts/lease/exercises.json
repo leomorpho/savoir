@@ -6,19 +6,19 @@
    "id": "lease-fix",
    "type": "qa",
    "task": "fix",
-   "q": "A worker holds a 10-second lease and saves several times. How should it and the storage behave, so that no late save does harm and little of the lease is wasted?",
-   "a": "Stop early enough for a save to finish, with more margin if its clock runs slow, but not so early that the lease is wasted. Also let the storage refuse saves from an older lease.",
-   "why": "A margin covers the time a save takes and clock differences. A freeze after the check can be longer than any margin, so only the storage can refuse that save.",
-   "see": "Time runs from left to right over two workers, A and B. A's lease ends at 10 seconds, then B's starts. A checks its own clock before each 2 second save. The learner sets whether A freezes, whether its clock is slow, how early it stops and whether storage refuses old leases. A save landing late turns red."
+   "q": "A worker holds a 10-second lease. How can it use most of that time, finish its saves on time when it keeps running, and prevent harm if it freezes?",
+   "a": "Leave enough time for a save to finish, with more margin if the clock runs slow. Have storage refuse saves from old leases.",
+   "why": "A margin covers the time a save takes and differences between clocks. A freeze can outlast the margin, so storage has to refuse a late save from an old lease.",
+   "see": "B takes over from A at 10 seconds. Each round gives A an accurate or slow clock. Choose how early A stops and whether storage refuses saves from old leases. The run shows when saves arrive if A keeps running. If A freezes after checking, a save can arrive in B's turn."
   },
   {
    "id": "lease-wrong",
    "type": "qa",
    "task": "wrong",
-   "q": "A worker stops well before its lease ends and checks its clock before every save. How can a save of its still land after someone else took over?",
-   "a": "It freezes between the check and the save, for longer than the margin. The save then lands late, and storage that takes every save accepts it.",
-   "why": "The check says what was true when it ran, not what is true when the save lands.",
-   "see": "Time runs from left to right over two workers, A and B. A's lease ends at 10 seconds, then B's starts. A checks its own clock before each 2 second save. The learner sets whether A freezes, whether its clock is slow, how early it stops and whether storage refuses old leases. A save landing late turns red."
+   "q": "A worker stops early and checks its clock before each save. How could one of its saves arrive after someone else takes over and still be accepted?",
+   "a": "The worker freezes for longer than the margin after checking its clock. The save lands late and storage accepts it.",
+   "why": "Time can run out between the check and the save. Storage can still accept the save if it takes saves from old leases.",
+   "see": "B takes over from A at 10 seconds. Each round gives A its clock speed and margin. Choose whether A runs or freezes after its last check, and whether storage accepts late saves. A late save turns red if storage accepts it."
   },
   {
    "id": "lease-start",
@@ -52,19 +52,20 @@
    "q": "A worker explains why its saves are safe. One step is wrong. Which?",
    "steps": [
     "It counts its lease from when it asked, on a timer that only moves forward.",
-    "Before saving, it checks that 4 seconds of the lease are left.",
-    "A save takes 1 second.",
+    "Before saving, it checks that at least 4 seconds of the lease are left.",
+    "A save takes 2 seconds.",
     "So the save is sure to happen before the lease ends."
    ],
    "wrong": 3,
-   "why": "The worker can freeze between the check and the save, for longer than the 4 seconds. The check says what was true then, not what is true when the save lands.",
+   "why": "The worker can freeze after checking, so the save can land after the lease ends. In the model, the clock is right and storage allows late saves. Change the margin to see where the delayed save lands.",
    "lab": {
     "model": "lease",
     "cfg": {
      "margin": 4,
      "slow": false,
      "freeze": true,
-     "fence": false
+     "fence": false,
+     "show": ["margin"]
     }
    }
   },

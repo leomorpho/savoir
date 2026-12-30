@@ -1,7 +1,6 @@
 {
  "format": "interactive/1",
  "mistake": "If I cannot reach it, it is down. Or: the safest is that everybody watches everybody.",
- "animation_todo": "Show a group of members probing each other. The learner cuts one link or stalls one member, switches indirect checks and the suspected stage on and off, grows the group, and watches message counts and false removals.",
  "exercises": [
   {
    "id": "ask-link",
@@ -57,19 +56,19 @@
    "id": "ask-around-hands-fix",
    "type": "qa",
    "task": "fix",
-   "q": "How should membership checking handle both a broken local link and a temporary pause?",
-   "a": "Probe through independent peers, mark suspected first, and allow refutation before declaring death.",
-   "why": "Use independent probe paths and a suspicion period. A peer reply disproves death; a recovering target can refute suspicion.",
-   "see": "A direct probe gets no answer. Change whether the next probe follows the same path or goes through a helper, whether the target has a broken local link or is briefly frozen, and whether removal waits for suspicion to expire. A helper bypasses the broken link; a frozen target needs time to wake and object."
+   "q": "How can you keep the target when a cut link or a short freeze makes the first probe fail?",
+   "a": "For a cut link, send the second probe through a helper. For a short freeze, mark the target as suspected and wait for it to say it is alive.",
+   "why": "A helper can take a path that still works. If even the helper gets no reply, a wait gives a frozen target time to wake up.",
+   "see": "The question says which fault you get. Choose the path for the second probe and what to do if neither probe gets a reply. A helper can get around a cut link. A short wait can save a frozen target."
   },
   {
    "id": "ask-around-hands-break",
    "type": "qa",
    "task": "break",
-   "q": "A target briefly stalls, so direct and indirect probes both time out. What prevents a healthy target being removed immediately?",
-   "a": "Mark it suspected and allow it to refute the suspicion before declaring it dead.",
-   "why": "Several observers can all miss the same pause. Independent paths rule out one broken link, but not a temporarily stalled target.",
-   "see": "A direct probe gets no answer. Change whether the next probe follows the same path or goes through a helper, whether the target has a broken local link or is briefly frozen, and whether removal waits for suspicion to expire. A helper bypasses the broken link; a frozen target needs time to wake and object."
+   "q": "A target freezes for a moment. How could you keep it in the group if neither probe gets a reply?",
+   "a": "Mark the target as suspected and give it time to say it is alive.",
+   "why": "Even a helper gets no reply from a frozen target. A short wait gives the target time to wake up and answer.",
+   "see": "Each round starts with the fault in the question. Choose the path for the second probe and whether to wait after two misses. A frozen target can be removed even when a helper checks it. Waiting can keep a target in the group with its link still cut."
   }
  ]
 }

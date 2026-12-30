@@ -7,6 +7,7 @@ Keep this current: update it in the same change as the work. Finished things mov
 - [ ] Music. Check the keyboard comparisons, listening controls and staff layout on a physical phone. Listen to the sounding animations there too. More kinds are planned: chord tower, gravity, pitch clock, song skyline, living sound.
 
 - [ ] **Review the [six learning prototypes](prototypes/README.md).** Test transfer before selecting a pilot.
+- [ ] **Fewer controls on the other 29 timeline cards**: one in a lesson model, two at most in an exercise (see `STYLE.md`). `retry`, `lease` and `ask-around` are done as a trial; wait for the owner's verdict on the phone.
 - [ ] **Move the other 80 models to the timeline** (settings above, playback below; see `STYLE.md`). Take the ones due soonest in Anki first.
   - ai-agents (18): `call-cost`, `prompt-injection`, `grounded-answer`, `fixed-or-agent`, `current-facts`, `tool-permission`, `finished-wrong`, `tool-turn`, `prompt-cache`, `approve-action`, `first-word`, `stuck-loop`, `use-evidence`, `keep-apart`, `model-choice`, `hand-off`, `compare-versions`, `model-judge`
   - databases (22): `lost-update`, `index-reach`, `log-first`, `cache-age`, `many-queries`, `saved-not-safe`, `cache-key`, `index-cost`, `sorted-files`, `cache-race`, `missing-row`, `index-order`, `maybe-filter`, `cache-only-copy`, `change-queue`, `wrong-guess`, `file-cleanup`, `cache-hits`, `serial-not-fresh`, `deep-pages`, `silent-damage`, `rows-or-columns`
