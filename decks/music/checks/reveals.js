@@ -15,8 +15,8 @@ const CLAIMS=[
  [/ is (\d+) semitones? (wider|narrower) than the interval played/g,(m,x,n)=>width(x)-width(n)===signed(m[1],m[2])],
  [/, (\d+) semitones? (up|down|apart)/g,(m,x)=>width(x)===+m[1]&&(x.length===1)===(m[2]==='apart')&&(x.length===1||x[1][0]===0||(x[1][0]>0)===(m[2]==='up')),'interval'],
  [/ is (one|\d+) semitones? too (high|low)/g,(m,x,n)=>x[1][0]-n[1][0]===(m[1]==='one'?1:+m[1])*(m[2]==='high'?1:-1)],
- [/its notes sit ([\d, and]+) semitones above the root/g,(m,x)=>same(x.flat().slice(1),m[1].match(/\d+/g).map(Number)),'chord'],
- [/would put its (third|fifth|seventh) (\d+) semitones? (lower|higher) than this chord/g,(m,x,n)=>{const k={third:1,fifth:2,seventh:3}[m[1]];return x.flat()[k]-n.flat()[k]===signed(m[2],m[3])},'chord'],
+ [/its notes sit ([\d, and]+) semitones above the root/g,(m,x)=>same(rising(x).slice(1),m[1].match(/\d+/g).map(Number)),'chord'],
+ [/would put its (third|fifth|seventh) (\d+) semitones? (lower|higher) than this chord/g,(m,x,n)=>{const k={third:1,fifth:2,seventh:3}[m[1]];return rising(x)[k]-rising(n)[k]===signed(m[2],m[3])},'chord'],
  [/note (\d+) would be ([♭♯]?\d), (\d+) semitones? (above|below) the/g,(m,x,n)=>{const from=n.findIndex(e=>e.length===1)+m[1]*1-1;return x[from][0]-n[from][0]===signed(m[3],m[4])},'melody'],
  [/degree \d at (\d+) semitones? above home/g,(m,x)=>x.flat().some(p=>mod(p)===mod(+m[1])),'scale'],
  [/its \d\w\w note is an? [^(,;]*\((\d+) semitones? above home/g,(m,x)=>x.flat().some(p=>mod(p)===mod(+m[1])),'scale'],
@@ -30,6 +30,7 @@ const CLAIMS=[
  [/ sits (\d+) semitones? (above|below) the bass heard/g,(m,x,n)=>{const k=x.findIndex((e,i)=>!same(e,n[i]));return mod(x[k][0]-n[k][0]-signed(m[1],m[2]))===0},'oneChord'],
  [/would have its root (\d+) semitones? above home/g,(m,x,n)=>{const k=x.findIndex((e,i)=>!same(e,n[i]));return mod(x[k][0])===+m[1]},'oneChord'],
 ];
+const rising=x=>x.flat().sort((a,b)=>a-b);
 function width(x){const [a,b]=x.flat();return Math.abs(b-a)}
 // The Roman numerals an option names, or null
 const named=t=>{const x=(t.match(/\(([^)]*–[^)]*)\)/)||[])[1]||t.replace(/^(Major|Minor) | \(m\w+\)$/g,''),parts=x.split('–');return parts.length>1&&parts.every(p=>isWord.test(p))?parts:null};

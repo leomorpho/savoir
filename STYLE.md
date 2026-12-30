@@ -19,6 +19,7 @@ Every concept is built around the thing people usually get wrong. Name that wron
 - Set up a situation where the wrong belief gives a tempting answer, and let the learner fall for it. Then show why it fails.
 - The trap is in the idea, never in the wording. A learner who understands the idea must not be caught by a clever sentence.
 - A wrong choice in a question is something people really believe. Say why it is wrong.
+- Give four choices, close to each other; three only when no fourth is plausible, never two. The question never names or hints at the answer. The limit on settings is for models, not for questions.
 - If nobody gets the idea wrong, it probably does not need a card.
 
 ## When a picture helps

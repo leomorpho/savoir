@@ -30,13 +30,21 @@
     {
       "id": "fund-tonic-3",
       "type": "mcq",
-      "q": "A scale lists notes. What does a key identify as home?",
+      "q": "A scale lists notes. What does naming the key add?",
       "options": [
         "A tonic, the home note",
-        "A fixed loudness"
+        "A fixed loudness",
+        "The note the tune starts on",
+        "The highest note allowed"
       ],
       "answer": 0,
-      "why": "The key C major identifies C as home and major as the setting."
+      "why": "The key C major identifies C as home and major as the setting.",
+      "explanations": [
+        "The key names the home note and its setting, major or minor.",
+        "Loudness is written with dynamics.",
+        "A tune can start on any note of its key.",
+        "A key does not limit the range."
+      ]
     },
     {
       "id": "fund-tonic-4",

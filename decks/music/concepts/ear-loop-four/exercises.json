@@ -704,13 +704,15 @@
       "options": [
         "I–V–vi–IV",
         "vi–IV–I–V",
-        "I–vi–IV–V"
+        "I–vi–IV–V",
+        "I–V–IV–V"
       ],
       "answer": 2,
       "explanations": [
         "I–V–vi–IV would have V (bass on 5) as chord 2; the progression played has vi (bass on 6) there. Same chords in a different order.",
         "vi–IV–I–V would have vi (bass on 6) as chord 1; the progression played has I (bass on 1) there. Same chords in a different order.",
-        "I–vi–IV–V: bass on degrees 1, 6, 4, 5. The bass drops a third to vi, rises to IV, then steps up to V: the 1950s progression."
+        "I–vi–IV–V: bass on degrees 1, 6, 4, 5. The bass drops a third to vi, rises to IV, then steps up to V: the 1950s progression.",
+        "I–V–IV–V would have V (bass on 5) as chord 2; the progression played has vi (bass on 6) there."
       ],
       "id": "ear-loop-four-9",
       "why": "Keep the first heard chord and the tonic distinct when a loop begins away from home."
@@ -781,13 +783,15 @@
       "options": [
         "I–IV–vi–V",
         "I–vi–IV–V",
-        "vi–IV–I–V"
+        "vi–IV–I–V",
+        "I–IV–I–V"
       ],
       "answer": 0,
       "explanations": [
         "I–IV–vi–V: bass on degrees 1, 4, 6, 5. Out to IV, up a third to vi, then a step down to V.",
         "I–vi–IV–V would have vi (bass on 6) as chord 2; the progression played has IV (bass on 4) there. Same chords in a different order.",
-        "vi–IV–I–V would have vi (bass on 6) as chord 1; the progression played has I (bass on 1) there. Same chords in a different order."
+        "vi–IV–I–V would have vi (bass on 6) as chord 1; the progression played has I (bass on 1) there. Same chords in a different order.",
+        "I–IV–I–V would have I (bass on 1) as chord 3; the progression played has vi (bass on 6) there."
       ],
       "id": "ear-loop-four-10",
       "why": "Keep the first heard chord and the tonic distinct when a loop begins away from home."
@@ -858,13 +862,15 @@
       "options": [
         "I–vi–IV–V",
         "I–V–vi–IV",
-        "vi–IV–I–V"
+        "vi–IV–I–V",
+        "I–V–I–IV"
       ],
       "answer": 1,
       "explanations": [
         "I–vi–IV–V would have vi (bass on 6) as chord 2; the progression played has V (bass on 5) there. Same chords in a different order.",
         "I–V–vi–IV: bass on degrees 1, 5, 6, 4. The bass climbs to V, steps up to vi, then drops to IV.",
-        "vi–IV–I–V would have vi (bass on 6) as chord 1; the progression played has I (bass on 1) there. Same chords in a different order."
+        "vi–IV–I–V would have vi (bass on 6) as chord 1; the progression played has I (bass on 1) there. Same chords in a different order.",
+        "I–V–I–IV would have I (bass on 1) as chord 3; the progression played has vi (bass on 6) there."
       ],
       "id": "ear-loop-four-11",
       "why": "Keep the first heard chord and the tonic distinct when a loop begins away from home."
@@ -935,13 +941,15 @@
       "options": [
         "vi–IV–I–V",
         "I–vi–IV–V",
-        "I–IV–vi–V"
+        "I–IV–vi–V",
+        "vi–IV–vi–V"
       ],
       "answer": 0,
       "explanations": [
         "vi–IV–I–V: bass on degrees 6, 4, 1, 5. It starts on the minor chord vi, so the loop begins away from the major home chord.",
         "I–vi–IV–V would have I (bass on 1) as chord 1; the progression played has vi (bass on 6) there. Same chords in a different order.",
-        "I–IV–vi–V would have I (bass on 1) as chord 1; the progression played has vi (bass on 6) there. Same chords in a different order."
+        "I–IV–vi–V would have I (bass on 1) as chord 1; the progression played has vi (bass on 6) there. Same chords in a different order.",
+        "vi–IV–vi–V would have vi (bass on 6) as chord 3; the progression played has I (bass on 1) there."
       ],
       "id": "ear-loop-four-12",
       "why": "Keep the first heard chord and the tonic distinct when a loop begins away from home."

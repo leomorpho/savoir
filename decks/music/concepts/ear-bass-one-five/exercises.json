@@ -42,14 +42,16 @@
       "options": [
         "5 (sol)",
         "4 (fa)",
-        "1 (do)"
+        "1 (do)",
+        "2 (re)"
       ],
       "answer": 2,
       "why": "Degree 1 is where the bass rests: the progression could stop there. Every other degree leans somewhere.",
       "explanations": [
         "5 (sol) sits 7 semitones above the bass heard. It would be the bass of V: strong, pointing back to home.",
         "4 (fa) sits 5 semitones above the bass heard. It would be the bass of IV: open and bright, leaving home.",
-        "1 (do) is the bass of the I chord, 0 semitones above home: home itself, settled."
+        "1 (do) is the bass of the I chord, 0 semitones above home: home itself, settled.",
+        "2 (re) sits 2 semitones above the bass heard, or an octave from there. It would be the bass of ii."
       ],
       "id": "ear-bass-one-five-1"
     },
@@ -89,14 +91,16 @@
       "options": [
         "1 (do)",
         "3 (mi)",
-        "5 (sol)"
+        "5 (sol)",
+        "2 (re)"
       ],
       "answer": 2,
       "why": "Degree 5 is steady but not settled: the bass leans back toward 1, a fifth below.",
       "explanations": [
         "1 (do) sits 7 semitones below the bass heard. It would be the bass of I: home itself, settled.",
         "3 (mi) sits 3 semitones below the bass heard. It would be the bass of iii: a soft chord, heard less often than the rest.",
-        "5 (sol) is the bass of the V chord, 7 semitones above home: strong, pointing back to home."
+        "5 (sol) is the bass of the V chord, 7 semitones above home: strong, pointing back to home.",
+        "2 (re) sits 5 semitones below the bass heard, or an octave from there. It would be the bass of ii."
       ],
       "id": "ear-bass-one-five-2"
     },
@@ -136,14 +140,16 @@
       "options": [
         "4 (fa)",
         "5 (sol)",
-        "1 (do)"
+        "1 (do)",
+        "2 (re)"
       ],
       "answer": 1,
       "why": "Degree 5 is steady but not settled: the bass leans back toward 1, a fifth below.",
       "explanations": [
         "4 (fa) sits 2 semitones below the bass heard. It would be the bass of IV: open and bright, leaving home.",
         "5 (sol) is the bass of the V chord, 7 semitones above home: strong, pointing back to home.",
-        "1 (do) sits 7 semitones below the bass heard. It would be the bass of I: home itself, settled."
+        "1 (do) sits 7 semitones below the bass heard. It would be the bass of I: home itself, settled.",
+        "2 (re) sits 5 semitones below the bass heard, or an octave from there. It would be the bass of ii."
       ],
       "id": "ear-bass-one-five-3"
     },
@@ -183,14 +189,16 @@
       "options": [
         "3 (mi)",
         "1 (do)",
-        "5 (sol)"
+        "5 (sol)",
+        "2 (re)"
       ],
       "answer": 1,
       "why": "Degree 1 is where the bass rests: the progression could stop there. Every other degree leans somewhere.",
       "explanations": [
         "3 (mi) sits 4 semitones above the bass heard. It would be the bass of iii: a soft chord, heard less often than the rest.",
         "1 (do) is the bass of the I chord, 0 semitones above home: home itself, settled.",
-        "5 (sol) sits 7 semitones above the bass heard. It would be the bass of V: strong, pointing back to home."
+        "5 (sol) sits 7 semitones above the bass heard. It would be the bass of V: strong, pointing back to home.",
+        "2 (re) sits 2 semitones above the bass heard, or an octave from there. It would be the bass of ii."
       ],
       "id": "ear-bass-one-five-4"
     },
@@ -224,14 +232,16 @@
       "options": [
         "4 (fa)",
         "1 (do)",
-        "5 (sol)"
+        "5 (sol)",
+        "2 (re)"
       ],
       "answer": 2,
       "why": "Degree 5 is steady but not settled: the bass leans back toward 1, a fifth below.",
       "explanations": [
         "4 (fa) sits 2 semitones below the bass heard. It would be the bass of IV: open and bright, leaving home.",
         "1 (do) sits 7 semitones below the bass heard. It would be the bass of I: home itself, settled.",
-        "5 (sol) is the bass of the V chord, 7 semitones above home: strong, pointing back to home."
+        "5 (sol) is the bass of the V chord, 7 semitones above home: strong, pointing back to home.",
+        "2 (re) sits 5 semitones below the bass heard, or an octave from there. It would be the bass of ii."
       ],
       "id": "ear-bass-one-five-5"
     },
@@ -277,14 +287,16 @@
       "options": [
         "1 (do)",
         "3 (mi)",
-        "5 (sol)"
+        "5 (sol)",
+        "2 (re)"
       ],
       "answer": 0,
       "why": "Degree 1 is where the bass rests: the progression could stop there. Every other degree leans somewhere.",
       "explanations": [
         "1 (do) is the bass of the I chord, 0 semitones above home: home itself, settled.",
         "3 (mi) sits 4 semitones above the bass heard. It would be the bass of iii: a soft chord, heard less often than the rest.",
-        "5 (sol) sits 7 semitones above the bass heard. It would be the bass of V: strong, pointing back to home."
+        "5 (sol) sits 7 semitones above the bass heard. It would be the bass of V: strong, pointing back to home.",
+        "2 (re) sits 2 semitones above the bass heard, or an octave from there. It would be the bass of ii."
       ],
       "id": "ear-bass-one-five-6"
     },
@@ -330,14 +342,16 @@
       "options": [
         "5 (sol)",
         "4 (fa)",
-        "1 (do)"
+        "1 (do)",
+        "2 (re)"
       ],
       "answer": 0,
       "why": "Degree 5 is steady but not settled: the bass leans back toward 1, a fifth below.",
       "explanations": [
         "5 (sol) is the bass of the V chord, 7 semitones above home: strong, pointing back to home.",
         "4 (fa) sits 2 semitones below the bass heard. It would be the bass of IV: open and bright, leaving home.",
-        "1 (do) sits 7 semitones below the bass heard. It would be the bass of I: home itself, settled."
+        "1 (do) sits 7 semitones below the bass heard. It would be the bass of I: home itself, settled.",
+        "2 (re) sits 5 semitones below the bass heard, or an octave from there. It would be the bass of ii."
       ],
       "id": "ear-bass-one-five-7"
     },
@@ -383,14 +397,16 @@
       "options": [
         "5 (sol)",
         "3 (mi)",
-        "1 (do)"
+        "1 (do)",
+        "2 (re)"
       ],
       "answer": 2,
       "why": "Degree 1 is where the bass rests: the progression could stop there. Every other degree leans somewhere.",
       "explanations": [
         "5 (sol) sits 7 semitones above the bass heard. It would be the bass of V: strong, pointing back to home.",
         "3 (mi) sits 4 semitones above the bass heard. It would be the bass of iii: a soft chord, heard less often than the rest.",
-        "1 (do) is the bass of the I chord, 0 semitones above home: home itself, settled."
+        "1 (do) is the bass of the I chord, 0 semitones above home: home itself, settled.",
+        "2 (re) sits 2 semitones above the bass heard, or an octave from there. It would be the bass of ii."
       ],
       "id": "ear-bass-one-five-8"
     },
@@ -436,14 +452,16 @@
       "options": [
         "4 (fa)",
         "1 (do)",
-        "5 (sol)"
+        "5 (sol)",
+        "2 (re)"
       ],
       "answer": 2,
       "why": "Degree 5 is steady but not settled: the bass leans back toward 1, a fifth below.",
       "explanations": [
         "4 (fa) sits 2 semitones below the bass heard. It would be the bass of IV: open and bright, leaving home.",
         "1 (do) sits 7 semitones below the bass heard. It would be the bass of I: home itself, settled.",
-        "5 (sol) is the bass of the V chord, 7 semitones above home: strong, pointing back to home."
+        "5 (sol) is the bass of the V chord, 7 semitones above home: strong, pointing back to home.",
+        "2 (re) sits 5 semitones below the bass heard, or an octave from there. It would be the bass of ii."
       ],
       "id": "ear-bass-one-five-9"
     },
@@ -495,14 +513,16 @@
       "options": [
         "3 (mi)",
         "5 (sol)",
-        "1 (do)"
+        "1 (do)",
+        "2 (re)"
       ],
       "answer": 2,
       "why": "Degree 1 is where the bass rests: the progression could stop there. Every other degree leans somewhere.",
       "explanations": [
         "3 (mi) sits 4 semitones above the bass heard. It would be the bass of iii: a soft chord, heard less often than the rest.",
         "5 (sol) sits 7 semitones above the bass heard. It would be the bass of V: strong, pointing back to home.",
-        "1 (do) is the bass of the I chord, 0 semitones above home: home itself, settled."
+        "1 (do) is the bass of the I chord, 0 semitones above home: home itself, settled.",
+        "2 (re) sits 2 semitones above the bass heard, or an octave from there. It would be the bass of ii."
       ],
       "id": "ear-bass-one-five-10"
     },
@@ -548,14 +568,16 @@
       "options": [
         "4 (fa)",
         "1 (do)",
-        "5 (sol)"
+        "5 (sol)",
+        "2 (re)"
       ],
       "answer": 2,
       "why": "Degree 5 is steady but not settled: the bass leans back toward 1, a fifth below.",
       "explanations": [
         "4 (fa) sits 2 semitones below the bass heard. It would be the bass of IV: open and bright, leaving home.",
         "1 (do) sits 7 semitones below the bass heard. It would be the bass of I: home itself, settled.",
-        "5 (sol) is the bass of the V chord, 7 semitones above home: strong, pointing back to home."
+        "5 (sol) is the bass of the V chord, 7 semitones above home: strong, pointing back to home.",
+        "2 (re) sits 5 semitones below the bass heard, or an octave from there. It would be the bass of ii."
       ],
       "id": "ear-bass-one-five-11"
     },
@@ -601,14 +623,16 @@
       "options": [
         "3 (mi)",
         "1 (do)",
-        "5 (sol)"
+        "5 (sol)",
+        "2 (re)"
       ],
       "answer": 1,
       "why": "Degree 1 is where the bass rests: the progression could stop there. Every other degree leans somewhere.",
       "explanations": [
         "3 (mi) sits 4 semitones above the bass heard. It would be the bass of iii: a soft chord, heard less often than the rest.",
         "1 (do) is the bass of the I chord, 0 semitones above home: home itself, settled.",
-        "5 (sol) sits 7 semitones above the bass heard. It would be the bass of V: strong, pointing back to home."
+        "5 (sol) sits 7 semitones above the bass heard. It would be the bass of V: strong, pointing back to home.",
+        "2 (re) sits 2 semitones above the bass heard, or an octave from there. It would be the bass of ii."
       ],
       "id": "ear-bass-one-five-12"
     }

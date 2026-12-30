@@ -144,7 +144,7 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.35
       },
       "options": [
@@ -333,7 +333,7 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.35
       },
       "options": [
@@ -524,7 +524,7 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.35
       },
       "options": [
@@ -713,7 +713,7 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.35
       },
       "options": [
@@ -941,7 +941,7 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.35
       },
       "options": [
@@ -1482,14 +1482,16 @@
       "options": [
         "Minor 6th",
         "Minor 7th",
-        "Major 6th"
+        "Major 6th",
+        "Major 7th"
       ],
       "answer": 2,
       "why": "Both are wide, but the major 6th is warmer and sweeter, the minor 6th darker and more yearning.",
       "explanations": [
         "Minor 6th is 1 semitone narrower than the interval played. It would sound wide and yearning.",
         "Minor 7th is 1 semitone wider than the interval played. It would sound wide and bluesy.",
-        "Major 6th, 9 semitones up. A wide leap with a warm, sweet top note: do to la, an octave minus a minor 3rd."
+        "Major 6th, 9 semitones up. A wide leap with a warm, sweet top note: do to la, an octave minus a minor 3rd.",
+        "Major 7th is 2 semitones wider than the interval played. It would sound wide and sharp, leaning toward the octave."
       ],
       "id": "ear-interval-middle-intervals-40"
     },
@@ -1554,14 +1556,16 @@
       "options": [
         "Perfect 5th",
         "Tritone",
-        "Minor 6th"
+        "Minor 6th",
+        "Major 6th"
       ],
       "answer": 0,
       "why": "A perfect 5th is hollow and rock-steady; the tritone, one semitone narrower, is the tense one.",
       "explanations": [
         "Perfect 5th, 7 semitones up. A wide, hollow, rock-steady leap: do to sol, five scale notes counting the start.",
         "Tritone is 1 semitone narrower than the interval played. It would sound unsettled, neither a 4th nor a 5th.",
-        "Minor 6th is 1 semitone wider than the interval played. It would sound wide and yearning."
+        "Minor 6th is 1 semitone wider than the interval played. It would sound wide and yearning.",
+        "Major 6th is 2 semitones wider than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-middle-intervals-42"
     },
@@ -1657,7 +1661,7 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.35
       },
       "options": [

@@ -32,14 +32,16 @@
       "options": [
         "Perfect 4th",
         "Tritone",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Major 3rd"
       ],
       "answer": 0,
       "why": "A perfect 4th is open and steady and comes to rest; a tritone, one semitone wider, hangs and leans instead of settling.",
       "explanations": [
         "Perfect 4th, 5 semitones up. An open, steady leap that rests: do to fa, four scale notes counting the start.",
         "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging and leaning instead of resting.",
-        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong."
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong.",
+        "Major 3rd is 1 semitone narrower than the interval played. It would sound bright and open."
       ],
       "id": "ear-interval-fourth-fifth-1"
     },
@@ -67,14 +69,16 @@
       "options": [
         "Perfect 5th",
         "Tritone",
-        "Perfect 4th"
+        "Perfect 4th",
+        "Minor 6th"
       ],
       "answer": 0,
       "why": "The perfect 5th is hollow and strong; the perfect 4th is open and steady. Count the semitones: 7 against 5.",
       "explanations": [
         "Perfect 5th, 7 semitones up. A wide, hollow, rock-steady leap: do to sol, five scale notes counting the start.",
         "Tritone is 1 semitone narrower than the interval played. It would sound unsettled, hanging and leaning instead of resting.",
-        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady."
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady.",
+        "Minor 6th is 1 semitone wider than the interval played. It would sound wide and yearning."
       ],
       "id": "ear-interval-fourth-fifth-2"
     },
@@ -102,14 +106,16 @@
       "options": [
         "Tritone",
         "Perfect 4th",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Major 3rd"
       ],
       "answer": 1,
       "why": "A perfect 4th is open and steady and comes to rest; a tritone, one semitone wider, hangs and leans instead of settling.",
       "explanations": [
         "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging and leaning instead of resting.",
         "Perfect 4th, 5 semitones up. An open, steady leap that rests: do to fa, four scale notes counting the start.",
-        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong."
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong.",
+        "Major 3rd is 1 semitone narrower than the interval played. It would sound bright and open."
       ],
       "id": "ear-interval-fourth-fifth-3"
     },
@@ -131,20 +137,22 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.35
       },
       "options": [
         "Perfect 5th",
         "Perfect 4th",
-        "Tritone"
+        "Tritone",
+        "Minor 6th"
       ],
       "answer": 0,
       "why": "The perfect 5th is hollow and strong; the perfect 4th is open and steady. Count the semitones: 7 against 5.",
       "explanations": [
         "Perfect 5th, 7 semitones up. A wide, hollow, rock-steady leap: do to sol, five scale notes counting the start.",
         "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady.",
-        "Tritone is 1 semitone narrower than the interval played. It would sound unsettled, hanging and leaning instead of resting."
+        "Tritone is 1 semitone narrower than the interval played. It would sound unsettled, hanging and leaning instead of resting.",
+        "Minor 6th is 1 semitone wider than the interval played. It would sound wide and yearning."
       ],
       "id": "ear-interval-fourth-fifth-4"
     },
@@ -172,14 +180,16 @@
       "options": [
         "Tritone",
         "Perfect 4th",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Major 3rd"
       ],
       "answer": 1,
       "why": "A perfect 4th is open and steady and comes to rest; a tritone, one semitone wider, hangs and leans instead of settling.",
       "explanations": [
         "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging and leaning instead of resting.",
         "Perfect 4th, 5 semitones up. An open, steady leap that rests: do to fa, four scale notes counting the start.",
-        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong."
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong.",
+        "Major 3rd is 1 semitone narrower than the interval played. It would sound bright and open."
       ],
       "id": "ear-interval-fourth-fifth-5"
     },
@@ -207,14 +217,16 @@
       "options": [
         "Perfect 4th",
         "Perfect 5th",
-        "Tritone"
+        "Tritone",
+        "Minor 6th"
       ],
       "answer": 1,
       "why": "The perfect 5th is hollow and strong; the perfect 4th is open and steady. Count the semitones: 7 against 5.",
       "explanations": [
         "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady.",
         "Perfect 5th, 7 semitones up. A wide, hollow, rock-steady leap: do to sol, five scale notes counting the start.",
-        "Tritone is 1 semitone narrower than the interval played. It would sound unsettled, hanging and leaning instead of resting."
+        "Tritone is 1 semitone narrower than the interval played. It would sound unsettled, hanging and leaning instead of resting.",
+        "Minor 6th is 1 semitone wider than the interval played. It would sound wide and yearning."
       ],
       "id": "ear-interval-fourth-fifth-6"
     },
@@ -242,14 +254,16 @@
       "options": [
         "Perfect 4th",
         "Perfect 5th",
-        "Tritone"
+        "Tritone",
+        "Major 3rd"
       ],
       "answer": 0,
       "why": "A perfect 4th is open and steady and comes to rest; a tritone, one semitone wider, hangs and leans instead of settling.",
       "explanations": [
         "Perfect 4th, 5 semitones up. An open, steady leap that rests: do to fa, four scale notes counting the start.",
         "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong.",
-        "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging and leaning instead of resting."
+        "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging and leaning instead of resting.",
+        "Major 3rd is 1 semitone narrower than the interval played. It would sound bright and open."
       ],
       "id": "ear-interval-fourth-fifth-7"
     },
@@ -277,14 +291,16 @@
       "options": [
         "Perfect 4th",
         "Perfect 5th",
-        "Tritone"
+        "Tritone",
+        "Minor 6th"
       ],
       "answer": 1,
       "why": "The perfect 5th is hollow and strong; the perfect 4th is open and steady. Count the semitones: 7 against 5.",
       "explanations": [
         "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady.",
         "Perfect 5th, 7 semitones up. A wide, hollow, rock-steady leap: do to sol, five scale notes counting the start.",
-        "Tritone is 1 semitone narrower than the interval played. It would sound unsettled, hanging and leaning instead of resting."
+        "Tritone is 1 semitone narrower than the interval played. It would sound unsettled, hanging and leaning instead of resting.",
+        "Minor 6th is 1 semitone wider than the interval played. It would sound wide and yearning."
       ],
       "id": "ear-interval-fourth-fifth-8"
     },
@@ -306,20 +322,22 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.35
       },
       "options": [
         "Perfect 4th",
         "Tritone",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Major 3rd"
       ],
       "answer": 0,
       "why": "A perfect 4th is open and steady and comes to rest; a tritone, one semitone wider, hangs and leans instead of settling.",
       "explanations": [
         "Perfect 4th, 5 semitones up. An open, steady leap that rests: do to fa, four scale notes counting the start.",
         "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging and leaning instead of resting.",
-        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong."
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong.",
+        "Major 3rd is 1 semitone narrower than the interval played. It would sound bright and open."
       ],
       "id": "ear-interval-fourth-fifth-9"
     },
@@ -347,14 +365,16 @@
       "options": [
         "Tritone",
         "Perfect 4th",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Minor 6th"
       ],
       "answer": 2,
       "why": "The perfect 5th is hollow and strong; the perfect 4th is open and steady. Count the semitones: 7 against 5.",
       "explanations": [
         "Tritone is 1 semitone narrower than the interval played. It would sound unsettled, hanging and leaning instead of resting.",
         "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady.",
-        "Perfect 5th, 7 semitones up. A wide, hollow, rock-steady leap: do to sol, five scale notes counting the start."
+        "Perfect 5th, 7 semitones up. A wide, hollow, rock-steady leap: do to sol, five scale notes counting the start.",
+        "Minor 6th is 1 semitone wider than the interval played. It would sound wide and yearning."
       ],
       "id": "ear-interval-fourth-fifth-10"
     },
@@ -382,14 +402,16 @@
       "options": [
         "Perfect 4th",
         "Tritone",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Major 3rd"
       ],
       "answer": 0,
       "why": "A perfect 4th is open and steady and comes to rest; a tritone, one semitone wider, hangs and leans instead of settling.",
       "explanations": [
         "Perfect 4th, 5 semitones up. An open, steady leap that rests: do to fa, four scale notes counting the start.",
         "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging and leaning instead of resting.",
-        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong."
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong.",
+        "Major 3rd is 1 semitone narrower than the interval played. It would sound bright and open."
       ],
       "id": "ear-interval-fourth-fifth-11"
     },
@@ -417,14 +439,16 @@
       "options": [
         "Perfect 5th",
         "Tritone",
-        "Perfect 4th"
+        "Perfect 4th",
+        "Minor 6th"
       ],
       "answer": 0,
       "why": "The perfect 5th is hollow and strong; the perfect 4th is open and steady. Count the semitones: 7 against 5.",
       "explanations": [
         "Perfect 5th, 7 semitones up. A wide, hollow, rock-steady leap: do to sol, five scale notes counting the start.",
         "Tritone is 1 semitone narrower than the interval played. It would sound unsettled, hanging and leaning instead of resting.",
-        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady."
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady.",
+        "Minor 6th is 1 semitone wider than the interval played. It would sound wide and yearning."
       ],
       "id": "ear-interval-fourth-fifth-12"
     },
@@ -452,14 +476,16 @@
       "options": [
         "Major 3rd",
         "Perfect 4th",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Tritone"
       ],
       "answer": 1,
       "why": "The perfect 4th sounds open and steady, a step short of a fifth; the major 3rd sounds bright and open. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Major 3rd is 1 semitone narrower than the interval played. It would sound bright and open. The classic one-semitone slip.",
         "Perfect 4th, 5 semitones down. It sounds open and steady, a step short of a fifth.",
-        "Perfect 5th is 2 semitones wider than the interval played. It would sound strong, hollow and stable."
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound strong, hollow and stable.",
+        "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging and leaning instead of resting."
       ],
       "id": "ear-interval-fourth-fifth-13"
     },
@@ -487,14 +513,16 @@
       "options": [
         "Major 3rd",
         "Perfect 4th",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Minor 6th"
       ],
       "answer": 2,
       "why": "The perfect 5th sounds strong, hollow and stable; the perfect 4th sounds open and steady, a step short of a fifth. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Major 3rd is 3 semitones narrower than the interval played. It would sound bright and open.",
         "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady, a step short of a fifth.",
-        "Perfect 5th, 7 semitones down. It sounds strong, hollow and stable."
+        "Perfect 5th, 7 semitones down. It sounds strong, hollow and stable.",
+        "Minor 6th is 1 semitone wider than the interval played. It would sound wide and yearning."
       ],
       "id": "ear-interval-fourth-fifth-14"
     },
@@ -522,14 +550,16 @@
       "options": [
         "Perfect 5th",
         "Major 3rd",
-        "Perfect 4th"
+        "Perfect 4th",
+        "Minor 6th"
       ],
       "answer": 0,
       "why": "The perfect 5th sounds strong, hollow and stable; the perfect 4th sounds open and steady, a step short of a fifth. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Perfect 5th, 7 semitones down. It sounds strong, hollow and stable.",
         "Major 3rd is 3 semitones narrower than the interval played. It would sound bright and open.",
-        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady, a step short of a fifth."
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady, a step short of a fifth.",
+        "Minor 6th is 1 semitone wider than the interval played. It would sound wide and yearning."
       ],
       "id": "ear-interval-fourth-fifth-15"
     },
@@ -551,20 +581,22 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.35
       },
       "options": [
         "Major 3rd",
         "Perfect 5th",
-        "Perfect 4th"
+        "Perfect 4th",
+        "Tritone"
       ],
       "answer": 2,
       "why": "The perfect 4th sounds open and steady, a step short of a fifth; the major 3rd sounds bright and open. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Major 3rd is 1 semitone narrower than the interval played. It would sound bright and open. The classic one-semitone slip.",
         "Perfect 5th is 2 semitones wider than the interval played. It would sound strong, hollow and stable.",
-        "Perfect 4th, 5 semitones down. It sounds open and steady, a step short of a fifth."
+        "Perfect 4th, 5 semitones down. It sounds open and steady, a step short of a fifth.",
+        "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging and leaning instead of resting."
       ],
       "id": "ear-interval-fourth-fifth-16"
     },
@@ -592,14 +624,16 @@
       "options": [
         "Major 3rd",
         "Perfect 5th",
-        "Perfect 4th"
+        "Perfect 4th",
+        "Minor 6th"
       ],
       "answer": 1,
       "why": "The perfect 5th sounds strong, hollow and stable; the perfect 4th sounds open and steady, a step short of a fifth. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Major 3rd is 3 semitones narrower than the interval played. It would sound bright and open.",
         "Perfect 5th, 7 semitones down. It sounds strong, hollow and stable.",
-        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady, a step short of a fifth."
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady, a step short of a fifth.",
+        "Minor 6th is 1 semitone wider than the interval played. It would sound wide and yearning."
       ],
       "id": "ear-interval-fourth-fifth-17"
     },
@@ -627,14 +661,16 @@
       "options": [
         "Perfect 4th",
         "Major 3rd",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Tritone"
       ],
       "answer": 0,
       "why": "The perfect 4th sounds open and steady, a step short of a fifth; the major 3rd sounds bright and open. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Perfect 4th, 5 semitones down. It sounds open and steady, a step short of a fifth.",
         "Major 3rd is 1 semitone narrower than the interval played. It would sound bright and open. The classic one-semitone slip.",
-        "Perfect 5th is 2 semitones wider than the interval played. It would sound strong, hollow and stable."
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound strong, hollow and stable.",
+        "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging and leaning instead of resting."
       ],
       "id": "ear-interval-fourth-fifth-18"
     },
@@ -662,14 +698,16 @@
       "options": [
         "Perfect 5th",
         "Major 3rd",
-        "Perfect 4th"
+        "Perfect 4th",
+        "Minor 6th"
       ],
       "answer": 0,
       "why": "The perfect 5th sounds strong, hollow and stable; the perfect 4th sounds open and steady, a step short of a fifth. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Perfect 5th, 7 semitones down. It sounds strong, hollow and stable.",
         "Major 3rd is 3 semitones narrower than the interval played. It would sound bright and open.",
-        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady, a step short of a fifth."
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady, a step short of a fifth.",
+        "Minor 6th is 1 semitone wider than the interval played. It would sound wide and yearning."
       ],
       "id": "ear-interval-fourth-fifth-20"
     },
@@ -697,14 +735,16 @@
       "options": [
         "Major 3rd",
         "Perfect 5th",
-        "Perfect 4th"
+        "Perfect 4th",
+        "Tritone"
       ],
       "answer": 2,
       "why": "The perfect 4th sounds open and steady, a step short of a fifth; the major 3rd sounds bright and open. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Major 3rd is 1 semitone narrower than the interval played. It would sound bright and open. The classic one-semitone slip.",
         "Perfect 5th is 2 semitones wider than the interval played. It would sound strong, hollow and stable.",
-        "Perfect 4th, 5 semitones down. It sounds open and steady, a step short of a fifth."
+        "Perfect 4th, 5 semitones down. It sounds open and steady, a step short of a fifth.",
+        "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging and leaning instead of resting."
       ],
       "id": "ear-interval-fourth-fifth-21"
     },
@@ -726,20 +766,22 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.35
       },
       "options": [
         "Major 3rd",
         "Perfect 5th",
-        "Perfect 4th"
+        "Perfect 4th",
+        "Minor 6th"
       ],
       "answer": 1,
       "why": "The perfect 5th sounds strong, hollow and stable; the perfect 4th sounds open and steady, a step short of a fifth. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Major 3rd is 3 semitones narrower than the interval played. It would sound bright and open.",
         "Perfect 5th, 7 semitones down. It sounds strong, hollow and stable.",
-        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady, a step short of a fifth."
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady, a step short of a fifth.",
+        "Minor 6th is 1 semitone wider than the interval played. It would sound wide and yearning."
       ],
       "id": "ear-interval-fourth-fifth-22"
     },
@@ -764,14 +806,16 @@
       "options": [
         "Major 3rd",
         "Perfect 4th",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Tritone"
       ],
       "answer": 1,
       "why": "The perfect 4th sounds open and slightly hollow, steady but less solid than a fifth; the major 3rd sounds smooth, sweet and bright. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Major 3rd is 1 semitone narrower than the interval played. It would sound smooth, sweet and bright. The classic one-semitone slip.",
         "Perfect 4th, 5 semitones apart, sounded together. It sounds open and slightly hollow, steady but less solid than a fifth.",
-        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong, the most solid blend after the octave."
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong, the most solid blend after the octave.",
+        "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging and leaning instead of resting."
       ],
       "id": "ear-interval-fourth-fifth-23"
     },
@@ -796,14 +840,16 @@
       "options": [
         "Perfect 5th",
         "Major 3rd",
-        "Perfect 4th"
+        "Perfect 4th",
+        "Minor 6th"
       ],
       "answer": 0,
       "why": "The perfect 5th sounds hollow and strong, the most solid blend after the octave; the perfect 4th sounds open and slightly hollow, steady but less solid than a fifth. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Perfect 5th, 7 semitones apart, sounded together. It sounds hollow and strong, the most solid blend after the octave.",
         "Major 3rd is 3 semitones narrower than the interval played. It would sound smooth, sweet and bright.",
-        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and slightly hollow, steady but less solid than a fifth."
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and slightly hollow, steady but less solid than a fifth.",
+        "Minor 6th is 1 semitone wider than the interval played. It would sound wide and yearning."
       ],
       "id": "ear-interval-fourth-fifth-24"
     },
@@ -828,14 +874,16 @@
       "options": [
         "Major 3rd",
         "Perfect 4th",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Minor 6th"
       ],
       "answer": 2,
       "why": "The perfect 5th sounds hollow and strong, the most solid blend after the octave; the perfect 4th sounds open and slightly hollow, steady but less solid than a fifth. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Major 3rd is 3 semitones narrower than the interval played. It would sound smooth, sweet and bright.",
         "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and slightly hollow, steady but less solid than a fifth.",
-        "Perfect 5th, 7 semitones apart, sounded together. It sounds hollow and strong, the most solid blend after the octave."
+        "Perfect 5th, 7 semitones apart, sounded together. It sounds hollow and strong, the most solid blend after the octave.",
+        "Minor 6th is 1 semitone wider than the interval played. It would sound wide and yearning."
       ],
       "id": "ear-interval-fourth-fifth-25"
     },
@@ -860,14 +908,16 @@
       "options": [
         "Major 3rd",
         "Perfect 4th",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Tritone"
       ],
       "answer": 1,
       "why": "The perfect 4th sounds open and slightly hollow, steady but less solid than a fifth; the major 3rd sounds smooth, sweet and bright. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Major 3rd is 1 semitone narrower than the interval played. It would sound smooth, sweet and bright. The classic one-semitone slip.",
         "Perfect 4th, 5 semitones apart, sounded together. It sounds open and slightly hollow, steady but less solid than a fifth.",
-        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong, the most solid blend after the octave."
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong, the most solid blend after the octave.",
+        "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging and leaning instead of resting."
       ],
       "id": "ear-interval-fourth-fifth-26"
     },
@@ -892,14 +942,16 @@
       "options": [
         "Major 3rd",
         "Perfect 4th",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Minor 6th"
       ],
       "answer": 2,
       "why": "The perfect 5th sounds hollow and strong, the most solid blend after the octave; the perfect 4th sounds open and slightly hollow, steady but less solid than a fifth. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Major 3rd is 3 semitones narrower than the interval played. It would sound smooth, sweet and bright.",
         "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and slightly hollow, steady but less solid than a fifth.",
-        "Perfect 5th, 7 semitones apart, sounded together. It sounds hollow and strong, the most solid blend after the octave."
+        "Perfect 5th, 7 semitones apart, sounded together. It sounds hollow and strong, the most solid blend after the octave.",
+        "Minor 6th is 1 semitone wider than the interval played. It would sound wide and yearning."
       ],
       "id": "ear-interval-fourth-fifth-27"
     },
@@ -924,14 +976,16 @@
       "options": [
         "Perfect 4th",
         "Major 3rd",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Tritone"
       ],
       "answer": 0,
       "why": "The perfect 4th sounds open and slightly hollow, steady but less solid than a fifth; the major 3rd sounds smooth, sweet and bright. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Perfect 4th, 5 semitones apart, sounded together. It sounds open and slightly hollow, steady but less solid than a fifth.",
         "Major 3rd is 1 semitone narrower than the interval played. It would sound smooth, sweet and bright. The classic one-semitone slip.",
-        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong, the most solid blend after the octave."
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong, the most solid blend after the octave.",
+        "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging and leaning instead of resting."
       ],
       "id": "ear-interval-fourth-fifth-28"
     },
@@ -956,14 +1010,16 @@
       "options": [
         "Major 3rd",
         "Perfect 5th",
-        "Perfect 4th"
+        "Perfect 4th",
+        "Tritone"
       ],
       "answer": 2,
       "why": "The perfect 4th sounds open and slightly hollow, steady but less solid than a fifth; the major 3rd sounds smooth, sweet and bright. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Major 3rd is 1 semitone narrower than the interval played. It would sound smooth, sweet and bright. The classic one-semitone slip.",
         "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong, the most solid blend after the octave.",
-        "Perfect 4th, 5 semitones apart, sounded together. It sounds open and slightly hollow, steady but less solid than a fifth."
+        "Perfect 4th, 5 semitones apart, sounded together. It sounds open and slightly hollow, steady but less solid than a fifth.",
+        "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging and leaning instead of resting."
       ],
       "id": "ear-interval-fourth-fifth-29"
     },
@@ -988,14 +1044,16 @@
       "options": [
         "Major 3rd",
         "Perfect 4th",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Tritone"
       ],
       "answer": 1,
       "why": "The perfect 4th sounds open and slightly hollow, steady but less solid than a fifth; the major 3rd sounds smooth, sweet and bright. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Major 3rd is 1 semitone narrower than the interval played. It would sound smooth, sweet and bright. The classic one-semitone slip.",
         "Perfect 4th, 5 semitones apart, sounded together. It sounds open and slightly hollow, steady but less solid than a fifth.",
-        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong, the most solid blend after the octave."
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong, the most solid blend after the octave.",
+        "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging and leaning instead of resting."
       ],
       "id": "ear-interval-fourth-fifth-31"
     },
@@ -1020,14 +1078,16 @@
       "options": [
         "Perfect 5th",
         "Major 3rd",
-        "Perfect 4th"
+        "Perfect 4th",
+        "Minor 6th"
       ],
       "answer": 0,
       "why": "The perfect 5th sounds hollow and strong, the most solid blend after the octave; the perfect 4th sounds open and slightly hollow, steady but less solid than a fifth. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Perfect 5th, 7 semitones apart, sounded together. It sounds hollow and strong, the most solid blend after the octave.",
         "Major 3rd is 3 semitones narrower than the interval played. It would sound smooth, sweet and bright.",
-        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and slightly hollow, steady but less solid than a fifth."
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and slightly hollow, steady but less solid than a fifth.",
+        "Minor 6th is 1 semitone wider than the interval played. It would sound wide and yearning."
       ],
       "id": "ear-interval-fourth-fifth-32"
     }

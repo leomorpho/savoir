@@ -48,14 +48,16 @@
       "options": [
         "Harmonic minor",
         "Natural minor",
-        "Major"
+        "Major",
+        "Melodic minor"
       ],
       "answer": 1,
       "why": "The step into home is a whole step: 7 sits 10 semitones above home and drifts up with no sharp pull.",
       "explanations": [
         "Harmonic minor would put degree 7 at 11 semitones above home (here it is 10, a semitone lower).",
         "Natural minor: the 3rd, 6th and 7th sit at 3, 8 and 10 semitones above home: darker, with a whole step under the top.",
-        "Major would put degree 3 at 4 semitones above home (here it is 3, a semitone lower) and degree 6 at 9 semitones above home (here it is 8, a semitone lower) and degree 7 at 11 semitones above home (here it is 10, a semitone lower)."
+        "Major would put degree 3 at 4 semitones above home (here it is 3, a semitone lower) and degree 6 at 9 semitones above home (here it is 8, a semitone lower) and degree 7 at 11 semitones above home (here it is 10, a semitone lower).",
+        "Melodic minor would put degree 6 at 9 semitones above home (here it is 8) and degree 7 at 11 semitones above home (here it is 10)."
       ],
       "id": "ear-degree-minor-seventh-1"
     },
@@ -101,14 +103,16 @@
       "options": [
         "Natural minor",
         "Major",
-        "Harmonic minor"
+        "Harmonic minor",
+        "Melodic minor"
       ],
       "answer": 2,
       "why": "The 7th is raised to 11 semitones above home, a half step under it, with an exotic 3-semitone gap from the 6th; it pulls up into home.",
       "explanations": [
         "Natural minor would put degree 7 at 10 semitones above home (here it is 11, a semitone higher).",
         "Major would put degree 3 at 4 semitones above home (here it is 3, a semitone lower) and degree 6 at 9 semitones above home (here it is 8, a semitone lower).",
-        "Harmonic minor: a minor scale whose 7th is raised to 11 semitones above home, leaving a 3-semitone gap from the 6th."
+        "Harmonic minor: a minor scale whose 7th is raised to 11 semitones above home, leaving a 3-semitone gap from the 6th.",
+        "Melodic minor would put degree 6 at 9 semitones above home (here it is 8)."
       ],
       "id": "ear-degree-minor-seventh-2"
     },
@@ -236,14 +240,16 @@
       "options": [
         "Natural minor",
         "Major",
-        "Harmonic minor"
+        "Harmonic minor",
+        "Melodic minor"
       ],
       "answer": 2,
       "why": "Coming down, a half step leaves home and then a wide 3-semitone gap follows.",
       "explanations": [
         "Natural minor would put degree 7 at 10 semitones above home (here it is 11, a semitone higher).",
         "Major would put degree 3 at 4 semitones above home (here it is 3, a semitone lower) and degree 6 at 9 semitones above home (here it is 8, a semitone lower).",
-        "Harmonic minor: a minor scale whose 7th is raised to 11 semitones above home, leaving a 3-semitone gap from the 6th."
+        "Harmonic minor: a minor scale whose 7th is raised to 11 semitones above home, leaving a 3-semitone gap from the 6th.",
+        "Melodic minor would put degree 6 at 9 semitones above home (here it is 8)."
       ],
       "id": "ear-degree-minor-seventh-5"
     },
@@ -289,14 +295,16 @@
       "options": [
         "Natural minor",
         "Harmonic minor",
-        "Major"
+        "Major",
+        "Melodic minor"
       ],
       "answer": 0,
       "why": "The step into home is a whole step: 7 sits 10 semitones above home and drifts up with no sharp pull.",
       "explanations": [
         "Natural minor: the 3rd, 6th and 7th sit at 3, 8 and 10 semitones above home: darker, with a whole step under the top.",
         "Harmonic minor would put degree 7 at 11 semitones above home (here it is 10, a semitone lower).",
-        "Major would put degree 3 at 4 semitones above home (here it is 3, a semitone lower) and degree 6 at 9 semitones above home (here it is 8, a semitone lower) and degree 7 at 11 semitones above home (here it is 10, a semitone lower)."
+        "Major would put degree 3 at 4 semitones above home (here it is 3, a semitone lower) and degree 6 at 9 semitones above home (here it is 8, a semitone lower) and degree 7 at 11 semitones above home (here it is 10, a semitone lower).",
+        "Melodic minor would put degree 6 at 9 semitones above home (here it is 8) and degree 7 at 11 semitones above home (here it is 10)."
       ],
       "id": "ear-degree-minor-seventh-6"
     },
@@ -342,14 +350,16 @@
       "options": [
         "Natural minor",
         "Harmonic minor",
-        "Major"
+        "Major",
+        "Melodic minor"
       ],
       "answer": 1,
       "why": "The 7th is raised to 11 semitones above home, a half step under it, with an exotic 3-semitone gap from the 6th; it pulls up into home.",
       "explanations": [
         "Natural minor would put degree 7 at 10 semitones above home (here it is 11, a semitone higher).",
         "Harmonic minor: a minor scale whose 7th is raised to 11 semitones above home, leaving a 3-semitone gap from the 6th.",
-        "Major would put degree 3 at 4 semitones above home (here it is 3, a semitone lower) and degree 6 at 9 semitones above home (here it is 8, a semitone lower)."
+        "Major would put degree 3 at 4 semitones above home (here it is 3, a semitone lower) and degree 6 at 9 semitones above home (here it is 8, a semitone lower).",
+        "Melodic minor would put degree 6 at 9 semitones above home (here it is 8)."
       ],
       "id": "ear-degree-minor-seventh-7"
     },
@@ -471,14 +481,16 @@
       "options": [
         "Harmonic minor",
         "Natural minor",
-        "Major"
+        "Major",
+        "Melodic minor"
       ],
       "answer": 1,
       "why": "Coming down, the first step from home is a whole step: the 7th sits 2 semitones under home.",
       "explanations": [
         "Harmonic minor would put degree 7 at 11 semitones above home (here it is 10, a semitone lower).",
         "Natural minor: the 3rd, 6th and 7th sit at 3, 8 and 10 semitones above home: darker, with a whole step under the top.",
-        "Major would put degree 3 at 4 semitones above home (here it is 3, a semitone lower) and degree 6 at 9 semitones above home (here it is 8, a semitone lower) and degree 7 at 11 semitones above home (here it is 10, a semitone lower)."
+        "Major would put degree 3 at 4 semitones above home (here it is 3, a semitone lower) and degree 6 at 9 semitones above home (here it is 8, a semitone lower) and degree 7 at 11 semitones above home (here it is 10, a semitone lower).",
+        "Melodic minor would put degree 6 at 9 semitones above home (here it is 8) and degree 7 at 11 semitones above home (here it is 10)."
       ],
       "id": "ear-degree-minor-seventh-10"
     },

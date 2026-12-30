@@ -12,21 +12,37 @@
       "q": "Natural minor follows W H W W H W W: whole and half steps. Which list gives A natural minor?",
       "options": [
         "A B C D E F G",
-        "A B C♯ D E F♯ G♯"
+        "A B C♯ D E F♯ G♯",
+        "A B C D E F G♯",
+        "A B C D E F♯ G"
       ],
       "answer": 0,
-      "why": "A natural minor uses the white keys from A to the next A."
+      "why": "A natural minor uses the white keys from A to the next A.",
+      "explanations": [
+        "Half steps fall between 2–3 and 5–6.",
+        "That is A major.",
+        "The raised G♯ makes it A harmonic minor.",
+        "The raised F♯ makes it A Dorian."
+      ]
     },
     {
       "id": "fund-minor-scale-2",
       "type": "mcq",
-      "q": "Compare C major (C D E F G A B) with C natural minor (C D E♭ F G A♭ B♭). Which numbered notes are lower?",
+      "q": "C major is C D E F G A B. Which degrees are lower in C natural minor?",
       "options": [
         "3, 6 and 7",
-        "3 and 7 only"
+        "3 and 7 only",
+        "3 and 6 only",
+        "2, 3 and 7"
       ],
       "answer": 0,
-      "why": "Count from C as 1. Each flat sign (♭) here lowers the note by one semitone, one keyboard step."
+      "why": "Count from C as 1. Each flat sign (♭) here lowers the note by one semitone, one keyboard step.",
+      "explanations": [
+        "C natural minor is C D E♭ F G A♭ B♭.",
+        "A♭, degree 6, is lower too.",
+        "B♭, degree 7, is lower too.",
+        "D, degree 2, stays. A♭, degree 6, is lower."
+      ]
     },
     {
       "id": "fund-minor-scale-3",

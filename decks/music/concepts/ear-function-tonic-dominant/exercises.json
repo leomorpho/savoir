@@ -8,7 +8,7 @@
   "exercises": [
     {
       "type": "mcq",
-      "q": "The piano starts on C major. Listen to the bass, the lowest note. Does it end on C or G?",
+      "q": "A progression plays in a new major key, starting on the home chord I. Which one is it?",
       "audio": {
         "notes": [
           [
@@ -22,62 +22,48 @@
             2,
             7,
             11
-          ]
-        ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.85,
-        "gap": 0.22,
-        "root": "C4"
-      },
-      "answer_audio": {
-        "notes": [
-          [
-            -12,
-            4,
-            7,
-            12
-          ],
-          [
-            -12,
-            4,
-            7,
-            12
-          ],
-          [
-            -12,
-            4,
-            7,
-            12
           ],
           [
             -17,
             2,
             7,
             11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
           ]
         ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.85,
-        "gap": 0.22,
-        "pause_after": 2
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
       },
       "options": [
-        "Tonic: C major (I), home",
-        "Dominant: G major (V)"
+        "I–V–V–I",
+        "I–I–V–I",
+        "I–V–I–I",
+        "I–V–I–V"
       ],
-      "answer": 1,
-      "why": "Play the answer. Compare C major → C major (I) with C major → G major (V). Compare the last bass note of each pair: C versus G.",
+      "answer": 0,
+      "why": "I is home (tonic) and V is the dominant. Follow the bass: it stands on 1 under I and on 5 under V.",
       "explanations": [
-        "C major (I) would have C as its lowest note; the audio ends on G.",
-        "The last chord is G major (V), with G as its lowest note."
+        "I–V–V–I: bass on degrees 1, 5, 5, 1. In roles: home, dominant, dominant, home.",
+        "I–I–V–I would have I (bass on 1) as chord 2; the progression played has V (bass on 5) there.",
+        "I–V–I–I would have I (bass on 1) as chord 3; the progression played has V (bass on 5) there.",
+        "I–V–I–V would have I (bass on 1) as chord 3; the progression played has V (bass on 5) there."
       ],
       "id": "ear-function-tonic-dominant-1"
     },
     {
       "type": "mcq",
-      "q": "The piano starts on C major. Listen to the bass, the lowest note. Does it end on C or G?",
+      "q": "A progression plays in a new major key, starting on the home chord I. Which one is it?",
       "audio": {
         "notes": [
           [
@@ -87,33 +73,6 @@
             12
           ],
           [
-            -5,
-            2,
-            7,
-            11
-          ]
-        ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.85,
-        "gap": 0.22,
-        "root": "C4"
-      },
-      "answer_audio": {
-        "notes": [
-          [
-            -12,
-            4,
-            7,
-            12
-          ],
-          [
-            -12,
-            7,
-            12,
-            16
-          ],
-          [
             -12,
             4,
             7,
@@ -124,31 +83,56 @@
             2,
             7,
             11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
           ]
         ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.85,
-        "gap": 0.22,
-        "pause_after": 2
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
       },
       "options": [
-        "Tonic: C major (I), home",
-        "Dominant: G major (V)"
+        "I–V–I–I",
+        "I–V–V–I",
+        "I–I–V–I",
+        "I–I–I–V"
       ],
-      "answer": 1,
-      "why": "Play the answer. Compare C major → C major (I) with C major → G major (V). Compare the last bass note of each pair: C versus G.",
+      "answer": 2,
+      "why": "I is home (tonic) and V is the dominant. Follow the bass: it stands on 1 under I and on 5 under V.",
       "explanations": [
-        "C major (I) would have C as its lowest note; the audio ends on G.",
-        "The last chord is G major (V), with G as its lowest note."
+        "I–V–I–I would have V (bass on 5) as chord 2; the progression played has I (bass on 1) there.",
+        "I–V–V–I would have V (bass on 5) as chord 2; the progression played has I (bass on 1) there.",
+        "I–I–V–I: bass on degrees 1, 1, 5, 1. In roles: home, home, dominant, home.",
+        "I–I–I–V would have I (bass on 1) as chord 3; the progression played has V (bass on 5) there."
       ],
       "id": "ear-function-tonic-dominant-2"
     },
     {
       "type": "mcq",
-      "q": "The piano starts on C major. Listen to the bass, the lowest note. Does it end on C or G?",
+      "q": "A progression plays in a new major key, starting on the home chord I. Which one is it?",
       "audio": {
         "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
           [
             -12,
             4,
@@ -162,13 +146,35 @@
             12
           ]
         ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.85,
-        "gap": 0.22,
-        "root": "C4"
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
       },
-      "answer_audio": {
+      "options": [
+        "I–V–V–I",
+        "I–V–I–I",
+        "I–V–I–V",
+        "I–I–V–I"
+      ],
+      "answer": 1,
+      "why": "I is home (tonic) and V is the dominant. Follow the bass: it stands on 1 under I and on 5 under V.",
+      "explanations": [
+        "I–V–V–I would have V (bass on 5) as chord 3; the progression played has I (bass on 1) there.",
+        "I–V–I–I: bass on degrees 1, 5, 1, 1. In roles: home, dominant, home, home.",
+        "I–V–I–V would have V (bass on 5) as chord 4; the progression played has I (bass on 1) there.",
+        "I–I–V–I would have I (bass on 1) as chord 2; the progression played has V (bass on 5) there."
+      ],
+      "id": "ear-function-tonic-dominant-3"
+    },
+    {
+      "type": "mcq",
+      "q": "A progression plays in a new major key, starting on the home chord I. Which one is it?",
+      "audio": {
         "notes": [
           [
             -12,
@@ -195,27 +201,34 @@
             11
           ]
         ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.85,
-        "gap": 0.22,
-        "pause_after": 2
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
       },
       "options": [
-        "Tonic: C major (I), home",
-        "Dominant: G major (V)"
+        "I–I–V–V",
+        "I–I–V–I",
+        "I–V–I–V",
+        "I–I–I–V"
       ],
-      "answer": 0,
-      "why": "Play the answer. Compare C major → C major (I) with C major → G major (V). Compare the last bass note of each pair: C versus G.",
+      "answer": 3,
+      "why": "I is home (tonic) and V is the dominant. Follow the bass: it stands on 1 under I and on 5 under V.",
       "explanations": [
-        "The last chord is C major (I), with C as its lowest note.",
-        "G major (V) would have G as its lowest note; the audio ends on C."
+        "I–I–V–V would have V (bass on 5) as chord 3; the progression played has I (bass on 1) there.",
+        "I–I–V–I would have V (bass on 5) as chord 3; the progression played has I (bass on 1) there.",
+        "I–V–I–V would have V (bass on 5) as chord 2; the progression played has I (bass on 1) there.",
+        "I–I–I–V: bass on degrees 1, 1, 1, 5. In roles: home, home, home, dominant."
       ],
-      "id": "ear-function-tonic-dominant-3"
+      "id": "ear-function-tonic-dominant-4"
     },
     {
       "type": "mcq",
-      "q": "The piano starts on C major. Listen to the bass, the lowest note. Does it end on C or G?",
+      "q": "A progression plays in a new major key, starting on the home chord I. Which one is it?",
       "audio": {
         "notes": [
           [
@@ -225,31 +238,10 @@
             12
           ],
           [
-            -12,
+            -5,
+            2,
             7,
-            12,
-            16
-          ]
-        ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.85,
-        "gap": 0.22,
-        "root": "C4"
-      },
-      "answer_audio": {
-        "notes": [
-          [
-            -12,
-            4,
-            7,
-            12
-          ],
-          [
-            -12,
-            7,
-            12,
-            16
+            11
           ],
           [
             -12,
@@ -264,23 +256,85 @@
             11
           ]
         ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.85,
-        "gap": 0.22,
-        "pause_after": 2
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
       },
       "options": [
-        "Tonic: C major (I), home",
-        "Dominant: G major (V)"
+        "I–V–I–V",
+        "I–V–V–I",
+        "I–I–V–V",
+        "I–V–I–I"
       ],
       "answer": 0,
-      "why": "Play the answer. Compare C major → C major (I) with C major → G major (V). Compare the last bass note of each pair: C versus G.",
+      "why": "I is home (tonic) and V is the dominant. Follow the bass: it stands on 1 under I and on 5 under V.",
       "explanations": [
-        "The last chord is C major (I), with C as its lowest note.",
-        "G major (V) would have G as its lowest note; the audio ends on C."
+        "I–V–I–V: bass on degrees 1, 5, 1, 5. In roles: home, dominant, home, dominant.",
+        "I–V–V–I would have V (bass on 5) as chord 3; the progression played has I (bass on 1) there.",
+        "I–I–V–V would have I (bass on 1) as chord 2; the progression played has V (bass on 5) there.",
+        "I–V–I–I would have I (bass on 1) as chord 4; the progression played has V (bass on 5) there."
       ],
-      "id": "ear-function-tonic-dominant-4"
+      "id": "ear-function-tonic-dominant-5"
+    },
+    {
+      "type": "mcq",
+      "q": "A progression plays in a new major key, starting on the home chord I. Which one is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
+      },
+      "options": [
+        "I–V–V–I",
+        "I–I–V–V",
+        "I–I–I–V",
+        "I–V–I–V"
+      ],
+      "answer": 1,
+      "why": "I is home (tonic) and V is the dominant. Follow the bass: it stands on 1 under I and on 5 under V.",
+      "explanations": [
+        "I–V–V–I would have V (bass on 5) as chord 2; the progression played has I (bass on 1) there.",
+        "I–I–V–V: bass on degrees 1, 1, 5, 5. In roles: home, home, dominant, dominant.",
+        "I–I–I–V would have I (bass on 1) as chord 3; the progression played has V (bass on 5) there.",
+        "I–V–I–V would have V (bass on 5) as chord 2; the progression played has I (bass on 1) there."
+      ],
+      "id": "ear-function-tonic-dominant-6"
     }
   ]
 }

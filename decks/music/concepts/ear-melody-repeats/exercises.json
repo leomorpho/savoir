@@ -119,14 +119,16 @@
       "options": [
         "3–3–2–1",
         "3–2–2–1",
-        "3–3–1–1"
+        "3–3–1–1",
+        "5–3–2–1"
       ],
       "answer": 0,
       "why": "Count the notes first: a repeated note still counts as a note, so a four-note melody has four. The closest option, 3–2–2–1, is one note a step off.",
       "explanations": [
         "3–3–2–1 is the melody: it starts on 3, repeats 3, steps down to 2, steps down to 1.",
         "3–2–2–1 is one note a step off: note 2 would be 2, 2 semitones below the 3 heard.",
-        "3–3–1–1 is one note a step off: note 3 would be 1, 2 semitones below the 2 heard."
+        "3–3–1–1 is one note a step off: note 3 would be 1, 2 semitones below the 2 heard.",
+        "5–3–2–1: note 1 would be 5, 3 semitones above the 3 heard."
       ],
       "id": "ear-melody-repeats-2"
     },

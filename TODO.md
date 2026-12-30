@@ -34,6 +34,8 @@ Keep this current: update it in the same change as the work. Finished things mov
 
 - 2026-12-30: fewer controls on all 32 timeline cards: one in a lesson model, two at most in an exercise. `cards/models.js` checks it.
 
+- 2026-12-30: harder questions in Music. No question has only two choices. 59 beginner listening questions were rewritten in random keys, and 541 others gained a fourth choice.
+
 - 2026-12-30: the piano keys of the five Music keyboard lessons can be played, with the piano samples. A keyboard shows only the octave or so its question needs, so its keys are wider, and a key sounds as the finger lands.
 
 - 2026-12-30: sounding animations in Music: voice threads, motif, rhythm wheel and the replay of listening exercises. One lever at most.

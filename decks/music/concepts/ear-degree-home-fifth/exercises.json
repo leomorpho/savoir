@@ -8,167 +8,298 @@
   "exercises": [
     {
       "type": "mcq",
-      "q": "Hum the first note, C. Which note comes second?",
+      "q": "Chords set a major key, then one note plays. Which degree is it?",
       "audio": {
         "notes": [
           [
-            0
+            0,
+            4,
+            7
           ],
           [
-            0
-          ]
-        ],
-        "root": "C4",
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.7,
-        "gap": 0.3
-      },
-      "answer_audio": {
-        "notes": [
-          [
-            0
+            0,
+            5,
+            9
           ],
           [
-            0
+            -1,
+            2,
+            7
           ],
           [
-            0
+            0,
+            4,
+            7
           ],
           [
             7
           ]
         ],
-        "timbre": "piano",
-        "instrument": "piano",
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
         "dur": 0.7,
-        "gap": 0.3,
-        "pause_after": 2
+        "gap": 0.25
       },
       "options": [
-        "C (degree 1)",
-        "G (degree 5)"
+        "4 (fa)",
+        "5 (sol)",
+        "6 (la)",
+        "1 (do)"
       ],
-      "answer": 0,
-      "why": "Play the answer and hum along. Compare C–C with C–G.",
+      "answer": 1,
+      "why": "Degree 5 is the top of the home chord, 7 semitones above home. Degree 4 lies a whole step under it.",
       "explanations": [
-        "C repeats the home note.",
-        "G is seven piano keys above C, counting black keys."
+        "4 (fa) sits 2 semitones below the note heard. It is a half step above 3.",
+        "5 (sol) is the note heard: the fifth of the home chord.",
+        "6 (la) sits 2 semitones above the note heard. It is a whole step above 5.",
+        "1 (do) sits 5 semitones above the note heard. It is home itself."
       ],
       "id": "ear-degree-home-fifth-1"
     },
     {
       "type": "mcq",
-      "q": "Hum the first note, C. Which note comes second?",
+      "q": "After the chords, one note plays. Which degree of the key is it?",
       "audio": {
         "notes": [
           [
-            0
+            0,
+            4,
+            7
           ],
           [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
             7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            12
           ]
         ],
-        "root": "C4",
-        "timbre": "piano",
-        "instrument": "piano",
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
         "dur": 0.7,
-        "gap": 0.3
-      },
-      "answer_audio": {
-        "notes": [
-          [
-            0
-          ],
-          [
-            0
-          ],
-          [
-            0
-          ],
-          [
-            7
-          ]
-        ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.7,
-        "gap": 0.3,
-        "pause_after": 2
+        "gap": 0.25
       },
       "options": [
-        "C (degree 1)",
-        "G (degree 5)"
+        "1 (do)",
+        "2 (re)",
+        "5 (sol)",
+        "7 (ti)"
       ],
-      "answer": 1,
-      "why": "Play the answer and hum along. Compare C–C with C–G.",
+      "answer": 0,
+      "why": "Sing the root of the last chord. The note matches it, in this octave or another.",
       "explanations": [
-        "C repeats the home note.",
-        "G is seven piano keys above C, counting black keys."
+        "1 (do) is the note heard: home itself.",
+        "2 (re) sits 2 semitones above the note heard. It is a whole step above home.",
+        "5 (sol) sits 5 semitones below the note heard. It is the fifth of the home chord.",
+        "7 (ti) sits 1 semitone below the note heard. It is a half step below home."
       ],
       "id": "ear-degree-home-fifth-2"
     },
     {
       "type": "mcq",
-      "q": "The first pitch establishes home (degree 1). Listen to the second pitch. Does it repeat home or rise to degree 5?",
+      "q": "A short progression sets a new key. Which degree is the note that follows it?",
       "audio": {
         "notes": [
           [
-            0
+            0,
+            4,
+            7
           ],
           [
-            0
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            -5
           ]
         ],
         "root": {
           "min": "C3",
-          "max": "C5"
+          "max": "C4"
         },
-        "timbre": "piano",
-        "instrument": "piano",
+        "timbre": "random",
+        "instrument": "random",
         "dur": 0.7,
-        "gap": 0.3
-      },
-      "answer_audio": {
-        "notes": [
-          [
-            0
-          ],
-          [
-            0
-          ],
-          [
-            0
-          ],
-          [
-            7
-          ]
-        ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.7,
-        "gap": 0.3,
-        "pause_after": 2
+        "gap": 0.25
       },
       "options": [
-        "Degree 1: repeats home",
-        "Degree 5: a perfect fifth above home"
+        "3 (mi)",
+        "4 (fa)",
+        "5 (sol)",
+        "1 (do)"
       ],
-      "answer": 0,
-      "why": "The reference can move to a new register or tonic. The unchanged pitch is degree 1; seven semitones above it is degree 5.",
+      "answer": 2,
+      "why": "Degree 5 is the top of the home chord, 7 semitones above home. Degree 4 lies a whole step under it. Here it sounds an octave lower.",
       "explanations": [
-        "The second pitch matches the reference.",
-        "The second pitch is seven semitones above the reference."
+        "3 (mi) sits 3 semitones below the note heard. It is the third of the home chord.",
+        "4 (fa) sits 2 semitones below the note heard. It is a half step above 3.",
+        "5 (sol) is the note heard: the fifth of the home chord.",
+        "1 (do) sits 5 semitones above the note heard. It is home itself."
       ],
       "id": "ear-degree-home-fifth-transposed-1"
     },
     {
       "type": "mcq",
-      "q": "The first pitch establishes home (degree 1). Listen to the second pitch. Does it repeat home or rise to degree 5?",
+      "q": "Chords set a major key, then one note plays. Which degree is it?",
       "audio": {
         "notes": [
           [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            5
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "4 (fa)",
+        "5 (sol)",
+        "6 (la)",
+        "3 (mi)"
+      ],
+      "answer": 0,
+      "why": "Degree 4 is 5 semitones above home. The fifth, 7 semitones above home, is the usual wrong answer.",
+      "explanations": [
+        "4 (fa) is the note heard: a half step above 3.",
+        "5 (sol) sits 2 semitones above the note heard. It is the fifth of the home chord.",
+        "6 (la) sits 4 semitones above the note heard. It is a whole step above 5.",
+        "3 (mi) sits 1 semitone below the note heard. It is the third of the home chord."
+      ],
+      "id": "ear-degree-home-fifth-transposed-2"
+    },
+    {
+      "type": "mcq",
+      "q": "After the chords, one note plays. Which degree of the key is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
             0
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "1 (do)",
+        "3 (mi)",
+        "5 (sol)",
+        "7 (ti)"
+      ],
+      "answer": 0,
+      "why": "Sing the root of the last chord. The note matches it, in this octave or another.",
+      "explanations": [
+        "1 (do) is the note heard: home itself.",
+        "3 (mi) sits 4 semitones above the note heard. It is the third of the home chord.",
+        "5 (sol) sits 5 semitones below the note heard. It is the fifth of the home chord.",
+        "7 (ti) sits 1 semitone below the note heard. It is a half step below home."
+      ],
+      "id": "ear-degree-home-fifth-3"
+    },
+    {
+      "type": "mcq",
+      "q": "A short progression sets a new key. Which degree is the note that follows it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
           ],
           [
             7
@@ -176,45 +307,28 @@
         ],
         "root": {
           "min": "C3",
-          "max": "C5"
+          "max": "C4"
         },
-        "timbre": "piano",
-        "instrument": "piano",
+        "timbre": "random",
+        "instrument": "random",
         "dur": 0.7,
-        "gap": 0.3
-      },
-      "answer_audio": {
-        "notes": [
-          [
-            0
-          ],
-          [
-            0
-          ],
-          [
-            0
-          ],
-          [
-            7
-          ]
-        ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.7,
-        "gap": 0.3,
-        "pause_after": 2
+        "gap": 0.25
       },
       "options": [
-        "Degree 1: repeats home",
-        "Degree 5: a perfect fifth above home"
+        "2 (re)",
+        "4 (fa)",
+        "5 (sol)",
+        "6 (la)"
       ],
-      "answer": 1,
-      "why": "The reference can move to a new register or tonic. The unchanged pitch is degree 1; seven semitones above it is degree 5.",
+      "answer": 2,
+      "why": "Degree 5 is the top of the home chord, 7 semitones above home. Degree 4 lies a whole step under it.",
       "explanations": [
-        "The second pitch matches the reference.",
-        "The second pitch is seven semitones above the reference."
+        "2 (re) sits 5 semitones below the note heard. It is a whole step above home.",
+        "4 (fa) sits 2 semitones below the note heard. It is a half step above 3.",
+        "5 (sol) is the note heard: the fifth of the home chord.",
+        "6 (la) sits 2 semitones above the note heard. It is a whole step above 5."
       ],
-      "id": "ear-degree-home-fifth-transposed-2"
+      "id": "ear-degree-home-fifth-4"
     }
   ]
 }

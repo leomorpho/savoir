@@ -8,7 +8,7 @@
   "exercises": [
     {
       "type": "mcq",
-      "q": "Listen to the chord. Is its suspended note a second or a fourth above the root?",
+      "q": "Which chord do you hear?",
       "audio": {
         "notes": [
           [
@@ -18,29 +18,33 @@
           ]
         ],
         "root": {
-          "min": "C4",
+          "min": "C3",
           "max": "C5"
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.2,
+        "dur": 1.6,
         "gap": 0.2
       },
       "options": [
         "Suspended 2nd chord",
-        "Suspended 4th chord"
+        "Suspended 4th chord",
+        "Minor triad",
+        "Major triad"
       ],
       "answer": 0,
-      "why": "A suspended 2nd chord has no third: the middle note sits 2 semitones above the root, so it sounds open and airy, neither bright nor dark.",
+      "why": "Between root and fifth there is one note. It sits 2 semitones above the root in sus2, 3 in minor, 4 in major and 5 in sus4.",
       "explanations": [
-        "Suspended 2nd chord: its notes sit 2 and 7 semitones above the root, so it sounds open and airy, neither bright nor dark.",
-        "Suspended 4th chord would put its fourth 3 semitones higher than this chord does. It would sound open but leaning, as if it wants to settle."
+        "Suspended 2nd chord: its notes sit 2 and 7 semitones above the root.",
+        "Suspended 4th chord has a fourth where this chord has a second: 3 semitones higher.",
+        "Minor triad has a third where this chord has a second: 1 semitone higher.",
+        "Major triad has a third where this chord has a second: 2 semitones higher."
       ],
       "id": "ear-chord-sus-spacing-1"
     },
     {
       "type": "mcq",
-      "q": "Listen to the chord. Is its suspended note a second or a fourth above the root?",
+      "q": "A chord is played one note at a time, rising. Which chord is it?",
       "audio": {
         "notes": [
           [
@@ -54,29 +58,33 @@
           ]
         ],
         "root": {
-          "min": "G3",
-          "max": "G4"
+          "min": "C3",
+          "max": "C5"
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 0.6,
-        "gap": 0.1
+        "dur": 0.65,
+        "gap": 0.08
       },
       "options": [
+        "Major triad",
         "Suspended 4th chord",
-        "Suspended 2nd chord"
+        "Suspended 2nd chord",
+        "Minor triad"
       ],
-      "answer": 0,
-      "why": "A suspended 4th chord has no third: the middle note sits 5 semitones above the root, a note that leans as if it wants to fall to the third.",
+      "answer": 1,
+      "why": "Between root and fifth there is one note. It sits 2 semitones above the root in sus2, 3 in minor, 4 in major and 5 in sus4.",
       "explanations": [
-        "Suspended 4th chord: its notes sit 5 and 7 semitones above the root, so it sounds open but leaning, as if it wants to settle.",
-        "Suspended 2nd chord would put its second 3 semitones lower than this chord does. It would sound open and airy, neither bright nor dark."
+        "Major triad has a third where this chord has a fourth: 1 semitone lower.",
+        "Suspended 4th chord: its notes sit 5 and 7 semitones above the root.",
+        "Suspended 2nd chord has a second where this chord has a fourth: 3 semitones lower.",
+        "Minor triad has a third where this chord has a fourth: 2 semitones lower."
       ],
       "id": "ear-chord-sus-spacing-2"
     },
     {
       "type": "mcq",
-      "q": "Listen to the chord. Is its suspended note a second or a fourth above the root?",
+      "q": "A chord is played one note at a time, rising. Which chord is it?",
       "audio": {
         "notes": [
           [
@@ -90,29 +98,33 @@
           ]
         ],
         "root": {
-          "min": "A3",
-          "max": "A4"
+          "min": "C3",
+          "max": "C5"
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 0.5,
+        "dur": 0.65,
         "gap": 0.08
       },
       "options": [
-        "Suspended 4th chord",
-        "Suspended 2nd chord"
+        "Minor triad",
+        "Major triad",
+        "Suspended 2nd chord",
+        "Suspended 4th chord"
       ],
-      "answer": 1,
-      "why": "A suspended 2nd chord has no third: the middle note sits 2 semitones above the root, so it sounds open and airy, neither bright nor dark.",
+      "answer": 2,
+      "why": "Between root and fifth there is one note. It sits 2 semitones above the root in sus2, 3 in minor, 4 in major and 5 in sus4.",
       "explanations": [
-        "Suspended 4th chord would put its fourth 3 semitones higher than this chord does. It would sound open but leaning, as if it wants to settle.",
-        "Suspended 2nd chord: its notes sit 2 and 7 semitones above the root, so it sounds open and airy, neither bright nor dark."
+        "Minor triad has a third where this chord has a second: 1 semitone higher.",
+        "Major triad has a third where this chord has a second: 2 semitones higher.",
+        "Suspended 2nd chord: its notes sit 2 and 7 semitones above the root.",
+        "Suspended 4th chord has a fourth where this chord has a second: 3 semitones higher."
       ],
       "id": "ear-chord-sus-spacing-4"
     },
     {
       "type": "mcq",
-      "q": "Listen to the chord. Is its suspended note a second or a fourth above the root?",
+      "q": "Name the chord that plays.",
       "audio": {
         "notes": [
           [
@@ -122,61 +134,109 @@
           ]
         ],
         "root": {
-          "min": "C4",
+          "min": "C3",
           "max": "C5"
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.4,
+        "dur": 1.6,
         "gap": 0.2
       },
       "options": [
+        "Suspended 4th chord",
+        "Major triad",
         "Suspended 2nd chord",
-        "Suspended 4th chord"
+        "Minor triad"
       ],
-      "answer": 1,
-      "why": "A suspended 4th chord has no third: the middle note sits 5 semitones above the root, a note that leans as if it wants to fall to the third.",
+      "answer": 0,
+      "why": "Between root and fifth there is one note. It sits 2 semitones above the root in sus2, 3 in minor, 4 in major and 5 in sus4.",
       "explanations": [
-        "Suspended 2nd chord would put its second 3 semitones lower than this chord does. It would sound open and airy, neither bright nor dark.",
-        "Suspended 4th chord: its notes sit 5 and 7 semitones above the root, so it sounds open but leaning, as if it wants to settle."
+        "Suspended 4th chord: its notes sit 5 and 7 semitones above the root.",
+        "Major triad has a third where this chord has a fourth: 1 semitone lower.",
+        "Suspended 2nd chord has a second where this chord has a fourth: 3 semitones lower.",
+        "Minor triad has a third where this chord has a fourth: 2 semitones lower."
       ],
       "id": "ear-chord-sus-spacing-5"
     },
     {
       "type": "mcq",
-      "q": "Listen to the chord. Is its suspended note a second or a fourth above the root?",
+      "q": "A chord is played one note at a time, falling. Which chord is it?",
       "audio": {
         "notes": [
           [
-            0
+            7
           ],
           [
             5
           ],
           [
-            7
+            0
           ]
         ],
         "root": {
-          "min": "G3",
-          "max": "G4"
+          "min": "C3",
+          "max": "C5"
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 0.7,
-        "gap": 0.15
+        "dur": 0.65,
+        "gap": 0.08
       },
       "options": [
+        "Suspended 2nd chord",
+        "Suspended 4th chord",
+        "Major triad",
+        "Minor triad"
+      ],
+      "answer": 1,
+      "why": "Between root and fifth there is one note. It sits 2 semitones above the root in sus2, 3 in minor, 4 in major and 5 in sus4.",
+      "explanations": [
+        "Suspended 2nd chord has a second where this chord has a fourth: 3 semitones lower.",
+        "Suspended 4th chord: its notes sit 5 and 7 semitones above the root.",
+        "Major triad has a third where this chord has a fourth: 1 semitone lower.",
+        "Minor triad has a third where this chord has a fourth: 2 semitones lower."
+      ],
+      "id": "ear-chord-sus-spacing-6"
+    },
+    {
+      "type": "mcq",
+      "q": "A chord is played one note at a time, falling. Which chord is it?",
+      "audio": {
+        "notes": [
+          [
+            7
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.08
+      },
+      "options": [
+        "Major triad",
+        "Minor triad",
         "Suspended 4th chord",
         "Suspended 2nd chord"
       ],
-      "answer": 0,
-      "why": "A suspended 4th chord has no third: the middle note sits 5 semitones above the root, a note that leans as if it wants to fall to the third.",
+      "answer": 3,
+      "why": "Between root and fifth there is one note. It sits 2 semitones above the root in sus2, 3 in minor, 4 in major and 5 in sus4.",
       "explanations": [
-        "Suspended 4th chord: its notes sit 5 and 7 semitones above the root, so it sounds open but leaning, as if it wants to settle.",
-        "Suspended 2nd chord would put its second 3 semitones lower than this chord does. It would sound open and airy, neither bright nor dark."
+        "Major triad has a third where this chord has a second: 2 semitones higher.",
+        "Minor triad has a third where this chord has a second: 1 semitone higher.",
+        "Suspended 4th chord has a fourth where this chord has a second: 3 semitones higher.",
+        "Suspended 2nd chord: its notes sit 2 and 7 semitones above the root."
       ],
-      "id": "ear-chord-sus-spacing-6"
+      "id": "ear-chord-sus-spacing-7"
     }
   ]
 }

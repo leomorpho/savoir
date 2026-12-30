@@ -30,14 +30,16 @@
       "options": [
         "Diminished 7th chord",
         "Half-diminished 7th chord",
-        "Minor 7th chord"
+        "Minor 7th chord",
+        "Minor 6th chord"
       ],
       "answer": 0,
       "why": "Diminished 7th: three equal minor thirds (0, 3, 6, 9); the most tense and symmetrical, with no firm root.",
       "explanations": [
         "Diminished 7th chord: its notes sit 3, 6 and 9 semitones above the root, so it sounds tense and symmetrical, with no clear home note.",
         "Half-diminished 7th chord would put its seventh 1 semitone higher than this chord does. It would sound dark and tense, yet soft.",
-        "Minor 7th chord would put its fifth 1 semitone higher and its seventh 1 semitone higher than this chord does. It would sound soft and mellow."
+        "Minor 7th chord would put its fifth 1 semitone higher and its seventh 1 semitone higher than this chord does. It would sound soft and mellow.",
+        "Minor 6th chord has a sixth where this chord has a seventh: 1 semitone higher."
       ],
       "id": "ear-chord-seventh-minor-frame-1"
     },
@@ -65,14 +67,16 @@
       "options": [
         "Diminished 7th chord",
         "Half-diminished 7th chord",
-        "Minor 7th chord"
+        "Minor 7th chord",
+        "Dominant 7th chord"
       ],
       "answer": 1,
       "why": "Half-diminished 7th: minor third, lowered fifth (6) and minor seventh (10); dark and tense, but softer than the diminished 7th with its top note at 9.",
       "explanations": [
         "Diminished 7th chord would put its seventh 1 semitone lower than this chord does. It would sound tense and symmetrical, with no clear home note.",
         "Half-diminished 7th chord: its notes sit 3, 6 and 10 semitones above the root, so it sounds dark and tense, yet soft.",
-        "Minor 7th chord would put its fifth 1 semitone higher than this chord does. It would sound soft and mellow."
+        "Minor 7th chord would put its fifth 1 semitone higher than this chord does. It would sound soft and mellow.",
+        "Dominant 7th chord would put its third 1 semitone higher and its fifth 1 semitone higher than this chord does."
       ],
       "id": "ear-chord-seventh-minor-frame-2"
     },
@@ -100,14 +104,16 @@
       "options": [
         "Minor 7th chord",
         "Diminished 7th chord",
-        "Half-diminished 7th chord"
+        "Half-diminished 7th chord",
+        "Dominant 7th chord"
       ],
       "answer": 0,
       "why": "Minor 7th: a minor third over a steady fifth with a minor seventh; soft and mellow, where the half-diminished lowers the fifth.",
       "explanations": [
         "Minor 7th chord: its notes sit 3, 7 and 10 semitones above the root, so it sounds soft and mellow.",
         "Diminished 7th chord would put its fifth 1 semitone lower and its seventh 1 semitone lower than this chord does. It would sound tense and symmetrical, with no clear home note.",
-        "Half-diminished 7th chord would put its fifth 1 semitone lower than this chord does. It would sound dark and tense, yet soft."
+        "Half-diminished 7th chord would put its fifth 1 semitone lower than this chord does. It would sound dark and tense, yet soft.",
+        "Dominant 7th chord would put its third 1 semitone higher than this chord does."
       ],
       "id": "ear-chord-seventh-minor-frame-3"
     },
@@ -135,14 +141,16 @@
       "options": [
         "Minor 7th chord",
         "Half-diminished 7th chord",
-        "Diminished 7th chord"
+        "Diminished 7th chord",
+        "Dominant 7th chord"
       ],
       "answer": 1,
       "why": "Half-diminished 7th: minor third, lowered fifth (6) and minor seventh (10); dark and tense, but softer than the diminished 7th with its top note at 9.",
       "explanations": [
         "Minor 7th chord would put its fifth 1 semitone higher than this chord does. It would sound soft and mellow.",
         "Half-diminished 7th chord: its notes sit 3, 6 and 10 semitones above the root, so it sounds dark and tense, yet soft.",
-        "Diminished 7th chord would put its seventh 1 semitone lower than this chord does. It would sound tense and symmetrical, with no clear home note."
+        "Diminished 7th chord would put its seventh 1 semitone lower than this chord does. It would sound tense and symmetrical, with no clear home note.",
+        "Dominant 7th chord would put its third 1 semitone higher and its fifth 1 semitone higher than this chord does."
       ],
       "id": "ear-chord-seventh-minor-frame-4"
     },
@@ -170,14 +178,16 @@
       "options": [
         "Diminished 7th chord",
         "Half-diminished 7th chord",
-        "Minor 7th chord"
+        "Minor 7th chord",
+        "Dominant 7th chord"
       ],
       "answer": 2,
       "why": "Minor 7th: a minor third over a steady fifth with a minor seventh; soft and mellow, where the half-diminished lowers the fifth.",
       "explanations": [
         "Diminished 7th chord would put its fifth 1 semitone lower and its seventh 1 semitone lower than this chord does. It would sound tense and symmetrical, with no clear home note.",
         "Half-diminished 7th chord would put its fifth 1 semitone lower than this chord does. It would sound dark and tense, yet soft.",
-        "Minor 7th chord: its notes sit 3, 7 and 10 semitones above the root, so it sounds soft and mellow."
+        "Minor 7th chord: its notes sit 3, 7 and 10 semitones above the root, so it sounds soft and mellow.",
+        "Dominant 7th chord would put its third 1 semitone higher than this chord does."
       ],
       "id": "ear-chord-seventh-minor-frame-5"
     },
@@ -211,14 +221,16 @@
       "options": [
         "Minor 7th chord",
         "Half-diminished 7th chord",
-        "Diminished 7th chord"
+        "Diminished 7th chord",
+        "Minor 6th chord"
       ],
       "answer": 2,
       "why": "Diminished 7th: three equal minor thirds (0, 3, 6, 9); the most tense and symmetrical, with no firm root.",
       "explanations": [
         "Minor 7th chord would put its fifth 1 semitone higher and its seventh 1 semitone higher than this chord does. It would sound soft and mellow.",
         "Half-diminished 7th chord would put its seventh 1 semitone higher than this chord does. It would sound dark and tense, yet soft.",
-        "Diminished 7th chord: its notes sit 3, 6 and 9 semitones above the root, so it sounds tense and symmetrical, with no clear home note."
+        "Diminished 7th chord: its notes sit 3, 6 and 9 semitones above the root, so it sounds tense and symmetrical, with no clear home note.",
+        "Minor 6th chord has a sixth where this chord has a seventh: 1 semitone higher."
       ],
       "id": "ear-chord-seventh-minor-frame-6"
     }

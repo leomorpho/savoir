@@ -10,24 +10,40 @@
     {
       "id": "fund-relative-parallel-1",
       "type": "mcq",
-      "q": "The relative minor starts on the sixth note of major. E♭ major is E♭ F G A♭ B♭ C D. What is its relative minor?",
+      "q": "What is the relative minor of E♭ major?",
       "options": [
         "C minor",
-        "E♭ minor"
+        "E♭ minor",
+        "G minor",
+        "F minor"
       ],
       "answer": 0,
-      "why": "Count E♭ 1, F 2, G 3, A♭ 4, B♭ 5, C 6."
+      "why": "Count E♭ 1, F 2, G 3, A♭ 4, B♭ 5, C 6.",
+      "explanations": [
+        "C is degree 6 of E♭ major, and both keys have three flats.",
+        "That is the parallel minor, with the same home note.",
+        "G is degree 3 of E♭ major. G minor has two flats.",
+        "F is degree 2 of E♭ major. F minor has four flats."
+      ]
     },
     {
       "id": "fund-relative-parallel-2",
       "type": "mcq",
-      "q": "C major uses C D E F G A B. Which minor key has the same basic seven-note scale but A as home?",
+      "q": "Which minor key has the same seven natural notes as C major?",
       "options": [
         "A minor",
-        "C minor"
+        "C minor",
+        "E minor",
+        "D minor"
       ],
       "answer": 0,
-      "why": "C major and A minor are relatives: shared basic notes, different home notes."
+      "why": "C major and A minor are relatives: shared basic notes, different home notes.",
+      "explanations": [
+        "A natural minor uses the white keys from A to A.",
+        "C minor lowers E, A and B.",
+        "E minor has an F♯.",
+        "D minor has a B♭."
+      ]
     },
     {
       "id": "fund-relative-parallel-3",
@@ -39,13 +55,21 @@
     {
       "id": "fund-relative-parallel-4",
       "type": "mcq",
-      "q": "Parallel major and minor share a tonic (home note). What is the parallel minor of G major?",
+      "q": "What is the parallel minor of G major?",
       "options": [
         "G minor",
-        "E minor"
+        "E minor",
+        "B minor",
+        "D minor"
       ],
       "answer": 0,
-      "why": "Parallel pairs keep the home note: G major → G minor."
+      "why": "Parallel pairs keep the home note: G major → G minor.",
+      "explanations": [
+        "Parallel keys share the home note.",
+        "That is the relative minor, which shares the key signature.",
+        "B is degree 3 of G major.",
+        "D is degree 5 of G major."
+      ]
     }
   ]
 }

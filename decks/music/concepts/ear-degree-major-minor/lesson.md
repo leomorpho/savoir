@@ -12,4 +12,4 @@ A melody touching 1, 3 and 5 establishes major differently from 1, lowered 3 and
 
 ## How to listen
 
-C major starts C–D–E; C natural minor starts C–D–E-flat. Listen for that third note moving down one keyboard key.
+C major starts C–D–E; C natural minor starts C–D–E-flat. Find home first, then measure the note above it: 4 semitones is a major third, 3 is a minor third. Each tune starts in a new key.

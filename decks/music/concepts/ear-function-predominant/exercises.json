@@ -8,7 +8,7 @@
   "exercises": [
     {
       "type": "mcq",
-      "q": "The piano starts on C major. Listen to the bass, the lowest note. Does it end on F or G?",
+      "q": "A progression plays in a new major key, starting on the home chord I. Which one is it?",
       "audio": {
         "notes": [
           [
@@ -22,62 +22,48 @@
             5,
             9,
             12
-          ]
-        ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.85,
-        "gap": 0.22,
-        "root": "C4"
-      },
-      "answer_audio": {
-        "notes": [
-          [
-            -12,
-            4,
-            7,
-            12
-          ],
-          [
-            -7,
-            5,
-            9,
-            12
-          ],
-          [
-            -12,
-            4,
-            7,
-            12
           ],
           [
             -5,
             2,
             7,
             11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
           ]
         ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.85,
-        "gap": 0.22,
-        "pause_after": 2
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.75,
+        "gap": 0.12
       },
       "options": [
-        "Predominant: F major (IV)",
-        "Dominant: G major (V)"
+        "I–V–IV–I",
+        "I–IV–V–I",
+        "I–IV–I–V",
+        "I–ii–V–I"
       ],
-      "answer": 0,
-      "why": "Play the answer. Compare C major → F major (IV) with C major → G major (V). Compare the last bass note of each pair: F versus G.",
+      "answer": 1,
+      "why": "IV and ii prepare the dominant V. The bass tells them apart: 4 under IV, 2 under ii, 5 under V.",
       "explanations": [
-        "The last chord is F major (IV), with F as its lowest note.",
-        "G major (V) would have G as its lowest note; the audio ends on F."
+        "I–V–IV–I would have V (bass on 5) as chord 2; the progression played has IV (bass on 4) there.",
+        "I–IV–V–I: bass on degrees 1, 4, 5, 1. In roles: home, predominant, dominant, home.",
+        "I–IV–I–V would have I (bass on 1) as chord 3; the progression played has V (bass on 5) there.",
+        "I–ii–V–I would have ii (bass on 2) as chord 2; the progression played has IV (bass on 4) there."
       ],
       "id": "ear-function-predominant-1"
     },
     {
       "type": "mcq",
-      "q": "The piano starts on C major. Listen to the bass, the lowest note. Does it end on D or G?",
+      "q": "A progression plays in a new major key, starting on the home chord I. Which one is it?",
       "audio": {
         "notes": [
           [
@@ -91,62 +77,48 @@
             5,
             9,
             14
-          ]
-        ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.85,
-        "gap": 0.22,
-        "root": "C4"
-      },
-      "answer_audio": {
-        "notes": [
-          [
-            -12,
-            4,
-            7,
-            12
-          ],
-          [
-            -10,
-            5,
-            9,
-            14
-          ],
-          [
-            -12,
-            4,
-            7,
-            12
           ],
           [
             -5,
+            2,
             7,
-            11,
-            14
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
           ]
         ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.85,
-        "gap": 0.22,
-        "pause_after": 2
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
       },
       "options": [
-        "Predominant: D minor (ii)",
-        "Dominant: G major (V)"
+        "I–ii–V–I",
+        "I–IV–V–I",
+        "I–V–ii–V",
+        "I–ii–I–V"
       ],
       "answer": 0,
-      "why": "Play the answer. Compare C major → D minor (ii) with C major → G major (V). Compare the last bass note of each pair: D versus G.",
+      "why": "IV and ii prepare the dominant V. The bass tells them apart: 4 under IV, 2 under ii, 5 under V.",
       "explanations": [
-        "The last chord is D minor (ii), with D as its lowest note.",
-        "G major (V) would have G as its lowest note; the audio ends on D."
+        "I–ii–V–I: bass on degrees 1, 2, 5, 1. In roles: home, predominant, dominant, home.",
+        "I–IV–V–I would have IV (bass on 4) as chord 2; the progression played has ii (bass on 2) there.",
+        "I–V–ii–V would have V (bass on 5) as chord 2; the progression played has ii (bass on 2) there.",
+        "I–ii–I–V would have I (bass on 1) as chord 3; the progression played has V (bass on 5) there."
       ],
       "id": "ear-function-predominant-2"
     },
     {
       "type": "mcq",
-      "q": "The piano starts on C major. Listen to the bass, the lowest note. Does it end on F or G?",
+      "q": "A progression plays in a new major key, starting on the home chord I. Which one is it?",
       "audio": {
         "notes": [
           [
@@ -160,15 +132,104 @@
             2,
             7,
             11
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
           ]
         ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.85,
-        "gap": 0.22,
-        "root": "C4"
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.75,
+        "gap": 0.12
       },
-      "answer_audio": {
+      "options": [
+        "I–IV–V–I",
+        "I–V–V–I",
+        "I–V–IV–I",
+        "I–V–I–IV"
+      ],
+      "answer": 2,
+      "why": "IV and ii prepare the dominant V. The bass tells them apart: 4 under IV, 2 under ii, 5 under V.",
+      "explanations": [
+        "I–IV–V–I would have IV (bass on 4) as chord 2; the progression played has V (bass on 5) there.",
+        "I–V–V–I would have V (bass on 5) as chord 3; the progression played has IV (bass on 4) there.",
+        "I–V–IV–I: bass on degrees 1, 5, 4, 1. In roles: home, dominant, predominant, home.",
+        "I–V–I–IV would have I (bass on 1) as chord 3; the progression played has IV (bass on 4) there."
+      ],
+      "id": "ear-function-predominant-3"
+    },
+    {
+      "type": "mcq",
+      "q": "A progression plays in a new major key, starting on the home chord I. Which one is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -10,
+            5,
+            9,
+            14
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
+      },
+      "options": [
+        "I–ii–V–V",
+        "I–V–IV–V",
+        "I–V–I–V",
+        "I–V–ii–V"
+      ],
+      "answer": 3,
+      "why": "IV and ii prepare the dominant V. The bass tells them apart: 4 under IV, 2 under ii, 5 under V.",
+      "explanations": [
+        "I–ii–V–V would have ii (bass on 2) as chord 2; the progression played has V (bass on 5) there.",
+        "I–V–IV–V would have IV (bass on 4) as chord 3; the progression played has ii (bass on 2) there.",
+        "I–V–I–V would have I (bass on 1) as chord 3; the progression played has ii (bass on 2) there.",
+        "I–V–ii–V: bass on degrees 1, 5, 2, 5. In roles: home, dominant, predominant, dominant."
+      ],
+      "id": "ear-function-predominant-4"
+    },
+    {
+      "type": "mcq",
+      "q": "A progression plays in a new major key, starting on the home chord I. Which one is it?",
+      "audio": {
         "notes": [
           [
             -12,
@@ -195,27 +256,34 @@
             11
           ]
         ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.85,
-        "gap": 0.22,
-        "pause_after": 2
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.75,
+        "gap": 0.12
       },
       "options": [
-        "Predominant: F major (IV)",
-        "Dominant: G major (V)"
+        "I–V–I–IV",
+        "I–IV–V–I",
+        "I–IV–I–V",
+        "I–ii–I–V"
       ],
-      "answer": 1,
-      "why": "Play the answer. Compare C major → F major (IV) with C major → G major (V). Compare the last bass note of each pair: F versus G.",
+      "answer": 2,
+      "why": "IV and ii prepare the dominant V. The bass tells them apart: 4 under IV, 2 under ii, 5 under V.",
       "explanations": [
-        "F major (IV) would have F as its lowest note; the audio ends on G.",
-        "The last chord is G major (V), with G as its lowest note."
+        "I–V–I–IV would have V (bass on 5) as chord 2; the progression played has IV (bass on 4) there.",
+        "I–IV–V–I would have V (bass on 5) as chord 3; the progression played has I (bass on 1) there.",
+        "I–IV–I–V: bass on degrees 1, 4, 1, 5. In roles: home, predominant, home, dominant.",
+        "I–ii–I–V would have ii (bass on 2) as chord 2; the progression played has IV (bass on 4) there."
       ],
-      "id": "ear-function-predominant-3"
+      "id": "ear-function-predominant-5"
     },
     {
       "type": "mcq",
-      "q": "The piano starts on C major. Listen to the bass, the lowest note. Does it end on D or G?",
+      "q": "A progression plays in a new major key, starting on the home chord I. Which one is it?",
       "audio": {
         "notes": [
           [
@@ -225,24 +293,9 @@
             12
           ],
           [
-            -5,
-            7,
-            11,
-            14
-          ]
-        ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.85,
-        "gap": 0.22,
-        "root": "C4"
-      },
-      "answer_audio": {
-        "notes": [
-          [
-            -12,
-            4,
-            7,
+            -7,
+            5,
+            9,
             12
           ],
           [
@@ -252,35 +305,36 @@
             14
           ],
           [
-            -12,
-            4,
-            7,
-            12
-          ],
-          [
             -5,
+            2,
             7,
-            11,
-            14
+            11
           ]
         ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.85,
-        "gap": 0.22,
-        "pause_after": 2
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
       },
       "options": [
-        "Predominant: D minor (ii)",
-        "Dominant: G major (V)"
+        "I–IV–ii–V",
+        "I–ii–IV–V",
+        "I–IV–V–V",
+        "I–ii–V–V"
       ],
-      "answer": 1,
-      "why": "Play the answer. Compare C major → D minor (ii) with C major → G major (V). Compare the last bass note of each pair: D versus G.",
+      "answer": 0,
+      "why": "IV and ii prepare the dominant V. The bass tells them apart: 4 under IV, 2 under ii, 5 under V.",
       "explanations": [
-        "D minor (ii) would have D as its lowest note; the audio ends on G.",
-        "The last chord is G major (V), with G as its lowest note."
+        "I–IV–ii–V: bass on degrees 1, 4, 2, 5. In roles: home, predominant, predominant, dominant.",
+        "I–ii–IV–V would have ii (bass on 2) as chord 2; the progression played has IV (bass on 4) there.",
+        "I–IV–V–V would have V (bass on 5) as chord 3; the progression played has ii (bass on 2) there.",
+        "I–ii–V–V would have ii (bass on 2) as chord 2; the progression played has IV (bass on 4) there."
       ],
-      "id": "ear-function-predominant-4"
+      "id": "ear-function-predominant-6"
     }
   ]
 }

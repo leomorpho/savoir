@@ -35,14 +35,16 @@
       "options": [
         "Minor 7th",
         "Major 7th",
-        "Octave"
+        "Octave",
+        "Major 6th"
       ],
       "answer": 1,
       "why": "A minor 7th is wide but relaxed; a major 7th is a half step from the octave and leans strongly up into it.",
       "explanations": [
         "Minor 7th is 1 semitone narrower than the interval played. It would sound wide and bluesy.",
         "Major 7th, 11 semitones up. A very wide leap whose top note sits a half step under the octave and leans up to it.",
-        "Octave is 1 semitone wider than the interval played. It would sound like the same note again, higher."
+        "Octave is 1 semitone wider than the interval played. It would sound like the same note again, higher.",
+        "Major 6th is 2 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-1"
     },
@@ -70,14 +72,16 @@
       "options": [
         "Octave",
         "Major 7th",
-        "Minor 7th"
+        "Minor 7th",
+        "Major 6th"
       ],
       "answer": 0,
       "why": "A major 7th clashes by a half step with the octave note and hangs unresolved; the octave blends, the same note again.",
       "explanations": [
         "Octave, 12 semitones up. The top note sounds like the first note lifted: the two blend into one.",
         "Major 7th is 1 semitone narrower than the interval played. It would sound wide and sharp, leaning up.",
-        "Minor 7th is 2 semitones narrower than the interval played. It would sound wide and bluesy."
+        "Minor 7th is 2 semitones narrower than the interval played. It would sound wide and bluesy.",
+        "Major 6th is 3 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-2"
     },
@@ -105,14 +109,16 @@
       "options": [
         "Major 7th",
         "Octave",
-        "Minor 7th"
+        "Minor 7th",
+        "Major 6th"
       ],
       "answer": 0,
       "why": "A minor 7th is wide but relaxed; a major 7th is a half step from the octave and leans strongly up into it.",
       "explanations": [
         "Major 7th, 11 semitones up. A very wide leap whose top note sits a half step under the octave and leans up to it.",
         "Octave is 1 semitone wider than the interval played. It would sound like the same note again, higher.",
-        "Minor 7th is 1 semitone narrower than the interval played. It would sound wide and bluesy."
+        "Minor 7th is 1 semitone narrower than the interval played. It would sound wide and bluesy.",
+        "Major 6th is 2 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-3"
     },
@@ -134,20 +140,22 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.35
       },
       "options": [
         "Octave",
         "Minor 7th",
-        "Major 7th"
+        "Major 7th",
+        "Major 6th"
       ],
       "answer": 2,
       "why": "A minor 7th is wide but relaxed; a major 7th is a half step from the octave and leans strongly up into it.",
       "explanations": [
         "Octave is 1 semitone wider than the interval played. It would sound like the same note again, higher.",
         "Minor 7th is 1 semitone narrower than the interval played. It would sound wide and bluesy.",
-        "Major 7th, 11 semitones up. A very wide leap whose top note sits a half step under the octave and leans up to it."
+        "Major 7th, 11 semitones up. A very wide leap whose top note sits a half step under the octave and leans up to it.",
+        "Major 6th is 2 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-4"
     },
@@ -175,14 +183,16 @@
       "options": [
         "Octave",
         "Major 7th",
-        "Minor 7th"
+        "Minor 7th",
+        "Major 6th"
       ],
       "answer": 0,
       "why": "A major 7th clashes by a half step with the octave note and hangs unresolved; the octave blends, the same note again.",
       "explanations": [
         "Octave, 12 semitones up. The top note sounds like the first note lifted: the two blend into one.",
         "Major 7th is 1 semitone narrower than the interval played. It would sound wide and sharp, leaning up.",
-        "Minor 7th is 2 semitones narrower than the interval played. It would sound wide and bluesy."
+        "Minor 7th is 2 semitones narrower than the interval played. It would sound wide and bluesy.",
+        "Major 6th is 3 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-5"
     },
@@ -210,14 +220,16 @@
       "options": [
         "Minor 7th",
         "Octave",
-        "Major 7th"
+        "Major 7th",
+        "Major 6th"
       ],
       "answer": 2,
       "why": "A minor 7th is wide but relaxed; a major 7th is a half step from the octave and leans strongly up into it.",
       "explanations": [
         "Minor 7th is 1 semitone narrower than the interval played. It would sound wide and bluesy.",
         "Octave is 1 semitone wider than the interval played. It would sound like the same note again, higher.",
-        "Major 7th, 11 semitones up. A very wide leap whose top note sits a half step under the octave and leans up to it."
+        "Major 7th, 11 semitones up. A very wide leap whose top note sits a half step under the octave and leans up to it.",
+        "Major 6th is 2 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-6"
     },
@@ -245,14 +257,16 @@
       "options": [
         "Octave",
         "Major 7th",
-        "Minor 7th"
+        "Minor 7th",
+        "Major 6th"
       ],
       "answer": 0,
       "why": "A major 7th clashes by a half step with the octave note and hangs unresolved; the octave blends, the same note again.",
       "explanations": [
         "Octave, 12 semitones up. The top note sounds like the first note lifted: the two blend into one.",
         "Major 7th is 1 semitone narrower than the interval played. It would sound wide and sharp, leaning up.",
-        "Minor 7th is 2 semitones narrower than the interval played. It would sound wide and bluesy."
+        "Minor 7th is 2 semitones narrower than the interval played. It would sound wide and bluesy.",
+        "Major 6th is 3 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-7"
     },
@@ -280,14 +294,16 @@
       "options": [
         "Octave",
         "Minor 7th",
-        "Major 7th"
+        "Major 7th",
+        "Major 6th"
       ],
       "answer": 2,
       "why": "A minor 7th is wide but relaxed; a major 7th is a half step from the octave and leans strongly up into it.",
       "explanations": [
         "Octave is 1 semitone wider than the interval played. It would sound like the same note again, higher.",
         "Minor 7th is 1 semitone narrower than the interval played. It would sound wide and bluesy.",
-        "Major 7th, 11 semitones up. A very wide leap whose top note sits a half step under the octave and leans up to it."
+        "Major 7th, 11 semitones up. A very wide leap whose top note sits a half step under the octave and leans up to it.",
+        "Major 6th is 2 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-8"
     },
@@ -309,20 +325,22 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.35
       },
       "options": [
         "Minor 7th",
         "Octave",
-        "Major 7th"
+        "Major 7th",
+        "Major 6th"
       ],
       "answer": 1,
       "why": "A major 7th clashes by a half step with the octave note and hangs unresolved; the octave blends, the same note again.",
       "explanations": [
         "Minor 7th is 2 semitones narrower than the interval played. It would sound wide and bluesy.",
         "Octave, 12 semitones up. The top note sounds like the first note lifted: the two blend into one.",
-        "Major 7th is 1 semitone narrower than the interval played. It would sound wide and sharp, leaning up."
+        "Major 7th is 1 semitone narrower than the interval played. It would sound wide and sharp, leaning up.",
+        "Major 6th is 3 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-9"
     },
@@ -350,14 +368,16 @@
       "options": [
         "Minor 7th",
         "Major 7th",
-        "Octave"
+        "Octave",
+        "Major 6th"
       ],
       "answer": 1,
       "why": "A minor 7th is wide but relaxed; a major 7th is a half step from the octave and leans strongly up into it.",
       "explanations": [
         "Minor 7th is 1 semitone narrower than the interval played. It would sound wide and bluesy.",
         "Major 7th, 11 semitones up. A very wide leap whose top note sits a half step under the octave and leans up to it.",
-        "Octave is 1 semitone wider than the interval played. It would sound like the same note again, higher."
+        "Octave is 1 semitone wider than the interval played. It would sound like the same note again, higher.",
+        "Major 6th is 2 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-10"
     },
@@ -385,14 +405,16 @@
       "options": [
         "Minor 7th",
         "Octave",
-        "Major 7th"
+        "Major 7th",
+        "Major 6th"
       ],
       "answer": 1,
       "why": "A major 7th clashes by a half step with the octave note and hangs unresolved; the octave blends, the same note again.",
       "explanations": [
         "Minor 7th is 2 semitones narrower than the interval played. It would sound wide and bluesy.",
         "Octave, 12 semitones up. The top note sounds like the first note lifted: the two blend into one.",
-        "Major 7th is 1 semitone narrower than the interval played. It would sound wide and sharp, leaning up."
+        "Major 7th is 1 semitone narrower than the interval played. It would sound wide and sharp, leaning up.",
+        "Major 6th is 3 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-11"
     },
@@ -420,14 +442,16 @@
       "options": [
         "Major 7th",
         "Minor 7th",
-        "Octave"
+        "Octave",
+        "Major 6th"
       ],
       "answer": 2,
       "why": "A major 7th clashes by a half step with the octave note and hangs unresolved; the octave blends, the same note again.",
       "explanations": [
         "Major 7th is 1 semitone narrower than the interval played. It would sound wide and sharp, leaning up.",
         "Minor 7th is 2 semitones narrower than the interval played. It would sound wide and bluesy.",
-        "Octave, 12 semitones up. The top note sounds like the first note lifted: the two blend into one."
+        "Octave, 12 semitones up. The top note sounds like the first note lifted: the two blend into one.",
+        "Major 6th is 3 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-12"
     },
@@ -455,14 +479,16 @@
       "options": [
         "Minor 7th",
         "Major 7th",
-        "Octave"
+        "Octave",
+        "Major 6th"
       ],
       "answer": 1,
       "why": "The major 7th sounds wide and sharp, leaning toward the octave; the octave sounds like the same note again, blended into one. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Minor 7th is 1 semitone narrower than the interval played. It would sound wide, relaxed and bluesy. The classic one-semitone slip.",
         "Major 7th, 11 semitones down. It sounds wide and sharp, leaning toward the octave.",
-        "Octave is 1 semitone wider than the interval played. It would sound like the same note again, blended into one. The classic one-semitone slip."
+        "Octave is 1 semitone wider than the interval played. It would sound like the same note again, blended into one. The classic one-semitone slip.",
+        "Major 6th is 2 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-13"
     },
@@ -490,14 +516,16 @@
       "options": [
         "Octave",
         "Minor 7th",
-        "Major 7th"
+        "Major 7th",
+        "Major 6th"
       ],
       "answer": 0,
       "why": "The octave sounds like the same note again, blended into one; the major 7th sounds wide and sharp, leaning toward the octave. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Octave, 12 semitones down. It sounds like the same note again, blended into one.",
         "Minor 7th is 2 semitones narrower than the interval played. It would sound wide, relaxed and bluesy.",
-        "Major 7th is 1 semitone narrower than the interval played. It would sound wide and sharp, leaning toward the octave. The classic one-semitone slip."
+        "Major 7th is 1 semitone narrower than the interval played. It would sound wide and sharp, leaning toward the octave. The classic one-semitone slip.",
+        "Major 6th is 3 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-14"
     },
@@ -525,14 +553,16 @@
       "options": [
         "Minor 7th",
         "Major 7th",
-        "Octave"
+        "Octave",
+        "Major 6th"
       ],
       "answer": 2,
       "why": "The octave sounds like the same note again, blended into one; the major 7th sounds wide and sharp, leaning toward the octave. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Minor 7th is 2 semitones narrower than the interval played. It would sound wide, relaxed and bluesy.",
         "Major 7th is 1 semitone narrower than the interval played. It would sound wide and sharp, leaning toward the octave. The classic one-semitone slip.",
-        "Octave, 12 semitones down. It sounds like the same note again, blended into one."
+        "Octave, 12 semitones down. It sounds like the same note again, blended into one.",
+        "Major 6th is 3 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-15"
     },
@@ -554,20 +584,22 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.35
       },
       "options": [
         "Major 7th",
         "Minor 7th",
-        "Octave"
+        "Octave",
+        "Major 6th"
       ],
       "answer": 0,
       "why": "The major 7th sounds wide and sharp, leaning toward the octave; the octave sounds like the same note again, blended into one. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Major 7th, 11 semitones down. It sounds wide and sharp, leaning toward the octave.",
         "Minor 7th is 1 semitone narrower than the interval played. It would sound wide, relaxed and bluesy. The classic one-semitone slip.",
-        "Octave is 1 semitone wider than the interval played. It would sound like the same note again, blended into one. The classic one-semitone slip."
+        "Octave is 1 semitone wider than the interval played. It would sound like the same note again, blended into one. The classic one-semitone slip.",
+        "Major 6th is 2 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-16"
     },
@@ -595,14 +627,16 @@
       "options": [
         "Minor 7th",
         "Octave",
-        "Major 7th"
+        "Major 7th",
+        "Major 6th"
       ],
       "answer": 1,
       "why": "The octave sounds like the same note again, blended into one; the major 7th sounds wide and sharp, leaning toward the octave. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Minor 7th is 2 semitones narrower than the interval played. It would sound wide, relaxed and bluesy.",
         "Octave, 12 semitones down. It sounds like the same note again, blended into one.",
-        "Major 7th is 1 semitone narrower than the interval played. It would sound wide and sharp, leaning toward the octave. The classic one-semitone slip."
+        "Major 7th is 1 semitone narrower than the interval played. It would sound wide and sharp, leaning toward the octave. The classic one-semitone slip.",
+        "Major 6th is 3 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-17"
     },
@@ -630,14 +664,16 @@
       "options": [
         "Minor 7th",
         "Octave",
-        "Major 7th"
+        "Major 7th",
+        "Major 6th"
       ],
       "answer": 2,
       "why": "The major 7th sounds wide and sharp, leaning toward the octave; the octave sounds like the same note again, blended into one. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Minor 7th is 1 semitone narrower than the interval played. It would sound wide, relaxed and bluesy. The classic one-semitone slip.",
         "Octave is 1 semitone wider than the interval played. It would sound like the same note again, blended into one. The classic one-semitone slip.",
-        "Major 7th, 11 semitones down. It sounds wide and sharp, leaning toward the octave."
+        "Major 7th, 11 semitones down. It sounds wide and sharp, leaning toward the octave.",
+        "Major 6th is 2 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-18"
     },
@@ -665,14 +701,16 @@
       "options": [
         "Minor 7th",
         "Octave",
-        "Major 7th"
+        "Major 7th",
+        "Major 6th"
       ],
       "answer": 2,
       "why": "The major 7th sounds wide and sharp, leaning toward the octave; the octave sounds like the same note again, blended into one. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Minor 7th is 1 semitone narrower than the interval played. It would sound wide, relaxed and bluesy. The classic one-semitone slip.",
         "Octave is 1 semitone wider than the interval played. It would sound like the same note again, blended into one. The classic one-semitone slip.",
-        "Major 7th, 11 semitones down. It sounds wide and sharp, leaning toward the octave."
+        "Major 7th, 11 semitones down. It sounds wide and sharp, leaning toward the octave.",
+        "Major 6th is 2 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-21"
     },
@@ -694,20 +732,22 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.35
       },
       "options": [
         "Octave",
         "Minor 7th",
-        "Major 7th"
+        "Major 7th",
+        "Major 6th"
       ],
       "answer": 0,
       "why": "The octave sounds like the same note again, blended into one; the major 7th sounds wide and sharp, leaning toward the octave. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Octave, 12 semitones down. It sounds like the same note again, blended into one.",
         "Minor 7th is 2 semitones narrower than the interval played. It would sound wide, relaxed and bluesy.",
-        "Major 7th is 1 semitone narrower than the interval played. It would sound wide and sharp, leaning toward the octave. The classic one-semitone slip."
+        "Major 7th is 1 semitone narrower than the interval played. It would sound wide and sharp, leaning toward the octave. The classic one-semitone slip.",
+        "Major 6th is 3 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-22"
     },
@@ -732,14 +772,16 @@
       "options": [
         "Minor 7th",
         "Octave",
-        "Major 7th"
+        "Major 7th",
+        "Major 6th"
       ],
       "answer": 2,
       "why": "The major 7th sounds sharp and glassy, a thin rub just under the octave; the octave sounds so well blended that the two notes fuse into one. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Minor 7th is 1 semitone narrower than the interval played. It would sound mellow but restless, wanting to move on. The classic one-semitone slip.",
         "Octave is 1 semitone wider than the interval played. It would sound so well blended that the two notes fuse into one. The classic one-semitone slip.",
-        "Major 7th, 11 semitones apart, sounded together. It sounds sharp and glassy, a thin rub just under the octave."
+        "Major 7th, 11 semitones apart, sounded together. It sounds sharp and glassy, a thin rub just under the octave.",
+        "Major 6th is 2 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-23"
     },
@@ -764,14 +806,16 @@
       "options": [
         "Minor 7th",
         "Octave",
-        "Major 7th"
+        "Major 7th",
+        "Major 6th"
       ],
       "answer": 1,
       "why": "The octave sounds so well blended that the two notes fuse into one; the major 7th sounds sharp and glassy, a thin rub just under the octave. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Minor 7th is 2 semitones narrower than the interval played. It would sound mellow but restless, wanting to move on.",
         "Octave, 12 semitones apart, sounded together. It sounds so well blended that the two notes fuse into one.",
-        "Major 7th is 1 semitone narrower than the interval played. It would sound sharp and glassy, a thin rub just under the octave. The classic one-semitone slip."
+        "Major 7th is 1 semitone narrower than the interval played. It would sound sharp and glassy, a thin rub just under the octave. The classic one-semitone slip.",
+        "Major 6th is 3 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-24"
     },
@@ -796,14 +840,16 @@
       "options": [
         "Octave",
         "Minor 7th",
-        "Major 7th"
+        "Major 7th",
+        "Major 6th"
       ],
       "answer": 0,
       "why": "The octave sounds so well blended that the two notes fuse into one; the major 7th sounds sharp and glassy, a thin rub just under the octave. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Octave, 12 semitones apart, sounded together. It sounds so well blended that the two notes fuse into one.",
         "Minor 7th is 2 semitones narrower than the interval played. It would sound mellow but restless, wanting to move on.",
-        "Major 7th is 1 semitone narrower than the interval played. It would sound sharp and glassy, a thin rub just under the octave. The classic one-semitone slip."
+        "Major 7th is 1 semitone narrower than the interval played. It would sound sharp and glassy, a thin rub just under the octave. The classic one-semitone slip.",
+        "Major 6th is 3 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-25"
     },
@@ -828,14 +874,16 @@
       "options": [
         "Minor 7th",
         "Octave",
-        "Major 7th"
+        "Major 7th",
+        "Major 6th"
       ],
       "answer": 2,
       "why": "The major 7th sounds sharp and glassy, a thin rub just under the octave; the octave sounds so well blended that the two notes fuse into one. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Minor 7th is 1 semitone narrower than the interval played. It would sound mellow but restless, wanting to move on. The classic one-semitone slip.",
         "Octave is 1 semitone wider than the interval played. It would sound so well blended that the two notes fuse into one. The classic one-semitone slip.",
-        "Major 7th, 11 semitones apart, sounded together. It sounds sharp and glassy, a thin rub just under the octave."
+        "Major 7th, 11 semitones apart, sounded together. It sounds sharp and glassy, a thin rub just under the octave.",
+        "Major 6th is 2 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-26"
     },
@@ -860,14 +908,16 @@
       "options": [
         "Minor 7th",
         "Octave",
-        "Major 7th"
+        "Major 7th",
+        "Major 6th"
       ],
       "answer": 1,
       "why": "The octave sounds so well blended that the two notes fuse into one; the major 7th sounds sharp and glassy, a thin rub just under the octave. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Minor 7th is 2 semitones narrower than the interval played. It would sound mellow but restless, wanting to move on.",
         "Octave, 12 semitones apart, sounded together. It sounds so well blended that the two notes fuse into one.",
-        "Major 7th is 1 semitone narrower than the interval played. It would sound sharp and glassy, a thin rub just under the octave. The classic one-semitone slip."
+        "Major 7th is 1 semitone narrower than the interval played. It would sound sharp and glassy, a thin rub just under the octave. The classic one-semitone slip.",
+        "Major 6th is 3 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-27"
     },
@@ -892,14 +942,16 @@
       "options": [
         "Major 7th",
         "Minor 7th",
-        "Octave"
+        "Octave",
+        "Major 6th"
       ],
       "answer": 0,
       "why": "The major 7th sounds sharp and glassy, a thin rub just under the octave; the octave sounds so well blended that the two notes fuse into one. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Major 7th, 11 semitones apart, sounded together. It sounds sharp and glassy, a thin rub just under the octave.",
         "Minor 7th is 1 semitone narrower than the interval played. It would sound mellow but restless, wanting to move on. The classic one-semitone slip.",
-        "Octave is 1 semitone wider than the interval played. It would sound so well blended that the two notes fuse into one. The classic one-semitone slip."
+        "Octave is 1 semitone wider than the interval played. It would sound so well blended that the two notes fuse into one. The classic one-semitone slip.",
+        "Major 6th is 2 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-28"
     },
@@ -924,14 +976,16 @@
       "options": [
         "Minor 7th",
         "Major 7th",
-        "Octave"
+        "Octave",
+        "Major 6th"
       ],
       "answer": 1,
       "why": "The major 7th sounds sharp and glassy, a thin rub just under the octave; the octave sounds so well blended that the two notes fuse into one. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Minor 7th is 1 semitone narrower than the interval played. It would sound mellow but restless, wanting to move on. The classic one-semitone slip.",
         "Major 7th, 11 semitones apart, sounded together. It sounds sharp and glassy, a thin rub just under the octave.",
-        "Octave is 1 semitone wider than the interval played. It would sound so well blended that the two notes fuse into one. The classic one-semitone slip."
+        "Octave is 1 semitone wider than the interval played. It would sound so well blended that the two notes fuse into one. The classic one-semitone slip.",
+        "Major 6th is 2 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-29"
     },
@@ -956,14 +1010,16 @@
       "options": [
         "Minor 7th",
         "Major 7th",
-        "Octave"
+        "Octave",
+        "Major 6th"
       ],
       "answer": 2,
       "why": "The octave sounds so well blended that the two notes fuse into one; the major 7th sounds sharp and glassy, a thin rub just under the octave. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Minor 7th is 2 semitones narrower than the interval played. It would sound mellow but restless, wanting to move on.",
         "Major 7th is 1 semitone narrower than the interval played. It would sound sharp and glassy, a thin rub just under the octave. The classic one-semitone slip.",
-        "Octave, 12 semitones apart, sounded together. It sounds so well blended that the two notes fuse into one."
+        "Octave, 12 semitones apart, sounded together. It sounds so well blended that the two notes fuse into one.",
+        "Major 6th is 3 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-30"
     },
@@ -988,14 +1044,16 @@
       "options": [
         "Major 7th",
         "Minor 7th",
-        "Octave"
+        "Octave",
+        "Major 6th"
       ],
       "answer": 0,
       "why": "The major 7th sounds sharp and glassy, a thin rub just under the octave; the octave sounds so well blended that the two notes fuse into one. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Major 7th, 11 semitones apart, sounded together. It sounds sharp and glassy, a thin rub just under the octave.",
         "Minor 7th is 1 semitone narrower than the interval played. It would sound mellow but restless, wanting to move on. The classic one-semitone slip.",
-        "Octave is 1 semitone wider than the interval played. It would sound so well blended that the two notes fuse into one. The classic one-semitone slip."
+        "Octave is 1 semitone wider than the interval played. It would sound so well blended that the two notes fuse into one. The classic one-semitone slip.",
+        "Major 6th is 2 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-31"
     },
@@ -1020,14 +1078,16 @@
       "options": [
         "Minor 7th",
         "Octave",
-        "Major 7th"
+        "Major 7th",
+        "Major 6th"
       ],
       "answer": 1,
       "why": "The octave sounds so well blended that the two notes fuse into one; the major 7th sounds sharp and glassy, a thin rub just under the octave. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Minor 7th is 2 semitones narrower than the interval played. It would sound mellow but restless, wanting to move on.",
         "Octave, 12 semitones apart, sounded together. It sounds so well blended that the two notes fuse into one.",
-        "Major 7th is 1 semitone narrower than the interval played. It would sound sharp and glassy, a thin rub just under the octave. The classic one-semitone slip."
+        "Major 7th is 1 semitone narrower than the interval played. It would sound sharp and glassy, a thin rub just under the octave. The classic one-semitone slip.",
+        "Major 6th is 3 semitones narrower than the interval played. It would sound wide and sweet."
       ],
       "id": "ear-interval-seventh-octave-32"
     },
@@ -1162,7 +1222,7 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.35
       },
       "options": [

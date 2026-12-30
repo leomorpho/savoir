@@ -12,4 +12,4 @@ I serves tonic, IV serves predominant and V serves dominant in these exercises. 
 
 ## How to listen
 
-Practise three chord roles two at a time in C major: tonic C major (I), predominant F major (IV) or D minor (ii), and dominant G major (V). Match the audible chord, rather than judging whether an ending feels finished.
+In C major the roles are tonic C major (I), predominant F major (IV) or D minor (ii), and dominant G major (V). A minor (vi) can take the place of I after V. Each exercise plays four chords in a new key. Match the audible chord, rather than judging whether an ending feels finished.

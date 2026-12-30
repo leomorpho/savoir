@@ -48,14 +48,16 @@
       "options": [
         "Dorian",
         "Aeolian",
-        "Mixolydian"
+        "Mixolydian",
+        "Ionian"
       ],
       "answer": 0,
       "why": "Minor 3rd, then a bright 6th: that lifted 6th is what plain minor lacks.",
       "explanations": [
         "Dorian: minor with a raised 6th: a minor 3rd and minor 7th, but a major 6th (9 semitones).",
         "Aeolian: its 6th note is a minor 6th (8 semitones above home) where the scale played has a major 6th (9). One note off.",
-        "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3). One note off."
+        "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3). One note off.",
+        "Ionian would put degree 3 at 4 semitones above home (here it is 3) and degree 7 at 11 semitones above home (here it is 10)."
       ],
       "id": "ear-scale-dorian-1"
     },
@@ -101,14 +103,16 @@
       "options": [
         "Mixolydian",
         "Aeolian",
-        "Dorian"
+        "Dorian",
+        "Phrygian"
       ],
       "answer": 1,
       "why": "Minor 3rd with a low 6th, 8 semitones above home instead of Dorian's 9: heavy, not lifted.",
       "explanations": [
         "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3); its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). Two notes off.",
         "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones).",
-        "Dorian: its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). One note off."
+        "Dorian: its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). One note off.",
+        "Phrygian would put degree 2 at 1 semitone above home (here it is 2)."
       ],
       "id": "ear-scale-dorian-2"
     },
@@ -154,14 +158,16 @@
       "options": [
         "Aeolian",
         "Mixolydian",
-        "Dorian"
+        "Dorian",
+        "Ionian"
       ],
       "answer": 2,
       "why": "Minor 3rd, then a bright 6th: that lifted 6th is what plain minor lacks.",
       "explanations": [
         "Aeolian: its 6th note is a minor 6th (8 semitones above home) where the scale played has a major 6th (9). One note off.",
         "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3). One note off.",
-        "Dorian: minor with a raised 6th: a minor 3rd and minor 7th, but a major 6th (9 semitones)."
+        "Dorian: minor with a raised 6th: a minor 3rd and minor 7th, but a major 6th (9 semitones).",
+        "Ionian would put degree 3 at 4 semitones above home (here it is 3) and degree 7 at 11 semitones above home (here it is 10)."
       ],
       "id": "ear-scale-dorian-3"
     },
@@ -219,14 +225,16 @@
       "options": [
         "Mixolydian",
         "Aeolian",
-        "Dorian"
+        "Dorian",
+        "Phrygian"
       ],
       "answer": 1,
       "why": "Minor 3rd with a low 6th, 8 semitones above home instead of Dorian's 9: heavy, not lifted.",
       "explanations": [
         "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3); its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). Two notes off.",
         "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones).",
-        "Dorian: its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). One note off."
+        "Dorian: its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). One note off.",
+        "Phrygian would put degree 2 at 1 semitone above home (here it is 2)."
       ],
       "id": "ear-scale-dorian-4"
     },
@@ -284,14 +292,16 @@
       "options": [
         "Aeolian",
         "Mixolydian",
-        "Dorian"
+        "Dorian",
+        "Ionian"
       ],
       "answer": 2,
       "why": "Minor 3rd, then a bright 6th: that lifted 6th is what plain minor lacks.",
       "explanations": [
         "Aeolian: its 6th note is a minor 6th (8 semitones above home) where the scale played has a major 6th (9). One note off.",
         "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3). One note off.",
-        "Dorian: minor with a raised 6th: a minor 3rd and minor 7th, but a major 6th (9 semitones)."
+        "Dorian: minor with a raised 6th: a minor 3rd and minor 7th, but a major 6th (9 semitones).",
+        "Ionian would put degree 3 at 4 semitones above home (here it is 3) and degree 7 at 11 semitones above home (here it is 10)."
       ],
       "id": "ear-scale-dorian-5"
     },
@@ -358,14 +368,16 @@
       "options": [
         "Aeolian",
         "Mixolydian",
-        "Dorian"
+        "Dorian",
+        "Phrygian"
       ],
       "answer": 0,
       "why": "Minor 3rd with a low 6th, 8 semitones above home instead of Dorian's 9: heavy, not lifted.",
       "explanations": [
         "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones).",
         "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3); its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). Two notes off.",
-        "Dorian: its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). One note off."
+        "Dorian: its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). One note off.",
+        "Phrygian would put degree 2 at 1 semitone above home (here it is 2)."
       ],
       "id": "ear-scale-dorian-6"
     },
@@ -432,14 +444,16 @@
       "options": [
         "Aeolian",
         "Mixolydian",
-        "Dorian"
+        "Dorian",
+        "Ionian"
       ],
       "answer": 2,
       "why": "Minor 3rd, then a bright 6th: that lifted 6th is what plain minor lacks.",
       "explanations": [
         "Aeolian: its 6th note is a minor 6th (8 semitones above home) where the scale played has a major 6th (9). One note off.",
         "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3). One note off.",
-        "Dorian: minor with a raised 6th: a minor 3rd and minor 7th, but a major 6th (9 semitones)."
+        "Dorian: minor with a raised 6th: a minor 3rd and minor 7th, but a major 6th (9 semitones).",
+        "Ionian would put degree 3 at 4 semitones above home (here it is 3) and degree 7 at 11 semitones above home (here it is 10)."
       ],
       "id": "ear-scale-dorian-7"
     },
@@ -485,14 +499,16 @@
       "options": [
         "Aeolian",
         "Mixolydian",
-        "Dorian"
+        "Dorian",
+        "Phrygian"
       ],
       "answer": 0,
       "why": "Minor 3rd with a low 6th, 8 semitones above home instead of Dorian's 9: heavy, not lifted.",
       "explanations": [
         "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones).",
         "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3); its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). Two notes off.",
-        "Dorian: its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). One note off."
+        "Dorian: its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). One note off.",
+        "Phrygian would put degree 2 at 1 semitone above home (here it is 2)."
       ],
       "id": "ear-scale-dorian-8"
     },
@@ -538,14 +554,16 @@
       "options": [
         "Aeolian",
         "Dorian",
-        "Mixolydian"
+        "Mixolydian",
+        "Ionian"
       ],
       "answer": 1,
       "why": "Minor 3rd, then a bright 6th: that lifted 6th is what plain minor lacks.",
       "explanations": [
         "Aeolian: its 6th note is a minor 6th (8 semitones above home) where the scale played has a major 6th (9). One note off.",
         "Dorian: minor with a raised 6th: a minor 3rd and minor 7th, but a major 6th (9 semitones).",
-        "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3). One note off."
+        "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3). One note off.",
+        "Ionian would put degree 3 at 4 semitones above home (here it is 3) and degree 7 at 11 semitones above home (here it is 10)."
       ],
       "id": "ear-scale-dorian-9"
     },
@@ -591,14 +609,16 @@
       "options": [
         "Aeolian",
         "Mixolydian",
-        "Dorian"
+        "Dorian",
+        "Phrygian"
       ],
       "answer": 0,
       "why": "Minor 3rd with a low 6th, 8 semitones above home instead of Dorian's 9: heavy, not lifted.",
       "explanations": [
         "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones).",
         "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3); its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). Two notes off.",
-        "Dorian: its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). One note off."
+        "Dorian: its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). One note off.",
+        "Phrygian would put degree 2 at 1 semitone above home (here it is 2)."
       ],
       "id": "ear-scale-dorian-10"
     },
@@ -644,14 +664,16 @@
       "options": [
         "Aeolian",
         "Dorian",
-        "Mixolydian"
+        "Mixolydian",
+        "Ionian"
       ],
       "answer": 1,
       "why": "Minor 3rd, then a bright 6th: that lifted 6th is what plain minor lacks.",
       "explanations": [
         "Aeolian: its 6th note is a minor 6th (8 semitones above home) where the scale played has a major 6th (9). One note off.",
         "Dorian: minor with a raised 6th: a minor 3rd and minor 7th, but a major 6th (9 semitones).",
-        "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3). One note off."
+        "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3). One note off.",
+        "Ionian would put degree 3 at 4 semitones above home (here it is 3) and degree 7 at 11 semitones above home (here it is 10)."
       ],
       "id": "ear-scale-dorian-11"
     },
@@ -697,14 +719,16 @@
       "options": [
         "Mixolydian",
         "Dorian",
-        "Aeolian"
+        "Aeolian",
+        "Phrygian"
       ],
       "answer": 2,
       "why": "Minor 3rd with a low 6th, 8 semitones above home instead of Dorian's 9: heavy, not lifted.",
       "explanations": [
         "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3); its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). Two notes off.",
         "Dorian: its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). One note off.",
-        "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones)."
+        "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones).",
+        "Phrygian would put degree 2 at 1 semitone above home (here it is 2)."
       ],
       "id": "ear-scale-dorian-12"
     }

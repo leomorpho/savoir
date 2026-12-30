@@ -19,29 +19,33 @@
           ]
         ],
         "root": {
-          "min": "A3",
-          "max": "A4"
+          "min": "C3",
+          "max": "C5"
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.2,
+        "dur": 1.5,
         "gap": 0.2
       },
       "options": [
         "Major 7th chord",
-        "Dominant 7th chord"
+        "Dominant 7th chord",
+        "Major 6th chord",
+        "Minor 7th chord"
       ],
       "answer": 0,
-      "why": "Major 7th: a major third and a seventh only 1 semitone under the octave; bright and dreamy where the other four are bluesy, mellow or tense.",
+      "why": "All of these have a perfect fifth. Check the third first, then the top note: 9 semitones above the root is a sixth, 10 a minor seventh, 11 a major seventh.",
       "explanations": [
-        "Major 7th chord: its notes sit 4, 7 and 11 semitones above the root, so it sounds bright and dreamy, with a gentle sharp edge.",
-        "Dominant 7th chord would put its seventh 1 semitone lower than this chord does. It would sound bluesy and restless, pulling onward."
+        "Major 7th chord: its notes sit 4, 7 and 11 semitones above the root.",
+        "Dominant 7th chord would put its seventh 1 semitone lower than this chord does.",
+        "Major 6th chord has a sixth where this chord has a seventh: 2 semitones lower.",
+        "Minor 7th chord would put its third 1 semitone lower and its seventh 1 semitone lower than this chord does."
       ],
       "id": "ear-chord-seventh-major-frame-1"
     },
     {
       "type": "mcq",
-      "q": "A chord is played note by note, rising. Which chord is it?",
+      "q": "A chord is played one note at a time, rising. Which chord is it?",
       "audio": {
         "notes": [
           [
@@ -58,23 +62,27 @@
           ]
         ],
         "root": {
-          "min": "C4",
+          "min": "C3",
           "max": "C5"
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 0.6,
-        "gap": 0.1
+        "dur": 0.55,
+        "gap": 0.08
       },
       "options": [
+        "Minor 7th chord",
         "Dominant 7th chord",
-        "Major 7th chord"
+        "Major 7th chord",
+        "Major 6th chord"
       ],
-      "answer": 0,
-      "why": "Dominant 7th: a major third with a seventh 2 semitones under the octave; bluesy and restless, where the major 7th floats.",
+      "answer": 1,
+      "why": "All of these have a perfect fifth. Check the third first, then the top note: 9 semitones above the root is a sixth, 10 a minor seventh, 11 a major seventh.",
       "explanations": [
-        "Dominant 7th chord: its notes sit 4, 7 and 10 semitones above the root, so it sounds bluesy and restless, pulling onward.",
-        "Major 7th chord would put its seventh 1 semitone higher than this chord does. It would sound bright and dreamy, with a gentle sharp edge."
+        "Minor 7th chord would put its third 1 semitone lower than this chord does.",
+        "Dominant 7th chord: its notes sit 4, 7 and 10 semitones above the root.",
+        "Major 7th chord would put its seventh 1 semitone higher than this chord does.",
+        "Major 6th chord has a sixth where this chord has a seventh: 1 semitone lower."
       ],
       "id": "ear-chord-seventh-major-frame-2"
     },
@@ -91,25 +99,72 @@
           ]
         ],
         "root": {
-          "min": "G3",
-          "max": "G4"
+          "min": "C3",
+          "max": "C5"
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.3,
+        "dur": 1.5,
         "gap": 0.2
       },
       "options": [
         "Major 7th chord",
-        "Dominant 7th chord"
+        "Minor 7th chord",
+        "Dominant 7th chord",
+        "Major 6th chord"
       ],
-      "answer": 1,
-      "why": "Dominant 7th: a major third with a seventh 2 semitones under the octave; bluesy and restless, where the major 7th floats.",
+      "answer": 2,
+      "why": "All of these have a perfect fifth. Check the third first, then the top note: 9 semitones above the root is a sixth, 10 a minor seventh, 11 a major seventh.",
       "explanations": [
-        "Major 7th chord would put its seventh 1 semitone higher than this chord does. It would sound bright and dreamy, with a gentle sharp edge.",
-        "Dominant 7th chord: its notes sit 4, 7 and 10 semitones above the root, so it sounds bluesy and restless, pulling onward."
+        "Major 7th chord would put its seventh 1 semitone higher than this chord does.",
+        "Minor 7th chord would put its third 1 semitone lower than this chord does.",
+        "Dominant 7th chord: its notes sit 4, 7 and 10 semitones above the root.",
+        "Major 6th chord has a sixth where this chord has a seventh: 1 semitone lower."
       ],
       "id": "ear-chord-seventh-major-frame-3"
+    },
+    {
+      "type": "mcq",
+      "q": "A chord is played one note at a time, falling. Which chord is it?",
+      "audio": {
+        "notes": [
+          [
+            11
+          ],
+          [
+            7
+          ],
+          [
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.08
+      },
+      "options": [
+        "Dominant 7th chord",
+        "Major 7th chord",
+        "Minor 7th chord",
+        "Major 6th chord"
+      ],
+      "answer": 1,
+      "why": "All of these have a perfect fifth. Check the third first, then the top note: 9 semitones above the root is a sixth, 10 a minor seventh, 11 a major seventh.",
+      "explanations": [
+        "Dominant 7th chord would put its seventh 1 semitone lower than this chord does.",
+        "Major 7th chord: its notes sit 4, 7 and 11 semitones above the root.",
+        "Minor 7th chord would put its third 1 semitone lower and its seventh 1 semitone lower than this chord does.",
+        "Major 6th chord has a sixth where this chord has a seventh: 2 semitones lower."
+      ],
+      "id": "ear-chord-seventh-major-frame-4"
     },
     {
       "type": "mcq",
@@ -120,7 +175,7 @@
             0,
             4,
             7,
-            11
+            9
           ]
         ],
         "root": {
@@ -133,16 +188,63 @@
         "gap": 0.2
       },
       "options": [
+        "Dominant 7th chord",
+        "Minor 7th chord",
         "Major 7th chord",
-        "Dominant 7th chord"
+        "Major 6th chord"
       ],
-      "answer": 0,
-      "why": "Major 7th: a major third and a seventh only 1 semitone under the octave; bright and dreamy where the other four are bluesy, mellow or tense.",
+      "answer": 3,
+      "why": "All of these have a perfect fifth. Check the third first, then the top note: 9 semitones above the root is a sixth, 10 a minor seventh, 11 a major seventh.",
       "explanations": [
-        "Major 7th chord: its notes sit 4, 7 and 11 semitones above the root, so it sounds bright and dreamy, with a gentle sharp edge.",
-        "Dominant 7th chord would put its seventh 1 semitone lower than this chord does. It would sound bluesy and restless, pulling onward."
+        "Dominant 7th chord has a seventh where this chord has a sixth: 1 semitone higher.",
+        "Minor 7th chord has a seventh where this chord has a sixth: 1 semitone lower and 1 semitone higher.",
+        "Major 7th chord has a seventh where this chord has a sixth: 2 semitones higher.",
+        "Major 6th chord: its notes sit 4, 7 and 9 semitones above the root."
       ],
-      "id": "ear-chord-seventh-major-frame-4"
+      "id": "ear-chord-seventh-major-frame-5"
+    },
+    {
+      "type": "mcq",
+      "q": "A chord is played one note at a time, falling. Which chord is it?",
+      "audio": {
+        "notes": [
+          [
+            10
+          ],
+          [
+            7
+          ],
+          [
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.08
+      },
+      "options": [
+        "Major 6th chord",
+        "Major 7th chord",
+        "Dominant 7th chord",
+        "Minor 7th chord"
+      ],
+      "answer": 2,
+      "why": "All of these have a perfect fifth. Check the third first, then the top note: 9 semitones above the root is a sixth, 10 a minor seventh, 11 a major seventh.",
+      "explanations": [
+        "Major 6th chord has a sixth where this chord has a seventh: 1 semitone lower.",
+        "Major 7th chord would put its seventh 1 semitone higher than this chord does.",
+        "Dominant 7th chord: its notes sit 4, 7 and 10 semitones above the root.",
+        "Minor 7th chord would put its third 1 semitone lower than this chord does."
+      ],
+      "id": "ear-chord-seventh-major-frame-6"
     }
   ]
 }

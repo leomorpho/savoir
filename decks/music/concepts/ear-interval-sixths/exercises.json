@@ -32,14 +32,16 @@
       "options": [
         "Major 6th",
         "Minor 6th",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Minor 7th"
       ],
       "answer": 0,
       "why": "Both are wide, but the major 6th is warmer and sweeter, the minor 6th darker and more yearning.",
       "explanations": [
         "Major 6th, 9 semitones up. A wide leap with a warm, sweet top note: do to la, an octave minus a minor 3rd.",
         "Minor 6th is 1 semitone narrower than the interval played. It would sound wide and yearning.",
-        "Perfect 5th is 2 semitones narrower than the interval played. It would sound hollow and strong."
+        "Perfect 5th is 2 semitones narrower than the interval played. It would sound hollow and strong.",
+        "Minor 7th is 1 semitone wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-1"
     },
@@ -67,14 +69,16 @@
       "options": [
         "Major 6th",
         "Perfect 5th",
-        "Minor 6th"
+        "Minor 6th",
+        "Tritone"
       ],
       "answer": 2,
       "why": "A perfect 5th is hollow and stable; a minor 6th is one semitone wider and has a yearning, darker lean.",
       "explanations": [
         "Major 6th is 1 semitone wider than the interval played. It would sound wide and sweet.",
         "Perfect 5th is 1 semitone narrower than the interval played. It would sound hollow and strong.",
-        "Minor 6th, 8 semitones up. A wide leap with a darker, yearning top note: an octave minus a major 3rd."
+        "Minor 6th, 8 semitones up. A wide leap with a darker, yearning top note: an octave minus a major 3rd.",
+        "Tritone is 2 semitones narrower than the interval played. It would sound unsettled, hanging and leaning instead of resting."
       ],
       "id": "ear-interval-sixths-2"
     },
@@ -102,14 +106,16 @@
       "options": [
         "Major 6th",
         "Minor 6th",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Minor 7th"
       ],
       "answer": 0,
       "why": "Both are wide, but the major 6th is warmer and sweeter, the minor 6th darker and more yearning.",
       "explanations": [
         "Major 6th, 9 semitones up. A wide leap with a warm, sweet top note: do to la, an octave minus a minor 3rd.",
         "Minor 6th is 1 semitone narrower than the interval played. It would sound wide and yearning.",
-        "Perfect 5th is 2 semitones narrower than the interval played. It would sound hollow and strong."
+        "Perfect 5th is 2 semitones narrower than the interval played. It would sound hollow and strong.",
+        "Minor 7th is 1 semitone wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-3"
     },
@@ -131,20 +137,22 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.35
       },
       "options": [
         "Major 6th",
         "Minor 6th",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Tritone"
       ],
       "answer": 1,
       "why": "A perfect 5th is hollow and stable; a minor 6th is one semitone wider and has a yearning, darker lean.",
       "explanations": [
         "Major 6th is 1 semitone wider than the interval played. It would sound wide and sweet.",
         "Minor 6th, 8 semitones up. A wide leap with a darker, yearning top note: an octave minus a major 3rd.",
-        "Perfect 5th is 1 semitone narrower than the interval played. It would sound hollow and strong."
+        "Perfect 5th is 1 semitone narrower than the interval played. It would sound hollow and strong.",
+        "Tritone is 2 semitones narrower than the interval played. It would sound unsettled, hanging and leaning instead of resting."
       ],
       "id": "ear-interval-sixths-4"
     },
@@ -172,14 +180,16 @@
       "options": [
         "Major 6th",
         "Minor 6th",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Minor 7th"
       ],
       "answer": 0,
       "why": "Both are wide, but the major 6th is warmer and sweeter, the minor 6th darker and more yearning.",
       "explanations": [
         "Major 6th, 9 semitones up. A wide leap with a warm, sweet top note: do to la, an octave minus a minor 3rd.",
         "Minor 6th is 1 semitone narrower than the interval played. It would sound wide and yearning.",
-        "Perfect 5th is 2 semitones narrower than the interval played. It would sound hollow and strong."
+        "Perfect 5th is 2 semitones narrower than the interval played. It would sound hollow and strong.",
+        "Minor 7th is 1 semitone wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-5"
     },
@@ -207,14 +217,16 @@
       "options": [
         "Perfect 5th",
         "Major 6th",
-        "Minor 6th"
+        "Minor 6th",
+        "Tritone"
       ],
       "answer": 2,
       "why": "A perfect 5th is hollow and stable; a minor 6th is one semitone wider and has a yearning, darker lean.",
       "explanations": [
         "Perfect 5th is 1 semitone narrower than the interval played. It would sound hollow and strong.",
         "Major 6th is 1 semitone wider than the interval played. It would sound wide and sweet.",
-        "Minor 6th, 8 semitones up. A wide leap with a darker, yearning top note: an octave minus a major 3rd."
+        "Minor 6th, 8 semitones up. A wide leap with a darker, yearning top note: an octave minus a major 3rd.",
+        "Tritone is 2 semitones narrower than the interval played. It would sound unsettled, hanging and leaning instead of resting."
       ],
       "id": "ear-interval-sixths-6"
     },
@@ -242,14 +254,16 @@
       "options": [
         "Perfect 5th",
         "Major 6th",
-        "Minor 6th"
+        "Minor 6th",
+        "Minor 7th"
       ],
       "answer": 1,
       "why": "Both are wide, but the major 6th is warmer and sweeter, the minor 6th darker and more yearning.",
       "explanations": [
         "Perfect 5th is 2 semitones narrower than the interval played. It would sound hollow and strong.",
         "Major 6th, 9 semitones up. A wide leap with a warm, sweet top note: do to la, an octave minus a minor 3rd.",
-        "Minor 6th is 1 semitone narrower than the interval played. It would sound wide and yearning."
+        "Minor 6th is 1 semitone narrower than the interval played. It would sound wide and yearning.",
+        "Minor 7th is 1 semitone wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-7"
     },
@@ -277,14 +291,16 @@
       "options": [
         "Major 6th",
         "Perfect 5th",
-        "Minor 6th"
+        "Minor 6th",
+        "Tritone"
       ],
       "answer": 2,
       "why": "A perfect 5th is hollow and stable; a minor 6th is one semitone wider and has a yearning, darker lean.",
       "explanations": [
         "Major 6th is 1 semitone wider than the interval played. It would sound wide and sweet.",
         "Perfect 5th is 1 semitone narrower than the interval played. It would sound hollow and strong.",
-        "Minor 6th, 8 semitones up. A wide leap with a darker, yearning top note: an octave minus a major 3rd."
+        "Minor 6th, 8 semitones up. A wide leap with a darker, yearning top note: an octave minus a major 3rd.",
+        "Tritone is 2 semitones narrower than the interval played. It would sound unsettled, hanging and leaning instead of resting."
       ],
       "id": "ear-interval-sixths-8"
     },
@@ -306,20 +322,22 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.35
       },
       "options": [
         "Perfect 5th",
         "Minor 6th",
-        "Major 6th"
+        "Major 6th",
+        "Minor 7th"
       ],
       "answer": 2,
       "why": "Both are wide, but the major 6th is warmer and sweeter, the minor 6th darker and more yearning.",
       "explanations": [
         "Perfect 5th is 2 semitones narrower than the interval played. It would sound hollow and strong.",
         "Minor 6th is 1 semitone narrower than the interval played. It would sound wide and yearning.",
-        "Major 6th, 9 semitones up. A wide leap with a warm, sweet top note: do to la, an octave minus a minor 3rd."
+        "Major 6th, 9 semitones up. A wide leap with a warm, sweet top note: do to la, an octave minus a minor 3rd.",
+        "Minor 7th is 1 semitone wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-9"
     },
@@ -347,14 +365,16 @@
       "options": [
         "Perfect 5th",
         "Minor 6th",
-        "Major 6th"
+        "Major 6th",
+        "Minor 7th"
       ],
       "answer": 1,
       "why": "A perfect 5th is hollow and stable; a minor 6th is one semitone wider and has a yearning, darker lean.",
       "explanations": [
         "Perfect 5th is 1 semitone narrower than the interval played. It would sound hollow and strong.",
         "Minor 6th, 8 semitones up. A wide leap with a darker, yearning top note: an octave minus a major 3rd.",
-        "Major 6th is 1 semitone wider than the interval played. It would sound wide and sweet."
+        "Major 6th is 1 semitone wider than the interval played. It would sound wide and sweet.",
+        "Minor 7th is 2 semitones wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-10"
     },
@@ -382,14 +402,16 @@
       "options": [
         "Major 6th",
         "Minor 6th",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Minor 7th"
       ],
       "answer": 0,
       "why": "Both are wide, but the major 6th is warmer and sweeter, the minor 6th darker and more yearning.",
       "explanations": [
         "Major 6th, 9 semitones up. A wide leap with a warm, sweet top note: do to la, an octave minus a minor 3rd.",
         "Minor 6th is 1 semitone narrower than the interval played. It would sound wide and yearning.",
-        "Perfect 5th is 2 semitones narrower than the interval played. It would sound hollow and strong."
+        "Perfect 5th is 2 semitones narrower than the interval played. It would sound hollow and strong.",
+        "Minor 7th is 1 semitone wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-11"
     },
@@ -417,14 +439,16 @@
       "options": [
         "Major 6th",
         "Minor 6th",
-        "Perfect 5th"
+        "Perfect 5th",
+        "Minor 7th"
       ],
       "answer": 1,
       "why": "A perfect 5th is hollow and stable; a minor 6th is one semitone wider and has a yearning, darker lean.",
       "explanations": [
         "Major 6th is 1 semitone wider than the interval played. It would sound wide and sweet.",
         "Minor 6th, 8 semitones up. A wide leap with a darker, yearning top note: an octave minus a major 3rd.",
-        "Perfect 5th is 1 semitone narrower than the interval played. It would sound hollow and strong."
+        "Perfect 5th is 1 semitone narrower than the interval played. It would sound hollow and strong.",
+        "Minor 7th is 2 semitones wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-12"
     },
@@ -452,14 +476,16 @@
       "options": [
         "Perfect 5th",
         "Major 6th",
-        "Minor 6th"
+        "Minor 6th",
+        "Minor 7th"
       ],
       "answer": 2,
       "why": "The minor 6th sounds wide and yearning; the major 6th sounds wide, warm and sweet. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Perfect 5th is 1 semitone narrower than the interval played. It would sound strong, hollow and stable. The classic one-semitone slip.",
         "Major 6th is 1 semitone wider than the interval played. It would sound wide, warm and sweet. The classic one-semitone slip.",
-        "Minor 6th, 8 semitones down. It sounds wide and yearning."
+        "Minor 6th, 8 semitones down. It sounds wide and yearning.",
+        "Minor 7th is 2 semitones wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-13"
     },
@@ -487,14 +513,16 @@
       "options": [
         "Perfect 5th",
         "Major 6th",
-        "Minor 6th"
+        "Minor 6th",
+        "Minor 7th"
       ],
       "answer": 1,
       "why": "The major 6th sounds wide, warm and sweet; the minor 6th sounds wide and yearning. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Perfect 5th is 2 semitones narrower than the interval played. It would sound strong, hollow and stable.",
         "Major 6th, 9 semitones down. It sounds wide, warm and sweet.",
-        "Minor 6th is 1 semitone narrower than the interval played. It would sound wide and yearning. The classic one-semitone slip."
+        "Minor 6th is 1 semitone narrower than the interval played. It would sound wide and yearning. The classic one-semitone slip.",
+        "Minor 7th is 1 semitone wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-14"
     },
@@ -522,14 +550,16 @@
       "options": [
         "Major 6th",
         "Perfect 5th",
-        "Minor 6th"
+        "Minor 6th",
+        "Minor 7th"
       ],
       "answer": 0,
       "why": "The major 6th sounds wide, warm and sweet; the minor 6th sounds wide and yearning. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Major 6th, 9 semitones down. It sounds wide, warm and sweet.",
         "Perfect 5th is 2 semitones narrower than the interval played. It would sound strong, hollow and stable.",
-        "Minor 6th is 1 semitone narrower than the interval played. It would sound wide and yearning. The classic one-semitone slip."
+        "Minor 6th is 1 semitone narrower than the interval played. It would sound wide and yearning. The classic one-semitone slip.",
+        "Minor 7th is 1 semitone wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-15"
     },
@@ -551,20 +581,22 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.35
       },
       "options": [
         "Perfect 5th",
         "Major 6th",
-        "Minor 6th"
+        "Minor 6th",
+        "Minor 7th"
       ],
       "answer": 2,
       "why": "The minor 6th sounds wide and yearning; the major 6th sounds wide, warm and sweet. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Perfect 5th is 1 semitone narrower than the interval played. It would sound strong, hollow and stable. The classic one-semitone slip.",
         "Major 6th is 1 semitone wider than the interval played. It would sound wide, warm and sweet. The classic one-semitone slip.",
-        "Minor 6th, 8 semitones down. It sounds wide and yearning."
+        "Minor 6th, 8 semitones down. It sounds wide and yearning.",
+        "Minor 7th is 2 semitones wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-16"
     },
@@ -592,14 +624,16 @@
       "options": [
         "Perfect 5th",
         "Major 6th",
-        "Minor 6th"
+        "Minor 6th",
+        "Minor 7th"
       ],
       "answer": 1,
       "why": "The major 6th sounds wide, warm and sweet; the minor 6th sounds wide and yearning. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Perfect 5th is 2 semitones narrower than the interval played. It would sound strong, hollow and stable.",
         "Major 6th, 9 semitones down. It sounds wide, warm and sweet.",
-        "Minor 6th is 1 semitone narrower than the interval played. It would sound wide and yearning. The classic one-semitone slip."
+        "Minor 6th is 1 semitone narrower than the interval played. It would sound wide and yearning. The classic one-semitone slip.",
+        "Minor 7th is 1 semitone wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-17"
     },
@@ -627,14 +661,16 @@
       "options": [
         "Minor 6th",
         "Perfect 5th",
-        "Major 6th"
+        "Major 6th",
+        "Minor 7th"
       ],
       "answer": 0,
       "why": "The minor 6th sounds wide and yearning; the major 6th sounds wide, warm and sweet. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Minor 6th, 8 semitones down. It sounds wide and yearning.",
         "Perfect 5th is 1 semitone narrower than the interval played. It would sound strong, hollow and stable. The classic one-semitone slip.",
-        "Major 6th is 1 semitone wider than the interval played. It would sound wide, warm and sweet. The classic one-semitone slip."
+        "Major 6th is 1 semitone wider than the interval played. It would sound wide, warm and sweet. The classic one-semitone slip.",
+        "Minor 7th is 2 semitones wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-18"
     },
@@ -662,14 +698,16 @@
       "options": [
         "Perfect 5th",
         "Minor 6th",
-        "Major 6th"
+        "Major 6th",
+        "Minor 7th"
       ],
       "answer": 1,
       "why": "The minor 6th sounds wide and yearning; the major 6th sounds wide, warm and sweet. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Perfect 5th is 1 semitone narrower than the interval played. It would sound strong, hollow and stable. The classic one-semitone slip.",
         "Minor 6th, 8 semitones down. It sounds wide and yearning.",
-        "Major 6th is 1 semitone wider than the interval played. It would sound wide, warm and sweet. The classic one-semitone slip."
+        "Major 6th is 1 semitone wider than the interval played. It would sound wide, warm and sweet. The classic one-semitone slip.",
+        "Minor 7th is 2 semitones wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-19"
     },
@@ -697,14 +735,16 @@
       "options": [
         "Perfect 5th",
         "Minor 6th",
-        "Major 6th"
+        "Major 6th",
+        "Minor 7th"
       ],
       "answer": 2,
       "why": "The major 6th sounds wide, warm and sweet; the minor 6th sounds wide and yearning. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Perfect 5th is 2 semitones narrower than the interval played. It would sound strong, hollow and stable.",
         "Minor 6th is 1 semitone narrower than the interval played. It would sound wide and yearning. The classic one-semitone slip.",
-        "Major 6th, 9 semitones down. It sounds wide, warm and sweet."
+        "Major 6th, 9 semitones down. It sounds wide, warm and sweet.",
+        "Minor 7th is 1 semitone wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-20"
     },
@@ -732,14 +772,16 @@
       "options": [
         "Minor 6th",
         "Perfect 5th",
-        "Major 6th"
+        "Major 6th",
+        "Minor 7th"
       ],
       "answer": 0,
       "why": "The minor 6th sounds wide and yearning; the major 6th sounds wide, warm and sweet. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Minor 6th, 8 semitones down. It sounds wide and yearning.",
         "Perfect 5th is 1 semitone narrower than the interval played. It would sound strong, hollow and stable. The classic one-semitone slip.",
-        "Major 6th is 1 semitone wider than the interval played. It would sound wide, warm and sweet. The classic one-semitone slip."
+        "Major 6th is 1 semitone wider than the interval played. It would sound wide, warm and sweet. The classic one-semitone slip.",
+        "Minor 7th is 2 semitones wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-21"
     },
@@ -761,20 +803,22 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.35
       },
       "options": [
         "Perfect 5th",
         "Minor 6th",
-        "Major 6th"
+        "Major 6th",
+        "Minor 7th"
       ],
       "answer": 2,
       "why": "The major 6th sounds wide, warm and sweet; the minor 6th sounds wide and yearning. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
       "explanations": [
         "Perfect 5th is 2 semitones narrower than the interval played. It would sound strong, hollow and stable.",
         "Minor 6th is 1 semitone narrower than the interval played. It would sound wide and yearning. The classic one-semitone slip.",
-        "Major 6th, 9 semitones down. It sounds wide, warm and sweet."
+        "Major 6th, 9 semitones down. It sounds wide, warm and sweet.",
+        "Minor 7th is 1 semitone wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-22"
     },
@@ -799,14 +843,16 @@
       "options": [
         "Perfect 5th",
         "Major 6th",
-        "Minor 6th"
+        "Minor 6th",
+        "Minor 7th"
       ],
       "answer": 2,
       "why": "The minor 6th sounds warm, sweet and a little dark; the major 6th sounds sweet and bright, a smooth wide blend. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Perfect 5th is 1 semitone narrower than the interval played. It would sound hollow and strong, the most solid blend after the octave. The classic one-semitone slip.",
         "Major 6th is 1 semitone wider than the interval played. It would sound sweet and bright, a smooth wide blend. The classic one-semitone slip.",
-        "Minor 6th, 8 semitones apart, sounded together. It sounds warm, sweet and a little dark."
+        "Minor 6th, 8 semitones apart, sounded together. It sounds warm, sweet and a little dark.",
+        "Minor 7th is 2 semitones wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-23"
     },
@@ -831,14 +877,16 @@
       "options": [
         "Major 6th",
         "Perfect 5th",
-        "Minor 6th"
+        "Minor 6th",
+        "Minor 7th"
       ],
       "answer": 0,
       "why": "The major 6th sounds sweet and bright, a smooth wide blend; the minor 6th sounds warm, sweet and a little dark. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Major 6th, 9 semitones apart, sounded together. It sounds sweet and bright, a smooth wide blend.",
         "Perfect 5th is 2 semitones narrower than the interval played. It would sound hollow and strong, the most solid blend after the octave.",
-        "Minor 6th is 1 semitone narrower than the interval played. It would sound warm, sweet and a little dark. The classic one-semitone slip."
+        "Minor 6th is 1 semitone narrower than the interval played. It would sound warm, sweet and a little dark. The classic one-semitone slip.",
+        "Minor 7th is 1 semitone wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-24"
     },
@@ -863,14 +911,16 @@
       "options": [
         "Perfect 5th",
         "Major 6th",
-        "Minor 6th"
+        "Minor 6th",
+        "Minor 7th"
       ],
       "answer": 1,
       "why": "The major 6th sounds sweet and bright, a smooth wide blend; the minor 6th sounds warm, sweet and a little dark. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Perfect 5th is 2 semitones narrower than the interval played. It would sound hollow and strong, the most solid blend after the octave.",
         "Major 6th, 9 semitones apart, sounded together. It sounds sweet and bright, a smooth wide blend.",
-        "Minor 6th is 1 semitone narrower than the interval played. It would sound warm, sweet and a little dark. The classic one-semitone slip."
+        "Minor 6th is 1 semitone narrower than the interval played. It would sound warm, sweet and a little dark. The classic one-semitone slip.",
+        "Minor 7th is 1 semitone wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-25"
     },
@@ -895,14 +945,16 @@
       "options": [
         "Minor 6th",
         "Perfect 5th",
-        "Major 6th"
+        "Major 6th",
+        "Minor 7th"
       ],
       "answer": 0,
       "why": "The minor 6th sounds warm, sweet and a little dark; the major 6th sounds sweet and bright, a smooth wide blend. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Minor 6th, 8 semitones apart, sounded together. It sounds warm, sweet and a little dark.",
         "Perfect 5th is 1 semitone narrower than the interval played. It would sound hollow and strong, the most solid blend after the octave. The classic one-semitone slip.",
-        "Major 6th is 1 semitone wider than the interval played. It would sound sweet and bright, a smooth wide blend. The classic one-semitone slip."
+        "Major 6th is 1 semitone wider than the interval played. It would sound sweet and bright, a smooth wide blend. The classic one-semitone slip.",
+        "Minor 7th is 2 semitones wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-26"
     },
@@ -927,14 +979,16 @@
       "options": [
         "Perfect 5th",
         "Minor 6th",
-        "Major 6th"
+        "Major 6th",
+        "Minor 7th"
       ],
       "answer": 2,
       "why": "The major 6th sounds sweet and bright, a smooth wide blend; the minor 6th sounds warm, sweet and a little dark. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Perfect 5th is 2 semitones narrower than the interval played. It would sound hollow and strong, the most solid blend after the octave.",
         "Minor 6th is 1 semitone narrower than the interval played. It would sound warm, sweet and a little dark. The classic one-semitone slip.",
-        "Major 6th, 9 semitones apart, sounded together. It sounds sweet and bright, a smooth wide blend."
+        "Major 6th, 9 semitones apart, sounded together. It sounds sweet and bright, a smooth wide blend.",
+        "Minor 7th is 1 semitone wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-27"
     },
@@ -959,14 +1013,16 @@
       "options": [
         "Perfect 5th",
         "Minor 6th",
-        "Major 6th"
+        "Major 6th",
+        "Minor 7th"
       ],
       "answer": 1,
       "why": "The minor 6th sounds warm, sweet and a little dark; the major 6th sounds sweet and bright, a smooth wide blend. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Perfect 5th is 1 semitone narrower than the interval played. It would sound hollow and strong, the most solid blend after the octave. The classic one-semitone slip.",
         "Minor 6th, 8 semitones apart, sounded together. It sounds warm, sweet and a little dark.",
-        "Major 6th is 1 semitone wider than the interval played. It would sound sweet and bright, a smooth wide blend. The classic one-semitone slip."
+        "Major 6th is 1 semitone wider than the interval played. It would sound sweet and bright, a smooth wide blend. The classic one-semitone slip.",
+        "Minor 7th is 2 semitones wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-28"
     },
@@ -991,14 +1047,16 @@
       "options": [
         "Perfect 5th",
         "Minor 6th",
-        "Major 6th"
+        "Major 6th",
+        "Minor 7th"
       ],
       "answer": 1,
       "why": "The minor 6th sounds warm, sweet and a little dark; the major 6th sounds sweet and bright, a smooth wide blend. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Perfect 5th is 1 semitone narrower than the interval played. It would sound hollow and strong, the most solid blend after the octave. The classic one-semitone slip.",
         "Minor 6th, 8 semitones apart, sounded together. It sounds warm, sweet and a little dark.",
-        "Major 6th is 1 semitone wider than the interval played. It would sound sweet and bright, a smooth wide blend. The classic one-semitone slip."
+        "Major 6th is 1 semitone wider than the interval played. It would sound sweet and bright, a smooth wide blend. The classic one-semitone slip.",
+        "Minor 7th is 2 semitones wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-31"
     },
@@ -1023,14 +1081,16 @@
       "options": [
         "Major 6th",
         "Perfect 5th",
-        "Minor 6th"
+        "Minor 6th",
+        "Minor 7th"
       ],
       "answer": 0,
       "why": "The major 6th sounds sweet and bright, a smooth wide blend; the minor 6th sounds warm, sweet and a little dark. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
       "explanations": [
         "Major 6th, 9 semitones apart, sounded together. It sounds sweet and bright, a smooth wide blend.",
         "Perfect 5th is 2 semitones narrower than the interval played. It would sound hollow and strong, the most solid blend after the octave.",
-        "Minor 6th is 1 semitone narrower than the interval played. It would sound warm, sweet and a little dark. The classic one-semitone slip."
+        "Minor 6th is 1 semitone narrower than the interval played. It would sound warm, sweet and a little dark. The classic one-semitone slip.",
+        "Minor 7th is 1 semitone wider than the interval played. It would sound wide and bluesy."
       ],
       "id": "ear-interval-sixths-32"
     }

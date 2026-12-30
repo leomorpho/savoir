@@ -680,13 +680,15 @@
       "options": [
         "i–♭VI–♭III–♭VII",
         "i–iv–♭VII–♭III",
-        "i–♭VI–♭VII"
+        "i–♭VI–♭VII",
+        "i–♭III–♭III–♭VII"
       ],
       "answer": 0,
       "explanations": [
         "i–♭VI–♭III–♭VII: bass on degrees 1, ♭6, ♭3, ♭7. The same four chords as the major loop I–V–vi–IV, started from vi.",
         "i–iv–♭VII–♭III would have iv (bass on 4) as chord 2; the progression played has ♭VI (bass on ♭6) there.",
-        "i–♭VI–♭VII has 3 chords, bass on degrees 1, ♭6, ♭7; the progression played has 4 chords."
+        "i–♭VI–♭VII has 3 chords, bass on degrees 1, ♭6, ♭7; the progression played has 4 chords.",
+        "i–♭III–♭III–♭VII would have ♭III (bass on ♭3) as chord 2; the progression played has ♭VI (bass on ♭6) there."
       ],
       "id": "ear-minor-loops-9",
       "why": "Keep the minor tonic as 1 while comparing the later root degrees."
@@ -757,13 +759,15 @@
       "options": [
         "i–♭VI–♭III–♭VII",
         "i–♭VII–♭VI–♭VII",
-        "i–iv–♭VII–♭III"
+        "i–iv–♭VII–♭III",
+        "i–♭III–♭VI–♭VII"
       ],
       "answer": 1,
       "explanations": [
         "i–♭VI–♭III–♭VII would have ♭VI (bass on ♭6) as chord 2; the progression played has ♭VII (bass on ♭7) there.",
         "i–♭VII–♭VI–♭VII: bass on degrees 1, ♭7, ♭6, ♭7. Home, steps down to ♭VII and ♭VI, then a step back up to ♭VII.",
-        "i–iv–♭VII–♭III would have iv (bass on 4) as chord 2; the progression played has ♭VII (bass on ♭7) there."
+        "i–iv–♭VII–♭III would have iv (bass on 4) as chord 2; the progression played has ♭VII (bass on ♭7) there.",
+        "i–♭III–♭VI–♭VII would have ♭III (bass on ♭3) as chord 2; the progression played has ♭VII (bass on ♭7) there."
       ],
       "id": "ear-minor-loops-10",
       "why": "Keep the minor tonic as 1 while comparing the later root degrees."
@@ -822,13 +826,15 @@
       "options": [
         "i–iv–♭VII–♭III",
         "i–♭VI–♭VII",
-        "i–♭VI–♭III–♭VII"
+        "i–♭VI–♭III–♭VII",
+        "i–V–i"
       ],
       "answer": 1,
       "explanations": [
         "i–iv–♭VII–♭III has 4 chords, bass on degrees 1, 4, ♭7, ♭3; the progression played has 3 chords.",
         "i–♭VI–♭VII: bass on degrees 1, ♭6, ♭7. Home, ♭VI, ♭VII, then round again: a three-chord minor loop.",
-        "i–♭VI–♭III–♭VII has 4 chords, bass on degrees 1, ♭6, ♭3, ♭7; the progression played has 3 chords."
+        "i–♭VI–♭III–♭VII has 4 chords, bass on degrees 1, ♭6, ♭3, ♭7; the progression played has 3 chords.",
+        "i–V–i would have V (bass on 5) as chord 2; the progression played has ♭VI (bass on ♭6) there."
       ],
       "id": "ear-minor-loops-11",
       "why": "Keep the minor tonic as 1 while comparing the later root degrees."
@@ -899,13 +905,15 @@
       "options": [
         "i–iv–♭VII–♭III",
         "i–♭VII–♭VI–♭VII",
-        "i–♭VI–♭III–♭VII"
+        "i–♭VI–♭III–♭VII",
+        "i–iv–♭VII–i"
       ],
       "answer": 0,
       "explanations": [
         "i–iv–♭VII–♭III: bass on degrees 1, 4, ♭7, ♭3. Home, iv, then two major chords ♭VII and ♭III.",
         "i–♭VII–♭VI–♭VII would have ♭VII (bass on ♭7) as chord 2; the progression played has iv (bass on 4) there.",
-        "i–♭VI–♭III–♭VII would have ♭VI (bass on ♭6) as chord 2; the progression played has iv (bass on 4) there."
+        "i–♭VI–♭III–♭VII would have ♭VI (bass on ♭6) as chord 2; the progression played has iv (bass on 4) there.",
+        "i–iv–♭VII–i would have i (bass on 1) as chord 4; the progression played has ♭III (bass on ♭3) there."
       ],
       "id": "ear-minor-loops-12",
       "why": "Keep the minor tonic as 1 while comparing the later root degrees."

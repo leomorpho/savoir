@@ -15,6 +15,7 @@ for (const cid of deck.concepts) {
   assert(data.sources?.length, cid);
   for (const {id, ...x} of data.exercises) {
     assert(x.why && x.q, id);
+    if (x.type === 'mcq') assert(x.options.length > 2, id + ' has only two answers to choose from');
     assert(!/\[fr:|\(snd:|\(fig:|\[sound:/.test(JSON.stringify(x)), id);
     if (x.staff) assert.equal(data.app_only, true, id);
     if (!inEar) continue;

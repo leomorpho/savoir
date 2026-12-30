@@ -31,13 +31,21 @@
     {
       "id": "fund-major-minor-triad-3",
       "type": "mcq",
-      "q": "Which notes make C major? ",
+      "q": "Which notes make a C major triad?",
       "options": [
         "C–E–G",
-        "C–E-flat–G"
+        "C–E-flat–G",
+        "C–F–G",
+        "C–E–G-sharp"
       ],
       "answer": 0,
-      "why": "C major is C–E–G."
+      "why": "C major is C–E–G.",
+      "explanations": [
+        "Major third, then a perfect fifth above C.",
+        "The lowered third makes it C minor.",
+        "A fourth replaces the third: Csus4.",
+        "The raised fifth makes it C augmented."
+      ]
     },
     {
       "id": "fund-major-minor-triad-4",
@@ -45,10 +53,18 @@
       "q": "What changes when C–E-flat–G becomes C–E–G?",
       "options": [
         "E-flat moves up to E",
-        "G moves down"
+        "G moves down",
+        "C moves up to C-sharp",
+        "E-flat and G both move up"
       ],
       "answer": 0,
-      "why": "Only the middle note changes."
+      "why": "Only the middle note changes.",
+      "explanations": [
+        "The third rises a half step, from minor to major.",
+        "G is the fifth, and both chords have it.",
+        "C is the root, and both chords have it.",
+        "Only the third moves; G stays."
+      ]
     }
   ]
 }

@@ -8,7 +8,7 @@
   "exercises": [
     {
       "type": "mcq",
-      "q": "Listen to the bass, the lowest note. Does it return to C at the end or stay on G?",
+      "q": "A phrase plays in a new major key. How does it end?",
       "audio": {
         "notes": [
           [
@@ -36,84 +36,34 @@
             12
           ]
         ],
-        "timbre": "piano",
-        "instrument": "piano",
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
         "dur": 0.85,
-        "gap": 0.22,
-        "root": "C4"
-      },
-      "answer_audio": {
-        "notes": [
-          [
-            -12,
-            4,
-            7,
-            12
-          ],
-          [
-            -7,
-            5,
-            9,
-            12
-          ],
-          [
-            -5,
-            2,
-            7,
-            11
-          ],
-          [
-            -12,
-            4,
-            7,
-            12
-          ],
-          [
-            -12,
-            4,
-            7,
-            12
-          ],
-          [
-            -7,
-            5,
-            9,
-            12
-          ],
-          [
-            -5,
-            2,
-            7,
-            11
-          ],
-          [
-            -5,
-            2,
-            7,
-            11
-          ]
-        ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.85,
-        "gap": 0.22,
-        "pause_after": 4
+        "gap": 0.14
       },
       "options": [
-        "Authentic cadence: G major → C major (V–I)",
-        "Half cadence: stops on G major (V)"
+        "Half cadence (ends on V)",
+        "Authentic cadence (V–I)",
+        "Plagal cadence (IV–I)",
+        "Deceptive cadence (V–vi)"
       ],
-      "answer": 0,
-      "why": "Play answer: the first four chords end G major → C major; the next four end G major → G major. Only the last chord changes. Compare its bass C versus G; either ending can feel like a strong pause.",
+      "answer": 1,
+      "why": "Compare the last two bass notes with home. V moves home to I: the bass goes from 5 to 1.",
       "explanations": [
-        "The final G-major chord moves to C major: V–I.",
-        "The ending returns to C major, so it does not stop on V."
+        "Half cadence (ends on V): The phrase stops on V: the last bass note is 5, not 1. This phrase ends V–I instead.",
+        "Authentic cadence (V–I). V moves home to I: the bass goes from 5 to 1.",
+        "Plagal cadence (IV–I): IV moves home to I: the bass goes from 4 to 1, with no V before it. This phrase ends V–I instead.",
+        "Deceptive cadence (V–vi): V moves to vi: the bass steps up from 5 to 6 where 1 was expected. This phrase ends V–I instead."
       ],
       "id": "ear-cadence-auth-half-1"
     },
     {
       "type": "mcq",
-      "q": "Listen to the bass, the lowest note. Does it return to C at the end or stay on G?",
+      "q": "A phrase plays in a new major key. How does it end?",
       "audio": {
         "notes": [
           [
@@ -141,84 +91,34 @@
             12
           ]
         ],
-        "timbre": "piano",
-        "instrument": "piano",
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
         "dur": 0.85,
-        "gap": 0.22,
-        "root": "C4"
-      },
-      "answer_audio": {
-        "notes": [
-          [
-            -12,
-            4,
-            7,
-            12
-          ],
-          [
-            -10,
-            5,
-            9,
-            14
-          ],
-          [
-            -17,
-            2,
-            7,
-            11
-          ],
-          [
-            -12,
-            4,
-            7,
-            12
-          ],
-          [
-            -12,
-            4,
-            7,
-            12
-          ],
-          [
-            -10,
-            5,
-            9,
-            14
-          ],
-          [
-            -17,
-            2,
-            7,
-            11
-          ],
-          [
-            -17,
-            2,
-            7,
-            11
-          ]
-        ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.85,
-        "gap": 0.22,
-        "pause_after": 4
+        "gap": 0.14
       },
       "options": [
-        "Authentic cadence: G major → C major (V–I)",
-        "Half cadence: stops on G major (V)"
+        "Authentic cadence (V–I)",
+        "Deceptive cadence (V–vi)",
+        "Half cadence (ends on V)",
+        "Plagal cadence (IV–I)"
       ],
       "answer": 0,
-      "why": "Play answer: the first four chords end G major → C major; the next four end G major → G major. Only the last chord changes. Compare its bass C versus G; either ending can feel like a strong pause.",
+      "why": "Compare the last two bass notes with home. V moves home to I: the bass goes from 5 to 1.",
       "explanations": [
-        "The final G-major chord moves to C major: V–I.",
-        "The ending returns to C major, so it does not stop on V."
+        "Authentic cadence (V–I). V moves home to I: the bass goes from 5 to 1.",
+        "Deceptive cadence (V–vi): V moves to vi: the bass steps up from 5 to 6 where 1 was expected. This phrase ends V–I instead.",
+        "Half cadence (ends on V): The phrase stops on V: the last bass note is 5, not 1. This phrase ends V–I instead.",
+        "Plagal cadence (IV–I): IV moves home to I: the bass goes from 4 to 1, with no V before it. This phrase ends V–I instead."
       ],
       "id": "ear-cadence-auth-half-2"
     },
     {
       "type": "mcq",
-      "q": "Listen to the bass, the lowest note. Does it return to C at the end or stay on G?",
+      "q": "A phrase plays in a new major key. How does it end?",
       "audio": {
         "notes": [
           [
@@ -234,10 +134,10 @@
             14
           ],
           [
-            -17,
-            2,
-            7,
-            11
+            -7,
+            5,
+            9,
+            12
           ],
           [
             -17,
@@ -246,84 +146,34 @@
             11
           ]
         ],
-        "timbre": "piano",
-        "instrument": "piano",
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
         "dur": 0.85,
-        "gap": 0.22,
-        "root": "C4"
-      },
-      "answer_audio": {
-        "notes": [
-          [
-            -12,
-            4,
-            7,
-            12
-          ],
-          [
-            -10,
-            5,
-            9,
-            14
-          ],
-          [
-            -17,
-            2,
-            7,
-            11
-          ],
-          [
-            -12,
-            4,
-            7,
-            12
-          ],
-          [
-            -12,
-            4,
-            7,
-            12
-          ],
-          [
-            -10,
-            5,
-            9,
-            14
-          ],
-          [
-            -17,
-            2,
-            7,
-            11
-          ],
-          [
-            -17,
-            2,
-            7,
-            11
-          ]
-        ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.85,
-        "gap": 0.22,
-        "pause_after": 4
+        "gap": 0.14
       },
       "options": [
-        "Authentic cadence: G major → C major (V–I)",
-        "Half cadence: stops on G major (V)"
+        "Plagal cadence (IV–I)",
+        "Authentic cadence (V–I)",
+        "Deceptive cadence (V–vi)",
+        "Half cadence (ends on V)"
       ],
-      "answer": 1,
-      "why": "Play answer: the first four chords end G major → C major; the next four end G major → G major. Only the last chord changes. Compare its bass C versus G; either ending can feel like a strong pause.",
+      "answer": 3,
+      "why": "Compare the last two bass notes with home. The phrase stops on V: the last bass note is 5, not 1.",
       "explanations": [
-        "The final G-major chord repeats; C major does not return.",
-        "The ending stops with G major repeated: V remains the final chord."
+        "Plagal cadence (IV–I): IV moves home to I: the bass goes from 4 to 1, with no V before it. This phrase ends on V instead.",
+        "Authentic cadence (V–I): V moves home to I: the bass goes from 5 to 1. This phrase ends on V instead.",
+        "Deceptive cadence (V–vi): V moves to vi: the bass steps up from 5 to 6 where 1 was expected. This phrase ends on V instead.",
+        "Half cadence (ends on V). The phrase stops on V: the last bass note is 5, not 1."
       ],
       "id": "ear-cadence-auth-half-3"
     },
     {
       "type": "mcq",
-      "q": "Listen to the bass, the lowest note. Does it return to C at the end or stay on G?",
+      "q": "A phrase plays in a new major key. How does it end?",
       "audio": {
         "notes": [
           [
@@ -339,10 +189,10 @@
             12
           ],
           [
-            -5,
-            2,
+            -12,
+            4,
             7,
-            11
+            12
           ],
           [
             -5,
@@ -351,13 +201,35 @@
             11
           ]
         ],
-        "timbre": "piano",
-        "instrument": "piano",
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
         "dur": 0.85,
-        "gap": 0.22,
-        "root": "C4"
+        "gap": 0.14
       },
-      "answer_audio": {
+      "options": [
+        "Authentic cadence (V–I)",
+        "Half cadence (ends on V)",
+        "Deceptive cadence (V–vi)",
+        "Plagal cadence (IV–I)"
+      ],
+      "answer": 1,
+      "why": "Compare the last two bass notes with home. The phrase stops on V: the last bass note is 5, not 1.",
+      "explanations": [
+        "Authentic cadence (V–I): V moves home to I: the bass goes from 5 to 1. This phrase ends on V instead.",
+        "Half cadence (ends on V). The phrase stops on V: the last bass note is 5, not 1.",
+        "Deceptive cadence (V–vi): V moves to vi: the bass steps up from 5 to 6 where 1 was expected. This phrase ends on V instead.",
+        "Plagal cadence (IV–I): IV moves home to I: the bass goes from 4 to 1, with no V before it. This phrase ends on V instead."
+      ],
+      "id": "ear-cadence-auth-half-4"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase plays in a new major key. How does it end?",
+      "audio": {
         "notes": [
           [
             -12,
@@ -366,10 +238,10 @@
             12
           ],
           [
-            -7,
+            -10,
             5,
             9,
-            12
+            14
           ],
           [
             -5,
@@ -378,53 +250,91 @@
             11
           ],
           [
-            -12,
+            -3,
             4,
-            7,
-            12
-          ],
-          [
-            -12,
-            4,
-            7,
-            12
-          ],
-          [
-            -7,
-            5,
             9,
             12
-          ],
-          [
-            -5,
-            2,
-            7,
-            11
-          ],
-          [
-            -5,
-            2,
-            7,
-            11
           ]
         ],
-        "timbre": "piano",
-        "instrument": "piano",
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
         "dur": 0.85,
-        "gap": 0.22,
-        "pause_after": 4
+        "gap": 0.14
       },
       "options": [
-        "Authentic cadence: G major → C major (V–I)",
-        "Half cadence: stops on G major (V)"
+        "Half cadence (ends on V)",
+        "Deceptive cadence (V–vi)",
+        "Authentic cadence (V–I)",
+        "Plagal cadence (IV–I)"
       ],
       "answer": 1,
-      "why": "Play answer: the first four chords end G major → C major; the next four end G major → G major. Only the last chord changes. Compare its bass C versus G; either ending can feel like a strong pause.",
+      "why": "Compare the last two bass notes with home. V moves to vi: the bass steps up from 5 to 6 where 1 was expected.",
       "explanations": [
-        "The final G-major chord repeats; C major does not return.",
-        "The ending stops with G major repeated: V remains the final chord."
+        "Half cadence (ends on V): The phrase stops on V: the last bass note is 5, not 1. This phrase ends V–vi instead.",
+        "Deceptive cadence (V–vi). V moves to vi: the bass steps up from 5 to 6 where 1 was expected.",
+        "Authentic cadence (V–I): V moves home to I: the bass goes from 5 to 1. This phrase ends V–vi instead.",
+        "Plagal cadence (IV–I): IV moves home to I: the bass goes from 4 to 1, with no V before it. This phrase ends V–vi instead."
       ],
-      "id": "ear-cadence-auth-half-4"
+      "id": "ear-cadence-auth-half-5"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase plays in a new major key. How does it end?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -3,
+            4,
+            9,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.85,
+        "gap": 0.14
+      },
+      "options": [
+        "Deceptive cadence (V–vi)",
+        "Half cadence (ends on V)",
+        "Plagal cadence (IV–I)",
+        "Authentic cadence (V–I)"
+      ],
+      "answer": 2,
+      "why": "Compare the last two bass notes with home. IV moves home to I: the bass goes from 4 to 1, with no V before it.",
+      "explanations": [
+        "Deceptive cadence (V–vi): V moves to vi: the bass steps up from 5 to 6 where 1 was expected. This phrase ends IV–I instead.",
+        "Half cadence (ends on V): The phrase stops on V: the last bass note is 5, not 1. This phrase ends IV–I instead.",
+        "Plagal cadence (IV–I). IV moves home to I: the bass goes from 4 to 1, with no V before it.",
+        "Authentic cadence (V–I): V moves home to I: the bass goes from 5 to 1. This phrase ends IV–I instead."
+      ],
+      "id": "ear-cadence-auth-half-6"
     }
   ]
 }

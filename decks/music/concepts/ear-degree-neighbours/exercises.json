@@ -8,249 +8,327 @@
   "exercises": [
     {
       "type": "mcq",
-      "q": "Hum the first note, C. Is the second note just below C or just above it?",
+      "q": "Chords set a major key, then one note plays. Which degree is it?",
       "audio": {
         "notes": [
           [
-            0
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
           ],
           [
             -1
           ]
         ],
-        "root": "C4",
-        "timbre": "piano",
-        "instrument": "piano",
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
         "dur": 0.7,
-        "gap": 0.3
-      },
-      "answer_audio": {
-        "notes": [
-          [
-            0
-          ],
-          [
-            -1
-          ],
-          [
-            0
-          ],
-          [
-            0
-          ],
-          [
-            2
-          ],
-          [
-            0
-          ]
-        ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.7,
-        "gap": 0.3,
-        "pause_after": 3
+        "gap": 0.25
       },
       "options": [
-        "B (degree 7)",
-        "D (degree 2)"
+        "7 (ti)",
+        "1 (do)",
+        "2 (re)",
+        "6 (la)"
       ],
       "answer": 0,
-      "why": "Play the answer and hum along. You’ll hear C–B–C, then C–D–C.",
+      "why": "Degree 7 is the half step under home. Degree 2 is the whole step over it.",
       "explanations": [
-        "B is just below C.",
-        "D is a step above C."
+        "7 (ti) is the note heard: a half step below home.",
+        "1 (do) sits 1 semitone above the note heard. It is home itself.",
+        "2 (re) sits 3 semitones above the note heard. It is a whole step above home.",
+        "6 (la) sits 2 semitones below the note heard. It is a whole step above 5."
       ],
       "id": "ear-degree-neighbours-1"
     },
     {
       "type": "mcq",
-      "q": "Hum the first note, C. Is the second note just below C or just above it?",
+      "q": "After the chords, one note plays. Which degree of the key is it?",
       "audio": {
         "notes": [
           [
-            0
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
           ],
           [
             2
           ]
         ],
-        "root": "C4",
-        "timbre": "piano",
-        "instrument": "piano",
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
         "dur": 0.7,
-        "gap": 0.3
-      },
-      "answer_audio": {
-        "notes": [
-          [
-            0
-          ],
-          [
-            -1
-          ],
-          [
-            0
-          ],
-          [
-            0
-          ],
-          [
-            2
-          ],
-          [
-            0
-          ]
-        ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.7,
-        "gap": 0.3,
-        "pause_after": 3
+        "gap": 0.25
       },
       "options": [
-        "B (degree 7)",
-        "D (degree 2)"
+        "7 (ti)",
+        "1 (do)",
+        "2 (re)",
+        "3 (mi)"
       ],
-      "answer": 1,
-      "why": "Play the answer and hum along. You’ll hear C–B–C, then C–D–C.",
+      "answer": 2,
+      "why": "Degree 2 is the whole step over home. Degree 7 is the half step under it.",
       "explanations": [
-        "B is just below C.",
-        "D is a step above C."
+        "7 (ti) sits 3 semitones below the note heard. It is a half step below home.",
+        "1 (do) sits 2 semitones below the note heard. It is home itself.",
+        "2 (re) is the note heard: a whole step above home.",
+        "3 (mi) sits 2 semitones above the note heard. It is the third of the home chord."
       ],
       "id": "ear-degree-neighbours-2"
     },
     {
       "type": "mcq",
-      "q": "You hear C, then G. Hum G. Is the third note just below G or just above it?",
+      "q": "A short progression sets a new key. Which degree is the note that follows it?",
       "audio": {
         "notes": [
           [
-            0
-          ],
-          [
+            0,
+            4,
             7
           ],
           [
-            5
-          ]
-        ],
-        "root": "C4",
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.7,
-        "gap": 0.3
-      },
-      "answer_audio": {
-        "notes": [
-          [
-            0
-          ],
-          [
-            7
-          ],
-          [
-            5
-          ],
-          [
-            7
-          ],
-          [
-            0
-          ],
-          [
-            7
-          ],
-          [
+            0,
+            5,
             9
           ],
           [
+            -1,
+            2,
             7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            5
           ]
         ],
-        "timbre": "piano",
-        "instrument": "piano",
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
         "dur": 0.7,
-        "gap": 0.3,
-        "pause_after": 4
+        "gap": 0.25
       },
       "options": [
-        "F (degree 4)",
-        "A (degree 6)"
+        "3 (mi)",
+        "4 (fa)",
+        "5 (sol)",
+        "6 (la)"
       ],
-      "answer": 0,
-      "why": "Play the answer and hum along. You’ll hear C–G–F–G, then C–G–A–G.",
+      "answer": 1,
+      "why": "Degree 4 is a whole step under 5 and a half step over 3.",
       "explanations": [
-        "F is a step below G.",
-        "A is a step above G."
+        "3 (mi) sits 1 semitone below the note heard. It is the third of the home chord.",
+        "4 (fa) is the note heard: a half step above 3.",
+        "5 (sol) sits 2 semitones above the note heard. It is the fifth of the home chord.",
+        "6 (la) sits 4 semitones above the note heard. It is a whole step above 5."
       ],
       "id": "ear-degree-neighbours-3"
     },
     {
       "type": "mcq",
-      "q": "You hear C, then G. Hum G. Is the third note just below G or just above it?",
+      "q": "Chords set a major key, then one note plays. Which degree is it?",
       "audio": {
         "notes": [
           [
-            0
+            0,
+            4,
+            7
           ],
           [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
             7
           ],
           [
             9
           ]
         ],
-        "root": "C4",
-        "timbre": "piano",
-        "instrument": "piano",
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
         "dur": 0.7,
-        "gap": 0.3
-      },
-      "answer_audio": {
-        "notes": [
-          [
-            0
-          ],
-          [
-            7
-          ],
-          [
-            5
-          ],
-          [
-            7
-          ],
-          [
-            0
-          ],
-          [
-            7
-          ],
-          [
-            9
-          ],
-          [
-            7
-          ]
-        ],
-        "timbre": "piano",
-        "instrument": "piano",
-        "dur": 0.7,
-        "gap": 0.3,
-        "pause_after": 4
+        "gap": 0.25
       },
       "options": [
-        "F (degree 4)",
-        "A (degree 6)"
+        "4 (fa)",
+        "5 (sol)",
+        "6 (la)",
+        "7 (ti)"
       ],
-      "answer": 1,
-      "why": "Play the answer and hum along. You’ll hear C–G–F–G, then C–G–A–G.",
+      "answer": 2,
+      "why": "Degree 6 is the whole step over 5. Degree 4 is the whole step under it.",
       "explanations": [
-        "F is a step below G.",
-        "A is a step above G."
+        "4 (fa) sits 4 semitones below the note heard. It is a half step above 3.",
+        "5 (sol) sits 2 semitones below the note heard. It is the fifth of the home chord.",
+        "6 (la) is the note heard: a whole step above 5.",
+        "7 (ti) sits 2 semitones above the note heard. It is a half step below home."
       ],
       "id": "ear-degree-neighbours-4"
+    },
+    {
+      "type": "mcq",
+      "q": "After the chords, one note plays. Which degree of the key is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            11
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "5 (sol)",
+        "6 (la)",
+        "7 (ti)",
+        "1 (do)"
+      ],
+      "answer": 2,
+      "why": "Degree 7 is the half step under the upper home note. Degree 6 lies a whole step lower.",
+      "explanations": [
+        "5 (sol) sits 4 semitones below the note heard. It is the fifth of the home chord.",
+        "6 (la) sits 2 semitones below the note heard. It is a whole step above 5.",
+        "7 (ti) is the note heard: a half step below home.",
+        "1 (do) sits 1 semitone above the note heard. It is home itself."
+      ],
+      "id": "ear-degree-neighbours-5"
+    },
+    {
+      "type": "mcq",
+      "q": "A short progression sets a new key. Which degree is the note that follows it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            -3
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "4 (fa)",
+        "5 (sol)",
+        "6 (la)",
+        "7 (ti)"
+      ],
+      "answer": 2,
+      "why": "Degree 6 is the whole step over 5, heard here below home.",
+      "explanations": [
+        "4 (fa) sits 4 semitones below the note heard. It is a half step above 3.",
+        "5 (sol) sits 2 semitones below the note heard. It is the fifth of the home chord.",
+        "6 (la) is the note heard: a whole step above 5.",
+        "7 (ti) sits 2 semitones above the note heard. It is a half step below home."
+      ],
+      "id": "ear-degree-neighbours-6"
     }
   ]
 }

@@ -51,14 +51,16 @@
       "options": [
         "Ionian",
         "Lydian",
-        "Mixolydian"
+        "Mixolydian",
+        "Dorian"
       ],
       "answer": 0,
       "why": "The 4th note sits and the 7th note leans up into the octave: the settled major sound, with no bent note.",
       "explanations": [
         "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11).",
         "Lydian: its 4th note is a raised 4th (6 semitones above home) where the scale played has a perfect 4th (5). One note off.",
-        "Mixolydian: its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). One note off."
+        "Mixolydian: its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). One note off.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4) and degree 7 at 10 semitones above home (here it is 11)."
       ],
       "id": "ear-scale-major-modes-1"
     },
@@ -104,14 +106,16 @@
       "options": [
         "Mixolydian",
         "Lydian",
-        "Ionian"
+        "Ionian",
+        "Dorian"
       ],
       "answer": 1,
       "why": "The 4th note floats upward and wants to climb on to the 5th; a plain major 4th would settle.",
       "explanations": [
         "Mixolydian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off.",
         "Lydian: major with a raised 4th: 6 semitones above home instead of 5.",
-        "Ionian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6). One note off."
+        "Ionian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6). One note off.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4) and degree 4 at 5 semitones above home (here it is 6) and degree 7 at 10 semitones above home (here it is 11)."
       ],
       "id": "ear-scale-major-modes-2"
     },
@@ -157,14 +161,16 @@
       "options": [
         "Lydian",
         "Mixolydian",
-        "Ionian"
+        "Ionian",
+        "Dorian"
       ],
       "answer": 2,
       "why": "The 4th note sits and the 7th note leans up into the octave: the settled major sound, with no bent note.",
       "explanations": [
         "Lydian: its 4th note is a raised 4th (6 semitones above home) where the scale played has a perfect 4th (5). One note off.",
         "Mixolydian: its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). One note off.",
-        "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11)."
+        "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11).",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4) and degree 7 at 10 semitones above home (here it is 11)."
       ],
       "id": "ear-scale-major-modes-3"
     },
@@ -222,14 +228,16 @@
       "options": [
         "Mixolydian",
         "Lydian",
-        "Ionian"
+        "Ionian",
+        "Dorian"
       ],
       "answer": 1,
       "why": "The 4th note floats upward and wants to climb on to the 5th; a plain major 4th would settle.",
       "explanations": [
         "Mixolydian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off.",
         "Lydian: major with a raised 4th: 6 semitones above home instead of 5.",
-        "Ionian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6). One note off."
+        "Ionian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6). One note off.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4) and degree 4 at 5 semitones above home (here it is 6) and degree 7 at 10 semitones above home (here it is 11)."
       ],
       "id": "ear-scale-major-modes-4"
     },
@@ -287,14 +295,16 @@
       "options": [
         "Lydian",
         "Mixolydian",
-        "Ionian"
+        "Ionian",
+        "Dorian"
       ],
       "answer": 2,
       "why": "The 4th note sits and the 7th note leans up into the octave: the settled major sound, with no bent note.",
       "explanations": [
         "Lydian: its 4th note is a raised 4th (6 semitones above home) where the scale played has a perfect 4th (5). One note off.",
         "Mixolydian: its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). One note off.",
-        "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11)."
+        "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11).",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4) and degree 7 at 10 semitones above home (here it is 11)."
       ],
       "id": "ear-scale-major-modes-5"
     },
@@ -361,14 +371,16 @@
       "options": [
         "Lydian",
         "Mixolydian",
-        "Ionian"
+        "Ionian",
+        "Dorian"
       ],
       "answer": 0,
       "why": "The 4th note floats upward and wants to climb on to the 5th; a plain major 4th would settle.",
       "explanations": [
         "Lydian: major with a raised 4th: 6 semitones above home instead of 5.",
         "Mixolydian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off.",
-        "Ionian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6). One note off."
+        "Ionian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6). One note off.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4) and degree 4 at 5 semitones above home (here it is 6) and degree 7 at 10 semitones above home (here it is 11)."
       ],
       "id": "ear-scale-major-modes-6"
     },
@@ -435,14 +447,16 @@
       "options": [
         "Lydian",
         "Mixolydian",
-        "Ionian"
+        "Ionian",
+        "Dorian"
       ],
       "answer": 2,
       "why": "The 4th note sits and the 7th note leans up into the octave: the settled major sound, with no bent note.",
       "explanations": [
         "Lydian: its 4th note is a raised 4th (6 semitones above home) where the scale played has a perfect 4th (5). One note off.",
         "Mixolydian: its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). One note off.",
-        "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11)."
+        "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11).",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4) and degree 7 at 10 semitones above home (here it is 11)."
       ],
       "id": "ear-scale-major-modes-7"
     },
@@ -488,14 +502,16 @@
       "options": [
         "Lydian",
         "Mixolydian",
-        "Ionian"
+        "Ionian",
+        "Dorian"
       ],
       "answer": 0,
       "why": "The 4th note floats upward and wants to climb on to the 5th; a plain major 4th would settle.",
       "explanations": [
         "Lydian: major with a raised 4th: 6 semitones above home instead of 5.",
         "Mixolydian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off.",
-        "Ionian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6). One note off."
+        "Ionian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6). One note off.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4) and degree 4 at 5 semitones above home (here it is 6) and degree 7 at 10 semitones above home (here it is 11)."
       ],
       "id": "ear-scale-major-modes-8"
     },
@@ -541,14 +557,16 @@
       "options": [
         "Lydian",
         "Ionian",
-        "Mixolydian"
+        "Mixolydian",
+        "Dorian"
       ],
       "answer": 1,
       "why": "The 4th note sits and the 7th note leans up into the octave: the settled major sound, with no bent note.",
       "explanations": [
         "Lydian: its 4th note is a raised 4th (6 semitones above home) where the scale played has a perfect 4th (5). One note off.",
         "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11).",
-        "Mixolydian: its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). One note off."
+        "Mixolydian: its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). One note off.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4) and degree 7 at 10 semitones above home (here it is 11)."
       ],
       "id": "ear-scale-major-modes-9"
     },
@@ -594,14 +612,16 @@
       "options": [
         "Lydian",
         "Mixolydian",
-        "Ionian"
+        "Ionian",
+        "Dorian"
       ],
       "answer": 0,
       "why": "The 4th note floats upward and wants to climb on to the 5th; a plain major 4th would settle.",
       "explanations": [
         "Lydian: major with a raised 4th: 6 semitones above home instead of 5.",
         "Mixolydian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off.",
-        "Ionian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6). One note off."
+        "Ionian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6). One note off.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4) and degree 4 at 5 semitones above home (here it is 6) and degree 7 at 10 semitones above home (here it is 11)."
       ],
       "id": "ear-scale-major-modes-10"
     },
@@ -647,14 +667,16 @@
       "options": [
         "Lydian",
         "Ionian",
-        "Mixolydian"
+        "Mixolydian",
+        "Dorian"
       ],
       "answer": 1,
       "why": "The 4th note sits and the 7th note leans up into the octave: the settled major sound, with no bent note.",
       "explanations": [
         "Lydian: its 4th note is a raised 4th (6 semitones above home) where the scale played has a perfect 4th (5). One note off.",
         "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11).",
-        "Mixolydian: its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). One note off."
+        "Mixolydian: its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). One note off.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4) and degree 7 at 10 semitones above home (here it is 11)."
       ],
       "id": "ear-scale-major-modes-11"
     },
@@ -700,14 +722,16 @@
       "options": [
         "Mixolydian",
         "Ionian",
-        "Lydian"
+        "Lydian",
+        "Dorian"
       ],
       "answer": 2,
       "why": "The 4th note floats upward and wants to climb on to the 5th; a plain major 4th would settle.",
       "explanations": [
         "Mixolydian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off.",
         "Ionian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6). One note off.",
-        "Lydian: major with a raised 4th: 6 semitones above home instead of 5."
+        "Lydian: major with a raised 4th: 6 semitones above home instead of 5.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4) and degree 4 at 5 semitones above home (here it is 6) and degree 7 at 10 semitones above home (here it is 11)."
       ],
       "id": "ear-scale-major-modes-12"
     },
@@ -753,14 +777,16 @@
       "options": [
         "Ionian",
         "Mixolydian",
-        "Dorian"
+        "Dorian",
+        "Lydian"
       ],
       "answer": 0,
       "why": "The 4th note sits and the 7th note leans up into the octave: the settled major sound, with no bent note.",
       "explanations": [
         "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11).",
         "Mixolydian: its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). One note off.",
-        "Dorian: its 3rd note is a minor 3rd (3 semitones above home) where the scale played has a major 3rd (4); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off."
+        "Dorian: its 3rd note is a minor 3rd (3 semitones above home) where the scale played has a major 3rd (4); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off.",
+        "Lydian would put degree 4 at 6 semitones above home (here it is 5)."
       ],
       "id": "ear-scale-major-modes-13"
     },
@@ -806,14 +832,16 @@
       "options": [
         "Dorian",
         "Mixolydian",
-        "Ionian"
+        "Ionian",
+        "Lydian"
       ],
       "answer": 1,
       "why": "The note just below the octave is a whole step down, so the top does not lean in the way a major 7th does.",
       "explanations": [
         "Dorian: its 3rd note is a minor 3rd (3 semitones above home) where the scale played has a major 3rd (4). One note off.",
         "Mixolydian: major with a lowered 7th: a minor 7th (10 semitones) instead of 11.",
-        "Ionian: its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). One note off."
+        "Ionian: its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). One note off.",
+        "Lydian would put degree 4 at 6 semitones above home (here it is 5) and degree 7 at 11 semitones above home (here it is 10)."
       ],
       "id": "ear-scale-major-modes-14"
     },
@@ -859,14 +887,16 @@
       "options": [
         "Mixolydian",
         "Dorian",
-        "Ionian"
+        "Ionian",
+        "Lydian"
       ],
       "answer": 2,
       "why": "The 4th note sits and the 7th note leans up into the octave: the settled major sound, with no bent note.",
       "explanations": [
         "Mixolydian: its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). One note off.",
         "Dorian: its 3rd note is a minor 3rd (3 semitones above home) where the scale played has a major 3rd (4); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off.",
-        "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11)."
+        "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11).",
+        "Lydian would put degree 4 at 6 semitones above home (here it is 5)."
       ],
       "id": "ear-scale-major-modes-15"
     },
@@ -924,14 +954,16 @@
       "options": [
         "Dorian",
         "Mixolydian",
-        "Ionian"
+        "Ionian",
+        "Lydian"
       ],
       "answer": 1,
       "why": "The note just below the octave is a whole step down, so the top does not lean in the way a major 7th does.",
       "explanations": [
         "Dorian: its 3rd note is a minor 3rd (3 semitones above home) where the scale played has a major 3rd (4). One note off.",
         "Mixolydian: major with a lowered 7th: a minor 7th (10 semitones) instead of 11.",
-        "Ionian: its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). One note off."
+        "Ionian: its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). One note off.",
+        "Lydian would put degree 4 at 6 semitones above home (here it is 5) and degree 7 at 11 semitones above home (here it is 10)."
       ],
       "id": "ear-scale-major-modes-16"
     },
@@ -989,14 +1021,16 @@
       "options": [
         "Mixolydian",
         "Dorian",
-        "Ionian"
+        "Ionian",
+        "Lydian"
       ],
       "answer": 2,
       "why": "The 4th note sits and the 7th note leans up into the octave: the settled major sound, with no bent note.",
       "explanations": [
         "Mixolydian: its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). One note off.",
         "Dorian: its 3rd note is a minor 3rd (3 semitones above home) where the scale played has a major 3rd (4); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off.",
-        "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11)."
+        "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11).",
+        "Lydian would put degree 4 at 6 semitones above home (here it is 5)."
       ],
       "id": "ear-scale-major-modes-17"
     },
@@ -1063,14 +1097,16 @@
       "options": [
         "Mixolydian",
         "Dorian",
-        "Ionian"
+        "Ionian",
+        "Lydian"
       ],
       "answer": 0,
       "why": "The note just below the octave is a whole step down, so the top does not lean in the way a major 7th does.",
       "explanations": [
         "Mixolydian: major with a lowered 7th: a minor 7th (10 semitones) instead of 11.",
         "Dorian: its 3rd note is a minor 3rd (3 semitones above home) where the scale played has a major 3rd (4). One note off.",
-        "Ionian: its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). One note off."
+        "Ionian: its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). One note off.",
+        "Lydian would put degree 4 at 6 semitones above home (here it is 5) and degree 7 at 11 semitones above home (here it is 10)."
       ],
       "id": "ear-scale-major-modes-18"
     },
@@ -1137,14 +1173,16 @@
       "options": [
         "Mixolydian",
         "Dorian",
-        "Ionian"
+        "Ionian",
+        "Lydian"
       ],
       "answer": 2,
       "why": "The 4th note sits and the 7th note leans up into the octave: the settled major sound, with no bent note.",
       "explanations": [
         "Mixolydian: its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). One note off.",
         "Dorian: its 3rd note is a minor 3rd (3 semitones above home) where the scale played has a major 3rd (4); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off.",
-        "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11)."
+        "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11).",
+        "Lydian would put degree 4 at 6 semitones above home (here it is 5)."
       ],
       "id": "ear-scale-major-modes-19"
     },
@@ -1190,14 +1228,16 @@
       "options": [
         "Mixolydian",
         "Dorian",
-        "Ionian"
+        "Ionian",
+        "Lydian"
       ],
       "answer": 0,
       "why": "The note just below the octave is a whole step down, so the top does not lean in the way a major 7th does.",
       "explanations": [
         "Mixolydian: major with a lowered 7th: a minor 7th (10 semitones) instead of 11.",
         "Dorian: its 3rd note is a minor 3rd (3 semitones above home) where the scale played has a major 3rd (4). One note off.",
-        "Ionian: its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). One note off."
+        "Ionian: its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). One note off.",
+        "Lydian would put degree 4 at 6 semitones above home (here it is 5) and degree 7 at 11 semitones above home (here it is 10)."
       ],
       "id": "ear-scale-major-modes-20"
     },
@@ -1243,14 +1283,16 @@
       "options": [
         "Mixolydian",
         "Ionian",
-        "Dorian"
+        "Dorian",
+        "Lydian"
       ],
       "answer": 1,
       "why": "The 4th note sits and the 7th note leans up into the octave: the settled major sound, with no bent note.",
       "explanations": [
         "Mixolydian: its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). One note off.",
         "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11).",
-        "Dorian: its 3rd note is a minor 3rd (3 semitones above home) where the scale played has a major 3rd (4); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off."
+        "Dorian: its 3rd note is a minor 3rd (3 semitones above home) where the scale played has a major 3rd (4); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off.",
+        "Lydian would put degree 4 at 6 semitones above home (here it is 5)."
       ],
       "id": "ear-scale-major-modes-21"
     },
@@ -1296,14 +1338,16 @@
       "options": [
         "Mixolydian",
         "Dorian",
-        "Ionian"
+        "Ionian",
+        "Lydian"
       ],
       "answer": 0,
       "why": "The note just below the octave is a whole step down, so the top does not lean in the way a major 7th does.",
       "explanations": [
         "Mixolydian: major with a lowered 7th: a minor 7th (10 semitones) instead of 11.",
         "Dorian: its 3rd note is a minor 3rd (3 semitones above home) where the scale played has a major 3rd (4). One note off.",
-        "Ionian: its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). One note off."
+        "Ionian: its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). One note off.",
+        "Lydian would put degree 4 at 6 semitones above home (here it is 5) and degree 7 at 11 semitones above home (here it is 10)."
       ],
       "id": "ear-scale-major-modes-22"
     },
@@ -1349,14 +1393,16 @@
       "options": [
         "Mixolydian",
         "Ionian",
-        "Dorian"
+        "Dorian",
+        "Lydian"
       ],
       "answer": 1,
       "why": "The 4th note sits and the 7th note leans up into the octave: the settled major sound, with no bent note.",
       "explanations": [
         "Mixolydian: its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). One note off.",
         "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11).",
-        "Dorian: its 3rd note is a minor 3rd (3 semitones above home) where the scale played has a major 3rd (4); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off."
+        "Dorian: its 3rd note is a minor 3rd (3 semitones above home) where the scale played has a major 3rd (4); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off.",
+        "Lydian would put degree 4 at 6 semitones above home (here it is 5)."
       ],
       "id": "ear-scale-major-modes-23"
     },
@@ -1402,14 +1448,16 @@
       "options": [
         "Dorian",
         "Ionian",
-        "Mixolydian"
+        "Mixolydian",
+        "Lydian"
       ],
       "answer": 2,
       "why": "The note just below the octave is a whole step down, so the top does not lean in the way a major 7th does.",
       "explanations": [
         "Dorian: its 3rd note is a minor 3rd (3 semitones above home) where the scale played has a major 3rd (4). One note off.",
         "Ionian: its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). One note off.",
-        "Mixolydian: major with a lowered 7th: a minor 7th (10 semitones) instead of 11."
+        "Mixolydian: major with a lowered 7th: a minor 7th (10 semitones) instead of 11.",
+        "Lydian would put degree 4 at 6 semitones above home (here it is 5) and degree 7 at 11 semitones above home (here it is 10)."
       ],
       "id": "ear-scale-major-modes-24"
     },
@@ -1455,14 +1503,16 @@
       "options": [
         "Lydian",
         "Ionian",
-        "Mixolydian"
+        "Mixolydian",
+        "Dorian"
       ],
       "answer": 0,
       "why": "The 4th note floats upward and wants to climb on to the 5th; a plain major 4th would settle.",
       "explanations": [
         "Lydian: major with a raised 4th: 6 semitones above home instead of 5.",
         "Ionian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6). One note off.",
-        "Mixolydian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off."
+        "Mixolydian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4) and degree 4 at 5 semitones above home (here it is 6) and degree 7 at 10 semitones above home (here it is 11)."
       ],
       "id": "ear-scale-major-modes-25"
     },
@@ -1508,14 +1558,16 @@
       "options": [
         "Mixolydian",
         "Ionian",
-        "Lydian"
+        "Lydian",
+        "Dorian"
       ],
       "answer": 1,
       "why": "The 4th note sits and the 7th note leans up into the octave: the settled major sound, with no bent note.",
       "explanations": [
         "Mixolydian: its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). One note off.",
         "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11).",
-        "Lydian: its 4th note is a raised 4th (6 semitones above home) where the scale played has a perfect 4th (5). One note off."
+        "Lydian: its 4th note is a raised 4th (6 semitones above home) where the scale played has a perfect 4th (5). One note off.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4) and degree 7 at 10 semitones above home (here it is 11)."
       ],
       "id": "ear-scale-major-modes-26"
     },
@@ -1573,14 +1625,16 @@
       "options": [
         "Lydian",
         "Ionian",
-        "Mixolydian"
+        "Mixolydian",
+        "Dorian"
       ],
       "answer": 2,
       "why": "The note just below the octave is a whole step down, so the top does not lean in the way a major 7th does.",
       "explanations": [
         "Lydian: its 4th note is a raised 4th (6 semitones above home) where the scale played has a perfect 4th (5); its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). Two notes off.",
         "Ionian: its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). One note off.",
-        "Mixolydian: major with a lowered 7th: a minor 7th (10 semitones) instead of 11."
+        "Mixolydian: major with a lowered 7th: a minor 7th (10 semitones) instead of 11.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4)."
       ],
       "id": "ear-scale-major-modes-27"
     },
@@ -1626,14 +1680,16 @@
       "options": [
         "Mixolydian",
         "Lydian",
-        "Ionian"
+        "Ionian",
+        "Dorian"
       ],
       "answer": 1,
       "why": "The 4th note floats upward and wants to climb on to the 5th; a plain major 4th would settle.",
       "explanations": [
         "Mixolydian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off.",
         "Lydian: major with a raised 4th: 6 semitones above home instead of 5.",
-        "Ionian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6). One note off."
+        "Ionian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6). One note off.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4) and degree 4 at 5 semitones above home (here it is 6) and degree 7 at 10 semitones above home (here it is 11)."
       ],
       "id": "ear-scale-major-modes-28"
     },
@@ -1700,14 +1756,16 @@
       "options": [
         "Mixolydian",
         "Ionian",
-        "Lydian"
+        "Lydian",
+        "Dorian"
       ],
       "answer": 0,
       "why": "The note just below the octave is a whole step down, so the top does not lean in the way a major 7th does.",
       "explanations": [
         "Mixolydian: major with a lowered 7th: a minor 7th (10 semitones) instead of 11.",
         "Ionian: its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). One note off.",
-        "Lydian: its 4th note is a raised 4th (6 semitones above home) where the scale played has a perfect 4th (5); its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). Two notes off."
+        "Lydian: its 4th note is a raised 4th (6 semitones above home) where the scale played has a perfect 4th (5); its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). Two notes off.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4)."
       ],
       "id": "ear-scale-major-modes-30"
     },
@@ -1765,14 +1823,16 @@
       "options": [
         "Ionian",
         "Mixolydian",
-        "Lydian"
+        "Lydian",
+        "Dorian"
       ],
       "answer": 2,
       "why": "The 4th note floats upward and wants to climb on to the 5th; a plain major 4th would settle.",
       "explanations": [
         "Ionian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6). One note off.",
         "Mixolydian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off.",
-        "Lydian: major with a raised 4th: 6 semitones above home instead of 5."
+        "Lydian: major with a raised 4th: 6 semitones above home instead of 5.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4) and degree 4 at 5 semitones above home (here it is 6) and degree 7 at 10 semitones above home (here it is 11)."
       ],
       "id": "ear-scale-major-modes-31"
     },
@@ -1839,14 +1899,16 @@
       "options": [
         "Ionian",
         "Mixolydian",
-        "Lydian"
+        "Lydian",
+        "Dorian"
       ],
       "answer": 0,
       "why": "The 4th note sits and the 7th note leans up into the octave: the settled major sound, with no bent note.",
       "explanations": [
         "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11).",
         "Mixolydian: its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). One note off.",
-        "Lydian: its 4th note is a raised 4th (6 semitones above home) where the scale played has a perfect 4th (5). One note off."
+        "Lydian: its 4th note is a raised 4th (6 semitones above home) where the scale played has a perfect 4th (5). One note off.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4) and degree 7 at 10 semitones above home (here it is 11)."
       ],
       "id": "ear-scale-major-modes-32"
     },
@@ -1892,14 +1954,16 @@
       "options": [
         "Lydian",
         "Mixolydian",
-        "Ionian"
+        "Ionian",
+        "Dorian"
       ],
       "answer": 1,
       "why": "The note just below the octave is a whole step down, so the top does not lean in the way a major 7th does.",
       "explanations": [
         "Lydian: its 4th note is a raised 4th (6 semitones above home) where the scale played has a perfect 4th (5); its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). Two notes off.",
         "Mixolydian: major with a lowered 7th: a minor 7th (10 semitones) instead of 11.",
-        "Ionian: its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). One note off."
+        "Ionian: its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). One note off.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4)."
       ],
       "id": "ear-scale-major-modes-33"
     },
@@ -1966,14 +2030,16 @@
       "options": [
         "Lydian",
         "Mixolydian",
-        "Ionian"
+        "Ionian",
+        "Dorian"
       ],
       "answer": 0,
       "why": "The 4th note floats upward and wants to climb on to the 5th; a plain major 4th would settle.",
       "explanations": [
         "Lydian: major with a raised 4th: 6 semitones above home instead of 5.",
         "Mixolydian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6); its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). Two notes off.",
-        "Ionian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6). One note off."
+        "Ionian: its 4th note is a perfect 4th (5 semitones above home) where the scale played has a raised 4th (6). One note off.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4) and degree 4 at 5 semitones above home (here it is 6) and degree 7 at 10 semitones above home (here it is 11)."
       ],
       "id": "ear-scale-major-modes-34"
     },
@@ -2019,14 +2085,16 @@
       "options": [
         "Lydian",
         "Ionian",
-        "Mixolydian"
+        "Mixolydian",
+        "Dorian"
       ],
       "answer": 1,
       "why": "The 4th note sits and the 7th note leans up into the octave: the settled major sound, with no bent note.",
       "explanations": [
         "Lydian: its 4th note is a raised 4th (6 semitones above home) where the scale played has a perfect 4th (5). One note off.",
         "Ionian: the plain major scale, with a perfect 4th (5 semitones) and a major 7th (11).",
-        "Mixolydian: its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). One note off."
+        "Mixolydian: its 7th note is a minor 7th (10 semitones above home) where the scale played has a major 7th (11). One note off.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4) and degree 7 at 10 semitones above home (here it is 11)."
       ],
       "id": "ear-scale-major-modes-35"
     },
@@ -2072,14 +2140,16 @@
       "options": [
         "Ionian",
         "Lydian",
-        "Mixolydian"
+        "Mixolydian",
+        "Dorian"
       ],
       "answer": 2,
       "why": "The note just below the octave is a whole step down, so the top does not lean in the way a major 7th does.",
       "explanations": [
         "Ionian: its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). One note off.",
         "Lydian: its 4th note is a raised 4th (6 semitones above home) where the scale played has a perfect 4th (5); its 7th note is a major 7th (11 semitones above home) where the scale played has a minor 7th (10). Two notes off.",
-        "Mixolydian: major with a lowered 7th: a minor 7th (10 semitones) instead of 11."
+        "Mixolydian: major with a lowered 7th: a minor 7th (10 semitones) instead of 11.",
+        "Dorian would put degree 3 at 3 semitones above home (here it is 4)."
       ],
       "id": "ear-scale-major-modes-36"
     },
@@ -2125,7 +2195,7 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.08
       },
       "options": [
@@ -2284,7 +2354,7 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.08
       },
       "options": [
@@ -2437,7 +2507,7 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.08
       },
       "options": [
@@ -2590,7 +2660,7 @@
         },
         "timbre": "random",
         "instrument": "random",
-        "dur": 1.0,
+        "dur": 1,
         "gap": 0.08
       },
       "options": [

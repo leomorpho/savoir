@@ -48,13 +48,15 @@
       "options": [
         "i–♭VII–♭VI–V",
         "i–♭VII–♭VI–v",
-        "i–♭VII–♭VI–♭VII"
+        "i–♭VII–♭VI–♭VII",
+        "i–♭VII–♭VI–i"
       ],
       "answer": 0,
       "explanations": [
         "i–♭VII–♭VI–V: bass on degrees 1, ♭7, ♭6, 5. The Andalusian descent: the bass falls i, ♭VII, ♭VI, 5 and the major V ends it.",
         "i–♭VII–♭VI–v would have v (bass on 5) as chord 4; the progression played has V (bass on 5) there.",
-        "i–♭VII–♭VI–♭VII would have ♭VII (bass on ♭7) as chord 4; the progression played has V (bass on 5) there."
+        "i–♭VII–♭VI–♭VII would have ♭VII (bass on ♭7) as chord 4; the progression played has V (bass on 5) there.",
+        "i–♭VII–♭VI–i would have i (bass on 1) as chord 4; the progression played has V (bass on 5) there."
       ],
       "id": "ear-andalusian-1",
       "why": "Follow the descending bass and check the final chord quality."
@@ -125,13 +127,15 @@
       "options": [
         "i–♭VII–♭VI–v",
         "i–♭VII–♭VI–♭VII",
-        "i–♭VII–♭VI–V"
+        "i–♭VII–♭VI–V",
+        "i–♭III–♭VI–♭VII"
       ],
       "answer": 1,
       "explanations": [
         "i–♭VII–♭VI–v would have v (bass on 5) as chord 4; the progression played has ♭VII (bass on ♭7) there.",
         "i–♭VII–♭VI–♭VII: bass on degrees 1, ♭7, ♭6, ♭7. Home, steps down to ♭VII and ♭VI, then a step back up to ♭VII.",
-        "i–♭VII–♭VI–V would have V (bass on 5) as chord 4; the progression played has ♭VII (bass on ♭7) there."
+        "i–♭VII–♭VI–V would have V (bass on 5) as chord 4; the progression played has ♭VII (bass on ♭7) there.",
+        "i–♭III–♭VI–♭VII would have ♭III (bass on ♭3) as chord 2; the progression played has ♭VII (bass on ♭7) there."
       ],
       "id": "ear-andalusian-2",
       "why": "Follow the descending bass and check the final chord quality."
@@ -178,13 +182,15 @@
       "options": [
         "i–♭VII–♭VI–v",
         "i–♭VII–♭VI–V",
-        "i–♭VII–♭VI–♭VII"
+        "i–♭VII–♭VI–♭VII",
+        "i–♭VII–♭VI–i"
       ],
       "answer": 0,
       "explanations": [
         "i–♭VII–♭VI–v: bass on degrees 1, ♭7, ♭6, 5. The same falling bass as the Andalusian descent, but ending on a minor v.",
         "i–♭VII–♭VI–V would have V (bass on 5) as chord 4; the progression played has v (bass on 5) there.",
-        "i–♭VII–♭VI–♭VII would have ♭VII (bass on ♭7) as chord 4; the progression played has v (bass on 5) there."
+        "i–♭VII–♭VI–♭VII would have ♭VII (bass on ♭7) as chord 4; the progression played has v (bass on 5) there.",
+        "i–♭VII–♭VI–i would have i (bass on 1) as chord 4; the progression played has v (bass on 5) there."
       ],
       "id": "ear-andalusian-3",
       "why": "Follow the descending bass and check the final chord quality."
@@ -231,13 +237,15 @@
       "options": [
         "i–♭VII–♭VI–v",
         "i–♭VII–♭VI–♭VII",
-        "i–♭VII–♭VI–V"
+        "i–♭VII–♭VI–V",
+        "i–♭VII–♭VI–i"
       ],
       "answer": 2,
       "explanations": [
         "i–♭VII–♭VI–v would have v (bass on 5) as chord 4; the progression played has V (bass on 5) there.",
         "i–♭VII–♭VI–♭VII would have ♭VII (bass on ♭7) as chord 4; the progression played has V (bass on 5) there.",
-        "i–♭VII–♭VI–V: bass on degrees 1, ♭7, ♭6, 5. The Andalusian descent: the bass falls i, ♭VII, ♭VI, 5 and the major V ends it."
+        "i–♭VII–♭VI–V: bass on degrees 1, ♭7, ♭6, 5. The Andalusian descent: the bass falls i, ♭VII, ♭VI, 5 and the major V ends it.",
+        "i–♭VII–♭VI–i would have i (bass on 1) as chord 4; the progression played has V (bass on 5) there."
       ],
       "id": "ear-andalusian-4",
       "why": "Follow the descending bass and check the final chord quality."
@@ -308,13 +316,15 @@
       "options": [
         "i–♭VII–♭VI–v",
         "i–♭VII–♭VI–♭VII",
-        "i–♭VII–♭VI–V"
+        "i–♭VII–♭VI–V",
+        "i–♭III–♭VI–♭VII"
       ],
       "answer": 1,
       "explanations": [
         "i–♭VII–♭VI–v would have v (bass on 5) as chord 4; the progression played has ♭VII (bass on ♭7) there.",
         "i–♭VII–♭VI–♭VII: bass on degrees 1, ♭7, ♭6, ♭7. Home, steps down to ♭VII and ♭VI, then a step back up to ♭VII.",
-        "i–♭VII–♭VI–V would have V (bass on 5) as chord 4; the progression played has ♭VII (bass on ♭7) there."
+        "i–♭VII–♭VI–V would have V (bass on 5) as chord 4; the progression played has ♭VII (bass on ♭7) there.",
+        "i–♭III–♭VI–♭VII would have ♭III (bass on ♭3) as chord 2; the progression played has ♭VII (bass on ♭7) there."
       ],
       "id": "ear-andalusian-5",
       "why": "Follow the descending bass and check the final chord quality."
@@ -361,13 +371,15 @@
       "options": [
         "i–♭VII–♭VI–♭VII",
         "i–♭VII–♭VI–v",
-        "i–♭VII–♭VI–V"
+        "i–♭VII–♭VI–V",
+        "i–♭VII–♭VI–i"
       ],
       "answer": 1,
       "explanations": [
         "i–♭VII–♭VI–♭VII would have ♭VII (bass on ♭7) as chord 4; the progression played has v (bass on 5) there.",
         "i–♭VII–♭VI–v: bass on degrees 1, ♭7, ♭6, 5. The same falling bass as the Andalusian descent, but ending on a minor v.",
-        "i–♭VII–♭VI–V would have V (bass on 5) as chord 4; the progression played has v (bass on 5) there."
+        "i–♭VII–♭VI–V would have V (bass on 5) as chord 4; the progression played has v (bass on 5) there.",
+        "i–♭VII–♭VI–i would have i (bass on 1) as chord 4; the progression played has v (bass on 5) there."
       ],
       "id": "ear-andalusian-6",
       "why": "Follow the descending bass and check the final chord quality."
@@ -414,13 +426,15 @@
       "options": [
         "i–♭VII–♭VI–v",
         "i–♭VII–♭VI–♭VII",
-        "i–♭VII–♭VI–V"
+        "i–♭VII–♭VI–V",
+        "i–♭VII–♭VI–i"
       ],
       "answer": 2,
       "explanations": [
         "i–♭VII–♭VI–v would have v (bass on 5) as chord 4; the progression played has V (bass on 5) there.",
         "i–♭VII–♭VI–♭VII would have ♭VII (bass on ♭7) as chord 4; the progression played has V (bass on 5) there.",
-        "i–♭VII–♭VI–V: bass on degrees 1, ♭7, ♭6, 5. The Andalusian descent: the bass falls i, ♭VII, ♭VI, 5 and the major V ends it."
+        "i–♭VII–♭VI–V: bass on degrees 1, ♭7, ♭6, 5. The Andalusian descent: the bass falls i, ♭VII, ♭VI, 5 and the major V ends it.",
+        "i–♭VII–♭VI–i would have i (bass on 1) as chord 4; the progression played has V (bass on 5) there."
       ],
       "id": "ear-andalusian-7",
       "why": "Follow the descending bass and check the final chord quality."
@@ -467,13 +481,15 @@
       "options": [
         "i–♭VII–♭VI–♭VII",
         "i–♭VII–♭VI–v",
-        "i–♭VII–♭VI–V"
+        "i–♭VII–♭VI–V",
+        "i–♭VII–♭VI–i"
       ],
       "answer": 2,
       "explanations": [
         "i–♭VII–♭VI–♭VII would have ♭VII (bass on ♭7) as chord 4; the progression played has V (bass on 5) there.",
         "i–♭VII–♭VI–v would have v (bass on 5) as chord 4; the progression played has V (bass on 5) there.",
-        "i–♭VII–♭VI–V: bass on degrees 1, ♭7, ♭6, 5. The Andalusian descent: the bass falls i, ♭VII, ♭VI, 5 and the major V ends it."
+        "i–♭VII–♭VI–V: bass on degrees 1, ♭7, ♭6, 5. The Andalusian descent: the bass falls i, ♭VII, ♭VI, 5 and the major V ends it.",
+        "i–♭VII–♭VI–i would have i (bass on 1) as chord 4; the progression played has V (bass on 5) there."
       ],
       "id": "ear-andalusian-9",
       "why": "Follow the descending bass and check the final chord quality."
@@ -520,13 +536,15 @@
       "options": [
         "i–♭VII–♭VI–v",
         "i–♭VII–♭VI–V",
-        "i–♭VII–♭VI–♭VII"
+        "i–♭VII–♭VI–♭VII",
+        "i–♭VII–♭VI–i"
       ],
       "answer": 0,
       "explanations": [
         "i–♭VII–♭VI–v: bass on degrees 1, ♭7, ♭6, 5. The same falling bass as the Andalusian descent, but ending on a minor v.",
         "i–♭VII–♭VI–V would have V (bass on 5) as chord 4; the progression played has v (bass on 5) there.",
-        "i–♭VII–♭VI–♭VII would have ♭VII (bass on ♭7) as chord 4; the progression played has v (bass on 5) there."
+        "i–♭VII–♭VI–♭VII would have ♭VII (bass on ♭7) as chord 4; the progression played has v (bass on 5) there.",
+        "i–♭VII–♭VI–i would have i (bass on 1) as chord 4; the progression played has v (bass on 5) there."
       ],
       "id": "ear-andalusian-10",
       "why": "Follow the descending bass and check the final chord quality."

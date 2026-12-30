@@ -12,4 +12,4 @@ In the supplied major-key examples, IV and V have different bass degrees even th
 
 ## How to listen
 
-Predominant means a chord that can prepare the dominant. In these C-major examples, F major (IV) and D minor (ii) are predominant; G major (V) is dominant. Learn each chord’s sound beside the same home chord.
+Predominant means a chord that can prepare the dominant. In C major, F major (IV) and D minor (ii) are predominant; G major (V) is dominant. Each exercise uses a new key and starts on home. Follow the bass through all four chords.

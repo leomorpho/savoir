@@ -12,4 +12,4 @@ Tonic is home; dominant is built on degree 5. A dominant may sound stable as an 
 
 ## How to listen
 
-In C major, C major (I) is the home chord, called tonic. G major (V) is called dominant and often leads back to I. Compare those two chords; a feeling of tension is a clue, not the marking rule.
+In C major, C major (I) is the home chord, called tonic. G major (V) is called dominant and often leads back to I. Each exercise mixes the two in a new key. Follow the bass: it stands on 1 or on 5.

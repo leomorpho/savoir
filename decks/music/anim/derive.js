@@ -70,7 +70,8 @@ const RULES={
  chord({audio:{notes:n}}){
   const block=n.length===1;
   if(!block&&!n.every(single))return;
-  return t=>CHORDS[t]?block?[CHORDS[t]]:CHORDS[t].map(x=>[x]):null;
+  const falls=!block&&n[0][0]>n.at(-1)[0];
+  return t=>CHORDS[t]?block?[CHORDS[t]]:(falls?[...CHORDS[t]].reverse():CHORDS[t]).map(x=>[x]):null;
  },
  // The same chord with another of its notes at the bottom: notes move by an octave, nothing else changes.
  position({audio:{notes:n}},right){
@@ -99,10 +100,10 @@ const RULES={
   if(n.length<3||!single(last)||single(n[0]))return;
   return t=>{const d=degree(t.replace(/ \(\w+\)$/,''));if(d==null)return null;const up=mod(d-last[0]);return [...n.slice(0,-1),[last[0]+(up>6?up-12:up)]]};
  },
- // '1–2–♭3' after the chords that set the key
+ // '1–2–♭3', alone or after the chords that set the key
  melody({audio:{notes:n}}){
   const k=n.findIndex(single),head=n.slice(0,k);
-  if(k<1||!n.slice(k).every(single))return;
+  if(k<0||!n.slice(k).every(single))return;
   return t=>{const d=t.split('–').map(degree);return d.length>1&&d.every(x=>x!=null)?[...head,...d.map(x=>[x])]:null};
  },
  // 'I–V–vi–IV', once or as a loop, sometimes after a low note that names home

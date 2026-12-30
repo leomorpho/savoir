@@ -54,24 +54,40 @@
     {
       "id": "fund-triad-stack-3",
       "type": "mcq",
-      "q": "Count letter names from C through E: C, D, E. What is the distance called?",
+      "q": "C up to E: what is this interval called?",
       "options": [
         "A third",
-        "A second"
+        "A second",
+        "A fourth",
+        "A fifth"
       ],
       "answer": 0,
-      "why": "C–D–E spans three letter names."
+      "why": "C–D–E spans three letter names.",
+      "explanations": [
+        "Count both ends: C, D, E makes three.",
+        "A second is C to D, two letters.",
+        "A fourth is C to F, four letters.",
+        "A fifth is C to G, five letters."
+      ]
     },
     {
       "id": "fund-triad-stack-4",
       "type": "mcq",
-      "q": "Which set stacks two thirds, skipping one letter each time?",
+      "q": "Which set stacks two thirds?",
       "options": [
         "C–E–G",
-        "C–D–E"
+        "C–D–E",
+        "C–F–G",
+        "C–E–A"
       ],
       "answer": 0,
-      "why": "C–E–G stacks two thirds."
+      "why": "C–E–G stacks two thirds.",
+      "explanations": [
+        "C to E and E to G each skip one letter.",
+        "C to D and D to E are seconds.",
+        "C to F is a fourth.",
+        "C to E is a third, but E to A is a fourth."
+      ]
     }
   ]
 }

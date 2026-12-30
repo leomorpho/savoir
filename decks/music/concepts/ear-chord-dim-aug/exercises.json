@@ -29,14 +29,16 @@
       "options": [
         "Diminished triad",
         "Minor triad",
-        "Augmented triad"
+        "Augmented triad",
+        "Major triad"
       ],
       "answer": 2,
       "why": "An augmented triad stacks two major thirds (4 + 4 = 8 semitones), so it sounds wide and floating with no firm ground; lower the top note one semitone and it settles into a major triad.",
       "explanations": [
         "Diminished triad would put its third 1 semitone lower and its fifth 2 semitones lower than this chord does. It would sound tight and tense, leaning forward.",
         "Minor triad would put its third 1 semitone lower and its fifth 1 semitone lower than this chord does. It would sound darker and softer.",
-        "Augmented triad: its notes sit 4 and 8 semitones above the root, so it sounds wide and glowing, with no firm ground."
+        "Augmented triad: its notes sit 4 and 8 semitones above the root, so it sounds wide and glowing, with no firm ground.",
+        "Major triad would put its fifth 1 semitone lower than this chord does."
       ],
       "id": "ear-chord-dim-aug-1"
     },
@@ -63,14 +65,16 @@
       "options": [
         "Augmented triad",
         "Diminished triad",
-        "Minor triad"
+        "Minor triad",
+        "Major triad"
       ],
       "answer": 1,
       "why": "A diminished triad squeezes two minor thirds (3 + 3 = 6 semitones), so it sounds tight and tense; widen the top note by one semitone and it relaxes into a minor triad.",
       "explanations": [
         "Augmented triad would put its third 1 semitone higher and its fifth 2 semitones higher than this chord does. It would sound wide and glowing, with no firm ground.",
         "Diminished triad: its notes sit 3 and 6 semitones above the root, so it sounds tight and tense, leaning forward.",
-        "Minor triad would put its fifth 1 semitone higher than this chord does. It would sound darker and softer."
+        "Minor triad would put its fifth 1 semitone higher than this chord does. It would sound darker and softer.",
+        "Major triad would put its third 1 semitone higher and its fifth 1 semitone higher than this chord does."
       ],
       "id": "ear-chord-dim-aug-2"
     },
@@ -97,14 +101,16 @@
       "options": [
         "Diminished triad",
         "Major triad",
-        "Augmented triad"
+        "Augmented triad",
+        "Minor triad"
       ],
       "answer": 2,
       "why": "An augmented triad stacks two major thirds (4 + 4 = 8 semitones), so it sounds wide and floating with no firm ground; lower the top note one semitone and it settles into a major triad.",
       "explanations": [
         "Diminished triad would put its third 1 semitone lower and its fifth 2 semitones lower than this chord does. It would sound tight and tense, leaning forward.",
         "Major triad would put its fifth 1 semitone lower than this chord does. It would sound bright and settled.",
-        "Augmented triad: its notes sit 4 and 8 semitones above the root, so it sounds wide and glowing, with no firm ground."
+        "Augmented triad: its notes sit 4 and 8 semitones above the root, so it sounds wide and glowing, with no firm ground.",
+        "Minor triad would put its third 1 semitone lower and its fifth 1 semitone lower than this chord does."
       ],
       "id": "ear-chord-dim-aug-3"
     },
@@ -135,14 +141,16 @@
       "options": [
         "Major triad",
         "Augmented triad",
-        "Diminished triad"
+        "Diminished triad",
+        "Minor triad"
       ],
       "answer": 2,
       "why": "A diminished triad squeezes two minor thirds (3 + 3 = 6 semitones), so it sounds tight and tense; widen the top note by one semitone and it relaxes into a minor triad.",
       "explanations": [
         "Major triad would put its third 1 semitone higher and its fifth 1 semitone higher than this chord does. It would sound bright and settled.",
         "Augmented triad would put its third 1 semitone higher and its fifth 2 semitones higher than this chord does. It would sound wide and glowing, with no firm ground.",
-        "Diminished triad: its notes sit 3 and 6 semitones above the root, so it sounds tight and tense, leaning forward."
+        "Diminished triad: its notes sit 3 and 6 semitones above the root, so it sounds tight and tense, leaning forward.",
+        "Minor triad would put its fifth 1 semitone higher than this chord does."
       ],
       "id": "ear-chord-dim-aug-4"
     },
@@ -169,14 +177,16 @@
       "options": [
         "Augmented triad",
         "Major triad",
-        "Diminished triad"
+        "Diminished triad",
+        "Minor triad"
       ],
       "answer": 0,
       "why": "An augmented triad stacks two major thirds (4 + 4 = 8 semitones), so it sounds wide and floating with no firm ground; lower the top note one semitone and it settles into a major triad.",
       "explanations": [
         "Augmented triad: its notes sit 4 and 8 semitones above the root, so it sounds wide and glowing, with no firm ground.",
         "Major triad would put its fifth 1 semitone lower than this chord does. It would sound bright and settled.",
-        "Diminished triad would put its third 1 semitone lower and its fifth 2 semitones lower than this chord does. It would sound tight and tense, leaning forward."
+        "Diminished triad would put its third 1 semitone lower and its fifth 2 semitones lower than this chord does. It would sound tight and tense, leaning forward.",
+        "Minor triad would put its third 1 semitone lower and its fifth 1 semitone lower than this chord does."
       ],
       "id": "ear-chord-dim-aug-5"
     },
@@ -203,14 +213,16 @@
       "options": [
         "Augmented triad",
         "Minor triad",
-        "Diminished triad"
+        "Diminished triad",
+        "Major triad"
       ],
       "answer": 2,
       "why": "A diminished triad squeezes two minor thirds (3 + 3 = 6 semitones), so it sounds tight and tense; widen the top note by one semitone and it relaxes into a minor triad.",
       "explanations": [
         "Augmented triad would put its third 1 semitone higher and its fifth 2 semitones higher than this chord does. It would sound wide and glowing, with no firm ground.",
         "Minor triad would put its fifth 1 semitone higher than this chord does. It would sound darker and softer.",
-        "Diminished triad: its notes sit 3 and 6 semitones above the root, so it sounds tight and tense, leaning forward."
+        "Diminished triad: its notes sit 3 and 6 semitones above the root, so it sounds tight and tense, leaning forward.",
+        "Major triad would put its third 1 semitone higher and its fifth 1 semitone higher than this chord does."
       ],
       "id": "ear-chord-dim-aug-6"
     },
@@ -237,14 +249,16 @@
       "options": [
         "Diminished triad",
         "Augmented triad",
-        "Minor triad"
+        "Minor triad",
+        "Major triad"
       ],
       "answer": 1,
       "why": "An augmented triad stacks two major thirds (4 + 4 = 8 semitones), so it sounds wide and floating with no firm ground; lower the top note one semitone and it settles into a major triad.",
       "explanations": [
         "Diminished triad would put its third 1 semitone lower and its fifth 2 semitones lower than this chord does. It would sound tight and tense, leaning forward.",
         "Augmented triad: its notes sit 4 and 8 semitones above the root, so it sounds wide and glowing, with no firm ground.",
-        "Minor triad would put its third 1 semitone lower and its fifth 1 semitone lower than this chord does. It would sound darker and softer."
+        "Minor triad would put its third 1 semitone lower and its fifth 1 semitone lower than this chord does. It would sound darker and softer.",
+        "Major triad would put its fifth 1 semitone lower than this chord does."
       ],
       "id": "ear-chord-dim-aug-7"
     },
@@ -275,14 +289,16 @@
       "options": [
         "Augmented triad",
         "Diminished triad",
-        "Minor triad"
+        "Minor triad",
+        "Major triad"
       ],
       "answer": 1,
       "why": "A diminished triad squeezes two minor thirds (3 + 3 = 6 semitones), so it sounds tight and tense; widen the top note by one semitone and it relaxes into a minor triad.",
       "explanations": [
         "Augmented triad would put its third 1 semitone higher and its fifth 2 semitones higher than this chord does. It would sound wide and glowing, with no firm ground.",
         "Diminished triad: its notes sit 3 and 6 semitones above the root, so it sounds tight and tense, leaning forward.",
-        "Minor triad would put its fifth 1 semitone higher than this chord does. It would sound darker and softer."
+        "Minor triad would put its fifth 1 semitone higher than this chord does. It would sound darker and softer.",
+        "Major triad would put its third 1 semitone higher and its fifth 1 semitone higher than this chord does."
       ],
       "id": "ear-chord-dim-aug-8"
     },
@@ -309,14 +325,16 @@
       "options": [
         "Augmented triad",
         "Diminished triad",
-        "Major triad"
+        "Major triad",
+        "Minor triad"
       ],
       "answer": 0,
       "why": "An augmented triad stacks two major thirds (4 + 4 = 8 semitones), so it sounds wide and floating with no firm ground; lower the top note one semitone and it settles into a major triad.",
       "explanations": [
         "Augmented triad: its notes sit 4 and 8 semitones above the root, so it sounds wide and glowing, with no firm ground.",
         "Diminished triad would put its third 1 semitone lower and its fifth 2 semitones lower than this chord does. It would sound tight and tense, leaning forward.",
-        "Major triad would put its fifth 1 semitone lower than this chord does. It would sound bright and settled."
+        "Major triad would put its fifth 1 semitone lower than this chord does. It would sound bright and settled.",
+        "Minor triad would put its third 1 semitone lower and its fifth 1 semitone lower than this chord does."
       ],
       "id": "ear-chord-dim-aug-9"
     },
@@ -343,14 +361,16 @@
       "options": [
         "Augmented triad",
         "Major triad",
-        "Diminished triad"
+        "Diminished triad",
+        "Minor triad"
       ],
       "answer": 2,
       "why": "A diminished triad squeezes two minor thirds (3 + 3 = 6 semitones), so it sounds tight and tense; widen the top note by one semitone and it relaxes into a minor triad.",
       "explanations": [
         "Augmented triad would put its third 1 semitone higher and its fifth 2 semitones higher than this chord does. It would sound wide and glowing, with no firm ground.",
         "Major triad would put its third 1 semitone higher and its fifth 1 semitone higher than this chord does. It would sound bright and settled.",
-        "Diminished triad: its notes sit 3 and 6 semitones above the root, so it sounds tight and tense, leaning forward."
+        "Diminished triad: its notes sit 3 and 6 semitones above the root, so it sounds tight and tense, leaning forward.",
+        "Minor triad would put its fifth 1 semitone higher than this chord does."
       ],
       "id": "ear-chord-dim-aug-10"
     },
@@ -377,14 +397,16 @@
       "options": [
         "Augmented triad",
         "Diminished triad",
-        "Major triad"
+        "Major triad",
+        "Minor triad"
       ],
       "answer": 0,
       "why": "An augmented triad stacks two major thirds (4 + 4 = 8 semitones), so it sounds wide and floating with no firm ground; lower the top note one semitone and it settles into a major triad.",
       "explanations": [
         "Augmented triad: its notes sit 4 and 8 semitones above the root, so it sounds wide and glowing, with no firm ground.",
         "Diminished triad would put its third 1 semitone lower and its fifth 2 semitones lower than this chord does. It would sound tight and tense, leaning forward.",
-        "Major triad would put its fifth 1 semitone lower than this chord does. It would sound bright and settled."
+        "Major triad would put its fifth 1 semitone lower than this chord does. It would sound bright and settled.",
+        "Minor triad would put its third 1 semitone lower and its fifth 1 semitone lower than this chord does."
       ],
       "id": "ear-chord-dim-aug-11"
     },
@@ -415,14 +437,16 @@
       "options": [
         "Diminished triad",
         "Minor triad",
-        "Augmented triad"
+        "Augmented triad",
+        "Major triad"
       ],
       "answer": 0,
       "why": "A diminished triad squeezes two minor thirds (3 + 3 = 6 semitones), so it sounds tight and tense; widen the top note by one semitone and it relaxes into a minor triad.",
       "explanations": [
         "Diminished triad: its notes sit 3 and 6 semitones above the root, so it sounds tight and tense, leaning forward.",
         "Minor triad would put its fifth 1 semitone higher than this chord does. It would sound darker and softer.",
-        "Augmented triad would put its third 1 semitone higher and its fifth 2 semitones higher than this chord does. It would sound wide and glowing, with no firm ground."
+        "Augmented triad would put its third 1 semitone higher and its fifth 2 semitones higher than this chord does. It would sound wide and glowing, with no firm ground.",
+        "Major triad would put its third 1 semitone higher and its fifth 1 semitone higher than this chord does."
       ],
       "id": "ear-chord-dim-aug-12"
     }

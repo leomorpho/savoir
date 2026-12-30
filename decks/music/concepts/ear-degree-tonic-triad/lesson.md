@@ -12,4 +12,4 @@ In C major, C, E and G are degrees 1, 3 and 5. Listen back to the home chord to 
 
 ## How to listen
 
-C, E and G form the C major chord. Count from C to name them 1, 3 and 5.
+The chords set a new key each time. Sing the last chord from the bottom: 1, 3, 5. Stop at the note you heard, in any octave.

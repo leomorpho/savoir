@@ -72,13 +72,15 @@
       "options": [
         "I–vi–IV–V",
         "I–V–vi–IV",
-        "I–IV–V–I"
+        "I–IV–V–I",
+        "I–V–I–IV"
       ],
       "answer": 1,
       "explanations": [
         "I–vi–IV–V would have vi (bass on 6) as chord 2; the progression played has V (bass on 5) there. Same chords in a different order.",
         "I–V–vi–IV: bass on degrees 1, 5, 6, 4. The bass climbs to V, steps up to vi, then drops to IV.",
-        "I–IV–V–I would have IV (bass on 4) as chord 2; the progression played has V (bass on 5) there."
+        "I–IV–V–I would have IV (bass on 4) as chord 2; the progression played has V (bass on 5) there.",
+        "I–V–I–IV would have I (bass on 1) as chord 3; the progression played has vi (bass on 6) there."
       ],
       "id": "ear-loop-pair-1",
       "why": "Notice whether V or vi follows the opening I."
@@ -149,13 +151,15 @@
       "options": [
         "vi–IV–I–V",
         "I–V–vi–IV",
-        "I–vi–IV–V"
+        "I–vi–IV–V",
+        "I–V–IV–V"
       ],
       "answer": 2,
       "explanations": [
         "vi–IV–I–V would have vi (bass on 6) as chord 1; the progression played has I (bass on 1) there. Same chords in a different order.",
         "I–V–vi–IV would have V (bass on 5) as chord 2; the progression played has vi (bass on 6) there. Same chords in a different order.",
-        "I–vi–IV–V: bass on degrees 1, 6, 4, 5. The bass drops a third to vi, rises to IV, then steps up to V: the 1950s progression."
+        "I–vi–IV–V: bass on degrees 1, 6, 4, 5. The bass drops a third to vi, rises to IV, then steps up to V: the 1950s progression.",
+        "I–V–IV–V would have V (bass on 5) as chord 2; the progression played has vi (bass on 6) there."
       ],
       "id": "ear-loop-pair-2",
       "why": "Notice whether V or vi follows the opening I."
@@ -226,13 +230,15 @@
       "options": [
         "I–vi–IV–V",
         "I–V–IV–I",
-        "I–V–vi–IV"
+        "I–V–vi–IV",
+        "I–V–IV–V"
       ],
       "answer": 0,
       "explanations": [
         "I–vi–IV–V: bass on degrees 1, 6, 4, 5. The bass drops a third to vi, rises to IV, then steps up to V: the 1950s progression.",
         "I–V–IV–I would have V (bass on 5) as chord 2; the progression played has vi (bass on 6) there.",
-        "I–V–vi–IV would have V (bass on 5) as chord 2; the progression played has vi (bass on 6) there. Same chords in a different order."
+        "I–V–vi–IV would have V (bass on 5) as chord 2; the progression played has vi (bass on 6) there. Same chords in a different order.",
+        "I–V–IV–V would have V (bass on 5) as chord 2; the progression played has vi (bass on 6) there."
       ],
       "id": "ear-loop-pair-3",
       "why": "Notice whether V or vi follows the opening I."
@@ -303,13 +309,15 @@
       "options": [
         "I–V–vi–IV",
         "I–IV–V–I",
-        "I–vi–IV–V"
+        "I–vi–IV–V",
+        "I–V–I–IV"
       ],
       "answer": 0,
       "explanations": [
         "I–V–vi–IV: bass on degrees 1, 5, 6, 4. The bass climbs to V, steps up to vi, then drops to IV.",
         "I–IV–V–I would have IV (bass on 4) as chord 2; the progression played has V (bass on 5) there.",
-        "I–vi–IV–V would have vi (bass on 6) as chord 2; the progression played has V (bass on 5) there. Same chords in a different order."
+        "I–vi–IV–V would have vi (bass on 6) as chord 2; the progression played has V (bass on 5) there. Same chords in a different order.",
+        "I–V–I–IV would have I (bass on 1) as chord 3; the progression played has vi (bass on 6) there."
       ],
       "id": "ear-loop-pair-4",
       "why": "Notice whether V or vi follows the opening I."
@@ -380,13 +388,15 @@
       "options": [
         "vi–IV–I–V",
         "I–vi–IV–V",
-        "I–V–vi–IV"
+        "I–V–vi–IV",
+        "I–V–I–IV"
       ],
       "answer": 2,
       "explanations": [
         "vi–IV–I–V would have vi (bass on 6) as chord 1; the progression played has I (bass on 1) there. Same chords in a different order.",
         "I–vi–IV–V would have vi (bass on 6) as chord 2; the progression played has V (bass on 5) there. Same chords in a different order.",
-        "I–V–vi–IV: bass on degrees 1, 5, 6, 4. The bass climbs to V, steps up to vi, then drops to IV."
+        "I–V–vi–IV: bass on degrees 1, 5, 6, 4. The bass climbs to V, steps up to vi, then drops to IV.",
+        "I–V–I–IV would have I (bass on 1) as chord 3; the progression played has vi (bass on 6) there."
       ],
       "id": "ear-loop-pair-5",
       "why": "Notice whether V or vi follows the opening I."
@@ -457,13 +467,15 @@
       "options": [
         "I–vi–IV–V",
         "I–V–vi–IV",
-        "I–V–IV–I"
+        "I–V–IV–I",
+        "I–V–IV–V"
       ],
       "answer": 0,
       "explanations": [
         "I–vi–IV–V: bass on degrees 1, 6, 4, 5. The bass drops a third to vi, rises to IV, then steps up to V: the 1950s progression.",
         "I–V–vi–IV would have V (bass on 5) as chord 2; the progression played has vi (bass on 6) there. Same chords in a different order.",
-        "I–V–IV–I would have V (bass on 5) as chord 2; the progression played has vi (bass on 6) there."
+        "I–V–IV–I would have V (bass on 5) as chord 2; the progression played has vi (bass on 6) there.",
+        "I–V–IV–V would have V (bass on 5) as chord 2; the progression played has vi (bass on 6) there."
       ],
       "id": "ear-loop-pair-6",
       "why": "Notice whether V or vi follows the opening I."
@@ -534,13 +546,15 @@
       "options": [
         "I–V–vi–IV",
         "I–IV–V–I",
-        "I–vi–IV–V"
+        "I–vi–IV–V",
+        "I–V–I–IV"
       ],
       "answer": 0,
       "explanations": [
         "I–V–vi–IV: bass on degrees 1, 5, 6, 4. The bass climbs to V, steps up to vi, then drops to IV.",
         "I–IV–V–I would have IV (bass on 4) as chord 2; the progression played has V (bass on 5) there.",
-        "I–vi–IV–V would have vi (bass on 6) as chord 2; the progression played has V (bass on 5) there. Same chords in a different order."
+        "I–vi–IV–V would have vi (bass on 6) as chord 2; the progression played has V (bass on 5) there. Same chords in a different order.",
+        "I–V–I–IV would have I (bass on 1) as chord 3; the progression played has vi (bass on 6) there."
       ],
       "id": "ear-loop-pair-7",
       "why": "Notice whether V or vi follows the opening I."
@@ -611,13 +625,15 @@
       "options": [
         "I–vi–IV–V",
         "vi–IV–I–V",
-        "I–V–vi–IV"
+        "I–V–vi–IV",
+        "I–V–IV–V"
       ],
       "answer": 0,
       "explanations": [
         "I–vi–IV–V: bass on degrees 1, 6, 4, 5. The bass drops a third to vi, rises to IV, then steps up to V: the 1950s progression.",
         "vi–IV–I–V would have vi (bass on 6) as chord 1; the progression played has I (bass on 1) there. Same chords in a different order.",
-        "I–V–vi–IV would have V (bass on 5) as chord 2; the progression played has vi (bass on 6) there. Same chords in a different order."
+        "I–V–vi–IV would have V (bass on 5) as chord 2; the progression played has vi (bass on 6) there. Same chords in a different order.",
+        "I–V–IV–V would have V (bass on 5) as chord 2; the progression played has vi (bass on 6) there."
       ],
       "id": "ear-loop-pair-8",
       "why": "Notice whether V or vi follows the opening I."
@@ -688,13 +704,15 @@
       "options": [
         "I–V–vi–IV",
         "I–V–IV–I",
-        "I–vi–IV–V"
+        "I–vi–IV–V",
+        "I–V–IV–V"
       ],
       "answer": 2,
       "explanations": [
         "I–V–vi–IV would have V (bass on 5) as chord 2; the progression played has vi (bass on 6) there. Same chords in a different order.",
         "I–V–IV–I would have V (bass on 5) as chord 2; the progression played has vi (bass on 6) there.",
-        "I–vi–IV–V: bass on degrees 1, 6, 4, 5. The bass drops a third to vi, rises to IV, then steps up to V: the 1950s progression."
+        "I–vi–IV–V: bass on degrees 1, 6, 4, 5. The bass drops a third to vi, rises to IV, then steps up to V: the 1950s progression.",
+        "I–V–IV–V would have V (bass on 5) as chord 2; the progression played has vi (bass on 6) there."
       ],
       "id": "ear-loop-pair-9",
       "why": "Notice whether V or vi follows the opening I."
@@ -765,13 +783,15 @@
       "options": [
         "I–vi–IV–V",
         "I–V–vi–IV",
-        "I–IV–V–I"
+        "I–IV–V–I",
+        "I–V–I–IV"
       ],
       "answer": 1,
       "explanations": [
         "I–vi–IV–V would have vi (bass on 6) as chord 2; the progression played has V (bass on 5) there. Same chords in a different order.",
         "I–V–vi–IV: bass on degrees 1, 5, 6, 4. The bass climbs to V, steps up to vi, then drops to IV.",
-        "I–IV–V–I would have IV (bass on 4) as chord 2; the progression played has V (bass on 5) there."
+        "I–IV–V–I would have IV (bass on 4) as chord 2; the progression played has V (bass on 5) there.",
+        "I–V–I–IV would have I (bass on 1) as chord 3; the progression played has vi (bass on 6) there."
       ],
       "id": "ear-loop-pair-10",
       "why": "Notice whether V or vi follows the opening I."

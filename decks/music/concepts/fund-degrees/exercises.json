@@ -14,10 +14,18 @@
       "q": "A scale degree counts from home as 1. In which list is D degree 5?",
       "options": [
         "G major: G A B C D E F♯",
-        "C major: C D E F G A B"
+        "C major: C D E F G A B",
+        "D major: D E F♯ G A B C♯",
+        "A major: A B C♯ D E F♯ G♯"
       ],
       "answer": 0,
-      "why": "G 1, A 2, B 3, C 4, D 5. The same note can have different degree numbers in different keys."
+      "why": "G 1, A 2, B 3, C 4, D 5. The same note can have different degree numbers in different keys.",
+      "explanations": [
+        "Count G 1, A 2, B 3, C 4, D 5.",
+        "In C major, D is degree 2.",
+        "In D major, D is home, degree 1.",
+        "In A major, D is degree 4."
+      ]
     },
     {
       "id": "fund-degrees-2",

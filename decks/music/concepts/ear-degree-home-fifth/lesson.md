@@ -12,4 +12,4 @@ After C major establishes home, C is degree 1 and G is degree 5. The same roles 
 
 ## How to listen
 
-In C major, C is home (1). G is the fifth note of the scale (5). Hum C and listen for a repeat or a leap up to G.
+The chords set a new key each time. Hum the root of the last chord: that is home (1). The fifth (5) is the top note of that chord, 7 semitones up. Do not mistake it for the fourth (4), a whole step lower.

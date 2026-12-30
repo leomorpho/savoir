@@ -48,13 +48,15 @@
       "options": [
         "i–iv–v–i",
         "i–iv–♭VII–i",
-        "i–iv–V–i"
+        "i–iv–V–i",
+        "i–♭III–v–i"
       ],
       "answer": 0,
       "explanations": [
         "i–iv–v–i: bass on degrees 1, 4, 5, 1. The minor home, a minor iv, a minor v, then home: all minor chords, soft and without a leading tone.",
         "i–iv–♭VII–i would have ♭VII (bass on ♭7) as chord 3; the progression played has v (bass on 5) there.",
-        "i–iv–V–i would have V (bass on 5) as chord 3; the progression played has v (bass on 5) there."
+        "i–iv–V–i would have V (bass on 5) as chord 3; the progression played has v (bass on 5) there.",
+        "i–♭III–v–i would have ♭III (bass on ♭3) as chord 2; the progression played has iv (bass on 4) there."
       ],
       "id": "ear-bass-minor-1",
       "why": "A minor key can use either minor v or a raised-leading-note major V."
@@ -101,13 +103,15 @@
       "options": [
         "i–iv–V–i",
         "i–iv–♭VII–i",
-        "i–iv–v–i"
+        "i–iv–v–i",
+        "i–iv–V–♭VII"
       ],
       "answer": 0,
       "explanations": [
         "i–iv–V–i: bass on degrees 1, 4, 5, 1. The minor home, iv, then a major V whose raised seventh pulls into home.",
         "i–iv–♭VII–i would have ♭VII (bass on ♭7) as chord 3; the progression played has V (bass on 5) there.",
-        "i–iv–v–i would have v (bass on 5) as chord 3; the progression played has V (bass on 5) there."
+        "i–iv–v–i would have v (bass on 5) as chord 3; the progression played has V (bass on 5) there.",
+        "i–iv–V–♭VII would have ♭VII (bass on ♭7) as chord 4; the progression played has i (bass on 1) there."
       ],
       "id": "ear-bass-minor-2",
       "why": "A minor key can use either minor v or a raised-leading-note major V."
@@ -154,13 +158,15 @@
       "options": [
         "i–♭VI–V–i",
         "i–♭VI–v–i",
-        "i–♭VI–♭VII–i"
+        "i–♭VI–♭VII–i",
+        "i–iv–v–i"
       ],
       "answer": 1,
       "explanations": [
         "i–♭VI–V–i would have V (bass on 5) as chord 3; the progression played has v (bass on 5) there.",
         "i–♭VI–v–i: bass on degrees 1, ♭6, 5, 1. Home, ♭VI, a minor v, home.",
-        "i–♭VI–♭VII–i would have ♭VII (bass on ♭7) as chord 3; the progression played has v (bass on 5) there."
+        "i–♭VI–♭VII–i would have ♭VII (bass on ♭7) as chord 3; the progression played has v (bass on 5) there.",
+        "i–iv–v–i would have iv (bass on 4) as chord 2; the progression played has ♭VI (bass on ♭6) there."
       ],
       "id": "ear-bass-minor-3",
       "why": "A minor key can use either minor v or a raised-leading-note major V."
@@ -207,13 +213,15 @@
       "options": [
         "i–♭VI–v–i",
         "i–♭VI–♭VII–i",
-        "i–♭VI–V–i"
+        "i–♭VI–V–i",
+        "i–iv–V–i"
       ],
       "answer": 2,
       "explanations": [
         "i–♭VI–v–i would have v (bass on 5) as chord 3; the progression played has V (bass on 5) there.",
         "i–♭VI–♭VII–i would have ♭VII (bass on ♭7) as chord 3; the progression played has V (bass on 5) there.",
-        "i–♭VI–V–i: bass on degrees 1, ♭6, 5, 1. Home, ♭VI, a major V with its leading tone, home."
+        "i–♭VI–V–i: bass on degrees 1, ♭6, 5, 1. Home, ♭VI, a major V with its leading tone, home.",
+        "i–iv–V–i would have iv (bass on 4) as chord 2; the progression played has ♭VI (bass on ♭6) there."
       ],
       "id": "ear-bass-minor-4",
       "why": "A minor key can use either minor v or a raised-leading-note major V."
@@ -254,13 +262,15 @@
       "options": [
         "i–v–i",
         "i–♭VII–i",
-        "i–V–i"
+        "i–V–i",
+        "i–♭VI–♭VII"
       ],
       "answer": 0,
       "explanations": [
         "i–v–i: bass on degrees 1, 5, 1. Home, a minor v, home.",
         "i–♭VII–i would have ♭VII (bass on ♭7) as chord 2; the progression played has v (bass on 5) there.",
-        "i–V–i would have V (bass on 5) as chord 2; the progression played has v (bass on 5) there."
+        "i–V–i would have V (bass on 5) as chord 2; the progression played has v (bass on 5) there.",
+        "i–♭VI–♭VII would have ♭VI (bass on ♭6) as chord 2; the progression played has v (bass on 5) there."
       ],
       "id": "ear-bass-minor-5",
       "why": "A minor key can use either minor v or a raised-leading-note major V."
@@ -301,13 +311,15 @@
       "options": [
         "i–v–i",
         "i–♭VII–i",
-        "i–V–i"
+        "i–V–i",
+        "i–♭VI–♭VII"
       ],
       "answer": 2,
       "explanations": [
         "i–v–i would have v (bass on 5) as chord 2; the progression played has V (bass on 5) there.",
         "i–♭VII–i would have ♭VII (bass on ♭7) as chord 2; the progression played has V (bass on 5) there.",
-        "i–V–i: bass on degrees 1, 5, 1. Home, a major V with its leading tone, home."
+        "i–V–i: bass on degrees 1, 5, 1. Home, a major V with its leading tone, home.",
+        "i–♭VI–♭VII would have ♭VI (bass on ♭6) as chord 2; the progression played has V (bass on 5) there."
       ],
       "id": "ear-bass-minor-6",
       "why": "A minor key can use either minor v or a raised-leading-note major V."
@@ -354,13 +366,15 @@
       "options": [
         "i–♭VI–v–i",
         "i–iv–v–i",
-        "i–iv–V–i"
+        "i–iv–V–i",
+        "i–iv–V–♭VII"
       ],
       "answer": 2,
       "explanations": [
         "i–♭VI–v–i would have ♭VI (bass on ♭6) as chord 2; the progression played has iv (bass on 4) there.",
         "i–iv–v–i would have v (bass on 5) as chord 3; the progression played has V (bass on 5) there.",
-        "i–iv–V–i: bass on degrees 1, 4, 5, 1. The minor home, iv, then a major V whose raised seventh pulls into home."
+        "i–iv–V–i: bass on degrees 1, 4, 5, 1. The minor home, iv, then a major V whose raised seventh pulls into home.",
+        "i–iv–V–♭VII would have ♭VII (bass on ♭7) as chord 4; the progression played has i (bass on 1) there."
       ],
       "id": "ear-bass-minor-7",
       "why": "A minor key can use either minor v or a raised-leading-note major V."
@@ -407,13 +421,15 @@
       "options": [
         "i–iv–v–i",
         "i–iv–V–i",
-        "i–♭VI–v–i"
+        "i–♭VI–v–i",
+        "i–iv–♭VII–i"
       ],
       "answer": 0,
       "explanations": [
         "i–iv–v–i: bass on degrees 1, 4, 5, 1. The minor home, a minor iv, a minor v, then home: all minor chords, soft and without a leading tone.",
         "i–iv–V–i would have V (bass on 5) as chord 3; the progression played has v (bass on 5) there.",
-        "i–♭VI–v–i would have ♭VI (bass on ♭6) as chord 2; the progression played has iv (bass on 4) there."
+        "i–♭VI–v–i would have ♭VI (bass on ♭6) as chord 2; the progression played has iv (bass on 4) there.",
+        "i–iv–♭VII–i would have ♭VII (bass on ♭7) as chord 3; the progression played has v (bass on 5) there."
       ],
       "id": "ear-bass-minor-8",
       "why": "A minor key can use either minor v or a raised-leading-note major V."
@@ -460,13 +476,15 @@
       "options": [
         "i–♭VI–V–i",
         "i–♭VI–v–i",
-        "i–iv–v–i"
+        "i–iv–v–i",
+        "i–iv–V–i"
       ],
       "answer": 0,
       "explanations": [
         "i–♭VI–V–i: bass on degrees 1, ♭6, 5, 1. Home, ♭VI, a major V with its leading tone, home.",
         "i–♭VI–v–i would have v (bass on 5) as chord 3; the progression played has V (bass on 5) there.",
-        "i–iv–v–i would have iv (bass on 4) as chord 2; the progression played has ♭VI (bass on ♭6) there."
+        "i–iv–v–i would have iv (bass on 4) as chord 2; the progression played has ♭VI (bass on ♭6) there.",
+        "i–iv–V–i would have iv (bass on 4) as chord 2; the progression played has ♭VI (bass on ♭6) there."
       ],
       "id": "ear-bass-minor-9",
       "why": "A minor key can use either minor v or a raised-leading-note major V."
@@ -513,13 +531,15 @@
       "options": [
         "i–iv–v–i",
         "i–♭VI–v–i",
-        "i–♭VI–V–i"
+        "i–♭VI–V–i",
+        "i–♭III–v–i"
       ],
       "answer": 1,
       "explanations": [
         "i–iv–v–i would have iv (bass on 4) as chord 2; the progression played has ♭VI (bass on ♭6) there.",
         "i–♭VI–v–i: bass on degrees 1, ♭6, 5, 1. Home, ♭VI, a minor v, home.",
-        "i–♭VI–V–i would have V (bass on 5) as chord 3; the progression played has v (bass on 5) there."
+        "i–♭VI–V–i would have V (bass on 5) as chord 3; the progression played has v (bass on 5) there.",
+        "i–♭III–v–i would have ♭III (bass on ♭3) as chord 2; the progression played has ♭VI (bass on ♭6) there."
       ],
       "id": "ear-bass-minor-10",
       "why": "A minor key can use either minor v or a raised-leading-note major V."
@@ -560,13 +580,15 @@
       "options": [
         "i–♭VII–i",
         "i–V–i",
-        "i–v–i"
+        "i–v–i",
+        "i–♭VI–♭VII"
       ],
       "answer": 1,
       "explanations": [
         "i–♭VII–i would have ♭VII (bass on ♭7) as chord 2; the progression played has V (bass on 5) there.",
         "i–V–i: bass on degrees 1, 5, 1. Home, a major V with its leading tone, home.",
-        "i–v–i would have v (bass on 5) as chord 2; the progression played has V (bass on 5) there."
+        "i–v–i would have v (bass on 5) as chord 2; the progression played has V (bass on 5) there.",
+        "i–♭VI–♭VII would have ♭VI (bass on ♭6) as chord 2; the progression played has V (bass on 5) there."
       ],
       "id": "ear-bass-minor-11",
       "why": "A minor key can use either minor v or a raised-leading-note major V."
@@ -607,13 +629,15 @@
       "options": [
         "i–♭VII–i",
         "i–V–i",
-        "i–v–i"
+        "i–v–i",
+        "i–♭VI–♭VII"
       ],
       "answer": 2,
       "explanations": [
         "i–♭VII–i would have ♭VII (bass on ♭7) as chord 2; the progression played has v (bass on 5) there.",
         "i–V–i would have V (bass on 5) as chord 2; the progression played has v (bass on 5) there.",
-        "i–v–i: bass on degrees 1, 5, 1. Home, a minor v, home."
+        "i–v–i: bass on degrees 1, 5, 1. Home, a minor v, home.",
+        "i–♭VI–♭VII would have ♭VI (bass on ♭6) as chord 2; the progression played has v (bass on 5) there."
       ],
       "id": "ear-bass-minor-12",
       "why": "A minor key can use either minor v or a raised-leading-note major V."

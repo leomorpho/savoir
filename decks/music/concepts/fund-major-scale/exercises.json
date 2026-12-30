@@ -31,10 +31,18 @@
       "q": "G major ends E F♯ G. Why use F♯ (F raised one half step) instead of F?",
       "options": [
         "F♯ to G gives the required final half step",
-        "Every major scale needs one black key"
+        "Every major scale needs one black key",
+        "F already sounds as the first note of the scale",
+        "F♯ keeps every step of the scale equal"
       ],
       "answer": 0,
-      "why": "F to G is a whole step; F♯ to G is a half step, the distance to the next keyboard key."
+      "why": "F to G is a whole step; F♯ to G is a half step, the distance to the next keyboard key.",
+      "explanations": [
+        "F♯ to G is one half step, and major ends with one.",
+        "C major has no black key.",
+        "G major starts on G, and its scale has no F.",
+        "A major scale mixes whole and half steps."
+      ]
     },
     {
       "id": "fund-major-scale-2",
@@ -42,10 +50,18 @@
       "q": "D major starts with two whole steps (two keyboard steps each). D→E is the first. Which note comes next?",
       "options": [
         "F♯",
-        "F"
+        "F",
+        "G",
+        "E♯"
       ],
       "answer": 0,
-      "why": "D E F♯ begins the whole, whole pattern of major. A sharp sign (♯) raises a note by one half step."
+      "why": "D E F♯ begins the whole, whole pattern of major. A sharp sign (♯) raises a note by one half step.",
+      "explanations": [
+        "E to F♯ is a whole step.",
+        "E to F is only a half step.",
+        "E to G is three half steps.",
+        "E to E♯ is only a half step, and it uses the letter E twice."
+      ]
     },
     {
       "id": "fund-major-scale-3",

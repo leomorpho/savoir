@@ -47,14 +47,16 @@
       "options": [
         "3 (mi)",
         "♭3 (me)",
-        "2 (re)"
+        "2 (re)",
+        "4 (fa)"
       ],
       "answer": 1,
       "why": "Lowered 3 sits 3 semitones above home and sounds shaded and soft against the major chords.",
       "explanations": [
         "3 (mi) sits a semitone above the note heard and would sound bright and calm, a restful note of the home chord.",
         "♭3 (me) is the note heard: dark and soft, the minor colour.",
-        "2 (re) sits a semitone below the note heard and would sound light and open, a step over home, leaning down to it."
+        "2 (re) sits a semitone below the note heard and would sound light and open, a step over home, leaning down to it.",
+        "4 (fa) sits 2 semitones above the note heard."
       ],
       "id": "ear-degree-lowered-1"
     },
@@ -94,14 +96,16 @@
       "options": [
         "♭7 (te)",
         "6 (la)",
-        "7 (ti)"
+        "7 (ti)",
+        "1 (do)"
       ],
       "answer": 2,
       "why": "Degree 7 is a half step under home and pulls sharply; ♭7 is a whole step under and relaxed.",
       "explanations": [
         "♭7 (te) sits a semitone below the note heard and would sound relaxed and bluesy, a whole step under home.",
         "6 (la) sits a whole step (2 semitones) below the note heard and would sound sweet and airy, a step from 5.",
-        "7 (ti) is the note heard: tense, a half step under home, pulling up to it."
+        "7 (ti) is the note heard: tense, a half step under home, pulling up to it.",
+        "1 (do) sits 1 semitone above the note heard."
       ],
       "id": "ear-degree-lowered-2"
     },
@@ -146,14 +150,16 @@
       "options": [
         "6 (la)",
         "♭6 (le)",
-        "5 (sol)"
+        "5 (sol)",
+        "♭7 (te)"
       ],
       "answer": 0,
       "why": "Degree 6 is 9 semitones above home and sweet; ♭6 would sound dark and heavy.",
       "explanations": [
         "6 (la) is the note heard: sweet and airy, a step from 5.",
         "♭6 (le) sits a semitone below the note heard and would sound dark and yearning, leaning down onto 5.",
-        "5 (sol) sits a whole step (2 semitones) below the note heard and would sound strong and open, restful but not home."
+        "5 (sol) sits a whole step (2 semitones) below the note heard and would sound strong and open, restful but not home.",
+        "♭7 (te) sits 1 semitone above the note heard."
       ],
       "id": "ear-degree-lowered-3"
     },
@@ -193,14 +199,16 @@
       "options": [
         "7 (ti)",
         "♭7 (te)",
-        "6 (la)"
+        "6 (la)",
+        "1 (do)"
       ],
       "answer": 1,
       "why": "Lowered 7 is a whole step under home and sounds relaxed and bluesy, not sharp.",
       "explanations": [
         "7 (ti) sits a semitone above the note heard and would sound tense, a half step under home, pulling up to it.",
         "♭7 (te) is the note heard: relaxed and bluesy, a whole step under home.",
-        "6 (la) sits a semitone below the note heard and would sound sweet and airy, a step from 5."
+        "6 (la) sits a semitone below the note heard and would sound sweet and airy, a step from 5.",
+        "1 (do) sits 2 semitones above the note heard."
       ],
       "id": "ear-degree-lowered-4"
     },
@@ -245,14 +253,16 @@
       "options": [
         "♭3 (me)",
         "4 (fa)",
-        "3 (mi)"
+        "3 (mi)",
+        "2 (re)"
       ],
       "answer": 2,
       "why": "Degree 3 is 4 semitones above home and bright; ♭3 would be shaded and soft.",
       "explanations": [
         "♭3 (me) sits a semitone below the note heard and would sound dark and soft, the minor colour.",
         "4 (fa) sits a semitone above the note heard and would sound restless, leaning down onto 3.",
-        "3 (mi) is the note heard: bright and calm, a restful note of the home chord."
+        "3 (mi) is the note heard: bright and calm, a restful note of the home chord.",
+        "2 (re) sits 2 semitones below the note heard."
       ],
       "id": "ear-degree-lowered-5"
     },
@@ -292,14 +302,16 @@
       "options": [
         "♭6 (le)",
         "6 (la)",
-        "5 (sol)"
+        "5 (sol)",
+        "♯4 (fi)"
       ],
       "answer": 0,
       "why": "Lowered 6 is 8 semitones above home and sounds dark and yearning against the major key.",
       "explanations": [
         "♭6 (le) is the note heard: dark and yearning, leaning down onto 5.",
         "6 (la) sits a semitone above the note heard and would sound sweet and airy, a step from 5.",
-        "5 (sol) sits a semitone below the note heard and would sound strong and open, restful but not home."
+        "5 (sol) sits a semitone below the note heard and would sound strong and open, restful but not home.",
+        "♯4 (fi) sits 2 semitones below the note heard."
       ],
       "id": "ear-degree-lowered-6"
     },
@@ -344,14 +356,16 @@
       "options": [
         "7 (ti)",
         "♭7 (te)",
-        "6 (la)"
+        "6 (la)",
+        "1 (do)"
       ],
       "answer": 1,
       "why": "Lowered 7 is a whole step under home and sounds relaxed and bluesy, not sharp.",
       "explanations": [
         "7 (ti) sits a semitone above the note heard and would sound tense, a half step under home, pulling up to it.",
         "♭7 (te) is the note heard: relaxed and bluesy, a whole step under home.",
-        "6 (la) sits a semitone below the note heard and would sound sweet and airy, a step from 5."
+        "6 (la) sits a semitone below the note heard and would sound sweet and airy, a step from 5.",
+        "1 (do) sits 2 semitones above the note heard."
       ],
       "id": "ear-degree-lowered-7"
     },
@@ -391,14 +405,16 @@
       "options": [
         "3 (mi)",
         "2 (re)",
-        "♭3 (me)"
+        "♭3 (me)",
+        "4 (fa)"
       ],
       "answer": 2,
       "why": "Lowered 3 sits 3 semitones above home and sounds shaded and soft against the major chords.",
       "explanations": [
         "3 (mi) sits a semitone above the note heard and would sound bright and calm, a restful note of the home chord.",
         "2 (re) sits a semitone below the note heard and would sound light and open, a step over home, leaning down to it.",
-        "♭3 (me) is the note heard: dark and soft, the minor colour."
+        "♭3 (me) is the note heard: dark and soft, the minor colour.",
+        "4 (fa) sits 2 semitones above the note heard."
       ],
       "id": "ear-degree-lowered-8"
     },
@@ -443,14 +459,16 @@
       "options": [
         "♭6 (le)",
         "6 (la)",
-        "5 (sol)"
+        "5 (sol)",
+        "♯4 (fi)"
       ],
       "answer": 0,
       "why": "Lowered 6 is 8 semitones above home and sounds dark and yearning against the major key.",
       "explanations": [
         "♭6 (le) is the note heard: dark and yearning, leaning down onto 5.",
         "6 (la) sits a semitone above the note heard and would sound sweet and airy, a step from 5.",
-        "5 (sol) sits a semitone below the note heard and would sound strong and open, restful but not home."
+        "5 (sol) sits a semitone below the note heard and would sound strong and open, restful but not home.",
+        "♯4 (fi) sits 2 semitones below the note heard."
       ],
       "id": "ear-degree-lowered-9"
     },
@@ -490,14 +508,16 @@
       "options": [
         "♭3 (me)",
         "3 (mi)",
-        "4 (fa)"
+        "4 (fa)",
+        "2 (re)"
       ],
       "answer": 1,
       "why": "Degree 3 is 4 semitones above home and bright; ♭3 would be shaded and soft.",
       "explanations": [
         "♭3 (me) sits a semitone below the note heard and would sound dark and soft, the minor colour.",
         "3 (mi) is the note heard: bright and calm, a restful note of the home chord.",
-        "4 (fa) sits a semitone above the note heard and would sound restless, leaning down onto 3."
+        "4 (fa) sits a semitone above the note heard and would sound restless, leaning down onto 3.",
+        "2 (re) sits 2 semitones below the note heard."
       ],
       "id": "ear-degree-lowered-10"
     },
@@ -542,14 +562,16 @@
       "options": [
         "♭6 (le)",
         "5 (sol)",
-        "6 (la)"
+        "6 (la)",
+        "♭7 (te)"
       ],
       "answer": 2,
       "why": "Degree 6 is 9 semitones above home and sweet; ♭6 would sound dark and heavy.",
       "explanations": [
         "♭6 (le) sits a semitone below the note heard and would sound dark and yearning, leaning down onto 5.",
         "5 (sol) sits a whole step (2 semitones) below the note heard and would sound strong and open, restful but not home.",
-        "6 (la) is the note heard: sweet and airy, a step from 5."
+        "6 (la) is the note heard: sweet and airy, a step from 5.",
+        "♭7 (te) sits 1 semitone above the note heard."
       ],
       "id": "ear-degree-lowered-11"
     },
@@ -589,14 +611,16 @@
       "options": [
         "7 (ti)",
         "♭7 (te)",
-        "6 (la)"
+        "6 (la)",
+        "1 (do)"
       ],
       "answer": 0,
       "why": "Degree 7 is a half step under home and pulls sharply; ♭7 is a whole step under and relaxed.",
       "explanations": [
         "7 (ti) is the note heard: tense, a half step under home, pulling up to it.",
         "♭7 (te) sits a semitone below the note heard and would sound relaxed and bluesy, a whole step under home.",
-        "6 (la) sits a whole step (2 semitones) below the note heard and would sound sweet and airy, a step from 5."
+        "6 (la) sits a whole step (2 semitones) below the note heard and would sound sweet and airy, a step from 5.",
+        "1 (do) sits 1 semitone above the note heard."
       ],
       "id": "ear-degree-lowered-12"
     }

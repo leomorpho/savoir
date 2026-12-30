@@ -48,14 +48,16 @@
       "options": [
         "Locrian",
         "Phrygian",
-        "Aeolian"
+        "Aeolian",
+        "Dorian"
       ],
       "answer": 0,
       "why": "The 5th note is a tritone from home, so there is no stable fifth to rest on and home itself feels unsettled.",
       "explanations": [
         "Locrian: minor with a lowered 2nd and a lowered 5th: 1 and 6 semitones above home.",
         "Phrygian: its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). One note off.",
-        "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1); its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). Two notes off."
+        "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1); its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). Two notes off.",
+        "Dorian would put degree 2 at 2 semitones above home (here it is 1) and degree 5 at 7 semitones above home (here it is 6) and degree 6 at 9 semitones above home (here it is 8)."
       ],
       "id": "ear-scale-locrian-1"
     },
@@ -101,14 +103,16 @@
       "options": [
         "Aeolian",
         "Phrygian",
-        "Locrian"
+        "Locrian",
+        "Dorian"
       ],
       "answer": 1,
       "why": "The first step up is a half step, tight and dark, and the 5th is still a perfect fifth: that pairing is Phrygian.",
       "explanations": [
         "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1). One note off.",
         "Phrygian: minor with a lowered 2nd: a minor 2nd (1 semitone) right above home.",
-        "Locrian: its 5th note is a lowered 5th (6 semitones above home) where the scale played has a perfect 5th (7). One note off."
+        "Locrian: its 5th note is a lowered 5th (6 semitones above home) where the scale played has a perfect 5th (7). One note off.",
+        "Dorian would put degree 2 at 2 semitones above home (here it is 1) and degree 6 at 9 semitones above home (here it is 8)."
       ],
       "id": "ear-scale-locrian-2"
     },
@@ -166,14 +170,16 @@
       "options": [
         "Phrygian",
         "Aeolian",
-        "Locrian"
+        "Locrian",
+        "Dorian"
       ],
       "answer": 2,
       "why": "The 5th note is a tritone from home, so there is no stable fifth to rest on and home itself feels unsettled.",
       "explanations": [
         "Phrygian: its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). One note off.",
         "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1); its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). Two notes off.",
-        "Locrian: minor with a lowered 2nd and a lowered 5th: 1 and 6 semitones above home."
+        "Locrian: minor with a lowered 2nd and a lowered 5th: 1 and 6 semitones above home.",
+        "Dorian would put degree 2 at 2 semitones above home (here it is 1) and degree 5 at 7 semitones above home (here it is 6) and degree 6 at 9 semitones above home (here it is 8)."
       ],
       "id": "ear-scale-locrian-3"
     },
@@ -240,14 +246,16 @@
       "options": [
         "Phrygian",
         "Aeolian",
-        "Locrian"
+        "Locrian",
+        "Dorian"
       ],
       "answer": 1,
       "why": "A minor 3rd, a whole-step 2nd and a perfect 5th: no half step above home and a stable 5th, unlike Phrygian or Locrian.",
       "explanations": [
         "Phrygian: its 2nd note is a minor 2nd (1 semitone above home) where the scale played has a major 2nd (2). One note off.",
         "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones).",
-        "Locrian: its 2nd note is a minor 2nd (1 semitone above home) where the scale played has a major 2nd (2); its 5th note is a lowered 5th (6 semitones above home) where the scale played has a perfect 5th (7). Two notes off."
+        "Locrian: its 2nd note is a minor 2nd (1 semitone above home) where the scale played has a major 2nd (2); its 5th note is a lowered 5th (6 semitones above home) where the scale played has a perfect 5th (7). Two notes off.",
+        "Dorian would put degree 6 at 9 semitones above home (here it is 8)."
       ],
       "id": "ear-scale-locrian-4"
     },
@@ -293,14 +301,16 @@
       "options": [
         "Phrygian",
         "Aeolian",
-        "Locrian"
+        "Locrian",
+        "Dorian"
       ],
       "answer": 2,
       "why": "The 5th note is a tritone from home, so there is no stable fifth to rest on and home itself feels unsettled.",
       "explanations": [
         "Phrygian: its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). One note off.",
         "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1); its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). Two notes off.",
-        "Locrian: minor with a lowered 2nd and a lowered 5th: 1 and 6 semitones above home."
+        "Locrian: minor with a lowered 2nd and a lowered 5th: 1 and 6 semitones above home.",
+        "Dorian would put degree 2 at 2 semitones above home (here it is 1) and degree 5 at 7 semitones above home (here it is 6) and degree 6 at 9 semitones above home (here it is 8)."
       ],
       "id": "ear-scale-locrian-5"
     },
@@ -358,14 +368,16 @@
       "options": [
         "Phrygian",
         "Aeolian",
-        "Locrian"
+        "Locrian",
+        "Dorian"
       ],
       "answer": 0,
       "why": "The first step up is a half step, tight and dark, and the 5th is still a perfect fifth: that pairing is Phrygian.",
       "explanations": [
         "Phrygian: minor with a lowered 2nd: a minor 2nd (1 semitone) right above home.",
         "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1). One note off.",
-        "Locrian: its 5th note is a lowered 5th (6 semitones above home) where the scale played has a perfect 5th (7). One note off."
+        "Locrian: its 5th note is a lowered 5th (6 semitones above home) where the scale played has a perfect 5th (7). One note off.",
+        "Dorian would put degree 2 at 2 semitones above home (here it is 1) and degree 6 at 9 semitones above home (here it is 8)."
       ],
       "id": "ear-scale-locrian-6"
     },
@@ -432,14 +444,16 @@
       "options": [
         "Phrygian",
         "Aeolian",
-        "Locrian"
+        "Locrian",
+        "Dorian"
       ],
       "answer": 2,
       "why": "The 5th note is a tritone from home, so there is no stable fifth to rest on and home itself feels unsettled.",
       "explanations": [
         "Phrygian: its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). One note off.",
         "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1); its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). Two notes off.",
-        "Locrian: minor with a lowered 2nd and a lowered 5th: 1 and 6 semitones above home."
+        "Locrian: minor with a lowered 2nd and a lowered 5th: 1 and 6 semitones above home.",
+        "Dorian would put degree 2 at 2 semitones above home (here it is 1) and degree 5 at 7 semitones above home (here it is 6) and degree 6 at 9 semitones above home (here it is 8)."
       ],
       "id": "ear-scale-locrian-7"
     },
@@ -485,14 +499,16 @@
       "options": [
         "Aeolian",
         "Phrygian",
-        "Locrian"
+        "Locrian",
+        "Dorian"
       ],
       "answer": 0,
       "why": "A minor 3rd, a whole-step 2nd and a perfect 5th: no half step above home and a stable 5th, unlike Phrygian or Locrian.",
       "explanations": [
         "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones).",
         "Phrygian: its 2nd note is a minor 2nd (1 semitone above home) where the scale played has a major 2nd (2). One note off.",
-        "Locrian: its 2nd note is a minor 2nd (1 semitone above home) where the scale played has a major 2nd (2); its 5th note is a lowered 5th (6 semitones above home) where the scale played has a perfect 5th (7). Two notes off."
+        "Locrian: its 2nd note is a minor 2nd (1 semitone above home) where the scale played has a major 2nd (2); its 5th note is a lowered 5th (6 semitones above home) where the scale played has a perfect 5th (7). Two notes off.",
+        "Dorian would put degree 6 at 9 semitones above home (here it is 8)."
       ],
       "id": "ear-scale-locrian-8"
     },
@@ -550,14 +566,16 @@
       "options": [
         "Phrygian",
         "Locrian",
-        "Aeolian"
+        "Aeolian",
+        "Dorian"
       ],
       "answer": 1,
       "why": "The 5th note is a tritone from home, so there is no stable fifth to rest on and home itself feels unsettled.",
       "explanations": [
         "Phrygian: its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). One note off.",
         "Locrian: minor with a lowered 2nd and a lowered 5th: 1 and 6 semitones above home.",
-        "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1); its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). Two notes off."
+        "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1); its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). Two notes off.",
+        "Dorian would put degree 2 at 2 semitones above home (here it is 1) and degree 5 at 7 semitones above home (here it is 6) and degree 6 at 9 semitones above home (here it is 8)."
       ],
       "id": "ear-scale-locrian-9"
     },
@@ -624,14 +642,16 @@
       "options": [
         "Phrygian",
         "Aeolian",
-        "Locrian"
+        "Locrian",
+        "Dorian"
       ],
       "answer": 0,
       "why": "The first step up is a half step, tight and dark, and the 5th is still a perfect fifth: that pairing is Phrygian.",
       "explanations": [
         "Phrygian: minor with a lowered 2nd: a minor 2nd (1 semitone) right above home.",
         "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1). One note off.",
-        "Locrian: its 5th note is a lowered 5th (6 semitones above home) where the scale played has a perfect 5th (7). One note off."
+        "Locrian: its 5th note is a lowered 5th (6 semitones above home) where the scale played has a perfect 5th (7). One note off.",
+        "Dorian would put degree 2 at 2 semitones above home (here it is 1) and degree 6 at 9 semitones above home (here it is 8)."
       ],
       "id": "ear-scale-locrian-10"
     },
@@ -677,14 +697,16 @@
       "options": [
         "Phrygian",
         "Locrian",
-        "Aeolian"
+        "Aeolian",
+        "Dorian"
       ],
       "answer": 1,
       "why": "The 5th note is a tritone from home, so there is no stable fifth to rest on and home itself feels unsettled.",
       "explanations": [
         "Phrygian: its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). One note off.",
         "Locrian: minor with a lowered 2nd and a lowered 5th: 1 and 6 semitones above home.",
-        "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1); its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). Two notes off."
+        "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1); its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). Two notes off.",
+        "Dorian would put degree 2 at 2 semitones above home (here it is 1) and degree 5 at 7 semitones above home (here it is 6) and degree 6 at 9 semitones above home (here it is 8)."
       ],
       "id": "ear-scale-locrian-11"
     },
@@ -730,14 +752,16 @@
       "options": [
         "Phrygian",
         "Locrian",
-        "Aeolian"
+        "Aeolian",
+        "Dorian"
       ],
       "answer": 2,
       "why": "A minor 3rd, a whole-step 2nd and a perfect 5th: no half step above home and a stable 5th, unlike Phrygian or Locrian.",
       "explanations": [
         "Phrygian: its 2nd note is a minor 2nd (1 semitone above home) where the scale played has a major 2nd (2). One note off.",
         "Locrian: its 2nd note is a minor 2nd (1 semitone above home) where the scale played has a major 2nd (2); its 5th note is a lowered 5th (6 semitones above home) where the scale played has a perfect 5th (7). Two notes off.",
-        "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones)."
+        "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones).",
+        "Dorian would put degree 6 at 9 semitones above home (here it is 8)."
       ],
       "id": "ear-scale-locrian-12"
     }

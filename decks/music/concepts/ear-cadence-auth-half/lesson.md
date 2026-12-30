@@ -12,4 +12,4 @@ V–I reaches home. A phrase that ends on V leaves the tonal arrival pending eve
 
 ## How to listen
 
-A cadence is a phrase ending. In these C-major exercises, an authentic cadence ends G major → C major (V–I); a half cadence stops on G major (V). Listen for the return of the first home chord, rather than grading a feeling of finality.
+A cadence is a phrase ending. In C major, an authentic cadence ends G major → C major (V–I); a half cadence stops on G major (V). Two others can end the phrase: V–vi (deceptive) and IV–I (plagal). Each exercise uses a new key. Listen for the return of the first home chord, rather than grading a feeling of finality.
