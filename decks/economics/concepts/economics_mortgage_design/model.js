@@ -60,3 +60,15 @@ export function timeline(g,c){
   captions,verdict,ok,result:r,delay:700,
  });
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ shield:(s,c)=>{
+  const r=sim(c),end=r.years.at(-1);
+  if(c.later>4)return c.type==='floating'?'The floating loan passed the rise on, so the household’s yearly payment went from $4 to '+money(end.pay)+' instead of staying steady.'
+   :'The payment stayed at $4, but the lender’s short money now costs '+money(c.later-1)+' a year. It loses money from year three.';
+  return c.type==='fixed'?'The fixed loan kept the payment at $4, so the household got nothing from the drop in rates.'
+   :'The payment fell to '+money(end.pay)+', but the lender still pays $3 a year for its long money. It loses money from year three.';
+ },
+ move:(s,c)=>c.later>c.start?'Repaying gives up the cheap '+c.start+'% loan. The new loan costs '+c.later+'%, so the yearly payment rises from $'+c.start+' to $'+c.later+'.'
+  :'Taking the old loan along keeps paying '+c.start+'% when new loans cost '+c.later+'%. The payment stays $'+c.start+' and could be $'+c.later+'.',
+};

@@ -59,3 +59,17 @@ export function timeline(g,c){
  const task=tasks[c.task];
  return steps(r,task?task.solved(c,c):r.ore===0,'Each bar is what one period built. Those products stay in use until they wear out.',events,1200);
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ share:(s,c)=>{
+  const r=sim(c),gave='Scrap gives '+r.scrap+' of the '+r.demand+' units, ';
+  if(c.want==='half')return gave+'less than half. '+(c.life===4?'These products were built long ago, when much less was built'+(c.rec<1?', and half is lost.':'.'):'Half of the old material is lost in recovery.');
+  return gave+'more than a quarter. '+(c.life===2?'These products were built recently, when much was already being built.':'Full recovery brings back everything in the old products.');
+ },
+ ore:(s,c)=>{
+  const r=sim(c);
+  if(c.want==='none')return 'Scrap gives '+r.scrap+' of the '+r.demand+' units, so new ore is still needed. '+(c.growth==='growing'?'Output keeps growing, so old products cannot keep up.':'Half of the old material is lost.');
+  return r.ore?'Scrap gives '+r.scrap+' of the '+r.demand+' units, so '+r.ore+' units of new ore are needed, not '+c.want+'.'
+   :'Scrap covers all '+r.demand+' units, so no new ore is needed. The task asks for exactly '+c.want+' units of ore.';
+ },
+};

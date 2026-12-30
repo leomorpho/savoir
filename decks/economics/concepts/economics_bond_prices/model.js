@@ -57,3 +57,17 @@ export function timeline(g,c){
   ok,result:r,
  });
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ loss:(s,c)=>{
+  const {loss}=sim(c);
+  return loss<c.limit?'This bond loses only '+money(loss)+', but a longer one also loses less than $'+c.limit+'. The question asks for the longest one.'
+   :'This bond loses '+money(loss)+' if sold now, not less than $'+c.limit+'. Each extra year adds one more payment at the old, low rate.';
+ },
+ gain:(s,c)=>{
+  const {price}=sim(c);
+  if(c.rate===4)return 'New bonds pay 4%, the same as this one, so it stays worth $100 however many years are left. You need about $'+c.target+'.';
+  if((c.target>100)!==(c.rate<4))return 'A rate '+(c.rate<4?'below':'above')+' 4% '+(c.rate<4?'lifts':'cuts')+' the price, here to '+money(price)+'. The goal of $'+c.target+' is '+(c.target>100?'above':'below')+' $100.';
+  return 'The price moved the right way but '+(Math.abs(price-FACE)>Math.abs(c.target-FACE)?'too far':'not far enough')+': the bond is worth '+money(price)+', not about $'+c.target+'.';
+ },
+};

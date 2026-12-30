@@ -84,3 +84,14 @@ export function timeline(g,c){
  }
  return run(g,{panels,max,first,captions,verdict,ok,result:{}});
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ fee:(s,c)=>{
+  const {dear,cheap}=funds(c).at(-1);
+  return dear<cheap?'This extra fee costs more than the higher return brings. After 30 years you have '+money(dear)+', not the '+money(cheap)+' of the cheap fund.'
+   :'You still end ahead with '+money(dear)+', but a larger extra fee would leave you ahead too. The question asks for the largest one.';
+ },
+ defer:(s,c)=>c.exit<=c.rate?'The tax at the end is 20%, the same as the yearly tax. The question asks for a case with a higher tax at the end.'
+  :c.want==='defer'?'Over only '+c.years+' years the untaxed money earns too little to repay the higher tax at the end, so paying each year leaves more.'
+  :'Over '+c.years+' years the untaxed money earns so much that deferring still leaves more, even after the higher tax at the end.',
+};

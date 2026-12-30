@@ -54,3 +54,17 @@ export function timeline(g,c){
  const task=tasks[c.task];
  return steps(r,task?task.solved(c,c):way<=0,'Watch the blue bar. Emissions add to it, and sinks take part of what is there.',events,1000);
 }
+// What went wrong with one wrong setup, for the box on the back.
+export const miss={
+ hold:(s,c)=>{
+  const u=f(sim(c).taken[0]);
+  return c.e>u?'Emissions are '+c.e+' a period but the sinks take up only '+u+' at first, so the level climbs.'
+   :'The sinks take up '+u+' at first but emissions are only '+c.e+', so the level falls instead of holding.';
+ },
+ fall:(s,c)=>{
+  const u=f(sim(c).taken[0]);
+  return !c.e?'The level fell, but nothing was emitted. The task is to keep emitting something and still make the level fall.'
+   :c.e>+u?'Emissions are '+c.e+' a period but the sinks take up only '+u+' at first, so the level rises.'
+   :'Emissions of '+c.e+' equal what the sinks take up, so the level stays at '+c.extra+'. It has to fall.';
+ },
+};
