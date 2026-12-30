@@ -33,7 +33,7 @@ export const tasks={
    {t:'a service that hung works again after the hang ends',ok:returns}],
   solved:(s,c)=>holds(c)&&returns(c),
   answer:s=>({own:s.risky.length===1?s.risky[0]:s.vital[0],timeout:true}),
-  why:s=>(s.risky.length===1?'Only one service may hang, so give it its own pool: it can fill 2 workers and no more.':'Two services may hang, so give '+names[s.vital[0]]+' its own pool. Whatever fills the shared one cannot touch it.')+' Set Timeout to 5 s to free stuck workers so the service can come back.',
+  why:s=>(s.risky.length===1?'Only one service may hang, so give it its own pool: it can fill 2 workers and no more.':'Two services may hang, so give '+names[s.vital[0]]+' its own pool. Whatever fills the shared one cannot touch it.')+' Set <kbd>Timeout</kbd> to <kbd>5 s</kbd> to free stuck workers so the service can come back.',
   real:'Separate connection or thread pools per dependency are how one broken partner stays one broken feature. Each call still needs a timeout.'},
  find:{
   make(r){const culprit=Math.floor(r()*3),busy=pick(r,[0,1,2].filter(i=>i!==culprit));return {kind:'find',culprit,busy,hang:culprit,own:-1,timeout:false,ends:TICKS,hidden:true,risky:[culprit],vital:[0,1,2].filter(i=>i!==culprit),pick:null,show:['pick']}},
@@ -50,7 +50,7 @@ export const button='Start the traffic';
 import {steps,shown,toggle} from '../../../../cards/steps.js';
 const three=names.map((n,i)=>[i,n]);
 export const settings=s=>shown([
- ['own','Own workers for',[[-1,'None'],...three]],
+ ['own','Own workers',[[-1,'None'],...three]],
  ['hang','Hangs',three],
  toggle('timeout','Timeout','None','5 s'),
  ['pick','Which service?',[[null,'Choose'],...three]]

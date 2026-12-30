@@ -11,7 +11,7 @@ export const tasks={
   q:s=>'An outside call is already on its way. Have the worker notice a stop request and skip later steps. '+(s.v?'It holds a lock. Free it before stopping.':'It holds no lock, so use a check without cleanup.'),
   solved(s,c){const r=simulate({...c,mode:s.mode,v:s.v});return r.noticed&&(r.owns?r.clean:c.b===2)},
   answer:s=>({a:0,b:s.v?1:2}),
-  why:s=>'Ask to stop lets the worker see the request between steps. '+(s.v?'It needs Check, clean up to free the lock before it stops.':'Only check is enough because there is no lock to free.'),
+  why:s=>'<kbd>Ask to stop</kbd> lets the worker see the request between steps. '+(s.v?'It needs <kbd>Check, clean up</kbd> to free the lock before it stops.':'<kbd>Only check</kbd> is enough because there is no lock to free.'),
   real:'Check for stop requests between steps and free anything the worker still holds. An outside call already sent may finish.'
  },
  adapt:{
@@ -19,7 +19,7 @@ export const tasks={
   q:()=>'The worker holds a lock and has cleanup ready. Stop it before that code can run. What happens to the lock and the call it already sent?',
   solved(s,c){const r=simulate({...c,b:s.b,mode:s.mode,v:s.v});return r.killed&&!r.clean&&r.resources>0},
   answer:()=>({a:1}),
-  why:()=>'Kill it ends the worker even though it was set up to clean up. The lock stays held, and the other service can still finish the call.',
+  why:()=>'<kbd>Kill it</kbd> ends the worker even though it was set up to clean up. The lock stays held, and the other service can still finish the call.',
   real:'A worker can only clean up while it is running. Plan how to recover locks or work it leaves behind if it dies.'
  }
 };

@@ -50,8 +50,8 @@ export const tasks={
    {t:'the small bunch before the spike is not refused',ok:c=>!sim(fixed(c)).refused}],
   solved:(s,c)=>tasks.fix.goals.every(g=>g.ok(c)),
   answer:s=>({loss:{old:'drop',line:'long'},server:{retry:true,old:'drop'},callers:{retry:true,line:'short'}})[s.kind],
-  why:s=>(s.kind==='callers'?'Set Line limit to 9 so queued requests get served before callers give up. A limit of 3 turns some callers away even before the spike.'
-    :'Set Server to Skips old so it can spend its time on callers who are still waiting.')+' A retry gets another answer when the first reply is lost.',
+  why:s=>(s.kind==='callers'?'Set <kbd>Line limit</kbd> to <kbd>9</kbd> so queued requests get served before callers give up. A limit of 3 turns some callers away even before the spike.'
+    :'Set <kbd>Server</kbd> to <kbd>Skips old</kbd> so it can spend its time on callers who are still waiting.')+' A retry gets another answer when the first reply is lost.',
   real:'Pass a deadline with each request and check it before starting work, or keep the line no longer than you can clear in time. Limit retries as well.'},
  stuck:{
   make(r){const kind=pick(r,['small','noretry','big']);
@@ -59,7 +59,7 @@ export const tasks={
   q:s=>({small:'Callers retry after a small spike.',noretry:'Callers never retry after a big spike.',big:'Callers retry after a big spike.'})[s.kind]+' Make every answer come too late in the last five steps.',
   solved:(s,c)=>sim(fixed(c)).dead,
   answer:()=>({old:'all',line:'long'}),
-  why:s=>'With Line limit set to None and Server set to Does all, the server keeps working on requests nobody is waiting for. '+(s.kind==='noretry'?
+  why:s=>'With <kbd>Line limit</kbd> set to <kbd>None</kbd> and <kbd>Server</kbd> set to <kbd>Does all</kbd>, the server keeps working on requests nobody is waiting for. '+(s.kind==='noretry'?
    'The line shrinks by one each step, but answers still come back late.':'Retries add even more work, so new requests wait too long too.'),
   real:'This is why a service can stay down after traffic is normal again. Restarting or holding back traffic empties the line and breaks the loop.'},
 };

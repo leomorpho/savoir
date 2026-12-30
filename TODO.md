@@ -30,6 +30,8 @@ Keep this current: update it in the same change as the work. Finished things mov
 
 ## Done
 
+- 2026-12-30: slower stepping through the timeline cards. The caption sits above the picture in a space that never changes height, two buttons go one step back or forward, and names of controls look different from the sentence around them.
+
 - 2026-12-30: decks can sit under another parent in your own Anki, set in `~/.config/savoir/decks.json` (see `README.md`).
 
 - 2026-12-30: fewer controls on all 32 timeline cards: one in a lesson model, two at most in an exercise. `cards/models.js` checks it.

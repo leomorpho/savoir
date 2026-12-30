@@ -25,7 +25,7 @@ export const tasks={
    {t:'if A only pauses, it keeps the job',ok:c=>!paused(c).two}],
   solved:(s,c)=>tasks.fix.goals.every(g=>g.ok(c)),
   answer:s=>({limit:s.pause===4?'medium':'long',...(s.show.includes('resume')?{resume:'report'}:{})}),
-  why:s=>'Use a Timeout of '+(s.pause===4?7:12)+' min so A can report again after a pause. '+(s.show.includes('resume')?'B resumes from the last report, saving enough time to meet the deadline.':'B still has time to finish by '+s.due+' min when it starts over.'),
+  why:s=>'Set <kbd>Timeout</kbd> to <kbd>'+(s.pause===4?7:12)+' min</kbd> so A can report again after a pause. '+(s.show.includes('resume')?'B resumes from the last report, saving enough time to meet the deadline.':'B still has time to finish by '+s.due+' min when it starts over.'),
   real:'Teams set the limit from the longest pauses they measure, such as memory cleanup or a slow disk. A longer pause than that still happens one day, so a second run has to be harmless.'},
  break:{
   make(r){const [aim,pause,due]=pick(r,[['two',4,16],['two',8,22],['late',4,16],['late',4,20]]);

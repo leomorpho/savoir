@@ -8,7 +8,7 @@ export const tasks={
   q:s=>'Get your saved version right away and have the reader check it. '+(s.v?'The caught-up follower is down.':'Keep the read off the leader if a follower can answer right away.'),
   solved(s,c){const r=simulate({...c,mode:s.mode,v:s.v});return r.gate&&r.available&&c.a===(s.v?1:2)},
   answer:s=>({a:s.v?1:2,b:1}),
-  why:s=>(s.v?'Only the leader has your change and is up.':'The caught-up follower already has your change, so the leader can skip the read.')+' Minimum version checks that the copy has reached your save.',
+  why:s=>(s.v?'Only the leader has your change and is up.':'The caught-up follower already has your change, so the leader can skip the read.')+' <kbd>Minimum version</kbd> checks that the copy has reached your save.',
   real:'Use the saved version as a lower limit for the read. Send it to a copy that can meet that limit.'
  },
  adapt:{
@@ -16,7 +16,7 @@ export const tasks={
   q:s=>'Your '+(s.v?'checkout':'profile')+' change was confirmed, and every copy is up. Make the read return the old version.',
   solved(s,c){const r=simulate({...c,mode:s.mode,v:s.v});return r.available&&!r.monotonic},
   answer:()=>({a:0,b:0}),
-  why:()=>'The lagging follower is up but still has the old version. With Check set to None, it can send that back.',
+  why:()=>'The lagging follower is up but still has the old version. With <kbd>Check</kbd> set to <kbd>None</kbd>, it can send that back.',
   real:'A follower can be healthy and still take time to get the latest write.'
  }
 };

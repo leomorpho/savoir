@@ -34,8 +34,8 @@ export const tasks={
   solved:(s,c)=>tasks.fix.goals.every(g=>g.ok(c)),
   answer:s=>({order:needed(s)}),
   why:s=>s.message
-   ?'One counter is enough here. B counts on from the number A sent, so the reply gets a higher number even if the clocks disagree.'
-   :'With no message, neither save could have caused the other. One counter still puts one first. Per machine keeps both counts, so the log can tell the saves are unrelated.',
+   ?'<kbd>One counter</kbd> is enough here. B counts on from the number A sent, so the reply gets a higher number even if the clocks disagree.'
+   :'With no message, neither save could have caused the other. <kbd>One counter</kbd> still puts one first. <kbd>Per machine</kbd> keeps both counts, so the log can tell the saves are unrelated.',
   real:'Databases and logs that copy data between machines use counters for this. A number per machine can spot two changes made without knowledge of each other, at the price of carrying more numbers.'},
  break:{
   make(r){return pick(r,[
@@ -49,7 +49,7 @@ export const tasks={
   answer:s=>({flip:{clock:'behind'},luck:{clock:'ahead'},fake:{message:false,order:'one'}})[s.task],
   why:s=>({flip:'B replied after it got the question, but its clock runs behind, so it stamped an earlier time. Sorting by timestamp puts the effect before its cause.',
    luck:'A clock that runs ahead stamps the reply even later, so the order comes out right by accident. A correct looking log does not show that the clocks are right.',
-   fake:'Without a message there is no cause either way. Timestamp and One counter both list one event first here, even though that order tells us nothing about cause.'})[s.task],
+   fake:'Without a message there is no cause either way. <kbd>Timestamp</kbd> and <kbd>One counter</kbd> both list one event first here, even though that order tells us nothing about cause.'})[s.task],
   real:'A log merged from many machines by timestamp can show a reply before its request. Follow the request identifiers and messages, not the times alone.'},
 };
 export const figures={

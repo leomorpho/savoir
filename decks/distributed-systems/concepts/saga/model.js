@@ -11,7 +11,7 @@ export const tasks={
   q:s=>'The hotel fails after the flight is booked. '+(s.v?'The first cancel request gets lost.':'The first cancel request will get through.')+' Cancel the flight with one refund. Set up retries only if needed.',
   solved(s,c){const r=simulate({...c,mode:s.mode,v:s.v});return r.refunds===1&&(r.lost||c.b===0)},
   answer:s=>({a:1,b:s.v?1:0}),
-  why:s=>'Compensate sends a new action to cancel the flight. '+(s.v?'Until confirmed sends the lost request again and stops once it works.':'Once is enough here because the first request gets through.'),
+  why:s=>'<kbd>Compensate</kbd> sends a new action to cancel the flight. '+(s.v?'<kbd>Until confirmed</kbd> sends the lost request again and stops once it works.':'<kbd>Once</kbd> is enough here because the first request gets through.'),
   real:'Keep a record of what still needs undoing. When a request can fail, try it again and make repeats safe.'
  },
  adapt:{
@@ -19,7 +19,7 @@ export const tasks={
   q:s=>'The hotel fails and the program tries to cancel the flight. '+(s.v?'The worker crashes before its first request gets through.':'The first cancel request gets lost.')+' Show how the flight could stay booked after the attempt.',
   solved(s,c){const r=simulate({...c,a:s.a,mode:s.mode,v:s.v});return r.undo&&r.refunds===0},
   answer:()=>({b:0}),
-  why:()=>'With Send the undo set to Once, nobody tries again when the first request fails. The booking the customer saw stays in place.',
+  why:()=>'With <kbd>Send the undo</kbd> set to <kbd>Once</kbd>, nobody tries again when the first request fails. The booking the customer saw stays in place.',
   real:'The first action can stay in effect until its compensation succeeds. A saved list of repairs helps a new worker pick up where the old one stopped.'
  }
 };

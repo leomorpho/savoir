@@ -40,9 +40,9 @@ export const tasks={
   solved:(s,c)=>tasks.fix.goals.every(g=>g.ok(c)),
   answer:s=>({idle:{limit:true,clean:'often'},'no-limit':{reader:'short',clean:'often'},export:{reader:'short',limit:false}})[s.kind],
   why:s=>({
-   idle:'Turn Idle timeout On to end the idle transaction. Set Cleanup to Each write to keep the pile small.',
-   'no-limit':'Set Reader to Closes to free the old view. Set Cleanup to Each write to keep the pile small.',
-   export:'Set Reader to Closes so the export ends its transaction before waiting. Leaving it open with Idle timeout On would cut the export short.'
+   idle:'Turn <kbd>Idle timeout</kbd> <kbd>On</kbd> to end the idle transaction. Set <kbd>Cleanup</kbd> to <kbd>Each write</kbd> to keep the pile small.',
+   'no-limit':'Set <kbd>Reader</kbd> to <kbd>Closes</kbd> to free the old view. Set <kbd>Cleanup</kbd> to <kbd>Each write</kbd> to keep the pile small.',
+   export:'Set <kbd>Reader</kbd> to <kbd>Closes</kbd> so the export ends its transaction before waiting. Leaving it open with <kbd>Idle timeout</kbd> <kbd>On</kbd> would cut the export short.'
   })[s.kind],
   real:'Watch the oldest fixed view. An idle timeout can end a forgotten transaction. A live job may need to do its work in short transactions.'},
  break:{
@@ -60,8 +60,8 @@ export const tasks={
   solved:(s,c)=>({...c,...fixed(s)}).clean==='often'&&run(c).left>SMALL,
   answer:s=>s.kind==='lunch'?{clean:'often',limit:false}:{reader:'open',limit:false},
   why:s=>s.kind==='lunch'
-   ?'Set Cleanup to Each write and Idle timeout to Off. Even repeated cleanup has to keep the copies the open view may need.'
-   :'Set Reader to Stays open and Idle timeout to Off. The export keeps its old view, so the copies stay through the last cleanup.',
+   ?'Set <kbd>Cleanup</kbd> to <kbd>Each write</kbd> and <kbd>Idle timeout</kbd> to <kbd>Off</kbd>. Even repeated cleanup has to keep the copies the open view may need.'
+   :'Set <kbd>Reader</kbd> to <kbd>Stays open</kbd> and <kbd>Idle timeout</kbd> to <kbd>Off</kbd>. The export keeps its old view, so the copies stay through the last cleanup.',
   real:'A forgotten session in a database console can hold an old view. Writes keep going and old copies pile up.'},
 };
 export const figures={

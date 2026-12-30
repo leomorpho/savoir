@@ -35,6 +35,8 @@
 .labgoals{margin:8px 0 0!important;padding:0!important;list-style:none!important;font-size:16px;line-height:1.4;color:var(--fg)}.labgoals li{display:flex;gap:8px;margin-top:5px}
 .labgoals li:before{content:'•';width:1em;flex-shrink:0;text-align:center;color:var(--fg-3)}
 .labgoals .yes:before{content:'✓';color:var(--ok);font-weight:700}.labgoals .no:before{content:'✗';color:var(--bad);font-weight:700}
+/* the name of a control or of one of its choices, inside a sentence. Flat, without a frame, so that it does not look like a button */
+kbd{font:inherit;font-weight:650;color:var(--accent);background:var(--accent-bg);border-radius:5px;padding:.08em .34em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .labfig{margin:var(--s4) 0;min-height:200px}
 /* levers: the settings under a board (levers.js) */
 .levers{display:flex;gap:8px;margin:0 0 8px}
@@ -71,6 +73,14 @@
 .timeline .labico{width:21px;height:21px}
 .timeline input{margin:0;min-width:0;flex:1;height:44px;accent-color:var(--go-bg);cursor:pointer}
 .timeline .labout{display:block;text-align:left;min-height:3em;line-height:1.5;font-size:16px;font-weight:500}
+.tlhead .labout{max-width:460px;margin:16px auto 0;min-height:4.5em}
+.tlhead+.labstage+.labcap+.labctl .transport{padding:12px 0 0}
+.timeline .stepping{display:flex;justify-content:center;align-items:center;gap:22px;padding:4px 0 10px}
+.timeline .step{all:unset;box-sizing:border-box;display:grid;place-items:center;width:52px;height:46px;border:1px solid var(--lever-line);border-radius:12px;background:var(--lever-bg);color:var(--lever-ink);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.timeline .step:before{content:'';width:9px;height:9px;border:solid currentColor;border-width:0 0 2.5px 2.5px;transform:translateX(2px) rotate(45deg)}
+.timeline .step:last-child:before{transform:translateX(-2px) rotate(225deg)}
+.timeline .step:disabled{opacity:.35;cursor:default}
+.timeline .step:focus-visible{outline:2px solid var(--lever-ink);outline-offset:2px}
 .timeline .labout .dim{color:var(--fg)}
 .timeline .labnote:empty{display:none}
 .timeline b,.timeline .id{font:bold 1.06em ui-monospace,Menlo,monospace}

@@ -9,7 +9,7 @@
    "q": "Three services share six workers, and some of them may hang. How do you keep the important ones working, and let a hung one come back later?",
    "a": "Give a pool of its own to the one risky service, or to the one that must survive when several are risky. Give every call a timeout.",
    "why": "A separate pool limits how many workers a failure can hold. A timeout frees the held workers, so the service can be used again.",
-   "see": "Six workers call three services. The question fixes which services may hang and which you must protect. One hangs for 7 s on the board, and the goals check each possible hang on its own. Set Own workers for and Timeout."
+   "see": "Six workers call three services. The question fixes which services may hang and which you must protect. One hangs for 7 s on the board, and the goals check each possible hang on its own. Set Own workers and Timeout."
   },
   {
    "id": "bulk-hands-find",
@@ -25,7 +25,7 @@
    "type": "qa",
    "q": "You can give one service its own pool of workers. How do you choose when one dependency may hang, and when several may?",
    "a": "With one risk, isolate the risky service. With several, isolate the service that must survive.",
-   "see": "Payments hangs for 7 s and calls time out after 5 s. Change Own workers for and watch which of the three services still answers while Payments is down.",
+   "see": "Payments hangs for 7 s and calls time out after 5 s. Change Own workers and watch which of the three services still answers while Payments is down.",
    "lab": {
     "model": "bulk",
     "cfg": {
@@ -42,7 +42,7 @@
    "type": "qa",
    "q": "Customers cannot check out because all workers are taken. How do you find the dependency that causes it?",
    "a": "Look for calls that never return. A busy dependency still answers and frees its workers.",
-   "see": "Search hangs and has no timeout. Payments gets twice the calls but gives its workers back. Try Own workers for to see which services keep answering.",
+   "see": "Search hangs and has no timeout. Payments gets twice the calls but gives its workers back. Try Own workers to see which services keep answering.",
    "lab": {
     "model": "bulk",
     "cfg": {
@@ -65,7 +65,7 @@
     "Eventually the shared pool is exhausted and those pages hang as well."
    ],
    "wrong": 1,
-   "see": "Payments hangs and calls have no timeout. Change Own workers for and see whether Search and Reviews keep answering while Payments holds its workers.",
+   "see": "Payments hangs and calls have no timeout. Change Own workers and see whether Search and Reviews keep answering while Payments holds its workers.",
    "why": "With one shared pool nothing caps the slow dependency's share, so it can take every thread and unrelated pages hang. A bulkhead gives each dependency its own bounded pool.",
    "lab": {
     "model": "bulk",

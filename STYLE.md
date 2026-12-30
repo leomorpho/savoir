@@ -58,12 +58,13 @@ Use Line for shared diagrams. Keep the background plain and give objects a thin 
 
 ## The timeline
 
-The approved layout for hands-on models. Named settings sit above the scene. Below it sit one play button, a slider over the steps, and one caption.
+The approved layout for hands-on models. Named settings sit above the scene, then one caption. Below the scene sit a slider over the steps, and a play button between two buttons that go one step back or forward. The caption is above so that a finger on the slider does not cover it, and its space stays three lines high so that nothing moves. `cards/play.py` checks this at phone width.
 
 - `model.js` exports `settings(s, opts)` and `timeline(g, c, opts)` in place of `board` and `result`. The rules, tasks and figures stay as they are.
 - `steps(result, ok, first caption, events)` in `cards/steps.js` takes one function per step. Each changes the scene and returns its caption. The last caption is the verdict.
 - A step gets `animate`. When it is false, put things straight where they end up. The slider rebuilds the scene from the start, so a step never relies on an earlier animation having played.
-- Captions say what happened and why, in one or two short sentences. The first one says what to watch.
+- Captions say what happened and why, in one or two short sentences, at most three lines on a phone. The first one says what to watch.
+- **Mark the name of a control or a choice with `<kbd>`** wherever a sentence uses it: "Set <kbd>Own workers</kbd> to <kbd>Payments</kbd>." Without it the sentence reads like a mistake. The plain texts for readers without the model (`a`, `see` and the figure description) carry no marks. Pick names that also read well there, and say where to look: "in the diagram above". `cards/models.js` checks names after "set", "change", "choose" and "raise".
 - Put labels on the plain background. Pale letters vanish on a pale slab in dark mode, and tall things hide what stands behind them.
 - The values choose the control: two make a switch, numbers in order get minus and plus, anything else is a menu. Write short names (`Stops`, not `The worker stops`) and let the first caption explain them.
 - `choices`, `options`, `toggle` and `numbers` in `cards/steps.js` write one setting. A fourth item adds `{at: n}` when it is one place in a list, or `{keep: true}` when it is a guess that must not reset the scene.

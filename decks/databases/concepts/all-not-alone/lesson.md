@@ -14,7 +14,7 @@ Accounts A and B hold 10 coins together. The report reads A, then B. Two coins m
 
 ![Change View to see what the report adds up. Can it get 10 without making the transfer wait?](lab:twice)
 
-With Newest, the report looks at two moments. The transfer still commits all at once.
+With <kbd>Newest</kbd>, the report looks at two moments. The transfer still commits all at once.
 
 ## What to do
 

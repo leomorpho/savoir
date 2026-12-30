@@ -29,9 +29,9 @@ export const tasks={
    both:'A may send 12 short jobs or 5 long ones. Give B a wait of at most 2 seconds in both cases using the same settings.'})[s.kind],
   solved:(s,c)=>s.kind==='short'?soon('short')(c)&&!c.reserved:s.kind==='long'?soon('long')(c):soon('short')(c)&&soon('long')(c),
   answer:s=>({line:'turns',reserved:s.kind==='short'?0:1}),
-  why:s=>({short:'Short jobs finish all the time, so a worker is soon free. Set Next job to Turns so B gets that worker. Leave Worker 3 on Any job.',
-   long:'A running job keeps its worker. Set Worker 3 to Short jobs only so someone is free for B.',
-   both:'Set Next job to Turns so B can skip a pile. Set Worker 3 to Short jobs only so someone is free during long jobs.'})[s.kind],
+  why:s=>({short:'Short jobs finish all the time, so a worker is soon free. Set <kbd>Next job</kbd> to <kbd>Turns</kbd> so B gets that worker. Leave <kbd>Worker 3</kbd> on <kbd>Any job</kbd>.',
+   long:'A running job keeps its worker. Set <kbd>Worker 3</kbd> to <kbd>Short jobs only</kbd> so someone is free for B.',
+   both:'Set <kbd>Next job</kbd> to <kbd>Turns</kbd> so B can skip a pile. Set <kbd>Worker 3</kbd> to <kbd>Short jobs only</kbd> so someone is free during long jobs.'})[s.kind],
   real:'Shared queues usually need both: a fair order between customers, and separate workers for slow kinds of work.'},
  starve:{
   make(r){const kind=pick(r,['turns','reserved']);
@@ -39,8 +39,8 @@ export const tasks={
   q:s=>s.kind==='turns'?'Next job is fixed to Turns. Make B’s short job wait more than 2 seconds.':'Worker 3 is fixed to Short jobs only. Make B’s short job wait more than 2 seconds.',
   solved:(s,c)=>!sim({...c,...starveFixed(s)}).soon,
   answer:s=>s.kind==='turns'?{reserved:0,burst:'long'}:{line:'one',burst:'short'},
-  why:s=>s.kind==='turns'?'Set Customer A to 5 long and Worker 3 to Any job. All workers stay busy, so turns cannot help B yet.'
-   :'Set Customer A to 12 short and Next job to First come. Even Worker 3 takes jobs from A before B.',
+  why:s=>s.kind==='turns'?'Set <kbd>Customer A</kbd> to <kbd>5 long</kbd> and <kbd>Worker 3</kbd> to <kbd>Any job</kbd>. All workers stay busy, so turns cannot help B yet.'
+   :'Set <kbd>Customer A</kbd> to <kbd>12 short</kbd> and <kbd>Next job</kbd> to <kbd>First come</kbd>. Even Worker 3 takes jobs from A before B.',
   real:'Each fix answers one kind of burst. Test a queue both with very many jobs and with very slow ones.'},
 };
 export const figures={

@@ -29,8 +29,8 @@ export const tasks={
   solved:(s,c)=>tasks.fix.goals.every(g=>g.ok(c)),
   answer:s=>({protect:s.limit==='machines'?'guard':'old'}),
   why:s=>s.limit==='machines'
-   ?'Choose Guard. The old run has no marker, so it takes the old path. Both paths live in the same code on the same machines.'
-   :'Choose Keep old version. Old runs stay on the code they started with. New runs use the new code, so each version keeps one path.',
+   ?'Choose <kbd>Guard</kbd>. The old run has no marker, so it takes the old path. Both paths live in the same code on the same machines.'
+   :'Choose <kbd>Keep old version</kbd>. Old runs stay on the code they started with. New runs use the new code, so each version keeps one path.',
   real:'Runs can last days or weeks. Keep the old path or version until all the runs that need it finish.'},
  break:{
   make(r){const want=pick(r,['first','second','safe']),preset={want,run:'before',protect:'none'};
@@ -40,9 +40,9 @@ export const tasks={
    safe:'Use Change to let the run replay and do the new step.'})[s.want],
   solved:(s,c)=>{const r=waiting(c),{want,protect}=s.preset;return want==='safe'?protect==='none'&&r.ok:r.at===(want==='first'?0:1)},
   answer:s=>({change:{first:'swap',second:'mid',safe:'end'}[s.want]}),
-  why:s=>({first:'Swap steps puts Pay first, where the history says Reserve. Replay stops at the first difference.',
-   second:'Add a check leaves Reserve first. Then the code asks for a fraud check where the history says Pay.',
-   safe:'Add at end puts the new step after the wait. Replay matches what was recorded, then the run does the new step.'})[s.want],
+  why:s=>({first:'<kbd>Swap steps</kbd> puts Pay first, where the history says Reserve. Replay stops at the first difference.',
+   second:'<kbd>Add a check</kbd> leaves Reserve first. Then the code asks for a fraud check where the history says Pay.',
+   safe:'<kbd>Add at end</kbd> puts the new step after the wait. Replay matches what was recorded, then the run does the new step.'})[s.want],
   real:'A waiting run might replay days after the change. Replay saved histories in a test to catch differences before the change goes live.'},
 };
 export const figures={

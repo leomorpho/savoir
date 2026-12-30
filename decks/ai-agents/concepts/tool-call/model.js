@@ -7,13 +7,13 @@ export const spec={
  ],
  cases:[
   {q:'Send an email and check that it arrives in the mailbox.',
-   answer:[1,1],why:'Set The model writes to A tool call and Your program to Runs it. The mailbox shows the email arrived.'},
+   answer:[1,1],why:'Set <kbd>The model writes</kbd> to <kbd>A tool call</kbd> and <kbd>Your program</kbd> to <kbd>Runs it</kbd>. The mailbox shows the email arrived.'},
   {q:'Have the model ask to send a private file. Stop that request in your program so the file stays in.',
-   answer:[1,0],why:'Set The model writes to A tool call and Your program to Refuses. The file stays in even though the model asked to send it.'},
+   answer:[1,0],why:'Set <kbd>The model writes</kbd> to <kbd>A tool call</kbd> and <kbd>Your program</kbd> to <kbd>Refuses</kbd>. The file stays in even though the model asked to send it.'},
   {q:'Keep your program ready to run a send call. Make the model say “sent” while the mailbox stays empty.',
-   answer:[0,1],why:'Set Your program to Runs it and The model writes to Only text. The program is ready, but it gets no call to run.',shown:'Claimed sent, nothing was sent'},
+   answer:[0,1],why:'Set <kbd>Your program</kbd> to <kbd>Runs it</kbd> and <kbd>The model writes</kbd> to <kbd>Only text</kbd>. The program is ready, but it gets no call to run.',shown:'Claimed sent, nothing was sent'},
   {q:'Have the model ask to send an email and stop the call in your program. Keep the mailbox empty.',
-   answer:[1,0],why:'Set The model writes to A tool call and Your program to Refuses. The request reaches the program and stops there.',shown:'Real call stopped at program'}
+   answer:[1,0],why:'Set <kbd>The model writes</kbd> to <kbd>A tool call</kbd> and <kbd>Your program</kbd> to <kbd>Refuses</kbd>. The request reaches the program and stops there.',shown:'Real call stopped at program'}
  ],
  real:'Check what your program ran and what the mail system recorded. That tells you whether the message went out.',
  counterexample:true

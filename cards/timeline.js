@@ -31,11 +31,13 @@ export function timeline(host,g,M,s,{onChange=()=>{},onSent=()=>{},note,...opts}
  const box=host.querySelector('.labctl'),view=host.querySelector('.labstage');
  host.classList.add('timeline');
  g.cam.position.set(0,16,19);g.cam.lookAt(0,.55,0);g.cam.updateMatrixWorld();
- const settings=document.createElement('div');
- settings.className='settings';view.before(settings);
+ // The caption stands above the scene and keeps its height, so a finger on the slider never hides it and nothing below it moves.
+ const head=document.createElement('div');head.className='tlhead';view.before(head);
+ head.innerHTML='<div class="settings"></div><div class="labout" role="status"></div>';
+ const [settings,out]=head.children;
  view.style.margin='0 auto';
- box.innerHTML='<div class="transport"><button class="labgo tappable"></button><input class="tappable" type="range" min="0" value="0" aria-label="Animation step"><span></span></div><div class="labout" role="status"></div><div class="labnote"></div>';
- const go=box.querySelector('button'),seek=box.querySelector('input'),time=box.querySelector('.transport span'),out=box.querySelector('.labout');
+ box.innerHTML='<div class="transport"><input class="tappable" type="range" min="0" value="0" aria-label="Animation step"><span></span></div><div class="stepping"><button class="step tappable" aria-label="One step back"></button><button class="labgo tappable"></button><button class="step tappable" aria-label="One step forward"></button></div><div class="labnote"></div>';
+ const [back,go,next]=box.querySelectorAll('button'),seek=box.querySelector('input'),time=box.querySelector('.transport span');
  box.lastChild.textContent=note||'';
  const cfg={...s},fields=M.settings(s,opts);
  const inputs=fields.map(([key,name,values,{at,keep}={}])=>{
@@ -50,6 +52,7 @@ export function timeline(host,g,M,s,{onChange=()=>{},onSent=()=>{},note,...opts}
   const finished=index===sequence.end;
   go.setAttribute('aria-label',playing?'Pause':finished?'Replay':index?'Resume':M.button);
   go.innerHTML=playing?'Ⅱ':finished?'↻':icon('play');
+  back.disabled=!index;next.disabled=finished;
  }
  function show(n,animate=false){
   index=n;seek.value=n;
@@ -66,7 +69,10 @@ export function timeline(host,g,M,s,{onChange=()=>{},onSent=()=>{},note,...opts}
   paint();
   sequence=M.timeline(g,cfg,opts);seek.max=sequence.end;show(0);
  }
- seek.oninput=()=>{const n=seek.valueAsNumber;set({});show(n)};
+ const jump=n=>{set({});show(n)};
+ seek.oninput=()=>jump(seek.valueAsNumber);
+ back.onclick=()=>jump(index-1);
+ next.onclick=()=>{const n=index;jump(n);show(n+1,true)};   // settle first: a quick second tap may come while things still move
  async function run(){
   if(playing){turn++;playing=false;status();return}
   if(index===sequence.end)set({});

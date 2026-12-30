@@ -23,8 +23,8 @@ export const tasks={
   q:s=>(s.variant?'Each service stops at its own limit.':'All three calls share a '+s.seconds+' s deadline.')+' Keep work within the time the user waits and avoid starting a retry that cannot finish.',
   solved:(s,c)=>simulate({...s,v0:c.v0,v1:c.v1,v2:c.v2}).ok,
   answer:s=>s.variant?{v0:1,v2:1}:{v1:1,v2:1},
-  why:s=>(s.variant?'Set Time limit to Shared so the calls below cannot get fresh time.':'Choose Cancel under At the limit.')+
-   ' With only '+(s.seconds-FAIL)+' s left when the bank call fails, Retry should be If in time.',
+  why:s=>(s.variant?'Set <kbd>Time limit</kbd> to <kbd>Shared</kbd> so the calls below cannot get fresh time.':'Choose <kbd>Cancel</kbd> under <kbd>At the limit</kbd>.')+
+   ' With only '+(s.seconds-FAIL)+' s left when the bank call fails, <kbd>Retry</kbd> should be <kbd>If in time</kbd>.',
   real:'Pass down the deadline, check the time left before each retry, and make each service stop when time runs out.'},
  break:{
   make(r){
@@ -38,8 +38,8 @@ export const tasks={
    return r.late&&(s.variant?!r.shared&&r.cancel:!r.cancel&&!r.retry);
   },
   answer:s=>s.variant?{v0:0,v1:1}:{v1:0,v2:1},
-  why:s=>s.variant?'Per call gives Payment and Bank fresh limits. Cancel stops each at its own limit, so the work can still outlast the user.'
-   :'If in time skips the retry. Go on leaves Orders and Payment doing work after the user leaves.',
+  why:s=>s.variant?'<kbd>Per call</kbd> gives Payment and Bank fresh limits. <kbd>Cancel</kbd> stops each at its own limit, so the work can still outlast the user.'
+   :'<kbd>If in time</kbd> skips the retry. <kbd>Go on</kbd> leaves Orders and Payment doing work after the user leaves.',
   real:'A deadline tells a service when to stop. The service still has to stop its own work and pass the stop along.'},
 };
 export const figures={

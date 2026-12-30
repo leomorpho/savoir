@@ -22,14 +22,14 @@ export const tasks={
    {t:'even a freeze does no harm',ok:c=>!sim({...c,freeze:true}).harm}],
   solved:(s,c)=>tasks.fix.goals.every(g=>g.ok(c)),
   answer:s=>({margin:s.slow?4:2,fence:true}),
-  why:s=>(s.slow?'With 2 s of margin, A’s slow clock still lets it start a save at 9 s. Use 4 s.':'With an accurate clock, 2 s gives a save time to finish. Stopping 4 s early wastes too much time.')+' A freeze can outlast the margin, so storage must refuse the old lease.',
+  why:s=>(s.slow?'With 2 s of margin, A’s slow clock still lets it start a save at 9 s. Use <kbd>4 s</kbd>.':'With an accurate clock, 2 s gives a save time to finish. Stopping 4 s early wastes too much time.')+' A freeze can outlast the margin, so storage must refuse the old lease.',
   real:'Long memory clean-up pauses and suspended virtual machines can freeze a program for many seconds. Where a late save would do harm, each lease gets a rising number and the storage rejects older ones.'},
  wrong:{
   make(r){const [slow,margin]=pick(r,[[false,2],[false,4],[true,4]]);return {task:'wrong',slow,margin,freeze:false,fence:r()<.5,show:['freeze','fence']}},
   q:s=>'A’s clock '+(s.slow?'runs slow':'is right')+'. On that clock, A stops '+s.margin+' s early. Make a save land in B’s turn and have storage accept it.',
   solved:(s,c)=>sim(c).harm,
   answer:()=>({freeze:true,fence:false}),
-  why:()=>'A had time left when it checked. Then it froze long enough for the save to land in B’s turn. Storage accepts the save when set to Allow late.',
+  why:()=>'A had time left when it checked. Then it froze long enough for the save to land in B’s turn. Storage accepts the save when set to <kbd>Allow late</kbd>.',
   real:'A check in your own code only says what was true when it ran. The same gap exists between reading a lock and writing under it.'},
 };
 export const figures={

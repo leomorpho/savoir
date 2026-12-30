@@ -27,14 +27,14 @@ export const tasks={
    {t:'the transfer never has to wait',ok:c=>!report(round(c)).waits}],
   solved:(s,c)=>tasks.fix.goals.every(g=>g.ok(c)),
   answer:()=>({view:'one'}),
-  why:()=>'Snapshot gives both queries the same view and lets the transfer go ahead. Lock both also gives the right total, but the transfer has to wait.',
+  why:()=>'<kbd>Snapshot</kbd> gives both queries the same view and lets the transfer go ahead. <kbd>Lock both</kbd> also gives the right total, but the transfer has to wait.',
   real:'Reports, exports and balance checks read many rows while others write. Ask for one view of the data, or fetch it in one query.'},
  break:{
   make(r){const more=r()<.5;return {task:'break',want:more?'more':'less',when:'before',view:pick(r,['one','lock']),reads:'two',from:more?'A':'B',show:['when','view']}},
   q:s=>'The report reads A, then B. '+direction(s)+'. Make the report show '+(s.want==='more'?'too much money.':'too little money.'),
   solved:(s,c)=>{const {total}=report(round(c));return s.want==='more'?total>2*START:total<2*START},
   answer:()=>({when:'between',view:'each'}),
-  why:s=>'Set Transfer to Between and View to Newest. The report '+(s.want==='more'?'sees the coins in A before they leave and in B after they arrive.':'reads A before the coins arrive and B after they leave.'),
+  why:s=>'Set <kbd>Transfer</kbd> to <kbd>Between</kbd> and <kbd>View</kbd> to <kbd>Newest</kbd>. The report '+(s.want==='more'?'sees the coins in A before they leave and in B after they arrive.':'reads A before the coins arrive and B after they leave.'),
   real:'Such a report is wrong only now and then, when a change lands in the gap. That is why it is so hard to reproduce.'},
 };
 export const figures={twice:{when:'between',view:'each',reads:'two',from:'A',show:['view']}};

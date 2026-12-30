@@ -17,14 +17,14 @@ export const tasks={
    {t:'two different items both arrive without a question',ok:c=>{const r=combine({...c,same:false});return !r.lost.length&&!r.asks}}],
   solved:(s,c)=>tasks.fix.goals.every(g=>g.ok(c)),
   answer:()=>({merge:'item'}),
-  why:()=>'Latest wins throws a whole cart away. Keep both asks even when the changes do not touch. Item by item combines different items and asks only when both regions change the same one.',
+  why:()=>'<kbd>Latest wins</kbd> throws a whole cart away. <kbd>Keep both</kbd> asks even when the changes do not touch. <kbd>Item by item</kbd> combines different items and asks only when both regions change the same one.',
   real:'Carts, shared documents and databases that accept writes in several regions all face this. Decide which changes can be combined safely before you pick a rule.'},
  lose:{
   make:r=>({task:'lose',first:pick(r,[0,1]),skew:-1,same:false,merge:pick(r,['both','item']),show:['merge','skew']}),
   q:s=>'The regions edit different items. Region '+NAMES[s.first]+' goes first. Make the later edit disappear without an error.',
   solved:(s,c)=>combine(c).lost.includes(1-s.first),
   answer:s=>({merge:'latest',skew:s.first}),
-  why:s=>'With Merge rule set to Latest wins and Fast clock set to Region '+NAMES[s.first]+', the first edit gets the later stamp. The other edit is thrown away.',
+  why:s=>'With <kbd>Merge rule</kbd> set to <kbd>Latest wins</kbd> and <kbd>Fast clock</kbd> set to <kbd>Region '+NAMES[s.first]+'</kbd>, the first edit gets the later stamp. The other edit is thrown away.',
   real:'Several databases offer latest-wins by time stamp. A machine with a fast clock then wins arguments it should lose, and no error is raised.'},
 };
 export const figures={

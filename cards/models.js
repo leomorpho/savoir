@@ -11,7 +11,7 @@ const fail=(...a)=>{if(bad++<20)console.log('BAD',...a)};
 for(const id of fs.readdirSync(dir)){
  const at=f=>path.join(dir,id,f),load=f=>import(pathToFileURL(at(f)).href);
  if(!fs.existsSync(at('check.js'))||(only&&only!==id))continue;
- const {tasks,figures,button}=await load('model.js'),{settings,claims}=await load('check.js');
+ const M=await load('model.js'),{tasks,figures,button}=M,{settings,claims}=await load('check.js');
  const {exercises}=JSON.parse(fs.readFileSync(at('exercises.json'))),lesson=fs.readFileSync(at('lesson.md'),'utf8');
  const used=new Set([...lesson.matchAll(/\(lab:([a-z0-9-]+)\)/g)].map(m=>m[1]));
  for(const f in figures)if(figures[f].show&&figures[f].show.length!==1)fail(id,f,'a lesson model shows one setting');
@@ -21,6 +21,11 @@ for(const id of fs.readdirSync(dir)){
  for(const t in tasks)if(!exercises.some(x=>x.task===t))fail(id,'no exercise uses task',t);
  if(!button||button.length>24)fail(id,'the button needs a short text');
  if(!claims.length)fail(id,'no claims');
+ // The name of a control in a sentence is marked with <kbd>, or it reads as a slip.
+ const loose=(where,text,s)=>{if(!M.timeline)return;
+  const plain=String(text).replace(/<kbd>.*?<\/kbd>/g,'');
+  for(const [,title] of M.settings(s,{}))if(new RegExp('\\b([Ss]et|[Cc]hange|[Cc]hoose|[Rr]aise) '+title.replace(/<[^>]+>|[?]/g,'')+'\\b').test(plain))fail(id,where,'mark the control with <kbd>:',title)};
+ for(const f in figures)loose('lesson',lesson.replace(/^!\[.*$/gm,''),figures[f]);
  for(const [text,ok] of claims)if(ok!==true)fail(id,'the model does not do what the lesson says:',text);
  for(const [name,t] of Object.entries(tasks)){
   const seen=new Set(),answers=new Set();
@@ -31,6 +36,7 @@ for(const id of fs.readdirSync(dir)){
    if(s.show&&s.show.length>2)fail(id,name,'an exercise shows two settings at most',k);
    if(t.solved(s,s))fail(id,name,'starts solved',k);
    const a=t.answer(s),goals=t.goals||[];
+   loose(name,t.why(s),s);
    answers.add(JSON.stringify(a));
    if(!t.solved(s,{...s,...a}))fail(id,name,'its answer does not solve it',k);
    if(!goals.every(g=>g.ok({...s,...a})))fail(id,name,'its answer misses a goal',k);

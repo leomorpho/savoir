@@ -72,7 +72,7 @@
    "type": "qa",
    "task": "starve",
    "q": "A queue already takes turns or keeps one worker for short jobs. How can one customer still make another customer’s short job wait?",
-   "a": "With Next job fixed to Turns, send 5 long jobs and let Worker 3 take any job. With Worker 3 fixed to Short jobs only, send 12 short jobs and set Next job to First come.",
+   "a": "With Next job fixed to Turns, send 5 long jobs and set Worker 3 to Any job. With Worker 3 fixed to Short jobs only, send 12 short jobs and set Next job to First come.",
    "why": "Long jobs can hold every worker. A pile of short jobs can fill the line ahead of B, even with a worker just for short jobs.",
    "see": "Customer A sends a burst and B sends one short job. The question fixes Next job or Worker 3. Change Customer A and the remaining control so B waits more than 2 seconds."
   }

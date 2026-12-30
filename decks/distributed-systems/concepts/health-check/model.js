@@ -25,14 +25,14 @@ export const tasks={
    {t:'when the database is down, help pages still load',ok:c=>visit({...c,broken:DB}).pages.every(p=>p.db||p.ok)}],
   solved:(s,c)=>tasks.fix.goals.every(g=>g.ok(c)),
   answer:()=>({check:'work'}),
-  why:()=>'Ping lets a stuck server pass. Include DB removes all servers in a database outage. Local work removes a server only when its own work fails.',
+  why:()=>'<kbd>Ping</kbd> lets a stuck server pass. <kbd>Include DB</kbd> removes all servers in a database outage. <kbd>Local work</kbd> removes a server only when its own work fails.',
   real:'A load balancer sends traffic only to servers that pass its check in this setup. Watch shared services with alerts of their own.'},
  wrong:{
   make(r){return {task:'wrong',fault:r()<.5?DB:pick(r,[0,1,2]),check:'work',show:['check']}},
   q:s=>faultText(s)+' '+(s.fault===DB?'Choose a Probe that stops even help pages from loading.':'Choose a Probe that keeps sending visitors to the stuck server.'),
   solved:(s,c)=>{const r=visit({...c,broken:s.fault});return s.fault===DB?!r.loaded:r.up.includes(s.fault)},
   answer:s=>({check:s.fault===DB?'db':'on'}),
-  why:s=>s.fault===DB?'Include DB fails all three servers together. Even help pages have nowhere to go.':'Ping only asks for a reply. The stuck server can still reply, so visitors keep going there and their pages fail.',
+  why:s=>s.fault===DB?'<kbd>Include DB</kbd> fails all three servers together. Even help pages have nowhere to go.':'<kbd>Ping</kbd> only asks for a reply. The stuck server can still reply, so visitors keep going there and their pages fail.',
   real:'Some balancers send traffic anyway when every server fails the check. Do not count on it: it also sends visitors to the broken ones.'},
 };
 export const figures={

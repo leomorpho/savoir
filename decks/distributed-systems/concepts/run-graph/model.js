@@ -20,7 +20,7 @@ export const tasks={
   q:s=>'The join should wait for A, B and C before starting the next step. Reports arrive as '+reportText(reports[duplicate(s)])+'. Keep it waiting for '+(s.v?'B.':'C.'),
   solved(s,c){const r=simulate({...c,b:duplicate(s)});return r.named&&!r.complete&&!r.ready},
   answer:()=>({a:1}),
-  why:s=>(s.v?'C':'A')+' reports twice. Finished names counts that branch once, so the join still waits for '+(s.v?'B.':'C.'),
+  why:s=>(s.v?'C':'A')+' reports twice. <kbd>Finished names</kbd> counts that branch once, so the join still waits for '+(s.v?'B.':'C.'),
   real:'When reports can repeat, keep a mark for each branch that finished.'
  },
  adapt:{
@@ -28,7 +28,7 @@ export const tasks={
   q:()=>'The next step needs A, B and C. Choose reports that let it start, and make sure a repeated report can never stand in for a branch.',
   solved(s,c){const r=simulate(c);return r.named&&r.complete&&r.ready},
   answer:()=>({a:1,b:1}),
-  why:()=>'Choose a report from each branch. Finished names lets the join start when all three names are marked and ignores any repeat.',
+  why:()=>'Choose a report from each branch. <kbd>Finished names</kbd> lets the join start when all three names are marked and ignores any repeat.',
   real:'A join needs to know which steps have finished before it can start the next one.'
  }
 };

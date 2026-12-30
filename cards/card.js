@@ -25,7 +25,7 @@ const tick=t=>{if(!host.isConnected){ticking=false;return}g.frame(t);requestAnim
 const say=(t,c='')=>{cap.textContent=t;cap.className='labcap '+c};
 function clearTimeline(){
  if(host.classList.contains('timeline')){g.cam.position.set(2.1,14,19.4);g.cam.lookAt(0,.55,0);g.cam.updateMatrixWorld()}
- host.querySelector('.settings')?.remove();host.classList.remove('timeline');
+ host.querySelector('.tlhead')?.remove();host.classList.remove('timeline');
 }
 function setup(id,s){
  g.reset();const u=ui={go:null,alt:null,locked:false,done:false,lead:'',
@@ -70,7 +70,9 @@ function still(){
   if(e.target.type!=='range')return;
   const n=e.target.value;wake(v);const slider=host.querySelector('input');slider.value=n;slider.oninput();
  };
- c.onclick=e=>{if(e.target.closest('select,label,input'))return;const i=btns(c).indexOf(e.target.closest('button'));wake(v);if(i>=0)btns(host)[i].click()};
+ c.onclick=e=>{if(e.target.closest('select,label,input'))return;const b=e.target.closest('button'),i=btns(c).indexOf(b),n=c.querySelector('input')?.value;wake(v);
+  if(b?.classList.contains('step')){const slider=host.querySelector('input');slider.value=n;slider.oninput()}   // one step from where the still stopped
+  if(i>=0)btns(host)[i].click()};
  v.slot.textContent='';v.slot.appendChild(c);
 }
 function wake(v){

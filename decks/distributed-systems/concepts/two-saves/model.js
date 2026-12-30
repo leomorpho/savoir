@@ -21,7 +21,7 @@ export const tasks={
    {t:'no order is shipped twice',ok:c=>all(c).every(o=>o.shipped<2)}],
   solved:(s,c)=>tasks.safe.goals.every(g=>g.ok(c)),
   answer:()=>({order:'outbox',recv:'skip'}),
-  why:()=>'Choose Outbox to save the order and the note to send together. A crash can make the relay send twice. Set Repeats to Skip so the warehouse ships only once.',
+  why:()=>'Choose <kbd>Outbox</kbd> to save the order and the note to send together. A crash can make the relay send twice. Set <kbd>Repeats</kbd> to <kbd>Skip</kbd> so the warehouse ships only once.',
   real:'Services can send news from an outbox or from the database’s own record of changes. The receiver still has to recognise repeats.'},
  break:{
   make(r){const aim=pick(r,['ghost','silent','twice']),twice=aim==='twice',preset=twice?{aim,order:'outbox'}:{aim,recv:'every'};
@@ -30,9 +30,9 @@ export const tasks={
    'The warehouse ships for every message. '+(s.aim==='ghost'?'Make it ship an order that was never saved.':'Save an order that the warehouse never hears about.'),
   solved(s,c){const o=place(setup(c)),aim=s.preset.aim;return aim==='ghost'?!o.saved&&o.shipped>0:aim==='silent'?o.saved&&!o.shipped:o.shipped>1},
   answer:s=>s.aim==='ghost'?{order:'msg',crash:'first'}:s.aim==='silent'?{order:'db',crash:'first'}:{crash:'sent',recv:'every'},
-  why:s=>({ghost:'Use Send first and crash After step 1. The message has left, so the warehouse ships even though the program never saved the order.',
-   silent:'Use Save first and crash After step 1. The order is safe, but nothing remembers to send the message.',
-   twice:'Crash After send and choose Ship again. The relay crashes before marking the message sent, so it sends again when it restarts.'}[s.aim]),
+  why:s=>({ghost:'Set <kbd>Program</kbd> to <kbd>Send first</kbd> and <kbd>Crash</kbd> to <kbd>After step 1</kbd>. The message has left, so the warehouse ships even though the program never saved the order.',
+   silent:'Set <kbd>Program</kbd> to <kbd>Save first</kbd> and <kbd>Crash</kbd> to <kbd>After step 1</kbd>. The order is safe, but nothing remembers to send the message.',
+   twice:'Set <kbd>Crash</kbd> to <kbd>After send</kbd> and <kbd>Repeats</kbd> to <kbd>Ship again</kbd>. The relay crashes before marking the message sent, so it sends again when it restarts.'}[s.aim]),
   real:'A crash between two steps can be hard to hit by chance. Test both sides of a send by stopping the program at each point.'},
 };
 export const figures={

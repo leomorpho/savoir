@@ -27,8 +27,8 @@ export const tasks={
    {t:'Cal on ward B never has to start over',ok:c=>!leave(round(c)).cal}],
   solved:(s,c)=>tasks.fix.goals.every(g=>g.ok(c)),
   answer:s=>s.show.includes('row')?{row:'ward'}:{lock:'read'},
-  why:s=>s.show.includes('row')?'With Shared row set to Per ward, both write the ward A row. Ben has to check again and stay. Hospital makes Cal compete for that row too.'
-   :'Set Lock to Read rows. Ann locks both ward A rows, so Ben reads only after Ann is done. Own row lets both check at once.',
+  why:s=>s.show.includes('row')?'With <kbd>Shared row</kbd> set to <kbd>Per ward</kbd>, both write the ward A row. Ben has to check again and stay. <kbd>Hospital</kbd> makes Cal compete for that row too.'
+   :'Set <kbd>Lock</kbd> to <kbd>Read rows</kbd>. Ann locks both ward A rows, so Ben reads only after Ann is done. <kbd>Own row</kbd> lets both check at once.',
   real:'Booking the last seat and keeping enough staff are rules over several rows. Guard the rows the rule covers, so other work can go ahead.'},
  break:{
   make(r){return r()<.5
@@ -37,7 +37,7 @@ export const tasks={
   q:s=>fixed(s)+' Leave ward A with nobody on call.',
   solved:(s,c)=>leave(round(c)).onCall===0,
   answer:s=>({order:'together',...(s.show.includes('row')?{row:'none'}:{lock:'own'})}),
-  why:s=>'With Requests set to Together, both count two doctors before either leaves. '+(s.show.includes('row')?'With Shared row set to None, each writes only their own row.':'With Lock set to Own row, each locks a different row.'),
+  why:s=>'With <kbd>Requests</kbd> set to <kbd>Together</kbd>, both count two doctors before either leaves. '+(s.show.includes('row')?'With <kbd>Shared row</kbd> set to <kbd>None</kbd>, each writes only their own row.':'With <kbd>Lock</kbd> set to <kbd>Own row</kbd>, each locks a different row.'),
   real:'Such a bug passes every test that runs one request at a time. It shows only when two requests overlap.'},
 };
 export const figures={

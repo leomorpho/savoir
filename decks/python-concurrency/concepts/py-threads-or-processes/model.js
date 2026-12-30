@@ -13,19 +13,19 @@ export function physics(c){
 }
 const heavy={
  mode:0,policy:2,q:'Two heavy jobs run Python loops on a build with the interpreter lock. Use two cores. The inputs are small.',
- why:'Use Processes. Each process has its own lock, so the jobs can use two cores. Here the time saved makes up for the copy.'
+ why:'Use <kbd>Processes</kbd>. Each process has its own lock, so the jobs can use two cores. Here the time saved makes up for the copy.'
 };
 const waiting={
  mode:1,policy:1,q:'Two jobs wait for network replies. Make the waits overlap while keeping the data in one process.',
- why:'Use Threads. A thread releases the lock while waiting for a reply, so both waits can run together in one process.'
+ why:'Use <kbd>Threads</kbd>. A thread releases the lock while waiting for a reply, so both waits can run together in one process.'
 };
 const tiny={
  mode:2,policy:0,q:'Two tiny jobs read the lengths of huge lists already in memory. Avoid pool setup and copying the lists.',
- why:'Use One worker. Each job does so little that it can run beside its data faster than setting up a pool or copying a list.'
+ why:'Use <kbd>One worker</kbd>. Each job does so little that it can run beside its data faster than setting up a pool or copying a list.'
 };
 const worth={
  ...heavy,q:'Two jobs each run a Python loop for a long time. Copying their small inputs is quick. Finish both as soon as you can.',
- why:'Use Processes. The copy takes a moment, and then both loops run at once on two cores. That saves more time than it costs.'
+ why:'Use <kbd>Processes</kbd>. The copy takes a moment, and then both loops run at once on two cores. That saves more time than it costs.'
 };
 const rounds={compute:[heavy,waiting],copy:[tiny,worth]};
 function task(target,real){

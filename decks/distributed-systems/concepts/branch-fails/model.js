@@ -23,8 +23,8 @@ export const spec={
   "The trip is off, and No reply is fixed to Look it up. Use an error to leave another booking running. Reuse finished work.",
   "One letter fails, and No reply is fixed to Look it up. Stop another useful letter from going out. Reuse finished work."
  ],
- "fixWhy": "If the trip is off, use Cancel others. If each letter matters, use Collect all. With no reply, use Look it up before doing the work again.",
- "breakWhy": "Only raise ends the wait while the other work goes on. Cancel others stops useful work too. In either case, use Reuse to avoid doing finished work twice.",
+ "fixWhy": "If the trip is off, use <kbd>Cancel others</kbd>. If each letter matters, use <kbd>Collect all</kbd>. With no reply, use <kbd>Look it up</kbd> before doing the work again.",
+ "breakWhy": "<kbd>Only raise</kbd> ends the wait while the other work goes on. <kbd>Cancel others</kbd> stops useful work too. In either case, use <kbd>Reuse</kbd> to avoid doing finished work twice.",
  "real": "Choose what to stop based on whether partial results matter. Record what worked, and check what happened when there was no reply."
 };
 spec.run=simulate;

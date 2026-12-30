@@ -13,7 +13,7 @@ OUT_CLASH = r"""h=>{const out=h.querySelector('.labout');if(!out)return [];
  const status=[],walker=document.createTreeWalker(out,NodeFilter.SHOW_TEXT);let node;
  while(node=walker.nextNode()){if(!node.textContent.trim())continue;const range=document.createRange();range.selectNodeContents(node);
   for(const rect of range.getClientRects())status.push([node.textContent.trim(),rect])}
- for(const e of h.querySelectorAll('.lever,.settings>*,.transport input,.transport button'))status.push([e.getAttribute('aria-label')||e.innerText||e.tagName,e.getBoundingClientRect()]);
+ for(const e of h.querySelectorAll('.lever,.settings>*,.transport input,.stepping button'))status.push([e.getAttribute('aria-label')||e.innerText||e.tagName,e.getBoundingClientRect()]);
  const bad=[];
  for(const e of h.querySelectorAll('.ltag')){if(!e.textContent.trim()||getComputedStyle(e).display==='none')continue;
   const a=e.getBoundingClientRect();for(const [text,b] of status){
@@ -40,7 +40,7 @@ CHOICES = r"""h=>{const bad=[],groups=h.matches('.ctl')?[h]:[...h.querySelectorA
    for(const b of range.getClientRects())if(b.left<r.left-1||b.right>r.right+1||b.top<r.top-1||b.bottom>r.bottom+1)bad.push([label,'text outside option',n.textContent.trim()])}
  }}return bad}"""
 # Timeline controls must remain usable and keep their labels separate from each other.
-TIMELINE = r"""h=>{const bad=[],labels=[...h.querySelectorAll('.settings>*')],controls=[...h.querySelectorAll('.settings select,.settings button,.transport input,.transport button')];
+TIMELINE = r"""h=>{const bad=[],labels=[...h.querySelectorAll('.settings>*')],controls=[...h.querySelectorAll('.settings select,.settings button,.transport input,.stepping button')];
  for(const [i,e] of labels.entries()){const r=e.getBoundingClientRect();if(r.width<80||r.height<40)bad.push(['small setting label',i,r.width,r.height]);
   for(const q of labels.slice(i+1)){const b=q.getBoundingClientRect();if(Math.min(r.right,b.right)-Math.max(r.left,b.left)>2&&Math.min(r.bottom,b.bottom)-Math.max(r.top,b.top)>2)bad.push(['overlapping setting labels',i])}}
  for(const [i,e] of controls.entries()){const r=e.getBoundingClientRect(),tag=e.tagName;
@@ -50,6 +50,17 @@ TIMELINE = r"""h=>{const bad=[],labels=[...h.querySelectorAll('.settings>*')],co
    for(const o of e.options)if(pen.measureText(o.text).width>e.clientWidth-parseFloat(css.paddingLeft)-30)bad.push(['menu text under the arrow',o.text])}
   if(tag!=='INPUT'&&e.scrollWidth>e.clientWidth+1)bad.push(['clipped control text',e.innerText]);
   for(const q of controls.slice(i+1)){const b=q.getBoundingClientRect();if(Math.min(r.right,b.right)-Math.max(r.left,b.left)>2&&Math.min(r.bottom,b.bottom)-Math.max(r.top,b.top)>2)bad.push(['overlapping timeline controls',tag,q.tagName])}}
+ return bad}"""
+# Step to the end and back with the two step buttons. The scene and the slider must stay where they are at every caption.
+STEPS = r"""h=>{const bad=[],q=s=>h.querySelector(s),[back,,next]=h.querySelectorAll('.stepping button'),seek=q('.transport input'),out=q('.labout'),
+ at=()=>[q('.labstage'),seek].map(e=>Math.round(e.getBoundingClientRect().top-h.getBoundingClientRect().top)).join(),look=()=>{
+  if(at()!==place)bad.push([seek.value,'moved',place,at(),out.innerText]);
+  if(out.getBoundingClientRect().bottom>q('.labstage').getBoundingClientRect().top+1)bad.push([seek.value,'caption not above the scene'])};
+ seek.value=0;seek.dispatchEvent(new Event('input',{bubbles:true}));const place=at();
+ if(!back.disabled)bad.push(['back works at the start']);
+ for(let n=1;n<=+seek.max;n++){next.click();if(+seek.value!==n)bad.push(['next went to',seek.value,'not',n]);look()}
+ if(!next.disabled)bad.push(['next works at the end']);
+ for(let n=+seek.max-1;n>=0;n--){back.click();if(+seek.value!==n)bad.push(['back went to',seek.value,'not',n]);look()}
  return bad}"""
 # Every setting, whichever control it has: first() goes to its first value, next() to the one after, or returns false.
 SETTINGS = """const fire=(e,n)=>{e.selectedIndex=n;e.dispatchEvent(new Event('change',{bubbles:true}))},
@@ -116,9 +127,17 @@ def model_card_test(p, build, concept, q, a, tag):
         p.wait_for_function(ENDED, arg=box.element_handle(), timeout=25000)
         fits(where)
 
+    def timeline_steps(box, where):
+        """The caption stands above the scene, and going step by step never moves the scene or the slider."""
+        moved = box.evaluate(STEPS)
+        if moved:
+            shot("steps-move")
+        assert not moved, (concept, where, "stepping moves the picture, or a caption is too long", moved)
+
     def timeline_cycle(box, where):
         if not box.locator(".timeline .transport").count():
             return
+        timeline_steps(box, where)
         go = box.locator(".timeline .labgo")
         seek = box.locator(".timeline .transport input[type=range]")
         assert go.count() == 1 and seek.count() == 1, (concept, where, "timeline transport is incomplete")
@@ -179,6 +198,8 @@ def model_card_test(p, build, concept, q, a, tag):
                 if mode != "untouched":
                     assert p.evaluate(WALK, [build.lab, mode == "right"]) >= 0, (where, "cannot be reached by tapping")
                     fits(where + " set")
+                    if slot.locator(".timeline .transport").count():
+                        timeline_steps(slot, where)
                     play(slot, where + " front played")
             p.evaluate(SHOW, a)
             assert p.evaluate("window.__mcatState.id") == x["id"], where

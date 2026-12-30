@@ -40,8 +40,8 @@ export const tasks={
    return r.late>0&&(s.kind==='spare'?r.work===work.quick&&r.busy<100:r.wait===0);
   },
   answer:s=>s.kind==='spare'?{load:'rush',k:2}:{k:4,db:'slow'},
-  why:s=>s.kind==='spare'?'With Traffic set to Very busy and 2 Workers, jobs need 92% of the worker time. There is enough time overall, but jobs bunch up and wait too long.'
-   :'With Database set to Slow, a job takes 7 s even if it starts at once. Raise Workers until no job waits. The work still misses the 6 s limit.',
+  why:s=>s.kind==='spare'?'With <kbd>Traffic</kbd> set to <kbd>Very busy</kbd> and <kbd>Workers</kbd> at <kbd>2</kbd>, jobs need 92% of the worker time. There is enough time overall, but jobs bunch up and wait too long.'
+   :'With <kbd>Database</kbd> set to <kbd>Slow</kbd>, a job takes 7 s even if it starts at once. Raise <kbd>Workers</kbd> until no job waits. The work still misses the 6 s limit.',
   real:'Measure waiting and working separately. More workers can shorten the wait. Faster work helps even when there is no wait.'},
 };
 export const figures={

@@ -14,14 +14,14 @@ export const tasks={
   q:s=>'The database is slow and the pool has '+s.slots+' slots. Keep one slot free while letting as many requests start as you can.',
   solved:(s,c)=>simulate({...s,v2:c.v2}).active===s.slots-1,
   answer:s=>({v2:s.slots===4?1:2}),
-  why:s=>'Set Limit to '+(s.slots-1)+'. That leaves one slot free and turns extra requests away before they take a slot.',
+  why:s=>'Set <kbd>Limit</kbd> to <kbd>'+(s.slots-1)+'</kbd>. That leaves one slot free and turns extra requests away before they take a slot.',
   real:'When a database slows down, a limit on work at once can leave room for other requests. A larger pool can leave more requests waiting on the same slow database.'},
  break:{
   make:r=>({target:'break',slots:r()<.5?4:8,v0:0,v2:0,show:['v0','v2']}),
   q:s=>'One request arrives at each step and the pool has '+s.slots+' slots. Make the pool fill up and leave a request waiting for a slot.',
   solved:(s,c)=>simulate({...s,v0:c.v0,v2:c.v2}).waiting,
   answer:()=>({v0:1,v2:0}),
-  why:s=>'With Database speed set to Slow, each request keeps its slot. With Limit set to None, all '+s.slots+' slots fill and later requests wait.',
+  why:s=>'With <kbd>Database speed</kbd> set to <kbd>Slow</kbd>, each request keeps its slot. With <kbd>Limit</kbd> set to <kbd>None</kbd>, all '+s.slots+' slots fill and later requests wait.',
   real:'Check both how many requests arrive and how long each takes. A full pool can come from slower answers at the same traffic.'},
 };
 export const figures={

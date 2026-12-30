@@ -41,8 +41,8 @@ export const tasks={
    :'Two requests fail. Give up on one that would have worked, but let the good orders through.',
   solved(s,c){const o=work(c);return o.lost>0&&o.stuck===(s.aim==='both')},
   answer:s=>({r0:0,r1:+(s.aim==='both')}),
-  why:s=>s.aim==='both'?'Set aside the first request. A retry would have worked. Choose Retry for the second, and it blocks everything behind it.'
-   :'Set aside both. The good orders go through, but a person has to handle the request that would have worked on a retry.',
+  why:s=>s.aim==='both'?'Set aside the first request. A retry would have worked. Choose <kbd>Retry</kbd> for the second, and it blocks everything behind it.'
+   :'Choose <kbd>Set aside</kbd> for both. The good orders go through, but a person has to handle the request that would have worked on a retry.',
   real:'Retry a fault that can pass. If it needs someone to act, send it to that person so later requests can go through.'},
 };
 export const figures={

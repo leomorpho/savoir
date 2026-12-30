@@ -31,8 +31,8 @@ export const tasks={
    :'One visitor comes as the copy expires. Make that visitor see an old price.',
   solved:(s,c)=>broken(c),
   answer:s=>s.show.includes('page')?{def:'none',page:'popular'}:{def:'stale',old:'no'},
-  why:s=>s.show.includes('page')?'With 8 Visitors and All rebuild, each visitor starts the same query. A single visitor starts only one.'
-   :'With Page set to Price and On expiry set to Serve old, the visitor sees an old price while the cache rebuilds.',
+  why:s=>s.show.includes('page')?'With <kbd>Visitors</kbd> at <kbd>8</kbd> and <kbd>All rebuild</kbd>, each visitor starts the same query. A single visitor starts only one.'
+   :'With <kbd>Page</kbd> set to <kbd>Price</kbd> and <kbd>On expiry</kbd> set to <kbd>Serve old</kbd>, the visitor sees an old price while the cache rebuilds.',
   real:'A rule that works for a news page can give a visitor the wrong price or show a page after their access has ended.'},
 };
 export const figures={

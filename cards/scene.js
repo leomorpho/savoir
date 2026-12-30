@@ -55,7 +55,7 @@
       L.lab(labSlot(box), k, item.model, t.s, { note: 'Rate yourself on your first answer.', cfg: st.cfg ? copyOf(st.cfg) : null, onChange: function (c) { st.cfg = c; save(st); } });
       return;
     }
-    var ok = t.solved(st.cfg), slot, api = null;
+    var ok = t.solved(st.cfg), slot, why, api = null;
     verdictOne(box, !!st.cfg, ok);
     slot = labSlot(box);
     api = L.lab(slot, k + ':back', item.model, t.s, { cfg: t.answer, attempt: st.cfg ? copyOf(st.cfg) : null, open: true, note: 'This is the answer. You can keep changing it.' });
@@ -67,7 +67,9 @@
         if (api) { api.set(copyOf(x.c)); api.run(); }
       });
     }
-    box.appendChild(rel('div', 'labwhy', t.why));
+    why = el('div', 'labwhy');
+    why.innerHTML = t.why;   /* our own text from model.js: it marks the names of controls with <kbd> */
+    box.appendChild(why);
     labPart(box, 'In practice', t.real);
   }
   function addLab(box, item) {
