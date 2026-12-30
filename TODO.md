@@ -5,11 +5,11 @@ Keep this current: update it in the same change as the work. Finished things mov
 ## Next
 
 - [ ] **Review the [six learning prototypes](prototypes/README.md).** Test transfer before selecting a pilot.
-- [ ] **Move the other 100 models to the timeline** (dropdowns above, playback below; see `STYLE.md`). Take the ones due soonest in Anki first.
-  - ai-agents (19): `tool-call`, `call-cost`, `prompt-injection`, `grounded-answer`, `fixed-or-agent`, `current-facts`, `tool-permission`, `finished-wrong`, `tool-turn`, `prompt-cache`, `approve-action`, `first-word`, `stuck-loop`, `use-evidence`, `keep-apart`, `model-choice`, `hand-off`, `compare-versions`, `model-judge`
+- [ ] **Move the other 80 models to the timeline** (settings above, playback below; see `STYLE.md`). Take the ones due soonest in Anki first.
+  - ai-agents (18): `call-cost`, `prompt-injection`, `grounded-answer`, `fixed-or-agent`, `current-facts`, `tool-permission`, `finished-wrong`, `tool-turn`, `prompt-cache`, `approve-action`, `first-word`, `stuck-loop`, `use-evidence`, `keep-apart`, `model-choice`, `hand-off`, `compare-versions`, `model-judge`
   - databases (22): `lost-update`, `index-reach`, `log-first`, `cache-age`, `many-queries`, `saved-not-safe`, `cache-key`, `index-cost`, `sorted-files`, `cache-race`, `missing-row`, `index-order`, `maybe-filter`, `cache-only-copy`, `change-queue`, `wrong-guess`, `file-cleanup`, `cache-hits`, `serial-not-fresh`, `deep-pages`, `silent-damage`, `rows-or-columns`
-  - distributed-systems (52): `retry`, `fence`, `bulk`, `stamp`, `replay`, `crash-window`, `code-change`, `waiting-lines`, `unknown-outcome`, `never-heal`, `deadlines`, `overload-loop`, `decide-effect`, `pull-work`, `fair-line`, `two-saves`, `record-answer`, `shared-limit`, `stale-read`, `saga`, `block-loop`, `run-graph`, `branch-fails`, `stop-clean`, `crash-tests`, `split-data`, `lost-copies`, `slowest-call`, `new-leader`, `log-order`, `correct-or-up`, `add-machine`, `shared-fate`, `events-commands`, `circuit-breaker`, `in-flight`, `read-overlap`, `queue-or-log`, `fallback`, `other-key`, `honest-load-test`, `two-phase`, `who-runs-code`, `ask-around`, `clock-bounds`, `cause-first`, `who-knew-what`, `lying-nodes`, `retry-together`, `idempotency-new-id`, `code-change-retire`, `waiting-lines-workers`
-  - python-concurrency (7): `py-not-started`, `py-await-race`, `py-first-error`, `py-thread-timeout`, `py-caught-cancel`, `py-threads-or-processes`, `py-lost-task`
+  - distributed-systems (34): `fence`, `replay`, `crash-window`, `unknown-outcome`, `decide-effect`, `pull-work`, `shared-limit`, `block-loop`, `crash-tests`, `split-data`, `lost-copies`, `slowest-call`, `new-leader`, `log-order`, `correct-or-up`, `add-machine`, `shared-fate`, `events-commands`, `circuit-breaker`, `read-overlap`, `queue-or-log`, `fallback`, `other-key`, `honest-load-test`, `two-phase`, `who-runs-code`, `clock-bounds`, `cause-first`, `who-knew-what`, `lying-nodes`, `retry-together`, `idempotency-new-id`, `code-change-retire`, `waiting-lines-workers`
+  - python-concurrency (6): `py-not-started`, `py-await-race`, `py-first-error`, `py-thread-timeout`, `py-caught-cancel`, `py-lost-task`
 - [ ] **Models for the cards that have none yet.** Each has its idea in `animation_todo` in its `exercises.json`. `python3 formats.py` lists them (`text/1`).
 
 | Deck | Cards without a model |
@@ -23,12 +23,13 @@ Keep this current: update it in the same change as the work. Finished things mov
 
 ## Later
 
-- [ ] Fewer words on the wordiest boards: `never-heal`, `bulk`, `fence`. They are one-offs where things on the board are tapped.
+- [ ] Fewer words on the board of `fence`. It is a one-off where things on the board are tapped.
 - [ ] Move props that several cards still draw themselves into `cards/parts.js`: the stack of discs (`cache-age`, `cache-hits`, `cache-race`, `fallback`, `read-overlap`), flags (`fixed-or-agent`, `replay`, `cache-only-copy`), clocks (`all-not-alone`, `old-versions`, `bulk`, `lease`, `skew`).
 
 ## Done
 
 - 2026-12-29: timeline layout for hands-on models, on the 12 due first: `heartbeats`, `idempotency`, `long-wait`, `long-history`, `skew`, `write-conflict`, `lease`, `split-brain`, `health-check`, `what-first`, `all-not-alone`, `old-versions`.
+- 2026-12-29: settings are a switch for two values, minus and plus for numbers in order, and a menu for the rest. The timeline now also covers the next 20 cards: `deadlines`, `in-flight`, `ask-around`, `retry`, `bulk`, `stamp`, `code-change`, `waiting-lines`, `never-heal`, `overload-loop`, `fair-line`, `two-saves`, `record-answer`, `stale-read`, `saga`, `run-graph`, `branch-fails`, `stop-clean`, `py-threads-or-processes`, `tool-call`.
 
 - Applied Line to the shared 3D boards. Thin outlines separate objects, with a restrained palette and distinct controls in light and dark mode.
 

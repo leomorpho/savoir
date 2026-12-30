@@ -1,5 +1,4 @@
 import {C} from '../../../../cards/stage.js';
-import {staged} from '../../../../cards/act.js';
 import {traceModel} from '../../flow.js';
 export function simulate(c){const {v0:a,v1:b,v2:d,variant=0}=c;
 const path=!!a,grace=!!b,stalled=!!d,reply=path&&!stalled,kept=reply||grace,ok=variant?stalled&&grace:path&&!stalled&&!grace;
@@ -47,52 +46,32 @@ export const spec={
 };
 spec.run=simulate;
 spec.breaks=(r,c)=>(c.variant===0?c.v0===1&&c.v1===0&&c.v2===1:c.v0===0&&c.v1===1&&c.v2===0);
-export const {tasks,figures,button,result,settings,controls,judge}=traceModel(spec);
-// You, a helper and the machine that did not answer. Your own road to it is broken, or it is just frozen for a while.
-const ME=[-3,.9],HELP=[3,-.4],IT=[-.6,-3.4],NEUTRAL=C.mute,INK=[C.purple,C.cyan,C.mute];
-const lift=(p,y=1)=>[p[0],y,p[1]],mid=[(ME[0]+IT[0])/2,(ME[1]+IT[1])/2];
-function draw(k,c){
- const cut=!c.v2;
- if(cut){k.link(ME,[mid[0]-.35,mid[1]+.62],NEUTRAL,.25);k.link([mid[0]+.35,mid[1]-.62],IT,NEUTRAL,.25);
-  const x=k.group(mid[0],0,mid[1]),m=k.mat(C.red);for(const a of [.75,-.75]){const b=k.box(x,.85,.14,.14,.04,m,0,.15,0);b.rotation.y=a}
-  k.label('link cut',mid[0]+1.3,.5,mid[1],'')}
- else k.link(ME,IT,NEUTRAL,.25);
- const way=c.v0?C.blue:C.grey;k.link(ME,HELP,way,c.v0?.25:.12);k.link(HELP,IT,way,c.v0?.25:.12);
- const [me,helper,it]=[ME,HELP,IT].map((p,i)=>k.person(...p,i===1&&!c.v0?C.grey:INK[i]));
- k.label('you',ME[0]-.75,1.3,ME[1],'');k.label('helper',HELP[0],2.25,HELP[1],'');
- let frozen;if(!cut){it.scale.y=.65;k.tint(it.m,C.gold);frozen=k.label('frozen',IT[0]+1.3,.8,IT[1],'pill gold')}
- // with a waiting time there is an hourglass beside the target
- let glass;if(c.v1){glass=k.group(IT[0]-1.3,0,IT[1]);const m=k.mat(C.white),sand=k.mat(NEUTRAL);k.box(glass,.6,.1,.5,.03,sand,0,.06,0);k.box(glass,.6,.1,.5,.03,sand,0,1.06,0);k.box(glass,.42,.4,.3,.12,m,0,.33,0);k.box(glass,.42,.4,.3,.12,m,0,.8,0);k.box(glass,.14,.2,.14,.05,m,0,.57,0)}
- return {me,helper,it,frozen,glass};
+export const {tasks,figures,button,settings:states}=traceModel(spec);
+import {steps,options,place} from '../../../../cards/steps.js';
+import {cross} from '../../../../cards/parts.js';
+export const settings=()=>[
+ options('v2','Fault',['Link cut','Target frozen']),options('v0','Second probe',['Same path','Via helper']),options('v1','No reply',['Remove now','Suspect first'])
+];
+export function timeline(g,c){
+ const r=simulate(c),cut=!c.v2,reply=c.v0&&cut,kept=reply||!!c.v1,ME=[-3.7,1.8],HELP=[3.7,1.8],IT=[0,-2.6],mid=[(ME[0]+IT[0])/2,(ME[1]+IT[1])/2];
+ g.link(ME,IT,C.steel,.24);g.link(ME,HELP,C.steel,.24);g.link(HELP,IT,C.steel,.24);
+ if(cut)cross(g,mid[0],.25,mid[1],1);
+ g.person(...ME,C.blue);g.person(...HELP,C.purple);const it=g.person(...IT,cut?C.mute:C.gold);
+ g.label('You',ME[0],0,3.2);g.label('Helper',HELP[0],0,3.2);g.label('Target',2.4,0,-2.6);
+ const state=g.label(cut?'Healthy':'Frozen',-1.9,0,-2.6);
+ const probe=(path,col,a)=>{const b=g.ball(path[0][0],1,path[0][1],col,.3);if(!a){b.position.set(path.at(-1)[0],1,path.at(-1)[1]);return}
+  path.slice(1).reduce((p,q)=>p.then(()=>g.move(b,[q[0],1,q[1]],380,.4)),Promise.resolve()).catch(()=>{})};
+ const near=[IT[0]-.75,IT[1]+.95],stop=[mid[0]-.6,mid[1]+.72];
+ const events=[
+  a=>{probe([ME,cut?stop:near],C.red,a);return cut?'Your probe is lost on the broken link.':'Your probe arrives, but the target is frozen and stays silent.'},
+  a=>{
+   if(!c.v0){probe([ME,cut?[stop[0]-.5,stop[1]+.6]:[near[0]-.5,near[1]+.6]],C.red,a);return 'The second probe takes the same path. It fails in the same way.'}
+   if(cut){probe([ME,HELP,IT,HELP,[ME[0]+.9,ME[1]]],C.green,a);return 'The helper’s path works. The target answers through it.'}
+   probe([ME,HELP,[.75,-1.65]],C.red,a);return 'The helper reaches the target too, but a frozen target cannot answer.';
+  }];
+ if(!reply)events.push(()=>{state.set(c.v1?'Suspected':'Removed',c.v1?'':'bad');it.m.color.set(c.v1?C.gold:C.red);return c.v1?'It is only suspected. The others are told, and it gets time to object.':'Two probes failed, so it is declared dead at once.'});
+ if(!reply&&c.v1)events.push(a=>{probe([IT,HELP,[ME[0]+.9,ME[1]]],C.green,a);if(a)g.hop(it);return cut?'The target hears of it through the helper and objects.':'The target wakes, hears that it is suspected and objects.'});
+ events.push(()=>{it.m.color.set(kept?C.green:C.red);state.set(kept?'Kept':'Removed',kept?'':'bad');
+  return reply?'A second path showed that only the link was broken.':kept?cut?'It was kept. The broken link is still there.':'The wait gave a frozen machine time to wake up.':cut?'A healthy machine was removed because of one bad link.':'A living machine was removed. It was only frozen.'});
+ return steps(r,!!kept,'The target is alive. Will you find out in time?',events,1500);
 }
-async function act(k,c,{it,frozen,glass}){
- const cut=!c.v2,probe=()=>k.ball(...lift(ME),C.white,.26);
- const direct=async()=>{const b=probe();
-  if(cut){await k.move(b,lift(mid,.8),400,.5);b.m.color.set(C.red);await k.move(b,[mid[0]-.4,.3,mid[1]+.7],200)}
-  else{await k.move(b,[IT[0],1,IT[1]+.7],500,.6);await k.wait(150);b.m.color.set(C.red)}
-  await k.wait(150);k.remove(b)};
- await direct();
- let reply=false;
- if(!c.v0)await direct();
- else{
-  const b=probe();await k.move(b,lift(HELP),400,.6);await k.move(b,lift(IT),400,.6);
-  if(cut){reply=true;b.m.color.set(C.green);await k.move(b,lift(HELP),350,.6);await k.move(b,lift(ME),350,.6)}
-  else{await k.wait(200);b.m.color.set(C.red)}
-  k.remove(b);
- }
- const flag=(t,cls)=>k.label(t,IT[0],2.35,IT[1],'pill '+cls);
- if(reply){await k.hop(it);k.tint(it.m,C.green);flag('alive','green')}
- else if(!c.v1){await k.tint(it.m,C.red);flag('declared dead','bad');await k.shake(it)}
- else{
-  const s=flag('suspect','off');await k.wait(350);
-  // the news reaches it through others, and a frozen one wakes and objects
-  const news=k.ball(...lift(HELP),NEUTRAL,.2);await k.move(news,lift(IT),500,.8);k.remove(news);
-  if(!cut){await k.tween(300,q=>it.scale.y=.65+.35*q);frozen.set('','none')}
-  const no=k.ball(...lift(IT),C.green,.26);await k.hop(it);await k.move(no,lift(HELP),350,.6);await k.move(no,lift(ME),350,.6);k.remove(no);
-  if(glass)await k.shake(glass);
-  k.tint(it.m,C.green);s.set('it objected','pill green');
- }
- await k.wait(500);
- return judge(c);
-}
-export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);

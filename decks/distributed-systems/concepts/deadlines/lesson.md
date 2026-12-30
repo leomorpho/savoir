@@ -16,7 +16,7 @@ Each service must check it: stop when it runs out, cancel its own calls, and not
 
 So there are two limits: one for **each try**, so a stuck try can be abandoned, and one for **the whole job**, so retries end.
 
-![A customer waits while three services call each other. A bar beside each one shows the time it may still use. With fresh limits every service starts with a full bar; with a shared deadline each gets only what is left. When the customer’s bar is empty they leave. The learner sets the budget, what happens at expiry and whether a retry checks the time, and sees which services keep working for nobody.](lab:trace)
+![Interactive model: three nested calls on a time axis, and a user who leaves after 10 seconds. A pale bar shows how long each call may run, and the bar on it shows its work. You set whether the limit is shared, what happens when it ends and whether a retry checks the time.](lab:trace)
 
 ## In Temporal
 

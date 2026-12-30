@@ -3,9 +3,9 @@
 **Waiting time climbs sharply well before workers are fully busy.** A **worker** does one job at a time; jobs that find all workers busy wait in a line, the **queue**. A little spare capacity is what keeps that line short.
 
 
-![Requests arrive and wait before workers can serve them. Change the blue controls for arrivals, queue policy or workers, then run to compare waiting work, abandoned requests and useful completions over time.](lab:busy)
+![Interactive model: jobs wait for a free worker. Each row is one job, first its wait, then its work, with a line at the time limit. You set the traffic, the number of workers and the speed of the database.](lab:busy)
 
-![Requests arrive and wait before workers can serve them. Change the blue controls for arrivals, queue policy or workers, then run to compare waiting work, abandoned requests and useful completions over time.](lab:slow)
+![Interactive model: jobs wait for a free worker. Each row is one job, first its wait, then its work, with a line at the time limit. You set the traffic, the number of workers and the speed of the database.](lab:slow)
 
 ## Busy is not the same as healthy
 

@@ -54,7 +54,7 @@
    "q": "Branches A, B and C feed a join. C is still running; A may report twice. Deliver a duplicate without opening the join.",
    "a": "Deliver A, A, B and track distinct finished branch names.",
    "why": "Store finished branch identities. Three reports can represent only two completed branches.",
-   "see": "Three branches, shaped as a cube, a ball and a cylinder, send reports to a join in front of the next step. Change what the join keeps and which reports arrive. A counter takes the same shape twice and opens while a branch still spins; named slots turn the repeat away and the gate stays shut."
+   "see": "Three branches, A, B and C, send reports to a join in front of the next step. The learner sets what the join keeps and which reports arrive. A join that counts reports takes the same branch twice and starts too early. A join that ticks off names ignores the repeat, and the next step waits for the missing branch."
   },
   {
    "id": "run-graph-hands-2",
@@ -63,7 +63,7 @@
    "q": "Branches may retry reports for a shipment. Configure a join that starts once all three distinct branches report.",
    "a": "Deliver A, B, C and track distinct finished branch names.",
    "why": "A set of completed names ignores duplicates but still opens the join when every dependency is present.",
-   "see": "Three branches, shaped as a cube, a ball and a cylinder, send reports to a join in front of the next step. Change what the join keeps and which reports arrive. A counter takes the same shape twice and opens while a branch still spins; named slots turn the repeat away and the gate stays shut."
+   "see": "Three branches, A, B and C, send reports to a join in front of the next step. The learner sets what the join keeps and which reports arrive. A join that counts reports takes the same branch twice and starts too early. A join that ticks off names ignores the repeat, and the next step waits for the missing branch."
   }
  ]
 }

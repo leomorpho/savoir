@@ -57,13 +57,15 @@ Use Line for shared diagrams. Keep the background plain and give objects a thin 
 
 ## The timeline
 
-The approved layout for hands-on models. Settings are named dropdowns above the scene. Below it sit one play button, a slider over the steps, and one caption.
+The approved layout for hands-on models. Named settings sit above the scene. Below it sit one play button, a slider over the steps, and one caption.
 
 - `model.js` exports `settings(s, opts)` and `timeline(g, c, opts)` in place of `board` and `result`. The rules, tasks and figures stay as they are.
 - `steps(result, ok, first caption, events)` in `cards/steps.js` takes one function per step. Each changes the scene and returns its caption. The last caption is the verdict.
 - A step gets `animate`. When it is false, put things straight where they end up. The slider rebuilds the scene from the start, so a step never relies on an earlier animation having played.
 - Captions say what happened and why, in one or two short sentences. The first one says what to watch.
 - Put labels on the plain background. Pale letters vanish on a pale slab in dark mode, and tall things hide what stands behind them.
+- The values choose the control: two make a switch, numbers in order get minus and plus, anything else is a menu. Write short names (`Stops`, not `The worker stops`) and let the first caption explain them.
+- `choices`, `options`, `toggle` and `numbers` in `cards/steps.js` write one setting. A fourth item adds `{at: n}` when it is one place in a list, or `{keep: true}` when it is a guess that must not reset the scene.
 - Hide a setting that the task fixes: `editable(fields, locked, opts)`.
 
 Copy `decks/distributed-systems/concepts/write-conflict`.
@@ -79,7 +81,7 @@ Look here before you draw something. What only one card needs stays in that card
 | `cards/stage.js` | the board: camera, clock, movement (`move`, `hop`, `shake`, `tint`), basic shapes (`slab`, `rack`, `person`, `ball`, `disc`, `link`) and `label` |
 | `cards/parts.js` | props: `brick`, `tile`, `database`, `page`, `clock`, `flag`, `padlock`, `cross`, `meter`, and `badge` for an icon on the board |
 | `cards/icons.js` | the icon set. `icons` in a deck's `deck.js` says which lever name gets which icon |
-| `cards/timeline.js`, `cards/steps.js` | dropdowns, playback and the steps of a timeline model |
+| `cards/timeline.js`, `cards/steps.js` | settings, playback and the steps of a timeline model |
 | `cards/act.js` | `staged`, the engine of the older models: levers, one run at a time, a clean board after each change, and a small pop of whatever a lever changed |
 | `cards/levers.js` | the levers alone, for a board with its own engine |
 

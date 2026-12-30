@@ -64,7 +64,7 @@
    "q": "Read your new value with a minimum-version gate. A follower is caught up; offload the read there. Avoid waiting for every copy.",
    "a": "Use the caught-up follower with a minimum-version gate.",
    "why": "Route to a caught-up follower and require at least the saved version. A version gate makes the freshness requirement explicit.",
-   "see": "A leader and two followers each show their version; the copy to the lagging follower is still on the road. The reader walks the blue route and returns holding the old version in red, or the new one in green. A dark follower is down and gives no answer. Change the route and the freshness rule: a minimum version gate holds the reader until the copy arrives; waiting for every copy leaves it stuck."
+   "see": "A leader and two followers each show their version, and the lagging follower is one behind. The reader goes to the chosen copy and comes back with the old version, in red, or the new one, in green. A grey follower is down and gives no answer. The learner sets which copy to read and the check: a minimum version makes the read wait for the change, and waiting for every copy leaves it stuck."
   },
   {
    "id": "stale-read-hands-2",
@@ -73,7 +73,7 @@
    "q": "A profile write was confirmed. Reproduce a read returning the older value while all servers are healthy.",
    "a": "Read the lagging follower without a freshness gate.",
    "why": "A healthy follower can still lag. Reading it without a freshness gate returns old data after the leader confirmed the write.",
-   "see": "A leader and two followers each show their version; the copy to the lagging follower is still on the road. The reader walks the blue route and returns holding the old version in red, or the new one in green. A dark follower is down and gives no answer. Change the route and the freshness rule: a minimum version gate holds the reader until the copy arrives; waiting for every copy leaves it stuck."
+   "see": "A leader and two followers each show their version, and the lagging follower is one behind. The reader goes to the chosen copy and comes back with the old version, in red, or the new one, in green. A grey follower is down and gives no answer. The learner sets which copy to read and the check: a minimum version makes the read wait for the change, and waiting for every copy leaves it stuck."
   }
  ]
 }

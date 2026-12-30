@@ -17,7 +17,7 @@
    "q": "One service in a chain is retrying during an outage. How do you find it?",
    "a": "Compare calls in with calls out. The first service that sends more than it receives is the one retrying. Those after it only pass on what they get.",
    "why": "A service that does not retry passes on exactly what it receives. Retries only show while something fails.",
-   "see": "A chain of three services, Website, Orders and Billing, in front of a database. Every call leaves a block, green if it worked and red if it failed. The database is down and one service tries 3 times, but the tries are hidden. The learner sends an order, sees calls such as 1, 1, 3, 3, and taps the service where the number jumps."
+   "see": "A chain of three services, Website, Orders and Billing, in front of a database. Every call leaves a block, green if it worked and red if it failed. The database is down and one service tries 3 times, but the tries are hidden. The learner sends an order, sees calls such as 1, 1, 3, 3, and picks the service where the number jumps."
   },
   {
    "id": "retry-twice",

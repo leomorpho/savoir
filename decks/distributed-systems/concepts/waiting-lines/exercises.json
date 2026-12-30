@@ -64,7 +64,7 @@
    "q": "Finish every job within its deadline without keeping workers mostly idle.",
    "a": "Use enough workers to absorb bursts and a database fast enough for the deadline, while keeping at least half the available worker time busy.",
    "why": "Use enough workers to absorb bursts and a database fast enough for the deadline, while keeping at least half the available worker time busy.",
-   "see": "Jobs arrive in bursts, wait in a visible queue, and move to workers. Change the blue settings and run to see useful completions, waiting work and missed deadlines. The displayed state follows the actual simulated arrivals and service times; changing a setting clears the previous run."
+   "see": "Jobs arrive in bunches and wait for a free worker. Each row is one job on a time axis: white while it waits, blue while it is worked on, then green if it was in time and red if it was late. A red line marks the time limit. The learner sets the traffic, the number of workers and whether the database is fast or slow."
   },
   {
    "id": "waiting-lines-hands-2",
@@ -73,7 +73,7 @@
    "q": "Make a job miss its deadline either from a queue or because its work alone is too slow.",
    "a": "Waiting and working are separate: a slow outside call can miss a deadline even with no queue.",
    "why": "Waiting and working are separate: a slow outside call can miss a deadline even with no queue.",
-   "see": "Jobs arrive in bursts, wait in a visible queue, and move to workers. Change the blue settings and run to see useful completions, waiting work and missed deadlines. The displayed state follows the actual simulated arrivals and service times; changing a setting clears the previous run."
+   "see": "Jobs arrive in bunches and wait for a free worker. Each row is one job on a time axis: white while it waits, blue while it is worked on, then green if it was in time and red if it was late. A red line marks the time limit. The learner sets the traffic, the number of workers and whether the database is fast or slow."
   }
  ]
 }

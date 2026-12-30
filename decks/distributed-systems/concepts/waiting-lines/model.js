@@ -40,65 +40,29 @@ export const figures={
  slow:{load:'calm',k:3,db:'slow',limit:6,lock:''},
 };
 export const button='Let the jobs come';
-export function result(r,s,opts,span){
- if(!r)return span('dim','Tap arrivals, workers or database, then run');
- return span(r.busy>=90?'many':'','Workers busy <b>'+r.busy+'%</b>')+span('','Longest wait <b>'+r.wait+' s</b>')
-  +(r.done?span(r.late?'bad':'good',r.late?'✗ '+r.late+' job'+(r.late>1?'s':'')+' too late':'✓ All in time'):'');
-}
-export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
- const cfg={load:s.load,k:s.k,db:s.db,limit:s.limit},X0=-4.5,U=.66,WX=i=>-1.15+i*1.22,WZ=-2.5,JZ=-.95,QZ=-1.85,AZ=-3.3;
- let id=0,made=[];
- const chute=g.slab(-4.2,AZ,1.5,1.5,C.mute,.3),stack=[0,1,2].map(i=>g.box(chute,.55,.3,.55,.07,g.mat(C.white),(i-1)*.12,.47+i*.32,0));
- const men=[0,1,2,3].map(i=>g.person(WX(i),WZ,C.steel));
- const rack=g.rack(4.3,-3.5,C.pale,{w:1.35,n:1});
- g.slab(-3.5,-1.55,3.1,1.3,C.mute,.1);   // where the line stands
- g.slab(0,1.95,10,4.5,C.steel,.16);
- g.box(g.group(),.09,.12,4.3,.03,g.mat(C.red),X0+cfg.limit*U,.24,1.95);
- g.label('Too late past '+cfg.limit+' s',X0+cfg.limit*U,0,4.75,'name bad');
- g.label('One row per job<i>white: waited<br>colour: worked</i>',3.6,.3,2.3,'pill');
- const tags={load:g.label('',-3.9,2.3,AZ,''),k:g.label('',.7,2.75,WZ,''),db:g.label('',4.1,2.35,-3.5,'')};
- const hit={load:[-3.9,1,AZ,2.2,3],k:[.7,1.2,WZ,4.6,3.2],db:[4.3,1.2,-3.5,1.8,3]};
- function paint(){
-  const text={load:'Arrivals<i>'+said[cfg.load]+'</i>',k:'Workers<i>'+cfg.k+'</i>',db:'Database<i>'+cfg.db+'</i>'};
-  for(const key in tags){const locked=s.lock===key&&!open;tags[key].set(text[key],'pill '+(locked?'off':'btn'))}
-  stack.forEach((b,i)=>b.visible=i<={calm:0,busy:1,rush:2}[cfg.load]);
-  men.forEach((m,i)=>m.visible=i<cfg.k);
-  rack.face.color.set(cfg.db==='quick'?C.pale:C.off);
- }
- function clear(){id++;made.forEach(g.remove);made=[];ui.out(null)}
- function set(c){Object.assign(cfg,c);clear();paint()}
- const add=o=>{made.push(o);return o};
- function block(x,y,z){const b=add(g.group(x,y,z));g.box(b,.46,.46,.46,.1,b.m=g.mat(C.white),0,0,0);return b}
- function strip(z,color,thick){const o=add(g.group(0,.25,z));o.m=g.mat(color);g.box(o,1,.14,1,.02,o.m,0,0,0);o.visible=false;
-  o.span=(a,b)=>{const to=Math.min(9,b),len=(to-a)*U;o.visible=len>.01;o.scale.x=Math.max(.01,len);o.scale.z=thick;o.position.x=X0+a*U+len/2};return o}
- async function run(){
-  clear();
-  const me=id,r=sim(cfg),ms=Math.min(240,5600/r.end),gap=Math.min(.6,4/r.jobs.length),jobs=r.jobs.map((j,i)=>({...j,z:.1+i*gap}));
-  const facts=t=>({busy:r.busy,wait:Math.max(0,...jobs.filter(j=>j.at<=t).map(j=>Math.min(t,j.start)-j.at)),late:r.late});
-  for(let t=0;t<=r.end;t++){
-   const line=jobs.filter(j=>j.at<=t&&j.start>t);
-   for(const j of jobs){
-    if(j.at===t){j.b=block(-4.2,1.5,AZ);j.white=strip(j.z,C.white,gap*.6);j.col=strip(j.z,C.sky,gap*.6)}
-    if(j.end===t){const c=j.late?C.red:C.green;j.b.m.color.set(c);j.col.m.color.set(c);g.move(j.b,[WX(j.by),2.4,JZ],ms*1.3).then(()=>g.remove(j.b),()=>{})}
-   }
-   for(const j of jobs)if(j.start===t){j.b.m.color.set(C.sky);g.move(j.b,[WX(j.by),.34,JZ],ms*.9,.5)}
-   line.forEach((j,n)=>g.move(j.b,[-2.35-(n%5)*.54,.34,QZ+Math.floor(n/5)*.56],ms*.8,j.at===t?.4:0));
-   ui.out(facts(t));
-   if(t===r.end)break;
-   await g.tween(ms,q=>{if(me!==id)return;for(const j of jobs){
-    if(j.at>t||j.end<=t)continue;
-    j.white.span(0,Math.min(j.start,t+q)-j.at);
-    if(j.start<=t)j.col.span(j.wait,t+q-j.at)}});
-   if(me!==id)return;
-  }
-  await g.wait(350);if(me!==id)return;
-  ui.out({...facts(r.end),done:true});onSent({...cfg},r);
- }
- const cycle={load:['calm','busy','rush'],k:[2,3,4],db:['quick','slow']},names={load:'Arrivals',k:'Workers',db:'Database'},thing={load:chute,k:null,db:rack};
- for(const key in hit){
-  if(s.lock===key&&!open)continue;
-  g.button(...hit[key],names[key],()=>{const c=cycle[key];cfg[key]=c[(c.indexOf(cfg[key])+1)%c.length];clear();paint();onChange({...cfg});if(thing[key])g.hop(thing[key]);else men.slice(0,cfg.k).forEach(g.hop)});
- }
- set({});
- return {set,run};
+import {choices,numbers,editable,place} from '../../../../cards/steps.js';
+export const settings=(s,o)=>editable([
+ choices('load','Traffic',{calm:'Calm',busy:'Busy',rush:'Very busy'}),numbers('k','Workers',[2,3,4]),choices('db','Database',{quick:'Fast',slow:'Slow'})
+],s.lock,o);
+// The state at any second follows from the rules, so each step only sets what is seen.
+export function timeline(g,c){
+ const r=sim(c),limit=c.limit||6,X0=-4.4,U=.8,MAX=11.3,gap=Math.min(.62,4.3/r.jobs.length);
+ g.label('Workers',-4.2,0,-3.7);g.label('Waiting',-4.2,0,-1.5);
+ const men=Array.from({length:c.k},(_,i)=>g.person(-1.9+i*1.5,-3.7,C.mute));
+ g.link([X0+limit*U,-.2],[X0+limit*U,4.8],C.red,.1);g.label('Limit '+limit+' s',X0+limit*U,0,5.5);
+ const strip=(z,col)=>{const o=g.slab(0,z,1,gap*.72,col,.2);o.visible=false;return (a,b)=>{const to=Math.min(MAX,b),w=(to-a)*U;o.visible=w>.02;if(o.visible){o.scale.x=w;o.position.x=X0+a*U+w/2}return o}};
+ const jobs=r.jobs.map((j,i)=>({...j,white:strip(.2+i*gap,C.white),work:strip(.2+i*gap,C.blue)})),line=jobs.map(()=>{const b=g.group(0,0,0);g.box(b,.5,.5,.5,.1,b.m=g.mat(C.white),0,.25,0);b.visible=false;return b});
+ return {end:r.end,result:r,delay:Math.max(170,Math.min(420,9000/r.end)),time:n=>n+' s',draw(t,a){
+  let q=0,late=0,busy=0;men.forEach(m=>m.m.color.set(C.mute));
+  jobs.forEach((j,i)=>{
+   j.white(0,Math.max(0,Math.min(j.start,t)-j.at));const bar=j.work(j.wait,Math.max(j.wait,Math.min(t,j.end)-j.at)),over=j.end<=t;
+   bar.m.color.set(over?j.late?C.red:C.green:C.blue);late+=over&&j.late;
+   if(j.start<=t&&j.end>t){busy++;men[j.by].m.color.set(C.blue)}
+   const waits=j.at<=t&&j.start>t;if(waits)place(g,line[i],-2.6+q++*.68,0,-1.5,a&&line[i].visible);line[i].visible=waits;
+  });
+  const end=t===r.end,all=jobs.length;
+  return {ok:!r.late,caption:!t?'Each row will show one job: white while it waits, then blue while it is worked on.'
+   :!end?busy+' of '+c.k+' workers busy, '+(q||'nobody')+' waiting.'+(late?' '+late+' too late so far.':'')
+   :(r.late?r.late+' of '+all+' jobs were too late.':'Every job was in time.')+' Workers were busy '+r.busy+'% of the time, and the longest wait was '+r.wait+' s.'};
+ }};
 }

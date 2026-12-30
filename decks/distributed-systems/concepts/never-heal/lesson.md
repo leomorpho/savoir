@@ -8,7 +8,7 @@ A **transient** failure passes by itself: a lost connection, a restarting server
 
 A **permanent** failure stays until someone changes something: bad input, no permission, an account out of credit. Waiting changes nothing.
 
-Sort by the cause, not by how serious it looks. Here all three failing requests are retried. Work through the line, then tap the ones that can never work.
+Sort by the cause, not by how serious it looks. Here all three failing requests are retried. Work through the line, then set aside the ones that can never work.
 
 ![Interactive model: a worker handles three failing requests and then three good orders, in order. You choose for each failing request to retry it or set it aside. Retrying a permanent failure leaves the line stuck.](lab:all)
 

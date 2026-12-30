@@ -1,6 +1,4 @@
 import {C} from '../../../../cards/stage.js';
-import {staged} from '../../../../cards/act.js';
-import {meter,badge} from '../../../../cards/parts.js';
 import {traceModel} from '../../flow.js';
 export function simulate(c){const {v0:a,v1:b,v2:d,variant=0}=c;
 const bounded=!!a,stopped=bounded&&!!b,retrySafe=bounded&&!!d,ok=bounded&&stopped&&retrySafe;
@@ -48,37 +46,32 @@ export const spec={
 };
 spec.run=simulate;
 spec.breaks=(r,c)=>c.variant===0?c.v0===1&&c.v1===0&&c.v2===1:c.v0===0&&c.v1===1&&c.v2===1;
-export const {tasks,figures,button,result,settings,controls,judge}=traceModel(spec);
-// A customer and three services in a row. The bar beside each is the time it may still use; one step of the run takes STEP off every bar.
-const ME=-4.4,X=[-1.2,1.6,4.4],RZ=-1.6,Z=.9,FULL=2.4,STEP=.2,BEGIN=[1,3,5];
-function draw(k,c){
- const mine=meter(k,ME+.95,Z,FULL);
- const me=k.person(ME,Z,C.mute);
- k.link([ME+1.4,RZ+1.2],[X[2],RZ+1.2],C.grey,.2);
- const racks=X.map(x=>k.rack(x,RZ,C.blue,{w:1.5,n:1}));
- // a fresh limit starts full; a shared one starts with what the customer has left by then
- const bars=X.map((x,i)=>meter(k,x-1.15,RZ+.5,c.v0?FULL-STEP*BEGIN[i]:FULL,C.blue,FULL));
- badge(k,'person',ME,2.7,Z);
- return {me,mine,racks,bars};
+export const {tasks,figures,button,settings:states}=traceModel(spec);
+import {steps,options} from '../../../../cards/steps.js';
+import {flag} from '../../../../cards/parts.js';
+export const settings=()=>[
+ options('v0','Time limit',['Per call','Shared']),
+ options('v1','At the limit',['Go on','Cancel']),
+ options('v2','Retry',['Always','If in time'])
+];
+// Three nested calls on a time axis. The pale bar is the time a call may use, the bar on it is work.
+export function timeline(g,c){
+ const r=simulate(c),x=t=>-2.6+t*.57,Z=[-2.9,-.7,1.5],START=[0,2,4],shared=!!c.v0,stopped=shared&&!!c.v1,retry=!(shared&&c.v2);
+ ['Orders','Payment','Bank'].forEach((t,i)=>g.label(t,-4.3,0,Z[i]));
+ for(const t of [0,5,10])g.label(t+' s',x(t),0,3.1);
+ flag(g,x(10),-4.3,C.red);g.label('User leaves',x(10)-2,0,-5);
+ const bar=(i,a,b,col,d,h)=>b>a&&g.slab((x(a)+x(b))/2,Z[i],x(b)-x(a)-.05,d,col,h);
+ const limit=i=>bar(i,START[i],shared?10:START[i]+10,C.pale,1.3,.12),work=(i,a,b,col=C.blue)=>bar(i,a,b,col,.75,.34);
+ return steps(r,r.ok,'The user waits 10 s at most. How long will the calls below run?',[
+  ()=>{limit(0);work(0,0,2);return 'Orders may use 10 s, as long as the user waits.'},
+  ()=>{limit(1);work(0,2,4);work(1,2,4);return shared?'Payment gets only the 8 s that are left.':'Payment starts a fresh limit of 10 s. It ends after the user has left.'},
+  ()=>{limit(2);work(0,4,8);work(1,4,8);work(2,4,7.5);work(2,7.5,8,C.red);return 'The bank call fails at 8 s. Trying again would take 4 s.'},
+  ()=>{work(0,8,10);work(1,8,10);if(retry)work(2,8,10,C.gold);return !retry?'Only 2 s are left, so no retry starts.':c.v2?'The bank call has its own limit with time left, so it starts again.':'The bank call starts again without looking at the time.'},
+  ()=>{
+   if(stopped)return 'The user leaves at 10 s. Everything below is cancelled.';
+   work(0,10,c.v1?10:13,C.red);work(1,10,c.v1?12:13,C.red);if(retry)work(2,10,12,C.red);
+   return 'The user leaves at 10 s. The calls below go on.';
+  },
+  ()=>r.ok?'No work outlives the user, and no retry was wasted.':stopped?'The retry never had enough time. That work was wasted.':'The red work is for a user who has already left.'
+ ],1100);
 }
-async function act(k,c,{me,mine,racks,bars}){
- let at=[ME+.4,1,Z-1.2];
- const send=async(i,col=C.white)=>{const b=k.ball(...at,col,.24);await k.move(b,[X[i],1,RZ+1.1],190,.5);k.remove(b);at=[X[i],1,RZ+1.1]};
- for(let t=0;t<12;t++){
-  const i=BEGIN.indexOf(t);if(i>=0){send(i).catch(()=>{});k.tint(racks[i].face,C.gold)}
-  mine.to(FULL-STEP*(t+1),200);bars.forEach((b,j)=>{if(t>=BEGIN[j])b.to(Math.max(0,b.value-STEP),200)});
-  await k.wait(210);
- }
- k.tint(me.m,C.grey);k.label('gave up',ME,2.7,Z,'pill off');k.move(me,[ME-.4,0,Z+1.6],450);
- await k.wait(350);
- const stopped=c.v0&&c.v1,retried=!(c.v0&&c.v2);
- if(stopped){for(const r of [...racks]){k.tint(r.face,C.mute);await k.hop(r)}}
- else racks.forEach(r=>{k.tint(r.face,C.red);k.shake(r)});
- at=[X[1],1,RZ+1.1];
- if(retried){await send(2,C.red);k.tint(racks[2].face,C.red);badge(k,'repeat',X[2],2.4,RZ,'bad');await k.shake(racks[2])}
- else badge(k,'ban',X[2],2.4,RZ,'green');
- if(!stopped)k.label('working for nobody',X[0]+.4,2.4,RZ,'pill bad');else if(!retried)k.label('all stopped',X[0]+.4,2.4,RZ,'pill green');
- await k.wait(450);
- return judge(c);
-}
-export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);

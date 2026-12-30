@@ -49,55 +49,27 @@ export const figures={
  none:{kinds:['address','busy','permission'],r:[0,0,0]},
 };
 export const button='Work through the line';
-export function result(r,s,opts,span){
- if(!r)return span('dim','Tap a request: retry it, or set it aside');
- const t=span(r.stuck&&r.calls>3?'many':'','<b>'+r.calls+'</b> call'+(r.calls===1?'':'s'));
- if(r.stuck===undefined)return t;
- return t+(r.stuck?span('bad','✗ Line stuck')+(r.lost?span('','and '+r.lost+' given up too soon'):'')
-  :r.lost?span('bad','✗ Gave up too soon'):span('good','✓ All sorted right'));
-}
-export function board(g,ui,s,{onChange=()=>{},onSent=()=>{}}={}){
- const Z=[-1.5,.85,3.2],LX=-2.9,WORK=[LX,-2.9],DONE=[3.4,-1.9],ASIDE=[3.4,1.6],kinds=s.kinds,cfg={kinds,r:[...s.r]};
- let id=0,made=[];
- const worker=g.rack(LX,-4.3,C.mute);g.slab(LX,1.65,1.7,6.9);g.slab(...DONE,2.6,2,C.mist);g.slab(...ASIDE,2.6,2,C.mist);g.slab(...WORK,1.6,1.1,C.pale,.14);
- const block=(x,y,z,c=C.white,w=1.1)=>{const o=g.group(x,y,z);g.box(o,w,.62,.8,.12,o.m=g.mat(c),0,.31,0);return o};
- const reqs=Z.map(z=>block(LX,.22,z)),good=[0,1,2].map(()=>block(0,.22,4.65,C.white,.36));
- const home=()=>{reqs.forEach((b,i)=>{b.position.set(LX,.22,Z[i]);b.scale.setScalar(1);b.m.color.set(C.white)});good.forEach((b,i)=>{b.position.set(LX-.5+i*.5,.22,4.65);b.m.color.set(C.white)})};
- const workerL=g.label('',LX+2.4,1.3,-4.3),pills=Z.map(z=>g.label('',-.3,.4,z)),goodL=g.label('',-.3,0,4.75);
- g.label('Done',DONE[0],0,DONE[1]+1.45);g.label('For a person',ASIDE[0],0,ASIDE[1]+1.45);
- function paint(){
-  pills.forEach((p,i)=>p.set(causes[kinds[i]].t+'<i>'+(cfg.r[i]?'↻ retry':'set aside')+'</i>','pill btn'+(cfg.r[i]?' blue':'')));
-  workerL.set('Worker','');goodL.set('3 good orders<i>waiting behind</i>','');
- }
- function clear(){id++;made.forEach(g.remove);made=[];worker.up();home();ui.out(null)}
- function set(c){if(c.r)cfg.r=[...c.r];clear();paint()}
- async function run(){
-  clear();paint();
-  const me=id,o=work(cfg);let calls=0,at=-1,tries=0,done=0,aside=0;
-  const stop=async ms=>{await g.wait(ms);return me!==id};
-  for(const e of o.ev){
-   if(e.end==='good'){
-    for(let k=2;k>=0;k--){g.tint(good[k].children[0].material,C.green,200);await g.move(good[k],[DONE[0]-.55+k*.55,.22,DONE[1]+.45],240,.8);if(me!==id)return}
-    goodL.set('3 good orders<i>done</i>','');continue;
-   }
-   const b=reqs[e.i];
-   if(at!==e.i){at=e.i;tries=0;workerL.set('Worker','');await g.move(b,[WORK[0],.14,WORK[1]],340,.5);if(me!==id)return}
-   if(e.end==='done'){await g.move(b,[DONE[0]-.6+done++*1.2,.22,DONE[1]-.4],380,1);if(me!==id)return;continue}
-   if(e.end==='aside'){g.tint(b.m,C.mute,200);b.scale.setScalar(.65);await g.move(b,[ASIDE[0]-.8+aside++*.8,.22,ASIDE[1]],420,1);if(me!==id)return;continue}
-   calls++;tries++;ui.out({calls});
-   b.m.color.set(C.white);if(await stop(130))return;
-   g.tint(b.m,e.ok?C.green:C.red,120);
-   workerL.set('Worker<i>try '+tries+(e.ok?' worked':' failed')+'</i>',e.ok?'pill green':'pill bad');
-   if(!e.ok){
-    g.shake(b);const chip=g.group(LX+1.35,.05+(tries-1)*.2,-2.9);g.box(chip,.55,.16,.55,.05,g.mat(C.red),0,.08,0);made.push(chip);
-   }
-   if(await stop(tries<3?420:300))return;
-  }
-  if(o.stuck){worker.lamp('bad');goodL.set('3 good orders<i>still waiting</i>','pill bad');good.forEach(x=>g.shake(x));workerL.set('Worker<i>no end in sight</i>','pill bad');if(await stop(500))return}
-  if(!o.stuck)workerL.set('Worker<i>done</i>',o.lost?'pill':'pill green');
-  ui.out({calls:o.calls,stuck:o.stuck,lost:o.lost});onSent({kinds,r:[...cfg.r]},o);
- }
- Z.forEach((z,i)=>g.button(-1.5,.4,z,4.4,2.2,causes[kinds[i]].t,()=>{cfg.r[i]=1-cfg.r[i];clear();paint();onChange({r:[...cfg.r]});g.hop(reqs[i])}));
- set({});
- return {set,run};
+import {steps,place} from '../../../../cards/steps.js';
+export const settings=s=>s.kinds.map((k,i)=>['r',causes[k].t,[[1,'Retry'],[0,'Set aside']],{at:i}]);
+export function timeline(g,c){
+ const r=work(c),QX=-3.8,QZ=i=>-.6+i*1.65,DONE=[3.6,-2.6],ASIDE=[3.6,1.6],WORK=[-1.2,-3.2];
+ const worker=g.rack(QX,-3.3,C.blue);g.slab(QX,2.1,1.9,6.6,C.mist,.12);g.slab(...WORK,1.7,1.3,C.mist,.12);
+ g.slab(...DONE,3,1.8,C.mist);g.slab(...ASIDE,3,1.8,C.mist);
+ g.label('Done',DONE[0],0,-1.2);g.label('For a person',ASIDE[0],0,3);
+ const tries=g.label('',WORK[0],0,-1.9);
+ const reqs=c.kinds.map((k,i)=>{const o=g.slab(QX,QZ(i),1.4,1,C.white,.5);o.name=g.label(causes[k].t,-.9,0,QZ(i));return o});
+ const good=[0,1,2].map(i=>g.slab(QX-.55+i*.55,QZ(3),.42,.8,C.white,.5));g.label('Good orders',-.9,0,QZ(3));
+ let at=-1,n=0,done=0,aside=0;
+ const events=r.ev.map(e=>a=>{
+  if(e.end==='good'){good.forEach((o,i)=>{place(g,o,DONE[0]+.2+i*.5,.22,DONE[1],a);o.m.color.set(C.green)});return 'The line is clear, so the good orders get through.'}
+  const b=reqs[e.i],name=causes[c.kinds[e.i]].t;
+  if(e.end==='done'){place(g,b,DONE[0]-.7,.22+done++*.5,DONE[1],a);tries.set('');return name+': it healed by itself, and the retry worked.'}
+  if(e.end==='aside'){b.scale.setScalar(.75);b.m.color.set(C.mute);place(g,b,ASIDE[0]-.9+aside++*.9,.22,ASIDE[1],a);b.name.set(name,'dim');tries.set('');return name+': set aside for a person.'}
+  if(at!==e.i){at=e.i;n=0;place(g,b,WORK[0],.14,WORK[1],a)}
+  n++;b.m.color.set(e.ok?C.green:C.red);tries.set('Try '+n);if(a&&!e.ok)g.shake(b);
+  return name+': try '+n+(e.ok?' works.':n>2?' fails in just the same way.':' fails.');
+ });
+ events.push(()=>{if(r.stuck){worker.lamp('bad');good.forEach(o=>o.m.color.set(C.red))}
+  return r.stuck?'This request can never work, and everything behind it waits.'+(r.lost?' One that would have worked was given up.':''):r.lost?'The line moved, but a request that would have worked was given up.':'What could heal was retried. What could not was set aside.'});
+ return steps(r,!r.stuck&&!r.lost,'One worker takes the requests in order. Which ones are worth another try?',events,850);
 }

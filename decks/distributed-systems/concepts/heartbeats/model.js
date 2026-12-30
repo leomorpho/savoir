@@ -43,10 +43,10 @@ export const button='Start the job';
 const A='<b class="a">A</b>',B='<b class="b">B</b>';
 export function settings(s,{open}){
  const fields=[
-  ['fate','Worker '+A,[['pause','Pauses '+s.pause+' min'],['die','Stops']]],
+  ['fate','Worker '+A,[['pause','Pauses'],['die','Stops']]],
   ['limit','Timeout',Object.entries(limits).map(([k,n])=>[k,n+' min'])]
  ];
- if(open||s.lock!=='resume')fields.push(['resume','Worker '+B,[['report','From last report'],['start','From the start']]]);
+ if(open||s.lock!=='resume')fields.push(['resume','Worker '+B,[['report','Resumes'],['start','Restarts']]]);
  return fields;
 }
 export function timeline(g,c){
@@ -74,7 +74,7 @@ export function timeline(g,c){
   }
   if(animate)g.tween(160,q=>block.scale.y=.15+.85*q);
  }
- let t=0,heard=0,caption='Each column is one part. Which parts will both workers do? The job is due at '+c.due+' min.';
+ let t=0,heard=0,caption='Each column is one part. The job is due at '+c.due+' min. '+A+(c.fate==='pause'?' will pause for '+c.pause+' min.':' will stop for good.');
  return {end,result:o,time:n=>n+' min',delay:500,draw(n,animate){
   while(t<n){
    t++;
@@ -89,7 +89,7 @@ export function timeline(g,c){
      g.move(beat,[-4.45,1.55,mz],300,.6).then(()=>g.remove(beat),()=>{});
     }
    }
-   if(t===STOP){rows[0].p.m.color.set(C.off);caption=A+' finishes part 5. The monitor only knows about parts 1–4.'}
+   if(t===STOP){rows[0].p.m.color.set(C.off);caption=A+(c.fate==='pause'?' pauses':' stops')+' after part 5. The monitor only knows about parts 1–4.'}
    if(t===o.bStart){
     monitor.lamp('bad');rows[1].p.m.color.set(C.purple);
     caption='After '+L+' minutes of silence, '+B+' starts at part '+(o.bFrom+1)+'.';

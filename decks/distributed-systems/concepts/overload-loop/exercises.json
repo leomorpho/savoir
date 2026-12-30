@@ -65,7 +65,7 @@
    "q": "Recover after a traffic spike, keep retrying a lost reply, and avoid refusing the ordinary small burst.",
    "a": "Keep retries but skip abandoned work, or bound the queue to work that can finish before the caller leaves.",
    "why": "Keep retries but skip abandoned work, or bound the queue to work that can finish before the caller leaves.",
-   "see": "Jobs arrive in bursts, wait in a visible queue, and move to workers. Change the blue settings and run to see useful completions, waiting work and missed deadlines. The displayed state follows the actual simulated arrivals and service times; changing a setting clears the previous run."
+   "see": "Callers send requests to a server through a waiting line. A spike arrives and the line grows. Requests whose caller has given up turn grey. A column for each step shows which answers came in time, green, and which came too late, red. The learner sets whether callers retry, whether the server skips old requests, and how long the line may get."
   },
   {
    "id": "overload-loop-hands-2",
@@ -74,7 +74,7 @@
    "q": "Make the server keep returning useless late answers long after a spike ends.",
    "a": "Keep old work in an unbounded queue. Retried requests can keep the server working on abandoned requests.",
    "why": "Keep old work in an unbounded queue. Retried requests can keep the server working on abandoned requests.",
-   "see": "Jobs arrive in bursts, wait in a visible queue, and move to workers. Change the blue settings and run to see useful completions, waiting work and missed deadlines. The displayed state follows the actual simulated arrivals and service times; changing a setting clears the previous run."
+   "see": "Callers send requests to a server through a waiting line. A spike arrives and the line grows. Requests whose caller has given up turn grey. A column for each step shows which answers came in time, green, and which came too late, red. The learner sets whether callers retry, whether the server skips old requests, and how long the line may get."
   }
  ]
 }

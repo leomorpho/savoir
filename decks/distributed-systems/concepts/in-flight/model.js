@@ -1,6 +1,4 @@
 import {C} from '../../../../cards/stage.js';
-import {staged} from '../../../../cards/act.js';
-import {database,clock,badge} from '../../../../cards/parts.js';
 import {traceModel} from '../../flow.js';
 export function simulate(c){const {v0:a,v1:b,v2:d,variant=0}=c;
 const need=a?12:3,capacity=b?8:4,active=d?Math.min(need,3):Math.min(need,capacity),full=!d&&need>=capacity,ok=!!a&&!b&&!!d;
@@ -48,36 +46,30 @@ export const spec={
 };
 spec.run=simulate;
 spec.breaks=(r,c)=>c.v0===1&&c.v2===0&&c.v1===(c.variant===0?1:0);
-export const {tasks,figures,button,result,settings,controls,judge}=traceModel(spec);
-// A steady beat of requests, a pool of places, and the database that frees a place when it answers. Nothing else changes: only how long a place stays taken.
-const Z=-.6,BEATS=12,DB=[4.1,-3.2];
-const seats=c=>c.v1?8:4;
-const seat=(c,i)=>[-1+(i%4)*1.05-(0),.5,Z+(c.v1?(Math.floor(i/4)-.5)*1.15:0)];
-function draw(k,c){
- const pool=k.slab(.58,Z,4.6,c.v1?2.7:1.6,C.pale);
- for(let i=0;i<seats(c);i++){const [x,,z]=seat(c,i);k.slab(x,z,.85,.9,C.white,.28)}
- const db=database(k,...DB,c.v0?C.gold:C.blue),hand=clock(k,DB[0],DB[1]+1.9,{r:.55});
- k.link([-5,Z],[-1.9,Z],C.floor,.7);k.link([2.9,Z],[5.2,Z],C.floor,.7);
- let gate;if(c.v2){gate=k.group(-2.2,0,Z);for(const d of [-.7,.7])k.box(gate,.2,1.2,.2,.05,k.mat(C.dark),0,.6,d);gate.m=k.mat(C.blue);k.box(gate,.24,.24,1.6,.05,gate.m,0,1.25,0);k.label('3 at most',-2.2,2.1,Z,'')}
- k.label(c.v0?'slow':'fast',DB[0],1.7,DB[1],c.v0?'pill gold':'');
- return {pool,db,hand};
+export const {tasks,figures,button,settings:states}=traceModel(spec);
+import {steps,options,place} from '../../../../cards/steps.js';
+import {database} from '../../../../cards/parts.js';
+export const settings=()=>[
+ options('v0','Database',['Fast','Slow']),options('v1','Pool',['4 slots','8 slots']),options('v2','Limit',['None','3 at once'])
+];
+// One request arrives per step. A slot stays taken until the database has answered.
+export function timeline(g,c){
+ const r=simulate(c),cap=c.v1?8:4,life=c.v0?99:3,Z=-2,taken=Array(cap).fill(null),spot=i=>[-1.7+(i%4)*1.25,Z+Math.floor(i/4)*1.4];
+ for(let i=0;i<cap;i++){const [x,z]=spot(i);g.slab(x,z,1.12,1.15,C.mist)}
+ database(g,4.4,Z,c.v0?C.gold:C.sky);g.label('Database',4.4,0,Z+1.6);
+ const used=g.label('',.17,0,Z+(c.v1?2.6:1.2));
+ let away=0,wait=0,done=0;
+ const left=g.label('0 done',4.4,0,1.2),aside=g.label('',-4.2,0,2.9),busy=()=>taken.filter(Boolean).length;
+ used.set('0 of '+cap+' in use');
+ const events=Array.from({length:12},(_,t)=>a=>{
+  taken.forEach((b,i)=>{if(b&&t-b.since>=life){taken[i]=null;done++;b.m.color.set(C.green);if(a)g.move(b,[4.4,1.4,Z],350,.5).then(()=>g.remove(b),()=>{});else g.remove(b)}});
+  const b=g.ball(-5,.55,Z,C.blue,.34),free=taken.indexOf(null);let say;
+  if(c.v2&&busy()>=3){b.m.color.set(C.mute);place(g,b,-1.95+away++*.68,.35,2.9,a);aside.set('Turned away');say='Three are at work, so request '+(t+1)+' is turned away at once.'}
+  else if(free<0){b.m.color.set(C.red);place(g,b,-1.95+wait++*.68,.35,2.9,a);aside.set('Waiting');say='Request '+(t+1)+' finds no free slot and has to wait.'}
+  else{const [x,z]=spot(free);b.since=t;taken[free]=b;place(g,b,x,.55,z,a);say='Request '+(t+1)+' takes a slot'+(c.v0?' and keeps it.':'. Older ones leave soon.')}
+  used.set(busy()+' of '+cap+' in use');left.set(done+' done');return say;
+ });
+ events.push(()=>!r.fine?'The pool is full. No more requests came than before, but each one kept its slot longer.':
+  c.v0?'Only three slow requests are at work. The others got a quick no.':'Fast answers free the slots in time, so the pool never fills.');
+ return steps(r,r.fine,'Requests arrive at a steady pace. Will the pool fill up?',events,520);
 }
-async function act(k,c,{pool,db,hand}){
- const n=seats(c),taken=Array(n).fill(null),life=c.v0?99:3;let queue=0,away=0,out=0;
- hand.turn(BEATS*230,c.v0?.5:4);
- for(let t=0;t<BEATS;t++){
-  taken.forEach((b,i)=>{if(b&&t-b.since>=life){taken[i]=null;b.m.color.set(C.green);const to=out++;k.move(b,[3.3+to%4*.5,.5,Z+Math.floor(to/4)*.5],260,.3)}});
-  const b=k.ball(-5,.5,Z,C.white,.27),active=taken.filter(Boolean).length,free=taken.indexOf(null);
-  if(c.v2&&active>=3){const x=away++;k.move(b,[-2.7,.5,Z],160).then(()=>{b.m.color.set(C.mute);return k.move(b,[-4.6+x%5*.6,.27,Z+1.6+Math.floor(x/5)*.6],220,.4)}).catch(()=>{})}
-  else if(free>=0){b.since=t;taken[free]=b;k.move(b,seat(c,free),200,.4)}
-  else{const x=queue++;k.move(b,[-2.3-x%5*.55,.4+Math.floor(x/5)*.5,Z],200);b.m.color.set(C.red)}
-  await k.wait(230);
- }
- const full=!taken.includes(null);
- if(full){k.tint(pool.m,C.red);taken.forEach(b=>k.shake(b));k.label('pool full',.58,0,Z+(c.v1?1.9:1.4),'pill bad')}
- else{k.tint(pool.m,C.green);if(away)k.label(away+' turned away',-3.4,0,Z+2.9,'pill off')}
- await k.wait(400);
- return judge(c);
-}
-export const room=0.04;   // the run ends lower than the scene before it
-export const board=(g,ui,s,o)=>staged({controls,draw,act},g,ui,s,o);

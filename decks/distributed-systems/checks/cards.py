@@ -106,12 +106,23 @@ def model_test(new_page, cards, themes):
         def shot(name):
             p.screenshot(path=str(build.out / f"retry-{name}-{tag}.png"), full_page=True)
 
-        def tap(name):
-            p.locator(f'.labhit[aria-label="{name}"]').tap()
+        def put(box, title, value):
+            """Set one control: a menu by its words, a stepper by tapping until it shows the value."""
+            menu = box.locator(".menu").filter(has_text=title).locator("select")
+            if menu.count():
+                menu.select_option(label=value)
+                return
+            step = box.locator(f'.stepper[aria-label="{title}"]')
+            for _ in range(3):
+                now = step.locator("output").inner_text()
+                if now == value:
+                    return
+                step.locator("button").nth(0 if int(now) > int(value) else 1).tap()
+            assert step.locator("output").inner_text() == value, (title, value)
 
         def send():
             p.locator(".labgo").tap()
-            p.wait_for_function("()=>/Order (placed|lost)/.test(document.querySelector('.labout').textContent)", timeout=20000)
+            p.wait_for_function("()=>/The order (went through|is lost)/.test(document.querySelector('.labout').textContent)", timeout=20000)
             return p.locator(".labout").inner_text()
 
         def fits():
@@ -131,28 +142,30 @@ def model_test(new_page, cards, themes):
         assert max(off) < 1, ("a still looks exactly like the live board", off)
         shot("lesson")
 
-        def fig(i, name):
-            p.locator(".labfig").nth(i).locator(f'.labhit[aria-label="{name}"]').tap()
+        def fig(i, title, value):
+            put(p.locator(".labfig").nth(i), title, value)
 
         def go(i):
             f = p.locator(".labfig").nth(i)
             f.locator(".labgo").tap()
-            p.wait_for_function("i=>/Order (placed|lost)/.test(document.querySelectorAll('.labfig')[i].querySelector('.labout').textContent)", arg=i, timeout=20000)
+            p.wait_for_function("i=>/The order (went through|is lost)/.test(document.querySelectorAll('.labfig')[i].querySelector('.labout').textContent)", arg=i, timeout=20000)
             assert f.locator("canvas").count() == 1 and p.locator("canvas").count() == 1
             return f.locator(".labout").inner_text()
 
-        assert "Order lost" in go(0)
-        fig(0, "Billing")
-        assert "Order placed" in go(0)
+        assert "is lost" in go(0)
+        fig(0, "Billing tries", "2")
+        assert "went through" in go(0)
         assert "27 database calls" in go(1)
-        fig(1, "Website")   # 3 tries -> 1
-        fig(1, "Orders")
+        fig(1, "Website tries", "1")
+        fig(1, "Orders tries", "1")
         assert "3 database calls" in go(1)
-        assert "Charged 2" in go(2)
-        fig(2, "Website")
-        fig(2, "Billing")
-        assert "Charged 1" in go(2)
-        assert "Order placed" in p.locator(".labfig").nth(0).inner_text(), "a still keeps what it showed"
+        assert "charged 2 times" in go(2)
+        fig(2, "Website tries", "1")
+        fig(2, "Billing tries", "2")
+        out = go(2)
+        assert "went through" in out and "charged" not in out
+        assert "Charged 1×" in p.locator(".labfig").nth(2).inner_text()
+        assert "went through" in p.locator(".labfig").nth(0).inner_text(), "a still keeps what it showed"
         shot("lesson-played")
         p.locator(".labgo").nth(0).tap()   # leaving in the middle of a run must be safe
         p.get_by_text("Start exercise").last.tap()
@@ -169,8 +182,8 @@ def model_test(new_page, cards, themes):
             mode = ("right", "wrong", "untouched")[turn // 4]
             if item == "multiply-chain":
                 p.evaluate(SHOW, a)
-                p.wait_for_function("()=>/27.*Order lost/.test(document.querySelector('.labout').textContent)", timeout=20000)
-                tap("B")   # the back stays touchable
+                p.wait_for_function("()=>/is lost after 27/.test(document.querySelector('.labout').textContent)", timeout=20000)
+                put(p.locator(".labslot"), "B tries", "1")   # the back stays touchable
                 assert "9 database calls" in send()
                 if turn < 4:
                     shot(item + "-back")
@@ -183,19 +196,18 @@ def model_test(new_page, cards, themes):
                 if item == "retry-find":
                     before = send()
                     assert "3 database calls" in before
-                    tap(names[want["pick"]] if want else names[(t["s"]["culprit"] + 1) % 3])
+                    put(p.locator(".labslot"), "Who retries?", names[want["pick"]] if want else names[(t["s"]["culprit"] + 1) % 3])
                     assert p.locator(".labout").inner_text() == before, "marking a suspect keeps the evidence"
                 elif want:
                     for i, n in enumerate(names):
-                        while (p.evaluate("()=>(window.__mcatState.cfg||{}).att||null") or t["s"]["att"])[i] != want["att"][i]:
-                            tap(n)
-                    while (p.evaluate("()=>(window.__mcatState.cfg||{}).db||null") or t["s"]["db"]) != want["db"]:
-                        tap("Database")
+                        if i != t["s"]["lock"]:
+                            put(p.locator(".labslot"), n + " tries", str(want["att"][i]))
+                    put(p.locator(".labslot"), "Database", {"up": "Healthy", "blip": "Drops one call", "down": "Down"}[want["db"]])
                     out = send()
                     if item == "retry-twice":
-                        assert "Charged 2" in out
+                        assert "charged 2 times" in out
                 else:
-                    tap("Database")
+                    put(p.locator(".labslot"), "Database", "Down")
                     send()
                 fits()
             if turn < 4:
@@ -205,8 +217,8 @@ def model_test(new_page, cards, themes):
             p.evaluate(SHOW, a)
             v = p.locator(".verdict").inner_text()
             assert v == {"right": "Correct", "wrong": "Not quite", "untouched": "Not answered"}[mode], (item, mode, v)
-            p.wait_for_function("()=>/Order (placed|lost)/.test(document.querySelector('.labout').textContent)", timeout=20000)
-            assert p.locator(".labwhy").count() == 1 and p.locator(".labhit").count() == 4
+            p.wait_for_function("()=>/The order (went through|is lost)/.test(document.querySelector('.labout').textContent)", timeout=20000)
+            assert p.locator(".labwhy").count() == 1 and p.locator(".labslot .settings>*").count() >= 2
             assert p.locator(".labbtns").count() == (1 if mode == "wrong" and item != "retry-find" else 0)
             assert p.locator(".why").count() == 1, "one reason, then In practice"
             if item == "retry-fix":
@@ -216,7 +228,7 @@ def model_test(new_page, cards, themes):
                 assert marks == [3, 0] if mode == "right" else marks[1] > 0 if mode == "wrong" else marks == [0, 0], (mode, marks)
             if mode == "wrong" and item != "retry-find":
                 p.get_by_text("Your setup").tap()
-                p.wait_for_function("()=>/Order (placed|lost)/.test(document.querySelector('.labout').textContent)", timeout=20000)
+                p.wait_for_function("()=>/The order (went through|is lost)/.test(document.querySelector('.labout').textContent)", timeout=20000)
             fits()
             if turn < 4 or (mode == "wrong" and item == "retry-fix"):
                 shot(item + "-back" + ("-wrong" if mode == "wrong" else ""))
@@ -227,11 +239,11 @@ def model_test(new_page, cards, themes):
         assert p.locator("#mcat-lesson .labfig").count() == 3 and p.locator("canvas").count() == 1
         f = p.locator("#mcat-lesson .labfig").nth(1)
         f.locator(".labgo").tap()
-        p.wait_for_function("()=>/27.*Order lost/.test(document.querySelectorAll('#mcat-lesson .labfig')[1].textContent)", timeout=20000)
+        p.wait_for_function("()=>/is lost after 27/.test(document.querySelectorAll('#mcat-lesson .labfig')[1].textContent)", timeout=20000)
         shot("back-lesson")
         p.locator("#mcat-lesson").get_by_text("Back to answer").tap()
         p.locator(".labslot .labgo").first.tap()
-        p.wait_for_function("()=>document.querySelector('.labslot canvas')&&/Order (placed|lost)/.test(document.querySelector('.labslot .labout').textContent)", timeout=20000)
+        p.wait_for_function("()=>document.querySelector('.labslot canvas')&&/The order (went through|is lost)/.test(document.querySelector('.labslot .labout').textContent)", timeout=20000)
         # what "Copy lesson" takes along is text only and names every model
         md = p.evaluate("(()=>{const t=document.createElement('template');t.innerHTML=JSON.parse(document.querySelector('#mcat-items').textContent).map(i=>i.see||'').join(' ');return t.innerHTML})()")
         assert "<" not in md and "Website" in md

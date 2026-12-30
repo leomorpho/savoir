@@ -3,7 +3,7 @@
 **A system can stay overloaded after the thing that overloaded it is gone.** A short spike starts a loop, and the loop then makes its own load.
 
 
-![Requests arrive and wait before workers can serve them. Change the blue controls for arrivals, queue policy or workers, then run to compare waiting work, abandoned requests and useful completions over time.](lab:loop)
+![Interactive model: callers, a waiting line and a server. A spike arrives, and a column for each step shows which answers still came in time. You set whether callers retry, whether the server skips old requests and how long the line may get.](lab:loop)
 
 ## The loop
 

@@ -67,7 +67,7 @@
    "q": "How can a pool fill without any traffic increase, and what bounds active work?",
    "a": "Slower requests keep slots longer. Limit active admissions or restore dependency speed; enlarging the pool only delays saturation.",
    "why": "At unchanged arrival rate, slower completion keeps work in progress longer. Bound active work or fix the slow dependency; a larger pool only delays filling.",
-   "see": "Requests come in from the left at a steady beat. Each takes a place in the pool until the database has answered, then leaves as a green ball. With a slow database the places stay taken, so the pool fills although no more requests arrive than before. A larger pool only fills later. With a limit at the entrance, requests above three are turned away at once. The learner sets the database speed, the pool size and the limit."
+   "see": "One request arrives at each step and takes a slot in the pool until the database has answered. With a slow database the slots stay taken, so the pool fills and later requests wait, although no more arrive than before. A larger pool only fills later. With a limit, requests above three are turned away at once. The learner sets the speed of the database, the size of the pool and the limit."
   },
   {
    "id": "in-flight-hands-break",
@@ -76,7 +76,7 @@
    "q": "Arrival traffic stays flat, but the dependency gets much slower. Even a larger connection pool fills. What explains the saturation?",
    "a": "Each request holds its connection longer, so more requests overlap in progress.",
    "why": "Occupancy depends on both arrivals and residence time. Increasing capacity postpones saturation but does not shorten the slow calls.",
-   "see": "Requests come in from the left at a steady beat. Each takes a place in the pool until the database has answered, then leaves as a green ball. With a slow database the places stay taken, so the pool fills although no more requests arrive than before. A larger pool only fills later. With a limit at the entrance, requests above three are turned away at once. The learner sets the database speed, the pool size and the limit."
+   "see": "One request arrives at each step and takes a slot in the pool until the database has answered. With a slow database the slots stay taken, so the pool fills and later requests wait, although no more arrive than before. A larger pool only fills later. With a limit, requests above three are turned away at once. The learner sets the speed of the database, the size of the pool and the limit."
   }
  ]
 }

@@ -1,6 +1,32 @@
 // A model describes its settings and builds a seekable sequence from one configuration.
 // Render a complete state for each step, so reverse movement never depends on playback history.
 import {icon} from './icons.js';
+// The kind of value picks the control: two options are a switch, ordered numbers a stepper, anything else a menu.
+function control(name,values,pick){
+ const two=values.length===2,steps=!two&&values.every(([,t],i)=>/^\d/.test(t)&&(!i||parseFloat(t)>parseFloat(values[i-1][1])));
+ const box=document.createElement(two||steps?'div':'label'),title=document.createElement('span');
+ title.innerHTML=name;box.append(title);
+ const button=(text,label,i)=>{const b=document.createElement('button');b.className='tappable';b.innerHTML=text;if(label)b.setAttribute('aria-label',label);b.onclick=()=>pick(i());return b};
+ if(!two&&!steps){
+  const select=document.createElement('select');select.className='tappable';box.className='menu';
+  for(const [,t] of values)select.add(new Option(t));
+  if(values.some(([,t])=>t.length>13))box.classList.add('wide');
+  select.onchange=()=>pick(select.selectedIndex);box.append(select);
+  return {box,show(i){select.selectedIndex=i}};
+ }
+ const row=document.createElement('div');row.className='field';box.append(row);
+ box.setAttribute('role','group');box.setAttribute('aria-label',title.textContent);
+ if(two){
+  box.className='switch';if(values[0][1].length+values[1][1].length>16)box.classList.add('wide');
+  const both=values.map(([,t],i)=>button(t,'',()=>i));row.append(...both);
+  return {box,show(i){both.forEach((b,k)=>b.setAttribute('aria-pressed',k===i))}};
+ }
+ let at=0;box.className='stepper';
+ const less=button('−','Less: '+title.textContent,()=>at-1),more=button('+','More: '+title.textContent,()=>at+1),value=document.createElement('output');
+ row.append(less,value,more);
+ return {box,show(i){at=i;value.textContent=values[i][1];less.disabled=!i;more.disabled=i===values.length-1}};
+}
+// A field is [key, title, [[value, text], ...], {at, keep}]. at: the setting is one place in a list. keep: a guess, which leaves the scene as it is.
 export function timeline(host,g,M,s,{onChange=()=>{},onSent=()=>{},note,...opts}){
  const box=host.querySelector('.labctl'),view=host.querySelector('.labstage');
  host.classList.add('timeline');
@@ -12,13 +38,12 @@ export function timeline(host,g,M,s,{onChange=()=>{},onSent=()=>{},note,...opts}
  const go=box.querySelector('button'),seek=box.querySelector('input'),time=box.querySelector('.transport span'),out=box.querySelector('.labout');
  box.lastChild.textContent=note||'';
  const cfg={...s},fields=M.settings(s,opts);
- const inputs=fields.map(([key,name,values])=>{
-  const label=document.createElement('label'),select=document.createElement('select');
-  select.className='tappable';label.innerHTML='<span>'+name+'</span>';label.append(select);
-  for(const [,text] of values)select.add(new Option(text));
-  if(values.some(([,text])=>text.length>15))label.className='wide';
-  select.onchange=()=>{set({[key]:values[select.selectedIndex][0]});onChange({...cfg})};
-  settings.append(label);return select;
+ const inputs=fields.map(([key,name,values,{at,keep}={}])=>{
+  const c=control(name,values,i=>{
+   const v=values[i][0],to={[key]:at==null?v:cfg[key].map((old,k)=>k===at?v:old)};
+   if(keep){Object.assign(cfg,to);paint()}else set(to);
+   onChange({...cfg})});
+  settings.append(c.box);return c;
  });
  let sequence,index,playing=false,turn=0;
  function status(){
@@ -35,9 +60,10 @@ export function timeline(host,g,M,s,{onChange=()=>{},onSent=()=>{},note,...opts}
   if(n===sequence.end){playing=false;onSent({...cfg},sequence.result)}
   status();
  }
+ const paint=()=>fields.forEach(([key,,values,{at}={}],i)=>inputs[i].show(values.findIndex(([v])=>v===(at==null?cfg[key]:cfg[key][at]))));
  function set(c){
   turn++;playing=false;Object.assign(cfg,c);g.reset();
-  fields.forEach(([key,,values],i)=>inputs[i].selectedIndex=values.findIndex(([v])=>v===cfg[key]));
+  paint();
   sequence=M.timeline(g,cfg,opts);seek.max=sequence.end;show(0);
  }
  seek.oninput=()=>{const n=seek.valueAsNumber;set({});show(n)};

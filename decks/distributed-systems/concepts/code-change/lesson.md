@@ -12,7 +12,7 @@ Trouble comes from adding, removing or reordering steps a run has already passed
 
 ## Keep both paths
 
-A **guard** tells the code which kind of run it is in. On reaching the change, it records a **marker** (◆), a note in the history, and takes the new path. When replaying a history that passed that point without a marker, it takes the old path. Below is a run begun after the deploy. Replay it, then tap the history to get the old run.
+A **guard** tells the code which kind of run it is in. On reaching the change, it records a **marker** (◆), a note in the history, and takes the new path. When replaying a history that passed that point without a marker, it takes the old path. Below is a run begun after the deploy. Replay it, then choose a run that began before it.
 
 ![Interactive model: the same code with a guard. A run begun after the deploy has a marker and takes the new path, an older run takes the old one.](lab:keep)
 

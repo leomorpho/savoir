@@ -59,62 +59,27 @@ export const figures={
  loop:{retry:true,old:'all',line:'long',spike:'small',lock:''},
 };
 export const button='Send the spike';
-export function result(r,s,opts,span){
- if(!r)return span('dim','Tap callers, line or server, then run');
- return span(r.line>6?'many':'','<b>'+r.line+'</b> in line')+span('','<b>'+r.wasted+'</b> wasted')
-  +(r.recovered===undefined?'':span(r.recovered?'good':'bad',r.recovered?'✓ Answers are back':'✗ Still swamped'));
-}
-export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
- const cfg={retry:s.retry,old:s.old,line:s.line,spike:s.spike,kind:s.kind};
- let id=0,made=[];
- const people=[[-4.5,-2.4],[-3.75,-1.6],[-4.6,-.9]].map(([x,z])=>g.person(x,z,C.steel));
- g.slab(-.15,-1.45,5.5,2.1,C.steel,.14);
- const server=g.rack(3.9,-1.6,C.pale,{w:1.5});
- const gate=g.group(-.45,0,-1.45);g.box(gate,.14,.62,2.2,.04,g.mat(C.blue),0,.4,0);
- const CX=t=>-4.45+t*.47,CZ=2;
- g.slab(0,CZ,9.8,1,C.steel,.12);
- g.box(g.group(CX(SPIKE),0,CZ),.44,.04,1.25,.01,g.mat(C.gold),0,.14,0);
- g.label('Spike',CX(SPIKE),0,3.2,'name');
- g.label('Columns: green answer used, red not<i>Grey in line: caller gave up</i>',0,0,4.45,'name');
- const tags={retry:g.label('',-3.9,2.75,-2.1,''),line:g.label('',0,2.3,-2.4,''),old:g.label('',3.8,2.95,-1.6,'')};
- const hit={retry:[-4.1,.9,-1.5,2.1,3.6],line:[-.1,.9,-1.5,5,2.6],old:[3.9,1.2,-1.6,2.2,3.4]};
- function paint(n){
-  const text={retry:'Callers<i>'+(cfg.retry?'retry':'don’t retry')+'</i>',line:'Line<i>'+(cfg.line==='long'?'no limit':'holds '+holds[cfg.line])+(n===undefined?'':', '+n+' in it')+'</i>',
-   old:'Server<i>'+(cfg.old==='drop'?'skips old ones':'works on all')+'</i>'};
-  for(const key in tags){const locked=s.lock===key&&!open;tags[key].set(text[key],'pill '+(locked?'off':'btn'))}
-  gate.visible=cfg.line!=='long';gate.position.x=2.3-(Math.min(holds[cfg.line],12)-.5)*.46;
-  server.face.color.set(cfg.old==='drop'?C.blue:C.pale);people.forEach(p=>p.m.color.set(cfg.retry?C.blue:C.steel));
- }
- function clear(){id++;made.forEach(g.remove);made=[];ui.out(null)}
- function set(c){Object.assign(cfg,c);clear();paint()}
- // where the n-th request in line stands: front of the line is next to the server
- const spot=n=>[2.3-(n%12)*.46,.36+Math.floor(n/36)*.45,-.85-(Math.floor(n/12)%3)*.6];
- function block(x,y,z,c,d=.38){const b=g.group(x,y,z);made.push(b);g.box(b,d,d,d,.08,b.m=g.mat(c),0,0,0);return b}
- async function run(){
-  clear();
-  const me=id,r=sim(cfg),blocks=new Map(),ms=270;let wasted=0;
-  const gone=(b,to,c,time)=>{if(c)b.m.color.set(c);g.move(b,to,time,.6).then(()=>g.remove(b),()=>{})};
-  for(let t=0;t<r.steps.length;t++){
-   const e=r.steps[t];
-   e.sent.forEach((x,i)=>{const b=block(-3.9,1,-1.5,x.again?C.sky:C.white);
-    if(x.refused){if(i<8)g.move(b,[-1.1,1,-.4],ms*.5,.4).then(()=>gone(b,[-3.9,.4,-.4],C.red,ms*.6),()=>{});else g.remove(b)}else blocks.set(x.id,b)});
-   for(const x of e.served){const b=blocks.get(x.id);blocks.delete(x.id);if(b)gone(b,[3.9,1,-.9],x.ok?C.green:C.red,ms*.8)}
-   for(const x of e.dropped){const b=blocks.get(x);blocks.delete(x);if(b)gone(b,[b.position.x,-.5,b.position.z],C.off,ms*.7)}
-   e.queue.forEach((x,n)=>{const b=blocks.get(x);b.visible=n<72;g.move(b,spot(n),ms*.75)});
-   for(const x of e.stale)blocks.get(x).m.color.set(C.off);
-   paint(e.queue.length);
-   e.served.forEach((x,i)=>{const c=block(CX(t),.34+i*.42,CZ,x.ok?C.green:C.red);wasted+=!x.ok&&!x.lost;g.tween(ms*.7,q=>c.scale.setScalar(.2+.8*q))});
-   ui.out({line:e.queue.length,wasted});
-   await g.wait(t===SPIKE||t===SPIKE+PATIENCE?ms*2.4:ms);if(me!==id)return;
-  }
-  ui.out({line:r.line,wasted:r.wasted,recovered:r.recovered});onSent({...cfg},r);
- }
- const cycle={retry:[true,false],line:['long','short','tiny'],old:['all','drop']},names={retry:'Callers',line:'Line',old:'Server'};
- for(const key in hit){
-  if(s.lock===key&&!open)continue;
-  g.button(...hit[key],names[key],()=>{const c=cycle[key];cfg[key]=c[(c.indexOf(cfg[key])+1)%c.length];clear();paint();onChange({...cfg});
-   if(key==='retry')people.forEach(g.hop);else g.hop(key==='old'?server:gate)});
- }
- set({});
- return {set,run};
+import {steps,choices,toggle,editable} from '../../../../cards/steps.js';
+export const settings=(s,o)=>editable([
+ toggle('retry','Callers','No retry','Retry'),choices('old','Server',{all:'Does all',drop:'Skips old'}),choices('line','Line limit',{long:'None',short:'9',tiny:'3'})
+],s.lock,o);
+// The line is redrawn at every step. Below it, one column a step shows which answers were still wanted.
+export function timeline(g,c){
+ const r=sim(c),x=t=>-4.6+t*.485,Z=3.2,SHOWN=72;
+ for(const [px,pz] of [[-4.9,-3.4],[-4.3,-2.3],[-4.9,-1.2]])g.person(px,pz,c.retry?C.blue:C.mute);
+ const server=g.rack(4.2,-2.2,C.blue,{w:1.5});g.label('Callers',-4.4,0,.1);g.label('Server',4.2,0,-.7);
+ g.slab(0,Z,9.9,1,C.mist,.12);g.label('Spike',x(SPIKE),0,4.2);g.label('Answers: green in time, red too late',0,0,5.3);
+ const count=g.label('0 in line',-.4,0,.6);let line=[];
+ const events=r.steps.map((e,t)=>a=>{
+  line.forEach(g.remove);const stale=new Set(e.stale);
+  line=e.queue.slice(0,SHOWN).map((id,n)=>g.slab(2.6-(n%12)*.48,-3.4+Math.floor(n/12)*.62,.38,.46,stale.has(id)?C.off:C.sky,.38));
+  count.set(e.queue.length+' in line',e.queue.length>9?'bad':'');
+  e.served.forEach((s,i)=>{const b=g.group(x(t),.12+i*.42,Z);g.box(b,.38,.38,.6,.06,g.mat(s.ok?C.green:C.red),0,.19,0)});
+  if(a&&t===SPIKE)g.shake(server);
+  const ok=e.served.filter(s=>s.ok).length,again=e.sent.filter(s=>s.again).length,no=e.sent.filter(s=>s.refused).length;
+  return t===SPIKE?'The spike: '+size[c.spike||'big']+' extra requests at once.'+(no?' '+no+' are refused.':'')
+   :ok+' of '+e.served.length+' answers came in time.'+(again?' '+again+' callers ask again.':e.dropped.length?' '+e.dropped.length+' old requests were skipped.':e.stale.length?' Grey callers have given up.':'');
+ });
+ events.push(()=>r.recovered?'The spike is over, and users get answers again.':r.dead?'The spike is long over, yet every answer still comes too late.':'The spike is long over, but only some answers come in time.');
+ return steps(r,r.recovered,'The server handles 3 requests a step, and 2 arrive. Then a spike comes.',events,480);
 }

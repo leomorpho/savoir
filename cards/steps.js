@@ -7,6 +7,8 @@ export function steps(result,ok,initial,events,delay=780){
  }};
 }
 export const choices=(key,title,options)=>[key,title,Object.entries(options)];
+// the value is the place in the list
+export const options=(key,title,texts)=>[key,title,texts.map((t,i)=>[i,t])];
 export const toggle=(key,title,off,on)=>[key,title,[[false,off],[true,on]]];
 export const numbers=(key,title,values)=>[key,title,values.map(v=>[v,String(v)])];
 export function editable(fields,locked,opts){

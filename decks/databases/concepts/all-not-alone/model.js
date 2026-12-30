@@ -50,7 +50,7 @@ export function timeline(g,c){
   g.slab(x(i),3.3,3.7,2,C.mist);
   return Array.from({length:START},(_,j)=>g.disc(x(i),.24+j*.19,-2,.76,.17,C.gold));
  });
- g.label('Report',0,0,3.3);
+ g.label('Report',0,0,5.2);
  const transfer=animate=>{
   const a=+(c.from==='B');
   for(let j=0;j<AMT;j++)place(g,accounts[a].pop(),x(1-a),.24+(START+j)*.19,-2,animate);

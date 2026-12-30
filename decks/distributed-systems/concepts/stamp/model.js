@@ -37,84 +37,37 @@ export const figures={
  price:{def:'stale',old:'no',page:'popular'},
 };
 export const button='Let the copy expire';
-export function result(r,s,opts,span){
- if(!r)return span('dim','Tap the page, the visitors or the defence');
- return span(r.queries>ROOM?'many':'','<b>'+r.queries+'</b> quer'+(r.queries===1?'y':'ies'))
-  +(r.waited?span('','<b>'+r.waited+'</b> waited'):'')
-  +(r.done?span(r.down||r.outdated?'bad':'good',r.down?'✗ Database overloaded':r.outdated?'✗ Old price shown':'✓ Everyone served'):'');
-}
-const DEF=['none','one','stale'];
-export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
- const cfg={def:s.def,old:s.old,page:s.page},fixed=k=>(s.fixed||[]).includes(k)&&!open;
- const PX=-.4,PZ=-.7,DX=3.2,DZ=-2.6;
- let id=0,cubes=[];
- g.link([PX,PZ],[DX,DZ]);
- const db=g.rack(DX,DZ,C.mute,{w:2.2});
- // the cached copy: a sheet standing on a stand
- g.slab(PX,PZ,2.4,1.1,C.grey);const sheet=g.group(PX,.22,PZ),paper=g.mat(C.white),ink=g.mat(C.mute);
- g.box(sheet,1.7,2,.16,.07,paper,0,1,0);[1.6,1.2,.8].forEach((y,i)=>g.box(sheet,i?1.2:.8,.13,.04,.02,ink,0,y,.1));
- // the defence: nothing, a barrier, or a kept copy
- const DEFX=-3.7,pad=g.slab(DEFX,PZ,2,1.6,C.grey),barrier=g.group(DEFX,.22,PZ),kept=g.group(DEFX,.22,PZ),blue=g.mat(C.blue);
- g.box(barrier,.34,1,.34,.1,g.mat(C.dark),-.7,.5,0);g.box(barrier,1.6,.2,.2,.08,blue,.1,.95,0);
- g.box(kept,1.1,1.3,.14,.06,blue,0,.66,0);[.95,.65,.35].forEach(y=>g.box(kept,.75,.1,.04,.02,g.mat(C.white),0,y,.09));
- const crowdAt=i=>[-2.2+(i%4)*1.05,.3,2+Math.floor(i/4)*.85];
- let crowd=[];
- const pageTag=g.label('',PX+.25,3.35,PZ,''),defTag=g.label('',DEFX,2.45,PZ,''),visTag=g.label('',-.6,0,4.2,''),dbTag=g.label('Database',DX,2.6,DZ,'pill');
- function fill(){
-  crowd.forEach(g.remove);
-  crowd=Array.from({length:arrive[cfg.page]},(_,i)=>{const p=crowdAt(cfg.page==='quiet'?1.5:i),b=g.group(...p);b.m=g.mat(C.white);g.box(b,.55,.55,.55,.14,b.m,0,0,0);return b});
- }
- function paint(expired){
-  const cls=(k,on)=>'pill '+(fixed(k)?'off':'btn'+(on?' blue':''));
-  pageTag.set((cfg.old==='ok'?'News page':'Price page')+'<i>'+(expired?'copy expired':cfg.old==='ok'?'old is fine':'must be current')+'</i>',cls('old'));
-  defTag.set('Defence<i>'+{none:'none',one:'one rebuilds',stale:'serve old copy'}[cfg.def]+(fixed('def')?', fixed':'')+'</i>',cls('def',cfg.def!=='none'));
-  visTag.set('Visitors<i>'+(cfg.page==='popular'?'8 at once':'1 at a time')+'</i>',cls('page'));
-  barrier.visible=cfg.def==='one';kept.visible=cfg.def==='stale';
-  paper.color.set(expired?C.mute:C.white);ink.color.set(expired?C.grey:C.mute);
- }
- function clear(){id++;cubes.forEach(g.remove);cubes=[];db.up();db.position.x=DX;dbTag.set('Database','pill');fill();ui.out(null)}
- function set(c){Object.assign(cfg,c);clear();paint()}
- async function run(){
-  clear();paint();
-  const me=id,c={...cfg},r=expire(c),ok=()=>me===id;
-  await g.shake(sheet);if(!ok())return;paint(true);await g.wait(450);if(!ok())return;
-  let queries=0;
-  const toDb=async b=>{
-   const k=queries++;
-   await g.move(b,[DX-1.1+(k%4)*.72,.3+Math.floor(k/4)*.6,DZ+1.5],520,1.2);if(!ok())return;
-   dbTag.set('Database<i>'+queries+(queries===1?' query':' queries')+'</i>','pill '+(queries>ROOM?'gold':''));
-   ui.out({queries,waited:0});
-  };
-  const serve=async(b,i,colour)=>{g.tint(b.m,colour,200);await g.move(b,crowdAt(c.page==='quiet'?1.5:i),480,1)};
-  const spare=g.group(DEFX,.22,PZ);cubes.push(spare);
-  if(c.def==='none'){
-   await Promise.all(crowd.map(async(b,i)=>{await g.wait(i*170);if(ok())await toDb(b)}));if(!ok())return;
-  }else if(c.def==='one'){
-   const first=toDb(crowd[0]);
-   await Promise.all(crowd.slice(1).map(async(b,i)=>{await g.wait(150+i*110);if(ok())await g.move(b,[PX-1.05+(i%4)*.7,.3+Math.floor(i/4)*.6,PZ+1.15],480,.7)}));
-   await first;if(!ok())return;
-  }else{
-   const first=toDb(crowd[0]);
-   for(let i=1;i<crowd.length;i++){
-    const b=crowd[i];await g.move(b,[DEFX+.9,.4,PZ+1],220,.5);if(!ok())return;await serve(b,i,r.outdated?C.red:C.green);if(!ok())return;
-   }
-   await first;if(!ok())return;
-  }
-  await g.wait(500);if(!ok())return;
-  if(r.down){
-   db.down();await g.shake(db);if(!ok())return;
-   await Promise.all(crowd.map(b=>g.tint(b.m,C.red)));if(!ok())return;
-  }else{
-   const b=g.ball(DX,1.2,DZ+.9,C.green,.24);cubes.push(b);await g.move(b,[PX,1.4,PZ+.3],600,1);if(!ok())return;g.remove(b);
-   paint();await g.hop(sheet);if(!ok())return;
-   await Promise.all(crowd.map(async(b,i)=>{if(c.def==='stale'&&i)return;await g.wait(i*70);if(ok())await serve(b,i,c.def==='stale'&&r.outdated?C.red:C.green)}));if(!ok())return;
-  }
-  ui.out({...r,done:true});onSent({...c},r);
- }
- const tap=(k,x,y,z,w,h,name,values,o)=>{if(fixed(k))return;g.button(x,y,z,w,h,name,()=>{cfg[k]=values[(values.indexOf(cfg[k])+1)%values.length];clear();paint();onChange({...cfg});if(o)g.hop(o)})};
- tap('old',PX,1.9,PZ,2.4,3.4,'Page',['ok','no'],sheet);
- tap('def',DEFX,1.1,PZ,2.6,2.8,'Defence',DEF,pad);
- tap('page',-.6,.2,3.1,5,2.6,'Visitors',['popular','quiet']);
- set({});
- return {set,run};
+import {steps,choices,editable,place} from '../../../../cards/steps.js';
+import {database,page} from '../../../../cards/parts.js';
+export const settings=(s,o)=>editable([
+ choices('def','On expiry',{none:'All rebuild',one:'One rebuilds, others wait',stale:'One rebuilds, others get old copy'}),
+ choices('old','Page',{ok:'News',no:'Price'}),
+ choices('page','Visitors',{popular:'8',quiet:'1'})
+],s.fixed,o);
+export function timeline(g,c){
+ const r=expire(c),n=r.n,PX=-1.2,Z=-2.6,DX=3.7,home=i=>[n===1?PX:-3.3+(i%4)*1.4,.35,2.3+Math.floor(i/4)*1.15];
+ g.link([PX,Z],[DX,Z],C.steel);g.slab(PX,Z,2.6,1.2,C.mist);const db=database(g,DX,Z,C.sky);
+ const paper=page(g,PX,1.05,Z,C.white,{w:1.5,h:1.6});
+ g.label(c.old==='ok'?'News: old is fine':'Price: must be current',PX,0,-5.6);const load=g.label('Database',DX,0,Z+1.7);g.label(n===1?'Visitor':'Visitors',PX,0,4.8);
+ const crowd=Array.from({length:n},(_,i)=>g.ball(...home(i),C.blue,.36)),ask=(i,a)=>place(g,crowd[i],DX-1.2+(i%4)*.78,.35+Math.floor(i/4)*.7,Z+2.9,a);
+ return steps(r,!r.down&&!r.outdated,'A saved copy of a page runs out. What will the visitors ask of the database?',[
+  a=>{paper.m.color.set(C.off);if(a)g.shake(paper);return 'The copy expires. A new one takes a slow query.'},
+  a=>{
+   const k=c.def==='none'?n:1;for(let i=0;i<k;i++)ask(i,a);
+   load.set('Database<i>'+k+(k>1?' queries':' query')+'</i>',k>ROOM?'bad':'');
+   return k>1?'All '+n+' visitors find no copy. Each one starts the same query.':'One request starts the query.';
+  },
+  a=>{
+   if(r.down){db.m.color.set(C.red);if(a)g.shake(db);return 'The database can run '+ROOM+' of these at once. It gives in.'}
+   if(n===1)return 'Nobody else is waiting for this page.';
+   if(c.def==='stale'){for(let i=1;i<n;i++)crowd[i].m.color.set(r.outdated?C.red:C.green);return 'The other '+(n-1)+' get the old copy at once.'}
+   for(let i=1;i<n;i++)crowd[i].m.color.set(C.gold);return 'The other '+(n-1)+' wait for that one result.';
+  },
+  a=>{
+   if(!r.down){paper.m.color.set(C.white);if(a)g.hop(paper);load.set('Database');crowd.forEach((b,i)=>{place(g,b,...home(i),a);if(!(c.def==='stale'&&i&&r.outdated))b.m.color.set(C.green)})}
+   else crowd.forEach(b=>b.m.color.set(C.red));
+   return r.down?'No new copy arrives, so nobody gets the page.':'The new copy is saved.';
+  },
+  ()=>r.down?'One expired page brought the database down.':r.outdated&&n>1?'One query was enough, but '+(n-1)+' visitors saw an old price.':r.outdated?'This page must be current, and the rule allows an old price.':r.waited?'One query served everyone. '+r.waited+' visitors had to wait for it.':'One query, and nobody waited for someone else.'
+ ],1150);
 }

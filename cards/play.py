@@ -13,7 +13,7 @@ OUT_CLASH = r"""h=>{const out=h.querySelector('.labout');if(!out)return [];
  const status=[],walker=document.createTreeWalker(out,NodeFilter.SHOW_TEXT);let node;
  while(node=walker.nextNode()){if(!node.textContent.trim())continue;const range=document.createRange();range.selectNodeContents(node);
   for(const rect of range.getClientRects())status.push([node.textContent.trim(),rect])}
- for(const e of h.querySelectorAll('.lever,.settings label,.transport input,.transport button'))status.push([e.getAttribute('aria-label')||e.innerText||e.tagName,e.getBoundingClientRect()]);
+ for(const e of h.querySelectorAll('.lever,.settings>*,.transport input,.transport button'))status.push([e.getAttribute('aria-label')||e.innerText||e.tagName,e.getBoundingClientRect()]);
  const bad=[];
  for(const e of h.querySelectorAll('.ltag')){if(!e.textContent.trim()||getComputedStyle(e).display==='none')continue;
   const a=e.getBoundingClientRect();for(const [text,b] of status){
@@ -40,20 +40,29 @@ CHOICES = r"""h=>{const bad=[],groups=h.matches('.ctl')?[h]:[...h.querySelectorA
    for(const b of range.getClientRects())if(b.left<r.left-1||b.right>r.right+1||b.top<r.top-1||b.bottom>r.bottom+1)bad.push([label,'text outside option',n.textContent.trim()])}
  }}return bad}"""
 # Timeline controls must remain usable and keep their labels separate from each other.
-TIMELINE = r"""h=>{const bad=[],labels=[...h.querySelectorAll('.settings label')],controls=[...h.querySelectorAll('.settings select,.transport input,.transport button')];
+TIMELINE = r"""h=>{const bad=[],labels=[...h.querySelectorAll('.settings>*')],controls=[...h.querySelectorAll('.settings select,.settings button,.transport input,.transport button')];
  for(const [i,e] of labels.entries()){const r=e.getBoundingClientRect();if(r.width<80||r.height<40)bad.push(['small setting label',i,r.width,r.height]);
   for(const q of labels.slice(i+1)){const b=q.getBoundingClientRect();if(Math.min(r.right,b.right)-Math.max(r.left,b.left)>2&&Math.min(r.bottom,b.bottom)-Math.max(r.top,b.top)>2)bad.push(['overlapping setting labels',i])}}
  for(const [i,e] of controls.entries()){const r=e.getBoundingClientRect(),tag=e.tagName;
-  if(getComputedStyle(e).display==='none'||r.width<(tag==='SELECT'?80:tag==='INPUT'?100:44)||r.height<40)bad.push(['small or hidden timeline control',tag,r.width,r.height]);
+  if(getComputedStyle(e).display==='none'||r.width<(tag==='SELECT'?80:tag==='INPUT'?100:44)||r.height<44)bad.push(['small or hidden timeline control',tag,r.width,r.height]);
   if(r.left<0||r.right>innerWidth)bad.push(['timeline control outside screen',tag,r.left,r.right]);
-  if(tag==='SELECT'&&e.scrollWidth>e.clientWidth+1)bad.push(['clipped select text',e.innerText]);
+  if(tag==='SELECT'){const pen=document.createElement('canvas').getContext('2d'),css=getComputedStyle(e);pen.font=css.font;   // the words must end before the arrow
+   for(const o of e.options)if(pen.measureText(o.text).width>e.clientWidth-parseFloat(css.paddingLeft)-30)bad.push(['menu text under the arrow',o.text])}
+  if(tag!=='INPUT'&&e.scrollWidth>e.clientWidth+1)bad.push(['clipped control text',e.innerText]);
   for(const q of controls.slice(i+1)){const b=q.getBoundingClientRect();if(Math.min(r.right,b.right)-Math.max(r.left,b.left)>2&&Math.min(r.bottom,b.bottom)-Math.max(r.top,b.top)>2)bad.push(['overlapping timeline controls',tag,q.tagName])}}
  return bad}"""
+# Every setting, whichever control it has: first() goes to its first value, next() to the one after, or returns false.
+SETTINGS = """const fire=(e,n)=>{e.selectedIndex=n;e.dispatchEvent(new Event('change',{bubbles:true}))},
+ first=b=>{const e=b.querySelector('select'),k=b.querySelectorAll('button');if(e)fire(e,0);else if(b.matches('.switch'))k[0].click();else while(!k[0].disabled)k[0].click()},
+ next=b=>{const e=b.querySelector('select'),k=b.querySelectorAll('button');
+  if(e){if(e.selectedIndex===e.options.length-1)return false;fire(e,e.selectedIndex+1);return true}
+  if(b.matches('.switch')){if(k[1].getAttribute('aria-pressed')==='true')return false;k[1].click();return true}
+  if(k[1].disabled)return false;k[1].click();return true};"""
 # Tap settings at random until the round is solved, or until something was changed and it is not.
-WALK = """([lab,want])=>{const s=window.__mcatState,i=JSON.parse(document.querySelector('#mcat-items').textContent).find(x=>x.id===s.id),t=window[lab].task(i.model,i.task,s.seed),selects=[...document.querySelectorAll('.labslot .settings select')];
- if(selects.length){let tries=0;function choose(k){if(k===selects.length){return !!s.cfg&&t.solved(s.cfg)===want?++tries:-1}
-  const e=selects[k],old=e.selectedIndex;for(let n=0;n<e.options.length;n++){e.selectedIndex=n;e.dispatchEvent(new Event('change',{bubbles:true}));const got=choose(k+1);if(got>0)return got}
-  e.selectedIndex=old;e.dispatchEvent(new Event('change',{bubbles:true}));return -1}return choose(0)}
+WALK = "([lab,want])=>{" + SETTINGS + """const s=window.__mcatState,i=JSON.parse(document.querySelector('#mcat-items').textContent).find(x=>x.id===s.id),t=window[lab].task(i.model,i.task,s.seed),boxes=[...document.querySelectorAll('.labslot .settings>*')];
+ if(boxes.length){let tries=0;function choose(k){if(k===boxes.length)return !!s.cfg&&t.solved(s.cfg)===want?++tries:-1;
+  first(boxes[k]);do{const got=choose(k+1);if(got>0)return got}while(next(boxes[k]));return -1}
+  return choose(0)}
  for(let n=0;n<4000;n++){if(n&&window.__mcatState.cfg&&t.solved(window.__mcatState.cfg)===want)return n;
   const b=[...document.querySelectorAll('.labslot .labhit')];if(!b.length)return -1;b[Math.floor(Math.random()*b.length)].click()}return -1}"""
 NEXT = "id=>{localStorage.removeItem('mcat:log');window.__mcatLog=null;window.__mcatState=null;window.__mcatForce=id}"
@@ -72,7 +81,7 @@ def model_card_test(p, build, concept, q, a, tag):
         assert p.evaluate("document.documentElement.scrollWidth<=innerWidth"), (concept, where, "too wide")
         assert "undefined" not in text and "NaN" not in text, (concept, where, "undefined or NaN")
         for h in p.locator(".lab:not(.still)").all():
-            if h.locator(".settings select").count():
+            if h.locator(".settings>*").count():
                 timeline = h.evaluate(TIMELINE)
                 if timeline:
                     shot("timeline-clash")
@@ -124,10 +133,11 @@ def model_card_test(p, build, concept, q, a, tag):
         fits(where + " timeline resumed")
 
     def timeline_settings(box, where):
-        for i, select in enumerate(box.locator(".settings select").all()):
-            if select.locator("option").count() > 1:
-                select.evaluate("e=>{e.selectedIndex=(e.selectedIndex+1)%e.options.length;e.dispatchEvent(new Event('change',{bubbles:true}))}")
-                fits(f"{where}, timeline setting {i + 1}")
+        if box.locator(".still").count():   # wake it first: the live controls replace the ones of a still
+            box.locator(".still .labstage").evaluate("e=>e.click()")
+        for i, setting in enumerate(box.locator(".settings>*").all()):
+            setting.evaluate("b=>{" + SETTINGS + "if(!next(b))first(b)}")
+            fits(f"{where}, timeline setting {i + 1}")
 
     p.evaluate(SHOW, q)
     p.locator(".intro .labfig canvas").wait_for()

@@ -46,67 +46,28 @@ export const figures={
  long:{line:'turns',reserved:0,burst:'long',lock:''},
 };
 export const button='Send the jobs';
-export function result(r,s,opts,span){
- if(!r)return span('dim','Tap customer A, the line or worker 3, then run');
- return span('','B waited <b>'+r.wait+' s</b>')+(r.done===undefined?'':span('','A done after <b>'+r.done+' s</b>')+span(r.soon?'good':'bad',r.soon?'✓ B served soon':'✗ B stuck behind A'));
-}
-const A=C.mute,B=C.pale;
-export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
- const cfg={line:s.line,reserved:s.reserved,burst:s.burst},X0=-2.5,Z=[-.2,1.15,3.05],WZ=4.35,LX=-1.25;
- let id=0,made=[],U=1;
- g.person(-4.3,-3.35,A);g.person(-4.3,-1.6,B);
- g.slab(1.55,-2.4,6.9,1.9,C.steel,.12);
- Z.forEach(z=>g.slab(.9,z,8.7,1.15,C.steel,.14));
- const mine=g.slab(.9,Z[2],8.7,1.15,C.sky,.17);
- [0,1].forEach(w=>g.label('Worker '+(w+1),-4.1,.3,Z[w],'pill'));
- g.label('Below: how long B waited',1.6,0,5.2,'name');
- const tags={burst:g.label('',-3.6,2.25,-3.35,''),line:g.label('',.9,1.5,-3.6,''),reserved:g.label('',-3.75,0,Z[2]+.45,'')};
- g.label('Customer B',-2.85,.7,-1.7,'pill');
- const hit={burst:[-4.3,.9,-3.3,1.9,2.6],line:[.6,.5,-2.6,7,2],reserved:[-3.8,.4,Z[2],2.4,1.5]};
- // the waiting line: one row for all, or one row for each customer
- const spot=(j,n)=>[LX+n,.4,cfg.line==='one'?-2.35:j.who==='A'?-2.85:-1.8];
- function job(j){const b=g.group(0,0,0);made.push(b);b.w=j.len===SHORT?.44:1.2;g.box(b,b.w,.42,.5,.08,b.m=g.mat(j.who==='A'?A:B),0,0,0);return b}
- function place(list,ms){let x=0,y=0;for(const j of list){const row=cfg.line==='one'||j.who==='A',w=j.b.w+.1,at=row?x:y;
-  const to=spot(j,at+w/2-.27);if(ms)g.move(j.b,to,ms);else j.b.position.set(...to);if(row)x+=w;else y+=w}}
- const waiting=()=>bursts[cfg.burst].map(len=>({who:'A',len})).concat({who:'B',len:SHORT});
- function preview(){const list=waiting();for(const j of list)j.b=job(j);place(list,0)}
- function paint(){
-  const text={burst:'Customer A<i>'+(cfg.burst==='short'?'12 short jobs':'5 long jobs')+'</i>',line:cfg.line==='one'?'One line for all<i>first come, first served</i>':'A line each<i>served in turn</i>',
-   reserved:'Worker 3<i>'+(cfg.reserved?'short only':'any job')+'</i>'};
-  for(const key in tags){const locked=s.lock===key&&!open;tags[key].set(text[key],'pill '+(locked?'off':'btn'))}
-  mine.visible=!!cfg.reserved;
- }
- function clear(){id++;made.forEach(g.remove);made=[];ui.out(null)}
- function set(c){Object.assign(cfg,c);clear();paint();preview()}
- async function run(){
-  clear();
-  const me=id,r=sim(cfg),ms=Math.min(260,4800/r.end),jobs=r.jobs;
-  U=7.6/Math.max(10,r.end);   // the whole run fits across the chart
-  const wait=g.group(X0+U,.3,WZ);made.push(wait);g.box(wait,1,.2,.5,.02,wait.m=g.mat(C.white),.5,0,0);wait.visible=false;
-  for(const j of jobs){j.b=job(j);j.b.visible=false}
-  const b=jobs.at(-1);
-  for(let t=0;t<=r.end;t++){
-   const came=jobs.filter(j=>j.at===t);
-   place(jobs.filter(j=>j.at<=t&&j.start>=t),0);came.forEach(j=>j.b.visible=true);
-   if(t<2){await g.wait(550);if(me!==id)return}
-   const starting=jobs.filter(j=>j.start===t);
-   starting.forEach(j=>{const o=g.group(X0+j.start*U,.36,Z[j.by]);made.push(o);j.bar=o;g.box(o,1,.34,.75,.02,o.m=g.mat(j.who==='A'?A:B),.5,0,0);o.scale.x=.01;
-    g.move(j.b,[X0+j.start*U+.2,.6,Z[j.by]],ms,.8).then(()=>g.remove(j.b),()=>{})});
-   if(t===b.start){b.bar.m.color.set(r.soon?C.green:C.red);wait.m.color.set(r.soon?C.green:C.red);await g.wait(500);if(me!==id)return}
-   place(jobs.filter(j=>j.at<=t&&j.start>t),ms*.8);
-   if(t>=1)ui.out({wait:Math.min(t,b.start)-1});
-   if(t===r.end)break;
-   await g.tween(ms,q=>{if(me!==id)return;for(const j of jobs)if(j.bar&&j.start+j.len>t)j.bar.scale.x=Math.max(.01,(Math.min(j.len,t+q-j.start))*U-.07);
-    if(t>=1&&t<b.start){wait.visible=true;wait.scale.x=(t+q-1)*U}});
-   if(me!==id)return;
+import {choices,editable} from '../../../../cards/steps.js';
+export const settings=(s,o)=>editable([
+ choices('burst','Customer <b class="a">A</b>',{short:'12 short',long:'5 long'}),choices('line','Next job',{one:'First come',turns:'Turns'}),['reserved','Worker 3',[[0,'Any job'],[1,'Short jobs only']]]
+],s.lock,o);
+export function timeline(g,c){
+ const r=sim(c),A='<b class="a">A</b>',B='<b class="b">B</b>',X0=-2.7,U=7.8/Math.max(10,r.end),Z=[-.7,.8,2.3],WZ=4,b=r.jobs.at(-1);
+ g.label('In line',-4.3,0,-3);
+ Z.forEach((z,i)=>{g.slab(X0+3.9,z,7.9,1.2,i===2&&c.reserved?C.sky:C.mist,.12);g.label('Worker '+(i+1),-4.3,0,z)});
+ g.label(B+'’s wait',-4.3,0,WZ);
+ const stretch=(z,d,col,h)=>{const o=g.slab(0,z,1,d,col,h);o.visible=false;return (from,to)=>{const w=(to-from)*U-.05;o.visible=w>.02;if(o.visible){o.scale.x=w;o.position.x=X0+from*U+w/2}return o}};
+ const jobs=r.jobs.map(j=>({...j,bar:stretch(Z[j.by],.85,j.who==='A'?C.blue:C.purple,.36),box:g.slab(0,-3,j.len===SHORT?.42:1.2,.9,j.who==='A'?C.blue:C.purple,.4)})),wait=stretch(WZ,.6,C.gold,.3);
+ return {end:r.end,result:r,delay:Math.max(260,Math.min(520,9000/r.end)),time:n=>n+' s',draw(t){
+  let x=-2.9;const started=t>=b.start&&t>=b.at;
+  for(const j of jobs){
+   const w=j.len===SHORT?.42:1.2,queued=t===0?j.at===0:j.at<=t&&j.start>=t&&!(j.start===t&&t>0);
+   j.box.visible=queued;if(queued){j.box.position.x=x+w/2;x+=w+.12}
+   j.bar(j.start,Math.max(j.start,Math.min(t,j.start+j.len)));
   }
-  ui.out({wait:r.wait,soon:r.soon,done:r.done});onSent({...cfg},r);
- }
- const cycle={burst:['short','long'],line:['one','turns'],reserved:[0,1]},names={burst:'Customer A',line:'The line',reserved:'Worker 3'};
- for(const key in hit){
-  if(s.lock===key&&!open)continue;
-  g.button(...hit[key],names[key],()=>{const c=cycle[key];cfg[key]=c[(c.indexOf(cfg[key])+1)%2];clear();paint();preview();onChange({...cfg});if(key==='reserved')g.hop(mine)});
- }
- set({});
- return {set,run};
+  wait(b.at,Math.max(b.at,Math.min(t,b.start))).m.color.set(started?r.soon?C.green:C.red:C.gold);
+  const end=t===r.end;
+  return {ok:r.soon,caption:!t?A+' sends '+(c.burst==='short'?'12 short jobs':'5 long jobs')+'. One second later, '+B+' sends one short job.'
+   :end?B+' waited '+r.wait+' s. '+(r.soon?'The pile from '+A+' did not hold it up.':c.line==='one'&&c.burst==='short'?'The whole pile from '+A+' was served first.':'Long jobs held the workers, and a running job is not interrupted.')
+   :t<b.start?B+' has waited '+Math.max(0,t-b.at)+' s so far.':t<b.start+b.len?'A worker is free for '+B+' after '+r.wait+' s.':B+' is done. '+A+'’s other jobs go on.'};
+ }};
 }

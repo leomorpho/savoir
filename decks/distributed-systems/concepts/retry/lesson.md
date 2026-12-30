@@ -4,7 +4,7 @@ A **retry** sends a failed call again. One layer of retries saves orders. Severa
 
 ## One retry saves the order
 
-The database drops one call, and nobody tries again. Send an order: it is lost. Each block is one call, green if it worked and red if it failed. Tap Billing to give it more tries, then send again.
+The database drops one call, and nobody tries again. Send an order: it is lost. Each block is one call, green if it worked and red if it failed. Give Billing more tries, then send again.
 
 ![Interactive model: an order goes from Website to Orders to Billing to Database. Each call is a block, green if it worked and red if it failed. You set how often each service tries, and whether the database is healthy, drops one call or is down.](lab:one)
 
@@ -14,7 +14,7 @@ Now the database is down and every service tries 3 times. Guess how many calls t
 
 ![Interactive model: the same chain with 3 tries in each service and the database down. The calls pile up as 1, 3, 9 and 27. With only one service retrying, the database gets 3.](lab:storm)
 
-Each try repeats all the tries below it: 3 × 3 × 3 = 27. This is a **retry storm**. Tap services until only one retries, and the database gets 3.
+Each try repeats all the tries below it: 3 × 3 × 3 = 27. This is a **retry storm**. Set the tries so that only one service retries, and the database gets 3.
 
 ## A retry repeats everything below it
 
