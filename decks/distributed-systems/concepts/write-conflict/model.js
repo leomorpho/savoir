@@ -31,89 +31,49 @@ export const figures={
  same:{merge:'item',same:true,skew:-1,first:0},
 };
 export const button='Edit, then reconnect';
-export function result(r,s,opts,span){
- if(!r)return span('dim','Tap a clock, the edits or the merge rule');
- if(!r.done)return span('','The regions are cut off');
- return r.lost.length?span('bad','✗ Region '+NAMES[r.lost[0]]+'’s change is gone')
-  :span('good',r.asks?'✓ Nothing lost: asks about the '+r.asks:'✓ Both changes are in the cart');
-}
+import {steps,choices,editable,toggle,place} from '../../../../cards/steps.js';
+export const settings=(s,o)=>editable([
+ choices('merge','Merge rule',{latest:'Latest wins',both:'Keep both',item:'Item by item'}),
+ toggle('same','Edits','Two items','Same item'),
+ ['skew','Fast clock',[[-1,'None'],[0,'Region A'],[1,'Region B']]]
+],s.fixed,o);
 const time=m=>'12:'+String(m).padStart(2,'0');
-export function board(g,ui,s,{onChange=()=>{}}={}){
- const cfg={merge:s.merge,same:s.same,skew:s.skew,first:s.first},SX=[-3.4,3.4],CZ=-1.5,MZ=1.2,PALE=C.pale,GREY=C.mute;
- const racks=SX.map(x=>g.rack(x,-3.6,PALE,{n:1}));
- const wire=g.link([-2.3,-3.6],[2.3,-3.6],C.dark,.16),wall=g.box(g.group(0,0,-3.6),.18,1.1,1,.05,g.mat(C.dark),0,.55,0);
- SX.forEach(x=>g.slab(x,CZ,2.8,1.7));g.slab(0,MZ,4.4,1.7,C.steel);
- const heads=SX.map((x,i)=>g.label('',x,2.55,-3.6,'')),carts=SX.map(x=>g.label('',x,.1,-.25,'')),merged=g.label('',0,.1,2.45,'');
- const clocks=SX.map((x,i)=>{const d=g.disc(i?4.35:-4.35,.75,.9,.55,.16,C.white);d.rotation.x=Math.PI/2-.35;
-  const hand=g.group(0,.2,0,d);g.box(hand,.09,.06,.42,.02,g.mat(C.dark),0,0,-.18);d.hand=hand;return d});
- const clockPills=[0,1].map(i=>g.label('',i?3.95:-3.95,0,2.4,''));
- const editPill=g.label('',-1.7,0,4.45,''),rulePill=g.label('',1.1,0,4.45,'');
- let id=0,made=[];
- const changes=i=>cfg.same?{milk:i?3:2}:{milk:1,[i?'eggs':'bread']:1};
- const words=c=>['milk'+(c.milk>1?' ×'+c.milk:''),c.bread&&'bread',c.eggs&&'eggs'].filter(Boolean).join(', ');
- // a cart is a few things on a tray: milk cartons, a loaf of bread, eggs
- function items(c,x,z,red){
-  const out=[],add=(dx,dz,draw)=>{const o=g.group(x+dx,.22,z+dz),m=g.mat(red||C.white);draw(o,m);o.m=m;made.push(o);out.push(o);return o};
-  for(let k=0;k<(c.milk||0);k++)add(-.85+k*.46,-.25,(o,m)=>{g.box(o,.36,.62,.36,.07,m,0,.31,0);g.box(o,.18,.12,.18,.03,g.mat(C.blue),0,.68,0)});
-  if(c.bread)add(.55,-.45,(o,m)=>{m.color.set(red||GREY);g.box(o,.82,.36,.48,.17,m,0,.18,0)});
-  if(c.eggs)add(.55,.35,(o,m)=>{m.color.set(red||PALE);for(const d of [-.34,0,.34]){const e=g.ball(d,.17,0,C.white,.17);e.children[0].material=m;o.add(e)}});
-  return out;
+export function timeline(g,c){
+ const r=combine(c),x=i=>i?2.75:-2.75,top=-2.6,low=2.9,w=r.winner,l=1-w;
+ const region=i=>'<b class="'+'ab'[i]+'">'+NAMES[i]+'</b>',events=[];
+ for(const i of [0,1])g.slab(x(i),top,4.3,2.1,i?C.lilac:C.pale);
+ const names=[0,1].map(i=>g.label(NAMES[i],x(i),0,-.75,i?'id b':'id a'));
+ g.slab(0,low,7.4,2.1,C.mist);g.label('Merged cart',0,0,4.8);
+ // every thing in a cart is one object, so it can be carried down or thrown out
+ const milk=(px,z)=>{const o=g.group(px,.22,z),m=o.m=g.mat(C.white);g.box(o,.4,.66,.4,.07,m,0,.33,0);g.box(o,.2,.13,.2,.03,g.mat(C.blue),0,.72,0);o.scale.setScalar(1.3);return o};
+ const bread=(px,z)=>{const o=g.group(px,.22,z),m=o.m=g.mat(C.gold);g.box(o,.95,.42,.55,.18,m,0,.21,0);o.scale.setScalar(1.3);return o};
+ const eggs=(px,z)=>{const o=g.group(px,.22,z),m=o.m=g.mat(C.white);for(const d of [-.36,0,.36]){const e=g.ball(d,.2,0,C.white,.2);e.children[0].material=m;o.add(e)}o.scale.setScalar(1.3);return o};
+ const carts=[0,1].map(i=>[milk(x(i)-1.3,top)]);
+ const carry=(list,dx,animate)=>list.forEach(o=>place(g,o,o.position.x+dx,.22,low,animate));
+ for(const i of [c.first,1-c.first])events.push(a=>{
+  const cart=carts[i],n=i?2:1;
+  if(c.same)for(let k=1;k<=n;k++)cart.push(milk(x(i)-1.3+k*.62,top));
+  else cart.push((i?eggs:bread)(x(i)+.9,top));
+  if(a)g.hop(cart.at(-1));
+  names[i].set(NAMES[i]+' · '+time(r.stamp[i]));
+  return 'Region '+region(i)+(c.same?' changes the milk to '+(n+1):' adds '+(i?'eggs':'bread'))+'. Its '+(c.skew===i?'fast clock':'clock')+' stamps '+time(r.stamp[i])+'.';
+ });
+ events.push(()=>{g.link([-.55,top],[.55,top],C.steel,.24);return 'The regions reconnect and compare their carts.'});
+ if(c.merge==='latest'){
+  events.push(a=>{carry(carts[w],-x(w),a);return 'The newest stamp is '+time(r.stamp[w])+', so the cart from '+region(w)+' wins.'});
+  events.push(a=>{
+   for(const o of carts[l]){o.m.color.set(C.red);if(a)g.shake(o)}
+   return 'The '+(l===c.first?'':'later ')+'change from '+region(l)+' is thrown away. No error is raised.';
+  });
+ }else if(c.merge==='both'){
+  events.push(a=>{for(const i of [0,1])carry(carts[i],(i?1.85:-1.85)-x(i),a);return 'Both carts are kept, side by side.'});
+  events.push(()=>'Nothing is lost, but someone must choose between two carts.');
+ }else if(c.same){
+  events.push(a=>{for(const i of [0,1])carry(carts[i],(i?1.85:-1.85)-x(i),a);return 'Both regions changed the same item.'});
+  events.push(()=>'Nothing is lost, but someone must choose: 2 or 3 milk?');
+ }else{
+  events.push(a=>{carry(carts[0],-x(0)-.6,a);return 'The milk is the same in both carts. The bread is new.'});
+  events.push(a=>{carry(carts[1].slice(1),1.2-x(1),a);return 'The eggs are added too. Both changes survive, and nobody is asked.'});
  }
- function paint(){
-  clocks.forEach((d,i)=>{const on=cfg.skew===i;d.m.color.set(on?C.blue:C.white);d.hand.rotation.y=on?-2.1:0;
-   clockPills[i].set(NAMES[i]+'’s clock<i>'+(on?'10 min fast':'is right')+'</i>','pill btn'+(on?' blue':''))});
-  editPill.set('Edits<i>'+(cfg.same?'same item':'two items')+'</i>','pill btn'+(cfg.same?' blue':''));
-  rulePill.set('Merge<i>'+{latest:'latest wins',both:'keep both, ask',item:'item by item'}[cfg.merge]+'</i>','pill btn blue');
- }
- function clear(){
-  id++;made.forEach(g.remove);made=[];ui.out(null);wall.visible=true;wire.visible=false;
-  heads.forEach((h,i)=>h.set('Region '+NAMES[i]+'<i>edits '+(cfg.first===i?'first':'second')+'</i>','pill'));
-  carts.forEach((l,i)=>{l.set('milk','');l.at(SX[i],.1,-.25);items({milk:1},SX[i],CZ)});merged.set('Merged cart','');
- }
- function set(c){for(const k of ['merge','same','skew'])if(k in c)cfg[k]=c[k];paint();clear()}
- async function run(){
-  clear();
-  const me=id,r=combine(cfg),live=()=>me===id,own=[];
-  ui.out({});
-  // the two edits, one after the other
-  made.forEach(g.remove);made=[];
-  SX.forEach((x,i)=>own[i]=items({milk:1},x,CZ));
-  for(const i of [cfg.first,1-cfg.first]){
-   await g.wait(350);if(!live())return;
-   own[i].forEach(g.remove);own[i]=items(changes(i),SX[i],CZ);own[i].forEach(o=>g.hop(o));
-   carts[i].set(words(changes(i)),'');
-   heads[i].set('Region '+NAMES[i]+'<i>saved at '+time(r.stamp[i])+'</i>','pill');
-   await g.wait(650);if(!live())return;
-  }
-  wall.visible=false;wire.visible=true;await g.wait(400);if(!live())return;
-  const fly=async(list,dx,ms=700,from=list.length&&list[0].position.x<0?0:1)=>{carts[from].set('','none');await Promise.all(list.map(o=>g.move(o,[o.position.x+dx,o.position.y,o.position.z+MZ-CZ],ms,1)))};
-  if(cfg.merge==='latest'){
-   const w=r.winner,l=1-w;
-   merged.set('newest: '+time(r.stamp[w]),'');
-   await fly(own[w],-SX[w]);if(!live())return;
-   merged.set(words(changes(w)),'');
-   own[l].forEach(o=>o.children.forEach(m=>m.material===o.m&&o.m.color.set(C.red)));
-   carts[l].set('thrown away','pill bad');carts[l].at(SX[l],1,CZ);await Promise.all(own[l].map(o=>g.shake(o)));if(!live())return;
-   await Promise.all(own[l].map(o=>g.move(o,[o.position.x*1.15,-1.4,o.position.z+1],600,.8)));own[l].forEach(o=>o.visible=false);
-  }else if(cfg.merge==='both'){
-   for(const i of [0,1]){await fly(own[i],-SX[i]+(i?1.15:-1.15)*(cfg.same?1:.9));if(!live())return}
-   merged.set('Which cart? Ask','pill');
-  }else if(cfg.same){
-   for(const i of [0,1]){await fly(own[i],-SX[i]+(i?1.15:-.75));if(!live())return}
-   merged.set('milk ×2 or ×3? Ask','pill');
-  }else{
-   await fly(own[0],-SX[0]);if(!live())return;
-   // the second milk is the same milk: only the new item is added
-   own[1][0].visible=false;await fly(own[1].slice(1),-SX[1]);if(!live())return;
-   merged.set('milk, bread, eggs','pill');
-  }
-  await g.wait(250);if(!live())return;
-  ui.out({done:true,lost:r.lost,asks:r.asks});
- }
- const change=thing=>{paint();clear();onChange({...cfg});g.hop(thing)};
- [0,1].forEach(i=>g.button(i?3.95:-3.95,.5,1.7,2.4,2.6,NAMES[i]+'’s clock',()=>{cfg.skew=cfg.skew===i?-1:i;change(clocks[i])}));
- g.button(-1.7,.2,4.45,2.5,1.6,'Edits',()=>{cfg.same=!cfg.same;change(racks[0])});
- g.button(1.1,.2,4.45,2.7,1.6,'Merge rule',()=>{const m=['latest','both','item'];cfg.merge=m[(m.indexOf(cfg.merge)+1)%3];change(racks[1])});
- set({});
- return {set,run};
+ return steps(r,!r.lost.length,'Both carts hold one milk. The regions are cut off from each other.',events,1000);
 }

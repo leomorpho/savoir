@@ -6,7 +6,7 @@ A **worker** is a process doing a job. A **heartbeat** is its repeated message "
 
 A dead worker sends nothing, not even "I died". So whoever hands out jobs sets a limit: after this much silence, give the job to another worker.
 
-A frozen process, or a broken network link, is just as silent. It can wake up, not knowing it was replaced, and then two workers do one job. Start the job here, then tap the monitor to make it wait longer.
+A frozen process, or a broken network link, is just as silent. It can wake up, not knowing it was replaced, and then two workers do one job. Run the job, then increase the timeout and compare.
 
 ![Interactive model: worker A pauses, the monitor counts the silence and starts worker B, and A wakes up and works too. You set how long the monitor waits, what happens to A, and where B starts.](lab:pause)
 

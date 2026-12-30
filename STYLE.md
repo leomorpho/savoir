@@ -48,12 +48,25 @@ Nobody can judge the size of a card in advance. Make a good guess, then let the 
 Use Line for shared diagrams. Keep the background plain and give objects a thin ink outline. Use depth where it clarifies position or movement. Keep controls visually distinct from labels in light and dark mode.
 
 - Green worked. Red failed. White is waiting. Amber is too many. Blue is a setting you can change. Colours have no other meaning. When two people or items must be told apart, give each its own colour, such as purple and cyan.
-- Put settings below the board with an icon and a name. Show short choices side by side, with the current choice pressed. For longer lists, show the current value and one dot per choice. Moving one changes something on the board at once, before any run. Tap a thing on the board itself only when the thing *is* the setting; it then carries a small turning arrow. A label must never look like a button.
+- New and reworked models use the timeline (below). In the older models, put settings below the board with an icon and a name. Show short choices side by side, with the current choice pressed. For longer lists, show the current value and one dot per choice. Moving one changes something on the board at once, before any run. Tap a thing on the board itself only when the thing *is* the setting; it then carries a small turning arrow. A label must never look like a button.
 - Show the cause, not a word for it: things move, pile up, fall off or get lost. Anonymous cubes and boxes of text teach nothing.
 - Use a thing or an icon instead of a word when nobody has to guess: a clock, a lock, a flag. For an idea that no icon clearly shows, keep the word.
 - Keep words to a minimum: about six labels, one to four words each. Put them clear of objects, or they vanish in dark mode.
 - The result line says what happened in this run. A ✓ never stands before something that reads as a failure, unless the task asked for that failure.
 - It has to work on a small phone, in light and dark mode.
+
+## The timeline
+
+The approved layout for hands-on models. Settings are named dropdowns above the scene. Below it sit one play button, a slider over the steps, and one caption.
+
+- `model.js` exports `settings(s, opts)` and `timeline(g, c, opts)` in place of `board` and `result`. The rules, tasks and figures stay as they are.
+- `steps(result, ok, first caption, events)` in `cards/steps.js` takes one function per step. Each changes the scene and returns its caption. The last caption is the verdict.
+- A step gets `animate`. When it is false, put things straight where they end up. The slider rebuilds the scene from the start, so a step never relies on an earlier animation having played.
+- Captions say what happened and why, in one or two short sentences. The first one says what to watch.
+- Put labels on the plain background. Pale letters vanish on a pale slab in dark mode, and tall things hide what stands behind them.
+- Hide a setting that the task fixes: `editable(fields, locked, opts)`.
+
+Copy `decks/distributed-systems/concepts/write-conflict`.
 
 ## The parts to build from
 
@@ -66,7 +79,8 @@ Look here before you draw something. What only one card needs stays in that card
 | `cards/stage.js` | the board: camera, clock, movement (`move`, `hop`, `shake`, `tint`), basic shapes (`slab`, `rack`, `person`, `ball`, `disc`, `link`) and `label` |
 | `cards/parts.js` | props: `brick`, `tile`, `database`, `page`, `clock`, `flag`, `padlock`, `cross`, `meter`, and `badge` for an icon on the board |
 | `cards/icons.js` | the icon set. `icons` in a deck's `deck.js` says which lever name gets which icon |
-| `cards/act.js` | `staged`, the engine of most models: levers, one run at a time, a clean board after each change, and a small pop of whatever a lever changed |
+| `cards/timeline.js`, `cards/steps.js` | dropdowns, playback and the steps of a timeline model |
+| `cards/act.js` | `staged`, the engine of the older models: levers, one run at a time, a clean board after each change, and a small pop of whatever a lever changed |
 | `cards/levers.js` | the levers alone, for a board with its own engine |
 
 A model never writes a colour as a number. It uses a name from `C`, such as `C.blue` or `C.mute`, so that one change in `theme.js` reaches every card.
@@ -116,7 +130,7 @@ When the model is written, the concept moves to `interactive/1` and keeps its ex
 ## Adding or changing a concept
 
 1. Write `lesson.md` and `exercises.json`. Read them without a model: if they make no sense, the concept is not ready.
-2. Write `model.js`. Copy `decks/distributed-systems/concepts/pull-work` for a model with a few settings: `cards/act.js` handles the settings, the run and the cleaning up. `health-check` in the same deck is a richer one.
+2. Write `model.js` as a timeline. Copy `decks/distributed-systems/concepts/write-conflict`.
 3. Add the model to the deck's `deck.js`, and the concept to `concepts` in its `deck.json`, in the order it should be learned, and to one subject in `subjects`.
 4. After any change to JavaScript, raise `version` in the `deck.json` of every deck it affects. A change in `cards/` affects all of them. A running Anki keeps the script it already loaded.
 5. While you work on one card, `python decks/<deck>/checks/cards.py play:<concept>` plays only that one. At the end run `./check.sh <deck>`, then look at the screenshots in `build/<deck>/`, light and dark. The checks do not see an ugly or confusing card.

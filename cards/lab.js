@@ -1,4 +1,5 @@
 // A hands-on model inside a card: the board and its one button. Everything stays touchable at all times.
+import {timeline} from './timeline.js';
 import * as deck from '#deck';
 import {rng} from './rng.js';
 import {icon} from './icons.js';
@@ -13,6 +14,7 @@ const span=(c,t)=>'<span class="'+c+'">'+t+'</span>';
 // Build board and controls into host.
 export function open(host,g,m,s,opts){
  const M=deck.models[m],box=host.querySelector('.labctl');
+ if(M.timeline)return timeline(host,g,M,s,opts);
  box.innerHTML='<div></div><div class="labout" role="status"></div><button class="labgo tappable">'+icon('play')+M.button+'</button>'+(opts.note?'<div class="labnote">'+opts.note+'</div>':'');
  const out=box.querySelector('.labout');
  // The board is cut to what the scene needs. An engine calls look() for every setting it can show; a run may go a little further, or say how much: `room`, a part of the board's height.

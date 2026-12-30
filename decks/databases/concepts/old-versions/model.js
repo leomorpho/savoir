@@ -37,78 +37,50 @@ export const tasks={
 };
 export const figures={lunch:{reader:'open',clean:'rare',limit:false,who:'analyst'}};
 export const button='Run the updates';
-export function result(r,s,opts,span){
- if(!r)return span('dim','Tap the reader, the clock or the cleaner');
- return (r.cut?span(s.who==='job'?'many':'',s.who==='job'?'Export cut off halfway':'Idle session ended'):'')
-  +(r.left===undefined?'':span(r.left>SMALL||r.peak>SMALL?'bad':'good',r.left>SMALL?'✗ '+r.left+' old copies stuck':r.peak>SMALL?'✗ Grew to '+r.peak+' old copies':'✓ Stays small'));
-}
-export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
- const cfg={reader:s.reader,clean:s.clean,limit:s.limit,who:s.who},fixed=k=>(s.fixed||[]).includes(k)&&!open;
- const X=[-1.1,1.2,3.5],Z=-1.5,H=.55,OLD=C.mute,SEEN=C.blue;
- let id=0,blocks=[],stacks=[];
- g.slab(1.2,Z,7.3,2.6,C.grey);
- const person=g.person(-3.9,Z,C.steel);
- const clock=g.disc(-3.3,0,2.4,.7,.2,C.white);g.box(clock,.1,.08,.55,.03,g.mat(C.dark),0,.27,-.2);g.box(clock,.4,.08,.1,.03,g.mat(C.dark),.15,.27,0);
- const broom=g.group(3.2,0,2.4),wood=g.mat(C.dark);g.box(broom,.5,.55,1.3,.12,g.mat(C.sky),0,.32,0);g.box(broom,1.5,.14,.14,.06,wood,.7,.85,0).rotation.z=.55;
- const count=g.label('',1.2,3.6,Z,'num');
- const pills={reader:g.label('',-3.6,2.55,Z,''),limit:g.label('',-3.3,0,4.2,''),clean:g.label('',3.2,0,4.2,'')};
- let cut=false;
- function paint(){
-  const job=cfg.who==='job',on=cfg.reader==='open';
-  const cls=(k,blue)=>'pill '+(fixed(k)?'off':'btn'+(blue?' blue':''));
-  pills.reader.set((job?'Export job':'Analyst')+'<i>'+(cut?'cut off':on?'keeps its view':job?'small batches':'reads, then ends')+'</i>',cls('reader',on&&!cut));
-  pills.limit.set('Idle limit<i>'+(cfg.limit?'on':'off')+(fixed('limit')?', fixed':'')+'</i>',cls('limit',cfg.limit));
-  pills.clean.set('Cleaner runs<i>'+(cfg.clean==='often'?'often':'rarely')+'</i>',cls('clean',cfg.clean==='often'));
-  person.m.color.set(on&&!cut?C.blue:C.steel);
+import {steps,choices,toggle,editable,place} from '../../../../cards/steps.js';
+import {database} from '../../../../cards/parts.js';
+export const settings=(s,o)=>editable([
+ choices('reader','Reader',{open:'Stays open',short:'Closes'}),
+ choices('clean','Cleanup',{rare:'At the end',often:'Each write'}),
+ toggle('limit','Idle timeout','Off','On')
+],s.fixed,o);
+export function timeline(g,c){
+ const r=simulate(c),reader=g.person(-3.9,-2,C.blue);
+ g.label(c.who==='job'?'Export':'Analyst',-3.9,0,-.3);
+ const store=database(g,0,-2,C.sky);
+ g.label('Rows',0,0,-.3);
+ const bins=[0,1,2].map(i=>{
+  const x=(i-1)*3;
+  g.slab(x,2.5,2.4,1.7,C.mist);
+  g.label(String(i+1),x,0,4.2,'id');
+  return [];
+ });
+ const count=g.label('',3.6,0,-2);
+ function update(){
+  count.set(bins.reduce((n,b)=>n+b.length,0)+' old');
  }
- function version(row,colour){
-  const m=g.mat(colour),o=g.group(X[row],.22+stacks[row].length*H,Z);o.m=m;g.box(o,1.9,H-.07,1.6,.08,m,0,H/2,0);stacks[row].push(o);blocks.push(o);return o;
+ function add(row,late,a){
+  const pile=bins[row],d=g.disc(0,1,-2,.75,.26,late&&held?C.gold:C.mute);
+  place(g,d,(row-1)*3,.25+pile.length*.32,2.5,a);pile.push(d);update();
  }
- // lower the blocks above a gap
- const settle=ms=>Promise.all(stacks.flatMap((st,row)=>st.map((o,k)=>g.move(o,[X[row],.22+k*H,Z],ms))));
- function fill(){
-  blocks.forEach(g.remove);blocks=[];stacks=[[],[],[]];
-  const old=[0,1,2].map(row=>row<2?version(row,OLD):null);
-  const live=[0,1,2].map(row=>version(row,C.white));
-  return {old,live};
- }
- let now;
- function clear(){id++;cut=false;now=fill();count.set('2 old copies','num');broom.position.set(3.2,0,2.4);ui.out(null)}
- function set(c){Object.assign(cfg,c);clear();paint()}
- async function run(){
-  clear();paint();
-  const me=id,c={...cfg},r=simulate(c),ok=()=>me===id,dead=[now.old[0],now.old[1]],map=new Map(),live=now.live;
-  if(c.reader==='open'){await Promise.all(live.map(o=>{o.seen=true;return g.tint(o.m,SEEN,350)}));if(!ok())return}
-  else{await g.hop(person);if(!ok())return}
-  for(const e of r.ev){
-   if(e.t==='update'){
-    const row=e.d.row,under=live[row];map.set(e.d,under);dead.push(under);
-    if(!under.seen)g.tint(under.m,OLD,200);
-    const o=version(row,C.white);live[row]=o;o.position.y+=1.4;await g.move(o,[X[row],o.position.y-1.4,Z],230);if(!ok())return;
-    count.set(e.count+' old copies','num'+(e.count>SMALL?' many':''));
-   }else if(e.t==='cut'){
-    cut=true;paint();await g.shake(person);if(!ok())return;
-    await Promise.all(dead.filter(o=>o.seen).map(o=>g.tint(o.m,OLD,200)));if(!ok())return;
-    ui.out({cut:true});
-   }else{
-    await g.move(broom,[-1.9,0,Z+1.5],c.clean==='often'?150:450);if(!ok())return;
-    await g.move(broom,[4.3,0,Z+1.5],c.clean==='often'?260:900);if(!ok())return;
-    const gone=e.gone.map(d=>map.get(d)||now.old[d.row]);
-    await Promise.all(gone.map(o=>g.move(o,[o.position.x,o.position.y,Z+2.6],170,.6)));if(!ok())return;
-    gone.forEach(o=>{g.remove(o);stacks.forEach(st=>{const k=st.indexOf(o);if(k>=0)st.splice(k,1)});dead.splice(dead.indexOf(o),1)});
-    await settle(120);if(!ok())return;
-    count.set(e.kept.length+' old cop'+(e.kept.length===1?'y':'ies'),'num'+(e.kept.length>SMALL?' many':''));
-   }
+ let held=c.reader==='open';
+ reader.m.color.set(held?C.blue:C.mute);
+ add(0,false,false);add(1,false,false);
+ const events=r.ev.map(e=>a=>{
+  if(e.t==='update'){
+   add(e.d.row,true,a);if(a)g.hop(store);
+   return 'Updating row '+(e.d.row+1)+' leaves its previous version behind.';
   }
-  if(r.stuck){await Promise.all(dead.map(o=>g.tint(o.m,C.red,300)));if(!ok())return;await g.shake(person);if(!ok())return}
-  await g.move(broom,[3.2,0,2.4],250);if(!ok())return;
-  ui.out(r);onSent({...c},r);
- }
- const flip={reader:['open','short'],clean:['rare','often'],limit:[false,true]};
- const tap=(k,x,y,z,w,h,label,o)=>{if(fixed(k))return;g.button(x,y,z,w,h,label,()=>{cfg[k]=flip[k][cfg[k]===flip[k][0]?1:0];clear();paint();onChange({...cfg});g.hop(o)})};
- tap('reader',-3.8,1.4,Z,2.4,3.6,'Reader',person);
- tap('limit',-3.3,.2,2.9,3.2,2.8,'Idle limit',clock);
- tap('clean',3.2,.2,2.9,3.2,2.8,'Cleaner',broom);
- set({});
- return {set,run};
+  if(e.t==='cut'){
+   held=false;reader.m.color.set(C.off);bins.flat().forEach(d=>d.m.color.set(C.mute));
+   return r.unfinished?'The timeout interrupts a live export.':'The timeout releases the idle view.';
+  }
+  for(const d of e.gone)g.remove(bins[d.row].shift());
+  bins.forEach(p=>p.forEach((d,i)=>d.position.y=.25+i*.32));update();
+  return 'Cleanup removed '+e.gone.length+'. '+(held?'The open view protects newer copies.':'No reader needs the old versions.');
+ });
+ events.push(()=>r.unfinished?'The timeout cut the export short. '+r.left+' old copies remain.':
+  r.left?'The open view still protects '+r.left+' old copies. Cleanup cannot free them.':
+  'Cleanup freed every old copy. The peak was '+r.peak+' before cleanup.');
+ return steps(r,!r.unfinished&&r.peak<=SMALL,'Two old copies predate this view. Watch which copies survive cleanup.',events,550);
 }

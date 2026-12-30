@@ -35,93 +35,43 @@ export const tasks={
 };
 export const figures={twice:{when:'between',view:'each',reads:'two',from:'A'}};
 export const button='Run the report';
-export function result(r,s,opts,span){
- if(!r)return span('dim','Tap the clock, the arrow or the report');
- return (r.waits?span('','Transfer had to wait'):'')
-  +(r.total===undefined?'':span(r.total===2*START?'good':'bad',r.total===2*START?'✓ Total '+r.total+', as it should be':'✗ Total '+r.total+': '+(r.total>2*START?'counted twice':'money missing')));
-}
-const next={when:['before','between','after'],view:['each','one','lock'],reads:['two','one'],from:['A','B']};
-const text={when:{before:'before report',between:'between reads',after:'after report'},view:{each:'newest each read',one:'one moment',lock:'locks both first'},
- reads:{two:'two queries',one:'one query'}};
-export function board(g,ui,s,{onChange=()=>{},onSent=()=>{},open=false}={}){
- const cfg={when:s.when,view:s.view,reads:s.reads,from:s.from},fixed=k=>(s.fixed||[]).includes(k)&&!open;
- const X=[-3.4,3.4],Z=-3,SZ=-.4,TZ=2.7,SX=[-1.05,1.05];
- let id=0,extra=[],coins=[[],[]];
- X.forEach(x=>g.slab(x,Z,2.3,1.9,C.grey));g.slab(0,SZ,4.2,2,C.mist);
- const coin=(x,y,z,c=C.sky)=>{const d=g.disc(x,y,z,.6,.2,c);return d};
- const at=(i,k)=>[X[i],.22+k*.23,Z];
- const arrow=g.group(0,.2,Z),am=g.mat(C.mute);g.box(arrow,1.6,.26,.3,.1,am,0,.15,0);
- const head=[-1,1].map(d=>{const h=g.box(arrow,.75,.26,.3,.1,am,0,.15,d*.22);h.rotation.y=d*.65;return h});
- const clock=g.disc(-3.7,0,TZ,.65,.2,C.white);g.box(clock,.1,.08,.5,.03,g.mat(C.dark),0,.27,-.18);g.box(clock,.36,.08,.1,.03,g.mat(C.dark),.13,.27,0);
- const who=g.person(3.7,TZ-.3,C.mute);
- const acct=[0,1].map(i=>g.label('',X[i],2.45,Z,'num'));
- const pills={from:g.label('',0,1.9,Z,''),when:g.label('',-3.4,0,4.5,''),view:g.label('',3.5,0,4.2,''),reads:g.label('',0,0,1.6,'')};
- let total='';
- const name=i=>i?'checking':'savings';
- function paint(){
-  const i=cfg.from==='A'?0:1;
-  head.forEach((h,k)=>h.position.x=(i?-1:1)*.62);head.forEach((h,k)=>h.rotation.y=(k?1:-1)*(i?-.65:.65));
-  const cls=(k,on)=>'pill '+(fixed(k)?'off':'btn'+(on?' blue':''));
-  pills.from.set('Transfer<i>to '+name(1-i)+'</i>',cls('from'));
-  pills.when.set('Transfer runs<i>'+text.when[cfg.when]+'</i>',cls('when'));
-  pills.view.set('Report sees<i>'+text.view[cfg.view]+'</i>',cls('view',cfg.view!=='each'));
-  pills.reads.set('Report: '+text.reads[cfg.reads]+(total?'<i>'+total+'</i>':''),cls('reads'));
- }
- const count=(i,n)=>acct[i].set((i?'Checking ':'Savings ')+n,'num');
- function clear(){
-  id++;extra.forEach(g.remove);extra=[];coins.flat().forEach(g.remove);total='';
-  coins=[0,1].map(i=>Array.from({length:START},(_,k)=>coin(...at(i,k))));[0,1].forEach(i=>count(i,START));ui.out(null);
- }
- function set(c){Object.assign(cfg,c);clear();paint()}
- async function run(){
-  clear();paint();
-  const me=id,c={...cfg},r=report(c),ok=()=>me===id,i=c.from==='A'?0:1,j=1-i;
-  const move=async()=>{
-   for(let k=0;k<AMT;k++){const d=coins[i].pop();coins[j].push(d);await g.move(d,at(j,coins[j].length-1),420,2);if(!ok())return}
-   [0,1].forEach(n=>count(n,r.after[n]));
-  };
-  // a read copies what one account holds onto the report sheet
-  const read=async n=>{
-   const z=c.view==='one'?Z+1.45:Z;   // one view: read from the picture taken at the start
-   await Promise.all(Array.from({length:r.seen[n]},async(_,k)=>{
-    const d=coin(X[n],.22+k*.23,z,C.white);extra.push(d);await g.wait(k*45);if(ok())await g.move(d,[SX[n],.22+k*.23,SZ],520,1.4);
-   }));
-  };
-  if(c.view==='lock')[0,1].forEach(n=>{const p=g.group(X[n]+(n?-.85:.85),.22,Z+.75),d=g.mat(C.dark);g.box(p,.6,.46,.32,.1,g.mat(C.blue),0,.23,0);for(const x of [-.16,.16])g.box(p,.1,.34,.1,.04,d,x,.58,0);g.box(p,.42,.1,.1,.04,d,0,.75,0);extra.push(p);g.hop(p)});
-  await g.wait(350);if(!ok())return;
-  if(c.when==='before'){await move();if(!ok())return;await g.wait(350);if(!ok())return}
-  const during=c.when==='between';
-  if(c.view==='one'){
-   for(const n of [0,1])for(let k=0;k<r.seen[n];k++){const d=coin(X[n],.22+k*.23,Z+1.45,C.grey);d.m.transparent=true;d.m.opacity=.75;d.kept=true;extra.push(d);g.hop(d)}
-   await g.wait(500);if(!ok())return;
+import {steps,choices,editable,place} from '../../../../cards/steps.js';
+export const settings=(s,o)=>editable([
+ choices('when','Transfer',{before:'Before',between:'Between',after:'After'}),
+ choices('from','Sender',{A:'Account A',B:'Account B'}),
+ choices('view','View',{each:'Newest',one:'Snapshot',lock:'Lock both'}),
+ choices('reads','Queries',{two:'Two',one:'One'})
+],s.fixed,o);
+export function timeline(g,c){
+ const r=report(c),x=i=>i?2.6:-2.6,events=[];
+ const accounts=[0,1].map(i=>{
+  g.label(i?'B':'A',x(i),0,-.35,i?'id b':'id a');
+  g.slab(x(i),-2,3.7,2,i?C.lilac:C.pale);
+  g.slab(x(i),3.3,3.7,2,C.mist);
+  return Array.from({length:START},(_,j)=>g.disc(x(i),.24+j*.19,-2,.76,.17,C.gold));
+ });
+ g.label('Report',0,0,3.3);
+ const transfer=animate=>{
+  const a=+(c.from==='B');
+  for(let j=0;j<AMT;j++)place(g,accounts[a].pop(),x(1-a),.24+(START+j)*.19,-2,animate);
+  return 'Both balances change together. The bank still holds 10 coins.';
+ };
+ const read=(i,animate)=>{
+  for(let j=0;j<r.seen[i];j++){
+   const disc=g.disc(x(i),1,-2,.76,.17,C.sky);
+   place(g,disc,x(i),.24+j*.19,3.3,animate);
   }
-  if(c.reads==='one'){
-   const both=Promise.all([read(0),read(1)]);
-   if(during&&!r.waits)await move();
-   await both;
-  }else{
-   await read(0);if(!ok())return;await g.wait(300);if(!ok())return;
-   if(during&&!r.waits){await move();if(!ok())return;await g.wait(300)}
-   if(!ok())return;
-   if(r.waits){ui.out({waits:true});await Promise.all(coins[i].slice(-AMT).map(g.shake));if(!ok())return}
-   await read(1);
-  }
-  if(!ok())return;
-  if(r.waits&&c.reads==='one'){ui.out({waits:true});await Promise.all(coins[i].slice(-AMT).map(g.shake));if(!ok())return}
-  total=r.seen[0]+' + '+r.seen[1]+' = '+r.total;paint();
-  if(r.total!==2*START)await Promise.all(extra.filter(o=>o.m&&!o.kept).map(o=>g.tint(o.m,C.red)));
-  else await Promise.all(extra.filter(o=>o.m&&!o.kept).map(o=>g.tint(o.m,C.green)));
-  if(!ok())return;
-  await g.wait(250);if(!ok())return;
-  if(c.view==='lock'){extra.filter(o=>!o.m).forEach(g.remove);if(during){await move();if(!ok())return}}
-  if(c.when==='after'){await move();if(!ok())return}
-  ui.out(r);onSent({...c},r);
- }
- const tap=(k,x,y,z,w,h,label,o)=>{if(fixed(k))return;g.button(x,y,z,w,h,label,()=>{cfg[k]=next[k][(next[k].indexOf(cfg[k])+1)%next[k].length];clear();paint();onChange({...cfg});g.hop(o)})};
- tap('from',0,.7,Z,2.6,2,'Transfer direction',arrow);
- tap('when',-3.5,.2,3.4,3,2.6,'Transfer timing',clock);
- tap('view',3.6,.5,3.1,2.8,3,'Report view',who);
- tap('reads',0,.3,.3,4,2.4,'Report queries',g.group());
- set({});
- return {set,run};
+  g.label(String(r.seen[i]),x(i),0,5.2,'id');
+  return 'The report reads '+r.seen[i]+' coins in account <b>'+('AB'[i])+'</b>.';
+ };
+ if(c.when==='before')events.push(transfer);
+ if(c.reads==='one')events.push(a=>{read(0,a);read(1,a);return 'One query captures both balances at once.'});
+ else events.push(a=>read(0,a));
+ if(c.when==='between'&&!r.waits)events.push(transfer);
+ if(c.reads==='two')events.push(a=>read(1,a));
+ if(c.when==='after'||r.waits)events.push(transfer);
+ events.push(()=>r.waits?'The transfer waited for the report. The total is 10.':
+  r.total===10?'The report saw one consistent pair of balances. Total 10.':
+  'The report shows '+r.total+'. It '+(r.total>10?'counted the same two coins twice.':'missed two coins in transit between reads.'));
+ return steps(r,r.total===10,'The top row holds 10 coins. Will the report below agree?',events);
 }

@@ -16,7 +16,7 @@ from cards.play import model_cards_test  # noqa: E402
 build = builder.Deck("distributed-systems")
 
 # check.sh runs these side by side
-PARTS = ("play1", "play2", "play3", "play4", "model1", "model2", "day", "night", "scenes1", "scenes2")
+PARTS = ("play1", "play2", "play3", "play4", "play5", "play6", "play7", "play8", "model1", "model2", "day", "night", "scenes1", "scenes2")
 PART = sys.argv[1] if len(sys.argv) > 1 else ""
 DONE = "()=>{const s=window.DistributedSystems.status();return s.of&&s.played===s.of}"
 
@@ -254,7 +254,7 @@ def scenes_test(new_page, half):
 def main(new_page, cards):
     if PART.startswith("play"):
         one = PART.partition(":")[2]
-        model_cards_test(build, new_page, cards, [False, True], *((0, 1, one) if one else (int(PART[4:]) - 1, 4)))
+        model_cards_test(build, new_page, cards, [False, True], *((0, 1, one) if one else (int(PART[4:]) - 1, 8)))
         return
     if PART in ("", "model1", "model2"):
         model_test(new_page, cards, {"model1": (False,), "model2": (True,)}.get(PART, (False, True)))

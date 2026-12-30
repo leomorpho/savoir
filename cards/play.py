@@ -13,7 +13,7 @@ OUT_CLASH = r"""h=>{const out=h.querySelector('.labout');if(!out)return [];
  const status=[],walker=document.createTreeWalker(out,NodeFilter.SHOW_TEXT);let node;
  while(node=walker.nextNode()){if(!node.textContent.trim())continue;const range=document.createRange();range.selectNodeContents(node);
   for(const rect of range.getClientRects())status.push([node.textContent.trim(),rect])}
- for(const e of h.querySelectorAll('.lever'))status.push(['lever '+e.getAttribute('aria-label'),e.getBoundingClientRect()]);
+ for(const e of h.querySelectorAll('.lever,.settings label,.transport input,.transport button'))status.push([e.getAttribute('aria-label')||e.innerText||e.tagName,e.getBoundingClientRect()]);
  const bad=[];
  for(const e of h.querySelectorAll('.ltag')){if(!e.textContent.trim()||getComputedStyle(e).display==='none')continue;
   const a=e.getBoundingClientRect();for(const [text,b] of status){
@@ -39,8 +39,21 @@ CHOICES = r"""h=>{const bad=[],groups=h.matches('.ctl')?[h]:[...h.querySelectorA
   while(n=w.nextNode()){if(!n.textContent.trim())continue;const range=document.createRange();range.selectNodeContents(n);
    for(const b of range.getClientRects())if(b.left<r.left-1||b.right>r.right+1||b.top<r.top-1||b.bottom>r.bottom+1)bad.push([label,'text outside option',n.textContent.trim()])}
  }}return bad}"""
+# Timeline controls must remain usable and keep their labels separate from each other.
+TIMELINE = r"""h=>{const bad=[],labels=[...h.querySelectorAll('.settings label')],controls=[...h.querySelectorAll('.settings select,.transport input,.transport button')];
+ for(const [i,e] of labels.entries()){const r=e.getBoundingClientRect();if(r.width<80||r.height<40)bad.push(['small setting label',i,r.width,r.height]);
+  for(const q of labels.slice(i+1)){const b=q.getBoundingClientRect();if(Math.min(r.right,b.right)-Math.max(r.left,b.left)>2&&Math.min(r.bottom,b.bottom)-Math.max(r.top,b.top)>2)bad.push(['overlapping setting labels',i])}}
+ for(const [i,e] of controls.entries()){const r=e.getBoundingClientRect(),tag=e.tagName;
+  if(getComputedStyle(e).display==='none'||r.width<(tag==='SELECT'?80:tag==='INPUT'?100:44)||r.height<40)bad.push(['small or hidden timeline control',tag,r.width,r.height]);
+  if(r.left<0||r.right>innerWidth)bad.push(['timeline control outside screen',tag,r.left,r.right]);
+  if(tag==='SELECT'&&e.scrollWidth>e.clientWidth+1)bad.push(['clipped select text',e.innerText]);
+  for(const q of controls.slice(i+1)){const b=q.getBoundingClientRect();if(Math.min(r.right,b.right)-Math.max(r.left,b.left)>2&&Math.min(r.bottom,b.bottom)-Math.max(r.top,b.top)>2)bad.push(['overlapping timeline controls',tag,q.tagName])}}
+ return bad}"""
 # Tap settings at random until the round is solved, or until something was changed and it is not.
-WALK = """([lab,want])=>{const s=window.__mcatState,i=JSON.parse(document.querySelector('#mcat-items').textContent).find(x=>x.id===s.id),t=window[lab].task(i.model,i.task,s.seed);
+WALK = """([lab,want])=>{const s=window.__mcatState,i=JSON.parse(document.querySelector('#mcat-items').textContent).find(x=>x.id===s.id),t=window[lab].task(i.model,i.task,s.seed),selects=[...document.querySelectorAll('.labslot .settings select')];
+ if(selects.length){let tries=0;function choose(k){if(k===selects.length){return !!s.cfg&&t.solved(s.cfg)===want?++tries:-1}
+  const e=selects[k],old=e.selectedIndex;for(let n=0;n<e.options.length;n++){e.selectedIndex=n;e.dispatchEvent(new Event('change',{bubbles:true}));const got=choose(k+1);if(got>0)return got}
+  e.selectedIndex=old;e.dispatchEvent(new Event('change',{bubbles:true}));return -1}return choose(0)}
  for(let n=0;n<4000;n++){if(n&&window.__mcatState.cfg&&t.solved(window.__mcatState.cfg)===want)return n;
   const b=[...document.querySelectorAll('.labslot .labhit')];if(!b.length)return -1;b[Math.floor(Math.random()*b.length)].click()}return -1}"""
 NEXT = "id=>{localStorage.removeItem('mcat:log');window.__mcatLog=null;window.__mcatState=null;window.__mcatForce=id}"
@@ -59,6 +72,11 @@ def model_card_test(p, build, concept, q, a, tag):
         assert p.evaluate("document.documentElement.scrollWidth<=innerWidth"), (concept, where, "too wide")
         assert "undefined" not in text and "NaN" not in text, (concept, where, "undefined or NaN")
         for h in p.locator(".lab:not(.still)").all():
+            if h.locator(".settings select").count():
+                timeline = h.evaluate(TIMELINE)
+                if timeline:
+                    shot("timeline-clash")
+                assert not timeline, (concept, where, "timeline controls overlap or are too small", timeline)
             bad = h.evaluate(CLASH)
             if bad:
                 shot("clash")
@@ -80,11 +98,36 @@ def model_card_test(p, build, concept, q, a, tag):
         for b in box.locator(".lever").all():
             assert b.locator("svg").count() == 1, (concept, where, "a lever without an icon: add it to icons in deck.js", b.inner_text())
             assert b.locator(".lvdots .on").count() == 1, (concept, where, "no present value", b.inner_text())
+
     def play(box, where):
         """Press the one button and wait for the end: a finished run always shows a green or a red result."""
-        box.locator(".labgo").tap()
+        go = box.locator(".labgo")
+        if go.get_attribute("aria-label") != "Pause":   # "Your setup" already started it
+            go.tap()
         p.wait_for_function(ENDED, arg=box.element_handle(), timeout=25000)
         fits(where)
+
+    def timeline_cycle(box, where):
+        if not box.locator(".timeline .transport").count():
+            return
+        go = box.locator(".timeline .labgo")
+        seek = box.locator(".timeline .transport input[type=range]")
+        assert go.count() == 1 and seek.count() == 1, (concept, where, "timeline transport is incomplete")
+        go.tap()
+        # Pause inside the page: at test speed a run can end before a tap from here arrives.
+        p.wait_for_function("()=>{const b=document.querySelector('.timeline:not(.still) .labgo'),r=document.querySelector('.timeline:not(.still) .transport input');if(!b||b.getAttribute('aria-label')!=='Pause'||+r.value<1)return false;b.click();return true}", timeout=8000)
+        p.wait_for_function("()=>document.querySelector('.timeline:not(.still) .labgo')?.getAttribute('aria-label')==='Resume'")
+        seek.evaluate("e=>{e.value='0';e.dispatchEvent(new Event('input',{bubbles:true}))}")
+        assert seek.input_value() == "0", (concept, where, "timeline seek did not rewind")
+        go.tap()
+        p.wait_for_function(ENDED, arg=box.element_handle(), timeout=25000)
+        fits(where + " timeline resumed")
+
+    def timeline_settings(box, where):
+        for i, select in enumerate(box.locator(".settings select").all()):
+            if select.locator("option").count() > 1:
+                select.evaluate("e=>{e.selectedIndex=(e.selectedIndex+1)%e.options.length;e.dispatchEvent(new Event('change',{bubbles:true}))}")
+                fits(f"{where}, timeline setting {i + 1}")
 
     p.evaluate(SHOW, q)
     p.locator(".intro .labfig canvas").wait_for()
@@ -93,6 +136,8 @@ def model_card_test(p, build, concept, q, a, tag):
     shot("lesson")
     for i in range(figs.count()):
         levers(figs.nth(i), f"lesson model {i + 1}")
+        timeline_settings(figs.nth(i), f"lesson model {i + 1}")
+        timeline_cycle(figs.nth(i), f"lesson model {i + 1}")
         play(figs.nth(i), f"lesson model {i + 1}")
     shot("lesson-played")
     for i in range(figs.count()):   # every setting can be touched, also in the middle of a run

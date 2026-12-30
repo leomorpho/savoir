@@ -22,6 +22,10 @@ function boot(){
 }
 const tick=t=>{if(!host.isConnected){ticking=false;return}g.frame(t);requestAnimationFrame(tick)};
 const say=(t,c='')=>{cap.textContent=t;cap.className='labcap '+c};
+function clearTimeline(){
+ if(host.classList.contains('timeline')){g.cam.position.set(2.1,14,19.4);g.cam.lookAt(0,.55,0);g.cam.updateMatrixWorld()}
+ host.querySelector('.settings')?.remove();host.classList.remove('timeline');
+}
 function setup(id,s){
  g.reset();const u=ui={go:null,alt:null,locked:false,done:false,lead:'',
   api:{say:t=>say(u.lead+t),need:()=>true,busy(){u.locked=true},free(){u.locked=false},go(f){u.go=f},alt(f){u.alt=f},
@@ -43,7 +47,7 @@ export function mount(slot,k,id,seed,show,note){
  if(!host)try{boot()}catch(e){host=null;slot.textContent='The 3D scene needs WebGL, which is not available here.';return}
  live=null;slot.appendChild(host);if(!ticking){ticking=true;requestAnimationFrame(tick)}
  if(k===key)return;
- host.lastChild.innerHTML='';host.classList.remove('live');key=k;const me=++run,s=round(id,seed);state={id,played:0,of:show?show.length:0};g.frame(performance.now());
+ clearTimeline();host.lastChild.innerHTML='';host.classList.remove('live');key=k;const me=++run,s=round(id,seed);state={id,played:0,of:show?show.length:0};g.frame(performance.now());
  if(!show){setup(id,s);say(note||'');return}
  (async()=>{for(const [i,x] of show.entries()){if(i)await g.wait(2600);if(me!==run)return;await act(id,s,x.a,x.lead);state.played++}})().catch(e=>{if(!(e instanceof Abort))throw e});
 }
@@ -54,12 +58,23 @@ function still(){
  const v=live;live=null;if(!v||!v.slot.isConnected||!v.slot.contains(host))return;
  const c=host.cloneNode(true),img=new Image(),btns=n=>[...n.querySelectorAll('button')];
  img.src=host.querySelector('canvas').toDataURL();img.alt='';c.querySelector('canvas').replaceWith(img);c.classList.add('still','tappable');
- c.onclick=e=>{const i=btns(c).indexOf(e.target.closest('button'));wake(v);if(i>=0)btns(host)[i].click()};
+ const selects=n=>[...n.querySelectorAll('select')];
+ selects(c).forEach((el,i)=>el.selectedIndex=selects(host)[i].selectedIndex);
+ c.onchange=e=>{
+  const i=selects(c).indexOf(e.target),n=e.target.selectedIndex;
+  if(i<0)return;
+  wake(v);const input=selects(host)[i];input.selectedIndex=n;input.onchange();
+ };
+ c.oninput=e=>{
+  if(e.target.type!=='range')return;
+  const n=e.target.value;wake(v);const slider=host.querySelector('input');slider.value=n;slider.oninput();
+ };
+ c.onclick=e=>{if(e.target.closest('select,label,input'))return;const i=btns(c).indexOf(e.target.closest('button'));wake(v);if(i>=0)btns(host)[i].click()};
  v.slot.textContent='';v.slot.appendChild(c);
 }
 function wake(v){
  still();live=v;v.slot.textContent='';v.slot.appendChild(host);if(!ticking){ticking=true;requestAnimationFrame(tick)}
- key=v.k;run++;say('');host.classList.add('live');g.frame(performance.now());g.reset();
+ clearTimeline();key=v.k;run++;say('');host.classList.add('live');g.frame(performance.now());g.reset();
  v.api=open(host,g,v.m,{...v.s,...v.cfg},{...v.opts,onChange(c){v.cfg=c;if(v.opts.onChange)v.opts.onChange(c)}});
  host.querySelector('.labgo').onclick=v.send;g.frame(performance.now());
 }

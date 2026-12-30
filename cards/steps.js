@@ -1,0 +1,18 @@
+// Each event adds to the previous scene. Seeking rebuilds from zero without motion.
+export function steps(result,ok,initial,events,delay=780){
+ let last=0,caption=initial;
+ return {result,end:events.length,delay,draw(n,animate){
+  while(last<n)caption=events[last++](animate);
+  return {caption,ok};
+ }};
+}
+export const choices=(key,title,options)=>[key,title,Object.entries(options)];
+export const toggle=(key,title,off,on)=>[key,title,[[false,off],[true,on]]];
+export const numbers=(key,title,values)=>[key,title,values.map(v=>[v,String(v)])];
+export function editable(fields,locked,opts){
+ return fields.filter(([k])=>opts.open||!(Array.isArray(locked)?locked.includes(k):locked===k));
+}
+export function place(g,o,x,y,z,animate){
+ if(animate)g.move(o,[x,y,z],360,.5);
+ else o.position.set(x,y,z);
+}

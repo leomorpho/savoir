@@ -8,7 +8,7 @@ A plain lock held by a dead machine stays held for ever. A lease frees itself. W
 
 ## Stop early
 
-A save takes 2 seconds, and worker A starts them until the very end. The last one lands in B's turn. Tap A's flag to make it stop earlier, then slow its clock and try again.
+A save takes 2 seconds, and worker A starts them until the very end. The last one lands in B's turn. Increase the margin to stop earlier, then slow its clock and try again.
 
 ![Interactive model: worker A saves during a 10 second lease, then B takes over. You set how early A stops, whether its clock runs slow, whether it freezes and whether storage refuses old leases.](lab:late)
 

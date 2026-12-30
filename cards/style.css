@@ -50,3 +50,21 @@
 .ltag.btn:after{content:'\21bb';position:absolute;right:-7px;top:-8px;width:16px;height:16px;border-radius:50%;background:var(--tag-blue);color:#fff;font:700 12px/16px system-ui;box-shadow:0 0 0 1.5px #fff}
 .legend{display:flex;align-items:center;gap:5px}.legend i{width:12px;height:12px;border-radius:3px;margin-left:8px;border:1px solid var(--line-hi)}
 .legend .wait{background:var(--wait)}.legend .yes{background:var(--yes)}.legend .no{background:var(--no)}
+
+/* Settings belong to the experiment. Playback and the observation sit below it. */
+.timeline .settings{display:flex;flex-wrap:wrap;gap:12px 14px;max-width:460px;margin:16px auto 4px}
+.timeline label{position:relative;display:grid;gap:5px;flex:1 1 136px;min-width:0;font-size:14px;font-weight:600;line-height:1.35;color:var(--fg-2)}
+.timeline label.wide{flex-basis:100%}
+.timeline label:after{content:'';position:absolute;right:16px;bottom:20px;width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);pointer-events:none}
+.timeline select{appearance:none;-webkit-appearance:none;box-sizing:border-box;width:100%;min-width:0;height:46px;background:var(--lever-bg);border:1px solid var(--lever-line);border-radius:12px;padding:0 30px 0 12px;font:inherit;font-size:16px;color:var(--fg);cursor:pointer}
+.timeline .transport{display:flex;align-items:center;gap:16px;padding:14px 0;border-top:1px solid var(--lever-line);font-variant-numeric:tabular-nums;font-size:15px;font-weight:600}
+.timeline .labgo{flex:none;width:46px;height:46px;padding:0;min-width:0;margin:0;box-shadow:none;border:none;border-radius:50%;font-size:23px}
+.timeline .labico{width:21px;height:21px}
+.timeline input{margin:0;min-width:0;flex:1;height:44px;accent-color:var(--go-bg);cursor:pointer}
+.timeline .labout{display:block;text-align:left;min-height:3em;line-height:1.5;font-size:16px;font-weight:500}
+.timeline .labout .dim{color:var(--fg)}
+.timeline .labnote:empty{display:none}
+.timeline b,.timeline .id{font:bold 1.06em ui-monospace,Menlo,monospace}
+.timeline var{font:italic 600 1.08em Georgia,serif}
+.timeline .a{color:var(--lever-ink)}.timeline .b{color:var(--worker-b)}
+.timeline .ltag.id{font-size:17px}

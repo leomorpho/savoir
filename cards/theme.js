@@ -36,6 +36,7 @@ export const controls=compactChoices;
 export const sheet='.lvname{font-size:11.5px}.lvdots i{width:7px;height:7px}';
 
 export const css={
+ 'worker-b':'#7134bc',
  'tag-paper':'#ffffff','tag-ink':INK,'tag-soft':'#3d4654','tag-shadow':'0 0 0 1.5px '+INK,'tag-round':'8px',
  'tag-blue':'#1f4fe0','tag-green':'#0b7f5a','tag-bad':'#b84125','tag-gold':'#ffd36b','tag-off':'#5d6470',
  'lever-bg':'#ffffff','lever-line':'#c3cbdc','lever-ink':'#2450d8','lever-round':'12px','lever-edge':'2px solid '+INK,'lever-shadow':'0 3px 0 '+INK,'lever-press':'translateY(3px)','lever-down':'none','lever-in':'lvmove .22s ease-out',
@@ -46,4 +47,4 @@ export const css={
  'board-bg':'none','board-round':'0','board-shadow':'none','board-pad':'0px','board-gap':'0px','board-side':'0px','lab-bg':'none','lab-round':'0','lab-shadow':'none','lab-gap':'0',
  'out-in':'outpop .22s cubic-bezier(.3,2,.5,1)',
 };
-export const night={'lever-bg':'#1b1f29','lever-line':'#4a5368','lever-ink':'#9db4ff','lever-edge':'2px solid #aab5c8','lever-shadow':'0 3px 0 #5f6a80','go-edge':'2px solid #aab5c8','go-shadow':'0 3px 0 #5f6a80'};
+export const night={'worker-b':'#c9a6ff','lever-bg':'#1b1f29','lever-line':'#4a5368','lever-ink':'#9db4ff','lever-edge':'2px solid #aab5c8','lever-shadow':'0 3px 0 #5f6a80','go-edge':'2px solid #aab5c8','go-shadow':'0 3px 0 #5f6a80'};

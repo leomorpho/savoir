@@ -4,7 +4,7 @@ A long run keeps a **history**: the record of every step, used to rebuild it by 
 
 ## Why size matters
 
-A longer history is not only more storage. Rebuilding the run means reading all of it, so every restart gets slower. Systems also set a hard limit and end a run that passes it. Watch a loop that never starts fresh, then tap the pages and run it again.
+A longer history is not only more storage. Rebuilding the run means reading all of it, so every restart gets slower. Systems also set a hard limit and end a run that passes it. Watch a loop that never starts fresh, then start fresh every four rounds and compare.
 
 ![Interactive model: a looping run adds a page per round, then its machine crashes and rereads them. You set how often it starts fresh and what it hands over.](lab:grow)
 
