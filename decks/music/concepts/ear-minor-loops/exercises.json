@@ -1,0 +1,914 @@
+{
+  "format": "text/1",
+  "sources": [
+    "epc_minor_loops"
+  ],
+  "mistake": "A major chord inside a loop automatically changes the key.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating identify minor-key loops. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A loop starts on the minor home chord i and repeats. Which loop is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -16,
+            3,
+            8,
+            12
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -16,
+            3,
+            8,
+            12
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
+      },
+      "options": [
+        "i–♭VII–♭VI–♭VII",
+        "i–iv–♭VII–♭III",
+        "i–♭VI–♭III–♭VII",
+        "i–♭VI–♭VII"
+      ],
+      "answer": 3,
+      "explanations": [
+        "i–♭VII–♭VI–♭VII has 4 chords, bass on degrees 1, ♭7, ♭6, ♭7; the progression played has 3 chords.",
+        "i–iv–♭VII–♭III has 4 chords, bass on degrees 1, 4, ♭7, ♭3; the progression played has 3 chords.",
+        "i–♭VI–♭III–♭VII has 4 chords, bass on degrees 1, ♭6, ♭3, ♭7; the progression played has 3 chords.",
+        "i–♭VI–♭VII: bass on degrees 1, ♭6, ♭7. Home, ♭VI, ♭VII, then round again: a three-chord minor loop."
+      ],
+      "id": "ear-minor-loops-1",
+      "why": "Keep the minor tonic as 1 while comparing the later root degrees."
+    },
+    {
+      "type": "mcq",
+      "q": "A minor-key loop starts on its home chord i and plays twice. Which one do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -16,
+            3,
+            8,
+            12
+          ],
+          [
+            -9,
+            3,
+            7,
+            10
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -16,
+            3,
+            8,
+            12
+          ],
+          [
+            -9,
+            3,
+            7,
+            10
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.1
+      },
+      "options": [
+        "i–iv–♭VII–♭III",
+        "i–♭VI–♭III–♭VII",
+        "i–♭VII–♭VI–♭VII",
+        "i–♭VI–♭VII"
+      ],
+      "answer": 1,
+      "explanations": [
+        "i–iv–♭VII–♭III would have iv (bass on 4) as chord 2; the progression played has ♭VI (bass on ♭6) there.",
+        "i–♭VI–♭III–♭VII: bass on degrees 1, ♭6, ♭3, ♭7. The same four chords as the major loop I–V–vi–IV, started from vi.",
+        "i–♭VII–♭VI–♭VII would have ♭VII (bass on ♭7) as chord 2; the progression played has ♭VI (bass on ♭6) there.",
+        "i–♭VI–♭VII has 3 chords, bass on degrees 1, ♭6, ♭7; the progression played has 4 chords."
+      ],
+      "id": "ear-minor-loops-2",
+      "why": "Keep the minor tonic as 1 while comparing the later root degrees."
+    },
+    {
+      "type": "mcq",
+      "q": "A loop starts on the minor home chord i and repeats. Which loop is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            8,
+            12
+          ],
+          [
+            -14,
+            5,
+            10,
+            14
+          ],
+          [
+            -9,
+            7,
+            10,
+            15
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            8,
+            12
+          ],
+          [
+            -14,
+            5,
+            10,
+            14
+          ],
+          [
+            -9,
+            7,
+            10,
+            15
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.15
+      },
+      "options": [
+        "i–♭VI–♭III–♭VII",
+        "i–♭VI–♭VII",
+        "i–♭VII–♭VI–♭VII",
+        "i–iv–♭VII–♭III"
+      ],
+      "answer": 3,
+      "explanations": [
+        "i–♭VI–♭III–♭VII would have ♭VI (bass on ♭6) as chord 2; the progression played has iv (bass on 4) there.",
+        "i–♭VI–♭VII has 3 chords, bass on degrees 1, ♭6, ♭7; the progression played has 4 chords.",
+        "i–♭VII–♭VI–♭VII would have ♭VII (bass on ♭7) as chord 2; the progression played has iv (bass on 4) there.",
+        "i–iv–♭VII–♭III: bass on degrees 1, 4, ♭7, ♭3. Home, iv, then two major chords ♭VII and ♭III."
+      ],
+      "id": "ear-minor-loops-3",
+      "why": "Keep the minor tonic as 1 while comparing the later root degrees."
+    },
+    {
+      "type": "mcq",
+      "q": "A minor-key loop starts on its home chord i and plays twice. Which one do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ],
+          [
+            -16,
+            0,
+            3,
+            8
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ],
+          [
+            -16,
+            0,
+            3,
+            8
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.75,
+        "gap": 0.1
+      },
+      "options": [
+        "i–♭VII–♭VI–♭VII",
+        "i–iv–♭VII–♭III",
+        "i–♭VI–♭III–♭VII",
+        "i–♭VI–♭VII"
+      ],
+      "answer": 0,
+      "explanations": [
+        "i–♭VII–♭VI–♭VII: bass on degrees 1, ♭7, ♭6, ♭7. Home, steps down to ♭VII and ♭VI, then a step back up to ♭VII.",
+        "i–iv–♭VII–♭III would have iv (bass on 4) as chord 2; the progression played has ♭VII (bass on ♭7) there.",
+        "i–♭VI–♭III–♭VII would have ♭VI (bass on ♭6) as chord 2; the progression played has ♭VII (bass on ♭7) there.",
+        "i–♭VI–♭VII has 3 chords, bass on degrees 1, ♭6, ♭7; the progression played has 4 chords."
+      ],
+      "id": "ear-minor-loops-4",
+      "why": "Keep the minor tonic as 1 while comparing the later root degrees."
+    },
+    {
+      "type": "mcq",
+      "q": "A loop starts on the minor home chord i and repeats. Which loop is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            8,
+            12
+          ],
+          [
+            -14,
+            5,
+            10,
+            14
+          ],
+          [
+            -9,
+            7,
+            10,
+            15
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            8,
+            12
+          ],
+          [
+            -14,
+            5,
+            10,
+            14
+          ],
+          [
+            -9,
+            7,
+            10,
+            15
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.12
+      },
+      "options": [
+        "i–♭VI–♭VII",
+        "i–iv–♭VII–♭III",
+        "i–♭VII–♭VI–♭VII",
+        "i–♭VI–♭III–♭VII"
+      ],
+      "answer": 1,
+      "explanations": [
+        "i–♭VI–♭VII has 3 chords, bass on degrees 1, ♭6, ♭7; the progression played has 4 chords.",
+        "i–iv–♭VII–♭III: bass on degrees 1, 4, ♭7, ♭3. Home, iv, then two major chords ♭VII and ♭III.",
+        "i–♭VII–♭VI–♭VII would have ♭VII (bass on ♭7) as chord 2; the progression played has iv (bass on 4) there.",
+        "i–♭VI–♭III–♭VII would have ♭VI (bass on ♭6) as chord 2; the progression played has iv (bass on 4) there."
+      ],
+      "id": "ear-minor-loops-5",
+      "why": "Keep the minor tonic as 1 while comparing the later root degrees."
+    },
+    {
+      "type": "mcq",
+      "q": "A minor-key loop starts on its home chord i and plays twice. Which one do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -16,
+            3,
+            8,
+            12
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -16,
+            3,
+            8,
+            12
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.85,
+        "gap": 0.14
+      },
+      "options": [
+        "i–♭VII–♭VI–♭VII",
+        "i–♭VI–♭VII",
+        "i–iv–♭VII–♭III",
+        "i–♭VI–♭III–♭VII"
+      ],
+      "answer": 1,
+      "explanations": [
+        "i–♭VII–♭VI–♭VII has 4 chords, bass on degrees 1, ♭7, ♭6, ♭7; the progression played has 3 chords.",
+        "i–♭VI–♭VII: bass on degrees 1, ♭6, ♭7. Home, ♭VI, ♭VII, then round again: a three-chord minor loop.",
+        "i–iv–♭VII–♭III has 4 chords, bass on degrees 1, 4, ♭7, ♭3; the progression played has 3 chords.",
+        "i–♭VI–♭III–♭VII has 4 chords, bass on degrees 1, ♭6, ♭3, ♭7; the progression played has 3 chords."
+      ],
+      "id": "ear-minor-loops-6",
+      "why": "Keep the minor tonic as 1 while comparing the later root degrees."
+    },
+    {
+      "type": "mcq",
+      "q": "A loop starts on the minor home chord i and repeats. Which loop is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ],
+          [
+            -16,
+            0,
+            3,
+            8
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ],
+          [
+            -16,
+            0,
+            3,
+            8
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
+      },
+      "options": [
+        "i–♭VI–♭VII",
+        "i–iv–♭VII–♭III",
+        "i–♭VII–♭VI–♭VII",
+        "i–♭VI–♭III–♭VII"
+      ],
+      "answer": 2,
+      "explanations": [
+        "i–♭VI–♭VII has 3 chords, bass on degrees 1, ♭6, ♭7; the progression played has 4 chords.",
+        "i–iv–♭VII–♭III would have iv (bass on 4) as chord 2; the progression played has ♭VII (bass on ♭7) there.",
+        "i–♭VII–♭VI–♭VII: bass on degrees 1, ♭7, ♭6, ♭7. Home, steps down to ♭VII and ♭VI, then a step back up to ♭VII.",
+        "i–♭VI–♭III–♭VII would have ♭VI (bass on ♭6) as chord 2; the progression played has ♭VII (bass on ♭7) there."
+      ],
+      "id": "ear-minor-loops-7",
+      "why": "Keep the minor tonic as 1 while comparing the later root degrees."
+    },
+    {
+      "type": "mcq",
+      "q": "A minor-key loop starts on its home chord i and plays twice. Which one do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -16,
+            3,
+            8,
+            12
+          ],
+          [
+            -9,
+            3,
+            7,
+            10
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -16,
+            3,
+            8,
+            12
+          ],
+          [
+            -9,
+            3,
+            7,
+            10
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.1
+      },
+      "options": [
+        "i–♭VI–♭III–♭VII",
+        "i–iv–♭VII–♭III",
+        "i–♭VII–♭VI–♭VII",
+        "i–♭VI–♭VII"
+      ],
+      "answer": 0,
+      "explanations": [
+        "i–♭VI–♭III–♭VII: bass on degrees 1, ♭6, ♭3, ♭7. The same four chords as the major loop I–V–vi–IV, started from vi.",
+        "i–iv–♭VII–♭III would have iv (bass on 4) as chord 2; the progression played has ♭VI (bass on ♭6) there.",
+        "i–♭VII–♭VI–♭VII would have ♭VII (bass on ♭7) as chord 2; the progression played has ♭VI (bass on ♭6) there.",
+        "i–♭VI–♭VII has 3 chords, bass on degrees 1, ♭6, ♭7; the progression played has 4 chords."
+      ],
+      "id": "ear-minor-loops-8",
+      "why": "Keep the minor tonic as 1 while comparing the later root degrees."
+    },
+    {
+      "type": "mcq",
+      "q": "A loop starts on the minor home chord i and repeats. Which loop is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -16,
+            3,
+            8,
+            12
+          ],
+          [
+            -9,
+            3,
+            7,
+            10
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -16,
+            3,
+            8,
+            12
+          ],
+          [
+            -9,
+            3,
+            7,
+            10
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.15
+      },
+      "options": [
+        "i–♭VI–♭III–♭VII",
+        "i–iv–♭VII–♭III",
+        "i–♭VI–♭VII"
+      ],
+      "answer": 0,
+      "explanations": [
+        "i–♭VI–♭III–♭VII: bass on degrees 1, ♭6, ♭3, ♭7. The same four chords as the major loop I–V–vi–IV, started from vi.",
+        "i–iv–♭VII–♭III would have iv (bass on 4) as chord 2; the progression played has ♭VI (bass on ♭6) there.",
+        "i–♭VI–♭VII has 3 chords, bass on degrees 1, ♭6, ♭7; the progression played has 4 chords."
+      ],
+      "id": "ear-minor-loops-9",
+      "why": "Keep the minor tonic as 1 while comparing the later root degrees."
+    },
+    {
+      "type": "mcq",
+      "q": "A minor-key loop starts on its home chord i and plays twice. Which one do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ],
+          [
+            -16,
+            0,
+            3,
+            8
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ],
+          [
+            -16,
+            0,
+            3,
+            8
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.75,
+        "gap": 0.1
+      },
+      "options": [
+        "i–♭VI–♭III–♭VII",
+        "i–♭VII–♭VI–♭VII",
+        "i–iv–♭VII–♭III"
+      ],
+      "answer": 1,
+      "explanations": [
+        "i–♭VI–♭III–♭VII would have ♭VI (bass on ♭6) as chord 2; the progression played has ♭VII (bass on ♭7) there.",
+        "i–♭VII–♭VI–♭VII: bass on degrees 1, ♭7, ♭6, ♭7. Home, steps down to ♭VII and ♭VI, then a step back up to ♭VII.",
+        "i–iv–♭VII–♭III would have iv (bass on 4) as chord 2; the progression played has ♭VII (bass on ♭7) there."
+      ],
+      "id": "ear-minor-loops-10",
+      "why": "Keep the minor tonic as 1 while comparing the later root degrees."
+    },
+    {
+      "type": "mcq",
+      "q": "A loop starts on the minor home chord i and repeats. Which loop is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -16,
+            3,
+            8,
+            12
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -16,
+            3,
+            8,
+            12
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.12
+      },
+      "options": [
+        "i–iv–♭VII–♭III",
+        "i–♭VI–♭VII",
+        "i–♭VI–♭III–♭VII"
+      ],
+      "answer": 1,
+      "explanations": [
+        "i–iv–♭VII–♭III has 4 chords, bass on degrees 1, 4, ♭7, ♭3; the progression played has 3 chords.",
+        "i–♭VI–♭VII: bass on degrees 1, ♭6, ♭7. Home, ♭VI, ♭VII, then round again: a three-chord minor loop.",
+        "i–♭VI–♭III–♭VII has 4 chords, bass on degrees 1, ♭6, ♭3, ♭7; the progression played has 3 chords."
+      ],
+      "id": "ear-minor-loops-11",
+      "why": "Keep the minor tonic as 1 while comparing the later root degrees."
+    },
+    {
+      "type": "mcq",
+      "q": "A minor-key loop starts on its home chord i and plays twice. Which one do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            8,
+            12
+          ],
+          [
+            -14,
+            5,
+            10,
+            14
+          ],
+          [
+            -9,
+            7,
+            10,
+            15
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            8,
+            12
+          ],
+          [
+            -14,
+            5,
+            10,
+            14
+          ],
+          [
+            -9,
+            7,
+            10,
+            15
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.85,
+        "gap": 0.14
+      },
+      "options": [
+        "i–iv–♭VII–♭III",
+        "i–♭VII–♭VI–♭VII",
+        "i–♭VI–♭III–♭VII"
+      ],
+      "answer": 0,
+      "explanations": [
+        "i–iv–♭VII–♭III: bass on degrees 1, 4, ♭7, ♭3. Home, iv, then two major chords ♭VII and ♭III.",
+        "i–♭VII–♭VI–♭VII would have ♭VII (bass on ♭7) as chord 2; the progression played has iv (bass on 4) there.",
+        "i–♭VI–♭III–♭VII would have ♭VI (bass on ♭6) as chord 2; the progression played has iv (bass on 4) there."
+      ],
+      "id": "ear-minor-loops-12",
+      "why": "Keep the minor tonic as 1 while comparing the later root degrees."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "sources": [
+    "dh_plagal",
+    "dh_bvii_i",
+    "brp_rock_palette"
+  ],
+  "mistake": "♭VII–I is the same motion as IV–I.",
+  "animation_todo": "Switch the approaching root among F, G and B♭ while holding C as destination; show the distinct degree relationships.",
+  "exercises": [
+    {
+      "id": "harmony-plagal-and-flat-seven-1",
+      "type": "qa",
+      "q": "What is IV in C major?",
+      "a": "F major.",
+      "why": "F is the fourth-degree major triad in C."
+    },
+    {
+      "id": "harmony-plagal-and-flat-seven-2",
+      "type": "qa",
+      "q": "What does ♭VII identify in C-centred harmony?",
+      "a": "A chord rooted on B♭; uppercase indicates a major triad.",
+      "why": "The flat lowers B to B♭ while uppercase retains major quality."
+    },
+    {
+      "id": "harmony-plagal-and-flat-seven-3",
+      "type": "qa",
+      "q": "At a phrase ending in G, C major moves to G major. Which root relationship is this?",
+      "a": "IV–I, plagal motion.",
+      "why": "C is degree four above G, so this differs from the dominant D–G relationship."
+    }
+  ]
+}

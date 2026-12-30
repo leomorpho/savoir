@@ -1,0 +1,55 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sk_scale_key_tonic",
+    "sk2_no_signature"
+  ],
+  "mistake": "A list of notes alone does not prove which note acts as home.",
+  "animation_todo": "Keep one pitch collection fixed and move the marked home note; distinguish note membership from tonal center.",
+  "exercises": [
+    {
+      "id": "fund-tonic-1",
+      "type": "qa",
+      "q": "C major and A natural minor use the same seven notes. What differs about their home notes?",
+      "a": "C is home in C major; A is home in A minor.",
+      "why": "The notes used most often, resting places and accompanying chords help establish home. The note list alone does not decide it."
+    },
+    {
+      "id": "fund-tonic-2",
+      "type": "mcq",
+      "q": "A tune is written with no sharps or flats, rests on G and sounds like a major scale with a ♭7. How is it best described?",
+      "options": [
+        "Modal: it centres on G despite having no sharps or flats",
+        "In C major, because there are no accidentals",
+        "In G major, because it rests on G",
+        "Atonal"
+      ],
+      "answer": 0,
+      "why": "The home note comes from where the music rests."
+    },
+    {
+      "id": "fund-tonic-3",
+      "type": "mcq",
+      "q": "A scale lists notes. What does a key identify as home?",
+      "options": [
+        "A tonic, the home note",
+        "A fixed loudness"
+      ],
+      "answer": 0,
+      "why": "The key C major identifies C as home and major as the setting."
+    },
+    {
+      "id": "fund-tonic-4",
+      "type": "mcq",
+      "q": "Which statement about key signatures is true?",
+      "options": [
+        "It lists raised or lowered notes but does not name the home note",
+        "It always names the home note of the music written below it",
+        "Music without any signature has no key or home note at all",
+        "It can only list sharps, never flats, in any key"
+      ],
+      "answer": 0,
+      "why": "A signature is notation shorthand; home comes from the music."
+    }
+  ]
+}

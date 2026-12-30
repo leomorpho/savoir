@@ -1,0 +1,37 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sk2_transposing"
+  ],
+  "mistake": "Moving only the letter names can alter intervals; every note must move by the same interval.",
+  "animation_todo": "Move C–E–G up a whole tone and compare the preserved interval pattern with the incorrect D–F–A.",
+  "exercises": [
+    {
+      "id": "fund-transpose-1",
+      "type": "mcq",
+      "q": "The tune E E F G is moved up two semitones (a whole step). Which notes does it become?",
+      "options": [
+        "F♯ F♯ G A",
+        "F F F♯ G♯",
+        "F♯ F♯ G♯ A♯",
+        "G♯ G♯ A B"
+      ],
+      "answer": 0,
+      "why": "Each note moves up two semitones."
+    },
+    {
+      "id": "fund-transpose-2",
+      "type": "qa",
+      "q": "A melody's highest note is E5 and the singer's highest comfortable note is C5. By how many semitones must the song move down?",
+      "why": "E5 to C5: D♯5, D5, C♯5, C5 is four semitones.",
+      "a": "4 semitones"
+    },
+    {
+      "id": "fund-transpose-3",
+      "type": "qa",
+      "q": "Transpose C–E–G up a whole tone. Give the new notes.",
+      "a": "D–F♯–A.",
+      "why": "Every note moves by the same interval, preserving major thirds and fifths."
+    }
+  ]
+}

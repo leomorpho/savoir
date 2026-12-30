@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ac_beating_roughness",
+    "sy_unison_detune"
+  ],
+  "mistake": "Two nearly equal pitches just make an unchanged louder version of one tone.",
+  "animation_todo": "Show two silent sine traces drifting in alignment and their summed envelope. Move one frequency toward the other; compare with identical frequencies and with a wider separation.",
+  "exercises": [
+    {
+      "id": "sound-beating-1",
+      "type": "mcq",
+      "q": "Two close steady tones beat more slowly after one is adjusted. What does that suggest?",
+      "options": [
+        "Their frequency difference has decreased",
+        "Their amplitude difference must have doubled",
+        "Their wavelength has become infinite"
+      ],
+      "answer": 0,
+      "why": "The beating rate follows the frequency difference."
+    },
+    {
+      "id": "sound-beating-2",
+      "type": "qa",
+      "q": "Why does a detuned unison patch behave differently from one oscillator at higher gain?",
+      "a": "The copies drift in relative phase, causing moving interference and a changing combined texture.",
+      "why": "Close frequencies can create changing interference instead of one steady reinforced tone."
+    },
+    {
+      "id": "sound-beating-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Close frequencies can create changing interference instead of one steady reinforced tone.",
+        "Perfectly equal stable frequencies must continue to beat at a nonzero rate.",
+        "Tuning by ear can use the slowing beats as evidence that two suitable reference components are approaching alignment."
+      ],
+      "wrong": 1,
+      "why": "With no frequency difference, their relative phase is fixed, so frequency-difference beating stops."
+    }
+  ]
+}

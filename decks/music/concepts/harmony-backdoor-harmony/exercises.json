@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "jz_backdoor",
+    "chr_minor_iv"
+  ],
+  "mistake": "♭VII7 and V7 are the same degree because both are dominant-seventh types.",
+  "animation_todo": "Choose ordinary V7 or backdoor ♭VII7 before C; show their distinct roots and guide-tone destinations.",
+  "exercises": [
+    {
+      "id": "harmony-backdoor-harmony-1",
+      "type": "qa",
+      "q": "What is ♭VII7 in C-centred harmony?",
+      "a": "B♭7.",
+      "why": "The lowered seventh root of C is B♭, not the dominant root G."
+    },
+    {
+      "id": "harmony-backdoor-harmony-2",
+      "type": "qa",
+      "q": "Which borrowed minor chord commonly prepares a backdoor dominant in C?",
+      "a": "Fm7, iv7.",
+      "why": "Fm7 supplies borrowed minor iv7 before the ♭VII7 approach."
+    },
+    {
+      "id": "harmony-backdoor-harmony-3",
+      "type": "qa",
+      "q": "In G-centred harmony, what is the backdoor dominant ♭VII7?",
+      "a": "F7.",
+      "why": "The root is lowered degree seven F; this is a different approach from ordinary V7, D7."
+    }
+  ]
+}

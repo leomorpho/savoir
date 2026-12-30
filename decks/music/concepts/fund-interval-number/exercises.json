@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "iv_number"
+  ],
+  "mistake": "Count both endpoint letters. C to E is a third even when E has an accidental.",
+  "animation_todo": "Move the upper letter from E to F, then add a sharp without moving the letter count.",
+  "exercises": [
+    {
+      "id": "fund-interval-number-1",
+      "type": "mcq",
+      "q": "What number is the interval from C up to E♯?",
+      "options": [
+        "A third",
+        "A fourth",
+        "A second",
+        "A fifth"
+      ],
+      "answer": 0,
+      "why": "Accidentals never change which letter is named, so the number stays 3."
+    },
+    {
+      "id": "fund-interval-number-2",
+      "type": "qa",
+      "q": "Count letter names from D up to A, including both ends. What is the interval number?",
+      "why": "D, E, F, G, A is five letters, so D up to A is a fifth.",
+      "a": "5 letters"
+    },
+    {
+      "id": "fund-interval-number-3",
+      "type": "mcq",
+      "q": "Three of these intervals have the same number, counted by letter names with both ends included. Which one has a different number?",
+      "why": "The accidental on A♭ does not change the letter count; only F up to B is a fourth.",
+      "options": [
+        "C up to G",
+        "D up to A♭",
+        "F up to B",
+        "E up to B"
+      ],
+      "answer": 2
+    }
+  ]
+}

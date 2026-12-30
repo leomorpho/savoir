@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy_gain_staging",
+    "sy2_true_peak"
+  ],
+  "mistake": "A safe final meter proves that no earlier stage distorted.",
+  "animation_todo": "Pass a silent waveform through an input gain, clipping stage and output fader. Show that post-clipping reduction lowers flattened peaks without restoring their shape; add sample and reconstructed-peak markers.",
+  "exercises": [
+    {
+      "id": "sound-headroom-1",
+      "type": "mcq",
+      "q": "A processor clips, then a later fader lowers the final peak. What has been repaired?",
+      "options": [
+        "Only the later level",
+        "The lost waveform detail",
+        "Every earlier overload"
+      ],
+      "answer": 0,
+      "why": "Post-clipping attenuation does not reconstruct peaks removed upstream."
+    },
+    {
+      "id": "sound-headroom-2",
+      "type": "qa",
+      "q": "Why can a true-peak meter report a higher peak than a sample-peak meter?",
+      "a": "The reconstructed continuous waveform can peak between stored samples.",
+      "why": "Leave headroom before a stage clips; lowering a later fader cannot undo earlier clipping."
+    },
+    {
+      "id": "sound-headroom-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Check levels where overload can occur, including inputs to processors and outputs.",
+        "Leave headroom before a stage clips; lowering a later fader cannot undo earlier clipping.",
+        "Headroom only matters at the final output."
+      ],
+      "wrong": 2,
+      "why": "Any stage with a finite operating range can overload, so inspect gain through the chain."
+    }
+  ]
+}

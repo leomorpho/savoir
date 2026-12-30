@@ -1,0 +1,68 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sk2_blues_scale",
+    "sk2_major_blues",
+    "sk2_blue_notes"
+  ],
+  "mistake": "A blue-note inflection need not replace the chord’s underlying major or minor third.",
+  "animation_todo": "Add a passing E♭ between D and E in C major pentatonic and compare inflection with replacing the underlying chord third.",
+  "exercises": [
+    {
+      "id": "fund-blues-notes-1",
+      "type": "mcq",
+      "q": "A guitarist wants to slide from the 4th to the 5th of a minor pentatonic solo with a gritty chromatic step in between. Which note goes between them?",
+      "options": [
+        "The ♭5, a semitone above the 4th",
+        "The 6th, a whole step above the 5th",
+        "The ♭2, a semitone above home",
+        "The major 3rd, a semitone above the ♭3"
+      ],
+      "answer": 0,
+      "why": "The ♭5 fills the gap between the 4th and 5th with semitone steps."
+    },
+    {
+      "id": "fund-blues-notes-2",
+      "type": "multi_select",
+      "q": "Which notes make up the A blues scale?",
+      "options": [
+        "A",
+        "C",
+        "D",
+        "E♭",
+        "E",
+        "F",
+        "G"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "why": "A blues scale is 1 ♭3 4 ♭5 5 ♭7 of A: A C D E♭ E G."
+    },
+    {
+      "id": "fund-blues-notes-3",
+      "type": "mcq",
+      "q": "Which note does the blues scale add to the minor pentatonic?",
+      "options": [
+        "The ♭5",
+        "The ♭2",
+        "The 6th",
+        "The major 7th"
+      ],
+      "answer": 0,
+      "why": "Minor pentatonic plus the ♭5 is the blues scale."
+    },
+    {
+      "id": "fund-blues-notes-4",
+      "type": "qa",
+      "q": "How many semitones above home is the extra note of the blues scale (its ♭5)?",
+      "why": "The ♭5 is half an octave above home: six semitones, a tritone.",
+      "a": "6 semitones"
+    }
+  ]
+}

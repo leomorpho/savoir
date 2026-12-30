@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy_additive",
+    "sy_subtractive",
+    "sy_wavetable"
+  ],
+  "mistake": "A filter can reveal any desired harmonics from any starting waveform.",
+  "animation_todo": "Build a silent target spectrum by adding partial bars or trimming a rich source. Include a sine-source case where filtering cannot supply missing upper components.",
+  "exercises": [
+    {
+      "id": "sound-building-spectra-1",
+      "type": "mcq",
+      "q": "A sine source stays dull when its low-pass cutoff rises. What is the likely reason?",
+      "options": [
+        "The source has no upper harmonics for the filter to reveal",
+        "All low-pass filters change only pitch",
+        "Raising cutoff necessarily lowers amplitude to zero"
+      ],
+      "answer": 0,
+      "why": "Filtering cannot reveal source components that were absent."
+    },
+    {
+      "id": "sound-building-spectra-2",
+      "type": "qa",
+      "q": "What distinguishes an additive control from a subtractive filter control?",
+      "a": "An additive control supplies or changes individual components; a subtractive filter attenuates regions of an existing spectrum.",
+      "why": "Additive synthesis builds spectral components; subtractive synthesis removes them from a richer source."
+    },
+    {
+      "id": "sound-building-spectra-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Additive synthesis builds spectral components; subtractive synthesis removes them from a richer source.",
+        "Moving a wavetable position and moving a low-pass cutoff are the same operation.",
+        "A low-pass on a sine cannot uncover upper harmonics the source lacks."
+      ],
+      "wrong": 1,
+      "why": "Wavetable position changes the source cycle shape; cutoff changes how an existing spectrum is filtered."
+    }
+  ]
+}

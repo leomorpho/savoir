@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "jz_guide_tones",
+    "jz2_rootless",
+    "jz_tritone_sub"
+  ],
+  "mistake": "Every instrument must play the root for a chord to be identifiable.",
+  "animation_todo": "Show silent bass and upper-voicing lanes. Remove the pianist’s root while the bass keeps it; highlight shared guide-tone pitch classes when a dominant is replaced by its tritone substitute.",
+  "exercises": [
+    {
+      "id": "style-jazz-guide-tones-1",
+      "type": "mcq",
+      "q": "A bass supplies the root while piano keeps the third and seventh. What follows?",
+      "options": [
+        "The ensemble can still state the chord clearly",
+        "The chord loses its root in every sense",
+        "The third and seventh become percussion"
+      ],
+      "answer": 0,
+      "why": "Harmony is supplied across the ensemble rather than requiring each part to contain every member."
+    },
+    {
+      "id": "style-jazz-guide-tones-2",
+      "type": "qa",
+      "q": "What relationship supports a dominant tritone substitution?",
+      "a": "The original and substitute dominant can share the same guide-tone pitch classes, with third and seventh roles exchanged.",
+      "why": "Thirds and sevenths can make a jazz chord’s quality clear even when another player supplies the root."
+    },
+    {
+      "id": "style-jazz-guide-tones-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Thirds and sevenths can make a jazz chord’s quality clear even when another player supplies the root.",
+        "A tritone substitute preserves every note and the original bass motion.",
+        "Dominant sevenths a tritone apart can share the same two guide-tone pitch classes with their roles exchanged."
+      ],
+      "wrong": 1,
+      "why": "It changes the root and can change other chord tones and melody relationships despite the shared guide tones."
+    }
+  ]
+}

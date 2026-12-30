@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy_oscillators",
+    "ac_overtones_timbre",
+    "sy_noise"
+  ],
+  "mistake": "A jagged-looking wave necessarily has a higher pitch.",
+  "animation_todo": "Hold a silent waveform period fixed and switch sine, sawtooth, square and noise. Display idealized spectra beside them, with no audio playback.",
+  "exercises": [
+    {
+      "id": "sound-waveforms-1",
+      "type": "mcq",
+      "q": "A synthesizer switches from sine to sawtooth while keeping its oscillator frequency fixed. What primarily changes?",
+      "options": [
+        "The harmonic content",
+        "The note must rise an octave",
+        "The tempo"
+      ],
+      "answer": 0,
+      "why": "Waveform shape changes the spectrum without requiring a frequency change."
+    },
+    {
+      "id": "sound-waveforms-2",
+      "type": "qa",
+      "q": "Why should a symmetric square-wave spectrum have gaps where some sawtooth harmonics appear?",
+      "a": "The ideal symmetric square has odd harmonics only; the sawtooth has both odd and even harmonics.",
+      "why": "Waveform shape controls spectral content independently of repetition rate."
+    },
+    {
+      "id": "sound-waveforms-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Noise does not repeat like a stable oscillator waveform.",
+        "Waveform shape controls spectral content independently of repetition rate.",
+        "Noise is simply a sine oscillator played at a very high frequency."
+      ],
+      "wrong": 2,
+      "why": "Noise is an irregular signal with energy spread across frequencies, rather than a single repeating sinusoid."
+    }
+  ]
+}

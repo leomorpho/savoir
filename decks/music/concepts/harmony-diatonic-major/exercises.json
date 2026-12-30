@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ch_diatonic_major",
+    "dh_harmony_chord"
+  ],
+  "mistake": "Every chord with a root in the scale is diatonic.",
+  "animation_todo": "Switch the third of a D chord between F and F♯; highlight whether every chord tone belongs to C major.",
+  "exercises": [
+    {
+      "id": "harmony-diatonic-major-1",
+      "type": "qa",
+      "q": "In C major, is D major diatonic? Explain.",
+      "a": "No. Its F♯ lies outside C major.",
+      "why": "D is a scale root, but its major third F♯ is not a C-major note."
+    },
+    {
+      "id": "harmony-diatonic-major-2",
+      "type": "qa",
+      "q": "Which triad on E uses only C-major notes?",
+      "a": "E minor: E–G–B.",
+      "why": "Using alternate C-major notes above E gives G and B."
+    },
+    {
+      "id": "harmony-diatonic-major-3",
+      "type": "qa",
+      "q": "In G major, does C minor belong to the diatonic collection?",
+      "a": "No. Its E♭ is outside G major.",
+      "why": "The root C belongs to G major; the altered third makes the chord chromatic."
+    }
+  ]
+}

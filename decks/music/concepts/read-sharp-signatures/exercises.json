@@ -1,0 +1,91 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rks_major_sharps",
+    "sk_order_sharps_flats"
+  ],
+  "mistake": "The last sharp names the leading tone of the major key, not the major tonic itself.",
+  "animation_todo": "Add sharps in their conventional order and highlight the last sharp and the major tonic one semitone above it.",
+  "exercises": [
+    {
+      "id": "read-sharp-signatures-1",
+      "type": "mcq",
+      "q": "Why is the order of flats the order of sharps reversed?",
+      "options": [
+        "Sharps climb by fifths from F; flats fall by fifths from B",
+        "Flats are in alphabetical order and sharps are not",
+        "Neither list has a pattern, so both are memorized",
+        "Each flat cancels the sharp in the same position"
+      ],
+      "answer": 0,
+      "why": "Going around the circle one way adds sharps; the other way retraces the same letters as flats."
+    },
+    {
+      "id": "read-sharp-signatures-2",
+      "type": "mcq",
+      "q": "Which major key has the key signature on the staff?",
+      "staff": {
+        "clef": "treble",
+        "key": "G",
+        "measures": [
+          [
+            "r/w"
+          ]
+        ]
+      },
+      "options": [
+        "G major",
+        "F♯ major",
+        "E minor",
+        "D major"
+      ],
+      "answer": 0,
+      "why": "The rightmost sharp is F♯; a half step above it is G, so the key is G major."
+    },
+    {
+      "id": "read-sharp-signatures-3",
+      "type": "mcq",
+      "q": "Which major key has the key signature on the staff?",
+      "staff": {
+        "clef": "bass",
+        "key": "D",
+        "measures": [
+          [
+            "r/w"
+          ]
+        ]
+      },
+      "options": [
+        "C♯ major",
+        "D major",
+        "B minor",
+        "B♭ major"
+      ],
+      "answer": 1,
+      "why": "The rightmost sharp is C♯; a half step above it is D, so the key is D major."
+    },
+    {
+      "id": "read-sharp-signatures-4",
+      "type": "mcq",
+      "q": "Which major key has the key signature on the staff?",
+      "staff": {
+        "clef": "treble",
+        "key": "A",
+        "measures": [
+          [
+            "r/w"
+          ]
+        ]
+      },
+      "options": [
+        "G♯ major",
+        "E major",
+        "A major",
+        "F♯ minor"
+      ],
+      "answer": 2,
+      "why": "The rightmost sharp is G♯; a half step above it is A, so the key is A major."
+    }
+  ],
+  "app_only": true
+}

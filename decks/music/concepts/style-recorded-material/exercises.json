@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy_chopping",
+    "ot2_concrete_sampling",
+    "brp2_sample_harmony"
+  ],
+  "mistake": "A sample is harmonically empty until new notes are played over it.",
+  "animation_todo": "Show silent waveform blocks labeled only by broad properties such as noise or chord. Reorder self-created abstract blocks, change boundaries and add bass labels to a hypothetical chord sample.",
+  "exercises": [
+    {
+      "id": "style-recorded-material-1",
+      "type": "mcq",
+      "q": "A sample already contains a chord. What should be checked before adding a bass?",
+      "options": [
+        "The sample’s existing pitches and their relationship to the bass",
+        "Whether the file icon is stereo",
+        "Only the file length"
+      ],
+      "answer": 0,
+      "why": "Recorded harmony remains part of the combined result."
+    },
+    {
+      "id": "style-recorded-material-2",
+      "type": "qa",
+      "q": "How can editing contribute to composition even if no new note is played?",
+      "a": "Selection, boundaries, order, repetition and transformation can create new temporal and textural relationships.",
+      "why": "Editing recorded material can change its musical role without creating new original pitches."
+    },
+    {
+      "id": "style-recorded-material-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Putting a new bass beneath a chord sample removes the sample’s original chord tones.",
+        "A pitched sample can also carry harmony already embedded in it.",
+        "Editing recorded material can change its musical role without creating new original pitches."
+      ],
+      "wrong": 0,
+      "why": "The original tones remain; the added bass changes the combined harmony and its interpretation."
+    }
+  ]
+}

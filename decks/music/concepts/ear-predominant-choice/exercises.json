@@ -1,0 +1,574 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ejz_major_251"
+  ],
+  "mistake": "Two phrases with the same cadence have the same first chord.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear ii versus iv before v–i. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Three chords play in a major key. Which progression is it?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            12
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4,
+        "gap": 0.15
+      },
+      "options": [
+        "IV–V–I (major)",
+        "ii–V–vi (major)",
+        "ii–V–I (major)"
+      ],
+      "answer": 2,
+      "why": "Only the first chord differs: a soft minor seventh chord means ii, a bright major seventh chord means IV. Chords two and three are the same V and I.",
+      "explanations": [
+        "IV–V–I would open on a bright major seventh chord. The first chord here is soft and minor, so it is ii, not IV.",
+        "ii–V–vi starts the same way but would end on a minor chord. This one ends on the bright, settled home chord.",
+        "ii–V–I: it opens on a soft minor seventh chord, tightens on the dominant, then lands on a bright home chord."
+      ],
+      "id": "ear-predominant-choice-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Which chord progression do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -19,
+            9,
+            12,
+            16
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.2,
+        "gap": 0.1
+      },
+      "options": [
+        "ii–V–I (major)",
+        "IV–V–I (major)",
+        "ii–V–vi (major)"
+      ],
+      "answer": 1,
+      "why": "Only the first chord differs: a soft minor seventh chord means ii, a bright major seventh chord means IV. Chords two and three are the same V and I.",
+      "explanations": [
+        "ii–V–I would open on a soft minor seventh chord. The first chord here is bright and major, so it is IV.",
+        "IV–V–I: it opens on a bright major seventh chord, steps up to the dominant, then lands home.",
+        "ii–V–vi would open on a minor chord and end on a minor chord. This one opens bright and ends on the bright home chord."
+      ],
+      "id": "ear-predominant-choice-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the three chords. Which pattern do they follow?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            12
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.6,
+        "gap": 0.25
+      },
+      "options": [
+        "ii–V–vi (major)",
+        "ii–V–I (major)",
+        "IV–V–I (major)"
+      ],
+      "answer": 1,
+      "why": "Only the first chord differs: a soft minor seventh chord means ii, a bright major seventh chord means IV. Chords two and three are the same V and I.",
+      "explanations": [
+        "ii–V–vi starts the same way but would end on a minor chord. This one ends on the bright, settled home chord.",
+        "ii–V–I: it opens on a soft minor seventh chord, tightens on the dominant, then lands on a bright home chord.",
+        "IV–V–I would open on a bright major seventh chord. The first chord here is soft and minor, so it is ii, not IV."
+      ],
+      "id": "ear-predominant-choice-3"
+    },
+    {
+      "type": "mcq",
+      "q": "A major-key progression plays. Which one is it?",
+      "audio": {
+        "notes": [
+          [
+            -19,
+            9,
+            12,
+            16
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.3,
+        "gap": 0.2
+      },
+      "options": [
+        "IV–V–I (major)",
+        "ii–V–vi (major)",
+        "ii–V–I (major)"
+      ],
+      "answer": 0,
+      "why": "Only the first chord differs: a soft minor seventh chord means ii, a bright major seventh chord means IV. Chords two and three are the same V and I.",
+      "explanations": [
+        "IV–V–I: it opens on a bright major seventh chord, steps up to the dominant, then lands home.",
+        "ii–V–vi would open on a minor chord and end on a minor chord. This one opens bright and ends on the bright home chord.",
+        "ii–V–I would open on a soft minor seventh chord. The first chord here is bright and major, so it is IV."
+      ],
+      "id": "ear-predominant-choice-4"
+    },
+    {
+      "type": "mcq",
+      "q": "Three chords play in a major key. Which progression is it?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            12
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.5,
+        "gap": 0.1
+      },
+      "options": [
+        "ii–V–I (major)",
+        "IV–V–I (major)",
+        "ii–V–vi (major)"
+      ],
+      "answer": 0,
+      "why": "Only the first chord differs: a soft minor seventh chord means ii, a bright major seventh chord means IV. Chords two and three are the same V and I.",
+      "explanations": [
+        "ii–V–I: it opens on a soft minor seventh chord, tightens on the dominant, then lands on a bright home chord.",
+        "IV–V–I would open on a bright major seventh chord. The first chord here is soft and minor, so it is ii, not IV.",
+        "ii–V–vi starts the same way but would end on a minor chord. This one ends on the bright, settled home chord."
+      ],
+      "id": "ear-predominant-choice-5"
+    },
+    {
+      "type": "mcq",
+      "q": "Which chord progression do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -19,
+            9,
+            12,
+            16
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.1,
+        "gap": 0.3
+      },
+      "options": [
+        "ii–V–vi (major)",
+        "ii–V–I (major)",
+        "IV–V–I (major)"
+      ],
+      "answer": 2,
+      "why": "Only the first chord differs: a soft minor seventh chord means ii, a bright major seventh chord means IV. Chords two and three are the same V and I.",
+      "explanations": [
+        "ii–V–vi would open on a minor chord and end on a minor chord. This one opens bright and ends on the bright home chord.",
+        "ii–V–I would open on a soft minor seventh chord. The first chord here is bright and major, so it is IV.",
+        "IV–V–I: it opens on a bright major seventh chord, steps up to the dominant, then lands home."
+      ],
+      "id": "ear-predominant-choice-6"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the three chords. Which pattern do they follow?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            12
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4,
+        "gap": 0.15
+      },
+      "options": [
+        "IV–V–I (major)",
+        "ii–V–vi (major)",
+        "ii–V–I (major)"
+      ],
+      "answer": 2,
+      "why": "Only the first chord differs: a soft minor seventh chord means ii, a bright major seventh chord means IV. Chords two and three are the same V and I.",
+      "explanations": [
+        "IV–V–I would open on a bright major seventh chord. The first chord here is soft and minor, so it is ii, not IV.",
+        "ii–V–vi starts the same way but would end on a minor chord. This one ends on the bright, settled home chord.",
+        "ii–V–I: it opens on a soft minor seventh chord, tightens on the dominant, then lands on a bright home chord."
+      ],
+      "id": "ear-predominant-choice-7"
+    },
+    {
+      "type": "mcq",
+      "q": "A major-key progression plays. Which one is it?",
+      "audio": {
+        "notes": [
+          [
+            -19,
+            9,
+            12,
+            16
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.2,
+        "gap": 0.1
+      },
+      "options": [
+        "ii–V–I (major)",
+        "IV–V–I (major)",
+        "ii–V–vi (major)"
+      ],
+      "answer": 1,
+      "why": "Only the first chord differs: a soft minor seventh chord means ii, a bright major seventh chord means IV. Chords two and three are the same V and I.",
+      "explanations": [
+        "ii–V–I would open on a soft minor seventh chord. The first chord here is bright and major, so it is IV.",
+        "IV–V–I: it opens on a bright major seventh chord, steps up to the dominant, then lands home.",
+        "ii–V–vi would open on a minor chord and end on a minor chord. This one opens bright and ends on the bright home chord."
+      ],
+      "id": "ear-predominant-choice-8"
+    },
+    {
+      "type": "mcq",
+      "q": "Three chords play in a major key. Which progression is it?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            12
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.6,
+        "gap": 0.25
+      },
+      "options": [
+        "ii–V–vi (major)",
+        "ii–V–I (major)",
+        "IV–V–I (major)"
+      ],
+      "answer": 1,
+      "why": "Only the first chord differs: a soft minor seventh chord means ii, a bright major seventh chord means IV. Chords two and three are the same V and I.",
+      "explanations": [
+        "ii–V–vi starts the same way but would end on a minor chord. This one ends on the bright, settled home chord.",
+        "ii–V–I: it opens on a soft minor seventh chord, tightens on the dominant, then lands on a bright home chord.",
+        "IV–V–I would open on a bright major seventh chord. The first chord here is soft and minor, so it is ii, not IV."
+      ],
+      "id": "ear-predominant-choice-9"
+    },
+    {
+      "type": "mcq",
+      "q": "Which chord progression do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -19,
+            9,
+            12,
+            16
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.3,
+        "gap": 0.2
+      },
+      "options": [
+        "IV–V–I (major)",
+        "ii–V–vi (major)",
+        "ii–V–I (major)"
+      ],
+      "answer": 0,
+      "why": "Only the first chord differs: a soft minor seventh chord means ii, a bright major seventh chord means IV. Chords two and three are the same V and I.",
+      "explanations": [
+        "IV–V–I: it opens on a bright major seventh chord, steps up to the dominant, then lands home.",
+        "ii–V–vi would open on a minor chord and end on a minor chord. This one opens bright and ends on the bright home chord.",
+        "ii–V–I would open on a soft minor seventh chord. The first chord here is bright and major, so it is IV."
+      ],
+      "id": "ear-predominant-choice-10"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the three chords. Which pattern do they follow?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            12
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.5,
+        "gap": 0.1
+      },
+      "options": [
+        "ii–V–I (major)",
+        "IV–V–I (major)",
+        "ii–V–vi (major)"
+      ],
+      "answer": 0,
+      "why": "Only the first chord differs: a soft minor seventh chord means ii, a bright major seventh chord means IV. Chords two and three are the same V and I.",
+      "explanations": [
+        "ii–V–I: it opens on a soft minor seventh chord, tightens on the dominant, then lands on a bright home chord.",
+        "IV–V–I would open on a bright major seventh chord. The first chord here is soft and minor, so it is ii, not IV.",
+        "ii–V–vi starts the same way but would end on a minor chord. This one ends on the bright, settled home chord."
+      ],
+      "id": "ear-predominant-choice-11"
+    },
+    {
+      "type": "mcq",
+      "q": "A major-key progression plays. Which one is it?",
+      "audio": {
+        "notes": [
+          [
+            -19,
+            9,
+            12,
+            16
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.1,
+        "gap": 0.3
+      },
+      "options": [
+        "ii–V–vi (major)",
+        "ii–V–I (major)",
+        "IV–V–I (major)"
+      ],
+      "answer": 2,
+      "why": "Only the first chord differs: a soft minor seventh chord means ii, a bright major seventh chord means IV. Chords two and three are the same V and I.",
+      "explanations": [
+        "ii–V–vi would open on a minor chord and end on a minor chord. This one opens bright and ends on the bright home chord.",
+        "ii–V–I would open on a soft minor seventh chord. The first chord here is bright and major, so it is IV.",
+        "IV–V–I: it opens on a bright major seventh chord, steps up to the dominant, then lands home."
+      ],
+      "id": "ear-predominant-choice-12"
+    }
+  ]
+}

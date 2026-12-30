@@ -1,0 +1,40 @@
+{
+  "format": "text/1",
+  "mistake": "Two melodies with the same contour must use identical intervals.",
+  "animation_todo": "Keep an arch outline fixed and change individual interval sizes. Toggle a repeated pitch to show that level motion is neither a rise nor fall.",
+  "sources": [
+    "ml_contour",
+    "ml_steps_leaps"
+  ],
+  "exercises": [
+    {
+      "id": "comp-melodic-shape-1",
+      "type": "qa",
+      "q": "Two lines both rise then fall, but one uses larger intervals. What do they share?",
+      "a": "Their contour, not necessarily their intervals.",
+      "why": "Contour ignores interval size and records whether the line rises, falls or stays level."
+    },
+    {
+      "id": "comp-melodic-shape-2",
+      "type": "qa",
+      "q": "A brief requires only adjacent scale notes. One move skips a scale note. What fails?",
+      "a": "The stepwise-motion constraint.",
+      "why": "Skipping a scale member creates a leap under this exercise’s definition."
+    },
+    {
+      "id": "comp-melodic-shape-3",
+      "type": "qa",
+      "q": "Can a repeated note count as an upward step?",
+      "a": "No. Its pitch does not move.",
+      "why": "A repeated note maintains pitch. A step requires motion to an adjacent scale pitch."
+    }
+  ],
+  "source_exercises": [
+    "ct-hear",
+    "ct-plot",
+    "ct-leaves-out",
+    "sl-hear",
+    "sl-count",
+    "sl-sort"
+  ]
+}

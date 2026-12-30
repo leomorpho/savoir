@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "brp2_name_progression",
+    "brp2_sus_add9",
+    "brp2_sample_harmony"
+  ],
+  "mistake": "The first chord in a repeating loop is always I.",
+  "animation_todo": "Rotate a silent four-slot chord loop while holding its pitch content fixed. Move phrase-ending and bass emphasis markers; compare suspended and third-bearing chord labels.",
+  "exercises": [
+    {
+      "id": "style-pop-loops-1",
+      "type": "mcq",
+      "q": "A loop begins on a chord that never receives melodic rest or phrase closure. What should you do before calling it I?",
+      "options": [
+        "Check evidence for the tonal center",
+        "Assume all loops are atonal",
+        "Count only its position in the file"
+      ],
+      "answer": 0,
+      "why": "Loop boundaries and tonal hierarchy are separate kinds of information."
+    },
+    {
+      "id": "style-pop-loops-2",
+      "type": "qa",
+      "q": "Why can the same chords receive different Roman numerals under two proposed centers?",
+      "a": "Each numeral names a root relative to its chosen tonic, so the reference changes the labels.",
+      "why": "A recurring chord loop does not make its first chord the tonic by definition."
+    },
+    {
+      "id": "style-pop-loops-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "An add9 chord must omit its third exactly as a suspended chord does.",
+        "Roman numerals describe chords relative to a chosen center.",
+        "A recurring chord loop does not make its first chord the tonic by definition."
+      ],
+      "wrong": 0,
+      "why": "An added ninth supplements the chord; a suspension conventionally replaces the third with another scale degree."
+    }
+  ]
+}

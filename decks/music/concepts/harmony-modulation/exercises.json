@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "chr_modulation",
+    "chr2_spot_modulation"
+  ],
+  "mistake": "A key-signature change is the only possible evidence of modulation.",
+  "animation_todo": "Toggle a single local tonicization versus a sustained new-key region; show accumulated evidence for the centre rather than a key-signature switch alone.",
+  "exercises": [
+    {
+      "id": "harmony-modulation-1",
+      "type": "qa",
+      "q": "Can music modulate without a written key-signature change?",
+      "a": "Yes. Harmonic context can establish a new tonic.",
+      "why": "A notation change is not necessary if harmony clearly establishes a new home."
+    },
+    {
+      "id": "harmony-modulation-2",
+      "type": "qa",
+      "q": "Why is one secondary dominant insufficient evidence for a lasting modulation?",
+      "a": "It can tonicize a local chord while the original key remains home.",
+      "why": "An applied dominant may emphasise one chord only, leaving the original key intact."
+    },
+    {
+      "id": "harmony-modulation-3",
+      "type": "qa",
+      "q": "After a local G arrival, several later phrases treat G as home with its own dominant support. What strengthens a modulation reading?",
+      "a": "The continuing G-centred harmonic and phrase evidence.",
+      "why": "The new tonic governs an extended region rather than just one local target."
+    }
+  ]
+}

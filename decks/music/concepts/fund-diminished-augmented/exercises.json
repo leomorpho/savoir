@@ -1,0 +1,57 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ch_dim_triad",
+    "ch_aug_triad"
+  ],
+  "mistake": "Diminished and augmented triads alter the fifth as well as specifying the third.",
+  "animation_todo": "Hold the root and third while moving the fifth by a semitone; label diminished and augmented results.",
+  "exercises": [
+    {
+      "id": "fund-diminished-augmented-1",
+      "type": "qa",
+      "q": "A diminished triad stacks two minor thirds. How many semitones from root to fifth?",
+      "why": "3 + 3 = 6, a tritone: a semitone smaller than a perfect fifth.",
+      "a": "6 semitones"
+    },
+    {
+      "id": "fund-diminished-augmented-2",
+      "type": "multi_select",
+      "q": "Which notes make a B diminished triad?",
+      "options": [
+        "B",
+        "D",
+        "D♯",
+        "F",
+        "F♯",
+        "A"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "why": "Take the minor triad B D F♯ and lower the fifth: B, D, F."
+    },
+    {
+      "id": "fund-diminished-augmented-3",
+      "type": "mcq",
+      "q": "Why does a diminished triad sound unstable?",
+      "options": [
+        "Root and fifth form a tritone, 6 semitones apart",
+        "Its third is a major third, 4 semitones up",
+        "It has four notes instead of three",
+        "Its fifth is a perfect fifth, 7 semitones"
+      ],
+      "answer": 0,
+      "why": "A tritone between root and fifth is the source of the tension."
+    },
+    {
+      "id": "fund-diminished-augmented-4",
+      "type": "qa",
+      "q": "How many different augmented triads (as sets of notes, ignoring octave) exist across the twelve notes?",
+      "why": "Each augmented triad repeats every 4 semitones, so 12 ÷ 3 = 4.",
+      "a": "4 triads"
+    }
+  ]
+}

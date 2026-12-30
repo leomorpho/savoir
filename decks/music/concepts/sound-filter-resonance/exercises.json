@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy_filters",
+    "ac_formants"
+  ],
+  "mistake": "More resonance means that the filter passes a wider upper range.",
+  "animation_todo": "Keep cutoff fixed on a silent response plot and vary resonance. Then sweep cutoff with resonance fixed; mark the peak region and output level.",
+  "exercises": [
+    {
+      "id": "sound-filter-resonance-1",
+      "type": "mcq",
+      "q": "The cutoff stays fixed and a narrow peak near it grows. Which control most directly explains this?",
+      "options": [
+        "Resonance",
+        "Oscillator pitch",
+        "Envelope release"
+      ],
+      "answer": 0,
+      "why": "Resonance changes the emphasis near the filter boundary."
+    },
+    {
+      "id": "sound-filter-resonance-2",
+      "type": "qa",
+      "q": "Why recheck output headroom after raising filter resonance?",
+      "a": "The emphasized band can raise signal peaks even if much of the spectrum is being cut.",
+      "why": "Filter resonance emphasizes frequencies near cutoff; it is separate from cutoff position."
+    },
+    {
+      "id": "sound-filter-resonance-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Moving a resonant cutoff moves its region of emphasis through the spectrum.",
+        "Filter resonance emphasizes frequencies near cutoff; it is separate from cutoff position.",
+        "All resonant filters eventually become audible oscillators at the same setting."
+      ],
+      "wrong": 2,
+      "why": "Self-oscillation depends on the filter design; a resonance label alone does not guarantee it."
+    }
+  ]
+}

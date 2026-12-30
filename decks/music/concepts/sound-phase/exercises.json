@@ -1,0 +1,41 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy_phase"
+  ],
+  "mistake": "Polarity inversion and time delay are interchangeable fixes for all signals.",
+  "animation_todo": "Sum two silent waveforms. Switch polarity and vary delay separately; compare a sine with a multi-frequency signal and show the resulting comb-filter spectrum.",
+  "exercises": [
+    {
+      "id": "sound-phase-1",
+      "type": "mcq",
+      "q": "Two microphones carry delayed copies of a complex sound. Why may a polarity switch fail to restore all frequencies?",
+      "options": [
+        "Delay causes different phase shifts at different frequencies",
+        "Polarity cannot affect a sum",
+        "Delay changes only loudness"
+      ],
+      "answer": 0,
+      "why": "One polarity inversion does not reverse the frequency-dependent phase relation introduced by delay."
+    },
+    {
+      "id": "sound-phase-2",
+      "type": "qa",
+      "q": "When can an inverted copy cancel a signal completely?",
+      "a": "When it is otherwise identical in amplitude and timing and the two are summed exactly.",
+      "why": "The sum of two signals depends on how their waveforms line up."
+    },
+    {
+      "id": "sound-phase-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "For a complex signal, one delay corresponds to different phase angles at different frequencies.",
+        "The sum of two signals depends on how their waveforms line up.",
+        "If two channels look individually healthy, their mono sum cannot lose frequencies."
+      ],
+      "wrong": 2,
+      "why": "Relative timing or polarity can cause cancellation when the channels are combined."
+    }
+  ]
+}

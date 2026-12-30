@@ -1,0 +1,704 @@
+{
+  "format": "text/1",
+  "sources": [
+    "eme_minor_melodies"
+  ],
+  "mistake": "The contour alone determines the exact melody.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating dictate minor-key melodies. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A progression sets a minor key, then a short melody plays. Which scale degrees does it use?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.12
+      },
+      "options": [
+        "1–3–5",
+        "1–♭3–5",
+        "5–♭3–1",
+        "1–♭3–4"
+      ],
+      "answer": 1,
+      "why": "Listen for the soft lowered third: a bright third would be one semitone higher. The closest option, 1–3–5, is one note's twin (3 for ♭3, one semitone apart).",
+      "explanations": [
+        "1–3–5 is one note's twin (3 for ♭3, one semitone apart): note 2 would be 3, 1 semitone above the ♭3 heard.",
+        "1–♭3–5 is the melody: it starts on 1, leaps up to ♭3, leaps up to 5.",
+        "5–♭3–1 is the melody played backwards: note 1 would be 5, 7 semitones above the 1 heard; note 3 would be 1, 7 semitones below the 5 heard.",
+        "1–♭3–4 is one note a step off: note 3 would be 4, 2 semitones below the 5 heard."
+      ],
+      "id": "ear-melody-minor-1"
+    },
+    {
+      "id": "ear-melody-minor-2",
+      "type": "match",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            7
+          ],
+          [
+            3
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.15
+      },
+      "q": "After the opening harmony, match each melody note’s position to its scale degree. Count only the single-note melody.",
+      "pairs": [
+        [
+          "Note 1",
+          "5"
+        ],
+        [
+          "Note 2",
+          "♭3"
+        ],
+        [
+          "Note 3",
+          "1"
+        ]
+      ],
+      "why": "Keep the tonic fixed and match each position, preserving the full heard order."
+    },
+    {
+      "id": "ear-melody-minor-3",
+      "type": "multi_select",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.1
+      },
+      "q": "After the opening harmony, which scale degrees occur in the single-note melody? Select every heard degree; ignore repetitions.",
+      "options": [
+        "1",
+        "2",
+        "♭3",
+        "3",
+        "4",
+        "5",
+        "♭6",
+        "6",
+        "♭7",
+        "7"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "why": "Count a degree only if it appears in the melody, not merely inside the opening reference chords. Lowered degrees use parallel-major labels."
+    },
+    {
+      "type": "mcq",
+      "q": "A progression sets a minor key, then a short melody plays. Which scale degrees does it use?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.12
+      },
+      "options": [
+        "3–2–1",
+        "♭3–2–1",
+        "1–2–♭3",
+        "♭3–2–2"
+      ],
+      "answer": 1,
+      "why": "Listen for the soft lowered third: a bright third would be one semitone higher. The closest option, 3–2–1, is one note's twin (3 for ♭3, one semitone apart).",
+      "explanations": [
+        "3–2–1 is one note's twin (3 for ♭3, one semitone apart): note 1 would be 3, 1 semitone above the ♭3 heard.",
+        "♭3–2–1 is the melody: it starts on ♭3, steps down to 2, steps down to 1.",
+        "1–2–♭3 is the melody played backwards: note 1 would be 1, 3 semitones below the ♭3 heard; note 3 would be ♭3, 3 semitones above the 1 heard.",
+        "♭3–2–2 is one note a step off: note 3 would be 2, 2 semitones above the 1 heard."
+      ],
+      "id": "ear-melody-minor-4"
+    },
+    {
+      "type": "mcq",
+      "q": "The chords establish a natural minor key, then a melody plays in turn. Which degrees are they?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.15
+      },
+      "options": [
+        "5–6–5",
+        "5–4–5",
+        "5–♭6–5",
+        "5–♭7–5"
+      ],
+      "answer": 2,
+      "why": "Count semitones from home: ♭3 is 3, ♭6 is 8, ♭7 is 10. The closest option, 5–6–5, is one note's twin (6 for ♭6, one semitone apart).",
+      "explanations": [
+        "5–6–5 is one note's twin (6 for ♭6, one semitone apart): note 2 would be 6, 1 semitone above the ♭6 heard.",
+        "5–4–5 is one note a leap off: note 2 would be 4, 3 semitones below the ♭6 heard.",
+        "5–♭6–5 is the melody: it starts on 5, steps up to ♭6, steps down to 5.",
+        "5–♭7–5 is one note a step off: note 2 would be ♭7, 2 semitones above the ♭6 heard."
+      ],
+      "id": "ear-melody-minor-5"
+    },
+    {
+      "id": "ear-melody-minor-6",
+      "type": "match",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            10
+          ],
+          [
+            8
+          ],
+          [
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.1
+      },
+      "q": "After the opening harmony, match each melody note’s position to its scale degree. Count only the single-note melody.",
+      "pairs": [
+        [
+          "Note 1",
+          "♭7"
+        ],
+        [
+          "Note 2",
+          "♭6"
+        ],
+        [
+          "Note 3",
+          "5"
+        ]
+      ],
+      "why": "Keep the tonic fixed and match each position, preserving the full heard order."
+    },
+    {
+      "id": "ear-melody-minor-7",
+      "type": "multi_select",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.12
+      },
+      "q": "After the opening harmony, which scale degrees occur in the single-note melody? Select every heard degree; ignore repetitions.",
+      "options": [
+        "1",
+        "2",
+        "♭3",
+        "3",
+        "4",
+        "5",
+        "♭6",
+        "6",
+        "♭7",
+        "7"
+      ],
+      "answers": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "why": "Count a degree only if it appears in the melody, not merely inside the opening reference chords. Lowered degrees use parallel-major labels."
+    },
+    {
+      "type": "mcq",
+      "q": "The chords establish a natural minor key, then a melody plays in turn. Which degrees are they?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.15
+      },
+      "options": [
+        "5–4–3–2",
+        "5–4–♭3–♭3",
+        "5–4–♭3–2",
+        "5–♭3–4–2"
+      ],
+      "answer": 2,
+      "why": "Count semitones from home: ♭3 is 3, ♭6 is 8, ♭7 is 10. The closest option, 5–4–3–2, is one note's twin (3 for ♭3, one semitone apart).",
+      "explanations": [
+        "5–4–3–2 is one note's twin (3 for ♭3, one semitone apart): note 3 would be 3, 1 semitone above the ♭3 heard.",
+        "5–4–♭3–♭3 is one note a step off: note 4 would be ♭3, 1 semitone above the 2 heard.",
+        "5–4–♭3–2 is the melody: it starts on 5, steps down to 4, steps down to ♭3, steps down to 2.",
+        "5–♭3–4–2 is the same notes in a different order: note 2 would be ♭3, 2 semitones below the 4 heard; note 3 would be 4, 2 semitones above the ♭3 heard."
+      ],
+      "id": "ear-melody-minor-8"
+    },
+    {
+      "type": "mcq",
+      "q": "After the minor home chords, a short melody plays. What degrees does it use?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ],
+          [
+            3
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.1
+      },
+      "options": [
+        "1–3–5–♭3",
+        "1–♭3–5–♭3",
+        "1–♭3–5–3",
+        "1–♭3–♭3–5"
+      ],
+      "answer": 1,
+      "why": "A lowered note sits one semitone below its major twin; compare the heard note with both. The closest option, 1–3–5–♭3, is one note's twin (3 for ♭3, one semitone apart).",
+      "explanations": [
+        "1–3–5–♭3 is one note's twin (3 for ♭3, one semitone apart): note 2 would be 3, 1 semitone above the ♭3 heard.",
+        "1–♭3–5–♭3 is the melody: it starts on 1, leaps up to ♭3, leaps up to 5, leaps down to ♭3.",
+        "1–♭3–5–3 is one note's twin (3 for ♭3, one semitone apart): note 4 would be 3, 1 semitone above the ♭3 heard.",
+        "1–♭3–♭3–5 is the same notes in a different order: note 3 would be ♭3, 4 semitones below the 5 heard; note 4 would be 5, 4 semitones above the ♭3 heard."
+      ],
+      "id": "ear-melody-minor-9"
+    },
+    {
+      "type": "mcq",
+      "q": "A progression sets a minor key, then a short melody plays. Which scale degrees does it use?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            12
+          ],
+          [
+            10
+          ],
+          [
+            8
+          ],
+          [
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.12
+      },
+      "options": [
+        "8–7–♭6–5",
+        "8–♭7–6–5",
+        "8–♭7–♭6–5",
+        "5–♭6–♭7–8"
+      ],
+      "answer": 2,
+      "why": "A lowered note sits one semitone below its major twin; compare the heard note with both. The closest option, 8–7–♭6–5, is one note's twin (7 for ♭7, one semitone apart).",
+      "explanations": [
+        "8–7–♭6–5 is one note's twin (7 for ♭7, one semitone apart): note 2 would be 7, 1 semitone above the ♭7 heard.",
+        "8–♭7–6–5 is one note's twin (6 for ♭6, one semitone apart): note 3 would be 6, 1 semitone above the ♭6 heard.",
+        "8–♭7–♭6–5 is the melody: it starts on 8, steps down to ♭7, steps down to ♭6, steps down to 5.",
+        "5–♭6–♭7–8 is the melody played backwards: it would start on 5 and end on 8, where the melody starts on 8 and ends on 5."
+      ],
+      "id": "ear-melody-minor-10"
+    },
+    {
+      "id": "ear-melody-minor-11",
+      "type": "multi_select",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            10
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.15
+      },
+      "q": "After the opening harmony, which scale degrees occur in the single-note melody? Select every heard degree; ignore repetitions.",
+      "options": [
+        "1",
+        "2",
+        "♭3",
+        "3",
+        "4",
+        "5",
+        "♭6",
+        "6",
+        "♭7",
+        "7"
+      ],
+      "answers": [
+        2,
+        4,
+        5,
+        8
+      ],
+      "why": "Count a degree only if it appears in the melody, not merely inside the opening reference chords. Lowered degrees use parallel-major labels."
+    },
+    {
+      "type": "mcq",
+      "q": "After the minor home chords, a short melody plays. What degrees does it use?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            10
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.1
+      },
+      "options": [
+        "5–6–♭7–8",
+        "5–♭6–♭7–8",
+        "5–♭6–7–8",
+        "8–♭7–♭6–5"
+      ],
+      "answer": 1,
+      "why": "A lowered note sits one semitone below its major twin; compare the heard note with both. The closest option, 5–6–♭7–8, is one note's twin (6 for ♭6, one semitone apart).",
+      "explanations": [
+        "5–6–♭7–8 is one note's twin (6 for ♭6, one semitone apart): note 2 would be 6, 1 semitone above the ♭6 heard.",
+        "5–♭6–♭7–8 is the melody: it starts on 5, steps up to ♭6, steps up to ♭7, steps up to 8.",
+        "5–♭6–7–8 is one note's twin (7 for ♭7, one semitone apart): note 3 would be 7, 1 semitone above the ♭7 heard.",
+        "8–♭7–♭6–5 is the melody played backwards: it would start on 8 and end on 5, where the melody starts on 5 and ends on 8."
+      ],
+      "id": "ear-melody-minor-12"
+    }
+  ]
+}

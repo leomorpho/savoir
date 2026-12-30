@@ -1,0 +1,48 @@
+{
+  "format": "text/1",
+  "mistake": "A motif is defined by its exact starting pitch.",
+  "animation_todo": "Move the returning cell higher or change its rhythm. Compare preserved interval and duration patterns beside the first statement.",
+  "sources": [
+    "ml_motif",
+    "ml_hooks",
+    "ml_repetition_variation"
+  ],
+  "exercises": [
+    {
+      "id": "comp-motif-1",
+      "type": "mcq",
+      "q": "An idea returns higher with its rhythm and interval pattern preserved. Is it related by transposition?",
+      "why": "Transposition preserves the directed intervals and duration pattern while moving the entire figure to a new pitch level.",
+      "options": [
+        "No; a motif must start on its original pitch.",
+        "Yes. Its starting pitch changes while its internal pattern stays.",
+        "No; only an unchanged instrument can preserve a motif."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "comp-motif-2",
+      "type": "qa",
+      "q": "A brief calls for the same rhythm on each return. A revision changes all durations. Does it meet the brief?",
+      "a": "No. Restore the rhythm, even if the pitches change.",
+      "why": "The fixed rhythm is the intended thread across returns; altered pitches do not compensate for changing that fixed feature."
+    },
+    {
+      "id": "comp-motif-3",
+      "type": "qa",
+      "q": "Why does a short idea heard only once not establish recurring motivic unity?",
+      "a": "There is no return for the listener to connect with the first statement.",
+      "why": "Recurrence lets a listener compare statements. A lone short figure can become a motif later, but has not yet supplied a recurring connection."
+    }
+  ],
+  "source_exercises": [
+    "mo-hear",
+    "mo-define",
+    "mo-pitch-change",
+    "mo-odd",
+    "hk-hear",
+    "hk-why",
+    "rv-hear",
+    "rv-sort"
+  ]
+}

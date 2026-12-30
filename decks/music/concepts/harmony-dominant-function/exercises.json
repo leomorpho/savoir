@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "dh_dominant",
+    "dh_leading_tone"
+  ],
+  "mistake": "Every major chord creates dominant function.",
+  "animation_todo": "Select G or F in C major; highlight leading-tone B only when present and show its tonic destination.",
+  "exercises": [
+    {
+      "id": "harmony-dominant-function-1",
+      "type": "qa",
+      "q": "Why does B in G major help G act as dominant in C major?",
+      "a": "B lies a semitone below tonic C and tends toward it.",
+      "why": "The semitone B–C creates directed motion toward the C tonic."
+    },
+    {
+      "id": "harmony-dominant-function-2",
+      "type": "qa",
+      "q": "Does F major normally have dominant function in C major?",
+      "a": "No. IV commonly has predominant function.",
+      "why": "F lacks the leading tone B and commonly prepares rather than supplies dominant function."
+    },
+    {
+      "id": "harmony-dominant-function-3",
+      "type": "qa",
+      "q": "In D major, which tone of A major is the leading tone to tonic?",
+      "a": "C♯.",
+      "why": "C♯ is a semitone below D and is the third of the dominant chord A."
+    }
+  ]
+}

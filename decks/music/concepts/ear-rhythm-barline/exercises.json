@@ -1,0 +1,447 @@
+{
+  "format": "text/1",
+  "sources": [
+    "emr_bar_one",
+    "emr_syncopation"
+  ],
+  "mistake": "The first audible note always marks beat 1.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear pickups and syncopation. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Listen to the beginning of this 4/4 groove. How many beats sound before the first full bar? Choose zero if it begins directly on beat 1.",
+      "audio": "_music_e03_bo_01.mp3",
+      "options": [
+        "No lead-in at all",
+        "Two beats of lead-in",
+        "One beat of lead-in",
+        "Three beats of lead-in"
+      ],
+      "answer": 1,
+      "why": "Count the beats before the low drum and bass (or a crash and chord) land together: those beats are the lead-in.",
+      "explanations": [
+        "No lead-in would put the downbeat after 0 ticks; it arrives after 2 ticks.",
+        "2 melody notes sound before the low drum and bass arrive, so the first full bar begins after 2 beats.",
+        "1 beat of lead-in would put the downbeat after 1 tick; it arrives after 2 ticks.",
+        "3 beats of lead-in would put the downbeat after 3 ticks; it arrives after 2 ticks."
+      ],
+      "id": "ear-rhythm-barline-1"
+    },
+    {
+      "type": "mcq",
+      "q": "The first full bar of this 4/4 groove begins where the harmony and the low sounds arrive. How many beats come before that?",
+      "audio": "_music_e03_bo_02.mp3",
+      "options": [
+        "One beat of lead-in",
+        "Two beats of lead-in",
+        "No lead-in at all",
+        "Three beats of lead-in"
+      ],
+      "answer": 2,
+      "why": "Count the beats before the low drum and bass (or a crash and chord) land together: those beats are the lead-in.",
+      "explanations": [
+        "1 beat of lead-in would put the downbeat after 1 tick; it arrives after 0 ticks.",
+        "2 beats of lead-in would put the downbeat after 2 ticks; it arrives after 0 ticks.",
+        "The low drum and bass arrive on the very first tick, so the recording starts on the downbeat.",
+        "3 beats of lead-in would put the downbeat after 3 ticks; it arrives after 0 ticks."
+      ],
+      "id": "ear-rhythm-barline-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the beginning of this 4/4 groove. How many beats sound before the first full bar? Choose zero if it begins directly on beat 1.",
+      "audio": "_music_e03_bo_03.mp3",
+      "options": [
+        "No lead-in at all",
+        "Two beats of lead-in",
+        "Three beats of lead-in",
+        "One beat of lead-in"
+      ],
+      "answer": 3,
+      "why": "Count the beats before the low drum and bass (or a crash and chord) land together: those beats are the lead-in.",
+      "explanations": [
+        "No lead-in would put the downbeat after 0 ticks; it arrives after 1 tick.",
+        "2 beats of lead-in would put the downbeat after 2 ticks; it arrives after 1 tick.",
+        "3 beats of lead-in would put the downbeat after 3 ticks; it arrives after 1 tick.",
+        "1 melody note sounds before a crash and a new chord arrive, so the first full bar begins after 1 beat."
+      ],
+      "id": "ear-rhythm-barline-3"
+    },
+    {
+      "type": "mcq",
+      "q": "The first full bar of this 4/4 groove begins where the harmony and the low sounds arrive. How many beats come before that?",
+      "audio": "_music_e03_bo_04.mp3",
+      "options": [
+        "Three beats of lead-in",
+        "No lead-in at all",
+        "One beat of lead-in",
+        "Two beats of lead-in"
+      ],
+      "answer": 0,
+      "why": "Count the beats before the low drum and bass (or a crash and chord) land together: those beats are the lead-in.",
+      "explanations": [
+        "3 melody notes sound before the low drum and bass arrive, so the first full bar begins after 3 beats.",
+        "No lead-in would put the downbeat after 0 ticks; it arrives after 3 ticks.",
+        "1 beat of lead-in would put the downbeat after 1 tick; it arrives after 3 ticks.",
+        "2 beats of lead-in would put the downbeat after 2 ticks; it arrives after 3 ticks."
+      ],
+      "id": "ear-rhythm-barline-4"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the beginning of this 4/4 groove. How many beats sound before the first full bar? Choose zero if it begins directly on beat 1.",
+      "audio": "_music_e03_bo_05.mp3",
+      "options": [
+        "No lead-in at all",
+        "Two beats of lead-in",
+        "One beat of lead-in",
+        "Three beats of lead-in"
+      ],
+      "answer": 1,
+      "why": "Count the beats before the low drum and bass (or a crash and chord) land together: those beats are the lead-in.",
+      "explanations": [
+        "No lead-in would put the downbeat after 0 ticks; it arrives after 2 ticks.",
+        "2 melody notes sound before a crash and a new chord arrive, so the first full bar begins after 2 beats.",
+        "1 beat of lead-in would put the downbeat after 1 tick; it arrives after 2 ticks.",
+        "3 beats of lead-in would put the downbeat after 3 ticks; it arrives after 2 ticks."
+      ],
+      "id": "ear-rhythm-barline-5"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop of a 4/4 groove is cut so it starts part-way through a bar. The low drum always lands on beat 1. On which beat of the bar does the recording start?",
+      "audio": "_music_e03_bo_06.mp3",
+      "options": [
+        "Beat 1",
+        "Beat 3",
+        "Beat 2",
+        "Beat 4"
+      ],
+      "answer": 2,
+      "why": "Count the ticks that sound before the low drum lands; subtract from the bar length to find the starting beat.",
+      "explanations": [
+        "Starting on beat 1 would put the low drum first; it arrives after 3 ticks.",
+        "Starting on beat 3 would put the low drum after 2 ticks; it arrives after 3 ticks.",
+        "3 ticks pass before the low drum lands on beat 1, so the recording starts on beat 2.",
+        "Starting on beat 4 would put the low drum after 1 tick; it arrives after 3 ticks."
+      ],
+      "id": "ear-rhythm-barline-6"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop of a 4/4 groove is cut so it starts part-way through a bar. The low drum always lands on beat 1. On which beat of the bar does the recording start?",
+      "audio": "_music_e03_bo_07.mp3",
+      "options": [
+        "Beat 1",
+        "Beat 2",
+        "Beat 4",
+        "Beat 3"
+      ],
+      "answer": 3,
+      "why": "Count the ticks that sound before the low drum lands; subtract from the bar length to find the starting beat.",
+      "explanations": [
+        "Starting on beat 1 would put the low drum first; it arrives after 2 ticks.",
+        "Starting on beat 2 would put the low drum after 3 ticks; it arrives after 2 ticks.",
+        "Starting on beat 4 would put the low drum after 1 tick; it arrives after 2 ticks.",
+        "2 ticks pass before the low drum lands on beat 1, so the recording starts on beat 3."
+      ],
+      "id": "ear-rhythm-barline-7"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop of a 4/4 groove is cut so it starts part-way through a bar. The low drum always lands on beat 1. On which beat of the bar does the recording start?",
+      "audio": "_music_e03_bo_08.mp3",
+      "options": [
+        "Beat 4",
+        "Beat 1",
+        "Beat 2",
+        "Beat 3"
+      ],
+      "answer": 0,
+      "why": "Count the ticks that sound before the low drum lands; subtract from the bar length to find the starting beat.",
+      "explanations": [
+        "1 tick passes before the low drum lands on beat 1, so the recording starts on beat 4.",
+        "Starting on beat 1 would put the low drum first; it arrives after 1 tick.",
+        "Starting on beat 2 would put the low drum after 3 ticks; it arrives after 1 tick.",
+        "Starting on beat 3 would put the low drum after 2 ticks; it arrives after 1 tick."
+      ],
+      "id": "ear-rhythm-barline-8"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop of a 3/4 groove is cut so it starts part-way through a bar. The low drum always lands on beat 1. On which beat of the bar does the recording start?",
+      "audio": "_music_e03_bo_09.mp3",
+      "options": [
+        "Beat 2",
+        "Beat 1",
+        "Beat 3"
+      ],
+      "answer": 0,
+      "why": "Count the ticks that sound before the low drum lands; subtract from the bar length to find the starting beat.",
+      "explanations": [
+        "2 ticks pass before the low drum lands on beat 1, so the recording starts on beat 2.",
+        "Starting on beat 1 would put the low drum first; it arrives after 2 ticks.",
+        "Starting on beat 3 would put the low drum after 1 tick; it arrives after 2 ticks."
+      ],
+      "id": "ear-rhythm-barline-9"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop of a 3/4 groove is cut so it starts part-way through a bar. The low drum always lands on beat 1. On which beat of the bar does the recording start?",
+      "audio": "_music_e03_bo_10.mp3",
+      "options": [
+        "Beat 1",
+        "Beat 3",
+        "Beat 2"
+      ],
+      "answer": 1,
+      "why": "Count the ticks that sound before the low drum lands; subtract from the bar length to find the starting beat.",
+      "explanations": [
+        "Starting on beat 1 would put the low drum first; it arrives after 1 tick.",
+        "1 tick passes before the low drum lands on beat 1, so the recording starts on beat 3.",
+        "Starting on beat 2 would put the low drum after 2 ticks; it arrives after 1 tick."
+      ],
+      "id": "ear-rhythm-barline-10"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop of a 4/4 groove is cut so it starts part-way through a bar. The low drum always lands on beat 1. On which beat of the bar does the recording start?",
+      "audio": "_music_e03_bo_11.mp3",
+      "options": [
+        "Beat 1",
+        "Beat 2",
+        "Beat 4",
+        "Beat 3"
+      ],
+      "answer": 3,
+      "why": "Count the ticks that sound before the low drum lands; subtract from the bar length to find the starting beat.",
+      "explanations": [
+        "Starting on beat 1 would put the low drum first; it arrives after 2 ticks.",
+        "Starting on beat 2 would put the low drum after 3 ticks; it arrives after 2 ticks.",
+        "Starting on beat 4 would put the low drum after 1 tick; it arrives after 2 ticks.",
+        "2 ticks pass before the low drum lands on beat 1, so the recording starts on beat 3."
+      ],
+      "id": "ear-rhythm-barline-11"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop of a 3/4 groove is cut so it starts part-way through a bar. The low drum always lands on beat 1. On which beat of the bar does the recording start?",
+      "audio": "_music_e03_bo_12.mp3",
+      "options": [
+        "Beat 2",
+        "Beat 1",
+        "Beat 3"
+      ],
+      "answer": 0,
+      "why": "Count the ticks that sound before the low drum lands; subtract from the bar length to find the starting beat.",
+      "explanations": [
+        "2 ticks pass before the low drum lands on beat 1, so the recording starts on beat 2.",
+        "Starting on beat 1 would put the low drum first; it arrives after 2 ticks.",
+        "Starting on beat 3 would put the low drum after 1 tick; it arrives after 2 ticks."
+      ],
+      "id": "ear-rhythm-barline-12"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the rhythm against the soft tick. Is it syncopated?",
+      "audio": "_music_e03_sy_01.mp3",
+      "options": [
+        "Syncopated: an off-beat note skips over a beat",
+        "Not syncopated: every beat gets a new note",
+        "Syncopated, because the notes are fast"
+      ],
+      "answer": 1,
+      "why": "Tap the beat, then check: does every beat start a new note, or does an off-beat note carry over a beat?",
+      "explanations": [
+        "No beat is skipped here: four quarter notes put one new note on each beat.",
+        "Every beat starts a note: four quarter notes put one new note on each beat.",
+        "Fast notes that land on the beats are not syncopated; only notes that skip over a beat are."
+      ],
+      "id": "ear-rhythm-barline-13"
+    },
+    {
+      "type": "mcq",
+      "q": "A rhythm plays over a steady pulse. Which description fits it?",
+      "audio": "_music_e03_sy_02.mp3",
+      "options": [
+        "Not syncopated: every beat gets a new note",
+        "Syncopated, because the notes are fast",
+        "Syncopated: an off-beat note skips over a beat"
+      ],
+      "answer": 2,
+      "why": "Tap the beat, then check: does every beat start a new note, or does an off-beat note carry over a beat?",
+      "explanations": [
+        "A beat does pass without a new note here: the note starting on the 'and' of beat 2 rings through beat 3, so beat 3 gets no new note.",
+        "Speed is not the test, position is: the note starting on the 'and' of beat 2 rings through beat 3, so beat 3 gets no new note.",
+        "A beat is skipped: the note starting on the 'and' of beat 2 rings through beat 3, so beat 3 gets no new note."
+      ],
+      "id": "ear-rhythm-barline-14"
+    },
+    {
+      "type": "mcq",
+      "q": "A one-bar rhythm repeats over a steady soft tick on every beat. Is the rhythm syncopated?",
+      "audio": "_music_e03_sy_03.mp3",
+      "options": [
+        "Not syncopated: every beat gets a new note",
+        "Syncopated: an off-beat note skips over a beat",
+        "Syncopated, because the notes are fast"
+      ],
+      "answer": 0,
+      "why": "Tap the beat, then check: does every beat start a new note, or does an off-beat note carry over a beat?",
+      "explanations": [
+        "Every beat starts a note: the notes on the 'and's are each followed by a new note on the following beat.",
+        "No beat is skipped here: the notes on the 'and's are each followed by a new note on the following beat.",
+        "Fast notes that land on the beats are not syncopated; only notes that skip over a beat are."
+      ],
+      "id": "ear-rhythm-barline-15"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the rhythm against the soft tick. Is it syncopated?",
+      "audio": "_music_e03_sy_04.mp3",
+      "options": [
+        "Not syncopated: every beat gets a new note",
+        "Syncopated: an off-beat note skips over a beat",
+        "Syncopated, because the notes are fast"
+      ],
+      "answer": 1,
+      "why": "Tap the beat, then check: does every beat start a new note, or does an off-beat note carry over a beat?",
+      "explanations": [
+        "A beat does pass without a new note here: the second note starts halfway through beat 2 and rings through beat 3, so beat 3 gets no new note.",
+        "A beat is skipped: the second note starts halfway through beat 2 and rings through beat 3, so beat 3 gets no new note.",
+        "Speed is not the test, position is: the second note starts halfway through beat 2 and rings through beat 3, so beat 3 gets no new note."
+      ],
+      "id": "ear-rhythm-barline-16"
+    },
+    {
+      "type": "mcq",
+      "q": "A rhythm plays over a steady pulse. Which description fits it?",
+      "audio": "_music_e03_sy_05.mp3",
+      "options": [
+        "Syncopated: an off-beat note skips over a beat",
+        "Syncopated, because the notes are fast",
+        "Not syncopated: every beat gets a new note"
+      ],
+      "answer": 2,
+      "why": "Tap the beat, then check: does every beat start a new note, or does an off-beat note carry over a beat?",
+      "explanations": [
+        "No beat is skipped here: every beat starts a new note, whether one quarter or a burst of sixteenths.",
+        "Fast notes that land on the beats are not syncopated; only notes that skip over a beat are.",
+        "Every beat starts a new note, whether one quarter or a burst of sixteenths."
+      ],
+      "id": "ear-rhythm-barline-17"
+    },
+    {
+      "type": "mcq",
+      "q": "A one-bar rhythm repeats over a steady soft tick on every beat. Is the rhythm syncopated?",
+      "audio": "_music_e03_sy_06.mp3",
+      "options": [
+        "Syncopated: an off-beat note skips over a beat",
+        "Not syncopated: every beat gets a new note",
+        "Syncopated, because the notes are fast"
+      ],
+      "answer": 0,
+      "why": "Tap the beat, then check: does every beat start a new note, or does an off-beat note carry over a beat?",
+      "explanations": [
+        "A beat is skipped: every note starts on an 'and' and the beats themselves are silent.",
+        "A beat does pass without a new note here: every note starts on an 'and' and the beats themselves are silent.",
+        "Speed is not the test, position is: every note starts on an 'and' and the beats themselves are silent."
+      ],
+      "id": "ear-rhythm-barline-18"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the rhythm against the soft tick. Is it syncopated?",
+      "audio": "_music_e03_sy_07.mp3",
+      "options": [
+        "Syncopated: an off-beat note skips over a beat",
+        "Not syncopated: every beat gets a new note",
+        "Syncopated, because the notes are fast"
+      ],
+      "answer": 1,
+      "why": "Tap the beat, then check: does every beat start a new note, or does an off-beat note carry over a beat?",
+      "explanations": [
+        "No beat is skipped here: each 'and' note is followed by a new note on the following beat.",
+        "Every beat starts a note: each 'and' note is followed by a new note on the following beat.",
+        "Fast notes that land on the beats are not syncopated; only notes that skip over a beat are."
+      ],
+      "id": "ear-rhythm-barline-19"
+    },
+    {
+      "type": "mcq",
+      "q": "A rhythm plays over a steady pulse. Which description fits it?",
+      "audio": "_music_e03_sy_08.mp3",
+      "options": [
+        "Not syncopated: every beat gets a new note",
+        "Syncopated, because the notes are fast",
+        "Syncopated: an off-beat note skips over a beat"
+      ],
+      "answer": 2,
+      "why": "Tap the beat, then check: does every beat start a new note, or does an off-beat note carry over a beat?",
+      "explanations": [
+        "A beat does pass without a new note here: the final note starts on the 'and' of beat 3 and rings through beat 4, so beat 4 gets no new note.",
+        "Speed is not the test, position is: the final note starts on the 'and' of beat 3 and rings through beat 4, so beat 4 gets no new note.",
+        "A beat is skipped: the final note starts on the 'and' of beat 3 and rings through beat 4, so beat 4 gets no new note."
+      ],
+      "id": "ear-rhythm-barline-20"
+    },
+    {
+      "type": "mcq",
+      "q": "A one-bar rhythm repeats over a steady soft tick on every beat. Is the rhythm syncopated?",
+      "audio": "_music_e03_sy_09.mp3",
+      "options": [
+        "Syncopated: an off-beat note skips over a beat",
+        "Not syncopated: every beat gets a new note",
+        "Syncopated, because the notes are fast"
+      ],
+      "answer": 0,
+      "why": "Tap the beat, then check: does every beat start a new note, or does an off-beat note carry over a beat?",
+      "explanations": [
+        "A beat is skipped: the quarter notes start on 'and's and ring through beats 2, 3 and 4, so those beats get no new note.",
+        "A beat does pass without a new note here: the quarter notes start on 'and's and ring through beats 2, 3 and 4, so those beats get no new note.",
+        "Speed is not the test, position is: the quarter notes start on 'and's and ring through beats 2, 3 and 4, so those beats get no new note."
+      ],
+      "id": "ear-rhythm-barline-21"
+    },
+    {
+      "type": "mcq",
+      "q": "Two one-bar rhythms play one after the other over a steady soft tick, with a bar of ticks alone between them. Which is syncopated?",
+      "audio": "_music_e03_sy_10.mp3",
+      "options": [
+        "The first rhythm",
+        "Both",
+        "The second rhythm",
+        "Neither"
+      ],
+      "answer": 2,
+      "why": "Check each rhythm separately: does any beat pass with no new note while an off-beat note sounds?",
+      "explanations": [
+        "First rhythm: each 'and' note is followed by a new note on the following beat, so no beat is skipped.",
+        "Only the second skips a beat: its quarter notes start on 'and's and ring through beats 2, 3 and 4. In the first, each 'and' note is followed by a new note on the following beat.",
+        "Second: the quarter notes start on 'and's and ring through beats 2, 3 and 4, so those beats get no new note.",
+        "One of them skips a beat: the quarter notes start on 'and's and ring through beats 2, 3 and 4, so those beats get no new note."
+      ],
+      "id": "ear-rhythm-barline-22"
+    },
+    {
+      "type": "mcq",
+      "q": "Two one-bar rhythms play one after the other over a steady soft tick, with a bar of ticks alone between them. Which is syncopated?",
+      "audio": "_music_e03_sy_11.mp3",
+      "options": [
+        "The second rhythm",
+        "Both",
+        "Neither",
+        "The first rhythm"
+      ],
+      "answer": 3,
+      "why": "Check each rhythm separately: does any beat pass with no new note while an off-beat note sounds?",
+      "explanations": [
+        "Second rhythm: every beat starts a new note, whether one quarter or a burst of sixteenths, so no beat is skipped.",
+        "Only the first skips a beat: its second note starts halfway through beat 2 and rings through beat 3. In the second, every beat starts a new note, whether one quarter or a burst of sixteenths.",
+        "One of them skips a beat: the second note starts halfway through beat 2 and rings through beat 3, so beat 3 gets no new note.",
+        "First: the second note starts halfway through beat 2 and rings through beat 3, so beat 3 gets no new note."
+      ],
+      "id": "ear-rhythm-barline-23"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Savoir
 
-Study software with short lessons and rotating exercises. On hands-on cards, change a 3D model and watch the result.
+Study software and music with short lessons and rotating exercises. On hands-on cards, change a setting and watch the result.
 
 They still work like Anki. The first time you see a card, it shows a one-page lesson. After that, each review asks one question, you press **Show answer**, and you rate yourself.
 
@@ -19,7 +19,9 @@ They still work like Anki. The first time you see a card, it shows a one-page le
 | [Python and Go Internals](decks/language-internals) | how scheduling, memory and runtime rules affect services | 16 text cards |
 | [Machine Learning](decks/machine-learning) | how to train, evaluate and serve models | 22 text cards |
 
-All 230 cards work as text. The first four decks also include interactive models on all 112 cards.
+All 230 software cards work as text. The first four decks also include interactive models on all 112 cards.
+
+[Music](decks/music) has 320 cards in seven subjects. Compare voicings on playable keyboards, practise 2,000 listening prompts and read staff notation. The [music build](decks/music#build) needs a local media library.
 
 ## Get a deck
 

@@ -1,0 +1,60 @@
+{
+  "format": "text/1",
+  "sources": [
+    "pk_enharmonic",
+    "pk_double_accidentals"
+  ],
+  "mistake": "Two spellings can share a piano key while showing different scale or interval roles.",
+  "animation_todo": "Toggle F♯ and G♭ labels on one key, then change the scale context to reveal which letter is needed.",
+  "exercises": [
+    {
+      "id": "fund-enharmonic-1",
+      "type": "multi_select",
+      "q": "Which names can label the same key as F? Select all.",
+      "options": [
+        "E♯",
+        "G𝄫",
+        "F♭",
+        "B♯"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "why": "E♯ is a semitone above E, which lands on F. G𝄫 is two semitones below G, also F. F♭ is E and B♯ is C."
+    },
+    {
+      "id": "fund-enharmonic-2",
+      "type": "qa",
+      "q": "Why does a D major scale write F♯ and not G♭?",
+      "a": "Each letter name is used once, and the third degree of D major needs the letter F.",
+      "why": "The letters D E F G A B C each appear once."
+    },
+    {
+      "id": "fund-enharmonic-3",
+      "type": "mcq",
+      "q": "Which note is the same key as D♯?",
+      "options": [
+        "E♭",
+        "D♭",
+        "E",
+        "C♯"
+      ],
+      "answer": 0,
+      "why": "D♯ is a semitone above D; E♭ is a semitone below E, and these are the same black key."
+    },
+    {
+      "id": "fund-enharmonic-4",
+      "type": "mcq",
+      "q": "Which note sounds the same as F𝄪?",
+      "options": [
+        "G",
+        "F♯",
+        "A",
+        "E"
+      ],
+      "answer": 0,
+      "why": "F raised by two semitones is G: F → F♯ → G."
+    }
+  ]
+}

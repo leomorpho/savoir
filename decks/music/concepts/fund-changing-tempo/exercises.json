@@ -1,0 +1,53 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rm2_accel_rit",
+    "rm2_a_tempo",
+    "rm2_rubato",
+    "rm2_fermata"
+  ],
+  "mistake": "A tempo restores the earlier tempo; it does not mean keep accelerating.",
+  "animation_todo": "Apply ritardando, a tempo and fermata to a pulse timeline; contrast restoring tempo with continuing to slow.",
+  "exercises": [
+    {
+      "id": "fund-changing-tempo-1",
+      "type": "mcq",
+      "q": "A song's last chorus should feel as if it is winding down to a final stop. Which marking helps?",
+      "options": [
+        "Accelerando",
+        "Ritardando",
+        "A tempo",
+        "Presto"
+      ],
+      "answer": 1,
+      "why": "Slowing at the close tells the listener the music is arriving."
+    },
+    {
+      "id": "fund-changing-tempo-2",
+      "type": "mcq",
+      "q": "Three of these change the tempo gradually. Which one does not?",
+      "why": "A tempo cancels a gradual change and resets the speed immediately.",
+      "options": [
+        "Accelerando",
+        "Ritardando",
+        "Rallentando",
+        "A tempo"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "fund-changing-tempo-3",
+      "type": "qa",
+      "q": "How does a ritardando differ from a new, slower tempo marking?",
+      "a": "A ritardando slows gradually, beat by beat; a new tempo marking changes the speed at once.",
+      "why": "The word describes a process, not a destination speed."
+    },
+    {
+      "id": "fund-changing-tempo-4",
+      "type": "qa",
+      "q": "A passage slows from 100 to 70 beats a minute with a ritardando, then reads a tempo. What is the speed at a tempo?",
+      "why": "A tempo restores the main tempo, here 100.",
+      "a": "100 beats a minute"
+    }
+  ]
+}

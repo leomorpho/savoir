@@ -1,0 +1,47 @@
+{
+  "format": "text/1",
+  "mistake": "Inversion and retrograde are two names for playing a line backward.",
+  "animation_todo": "Toggle original, inversion and full event retrograde. Trace direction arrows and attach each duration to its reversed event.",
+  "sources": [
+    "ml2_inversion",
+    "ml2_retrograde"
+  ],
+  "exercises": [
+    {
+      "id": "comp-motif-transforms-1",
+      "type": "mcq",
+      "q": "A figure keeps event order but every upward interval becomes downward. Which operation is this?",
+      "why": "Inversion changes interval signs in the existing order; retrograde changes the order itself.",
+      "options": [
+        "Retrograde.",
+        "Inversion.",
+        "Instrumental doubling."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "comp-motif-transforms-2",
+      "type": "qa",
+      "q": "A full event retrograde reverses pitches but leaves an unequal duration sequence in its old order. What is missing?",
+      "a": "Reverse the durations with their events.",
+      "why": "Durations belong to events. A full event reversal reverses the rhythm as well as the pitch sequence."
+    },
+    {
+      "id": "comp-motif-transforms-3",
+      "type": "qa",
+      "q": "Does moving a figure to another instrument alone invert it?",
+      "a": "No. Timbre changes neither interval direction nor event order.",
+      "why": "Instrument choice changes sound color without changing the ordered pitch relationships."
+    }
+  ],
+  "source_exercises": [
+    "inv-pick",
+    "inv-audio",
+    "inv-effect",
+    "inv-misc",
+    "retro-pick",
+    "retro-audio",
+    "retro-seq",
+    "retro-effect"
+  ]
+}

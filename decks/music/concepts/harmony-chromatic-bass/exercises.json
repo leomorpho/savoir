@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "vl_line_cliche",
+    "chr2_chromatic_bass"
+  ],
+  "mistake": "Every chromatic bass note indicates modulation.",
+  "animation_todo": "Hold two chord tones while moving one voice by semitone; show local spelling changes alongside a fixed larger tonic-region marker.",
+  "exercises": [
+    {
+      "id": "harmony-chromatic-bass-1",
+      "type": "qa",
+      "q": "A single inner voice moves while other chord tones hold. Must every step establish a new key?",
+      "a": "No. It can decorate one harmonic area.",
+      "why": "Local chromatic motion can ornament a stable tonic region."
+    },
+    {
+      "id": "harmony-chromatic-bass-2",
+      "type": "qa",
+      "q": "What should be tracked in addition to successive chord names?",
+      "a": "The individual moving line and the larger tonal context.",
+      "why": "Following the moving voice reveals a continuous process hidden by a list of chord labels."
+    },
+    {
+      "id": "harmony-chromatic-bass-3",
+      "type": "qa",
+      "q": "A descending inner line changes one note at a time while the tonic remains established. Does the changing chord label alone prove repeated modulations?",
+      "a": "No.",
+      "why": "Local sonorities can decorate one prolonged harmonic region without each becoming a new key."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ch2_elevenths",
+    "ch2_thirteenths",
+    "brp2_neo_soul_ext"
+  ],
+  "mistake": "A thirteenth chord must contain every stacked degree in every voicing.",
+  "animation_todo": "Add ninth, eleventh or thirteenth to a shell; toggle omitted fifth and show which named extension and guide tones remain.",
+  "exercises": [
+    {
+      "id": "harmony-upper-extensions-1",
+      "type": "qa",
+      "q": "Which pitch class is the thirteenth of C?",
+      "a": "A.",
+      "why": "A is scale degree six above C, renamed thirteen as an extension."
+    },
+    {
+      "id": "harmony-upper-extensions-2",
+      "type": "qa",
+      "q": "Why might F be treated carefully over a C-major chord containing E?",
+      "a": "F forms a semitone above E and can create a strong clash.",
+      "why": "Adjacent E and F create the close interval that motivates care in this voicing."
+    },
+    {
+      "id": "harmony-upper-extensions-3",
+      "type": "qa",
+      "q": "A C13 voicing omits G but retains E, B♭ and A with root context. Is omitting G alone invalid?",
+      "a": "No.",
+      "why": "The fifth can be omitted while guide tones and the named thirteenth retain the intended harmonic information."
+    }
+  ]
+}

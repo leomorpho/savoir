@@ -1,0 +1,44 @@
+{
+  "format": "text/1",
+  "sources": [
+    "jz_ii_v_i",
+    "jz_minor_ii_v_i",
+    "jz_secondary_ii_v",
+    "jz_key_centers"
+  ],
+  "mistake": "Every ii–V must belong to the original home key.",
+  "animation_todo": "Show silent chord tiles with a movable target marker. Re-label the preceding ii and V relative to major or minor targets; extend the context to distinguish brief emphasis from a new center.",
+  "exercises": [
+    {
+      "id": "style-jazz-targets-1",
+      "type": "mcq",
+      "q": "Gm7 and C7 prepare F within a larger C-major passage. Relative to F, what are their roles?",
+      "options": [
+        "ii and V",
+        "I and IV",
+        "Unrelated chords with no possible target"
+      ],
+      "answer": 0,
+      "why": "The local target supplies the reference for the approach."
+    },
+    {
+      "id": "style-jazz-targets-2",
+      "type": "qa",
+      "q": "Why is a brief ii–V approach insufficient evidence for a permanent key change?",
+      "a": "It can tonicize a local target; modulation requires stronger continuing evidence that the new tonic has taken over.",
+      "why": "Analyze a ii–V against the chord it targets, not only the passage’s original key."
+    },
+    {
+      "id": "style-jazz-targets-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "A minor target often uses a half-diminished ii and a major-third dominant.",
+        "Analyze a ii–V against the chord it targets, not only the passage’s original key.",
+        "A minor target requires the dominant chord to have a minor third."
+      ],
+      "wrong": 2,
+      "why": "A major-third dominant commonly supplies the leading tone into a minor target."
+    }
+  ]
+}

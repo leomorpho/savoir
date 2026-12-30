@@ -1,0 +1,2486 @@
+{
+  "format": "text/1",
+  "sources": [
+    "eit_family_mixed",
+    "eit_bowed_plucked",
+    "eit_brass_woodwind",
+    "eit_flute_clarinet_sax",
+    "eit_guitar_types",
+    "eit_keyboards",
+    "eit_low_instruments",
+    "eit_mallets",
+    "eit_pads",
+    "eit_solo_section",
+    "eit_trumpet_trombone"
+  ],
+  "mistake": "Every low sound is a bass instrument.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear instrument families and playing methods. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Which family does the instrument playing this tune belong to?",
+      "audio": "_music_e19_x_fam_01.mp3",
+      "options": [
+        "Bowed string",
+        "Plucked string",
+        "Woodwind",
+        "Brass",
+        "Keys or mallets"
+      ],
+      "answer": 0,
+      "why": "Listen for a singing bowed tone that can be held steady.",
+      "explanations": [
+        "Bowed string: this is a violin, with a singing bowed tone that can be held steady.",
+        "Plucked string would give a loud start from the pluck and then a fade; this sound has a singing bowed tone that can be held steady.",
+        "Woodwind would give a smoother, breathier or reedier sound made by air across an opening or a reed; this sound has a singing bowed tone that can be held steady.",
+        "Brass would give a bright, edgy sound made by buzzing the lips into a mouthpiece; this sound has a singing bowed tone that can be held steady.",
+        "Keys or mallets would give keys or bars struck once, so each note starts at its loudest and then rings down; this sound has a singing bowed tone that can be held steady."
+      ],
+      "id": "ear-timbre-instruments-1"
+    },
+    {
+      "type": "mcq",
+      "q": "One instrument plays a short tune. Which family is it from?",
+      "audio": "_music_e19_x_fam_02.mp3",
+      "options": [
+        "Woodwind",
+        "Brass",
+        "Keys or mallets",
+        "Bowed string",
+        "Plucked string"
+      ],
+      "answer": 1,
+      "why": "Listen for a bright, edgy, piercing tone.",
+      "explanations": [
+        "Woodwind would give a smoother, breathier or reedier sound made by air across an opening or a reed; this sound has a bright, edgy, piercing tone.",
+        "Brass: this is a trumpet, with a bright, edgy, piercing tone.",
+        "Keys or mallets would give keys or bars struck once, so each note starts at its loudest and then rings down; this sound has a bright, edgy, piercing tone.",
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a bright, edgy, piercing tone.",
+        "Plucked string would give a loud start from the pluck and then a fade; this sound has a bright, edgy, piercing tone."
+      ],
+      "id": "ear-timbre-instruments-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Which group does this sound belong to?",
+      "audio": "_music_e19_x_fam_03.mp3",
+      "options": [
+        "Keys or mallets",
+        "Bowed string",
+        "Plucked string",
+        "Woodwind",
+        "Brass"
+      ],
+      "answer": 0,
+      "why": "Listen for a dry, woody mallet knock that fades very quickly.",
+      "explanations": [
+        "Keys or mallets: this is a marimba, with a dry, woody mallet knock that fades very quickly.",
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a dry, woody mallet knock that fades very quickly.",
+        "Plucked string would give a loud start from the pluck and then a fade; this sound has a dry, woody mallet knock that fades very quickly.",
+        "Woodwind would give a smoother, breathier or reedier sound made by air across an opening or a reed; this sound has a dry, woody mallet knock that fades very quickly.",
+        "Brass would give a bright, edgy sound made by buzzing the lips into a mouthpiece; this sound has a dry, woody mallet knock that fades very quickly."
+      ],
+      "id": "ear-timbre-instruments-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Which family does the instrument playing this tune belong to?",
+      "audio": "_music_e19_x_fam_04.mp3",
+      "options": [
+        "Woodwind",
+        "Brass",
+        "Keys or mallets",
+        "Bowed string",
+        "Plucked string"
+      ],
+      "answer": 4,
+      "why": "Listen for a soft, warm pluck that fades quickly.",
+      "explanations": [
+        "Woodwind would give a smoother, breathier or reedier sound made by air across an opening or a reed; this sound has a soft, warm pluck that fades quickly.",
+        "Brass would give a bright, edgy sound made by buzzing the lips into a mouthpiece; this sound has a soft, warm pluck that fades quickly.",
+        "Keys or mallets would give keys or bars struck once, so each note starts at its loudest and then rings down; this sound has a soft, warm pluck that fades quickly.",
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a soft, warm pluck that fades quickly.",
+        "Plucked string: this is a nylon-string guitar, with a soft, warm pluck that fades quickly."
+      ],
+      "id": "ear-timbre-instruments-4"
+    },
+    {
+      "type": "mcq",
+      "q": "One instrument plays a short tune. Which family is it from?",
+      "audio": "_music_e19_x_fam_05.mp3",
+      "options": [
+        "Keys or mallets",
+        "Bowed string",
+        "Plucked string",
+        "Woodwind",
+        "Brass"
+      ],
+      "answer": 3,
+      "why": "Listen for a hollow, woody, smooth reed tone.",
+      "explanations": [
+        "Keys or mallets would give keys or bars struck once, so each note starts at its loudest and then rings down; this sound has a hollow, woody, smooth reed tone.",
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a hollow, woody, smooth reed tone.",
+        "Plucked string would give a loud start from the pluck and then a fade; this sound has a hollow, woody, smooth reed tone.",
+        "Woodwind: this is a clarinet, with a hollow, woody, smooth reed tone.",
+        "Brass would give a bright, edgy sound made by buzzing the lips into a mouthpiece; this sound has a hollow, woody, smooth reed tone."
+      ],
+      "id": "ear-timbre-instruments-5"
+    },
+    {
+      "type": "mcq",
+      "q": "Which group does this sound belong to?",
+      "audio": "_music_e19_x_fam_06.mp3",
+      "options": [
+        "Plucked string",
+        "Woodwind",
+        "Brass",
+        "Keys or mallets",
+        "Bowed string"
+      ],
+      "answer": 4,
+      "why": "Listen for a deep, rich bowed tone.",
+      "explanations": [
+        "Plucked string would give a loud start from the pluck and then a fade; this sound has a deep, rich bowed tone.",
+        "Woodwind would give a smoother, breathier or reedier sound made by air across an opening or a reed; this sound has a deep, rich bowed tone.",
+        "Brass would give a bright, edgy sound made by buzzing the lips into a mouthpiece; this sound has a deep, rich bowed tone.",
+        "Keys or mallets would give keys or bars struck once, so each note starts at its loudest and then rings down; this sound has a deep, rich bowed tone.",
+        "Bowed string: this is a cello, with a deep, rich bowed tone."
+      ],
+      "id": "ear-timbre-instruments-6"
+    },
+    {
+      "type": "mcq",
+      "q": "Which family does the instrument playing this tune belong to?",
+      "audio": "_music_e19_x_fam_07.mp3",
+      "options": [
+        "Keys or mallets",
+        "Bowed string",
+        "Plucked string",
+        "Woodwind",
+        "Brass"
+      ],
+      "answer": 0,
+      "why": "Listen for a soft metal ring that lingers.",
+      "explanations": [
+        "Keys or mallets: this is a vibraphone, with a soft metal ring that lingers.",
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a soft metal ring that lingers.",
+        "Plucked string would give a loud start from the pluck and then a fade; this sound has a soft metal ring that lingers.",
+        "Woodwind would give a smoother, breathier or reedier sound made by air across an opening or a reed; this sound has a soft metal ring that lingers.",
+        "Brass would give a bright, edgy sound made by buzzing the lips into a mouthpiece; this sound has a soft metal ring that lingers."
+      ],
+      "id": "ear-timbre-instruments-7"
+    },
+    {
+      "type": "mcq",
+      "q": "One instrument plays a short tune. Which family is it from?",
+      "audio": "_music_e19_x_fam_08.mp3",
+      "options": [
+        "Plucked string",
+        "Woodwind",
+        "Brass",
+        "Keys or mallets",
+        "Bowed string"
+      ],
+      "answer": 2,
+      "why": "Listen for a rounder, darker, broader brass tone.",
+      "explanations": [
+        "Plucked string would give a loud start from the pluck and then a fade; this sound has a rounder, darker, broader brass tone.",
+        "Woodwind would give a smoother, breathier or reedier sound made by air across an opening or a reed; this sound has a rounder, darker, broader brass tone.",
+        "Brass: this is a trombone, with a rounder, darker, broader brass tone.",
+        "Keys or mallets would give keys or bars struck once, so each note starts at its loudest and then rings down; this sound has a rounder, darker, broader brass tone.",
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a rounder, darker, broader brass tone."
+      ],
+      "id": "ear-timbre-instruments-8"
+    },
+    {
+      "type": "mcq",
+      "q": "Which group does this sound belong to?",
+      "audio": "_music_e19_x_fam_09.mp3",
+      "options": [
+        "Brass",
+        "Keys or mallets",
+        "Bowed string",
+        "Plucked string",
+        "Woodwind"
+      ],
+      "answer": 3,
+      "why": "Listen for a woody thump that dies away fast.",
+      "explanations": [
+        "Brass would give a bright, edgy sound made by buzzing the lips into a mouthpiece; this sound has a woody thump that dies away fast.",
+        "Keys or mallets would give keys or bars struck once, so each note starts at its loudest and then rings down; this sound has a woody thump that dies away fast.",
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a woody thump that dies away fast.",
+        "Plucked string: this is an acoustic bass, with a woody thump that dies away fast.",
+        "Woodwind would give a smoother, breathier or reedier sound made by air across an opening or a reed; this sound has a woody thump that dies away fast."
+      ],
+      "id": "ear-timbre-instruments-9"
+    },
+    {
+      "type": "mcq",
+      "q": "Which family does the instrument playing this tune belong to?",
+      "audio": "_music_e19_x_fam_10.mp3",
+      "options": [
+        "Plucked string",
+        "Woodwind",
+        "Brass",
+        "Keys or mallets",
+        "Bowed string"
+      ],
+      "answer": 1,
+      "why": "Listen for an airy, breathy, nearly pure tone.",
+      "explanations": [
+        "Plucked string would give a loud start from the pluck and then a fade; this sound has an airy, breathy, nearly pure tone.",
+        "Woodwind: this is a flute, with an airy, breathy, nearly pure tone.",
+        "Brass would give a bright, edgy sound made by buzzing the lips into a mouthpiece; this sound has an airy, breathy, nearly pure tone.",
+        "Keys or mallets would give keys or bars struck once, so each note starts at its loudest and then rings down; this sound has an airy, breathy, nearly pure tone.",
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has an airy, breathy, nearly pure tone."
+      ],
+      "id": "ear-timbre-instruments-10"
+    },
+    {
+      "type": "mcq",
+      "q": "One instrument plays a short tune. Which family is it from?",
+      "audio": "_music_e19_x_fam_11.mp3",
+      "options": [
+        "Brass",
+        "Keys or mallets",
+        "Bowed string",
+        "Plucked string",
+        "Woodwind"
+      ],
+      "answer": 1,
+      "why": "Listen for a struck-string tone that starts loud and fades away.",
+      "explanations": [
+        "Brass would give a bright, edgy sound made by buzzing the lips into a mouthpiece; this sound has a struck-string tone that starts loud and fades away.",
+        "Keys or mallets: this is a piano, with a struck-string tone that starts loud and fades away.",
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a struck-string tone that starts loud and fades away.",
+        "Plucked string would give a loud start from the pluck and then a fade; this sound has a struck-string tone that starts loud and fades away.",
+        "Woodwind would give a smoother, breathier or reedier sound made by air across an opening or a reed; this sound has a struck-string tone that starts loud and fades away."
+      ],
+      "id": "ear-timbre-instruments-11"
+    },
+    {
+      "type": "mcq",
+      "q": "Which group does this sound belong to?",
+      "audio": "_music_e19_x_fam_12.mp3",
+      "options": [
+        "Bowed string",
+        "Plucked string",
+        "Woodwind",
+        "Brass",
+        "Keys or mallets"
+      ],
+      "answer": 0,
+      "why": "Listen for a darker, huskier bowed tone.",
+      "explanations": [
+        "Bowed string: this is a viola, with a darker, huskier bowed tone.",
+        "Plucked string would give a loud start from the pluck and then a fade; this sound has a darker, huskier bowed tone.",
+        "Woodwind would give a smoother, breathier or reedier sound made by air across an opening or a reed; this sound has a darker, huskier bowed tone.",
+        "Brass would give a bright, edgy sound made by buzzing the lips into a mouthpiece; this sound has a darker, huskier bowed tone.",
+        "Keys or mallets would give keys or bars struck once, so each note starts at its loudest and then rings down; this sound has a darker, huskier bowed tone."
+      ],
+      "id": "ear-timbre-instruments-12"
+    },
+    {
+      "type": "mcq",
+      "q": "Which family does the instrument playing this tune belong to?",
+      "audio": "_music_e19_x_fam_13.mp3",
+      "options": [
+        "Brass",
+        "Keys or mallets",
+        "Bowed string",
+        "Plucked string",
+        "Woodwind"
+      ],
+      "answer": 4,
+      "why": "Listen for a warm, reedy tone with a slightly gritty edge.",
+      "explanations": [
+        "Brass would give a bright, edgy sound made by buzzing the lips into a mouthpiece; this sound has a warm, reedy tone with a slightly gritty edge.",
+        "Keys or mallets would give keys or bars struck once, so each note starts at its loudest and then rings down; this sound has a warm, reedy tone with a slightly gritty edge.",
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a warm, reedy tone with a slightly gritty edge.",
+        "Plucked string would give a loud start from the pluck and then a fade; this sound has a warm, reedy tone with a slightly gritty edge.",
+        "Woodwind: this is an alto sax, with a warm, reedy tone with a slightly gritty edge."
+      ],
+      "id": "ear-timbre-instruments-13"
+    },
+    {
+      "type": "mcq",
+      "q": "One instrument plays a short tune. Which family is it from?",
+      "audio": "_music_e19_x_fam_14.mp3",
+      "options": [
+        "Bowed string",
+        "Plucked string",
+        "Woodwind",
+        "Brass",
+        "Keys or mallets"
+      ],
+      "answer": 1,
+      "why": "Listen for a brighter, ringing, metallic pluck.",
+      "explanations": [
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a brighter, ringing, metallic pluck.",
+        "Plucked string: this is a steel-string guitar, with a brighter, ringing, metallic pluck.",
+        "Woodwind would give a smoother, breathier or reedier sound made by air across an opening or a reed; this sound has a brighter, ringing, metallic pluck.",
+        "Brass would give a bright, edgy sound made by buzzing the lips into a mouthpiece; this sound has a brighter, ringing, metallic pluck.",
+        "Keys or mallets would give keys or bars struck once, so each note starts at its loudest and then rings down; this sound has a brighter, ringing, metallic pluck."
+      ],
+      "id": "ear-timbre-instruments-14"
+    },
+    {
+      "type": "mcq",
+      "q": "Which group does this sound belong to?",
+      "audio": "_music_e19_x_fam_15.mp3",
+      "options": [
+        "Woodwind",
+        "Brass",
+        "Keys or mallets",
+        "Bowed string",
+        "Plucked string"
+      ],
+      "answer": 2,
+      "why": "Listen for a soft, bell-like, mellow tone that rings on.",
+      "explanations": [
+        "Woodwind would give a smoother, breathier or reedier sound made by air across an opening or a reed; this sound has a soft, bell-like, mellow tone that rings on.",
+        "Brass would give a bright, edgy sound made by buzzing the lips into a mouthpiece; this sound has a soft, bell-like, mellow tone that rings on.",
+        "Keys or mallets: this is an electric piano, with a soft, bell-like, mellow tone that rings on.",
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a soft, bell-like, mellow tone that rings on.",
+        "Plucked string would give a loud start from the pluck and then a fade; this sound has a soft, bell-like, mellow tone that rings on."
+      ],
+      "id": "ear-timbre-instruments-15"
+    },
+    {
+      "type": "mcq",
+      "q": "How is the sound of this instrument made?",
+      "audio": "_music_e19_x_bp_01.mp3",
+      "options": [
+        "Bowed",
+        "Plucked",
+        "Blown"
+      ],
+      "answer": 0,
+      "why": "Listen for a singing bowed tone that can be held steady.",
+      "explanations": [
+        "Bowed: this is a violin, with a singing bowed tone that can be held steady.",
+        "Plucked would give a loud start from the pluck and then a fade; this sound has a singing bowed tone that can be held steady.",
+        "Blown would give a breathy or reedy tone from air, with no pluck or bow; this sound has a singing bowed tone that can be held steady."
+      ],
+      "id": "ear-timbre-instruments-16"
+    },
+    {
+      "type": "mcq",
+      "q": "Which way was each note on this instrument started?",
+      "audio": "_music_e19_x_bp_02.mp3",
+      "options": [
+        "Blown",
+        "Bowed",
+        "Plucked"
+      ],
+      "answer": 2,
+      "why": "Listen for a soft, warm pluck that fades quickly.",
+      "explanations": [
+        "Blown would give a breathy or reedy tone from air, with no pluck or bow; this sound has a soft, warm pluck that fades quickly.",
+        "Bowed would give a held tone from a drawn bow that can stay at one level; this sound has a soft, warm pluck that fades quickly.",
+        "Plucked: this is a nylon-string guitar, with a soft, warm pluck that fades quickly."
+      ],
+      "id": "ear-timbre-instruments-17"
+    },
+    {
+      "type": "mcq",
+      "q": "A short tune plays on one instrument. Which way does that instrument make its sound?",
+      "audio": "_music_e19_x_bp_03.mp3",
+      "options": [
+        "Plucked",
+        "Blown",
+        "Bowed"
+      ],
+      "answer": 0,
+      "why": "Listen for a brighter, ringing, metallic pluck.",
+      "explanations": [
+        "Plucked: this is a steel-string guitar, with a brighter, ringing, metallic pluck.",
+        "Blown would give a breathy or reedy tone from air, with no pluck or bow; this sound has a brighter, ringing, metallic pluck.",
+        "Bowed would give a held tone from a drawn bow that can stay at one level; this sound has a brighter, ringing, metallic pluck."
+      ],
+      "id": "ear-timbre-instruments-18"
+    },
+    {
+      "type": "mcq",
+      "q": "How is the sound of this instrument made?",
+      "audio": "_music_e19_x_bp_04.mp3",
+      "options": [
+        "Plucked",
+        "Blown",
+        "Bowed"
+      ],
+      "answer": 2,
+      "why": "Listen for a deep, rich bowed tone.",
+      "explanations": [
+        "Plucked would give a loud start from the pluck and then a fade; this sound has a deep, rich bowed tone.",
+        "Blown would give a breathy or reedy tone from air, with no pluck or bow; this sound has a deep, rich bowed tone.",
+        "Bowed: this is a cello, with a deep, rich bowed tone."
+      ],
+      "id": "ear-timbre-instruments-19"
+    },
+    {
+      "type": "mcq",
+      "q": "Which way was each note on this instrument started?",
+      "audio": "_music_e19_x_bp_05.mp3",
+      "options": [
+        "Bowed",
+        "Plucked",
+        "Blown"
+      ],
+      "answer": 1,
+      "why": "Listen for a round, smooth low pluck that rings a little longer.",
+      "explanations": [
+        "Bowed would give a held tone from a drawn bow that can stay at one level; this sound has a round, smooth low pluck that rings a little longer.",
+        "Plucked: this is an electric bass, with a round, smooth low pluck that rings a little longer.",
+        "Blown would give a breathy or reedy tone from air, with no pluck or bow; this sound has a round, smooth low pluck that rings a little longer."
+      ],
+      "id": "ear-timbre-instruments-20"
+    },
+    {
+      "type": "mcq",
+      "q": "A short tune plays on one instrument. Which way does that instrument make its sound?",
+      "audio": "_music_e19_x_bp_06.mp3",
+      "options": [
+        "Blown",
+        "Bowed",
+        "Plucked"
+      ],
+      "answer": 1,
+      "why": "Listen for a darker, huskier bowed tone.",
+      "explanations": [
+        "Blown would give a breathy or reedy tone from air, with no pluck or bow; this sound has a darker, huskier bowed tone.",
+        "Bowed: this is a viola, with a darker, huskier bowed tone.",
+        "Plucked would give a loud start from the pluck and then a fade; this sound has a darker, huskier bowed tone."
+      ],
+      "id": "ear-timbre-instruments-21"
+    },
+    {
+      "type": "mcq",
+      "q": "How is the sound of this instrument made?",
+      "audio": "_music_e19_x_bp_07.mp3",
+      "options": [
+        "Blown",
+        "Bowed",
+        "Plucked"
+      ],
+      "answer": 1,
+      "why": "Listen for many bowed players blurred into one wide, soft-edged tone.",
+      "explanations": [
+        "Blown would give a breathy or reedy tone from air, with no pluck or bow; this sound has many bowed players blurred into one wide, soft-edged tone.",
+        "Bowed: this is a string ensemble, with many bowed players blurred into one wide, soft-edged tone.",
+        "Plucked would give a loud start from the pluck and then a fade; this sound has many bowed players blurred into one wide, soft-edged tone."
+      ],
+      "id": "ear-timbre-instruments-22"
+    },
+    {
+      "type": "mcq",
+      "q": "Which way was each note on this instrument started?",
+      "audio": "_music_e19_x_bp_08.mp3",
+      "options": [
+        "Plucked",
+        "Blown",
+        "Bowed"
+      ],
+      "answer": 0,
+      "why": "Listen for a smooth, round, clean pluck.",
+      "explanations": [
+        "Plucked: this is a clean electric guitar, with a smooth, round, clean pluck.",
+        "Blown would give a breathy or reedy tone from air, with no pluck or bow; this sound has a smooth, round, clean pluck.",
+        "Bowed would give a held tone from a drawn bow that can stay at one level; this sound has a smooth, round, clean pluck."
+      ],
+      "id": "ear-timbre-instruments-23"
+    },
+    {
+      "type": "mcq",
+      "q": "A short tune plays on one instrument. Which way does that instrument make its sound?",
+      "audio": "_music_e19_x_bp_09.mp3",
+      "options": [
+        "Bowed",
+        "Plucked",
+        "Blown"
+      ],
+      "answer": 0,
+      "why": "Listen for a singing bowed tone that can be held steady.",
+      "explanations": [
+        "Bowed: this is a violin, with a singing bowed tone that can be held steady.",
+        "Plucked would give a loud start from the pluck and then a fade; this sound has a singing bowed tone that can be held steady.",
+        "Blown would give a breathy or reedy tone from air, with no pluck or bow; this sound has a singing bowed tone that can be held steady."
+      ],
+      "id": "ear-timbre-instruments-24"
+    },
+    {
+      "type": "mcq",
+      "q": "How is the sound of this instrument made?",
+      "audio": "_music_e19_x_bp_10.mp3",
+      "options": [
+        "Bowed",
+        "Plucked",
+        "Blown"
+      ],
+      "answer": 1,
+      "why": "Listen for a woody thump that dies away fast.",
+      "explanations": [
+        "Bowed would give a held tone from a drawn bow that can stay at one level; this sound has a woody thump that dies away fast.",
+        "Plucked: this is an acoustic bass, with a woody thump that dies away fast.",
+        "Blown would give a breathy or reedy tone from air, with no pluck or bow; this sound has a woody thump that dies away fast."
+      ],
+      "id": "ear-timbre-instruments-25"
+    },
+    {
+      "type": "mcq",
+      "q": "Which way was each note on this instrument started?",
+      "audio": "_music_e19_x_bp_11.mp3",
+      "options": [
+        "Blown",
+        "Bowed",
+        "Plucked"
+      ],
+      "answer": 2,
+      "why": "Listen for a soft, warm pluck that fades quickly.",
+      "explanations": [
+        "Blown would give a breathy or reedy tone from air, with no pluck or bow; this sound has a soft, warm pluck that fades quickly.",
+        "Bowed would give a held tone from a drawn bow that can stay at one level; this sound has a soft, warm pluck that fades quickly.",
+        "Plucked: this is a nylon-string guitar, with a soft, warm pluck that fades quickly."
+      ],
+      "id": "ear-timbre-instruments-26"
+    },
+    {
+      "type": "mcq",
+      "q": "A short tune plays on one instrument. Which way does that instrument make its sound?",
+      "audio": "_music_e19_x_bp_12.mp3",
+      "options": [
+        "Plucked",
+        "Blown",
+        "Bowed"
+      ],
+      "answer": 2,
+      "why": "Listen for a deep, rich bowed tone.",
+      "explanations": [
+        "Plucked would give a loud start from the pluck and then a fade; this sound has a deep, rich bowed tone.",
+        "Blown would give a breathy or reedy tone from air, with no pluck or bow; this sound has a deep, rich bowed tone.",
+        "Bowed: this is a cello, with a deep, rich bowed tone."
+      ],
+      "id": "ear-timbre-instruments-27"
+    },
+    {
+      "type": "mcq",
+      "q": "Which family does the instrument playing this tune belong to?",
+      "audio": "_music_e19_x_bw_01.mp3",
+      "options": [
+        "Brass",
+        "Woodwind",
+        "Bowed string"
+      ],
+      "answer": 0,
+      "why": "Listen for a bright, edgy, piercing tone.",
+      "explanations": [
+        "Brass: this is a trumpet, with a bright, edgy, piercing tone.",
+        "Woodwind would give a smoother, breathier or reedier sound made by air across an opening or a reed; this sound has a bright, edgy, piercing tone.",
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a bright, edgy, piercing tone."
+      ],
+      "id": "ear-timbre-instruments-28"
+    },
+    {
+      "type": "mcq",
+      "q": "A single instrument plays a short tune. Which kind of instrument is it?",
+      "audio": "_music_e19_x_bw_02.mp3",
+      "options": [
+        "Bowed string",
+        "Brass",
+        "Woodwind"
+      ],
+      "answer": 2,
+      "why": "Listen for an airy, breathy, nearly pure tone.",
+      "explanations": [
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has an airy, breathy, nearly pure tone.",
+        "Brass would give a bright, edgy sound made by buzzing the lips into a mouthpiece; this sound has an airy, breathy, nearly pure tone.",
+        "Woodwind: this is a flute, with an airy, breathy, nearly pure tone."
+      ],
+      "id": "ear-timbre-instruments-29"
+    },
+    {
+      "type": "mcq",
+      "q": "Which group of instruments does this sound come from?",
+      "audio": "_music_e19_x_bw_03.mp3",
+      "options": [
+        "Woodwind",
+        "Bowed string",
+        "Brass"
+      ],
+      "answer": 0,
+      "why": "Listen for a hollow, woody, smooth reed tone.",
+      "explanations": [
+        "Woodwind: this is a clarinet, with a hollow, woody, smooth reed tone.",
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a hollow, woody, smooth reed tone.",
+        "Brass would give a bright, edgy sound made by buzzing the lips into a mouthpiece; this sound has a hollow, woody, smooth reed tone."
+      ],
+      "id": "ear-timbre-instruments-30"
+    },
+    {
+      "type": "mcq",
+      "q": "Which family does the instrument playing this tune belong to?",
+      "audio": "_music_e19_x_bw_04.mp3",
+      "options": [
+        "Woodwind",
+        "Bowed string",
+        "Brass"
+      ],
+      "answer": 2,
+      "why": "Listen for a rounder, darker, broader brass tone.",
+      "explanations": [
+        "Woodwind would give a smoother, breathier or reedier sound made by air across an opening or a reed; this sound has a rounder, darker, broader brass tone.",
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a rounder, darker, broader brass tone.",
+        "Brass: this is a trombone, with a rounder, darker, broader brass tone."
+      ],
+      "id": "ear-timbre-instruments-31"
+    },
+    {
+      "type": "mcq",
+      "q": "A single instrument plays a short tune. Which kind of instrument is it?",
+      "audio": "_music_e19_x_bw_05.mp3",
+      "options": [
+        "Brass",
+        "Woodwind",
+        "Bowed string"
+      ],
+      "answer": 0,
+      "why": "Listen for a bright, edgy, piercing tone.",
+      "explanations": [
+        "Brass: this is a trumpet, with a bright, edgy, piercing tone.",
+        "Woodwind would give a smoother, breathier or reedier sound made by air across an opening or a reed; this sound has a bright, edgy, piercing tone.",
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a bright, edgy, piercing tone."
+      ],
+      "id": "ear-timbre-instruments-32"
+    },
+    {
+      "type": "mcq",
+      "q": "Which group of instruments does this sound come from?",
+      "audio": "_music_e19_x_bw_06.mp3",
+      "options": [
+        "Bowed string",
+        "Brass",
+        "Woodwind"
+      ],
+      "answer": 2,
+      "why": "Listen for a warm, reedy tone with a slightly gritty edge.",
+      "explanations": [
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a warm, reedy tone with a slightly gritty edge.",
+        "Brass would give a bright, edgy sound made by buzzing the lips into a mouthpiece; this sound has a warm, reedy tone with a slightly gritty edge.",
+        "Woodwind: this is an alto sax, with a warm, reedy tone with a slightly gritty edge."
+      ],
+      "id": "ear-timbre-instruments-33"
+    },
+    {
+      "type": "mcq",
+      "q": "Which family does the instrument playing this tune belong to?",
+      "audio": "_music_e19_x_bw_07.mp3",
+      "options": [
+        "Bowed string",
+        "Brass",
+        "Woodwind"
+      ],
+      "answer": 2,
+      "why": "Listen for a deeper, breathy, gritty reed tone.",
+      "explanations": [
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a deeper, breathy, gritty reed tone.",
+        "Brass would give a bright, edgy sound made by buzzing the lips into a mouthpiece; this sound has a deeper, breathy, gritty reed tone.",
+        "Woodwind: this is a tenor sax, with a deeper, breathy, gritty reed tone."
+      ],
+      "id": "ear-timbre-instruments-34"
+    },
+    {
+      "type": "mcq",
+      "q": "A single instrument plays a short tune. Which kind of instrument is it?",
+      "audio": "_music_e19_x_bw_08.mp3",
+      "options": [
+        "Woodwind",
+        "Bowed string",
+        "Brass"
+      ],
+      "answer": 2,
+      "why": "Listen for a rounder, darker, broader brass tone.",
+      "explanations": [
+        "Woodwind would give a smoother, breathier or reedier sound made by air across an opening or a reed; this sound has a rounder, darker, broader brass tone.",
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a rounder, darker, broader brass tone.",
+        "Brass: this is a trombone, with a rounder, darker, broader brass tone."
+      ],
+      "id": "ear-timbre-instruments-35"
+    },
+    {
+      "type": "mcq",
+      "q": "Which group of instruments does this sound come from?",
+      "audio": "_music_e19_x_bw_09.mp3",
+      "options": [
+        "Brass",
+        "Woodwind",
+        "Bowed string"
+      ],
+      "answer": 1,
+      "why": "Listen for an airy, breathy, nearly pure tone.",
+      "explanations": [
+        "Brass would give a bright, edgy sound made by buzzing the lips into a mouthpiece; this sound has an airy, breathy, nearly pure tone.",
+        "Woodwind: this is a flute, with an airy, breathy, nearly pure tone.",
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has an airy, breathy, nearly pure tone."
+      ],
+      "id": "ear-timbre-instruments-36"
+    },
+    {
+      "type": "mcq",
+      "q": "Which family does the instrument playing this tune belong to?",
+      "audio": "_music_e19_x_bw_10.mp3",
+      "options": [
+        "Brass",
+        "Woodwind",
+        "Bowed string"
+      ],
+      "answer": 0,
+      "why": "Listen for a bright, edgy, piercing tone.",
+      "explanations": [
+        "Brass: this is a trumpet, with a bright, edgy, piercing tone.",
+        "Woodwind would give a smoother, breathier or reedier sound made by air across an opening or a reed; this sound has a bright, edgy, piercing tone.",
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a bright, edgy, piercing tone."
+      ],
+      "id": "ear-timbre-instruments-37"
+    },
+    {
+      "type": "mcq",
+      "q": "A single instrument plays a short tune. Which kind of instrument is it?",
+      "audio": "_music_e19_x_bw_11.mp3",
+      "options": [
+        "Bowed string",
+        "Brass",
+        "Woodwind"
+      ],
+      "answer": 1,
+      "why": "Listen for a rounder, darker, broader brass tone.",
+      "explanations": [
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a rounder, darker, broader brass tone.",
+        "Brass: this is a trombone, with a rounder, darker, broader brass tone.",
+        "Woodwind would give a smoother, breathier or reedier sound made by air across an opening or a reed; this sound has a rounder, darker, broader brass tone."
+      ],
+      "id": "ear-timbre-instruments-38"
+    },
+    {
+      "type": "mcq",
+      "q": "Which group of instruments does this sound come from?",
+      "audio": "_music_e19_x_bw_12.mp3",
+      "options": [
+        "Woodwind",
+        "Bowed string",
+        "Brass"
+      ],
+      "answer": 0,
+      "why": "Listen for a hollow, woody, smooth reed tone.",
+      "explanations": [
+        "Woodwind: this is a clarinet, with a hollow, woody, smooth reed tone.",
+        "Bowed string would give a held, singing sound from a drawn bow that can swell or stay level; this sound has a hollow, woody, smooth reed tone.",
+        "Brass would give a bright, edgy sound made by buzzing the lips into a mouthpiece; this sound has a hollow, woody, smooth reed tone."
+      ],
+      "id": "ear-timbre-instruments-39"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument plays this tune?",
+      "audio": "_music_e19_x_fca_01.mp3",
+      "options": [
+        "Flute",
+        "Clarinet",
+        "Alto sax"
+      ],
+      "answer": 0,
+      "why": "Listen for an airy, breathy, nearly pure tone.",
+      "explanations": [
+        "Flute: an airy, breathy, nearly pure tone.",
+        "Clarinet would give a hollow, woody, smooth reed tone; this sound has an airy, breathy, nearly pure tone.",
+        "Alto sax would give a warm, reedy tone with a slightly gritty edge; this sound has an airy, breathy, nearly pure tone."
+      ],
+      "id": "ear-timbre-instruments-40"
+    },
+    {
+      "type": "mcq",
+      "q": "Which woodwind is playing here?",
+      "audio": "_music_e19_x_fca_02.mp3",
+      "options": [
+        "Alto sax",
+        "Flute",
+        "Clarinet"
+      ],
+      "answer": 2,
+      "why": "Listen for a hollow, woody, smooth reed tone.",
+      "explanations": [
+        "Alto sax would give a warm, reedy tone with a slightly gritty edge; this sound has a hollow, woody, smooth reed tone.",
+        "Flute would give an airy, breathy, nearly pure tone; this sound has a hollow, woody, smooth reed tone.",
+        "Clarinet: a hollow, woody, smooth reed tone."
+      ],
+      "id": "ear-timbre-instruments-41"
+    },
+    {
+      "type": "mcq",
+      "q": "One woodwind plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_fca_03.mp3",
+      "options": [
+        "Clarinet",
+        "Alto sax",
+        "Flute"
+      ],
+      "answer": 1,
+      "why": "Listen for a warm, reedy tone with a slightly gritty edge.",
+      "explanations": [
+        "Clarinet would give a hollow, woody, smooth reed tone; this sound has a warm, reedy tone with a slightly gritty edge.",
+        "Alto sax: a warm, reedy tone with a slightly gritty edge.",
+        "Flute would give an airy, breathy, nearly pure tone; this sound has a warm, reedy tone with a slightly gritty edge."
+      ],
+      "id": "ear-timbre-instruments-42"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument plays this tune?",
+      "audio": "_music_e19_x_fca_04.mp3",
+      "options": [
+        "Clarinet",
+        "Alto sax",
+        "Flute"
+      ],
+      "answer": 1,
+      "why": "Listen for a warm, reedy tone with a slightly gritty edge.",
+      "explanations": [
+        "Clarinet would give a hollow, woody, smooth reed tone; this sound has a warm, reedy tone with a slightly gritty edge.",
+        "Alto sax: a warm, reedy tone with a slightly gritty edge.",
+        "Flute would give an airy, breathy, nearly pure tone; this sound has a warm, reedy tone with a slightly gritty edge."
+      ],
+      "id": "ear-timbre-instruments-43"
+    },
+    {
+      "type": "mcq",
+      "q": "Which woodwind is playing here?",
+      "audio": "_music_e19_x_fca_05.mp3",
+      "options": [
+        "Flute",
+        "Clarinet",
+        "Alto sax"
+      ],
+      "answer": 0,
+      "why": "Listen for an airy, breathy, nearly pure tone.",
+      "explanations": [
+        "Flute: an airy, breathy, nearly pure tone.",
+        "Clarinet would give a hollow, woody, smooth reed tone; this sound has an airy, breathy, nearly pure tone.",
+        "Alto sax would give a warm, reedy tone with a slightly gritty edge; this sound has an airy, breathy, nearly pure tone."
+      ],
+      "id": "ear-timbre-instruments-44"
+    },
+    {
+      "type": "mcq",
+      "q": "One woodwind plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_fca_06.mp3",
+      "options": [
+        "Alto sax",
+        "Flute",
+        "Clarinet"
+      ],
+      "answer": 2,
+      "why": "Listen for a hollow, woody, smooth reed tone.",
+      "explanations": [
+        "Alto sax would give a warm, reedy tone with a slightly gritty edge; this sound has a hollow, woody, smooth reed tone.",
+        "Flute would give an airy, breathy, nearly pure tone; this sound has a hollow, woody, smooth reed tone.",
+        "Clarinet: a hollow, woody, smooth reed tone."
+      ],
+      "id": "ear-timbre-instruments-45"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument plays this tune?",
+      "audio": "_music_e19_x_fca_07.mp3",
+      "options": [
+        "Alto sax",
+        "Flute",
+        "Clarinet"
+      ],
+      "answer": 2,
+      "why": "Listen for a hollow, woody, smooth reed tone.",
+      "explanations": [
+        "Alto sax would give a warm, reedy tone with a slightly gritty edge; this sound has a hollow, woody, smooth reed tone.",
+        "Flute would give an airy, breathy, nearly pure tone; this sound has a hollow, woody, smooth reed tone.",
+        "Clarinet: a hollow, woody, smooth reed tone."
+      ],
+      "id": "ear-timbre-instruments-46"
+    },
+    {
+      "type": "mcq",
+      "q": "Which woodwind is playing here?",
+      "audio": "_music_e19_x_fca_08.mp3",
+      "options": [
+        "Clarinet",
+        "Alto sax",
+        "Flute"
+      ],
+      "answer": 1,
+      "why": "Listen for a warm, reedy tone with a slightly gritty edge.",
+      "explanations": [
+        "Clarinet would give a hollow, woody, smooth reed tone; this sound has a warm, reedy tone with a slightly gritty edge.",
+        "Alto sax: a warm, reedy tone with a slightly gritty edge.",
+        "Flute would give an airy, breathy, nearly pure tone; this sound has a warm, reedy tone with a slightly gritty edge."
+      ],
+      "id": "ear-timbre-instruments-47"
+    },
+    {
+      "type": "mcq",
+      "q": "One woodwind plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_fca_09.mp3",
+      "options": [
+        "Flute",
+        "Clarinet",
+        "Alto sax"
+      ],
+      "answer": 0,
+      "why": "Listen for an airy, breathy, nearly pure tone.",
+      "explanations": [
+        "Flute: an airy, breathy, nearly pure tone.",
+        "Clarinet would give a hollow, woody, smooth reed tone; this sound has an airy, breathy, nearly pure tone.",
+        "Alto sax would give a warm, reedy tone with a slightly gritty edge; this sound has an airy, breathy, nearly pure tone."
+      ],
+      "id": "ear-timbre-instruments-48"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument plays this tune?",
+      "audio": "_music_e19_x_fca_10.mp3",
+      "options": [
+        "Flute",
+        "Clarinet",
+        "Alto sax"
+      ],
+      "answer": 2,
+      "why": "Listen for a warm, reedy tone with a slightly gritty edge.",
+      "explanations": [
+        "Flute would give an airy, breathy, nearly pure tone; this sound has a warm, reedy tone with a slightly gritty edge.",
+        "Clarinet would give a hollow, woody, smooth reed tone; this sound has a warm, reedy tone with a slightly gritty edge.",
+        "Alto sax: a warm, reedy tone with a slightly gritty edge."
+      ],
+      "id": "ear-timbre-instruments-49"
+    },
+    {
+      "type": "mcq",
+      "q": "Which woodwind is playing here?",
+      "audio": "_music_e19_x_fca_11.mp3",
+      "options": [
+        "Alto sax",
+        "Flute",
+        "Clarinet"
+      ],
+      "answer": 2,
+      "why": "Listen for a hollow, woody, smooth reed tone.",
+      "explanations": [
+        "Alto sax would give a warm, reedy tone with a slightly gritty edge; this sound has a hollow, woody, smooth reed tone.",
+        "Flute would give an airy, breathy, nearly pure tone; this sound has a hollow, woody, smooth reed tone.",
+        "Clarinet: a hollow, woody, smooth reed tone."
+      ],
+      "id": "ear-timbre-instruments-50"
+    },
+    {
+      "type": "mcq",
+      "q": "One woodwind plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_fca_12.mp3",
+      "options": [
+        "Clarinet",
+        "Alto sax",
+        "Flute"
+      ],
+      "answer": 2,
+      "why": "Listen for an airy, breathy, nearly pure tone.",
+      "explanations": [
+        "Clarinet would give a hollow, woody, smooth reed tone; this sound has an airy, breathy, nearly pure tone.",
+        "Alto sax would give a warm, reedy tone with a slightly gritty edge; this sound has an airy, breathy, nearly pure tone.",
+        "Flute: an airy, breathy, nearly pure tone."
+      ],
+      "id": "ear-timbre-instruments-51"
+    },
+    {
+      "type": "mcq",
+      "q": "Which kind of guitar plays this tune?",
+      "audio": "_music_e19_x_gt_01.mp3",
+      "options": [
+        "Nylon-string",
+        "Steel-string",
+        "Electric"
+      ],
+      "answer": 0,
+      "why": "Listen for a soft, warm pluck that fades quickly.",
+      "explanations": [
+        "Nylon-string: this is a nylon-string guitar, with a soft, warm pluck that fades quickly.",
+        "Steel-string would give a brighter, ringing, metallic pluck; this sound has a soft, warm pluck that fades quickly.",
+        "Electric would give a tone shaped by an amplifier, from clean and smooth to crunchy or buzzing; this sound has a soft, warm pluck that fades quickly."
+      ],
+      "id": "ear-timbre-instruments-52"
+    },
+    {
+      "type": "mcq",
+      "q": "Which guitar sound is this?",
+      "audio": "_music_e19_x_gt_02.mp3",
+      "options": [
+        "Electric",
+        "Nylon-string",
+        "Steel-string"
+      ],
+      "answer": 2,
+      "why": "Listen for a brighter, ringing, metallic pluck.",
+      "explanations": [
+        "Electric would give a tone shaped by an amplifier, from clean and smooth to crunchy or buzzing; this sound has a brighter, ringing, metallic pluck.",
+        "Nylon-string would give a soft, warm, rounded pluck; this sound has a brighter, ringing, metallic pluck.",
+        "Steel-string: this is a steel-string guitar, with a brighter, ringing, metallic pluck."
+      ],
+      "id": "ear-timbre-instruments-53"
+    },
+    {
+      "type": "mcq",
+      "q": "One guitar plays a short tune. Which kind is it?",
+      "audio": "_music_e19_x_gt_03.mp3",
+      "options": [
+        "Steel-string",
+        "Electric",
+        "Nylon-string"
+      ],
+      "answer": 1,
+      "why": "Listen for a smooth, round, clean pluck.",
+      "explanations": [
+        "Steel-string would give a brighter, ringing, metallic pluck; this sound has a smooth, round, clean pluck.",
+        "Electric: this is a clean electric guitar, with a smooth, round, clean pluck.",
+        "Nylon-string would give a soft, warm, rounded pluck; this sound has a smooth, round, clean pluck."
+      ],
+      "id": "ear-timbre-instruments-54"
+    },
+    {
+      "type": "mcq",
+      "q": "Which kind of guitar plays this tune?",
+      "audio": "_music_e19_x_gt_04.mp3",
+      "options": [
+        "Steel-string",
+        "Electric",
+        "Nylon-string"
+      ],
+      "answer": 2,
+      "why": "Listen for a soft, warm pluck that fades quickly.",
+      "explanations": [
+        "Steel-string would give a brighter, ringing, metallic pluck; this sound has a soft, warm pluck that fades quickly.",
+        "Electric would give a tone shaped by an amplifier, from clean and smooth to crunchy or buzzing; this sound has a soft, warm pluck that fades quickly.",
+        "Nylon-string: this is a nylon-string guitar, with a soft, warm pluck that fades quickly."
+      ],
+      "id": "ear-timbre-instruments-55"
+    },
+    {
+      "type": "mcq",
+      "q": "Which guitar sound is this?",
+      "audio": "_music_e19_x_gt_05.mp3",
+      "options": [
+        "Nylon-string",
+        "Steel-string",
+        "Electric"
+      ],
+      "answer": 2,
+      "why": "Listen for a crunchy, gritty, overdriven tone.",
+      "explanations": [
+        "Nylon-string would give a soft, warm, rounded pluck; this sound has a crunchy, gritty, overdriven tone.",
+        "Steel-string would give a brighter, ringing, metallic pluck; this sound has a crunchy, gritty, overdriven tone.",
+        "Electric: this is an overdriven electric guitar, with a crunchy, gritty, overdriven tone."
+      ],
+      "id": "ear-timbre-instruments-56"
+    },
+    {
+      "type": "mcq",
+      "q": "One guitar plays a short tune. Which kind is it?",
+      "audio": "_music_e19_x_gt_06.mp3",
+      "options": [
+        "Electric",
+        "Nylon-string",
+        "Steel-string"
+      ],
+      "answer": 2,
+      "why": "Listen for a brighter, ringing, metallic pluck.",
+      "explanations": [
+        "Electric would give a tone shaped by an amplifier, from clean and smooth to crunchy or buzzing; this sound has a brighter, ringing, metallic pluck.",
+        "Nylon-string would give a soft, warm, rounded pluck; this sound has a brighter, ringing, metallic pluck.",
+        "Steel-string: this is a steel-string guitar, with a brighter, ringing, metallic pluck."
+      ],
+      "id": "ear-timbre-instruments-57"
+    },
+    {
+      "type": "mcq",
+      "q": "Which kind of guitar plays this tune?",
+      "audio": "_music_e19_x_gt_07.mp3",
+      "options": [
+        "Electric",
+        "Nylon-string",
+        "Steel-string"
+      ],
+      "answer": 2,
+      "why": "Listen for a brighter, ringing, metallic pluck.",
+      "explanations": [
+        "Electric would give a tone shaped by an amplifier, from clean and smooth to crunchy or buzzing; this sound has a brighter, ringing, metallic pluck.",
+        "Nylon-string would give a soft, warm, rounded pluck; this sound has a brighter, ringing, metallic pluck.",
+        "Steel-string: this is a steel-string guitar, with a brighter, ringing, metallic pluck."
+      ],
+      "id": "ear-timbre-instruments-58"
+    },
+    {
+      "type": "mcq",
+      "q": "Which guitar sound is this?",
+      "audio": "_music_e19_x_gt_08.mp3",
+      "options": [
+        "Steel-string",
+        "Electric",
+        "Nylon-string"
+      ],
+      "answer": 2,
+      "why": "Listen for a soft, warm pluck that fades quickly.",
+      "explanations": [
+        "Steel-string would give a brighter, ringing, metallic pluck; this sound has a soft, warm pluck that fades quickly.",
+        "Electric would give a tone shaped by an amplifier, from clean and smooth to crunchy or buzzing; this sound has a soft, warm pluck that fades quickly.",
+        "Nylon-string: this is a nylon-string guitar, with a soft, warm pluck that fades quickly."
+      ],
+      "id": "ear-timbre-instruments-59"
+    },
+    {
+      "type": "mcq",
+      "q": "One guitar plays a short tune. Which kind is it?",
+      "audio": "_music_e19_x_gt_09.mp3",
+      "options": [
+        "Nylon-string",
+        "Steel-string",
+        "Electric"
+      ],
+      "answer": 2,
+      "why": "Listen for a thick, buzzing, saturated tone.",
+      "explanations": [
+        "Nylon-string would give a soft, warm, rounded pluck; this sound has a thick, buzzing, saturated tone.",
+        "Steel-string would give a brighter, ringing, metallic pluck; this sound has a thick, buzzing, saturated tone.",
+        "Electric: this is a distorted electric guitar, with a thick, buzzing, saturated tone."
+      ],
+      "id": "ear-timbre-instruments-60"
+    },
+    {
+      "type": "mcq",
+      "q": "Which kind of guitar plays this tune?",
+      "audio": "_music_e19_x_gt_10.mp3",
+      "options": [
+        "Nylon-string",
+        "Steel-string",
+        "Electric"
+      ],
+      "answer": 2,
+      "why": "Listen for a smooth, round, clean pluck.",
+      "explanations": [
+        "Nylon-string would give a soft, warm, rounded pluck; this sound has a smooth, round, clean pluck.",
+        "Steel-string would give a brighter, ringing, metallic pluck; this sound has a smooth, round, clean pluck.",
+        "Electric: this is a clean electric guitar, with a smooth, round, clean pluck."
+      ],
+      "id": "ear-timbre-instruments-61"
+    },
+    {
+      "type": "mcq",
+      "q": "Which guitar sound is this?",
+      "audio": "_music_e19_x_gt_11.mp3",
+      "options": [
+        "Electric",
+        "Nylon-string",
+        "Steel-string"
+      ],
+      "answer": 2,
+      "why": "Listen for a brighter, ringing, metallic pluck.",
+      "explanations": [
+        "Electric would give a tone shaped by an amplifier, from clean and smooth to crunchy or buzzing; this sound has a brighter, ringing, metallic pluck.",
+        "Nylon-string would give a soft, warm, rounded pluck; this sound has a brighter, ringing, metallic pluck.",
+        "Steel-string: this is a steel-string guitar, with a brighter, ringing, metallic pluck."
+      ],
+      "id": "ear-timbre-instruments-62"
+    },
+    {
+      "type": "mcq",
+      "q": "One guitar plays a short tune. Which kind is it?",
+      "audio": "_music_e19_x_gt_12.mp3",
+      "options": [
+        "Steel-string",
+        "Electric",
+        "Nylon-string"
+      ],
+      "answer": 2,
+      "why": "Listen for a soft, warm pluck that fades quickly.",
+      "explanations": [
+        "Steel-string would give a brighter, ringing, metallic pluck; this sound has a soft, warm pluck that fades quickly.",
+        "Electric would give a tone shaped by an amplifier, from clean and smooth to crunchy or buzzing; this sound has a soft, warm pluck that fades quickly.",
+        "Nylon-string: this is a nylon-string guitar, with a soft, warm pluck that fades quickly."
+      ],
+      "id": "ear-timbre-instruments-63"
+    },
+    {
+      "type": "mcq",
+      "q": "Which keyboard instrument plays this tune?",
+      "audio": "_music_e19_x_kb_01.mp3",
+      "options": [
+        "Piano (acoustic)",
+        "Electric piano",
+        "Pipe organ"
+      ],
+      "answer": 0,
+      "why": "Listen for a struck-string tone that starts loud and fades away.",
+      "explanations": [
+        "Piano (acoustic): this is a piano, with a struck-string tone that starts loud and fades away.",
+        "Electric piano would give a soft, bell-like, mellow tone that rings on; this sound has a struck-string tone that starts loud and fades away.",
+        "Pipe organ would give a steady held tone that does not fade while the key is down; this sound has a struck-string tone that starts loud and fades away."
+      ],
+      "id": "ear-timbre-instruments-64"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument is it?",
+      "audio": "_music_e19_x_kb_02.mp3",
+      "options": [
+        "Pipe organ",
+        "Piano (acoustic)",
+        "Electric piano"
+      ],
+      "answer": 2,
+      "why": "Listen for a soft, bell-like, mellow tone that rings on.",
+      "explanations": [
+        "Pipe organ would give a steady held tone that does not fade while the key is down; this sound has a soft, bell-like, mellow tone that rings on.",
+        "Piano (acoustic) would give a struck-string tone that starts loud and fades away; this sound has a soft, bell-like, mellow tone that rings on.",
+        "Electric piano: a soft, bell-like, mellow tone that rings on."
+      ],
+      "id": "ear-timbre-instruments-65"
+    },
+    {
+      "type": "mcq",
+      "q": "A keyboard instrument plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_kb_03.mp3",
+      "options": [
+        "Electric piano",
+        "Pipe organ",
+        "Piano (acoustic)"
+      ],
+      "answer": 1,
+      "why": "Listen for a steady held tone that does not fade while the key is down.",
+      "explanations": [
+        "Electric piano would give a soft, bell-like, mellow tone that rings on; this sound has a steady held tone that does not fade while the key is down.",
+        "Pipe organ: this is an organ, with a steady held tone that does not fade while the key is down.",
+        "Piano (acoustic) would give a struck-string tone that starts loud and fades away; this sound has a steady held tone that does not fade while the key is down."
+      ],
+      "id": "ear-timbre-instruments-66"
+    },
+    {
+      "type": "mcq",
+      "q": "Which keyboard instrument plays this tune?",
+      "audio": "_music_e19_x_kb_04.mp3",
+      "options": [
+        "Electric piano",
+        "Pipe organ",
+        "Piano (acoustic)"
+      ],
+      "answer": 1,
+      "why": "Listen for a steady held tone that does not fade while the key is down.",
+      "explanations": [
+        "Electric piano would give a soft, bell-like, mellow tone that rings on; this sound has a steady held tone that does not fade while the key is down.",
+        "Pipe organ: this is an organ, with a steady held tone that does not fade while the key is down.",
+        "Piano (acoustic) would give a struck-string tone that starts loud and fades away; this sound has a steady held tone that does not fade while the key is down."
+      ],
+      "id": "ear-timbre-instruments-67"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument is it?",
+      "audio": "_music_e19_x_kb_05.mp3",
+      "options": [
+        "Piano (acoustic)",
+        "Electric piano",
+        "Pipe organ"
+      ],
+      "answer": 0,
+      "why": "Listen for a struck-string tone that starts loud and fades away.",
+      "explanations": [
+        "Piano (acoustic): this is a piano, with a struck-string tone that starts loud and fades away.",
+        "Electric piano would give a soft, bell-like, mellow tone that rings on; this sound has a struck-string tone that starts loud and fades away.",
+        "Pipe organ would give a steady held tone that does not fade while the key is down; this sound has a struck-string tone that starts loud and fades away."
+      ],
+      "id": "ear-timbre-instruments-68"
+    },
+    {
+      "type": "mcq",
+      "q": "A keyboard instrument plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_kb_06.mp3",
+      "options": [
+        "Pipe organ",
+        "Piano (acoustic)",
+        "Electric piano"
+      ],
+      "answer": 2,
+      "why": "Listen for a soft, bell-like, mellow tone that rings on.",
+      "explanations": [
+        "Pipe organ would give a steady held tone that does not fade while the key is down; this sound has a soft, bell-like, mellow tone that rings on.",
+        "Piano (acoustic) would give a struck-string tone that starts loud and fades away; this sound has a soft, bell-like, mellow tone that rings on.",
+        "Electric piano: a soft, bell-like, mellow tone that rings on."
+      ],
+      "id": "ear-timbre-instruments-69"
+    },
+    {
+      "type": "mcq",
+      "q": "Which keyboard instrument plays this tune?",
+      "audio": "_music_e19_x_kb_07.mp3",
+      "options": [
+        "Pipe organ",
+        "Piano (acoustic)",
+        "Electric piano"
+      ],
+      "answer": 2,
+      "why": "Listen for a soft, bell-like, mellow tone that rings on.",
+      "explanations": [
+        "Pipe organ would give a steady held tone that does not fade while the key is down; this sound has a soft, bell-like, mellow tone that rings on.",
+        "Piano (acoustic) would give a struck-string tone that starts loud and fades away; this sound has a soft, bell-like, mellow tone that rings on.",
+        "Electric piano: a soft, bell-like, mellow tone that rings on."
+      ],
+      "id": "ear-timbre-instruments-70"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument is it?",
+      "audio": "_music_e19_x_kb_08.mp3",
+      "options": [
+        "Electric piano",
+        "Pipe organ",
+        "Piano (acoustic)"
+      ],
+      "answer": 1,
+      "why": "Listen for a steady held tone that does not fade while the key is down.",
+      "explanations": [
+        "Electric piano would give a soft, bell-like, mellow tone that rings on; this sound has a steady held tone that does not fade while the key is down.",
+        "Pipe organ: this is an organ, with a steady held tone that does not fade while the key is down.",
+        "Piano (acoustic) would give a struck-string tone that starts loud and fades away; this sound has a steady held tone that does not fade while the key is down."
+      ],
+      "id": "ear-timbre-instruments-71"
+    },
+    {
+      "type": "mcq",
+      "q": "A keyboard instrument plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_kb_09.mp3",
+      "options": [
+        "Piano (acoustic)",
+        "Electric piano",
+        "Pipe organ"
+      ],
+      "answer": 0,
+      "why": "Listen for a struck-string tone that starts loud and fades away.",
+      "explanations": [
+        "Piano (acoustic): this is a piano, with a struck-string tone that starts loud and fades away.",
+        "Electric piano would give a soft, bell-like, mellow tone that rings on; this sound has a struck-string tone that starts loud and fades away.",
+        "Pipe organ would give a steady held tone that does not fade while the key is down; this sound has a struck-string tone that starts loud and fades away."
+      ],
+      "id": "ear-timbre-instruments-72"
+    },
+    {
+      "type": "mcq",
+      "q": "Which keyboard instrument plays this tune?",
+      "audio": "_music_e19_x_kb_10.mp3",
+      "options": [
+        "Piano (acoustic)",
+        "Electric piano",
+        "Pipe organ"
+      ],
+      "answer": 0,
+      "why": "Listen for a struck-string tone that starts loud and fades away.",
+      "explanations": [
+        "Piano (acoustic): this is a piano, with a struck-string tone that starts loud and fades away.",
+        "Electric piano would give a soft, bell-like, mellow tone that rings on; this sound has a struck-string tone that starts loud and fades away.",
+        "Pipe organ would give a steady held tone that does not fade while the key is down; this sound has a struck-string tone that starts loud and fades away."
+      ],
+      "id": "ear-timbre-instruments-73"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument is it?",
+      "audio": "_music_e19_x_kb_11.mp3",
+      "options": [
+        "Pipe organ",
+        "Piano (acoustic)",
+        "Electric piano"
+      ],
+      "answer": 2,
+      "why": "Listen for a soft, bell-like, mellow tone that rings on.",
+      "explanations": [
+        "Pipe organ would give a steady held tone that does not fade while the key is down; this sound has a soft, bell-like, mellow tone that rings on.",
+        "Piano (acoustic) would give a struck-string tone that starts loud and fades away; this sound has a soft, bell-like, mellow tone that rings on.",
+        "Electric piano: a soft, bell-like, mellow tone that rings on."
+      ],
+      "id": "ear-timbre-instruments-74"
+    },
+    {
+      "type": "mcq",
+      "q": "A keyboard instrument plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_kb_12.mp3",
+      "options": [
+        "Electric piano",
+        "Pipe organ",
+        "Piano (acoustic)"
+      ],
+      "answer": 1,
+      "why": "Listen for a steady held tone that does not fade while the key is down.",
+      "explanations": [
+        "Electric piano would give a soft, bell-like, mellow tone that rings on; this sound has a steady held tone that does not fade while the key is down.",
+        "Pipe organ: this is an organ, with a steady held tone that does not fade while the key is down.",
+        "Piano (acoustic) would give a struck-string tone that starts loud and fades away; this sound has a steady held tone that does not fade while the key is down."
+      ],
+      "id": "ear-timbre-instruments-75"
+    },
+    {
+      "type": "mcq",
+      "q": "Which low instrument plays this tune?",
+      "audio": "_music_e19_x_lo_01.mp3",
+      "options": [
+        "Electric bass",
+        "Acoustic bass",
+        "Cello",
+        "Trombone"
+      ],
+      "answer": 0,
+      "why": "Listen for a round, smooth low pluck that rings a little longer.",
+      "explanations": [
+        "Electric bass: a round, smooth low pluck that rings a little longer.",
+        "Acoustic bass would give a woody thump that dies away fast; this sound has a round, smooth low pluck that rings a little longer.",
+        "Cello would give a deep, rich bowed tone; this sound has a round, smooth low pluck that rings a little longer.",
+        "Trombone would give a rounder, darker, broader brass tone; this sound has a round, smooth low pluck that rings a little longer."
+      ],
+      "id": "ear-timbre-instruments-76"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument is this, low in the register?",
+      "audio": "_music_e19_x_lo_02.mp3",
+      "options": [
+        "Cello",
+        "Trombone",
+        "Electric bass",
+        "Acoustic bass"
+      ],
+      "answer": 0,
+      "why": "Listen for a deep, rich bowed tone.",
+      "explanations": [
+        "Cello: a deep, rich bowed tone.",
+        "Trombone would give a rounder, darker, broader brass tone; this sound has a deep, rich bowed tone.",
+        "Electric bass would give a round, smooth low pluck that rings a little longer; this sound has a deep, rich bowed tone.",
+        "Acoustic bass would give a woody thump that dies away fast; this sound has a deep, rich bowed tone."
+      ],
+      "id": "ear-timbre-instruments-77"
+    },
+    {
+      "type": "mcq",
+      "q": "One low instrument plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_lo_03.mp3",
+      "options": [
+        "Electric bass",
+        "Acoustic bass",
+        "Cello",
+        "Trombone"
+      ],
+      "answer": 3,
+      "why": "Listen for a rounder, darker, broader brass tone.",
+      "explanations": [
+        "Electric bass would give a round, smooth low pluck that rings a little longer; this sound has a rounder, darker, broader brass tone.",
+        "Acoustic bass would give a woody thump that dies away fast; this sound has a rounder, darker, broader brass tone.",
+        "Cello would give a deep, rich bowed tone; this sound has a rounder, darker, broader brass tone.",
+        "Trombone: a rounder, darker, broader brass tone."
+      ],
+      "id": "ear-timbre-instruments-78"
+    },
+    {
+      "type": "mcq",
+      "q": "Which low instrument plays this tune?",
+      "audio": "_music_e19_x_lo_04.mp3",
+      "options": [
+        "Trombone",
+        "Electric bass",
+        "Acoustic bass",
+        "Cello"
+      ],
+      "answer": 2,
+      "why": "Listen for a woody thump that dies away fast.",
+      "explanations": [
+        "Trombone would give a rounder, darker, broader brass tone; this sound has a woody thump that dies away fast.",
+        "Electric bass would give a round, smooth low pluck that rings a little longer; this sound has a woody thump that dies away fast.",
+        "Acoustic bass: a woody thump that dies away fast.",
+        "Cello would give a deep, rich bowed tone; this sound has a woody thump that dies away fast."
+      ],
+      "id": "ear-timbre-instruments-79"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument is this, low in the register?",
+      "audio": "_music_e19_x_lo_05.mp3",
+      "options": [
+        "Acoustic bass",
+        "Cello",
+        "Trombone",
+        "Electric bass"
+      ],
+      "answer": 1,
+      "why": "Listen for a deep, rich bowed tone.",
+      "explanations": [
+        "Acoustic bass would give a woody thump that dies away fast; this sound has a deep, rich bowed tone.",
+        "Cello: a deep, rich bowed tone.",
+        "Trombone would give a rounder, darker, broader brass tone; this sound has a deep, rich bowed tone.",
+        "Electric bass would give a round, smooth low pluck that rings a little longer; this sound has a deep, rich bowed tone."
+      ],
+      "id": "ear-timbre-instruments-80"
+    },
+    {
+      "type": "mcq",
+      "q": "One low instrument plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_lo_06.mp3",
+      "options": [
+        "Trombone",
+        "Electric bass",
+        "Acoustic bass",
+        "Cello"
+      ],
+      "answer": 0,
+      "why": "Listen for a rounder, darker, broader brass tone.",
+      "explanations": [
+        "Trombone: a rounder, darker, broader brass tone.",
+        "Electric bass would give a round, smooth low pluck that rings a little longer; this sound has a rounder, darker, broader brass tone.",
+        "Acoustic bass would give a woody thump that dies away fast; this sound has a rounder, darker, broader brass tone.",
+        "Cello would give a deep, rich bowed tone; this sound has a rounder, darker, broader brass tone."
+      ],
+      "id": "ear-timbre-instruments-81"
+    },
+    {
+      "type": "mcq",
+      "q": "Which low instrument plays this tune?",
+      "audio": "_music_e19_x_lo_07.mp3",
+      "options": [
+        "Cello",
+        "Trombone",
+        "Electric bass",
+        "Acoustic bass"
+      ],
+      "answer": 2,
+      "why": "Listen for a round, smooth low pluck that rings a little longer.",
+      "explanations": [
+        "Cello would give a deep, rich bowed tone; this sound has a round, smooth low pluck that rings a little longer.",
+        "Trombone would give a rounder, darker, broader brass tone; this sound has a round, smooth low pluck that rings a little longer.",
+        "Electric bass: a round, smooth low pluck that rings a little longer.",
+        "Acoustic bass would give a woody thump that dies away fast; this sound has a round, smooth low pluck that rings a little longer."
+      ],
+      "id": "ear-timbre-instruments-82"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument is this, low in the register?",
+      "audio": "_music_e19_x_lo_08.mp3",
+      "options": [
+        "Electric bass",
+        "Acoustic bass",
+        "Cello",
+        "Trombone"
+      ],
+      "answer": 1,
+      "why": "Listen for a woody thump that dies away fast.",
+      "explanations": [
+        "Electric bass would give a round, smooth low pluck that rings a little longer; this sound has a woody thump that dies away fast.",
+        "Acoustic bass: a woody thump that dies away fast.",
+        "Cello would give a deep, rich bowed tone; this sound has a woody thump that dies away fast.",
+        "Trombone would give a rounder, darker, broader brass tone; this sound has a woody thump that dies away fast."
+      ],
+      "id": "ear-timbre-instruments-83"
+    },
+    {
+      "type": "mcq",
+      "q": "One low instrument plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_lo_09.mp3",
+      "options": [
+        "Cello",
+        "Trombone",
+        "Electric bass",
+        "Acoustic bass"
+      ],
+      "answer": 1,
+      "why": "Listen for a rounder, darker, broader brass tone.",
+      "explanations": [
+        "Cello would give a deep, rich bowed tone; this sound has a rounder, darker, broader brass tone.",
+        "Trombone: a rounder, darker, broader brass tone.",
+        "Electric bass would give a round, smooth low pluck that rings a little longer; this sound has a rounder, darker, broader brass tone.",
+        "Acoustic bass would give a woody thump that dies away fast; this sound has a rounder, darker, broader brass tone."
+      ],
+      "id": "ear-timbre-instruments-84"
+    },
+    {
+      "type": "mcq",
+      "q": "Which low instrument plays this tune?",
+      "audio": "_music_e19_x_lo_10.mp3",
+      "options": [
+        "Acoustic bass",
+        "Cello",
+        "Trombone",
+        "Electric bass"
+      ],
+      "answer": 3,
+      "why": "Listen for a round, smooth low pluck that rings a little longer.",
+      "explanations": [
+        "Acoustic bass would give a woody thump that dies away fast; this sound has a round, smooth low pluck that rings a little longer.",
+        "Cello would give a deep, rich bowed tone; this sound has a round, smooth low pluck that rings a little longer.",
+        "Trombone would give a rounder, darker, broader brass tone; this sound has a round, smooth low pluck that rings a little longer.",
+        "Electric bass: a round, smooth low pluck that rings a little longer."
+      ],
+      "id": "ear-timbre-instruments-85"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument is this, low in the register?",
+      "audio": "_music_e19_x_lo_11.mp3",
+      "options": [
+        "Trombone",
+        "Electric bass",
+        "Acoustic bass",
+        "Cello"
+      ],
+      "answer": 3,
+      "why": "Listen for a deep, rich bowed tone.",
+      "explanations": [
+        "Trombone would give a rounder, darker, broader brass tone; this sound has a deep, rich bowed tone.",
+        "Electric bass would give a round, smooth low pluck that rings a little longer; this sound has a deep, rich bowed tone.",
+        "Acoustic bass would give a woody thump that dies away fast; this sound has a deep, rich bowed tone.",
+        "Cello: a deep, rich bowed tone."
+      ],
+      "id": "ear-timbre-instruments-86"
+    },
+    {
+      "type": "mcq",
+      "q": "One low instrument plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_lo_12.mp3",
+      "options": [
+        "Acoustic bass",
+        "Cello",
+        "Trombone",
+        "Electric bass"
+      ],
+      "answer": 0,
+      "why": "Listen for a woody thump that dies away fast.",
+      "explanations": [
+        "Acoustic bass: a woody thump that dies away fast.",
+        "Cello would give a deep, rich bowed tone; this sound has a woody thump that dies away fast.",
+        "Trombone would give a rounder, darker, broader brass tone; this sound has a woody thump that dies away fast.",
+        "Electric bass would give a round, smooth low pluck that rings a little longer; this sound has a woody thump that dies away fast."
+      ],
+      "id": "ear-timbre-instruments-87"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument plays this tune?",
+      "audio": "_music_e19_x_ml_01.mp3",
+      "options": [
+        "Marimba",
+        "Vibraphone",
+        "Piano"
+      ],
+      "answer": 0,
+      "why": "Listen for a dry, woody mallet knock that fades very quickly.",
+      "explanations": [
+        "Marimba: a dry, woody mallet knock that fades very quickly.",
+        "Vibraphone would give a soft metal ring that lingers; this sound has a dry, woody mallet knock that fades very quickly.",
+        "Piano would give a struck-string tone that starts loud and fades away; this sound has a dry, woody mallet knock that fades very quickly. A piano's hammers strike strings, so its tone is rounder and more full than a bar's knock or ring."
+      ],
+      "id": "ear-timbre-instruments-88"
+    },
+    {
+      "type": "mcq",
+      "q": "Which mallet instrument is it?",
+      "audio": "_music_e19_x_ml_02.mp3",
+      "options": [
+        "Piano",
+        "Marimba",
+        "Vibraphone"
+      ],
+      "answer": 2,
+      "why": "Listen for a soft metal ring that lingers.",
+      "explanations": [
+        "Piano would give a struck-string tone that starts loud and fades away; this sound has a soft metal ring that lingers. A piano's hammers strike strings, so its tone is rounder and more full than a bar's knock or ring.",
+        "Marimba would give a dry, woody mallet knock that fades very quickly; this sound has a soft metal ring that lingers.",
+        "Vibraphone: a soft metal ring that lingers."
+      ],
+      "id": "ear-timbre-instruments-89"
+    },
+    {
+      "type": "mcq",
+      "q": "One instrument plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_ml_03.mp3",
+      "options": [
+        "Vibraphone",
+        "Piano",
+        "Marimba"
+      ],
+      "answer": 0,
+      "why": "Listen for a soft metal ring that lingers.",
+      "explanations": [
+        "Vibraphone: a soft metal ring that lingers.",
+        "Piano would give a struck-string tone that starts loud and fades away; this sound has a soft metal ring that lingers. A piano's hammers strike strings, so its tone is rounder and more full than a bar's knock or ring.",
+        "Marimba would give a dry, woody mallet knock that fades very quickly; this sound has a soft metal ring that lingers."
+      ],
+      "id": "ear-timbre-instruments-90"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument plays this tune?",
+      "audio": "_music_e19_x_ml_04.mp3",
+      "options": [
+        "Vibraphone",
+        "Piano",
+        "Marimba"
+      ],
+      "answer": 2,
+      "why": "Listen for a dry, woody mallet knock that fades very quickly.",
+      "explanations": [
+        "Vibraphone would give a soft metal ring that lingers; this sound has a dry, woody mallet knock that fades very quickly.",
+        "Piano would give a struck-string tone that starts loud and fades away; this sound has a dry, woody mallet knock that fades very quickly. A piano's hammers strike strings, so its tone is rounder and more full than a bar's knock or ring.",
+        "Marimba: a dry, woody mallet knock that fades very quickly."
+      ],
+      "id": "ear-timbre-instruments-91"
+    },
+    {
+      "type": "mcq",
+      "q": "Which mallet instrument is it?",
+      "audio": "_music_e19_x_ml_05.mp3",
+      "options": [
+        "Marimba",
+        "Vibraphone",
+        "Piano"
+      ],
+      "answer": 0,
+      "why": "Listen for a dry, woody mallet knock that fades very quickly.",
+      "explanations": [
+        "Marimba: a dry, woody mallet knock that fades very quickly.",
+        "Vibraphone would give a soft metal ring that lingers; this sound has a dry, woody mallet knock that fades very quickly.",
+        "Piano would give a struck-string tone that starts loud and fades away; this sound has a dry, woody mallet knock that fades very quickly. A piano's hammers strike strings, so its tone is rounder and more full than a bar's knock or ring."
+      ],
+      "id": "ear-timbre-instruments-92"
+    },
+    {
+      "type": "mcq",
+      "q": "One instrument plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_ml_06.mp3",
+      "options": [
+        "Piano",
+        "Marimba",
+        "Vibraphone"
+      ],
+      "answer": 2,
+      "why": "Listen for a soft metal ring that lingers.",
+      "explanations": [
+        "Piano would give a struck-string tone that starts loud and fades away; this sound has a soft metal ring that lingers. A piano's hammers strike strings, so its tone is rounder and more full than a bar's knock or ring.",
+        "Marimba would give a dry, woody mallet knock that fades very quickly; this sound has a soft metal ring that lingers.",
+        "Vibraphone: a soft metal ring that lingers."
+      ],
+      "id": "ear-timbre-instruments-93"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument plays this tune?",
+      "audio": "_music_e19_x_ml_07.mp3",
+      "options": [
+        "Piano",
+        "Marimba",
+        "Vibraphone"
+      ],
+      "answer": 2,
+      "why": "Listen for a soft metal ring that lingers.",
+      "explanations": [
+        "Piano would give a struck-string tone that starts loud and fades away; this sound has a soft metal ring that lingers. A piano's hammers strike strings, so its tone is rounder and more full than a bar's knock or ring.",
+        "Marimba would give a dry, woody mallet knock that fades very quickly; this sound has a soft metal ring that lingers.",
+        "Vibraphone: a soft metal ring that lingers."
+      ],
+      "id": "ear-timbre-instruments-94"
+    },
+    {
+      "type": "mcq",
+      "q": "Which mallet instrument is it?",
+      "audio": "_music_e19_x_ml_08.mp3",
+      "options": [
+        "Vibraphone",
+        "Piano",
+        "Marimba"
+      ],
+      "answer": 2,
+      "why": "Listen for a dry, woody mallet knock that fades very quickly.",
+      "explanations": [
+        "Vibraphone would give a soft metal ring that lingers; this sound has a dry, woody mallet knock that fades very quickly.",
+        "Piano would give a struck-string tone that starts loud and fades away; this sound has a dry, woody mallet knock that fades very quickly. A piano's hammers strike strings, so its tone is rounder and more full than a bar's knock or ring.",
+        "Marimba: a dry, woody mallet knock that fades very quickly."
+      ],
+      "id": "ear-timbre-instruments-95"
+    },
+    {
+      "type": "mcq",
+      "q": "One instrument plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_ml_09.mp3",
+      "options": [
+        "Marimba",
+        "Vibraphone",
+        "Piano"
+      ],
+      "answer": 1,
+      "why": "Listen for a soft metal ring that lingers.",
+      "explanations": [
+        "Marimba would give a dry, woody mallet knock that fades very quickly; this sound has a soft metal ring that lingers.",
+        "Vibraphone: a soft metal ring that lingers.",
+        "Piano would give a struck-string tone that starts loud and fades away; this sound has a soft metal ring that lingers. A piano's hammers strike strings, so its tone is rounder and more full than a bar's knock or ring."
+      ],
+      "id": "ear-timbre-instruments-96"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument plays this tune?",
+      "audio": "_music_e19_x_ml_10.mp3",
+      "options": [
+        "Marimba",
+        "Vibraphone",
+        "Piano"
+      ],
+      "answer": 0,
+      "why": "Listen for a dry, woody mallet knock that fades very quickly.",
+      "explanations": [
+        "Marimba: a dry, woody mallet knock that fades very quickly.",
+        "Vibraphone would give a soft metal ring that lingers; this sound has a dry, woody mallet knock that fades very quickly.",
+        "Piano would give a struck-string tone that starts loud and fades away; this sound has a dry, woody mallet knock that fades very quickly. A piano's hammers strike strings, so its tone is rounder and more full than a bar's knock or ring."
+      ],
+      "id": "ear-timbre-instruments-97"
+    },
+    {
+      "type": "mcq",
+      "q": "Two held chords play on one sustained sound. Which sound is it?",
+      "audio": "_music_e19_x_pd_01.mp3",
+      "options": [
+        "Choir",
+        "Synth pad",
+        "String ensemble",
+        "Organ"
+      ],
+      "answer": 0,
+      "why": "Listen for human voices singing 'ah', with a breathy start.",
+      "explanations": [
+        "Choir: human voices singing 'ah', with a breathy start.",
+        "Synth pad would give a smooth electronic tone that shimmers and drifts in loudness; this sound has human voices singing 'ah', with a breathy start.",
+        "String ensemble would give many bowed players in one soft-edged cushion; this sound has human voices singing 'ah', with a breathy start.",
+        "Organ would give a bare, steady tone that stays dead level; this sound has human voices singing 'ah', with a breathy start."
+      ],
+      "id": "ear-timbre-instruments-98"
+    },
+    {
+      "type": "mcq",
+      "q": "Which sustained sound plays these chords?",
+      "audio": "_music_e19_x_pd_02.mp3",
+      "options": [
+        "String ensemble",
+        "Organ",
+        "Choir",
+        "Synth pad"
+      ],
+      "answer": 3,
+      "why": "Listen for a smooth electronic tone that shimmers and drifts in loudness.",
+      "explanations": [
+        "String ensemble would give many bowed players in one soft-edged cushion; this sound has a smooth electronic tone that shimmers and drifts in loudness.",
+        "Organ would give a bare, steady tone that stays dead level; this sound has a smooth electronic tone that shimmers and drifts in loudness.",
+        "Choir would give human voices singing 'ah', with a breathy start; this sound has a smooth electronic tone that shimmers and drifts in loudness.",
+        "Synth pad: a smooth electronic tone that shimmers and drifts in loudness."
+      ],
+      "id": "ear-timbre-instruments-99"
+    },
+    {
+      "type": "mcq",
+      "q": "A sound holds two chords in a row. Which one is it?",
+      "audio": "_music_e19_x_pd_03.mp3",
+      "options": [
+        "Choir",
+        "Synth pad",
+        "String ensemble",
+        "Organ"
+      ],
+      "answer": 2,
+      "why": "Listen for many bowed players in one soft-edged cushion.",
+      "explanations": [
+        "Choir would give human voices singing 'ah', with a breathy start; this sound has many bowed players in one soft-edged cushion.",
+        "Synth pad would give a smooth electronic tone that shimmers and drifts in loudness; this sound has many bowed players in one soft-edged cushion.",
+        "String ensemble: many bowed players in one soft-edged cushion.",
+        "Organ would give a bare, steady tone that stays dead level; this sound has many bowed players in one soft-edged cushion."
+      ],
+      "id": "ear-timbre-instruments-100"
+    },
+    {
+      "type": "mcq",
+      "q": "Two held chords play on one sustained sound. Which sound is it?",
+      "audio": "_music_e19_x_pd_04.mp3",
+      "options": [
+        "Organ",
+        "Choir",
+        "Synth pad",
+        "String ensemble"
+      ],
+      "answer": 0,
+      "why": "Listen for a bare, steady tone that stays dead level.",
+      "explanations": [
+        "Organ: a bare, steady tone that stays dead level.",
+        "Choir would give human voices singing 'ah', with a breathy start; this sound has a bare, steady tone that stays dead level.",
+        "Synth pad would give a smooth electronic tone that shimmers and drifts in loudness; this sound has a bare, steady tone that stays dead level.",
+        "String ensemble would give many bowed players in one soft-edged cushion; this sound has a bare, steady tone that stays dead level."
+      ],
+      "id": "ear-timbre-instruments-101"
+    },
+    {
+      "type": "mcq",
+      "q": "Which sustained sound plays these chords?",
+      "audio": "_music_e19_x_pd_05.mp3",
+      "options": [
+        "Synth pad",
+        "String ensemble",
+        "Organ",
+        "Choir"
+      ],
+      "answer": 0,
+      "why": "Listen for a smooth electronic tone that shimmers and drifts in loudness.",
+      "explanations": [
+        "Synth pad: a smooth electronic tone that shimmers and drifts in loudness.",
+        "String ensemble would give many bowed players in one soft-edged cushion; this sound has a smooth electronic tone that shimmers and drifts in loudness.",
+        "Organ would give a bare, steady tone that stays dead level; this sound has a smooth electronic tone that shimmers and drifts in loudness.",
+        "Choir would give human voices singing 'ah', with a breathy start; this sound has a smooth electronic tone that shimmers and drifts in loudness."
+      ],
+      "id": "ear-timbre-instruments-102"
+    },
+    {
+      "type": "mcq",
+      "q": "A sound holds two chords in a row. Which one is it?",
+      "audio": "_music_e19_x_pd_06.mp3",
+      "options": [
+        "Organ",
+        "Choir",
+        "Synth pad",
+        "String ensemble"
+      ],
+      "answer": 0,
+      "why": "Listen for a bare, steady tone that stays dead level.",
+      "explanations": [
+        "Organ: a bare, steady tone that stays dead level.",
+        "Choir would give human voices singing 'ah', with a breathy start; this sound has a bare, steady tone that stays dead level.",
+        "Synth pad would give a smooth electronic tone that shimmers and drifts in loudness; this sound has a bare, steady tone that stays dead level.",
+        "String ensemble would give many bowed players in one soft-edged cushion; this sound has a bare, steady tone that stays dead level."
+      ],
+      "id": "ear-timbre-instruments-103"
+    },
+    {
+      "type": "mcq",
+      "q": "Two held chords play on one sustained sound. Which sound is it?",
+      "audio": "_music_e19_x_pd_07.mp3",
+      "options": [
+        "String ensemble",
+        "Organ",
+        "Choir",
+        "Synth pad"
+      ],
+      "answer": 2,
+      "why": "Listen for human voices singing 'ah', with a breathy start.",
+      "explanations": [
+        "String ensemble would give many bowed players in one soft-edged cushion; this sound has human voices singing 'ah', with a breathy start.",
+        "Organ would give a bare, steady tone that stays dead level; this sound has human voices singing 'ah', with a breathy start.",
+        "Choir: human voices singing 'ah', with a breathy start.",
+        "Synth pad would give a smooth electronic tone that shimmers and drifts in loudness; this sound has human voices singing 'ah', with a breathy start."
+      ],
+      "id": "ear-timbre-instruments-104"
+    },
+    {
+      "type": "mcq",
+      "q": "Which sustained sound plays these chords?",
+      "audio": "_music_e19_x_pd_08.mp3",
+      "options": [
+        "Choir",
+        "Synth pad",
+        "String ensemble",
+        "Organ"
+      ],
+      "answer": 2,
+      "why": "Listen for many bowed players in one soft-edged cushion.",
+      "explanations": [
+        "Choir would give human voices singing 'ah', with a breathy start; this sound has many bowed players in one soft-edged cushion.",
+        "Synth pad would give a smooth electronic tone that shimmers and drifts in loudness; this sound has many bowed players in one soft-edged cushion.",
+        "String ensemble: many bowed players in one soft-edged cushion.",
+        "Organ would give a bare, steady tone that stays dead level; this sound has many bowed players in one soft-edged cushion."
+      ],
+      "id": "ear-timbre-instruments-105"
+    },
+    {
+      "type": "mcq",
+      "q": "A sound holds two chords in a row. Which one is it?",
+      "audio": "_music_e19_x_pd_09.mp3",
+      "options": [
+        "String ensemble",
+        "Organ",
+        "Choir",
+        "Synth pad"
+      ],
+      "answer": 1,
+      "why": "Listen for a bare, steady tone that stays dead level.",
+      "explanations": [
+        "String ensemble would give many bowed players in one soft-edged cushion; this sound has a bare, steady tone that stays dead level.",
+        "Organ: a bare, steady tone that stays dead level.",
+        "Choir would give human voices singing 'ah', with a breathy start; this sound has a bare, steady tone that stays dead level.",
+        "Synth pad would give a smooth electronic tone that shimmers and drifts in loudness; this sound has a bare, steady tone that stays dead level."
+      ],
+      "id": "ear-timbre-instruments-106"
+    },
+    {
+      "type": "mcq",
+      "q": "Two held chords play on one sustained sound. Which sound is it?",
+      "audio": "_music_e19_x_pd_10.mp3",
+      "options": [
+        "Synth pad",
+        "String ensemble",
+        "Organ",
+        "Choir"
+      ],
+      "answer": 3,
+      "why": "Listen for human voices singing 'ah', with a breathy start.",
+      "explanations": [
+        "Synth pad would give a smooth electronic tone that shimmers and drifts in loudness; this sound has human voices singing 'ah', with a breathy start.",
+        "String ensemble would give many bowed players in one soft-edged cushion; this sound has human voices singing 'ah', with a breathy start.",
+        "Organ would give a bare, steady tone that stays dead level; this sound has human voices singing 'ah', with a breathy start.",
+        "Choir: human voices singing 'ah', with a breathy start."
+      ],
+      "id": "ear-timbre-instruments-107"
+    },
+    {
+      "type": "mcq",
+      "q": "Which sustained sound plays these chords?",
+      "audio": "_music_e19_x_pd_11.mp3",
+      "options": [
+        "Organ",
+        "Choir",
+        "Synth pad",
+        "String ensemble"
+      ],
+      "answer": 2,
+      "why": "Listen for a smooth electronic tone that shimmers and drifts in loudness.",
+      "explanations": [
+        "Organ would give a bare, steady tone that stays dead level; this sound has a smooth electronic tone that shimmers and drifts in loudness.",
+        "Choir would give human voices singing 'ah', with a breathy start; this sound has a smooth electronic tone that shimmers and drifts in loudness.",
+        "Synth pad: a smooth electronic tone that shimmers and drifts in loudness.",
+        "String ensemble would give many bowed players in one soft-edged cushion; this sound has a smooth electronic tone that shimmers and drifts in loudness."
+      ],
+      "id": "ear-timbre-instruments-108"
+    },
+    {
+      "type": "mcq",
+      "q": "A sound holds two chords in a row. Which one is it?",
+      "audio": "_music_e19_x_pd_12.mp3",
+      "options": [
+        "Synth pad",
+        "String ensemble",
+        "Organ",
+        "Choir"
+      ],
+      "answer": 1,
+      "why": "Listen for many bowed players in one soft-edged cushion.",
+      "explanations": [
+        "Synth pad would give a smooth electronic tone that shimmers and drifts in loudness; this sound has many bowed players in one soft-edged cushion.",
+        "String ensemble: many bowed players in one soft-edged cushion.",
+        "Organ would give a bare, steady tone that stays dead level; this sound has many bowed players in one soft-edged cushion.",
+        "Choir would give human voices singing 'ah', with a breathy start; this sound has many bowed players in one soft-edged cushion."
+      ],
+      "id": "ear-timbre-instruments-109"
+    },
+    {
+      "type": "mcq",
+      "q": "Which bowed sound plays this tune?",
+      "audio": "_music_e19_x_ss_01.mp3",
+      "options": [
+        "Solo violin",
+        "Solo cello",
+        "String section"
+      ],
+      "answer": 0,
+      "why": "Listen for a singing bowed tone that can be held steady.",
+      "explanations": [
+        "Solo violin: this is a violin, with a singing bowed tone that can be held steady.",
+        "Solo cello would give a deep, rich bowed tone; this sound has a singing bowed tone that can be held steady.",
+        "String section would give many bowed players blurred into one wide, soft-edged tone; this sound has a singing bowed tone that can be held steady."
+      ],
+      "id": "ear-timbre-instruments-110"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of these plays the tune?",
+      "audio": "_music_e19_x_ss_02.mp3",
+      "options": [
+        "String section",
+        "Solo violin",
+        "Solo cello"
+      ],
+      "answer": 2,
+      "why": "Listen for a deep, rich bowed tone.",
+      "explanations": [
+        "String section would give many bowed players blurred into one wide, soft-edged tone; this sound has a deep, rich bowed tone.",
+        "Solo violin would give a singing bowed tone that can be held steady; this sound has a deep, rich bowed tone.",
+        "Solo cello: this is a cello, with a deep, rich bowed tone."
+      ],
+      "id": "ear-timbre-instruments-111"
+    },
+    {
+      "type": "mcq",
+      "q": "A bowed string sound plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_ss_03.mp3",
+      "options": [
+        "Solo cello",
+        "String section",
+        "Solo violin"
+      ],
+      "answer": 1,
+      "why": "Listen for many bowed players blurred into one wide, soft-edged tone.",
+      "explanations": [
+        "Solo cello would give a deep, rich bowed tone; this sound has many bowed players blurred into one wide, soft-edged tone.",
+        "String section: this is a string ensemble, with many bowed players blurred into one wide, soft-edged tone.",
+        "Solo violin would give a singing bowed tone that can be held steady; this sound has many bowed players blurred into one wide, soft-edged tone."
+      ],
+      "id": "ear-timbre-instruments-112"
+    },
+    {
+      "type": "mcq",
+      "q": "Which bowed sound plays this tune?",
+      "audio": "_music_e19_x_ss_04.mp3",
+      "options": [
+        "Solo cello",
+        "String section",
+        "Solo violin"
+      ],
+      "answer": 1,
+      "why": "Listen for many bowed players blurred into one wide, soft-edged tone.",
+      "explanations": [
+        "Solo cello would give a deep, rich bowed tone; this sound has many bowed players blurred into one wide, soft-edged tone.",
+        "String section: this is a string ensemble, with many bowed players blurred into one wide, soft-edged tone.",
+        "Solo violin would give a singing bowed tone that can be held steady; this sound has many bowed players blurred into one wide, soft-edged tone."
+      ],
+      "id": "ear-timbre-instruments-113"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of these plays the tune?",
+      "audio": "_music_e19_x_ss_05.mp3",
+      "options": [
+        "Solo violin",
+        "Solo cello",
+        "String section"
+      ],
+      "answer": 0,
+      "why": "Listen for a singing bowed tone that can be held steady.",
+      "explanations": [
+        "Solo violin: this is a violin, with a singing bowed tone that can be held steady.",
+        "Solo cello would give a deep, rich bowed tone; this sound has a singing bowed tone that can be held steady.",
+        "String section would give many bowed players blurred into one wide, soft-edged tone; this sound has a singing bowed tone that can be held steady."
+      ],
+      "id": "ear-timbre-instruments-114"
+    },
+    {
+      "type": "mcq",
+      "q": "A bowed string sound plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_ss_06.mp3",
+      "options": [
+        "String section",
+        "Solo violin",
+        "Solo cello"
+      ],
+      "answer": 2,
+      "why": "Listen for a deep, rich bowed tone.",
+      "explanations": [
+        "String section would give many bowed players blurred into one wide, soft-edged tone; this sound has a deep, rich bowed tone.",
+        "Solo violin would give a singing bowed tone that can be held steady; this sound has a deep, rich bowed tone.",
+        "Solo cello: this is a cello, with a deep, rich bowed tone."
+      ],
+      "id": "ear-timbre-instruments-115"
+    },
+    {
+      "type": "mcq",
+      "q": "Which bowed sound plays this tune?",
+      "audio": "_music_e19_x_ss_07.mp3",
+      "options": [
+        "String section",
+        "Solo violin",
+        "Solo cello"
+      ],
+      "answer": 2,
+      "why": "Listen for a deep, rich bowed tone.",
+      "explanations": [
+        "String section would give many bowed players blurred into one wide, soft-edged tone; this sound has a deep, rich bowed tone.",
+        "Solo violin would give a singing bowed tone that can be held steady; this sound has a deep, rich bowed tone.",
+        "Solo cello: this is a cello, with a deep, rich bowed tone."
+      ],
+      "id": "ear-timbre-instruments-116"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of these plays the tune?",
+      "audio": "_music_e19_x_ss_08.mp3",
+      "options": [
+        "Solo cello",
+        "String section",
+        "Solo violin"
+      ],
+      "answer": 2,
+      "why": "Listen for a singing bowed tone that can be held steady.",
+      "explanations": [
+        "Solo cello would give a deep, rich bowed tone; this sound has a singing bowed tone that can be held steady.",
+        "String section would give many bowed players blurred into one wide, soft-edged tone; this sound has a singing bowed tone that can be held steady.",
+        "Solo violin: this is a violin, with a singing bowed tone that can be held steady."
+      ],
+      "id": "ear-timbre-instruments-117"
+    },
+    {
+      "type": "mcq",
+      "q": "A bowed string sound plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_ss_09.mp3",
+      "options": [
+        "Solo violin",
+        "Solo cello",
+        "String section"
+      ],
+      "answer": 2,
+      "why": "Listen for many bowed players blurred into one wide, soft-edged tone.",
+      "explanations": [
+        "Solo violin would give a singing bowed tone that can be held steady; this sound has many bowed players blurred into one wide, soft-edged tone.",
+        "Solo cello would give a deep, rich bowed tone; this sound has many bowed players blurred into one wide, soft-edged tone.",
+        "String section: this is a string ensemble, with many bowed players blurred into one wide, soft-edged tone."
+      ],
+      "id": "ear-timbre-instruments-118"
+    },
+    {
+      "type": "mcq",
+      "q": "Which bowed sound plays this tune?",
+      "audio": "_music_e19_x_ss_10.mp3",
+      "options": [
+        "Solo violin",
+        "Solo cello",
+        "String section"
+      ],
+      "answer": 0,
+      "why": "Listen for a singing bowed tone that can be held steady.",
+      "explanations": [
+        "Solo violin: this is a violin, with a singing bowed tone that can be held steady.",
+        "Solo cello would give a deep, rich bowed tone; this sound has a singing bowed tone that can be held steady.",
+        "String section would give many bowed players blurred into one wide, soft-edged tone; this sound has a singing bowed tone that can be held steady."
+      ],
+      "id": "ear-timbre-instruments-119"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of these plays the tune?",
+      "audio": "_music_e19_x_ss_11.mp3",
+      "options": [
+        "String section",
+        "Solo violin",
+        "Solo cello"
+      ],
+      "answer": 0,
+      "why": "Listen for many bowed players blurred into one wide, soft-edged tone.",
+      "explanations": [
+        "String section: this is a string ensemble, with many bowed players blurred into one wide, soft-edged tone.",
+        "Solo violin would give a singing bowed tone that can be held steady; this sound has many bowed players blurred into one wide, soft-edged tone.",
+        "Solo cello would give a deep, rich bowed tone; this sound has many bowed players blurred into one wide, soft-edged tone."
+      ],
+      "id": "ear-timbre-instruments-120"
+    },
+    {
+      "type": "mcq",
+      "q": "A bowed string sound plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_ss_12.mp3",
+      "options": [
+        "Solo cello",
+        "String section",
+        "Solo violin"
+      ],
+      "answer": 0,
+      "why": "Listen for a deep, rich bowed tone.",
+      "explanations": [
+        "Solo cello: this is a cello, with a deep, rich bowed tone.",
+        "String section would give many bowed players blurred into one wide, soft-edged tone; this sound has a deep, rich bowed tone.",
+        "Solo violin would give a singing bowed tone that can be held steady; this sound has a deep, rich bowed tone."
+      ],
+      "id": "ear-timbre-instruments-121"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument plays this tune?",
+      "audio": "_music_e19_x_tt_01.mp3",
+      "options": [
+        "Trumpet",
+        "Trombone",
+        "Alto sax"
+      ],
+      "answer": 0,
+      "why": "Listen for a bright, edgy, piercing tone.",
+      "explanations": [
+        "Trumpet: a bright, edgy, piercing tone.",
+        "Trombone would give a rounder, darker, broader brass tone; this sound has a bright, edgy, piercing tone.",
+        "Alto sax would give a warm, reedy tone with a slightly gritty edge; this sound has a bright, edgy, piercing tone. A sax would have a reed's buzz and warmth, not a brass blare."
+      ],
+      "id": "ear-timbre-instruments-122"
+    },
+    {
+      "type": "mcq",
+      "q": "Which brass instrument is it?",
+      "audio": "_music_e19_x_tt_02.mp3",
+      "options": [
+        "Alto sax",
+        "Trumpet",
+        "Trombone"
+      ],
+      "answer": 2,
+      "why": "Listen for a rounder, darker, broader brass tone.",
+      "explanations": [
+        "Alto sax would give a warm, reedy tone with a slightly gritty edge; this sound has a rounder, darker, broader brass tone. A sax would have a reed's buzz and warmth, not a brass blare.",
+        "Trumpet would give a bright, edgy, piercing tone; this sound has a rounder, darker, broader brass tone.",
+        "Trombone: a rounder, darker, broader brass tone."
+      ],
+      "id": "ear-timbre-instruments-123"
+    },
+    {
+      "type": "mcq",
+      "q": "One instrument plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_tt_03.mp3",
+      "options": [
+        "Trombone",
+        "Alto sax",
+        "Trumpet"
+      ],
+      "answer": 2,
+      "why": "Listen for a bright, edgy, piercing tone.",
+      "explanations": [
+        "Trombone would give a rounder, darker, broader brass tone; this sound has a bright, edgy, piercing tone.",
+        "Alto sax would give a warm, reedy tone with a slightly gritty edge; this sound has a bright, edgy, piercing tone. A sax would have a reed's buzz and warmth, not a brass blare.",
+        "Trumpet: a bright, edgy, piercing tone."
+      ],
+      "id": "ear-timbre-instruments-124"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument plays this tune?",
+      "audio": "_music_e19_x_tt_04.mp3",
+      "options": [
+        "Trombone",
+        "Alto sax",
+        "Trumpet"
+      ],
+      "answer": 0,
+      "why": "Listen for a rounder, darker, broader brass tone.",
+      "explanations": [
+        "Trombone: a rounder, darker, broader brass tone.",
+        "Alto sax would give a warm, reedy tone with a slightly gritty edge; this sound has a rounder, darker, broader brass tone. A sax would have a reed's buzz and warmth, not a brass blare.",
+        "Trumpet would give a bright, edgy, piercing tone; this sound has a rounder, darker, broader brass tone."
+      ],
+      "id": "ear-timbre-instruments-125"
+    },
+    {
+      "type": "mcq",
+      "q": "Which brass instrument is it?",
+      "audio": "_music_e19_x_tt_05.mp3",
+      "options": [
+        "Trumpet",
+        "Trombone",
+        "Alto sax"
+      ],
+      "answer": 1,
+      "why": "Listen for a rounder, darker, broader brass tone.",
+      "explanations": [
+        "Trumpet would give a bright, edgy, piercing tone; this sound has a rounder, darker, broader brass tone.",
+        "Trombone: a rounder, darker, broader brass tone.",
+        "Alto sax would give a warm, reedy tone with a slightly gritty edge; this sound has a rounder, darker, broader brass tone. A sax would have a reed's buzz and warmth, not a brass blare."
+      ],
+      "id": "ear-timbre-instruments-126"
+    },
+    {
+      "type": "mcq",
+      "q": "One instrument plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_tt_06.mp3",
+      "options": [
+        "Alto sax",
+        "Trumpet",
+        "Trombone"
+      ],
+      "answer": 1,
+      "why": "Listen for a bright, edgy, piercing tone.",
+      "explanations": [
+        "Alto sax would give a warm, reedy tone with a slightly gritty edge; this sound has a bright, edgy, piercing tone. A sax would have a reed's buzz and warmth, not a brass blare.",
+        "Trumpet: a bright, edgy, piercing tone.",
+        "Trombone would give a rounder, darker, broader brass tone; this sound has a bright, edgy, piercing tone."
+      ],
+      "id": "ear-timbre-instruments-127"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument plays this tune?",
+      "audio": "_music_e19_x_tt_07.mp3",
+      "options": [
+        "Alto sax",
+        "Trumpet",
+        "Trombone"
+      ],
+      "answer": 2,
+      "why": "Listen for a rounder, darker, broader brass tone.",
+      "explanations": [
+        "Alto sax would give a warm, reedy tone with a slightly gritty edge; this sound has a rounder, darker, broader brass tone. A sax would have a reed's buzz and warmth, not a brass blare.",
+        "Trumpet would give a bright, edgy, piercing tone; this sound has a rounder, darker, broader brass tone.",
+        "Trombone: a rounder, darker, broader brass tone."
+      ],
+      "id": "ear-timbre-instruments-128"
+    },
+    {
+      "type": "mcq",
+      "q": "Which brass instrument is it?",
+      "audio": "_music_e19_x_tt_08.mp3",
+      "options": [
+        "Trombone",
+        "Alto sax",
+        "Trumpet"
+      ],
+      "answer": 2,
+      "why": "Listen for a bright, edgy, piercing tone.",
+      "explanations": [
+        "Trombone would give a rounder, darker, broader brass tone; this sound has a bright, edgy, piercing tone.",
+        "Alto sax would give a warm, reedy tone with a slightly gritty edge; this sound has a bright, edgy, piercing tone. A sax would have a reed's buzz and warmth, not a brass blare.",
+        "Trumpet: a bright, edgy, piercing tone."
+      ],
+      "id": "ear-timbre-instruments-129"
+    },
+    {
+      "type": "mcq",
+      "q": "One instrument plays a short tune. Which one is it?",
+      "audio": "_music_e19_x_tt_09.mp3",
+      "options": [
+        "Trumpet",
+        "Trombone",
+        "Alto sax"
+      ],
+      "answer": 1,
+      "why": "Listen for a rounder, darker, broader brass tone.",
+      "explanations": [
+        "Trumpet would give a bright, edgy, piercing tone; this sound has a rounder, darker, broader brass tone.",
+        "Trombone: a rounder, darker, broader brass tone.",
+        "Alto sax would give a warm, reedy tone with a slightly gritty edge; this sound has a rounder, darker, broader brass tone. A sax would have a reed's buzz and warmth, not a brass blare."
+      ],
+      "id": "ear-timbre-instruments-130"
+    },
+    {
+      "type": "mcq",
+      "q": "Which instrument plays this tune?",
+      "audio": "_music_e19_x_tt_10.mp3",
+      "options": [
+        "Trumpet",
+        "Trombone",
+        "Alto sax"
+      ],
+      "answer": 0,
+      "why": "Listen for a bright, edgy, piercing tone.",
+      "explanations": [
+        "Trumpet: a bright, edgy, piercing tone.",
+        "Trombone would give a rounder, darker, broader brass tone; this sound has a bright, edgy, piercing tone.",
+        "Alto sax would give a warm, reedy tone with a slightly gritty edge; this sound has a bright, edgy, piercing tone. A sax would have a reed's buzz and warmth, not a brass blare."
+      ],
+      "id": "ear-timbre-instruments-131"
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ech_inv_root_first"
+  ],
+  "mistake": "The highest note determines the inversion.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear root position versus first inversion. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Which position is this chord in?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            8
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.5,
+        "gap": 0.2
+      },
+      "options": [
+        "Root position",
+        "Second inversion",
+        "First inversion"
+      ],
+      "answer": 2,
+      "why": "In first inversion the root has moved to the top; the bottom gap is a third and the top gap a fourth, so the chord sounds lighter and less anchored.",
+      "explanations": [
+        "Root position would have the root in the bass; here the lowest note is the third. Root position sounds grounded, with the root as its foundation.",
+        "Second inversion would have the fifth in the bass; here the lowest note is the third. Second inversion sounds open and hanging, as if it wants to land somewhere.",
+        "First inversion: the lowest note is the chord's third, so it sounds lighter and more fluid, with the root on top."
+      ],
+      "id": "ear-root-first-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the lowest note. Which position is the chord in?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.2,
+        "gap": 0.2
+      },
+      "options": [
+        "First inversion",
+        "Second inversion",
+        "Root position"
+      ],
+      "answer": 2,
+      "why": "In root position the lowest note is the root: the chord sounds built up from it, a stack of thirds with a third at the bottom and a third on top.",
+      "explanations": [
+        "First inversion would have the third in the bass; here the lowest note is the root. First inversion sounds lighter and more fluid, with the root on top.",
+        "Second inversion would have the fifth in the bass; here the lowest note is the root. Second inversion sounds open and hanging, as if it wants to land somewhere.",
+        "Root position: the lowest note is the chord's root, so it sounds grounded, with the root as its foundation."
+      ],
+      "id": "ear-root-first-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Which note of the chord is in the bass? Pick the matching position.",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            9
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.8,
+        "gap": 0.2
+      },
+      "options": [
+        "Second inversion",
+        "Root position",
+        "First inversion"
+      ],
+      "answer": 2,
+      "why": "In first inversion the root has moved to the top; the bottom gap is a third and the top gap a fourth, so the chord sounds lighter and less anchored.",
+      "explanations": [
+        "Second inversion would have the fifth in the bass; here the lowest note is the third. Second inversion sounds open and hanging, as if it wants to land somewhere.",
+        "Root position would have the root in the bass; here the lowest note is the third. Root position sounds grounded, with the root as its foundation.",
+        "First inversion: the lowest note is the chord's third, so it sounds lighter and more fluid, with the root on top."
+      ],
+      "id": "ear-root-first-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Which inversion, or root position, do you hear?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4,
+        "gap": 0.2
+      },
+      "options": [
+        "First inversion",
+        "Root position",
+        "Second inversion"
+      ],
+      "answer": 1,
+      "why": "In root position the lowest note is the root: the chord sounds built up from it, a stack of thirds with a third at the bottom and a third on top.",
+      "explanations": [
+        "First inversion would have the third in the bass; here the lowest note is the root. First inversion sounds lighter and more fluid, with the root on top.",
+        "Root position: the lowest note is the chord's root, so it sounds grounded, with the root as its foundation.",
+        "Second inversion would have the fifth in the bass; here the lowest note is the root. Second inversion sounds open and hanging, as if it wants to land somewhere."
+      ],
+      "id": "ear-root-first-4"
+    },
+    {
+      "type": "mcq",
+      "q": "Which position is this chord in?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            9
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Root position",
+        "First inversion",
+        "Second inversion"
+      ],
+      "answer": 1,
+      "why": "In first inversion the root has moved to the top; the bottom gap is a third and the top gap a fourth, so the chord sounds lighter and less anchored.",
+      "explanations": [
+        "Root position would have the root in the bass; here the lowest note is the third. Root position sounds grounded, with the root as its foundation.",
+        "First inversion: the lowest note is the chord's third, so it sounds lighter and more fluid, with the root on top.",
+        "Second inversion would have the fifth in the bass; here the lowest note is the third. Second inversion sounds open and hanging, as if it wants to land somewhere."
+      ],
+      "id": "ear-root-first-5"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the lowest note. Which position is the chord in?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "E3",
+          "max": "E5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.3,
+        "gap": 0.2
+      },
+      "options": [
+        "Root position",
+        "First inversion",
+        "Second inversion"
+      ],
+      "answer": 0,
+      "why": "In root position the lowest note is the root: the chord sounds built up from it, a stack of thirds with a third at the bottom and a third on top.",
+      "explanations": [
+        "Root position: the lowest note is the chord's root, so it sounds grounded, with the root as its foundation.",
+        "First inversion would have the third in the bass; here the lowest note is the root. First inversion sounds lighter and more fluid, with the root on top.",
+        "Second inversion would have the fifth in the bass; here the lowest note is the root. Second inversion sounds open and hanging, as if it wants to land somewhere."
+      ],
+      "id": "ear-root-first-6"
+    },
+    {
+      "type": "mcq",
+      "q": "Which note of the chord is in the bass? Pick the matching position.",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            8
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.5,
+        "gap": 0.2
+      },
+      "options": [
+        "Root position",
+        "Second inversion",
+        "First inversion"
+      ],
+      "answer": 2,
+      "why": "In first inversion the root has moved to the top; the bottom gap is a third and the top gap a fourth, so the chord sounds lighter and less anchored.",
+      "explanations": [
+        "Root position would have the root in the bass; here the lowest note is the third. Root position sounds grounded, with the root as its foundation.",
+        "Second inversion would have the fifth in the bass; here the lowest note is the third. Second inversion sounds open and hanging, as if it wants to land somewhere.",
+        "First inversion: the lowest note is the chord's third, so it sounds lighter and more fluid, with the root on top."
+      ],
+      "id": "ear-root-first-7"
+    },
+    {
+      "type": "mcq",
+      "q": "Which inversion, or root position, do you hear?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ]
+        ],
+        "root": {
+          "min": "A3",
+          "max": "A4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.2,
+        "gap": 0.2
+      },
+      "options": [
+        "Root position",
+        "First inversion",
+        "Second inversion"
+      ],
+      "answer": 0,
+      "why": "In root position the lowest note is the root: the chord sounds built up from it, a stack of thirds with a third at the bottom and a third on top.",
+      "explanations": [
+        "Root position: the lowest note is the chord's root, so it sounds grounded, with the root as its foundation.",
+        "First inversion would have the third in the bass; here the lowest note is the root. First inversion sounds lighter and more fluid, with the root on top.",
+        "Second inversion would have the fifth in the bass; here the lowest note is the root. Second inversion sounds open and hanging, as if it wants to land somewhere."
+      ],
+      "id": "ear-root-first-8"
+    },
+    {
+      "type": "mcq",
+      "q": "Which position is this chord in?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            9
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.8,
+        "gap": 0.2
+      },
+      "options": [
+        "First inversion",
+        "Second inversion",
+        "Root position"
+      ],
+      "answer": 0,
+      "why": "In first inversion the root has moved to the top; the bottom gap is a third and the top gap a fourth, so the chord sounds lighter and less anchored.",
+      "explanations": [
+        "First inversion: the lowest note is the chord's third, so it sounds lighter and more fluid, with the root on top.",
+        "Second inversion would have the fifth in the bass; here the lowest note is the third. Second inversion sounds open and hanging, as if it wants to land somewhere.",
+        "Root position would have the root in the bass; here the lowest note is the third. Root position sounds grounded, with the root as its foundation."
+      ],
+      "id": "ear-root-first-9"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the lowest note. Which position is the chord in?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4,
+        "gap": 0.2
+      },
+      "options": [
+        "Second inversion",
+        "First inversion",
+        "Root position"
+      ],
+      "answer": 2,
+      "why": "In root position the lowest note is the root: the chord sounds built up from it, a stack of thirds with a third at the bottom and a third on top.",
+      "explanations": [
+        "Second inversion would have the fifth in the bass; here the lowest note is the root. Second inversion sounds open and hanging, as if it wants to land somewhere.",
+        "First inversion would have the third in the bass; here the lowest note is the root. First inversion sounds lighter and more fluid, with the root on top.",
+        "Root position: the lowest note is the chord's root, so it sounds grounded, with the root as its foundation."
+      ],
+      "id": "ear-root-first-10"
+    },
+    {
+      "type": "mcq",
+      "q": "Which note of the chord is in the bass? Pick the matching position.",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            8
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Root position",
+        "First inversion",
+        "Second inversion"
+      ],
+      "answer": 1,
+      "why": "In first inversion the root has moved to the top; the bottom gap is a third and the top gap a fourth, so the chord sounds lighter and less anchored.",
+      "explanations": [
+        "Root position would have the root in the bass; here the lowest note is the third. Root position sounds grounded, with the root as its foundation.",
+        "First inversion: the lowest note is the chord's third, so it sounds lighter and more fluid, with the root on top.",
+        "Second inversion would have the fifth in the bass; here the lowest note is the third. Second inversion sounds open and hanging, as if it wants to land somewhere."
+      ],
+      "id": "ear-root-first-11"
+    },
+    {
+      "type": "mcq",
+      "q": "Which inversion, or root position, do you hear?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.3,
+        "gap": 0.2
+      },
+      "options": [
+        "Root position",
+        "Second inversion",
+        "First inversion"
+      ],
+      "answer": 0,
+      "why": "In root position the lowest note is the root: the chord sounds built up from it, a stack of thirds with a third at the bottom and a third on top.",
+      "explanations": [
+        "Root position: the lowest note is the chord's root, so it sounds grounded, with the root as its foundation.",
+        "Second inversion would have the fifth in the bass; here the lowest note is the root. Second inversion sounds open and hanging, as if it wants to land somewhere.",
+        "First inversion would have the third in the bass; here the lowest note is the root. First inversion sounds lighter and more fluid, with the root on top."
+      ],
+      "id": "ear-root-first-12"
+    }
+  ]
+}

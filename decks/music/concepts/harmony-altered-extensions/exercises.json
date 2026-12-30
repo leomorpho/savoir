@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ch2_altered_ext",
+    "jz_altered"
+  ],
+  "mistake": "The ♭9 of G7 in C major is D♭ because C is the tonic.",
+  "animation_todo": "Choose a chord root and natural or altered ninth; label the degree from the root and show the one-semitone change.",
+  "exercises": [
+    {
+      "id": "harmony-altered-extensions-1",
+      "type": "qa",
+      "q": "What is the ♭9 of G7?",
+      "a": "A♭.",
+      "why": "The ninth above G is A; lowering it gives A♭."
+    },
+    {
+      "id": "harmony-altered-extensions-2",
+      "type": "qa",
+      "q": "What stays unchanged when G7 becomes G7♭9?",
+      "a": "The dominant-seventh base G B D F; the added ninth is lowered.",
+      "why": "Adding an altered ninth does not replace the base chord’s third or seventh."
+    },
+    {
+      "id": "harmony-altered-extensions-3",
+      "type": "qa",
+      "q": "What pitch is the ♯11 of D7?",
+      "a": "G♯.",
+      "why": "The eleventh above D is G; the sharp raises that degree by a semitone."
+    }
+  ]
+}

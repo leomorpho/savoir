@@ -1,0 +1,430 @@
+{
+  "format": "text/1",
+  "sources": [
+    "epc_cad_auth_half"
+  ],
+  "mistake": "The last sound in a recording must be tonic.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear arrival versus a half cadence. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Listen to the bass, the lowest note. Does it return to C at the end or stay on G?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "root": "C4"
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "pause_after": 4
+      },
+      "options": [
+        "Authentic cadence: G major → C major (V–I)",
+        "Half cadence: stops on G major (V)"
+      ],
+      "answer": 0,
+      "why": "Play answer: the first four chords end G major → C major; the next four end G major → G major. Only the last chord changes. Compare its bass C versus G; either ending can feel like a strong pause.",
+      "explanations": [
+        "The final G-major chord moves to C major: V–I.",
+        "The ending returns to C major, so it does not stop on V."
+      ],
+      "id": "ear-cadence-auth-half-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the bass, the lowest note. Does it return to C at the end or stay on G?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -10,
+            5,
+            9,
+            14
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "root": "C4"
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -10,
+            5,
+            9,
+            14
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -10,
+            5,
+            9,
+            14
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "pause_after": 4
+      },
+      "options": [
+        "Authentic cadence: G major → C major (V–I)",
+        "Half cadence: stops on G major (V)"
+      ],
+      "answer": 0,
+      "why": "Play answer: the first four chords end G major → C major; the next four end G major → G major. Only the last chord changes. Compare its bass C versus G; either ending can feel like a strong pause.",
+      "explanations": [
+        "The final G-major chord moves to C major: V–I.",
+        "The ending returns to C major, so it does not stop on V."
+      ],
+      "id": "ear-cadence-auth-half-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the bass, the lowest note. Does it return to C at the end or stay on G?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -10,
+            5,
+            9,
+            14
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "root": "C4"
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -10,
+            5,
+            9,
+            14
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -10,
+            5,
+            9,
+            14
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "pause_after": 4
+      },
+      "options": [
+        "Authentic cadence: G major → C major (V–I)",
+        "Half cadence: stops on G major (V)"
+      ],
+      "answer": 1,
+      "why": "Play answer: the first four chords end G major → C major; the next four end G major → G major. Only the last chord changes. Compare its bass C versus G; either ending can feel like a strong pause.",
+      "explanations": [
+        "The final G-major chord repeats; C major does not return.",
+        "The ending stops with G major repeated: V remains the final chord."
+      ],
+      "id": "ear-cadence-auth-half-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the bass, the lowest note. Does it return to C at the end or stay on G?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "root": "C4"
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "pause_after": 4
+      },
+      "options": [
+        "Authentic cadence: G major → C major (V–I)",
+        "Half cadence: stops on G major (V)"
+      ],
+      "answer": 1,
+      "why": "Play answer: the first four chords end G major → C major; the next four end G major → G major. Only the last chord changes. Compare its bass C versus G; either ending can feel like a strong pause.",
+      "explanations": [
+        "The final G-major chord repeats; C major does not return.",
+        "The ending stops with G major repeated: V remains the final chord."
+      ],
+      "id": "ear-cadence-auth-half-4"
+    }
+  ]
+}

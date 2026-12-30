@@ -1,0 +1,37 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rm2_syncopation"
+  ],
+  "mistake": "An offbeat attack changes emphasis without moving the underlying beat.",
+  "animation_todo": "Move an attack from beat 3 to the & of 2 and tie it across beat 3 while the pulse remains visible.",
+  "exercises": [
+    {
+      "id": "fund-syncopation-1",
+      "type": "qa",
+      "q": "Why does syncopation need a steady beat?",
+      "a": "The accents only sound off the beat against a beat the listener keeps counting.",
+      "why": "Without a felt pulse there is nothing for the accents to miss."
+    },
+    {
+      "id": "fund-syncopation-2",
+      "type": "mcq",
+      "q": "Three of these create syncopation. Which one does not?",
+      "why": "Syncopation needs accents that do not match the meter's own strong beats.",
+      "options": [
+        "A long note that starts between beats",
+        "An accent on an offbeat",
+        "A rest where a strong beat falls",
+        "Four accented notes exactly on the beats"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "fund-syncopation-3",
+      "type": "qa",
+      "q": "A note starts on the & of 2 and is tied across beat 3. Why can that feel syncopated?",
+      "a": "The attack falls on a weak subdivision, and the sound continues across a stronger beat without a new attack.",
+      "why": "The beat continues even when attacks emphasize other positions."
+    }
+  ]
+}

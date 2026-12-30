@@ -1,0 +1,58 @@
+{
+  "format": "text/1",
+  "mistake": "A fill must continue through the new section to connect it.",
+  "animation_todo": "Place a fill before a marked arrival and extend it across the boundary. Compare a definite stop, repeated tag and fade; shift a cue accent against a target time.",
+  "sources": [
+    "gr2_fills",
+    "ta2_stops_hits",
+    "fm_risers",
+    "fm_intro_outro",
+    "fm2_false_end",
+    "fm2_hit_points"
+  ],
+  "exercises": [
+    {
+      "id": "comp-transitions-1",
+      "type": "qa",
+      "q": "A fill is meant to lead to a clean downbeat hit. It continues across that hit. What should be revised?",
+      "a": "End or clear the fill before the arrival so the intended hit is exposed.",
+      "why": "A fill is preparation in this design. Clearing it exposes the arrival that the fill is meant to announce."
+    },
+    {
+      "id": "comp-transitions-2",
+      "type": "qa",
+      "q": "The brief requires a cold ending. A repeating loop gradually gets quieter. Does it pass?",
+      "a": "No. That is a fade, not a definite stop.",
+      "why": "A fade reduces the level of continuing material; a cold ending establishes a definite stopping event."
+    },
+    {
+      "id": "comp-transitions-3",
+      "type": "qa",
+      "q": "A cue’s accent misses the planned visual event. What must be checked?",
+      "a": "The actual timing of the accent relative to the target event, not just its bar number.",
+      "why": "Bar labels alone do not guarantee synchronization: start position, tempo and actual event placement determine the accent’s time."
+    }
+  ],
+  "source_exercises": [
+    "fi-audio",
+    "fi-effect",
+    "fi-where",
+    "fi-crash",
+    "sh-audio",
+    "sh-match",
+    "sh-effect",
+    "sh-gp",
+    "rs-calc",
+    "rs-qa",
+    "io-audio",
+    "io-match",
+    "io-qa",
+    "fe-audio",
+    "fe-match",
+    "fe-fade",
+    "hit-calc",
+    "hit-audio",
+    "hit-effect",
+    "hit-myth"
+  ]
+}

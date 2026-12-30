@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ch_roman",
+    "dh2_roman_numeral"
+  ],
+  "mistake": "A chord has the same Roman numeral in every key.",
+  "animation_todo": "Change the key while holding the chord D major fixed; update its degree and diatonic status.",
+  "exercises": [
+    {
+      "id": "harmony-roman-numerals-1",
+      "type": "qa",
+      "q": "What is Am in C major?",
+      "a": "vi: A is degree six and the triad is minor.",
+      "why": "A is the sixth degree of C; lowercase records its minor quality."
+    },
+    {
+      "id": "harmony-roman-numerals-2",
+      "type": "qa",
+      "q": "What is D major in G major?",
+      "a": "V: D is degree five and the triad is major.",
+      "why": "Counting from G gives G A B C D, making D degree five."
+    },
+    {
+      "id": "harmony-roman-numerals-3",
+      "type": "qa",
+      "q": "What is F major in B♭ major?",
+      "a": "V.",
+      "why": "F is the fifth scale degree of B♭, and its triad is major."
+    }
+  ]
+}

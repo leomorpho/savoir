@@ -1,0 +1,59 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rm_tempo_bpm",
+    "rm2_tempo_words"
+  ],
+  "mistake": "BPM counts the indicated beat unit; the same number can describe different note durations.",
+  "animation_todo": "Change the BPM and selected beat unit separately; show the pulse spacing and eighth-note spacing.",
+  "exercises": [
+    {
+      "id": "fund-tempo-1",
+      "type": "qa",
+      "q": "How many seconds does one beat last at 80 BPM?",
+      "why": "60 ÷ 80 = 0.75 seconds.",
+      "a": "0.75 seconds"
+    },
+    {
+      "id": "fund-tempo-2",
+      "type": "qa",
+      "q": "A piece lasts 32 beats at 120 BPM. How many seconds is that?",
+      "why": "32 beats ÷ 2 beats per second = 16 seconds.",
+      "a": "16 seconds"
+    },
+    {
+      "id": "fund-tempo-3",
+      "type": "match",
+      "q": "Match each tempo word to its usual range in beats per minute.",
+      "pairs": [
+        [
+          "Largo",
+          "about 40 to 60"
+        ],
+        [
+          "Andante",
+          "about 76 to 108"
+        ],
+        [
+          "Allegro",
+          "about 120 to 156"
+        ],
+        [
+          "Presto",
+          "about 168 to 200"
+        ]
+      ],
+      "extra": [
+        "about 66 to 76"
+      ],
+      "why": "The ladder rises: largo, andante, allegro, presto; adagio sits between largo and andante."
+    },
+    {
+      "id": "fund-tempo-4",
+      "type": "qa",
+      "q": "A piece marked andante runs at 80 beats a minute in 4/4. How long does one bar last?",
+      "why": "One beat is 0.75 seconds, and four beats make 3 seconds.",
+      "a": "3 seconds"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ot_gamelan_tunings",
+    "ot_gamelan_structure"
+  ],
+  "mistake": "All gamelans use one fixed globally standardized tuning.",
+  "animation_todo": "Compare silent pitch-position diagrams for two hypothetical ensembles without claiming authentic tunings. Keep a layered cycle diagram separate; switch the stated ensemble and show which assumptions require rechecking.",
+  "exercises": [
+    {
+      "id": "style-gamelan-context-1",
+      "type": "mcq",
+      "q": "Two ensembles both describe a tuning as slendro. Can one assume every corresponding pitch has an identical frequency?",
+      "options": [
+        "No, ensemble realizations can differ",
+        "Only if both use a piano",
+        "Yes, the name fixes every frequency"
+      ],
+      "answer": 0,
+      "why": "A tuning-system label does not supply one universal frequency table."
+    },
+    {
+      "id": "style-gamelan-context-2",
+      "type": "qa",
+      "q": "Why preserve ensemble context when describing interlocking or layered parts?",
+      "a": "Their organization and roles depend on the particular tradition and repertoire rather than a single pan-gamelan rule.",
+      "why": "Gamelan tuning and organization must be understood for the particular ensemble and tradition."
+    },
+    {
+      "id": "style-gamelan-context-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "A five-note equal-tempered preset necessarily preserves the tuning relationships of any slendro ensemble.",
+        "Gong cycles and layered parts can organize time at several rates in particular repertories.",
+        "Gamelan tuning and organization must be understood for the particular ensemble and tradition."
+      ],
+      "wrong": 0,
+      "why": "A generic preset can approximate a collection while missing ensemble-specific interval relationships."
+    }
+  ]
+}

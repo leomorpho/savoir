@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "vl_resolution_tendencies",
+    "dh_leading_tone"
+  ],
+  "mistake": "The pitch B must always rise to C regardless of key and chord.",
+  "animation_todo": "Select key and chordal role for B or F; show tendency arrows only when the specified tonal role supports them.",
+  "exercises": [
+    {
+      "id": "harmony-resolution-tendencies-1",
+      "type": "qa",
+      "q": "In G7 acting as V7 of C, where does chordal seventh F usually resolve?",
+      "a": "Down by step to E.",
+      "why": "F is G7’s chordal seventh, not its leading tone."
+    },
+    {
+      "id": "harmony-resolution-tendencies-2",
+      "type": "qa",
+      "q": "Does B have the same leading-tone role in G major as in C major?",
+      "a": "No. B is degree three in G major, not the leading tone.",
+      "why": "Leading-tone status depends on position relative to the current tonic."
+    },
+    {
+      "id": "harmony-resolution-tendencies-3",
+      "type": "qa",
+      "q": "In A7 resolving to D, where does chordal seventh G usually go?",
+      "a": "Down by step to F♯.",
+      "why": "G is the seventh of the dominant chord, so its common-practice resolution is downward into D’s third."
+    }
+  ]
+}

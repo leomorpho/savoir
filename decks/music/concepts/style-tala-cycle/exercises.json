@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ot_tala",
+    "ot_raga_stages"
+  ],
+  "mistake": "Knowing a cycle’s beat count fully identifies the tala.",
+  "animation_todo": "Show silent generic beat markers grouped into sections. Hold total count fixed while changing boundaries; mark sam and a contrasting unweighted section, and track a phrase spanning the return.",
+  "exercises": [
+    {
+      "id": "style-tala-cycle-1",
+      "type": "mcq",
+      "q": "Two cyclic patterns have the same beat total but different internal sections. What follows?",
+      "options": [
+        "Equal totals alone do not establish identical organization",
+        "They must be the same tala",
+        "One has no pulse"
+      ],
+      "answer": 0,
+      "why": "A tala includes internal structure and marked relationships, not only a count."
+    },
+    {
+      "id": "style-tala-cycle-2",
+      "type": "qa",
+      "q": "Does khali mean that all instruments must become silent?",
+      "a": "No. In relevant Hindustani talas it marks an unweighted contrasting section, not a universal ban on sound.",
+      "why": "A tala specifies cyclic organization, not just how many beats fit before restarting."
+    },
+    {
+      "id": "style-tala-cycle-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Two cycles with equal totals can have different internal groupings and identities.",
+        "A tala specifies cyclic organization, not just how many beats fit before restarting.",
+        "A phrase crossing sam proves that the performer has lost the cycle."
+      ],
+      "wrong": 2,
+      "why": "A phrase can cross the boundary deliberately while the performer still tracks and articulates the cyclic return."
+    }
+  ]
+}

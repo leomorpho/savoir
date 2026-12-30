@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "mistake": "A copied opening guarantees the whole passage is a canon.",
+  "animation_todo": "Set a follower delay and choose opening-only or continuous copying. Mark the first broken copying rule and inspect overlap events.",
+  "sources": [
+    "vl_imitation_canon"
+  ],
+  "exercises": [
+    {
+      "id": "comp-imitation-1",
+      "type": "mcq",
+      "q": "A follower copies only the opening, then becomes free. What is established?",
+      "why": "An imitated opening establishes a local relationship; a strict canon requires the rule to continue beyond that opening.",
+      "options": [
+        "A strict canon throughout.",
+        "Imitation, not a strict canon throughout.",
+        "A single unaccompanied melodic line."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "comp-imitation-2",
+      "type": "qa",
+      "q": "A canon brief fixes a one-bar delay. Halfway through, the follower enters only half a bar late. What fails?",
+      "a": "The specified delay rule.",
+      "why": "Changing the time gap breaks the specified leader–follower relationship even if the copied notes remain accurate."
+    },
+    {
+      "id": "comp-imitation-3",
+      "type": "qa",
+      "q": "Why inspect simultaneous notes when every follower note is a valid copy?",
+      "a": "Copying guarantees the relation over time, not that every overlap meets the harmonic brief.",
+      "why": "A copied line overlaps different leader notes at different moments. Those combinations still need evaluation."
+    }
+  ],
+  "source_exercises": [
+    "ic-audio",
+    "ic-diff",
+    "ic-effect",
+    "ic-round"
+  ]
+}

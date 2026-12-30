@@ -1,0 +1,84 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rrh_bar_sums",
+    "rrh_notation_to_counting"
+  ],
+  "mistake": "A written quarter note is not always the main beat; read the meter and beat unit first.",
+  "animation_todo": "Change a bar between quarter-note and half-note beat units and re-evaluate the same written duration.",
+  "exercises": [
+    {
+      "id": "read-rhythm-values-1",
+      "type": "qa",
+      "q": "In 4/4, a quarter note is one beat. How many beats do the notes in this bar last in total?",
+      "staff": {
+        "clef": "treble",
+        "time": "4/4",
+        "measures": [
+          [
+            "B4/q",
+            "B4/8",
+            "B4/8",
+            "B4/q"
+          ]
+        ]
+      },
+      "why": "Add the lengths, not the notes: 1 + 1/2 + 1/2 + 1 = 3 beats, one beat short of a full 4/4 bar.",
+      "a": "3 beats"
+    },
+    {
+      "id": "read-rhythm-values-2",
+      "type": "qa",
+      "q": "In 4/4, a quarter note is one beat. How many beats do the notes in this bar last in total?",
+      "staff": {
+        "clef": "treble",
+        "time": "4/4",
+        "measures": [
+          [
+            "B4/h",
+            "B4/q"
+          ]
+        ]
+      },
+      "why": "A half note is 2 beats and a quarter note is 1, so the bar holds 3 beats and needs 1 more.",
+      "a": "3 beats"
+    },
+    {
+      "id": "read-rhythm-values-3",
+      "type": "qa",
+      "q": "In 4/4, how many beats of silence does this full bar contain?",
+      "staff": {
+        "clef": "treble",
+        "time": "4/4",
+        "measures": [
+          [
+            "B4/q",
+            "r/h",
+            "B4/q"
+          ]
+        ]
+      },
+      "why": "A half rest is silent for 2 beats. The bar is 1 + 2 + 1 = 4 beats, and the rest counts like a note.",
+      "a": "2 beats"
+    },
+    {
+      "id": "read-rhythm-values-4",
+      "type": "qa",
+      "q": "This bar is written in 3/4, where a full bar holds 3 beats. By how many beats is it too long?",
+      "staff": {
+        "clef": "treble",
+        "time": "3/4",
+        "measures": [
+          [
+            "B4/q",
+            "B4/q",
+            "B4/h"
+          ]
+        ]
+      },
+      "why": "1 + 1 + 2 = 4 beats, and a 3/4 bar holds 3, so the bar overflows by 1 beat.",
+      "a": "1 beat"
+    }
+  ],
+  "app_only": true
+}

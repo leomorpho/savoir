@@ -1,0 +1,49 @@
+{
+  "format": "interactive/1",
+  "sources": [
+    "ch_inversions",
+    "vl_bass_inversions"
+  ],
+  "mistake": "Any rearrangement of the upper notes changes the inversion.",
+  "exercises": [
+    {
+      "id": "harmony-inversions-keys-first",
+      "type": "qa",
+      "task": "first",
+      "q": "Put the C triad in first inversion. The choices run from low to high.",
+      "a": "E G C",
+      "why": "The third of C is E. It must be in the bass.",
+      "see": "Two aligned keyboards show C and a choice of C E G, E G C, G C E. Change the lower example and compare its highlighted keys with the upper one. Purple keys sound at exactly the same pitch in both."
+    },
+    {
+      "id": "harmony-inversions-keys-second",
+      "type": "qa",
+      "task": "second",
+      "q": "Put the C triad in second inversion. The choices run from low to high.",
+      "a": "G C E",
+      "why": "The fifth of C is G. It must be in the bass.",
+      "see": "Two aligned keyboards show C and a choice of C E G, E G C, G C E. Change the lower example and compare its highlighted keys with the upper one. Purple keys sound at exactly the same pitch in both."
+    },
+    {
+      "id": "harmony-inversions-1",
+      "type": "qa",
+      "q": "C major has E lowest and G highest. Which inversion is it?",
+      "a": "First inversion, because the third is in the bass.",
+      "why": "The third E is the lowest sounding chord tone."
+    },
+    {
+      "id": "harmony-inversions-2",
+      "type": "qa",
+      "q": "C stays lowest while E and G exchange octaves. Has inversion changed?",
+      "a": "No. The root remains in the bass.",
+      "why": "Only the upper spacing changed; C remains the bass."
+    },
+    {
+      "id": "harmony-inversions-3",
+      "type": "qa",
+      "q": "A C-major chord has G lowest, with C and E above. Name its inversion.",
+      "a": "Second inversion.",
+      "why": "The fifth, rather than the root or third, is in the bass."
+    }
+  ]
+}

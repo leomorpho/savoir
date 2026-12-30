@@ -1,0 +1,46 @@
+{
+  "format": "text/1",
+  "mistake": "Any two equal-length phrases form a period.",
+  "animation_todo": "Keep two related openings fixed and choose open or closed endings for each. Highlight whether the second ending supplies greater closure.",
+  "sources": [
+    "fm_period",
+    "ml_question_answer",
+    "ml_call_response"
+  ],
+  "exercises": [
+    {
+      "id": "comp-period-1",
+      "type": "qa",
+      "q": "Two related phrases close first on dominant, then more firmly on tonic. Which design fits?",
+      "a": "A tonal period.",
+      "why": "Related phrases establish a connection, while dominant then tonic endings supply less conclusive and more conclusive closure."
+    },
+    {
+      "id": "comp-period-2",
+      "type": "qa",
+      "q": "A brief requires the second ending to close more strongly. Both endings remain equally open. What fails?",
+      "a": "The required difference in closure.",
+      "why": "Equal openness does not produce the requested answering closure in the second phrase."
+    },
+    {
+      "id": "comp-period-3",
+      "type": "qa",
+      "q": "Must a call-and-response exchange be a tonal period?",
+      "a": "No. The exchange need not have the period’s open-then-closed cadence plan.",
+      "why": "Turn-taking between sources does not by itself specify a harmonic cadence plan."
+    }
+  ],
+  "source_exercises": [
+    "pe-audio",
+    "pe-effect",
+    "pe-qa",
+    "pe-cat",
+    "qa-hear",
+    "qa-repeat",
+    "qa-endings",
+    "qa-effect",
+    "cr-hear",
+    "cr-match",
+    "cr-vs-qa"
+  ]
+}

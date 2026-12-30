@@ -1,0 +1,226 @@
+{
+  "format": "text/1",
+  "sources": [
+    "emr_simple_compound"
+  ],
+  "mistake": "Triplet subdivision means triple meter.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear simple and compound subdivision. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Listen to the soft ticks inside each beat. How does each beat split?",
+      "audio": "_music_e03_sc_01.mp3",
+      "options": [
+        "Each beat splits in three (compound)",
+        "Each beat splits in two (simple)",
+        "Each beat splits in four"
+      ],
+      "answer": 1,
+      "why": "Count the soft ticks between one beat and the next. One means the beat splits in two, two means it splits in three.",
+      "explanations": [
+        "Three would put two soft ticks inside each beat; here there is only one.",
+        "One soft tick falls halfway between the beats, so each beat divides in 2 (counted 1 &).",
+        "Four would put three soft ticks inside each beat; here there is only one."
+      ],
+      "id": "ear-rhythm-compound-1"
+    },
+    {
+      "type": "mcq",
+      "q": "How does the beat divide into smaller ticks here?",
+      "audio": "_music_e03_sc_02.mp3",
+      "options": [
+        "Each beat splits in two (simple)",
+        "Each beat splits in four",
+        "Each beat splits in three (compound)"
+      ],
+      "answer": 2,
+      "why": "Count the soft ticks between one beat and the next. One means the beat splits in two, two means it splits in three.",
+      "explanations": [
+        "Two would put a single soft tick halfway between the beats; here two ticks fall inside each beat.",
+        "Four would put three soft ticks inside each beat; here there are two.",
+        "Two soft ticks fall inside every beat, so each beat divides in 3 (counted 1 la li)."
+      ],
+      "id": "ear-rhythm-compound-2"
+    },
+    {
+      "type": "mcq",
+      "q": "A steady beat plays with quiet ticks filling it. How is each beat split?",
+      "audio": "_music_e03_sc_03.mp3",
+      "options": [
+        "Each beat splits in two (simple)",
+        "Each beat splits in three (compound)",
+        "Each beat splits in four"
+      ],
+      "answer": 0,
+      "why": "Count the soft ticks between one beat and the next. One means the beat splits in two, two means it splits in three.",
+      "explanations": [
+        "One soft tick falls halfway between the beats, so each beat divides in 2 (counted 1 &).",
+        "Three would put two soft ticks inside each beat; here there is only one.",
+        "Four would put three soft ticks inside each beat; here there is only one."
+      ],
+      "id": "ear-rhythm-compound-3"
+    },
+    {
+      "type": "mcq",
+      "q": "A groove has a steady beat with soft ticks between the beats. How does each beat divide?",
+      "audio": "_music_e03_sc_04.mp3",
+      "options": [
+        "Each beat splits in two (simple)",
+        "Each beat splits in three (compound)",
+        "Each beat splits in four"
+      ],
+      "answer": 1,
+      "why": "Count the soft ticks between one beat and the next. One means the beat splits in two, two means it splits in three.",
+      "explanations": [
+        "Two would put a single soft tick halfway between the beats; here two ticks fall inside each beat.",
+        "Two soft ticks fall inside every beat, so each beat divides in 3 (counted 1 la li).",
+        "Four would put three soft ticks inside each beat; here there are two."
+      ],
+      "id": "ear-rhythm-compound-4"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the soft ticks inside each beat. How does each beat split?",
+      "audio": "_music_e03_sc_05.mp3",
+      "options": [
+        "Each beat splits in three (compound)",
+        "Each beat splits in four",
+        "Each beat splits in two (simple)"
+      ],
+      "answer": 2,
+      "why": "Count the soft ticks between one beat and the next. One means the beat splits in two, two means it splits in three.",
+      "explanations": [
+        "Three would put two soft ticks inside each beat; here there is only one.",
+        "Four would put three soft ticks inside each beat; here there is only one.",
+        "One soft tick falls halfway between the beats, so each beat divides in 2 (counted 1 &)."
+      ],
+      "id": "ear-rhythm-compound-5"
+    },
+    {
+      "type": "mcq",
+      "q": "How does the beat divide into smaller ticks here?",
+      "audio": "_music_e03_sc_06.mp3",
+      "options": [
+        "Each beat splits in three (compound)",
+        "Each beat splits in two (simple)",
+        "Each beat splits in four"
+      ],
+      "answer": 0,
+      "why": "Count the soft ticks between one beat and the next. One means the beat splits in two, two means it splits in three.",
+      "explanations": [
+        "Two soft ticks fall inside every beat, so each beat divides in 3 (counted 1 la li).",
+        "Two would put a single soft tick halfway between the beats; here two ticks fall inside each beat.",
+        "Four would put three soft ticks inside each beat; here there are two."
+      ],
+      "id": "ear-rhythm-compound-6"
+    },
+    {
+      "type": "mcq",
+      "q": "A steady beat plays with quiet ticks filling it. How is each beat split?",
+      "audio": "_music_e03_sc_07.mp3",
+      "options": [
+        "Each beat splits in two (simple)",
+        "Each beat splits in three (compound)",
+        "Each beat splits in four"
+      ],
+      "answer": 1,
+      "why": "Count the soft ticks between one beat and the next. One means the beat splits in two, two means it splits in three.",
+      "explanations": [
+        "Two would put a single soft tick halfway between the beats; here two ticks fall inside each beat.",
+        "Two soft ticks fall inside every beat, so each beat divides in 3 (counted 1 la li).",
+        "Four would put three soft ticks inside each beat; here there are two."
+      ],
+      "id": "ear-rhythm-compound-7"
+    },
+    {
+      "type": "mcq",
+      "q": "A groove has a steady beat with soft ticks between the beats. How does each beat divide?",
+      "audio": "_music_e03_sc_08.mp3",
+      "options": [
+        "Each beat splits in three (compound)",
+        "Each beat splits in four",
+        "Each beat splits in two (simple)"
+      ],
+      "answer": 2,
+      "why": "Count the soft ticks between one beat and the next. One means the beat splits in two, two means it splits in three.",
+      "explanations": [
+        "Three would put two soft ticks inside each beat; here there is only one.",
+        "Four would put three soft ticks inside each beat; here there is only one.",
+        "One soft tick falls halfway between the beats, so each beat divides in 2 (counted 1 &)."
+      ],
+      "id": "ear-rhythm-compound-8"
+    },
+    {
+      "type": "mcq",
+      "q": "A bar holds six steady, equal ticks (eighth notes). How are the six ticks grouped?",
+      "audio": "_music_e03_sc_09.mp3",
+      "options": [
+        "Two beats of three ticks",
+        "Three beats of two ticks",
+        "Six separate beats"
+      ],
+      "answer": 0,
+      "why": "Listen for which ticks carry an accent: ticks 1 and 4 mean two beats of three, ticks 1, 3 and 5 mean three beats of two.",
+      "explanations": [
+        "Two beats of three: the strong hit and a lighter accent fall on ticks 1 and 4, so the ticks group 1-2-3, 4-5-6.",
+        "Three beats of two would put accents on ticks 1, 3 and 5; here they fall on ticks 1 and 4.",
+        "Six separate beats would stress every tick equally; here some ticks clearly lean on others."
+      ],
+      "id": "ear-rhythm-compound-9"
+    },
+    {
+      "type": "mcq",
+      "q": "A bar holds six steady, equal ticks (eighth notes). How are the six ticks grouped?",
+      "audio": "_music_e03_sc_10.mp3",
+      "options": [
+        "Two beats of three ticks",
+        "Three beats of two ticks",
+        "Six separate beats"
+      ],
+      "answer": 1,
+      "why": "Listen for which ticks carry an accent: ticks 1 and 4 mean two beats of three, ticks 1, 3 and 5 mean three beats of two.",
+      "explanations": [
+        "Two beats of three would put the second accent on tick 4; here the accents fall on ticks 1, 3 and 5.",
+        "Three beats of two: accents fall on ticks 1, 3 and 5, so the ticks group 1-2, 3-4, 5-6.",
+        "Six separate beats would stress every tick equally; here some ticks clearly lean on others."
+      ],
+      "id": "ear-rhythm-compound-10"
+    },
+    {
+      "type": "mcq",
+      "q": "A bar holds six steady, equal ticks (eighth notes). How are the six ticks grouped?",
+      "audio": "_music_e03_sc_11.mp3",
+      "options": [
+        "Three beats of two ticks",
+        "Six separate beats",
+        "Two beats of three ticks"
+      ],
+      "answer": 2,
+      "why": "Listen for which ticks carry an accent: ticks 1 and 4 mean two beats of three, ticks 1, 3 and 5 mean three beats of two.",
+      "explanations": [
+        "Three beats of two would put accents on ticks 1, 3 and 5; here they fall on ticks 1 and 4.",
+        "Six separate beats would stress every tick equally; here some ticks clearly lean on others.",
+        "Two beats of three: the strong hit and a lighter accent fall on ticks 1 and 4, so the ticks group 1-2-3, 4-5-6."
+      ],
+      "id": "ear-rhythm-compound-11"
+    },
+    {
+      "type": "mcq",
+      "q": "A bar holds six steady, equal ticks (eighth notes). How are the six ticks grouped?",
+      "audio": "_music_e03_sc_12.mp3",
+      "options": [
+        "Three beats of two ticks",
+        "Two beats of three ticks",
+        "Six separate beats"
+      ],
+      "answer": 0,
+      "why": "Listen for which ticks carry an accent: ticks 1 and 4 mean two beats of three, ticks 1, 3 and 5 mean three beats of two.",
+      "explanations": [
+        "Three beats of two: accents fall on ticks 1, 3 and 5, so the ticks group 1-2, 3-4, 5-6.",
+        "Two beats of three would put the second accent on tick 4; here the accents fall on ticks 1, 3 and 5.",
+        "Six separate beats would stress every tick equally; here some ticks clearly lean on others."
+      ],
+      "id": "ear-rhythm-compound-12"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "format": "text/1",
+  "sources": [
+    "brp_blues_scale",
+    "brp2_pent_changing",
+    "brp2_target_notes",
+    "brp2_licks"
+  ],
+  "mistake": "A named blues scale makes every note equally stable over every chord.",
+  "animation_todo": "Use silent pitch rails and chord-tone markers. Change the underlying chord and compare a fixed sustained pitch, a passing pitch and an inflection toward a chord tone.",
+  "exercises": [
+    {
+      "id": "style-blues-inflection-1",
+      "type": "mcq",
+      "q": "A note belongs to a blues-scale collection but rubs against the current chord. What should you inspect next?",
+      "options": [
+        "Its duration, inflection and role against that chord",
+        "Whether every instrument uses equal temperament",
+        "Only whether the scale has a name"
+      ],
+      "answer": 0,
+      "why": "Scale membership does not determine local stability or expressive role."
+    },
+    {
+      "id": "style-blues-inflection-2",
+      "type": "qa",
+      "q": "Why can a printed scale list underdescribe a blues phrase?",
+      "a": "It omits pitch inflection, timing, articulation and how notes relate to the sounding chords.",
+      "why": "A pitch collection does not specify how blues notes are inflected or placed against harmony."
+    },
+    {
+      "id": "style-blues-inflection-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "A minor-third inflection over major-third blues harmony is automatically a key-signature error.",
+        "Use the sounding chord and the phrase role to judge a note.",
+        "A pitch collection does not specify how blues notes are inflected or placed against harmony."
+      ],
+      "wrong": 0,
+      "why": "Such tension can be intentional in blues practice; context and treatment matter."
+    }
+  ]
+}

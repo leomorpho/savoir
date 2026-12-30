@@ -1,0 +1,99 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rks_major_flats"
+  ],
+  "mistake": "The penultimate-flat shortcut needs at least two flats; one flat indicates F major or D minor.",
+  "animation_todo": "Add flats in order and highlight the penultimate flat; handle the one-flat F-major exception separately.",
+  "exercises": [
+    {
+      "id": "read-flat-signatures-1",
+      "type": "mcq",
+      "q": "Which major key has the key signature on the staff?",
+      "staff": {
+        "clef": "treble",
+        "key": "F",
+        "measures": [
+          [
+            "r/w"
+          ]
+        ]
+      },
+      "options": [
+        "F major",
+        "B♭ major",
+        "D minor",
+        "G major"
+      ],
+      "answer": 0,
+      "why": "One flat, B♭, has no flat before it; B♭ is the fourth note of the key, so the key is a fourth below: F major."
+    },
+    {
+      "id": "read-flat-signatures-2",
+      "type": "mcq",
+      "q": "Which major key has the key signature on the staff?",
+      "staff": {
+        "clef": "bass",
+        "key": "Bb",
+        "measures": [
+          [
+            "r/w"
+          ]
+        ]
+      },
+      "options": [
+        "E♭ major",
+        "B♭ major",
+        "G minor",
+        "D major"
+      ],
+      "answer": 1,
+      "why": "The flats end on E♭; the one before it, B♭, names the key: B♭ major."
+    },
+    {
+      "id": "read-flat-signatures-3",
+      "type": "mcq",
+      "q": "Which major key has the key signature on the staff?",
+      "staff": {
+        "clef": "treble",
+        "key": "Eb",
+        "measures": [
+          [
+            "r/w"
+          ]
+        ]
+      },
+      "options": [
+        "A♭ major",
+        "C minor",
+        "E♭ major",
+        "B♭ major"
+      ],
+      "answer": 2,
+      "why": "The flats end on A♭; the one before it, E♭, names the key: E♭ major."
+    },
+    {
+      "id": "read-flat-signatures-4",
+      "type": "mcq",
+      "q": "Which major key has the key signature on the staff?",
+      "staff": {
+        "clef": "treble",
+        "key": "Ab",
+        "measures": [
+          [
+            "r/w"
+          ]
+        ]
+      },
+      "options": [
+        "D♭ major",
+        "F minor",
+        "E♭ major",
+        "A♭ major"
+      ],
+      "answer": 3,
+      "why": "The flats end on D♭; the one before it, A♭, names the key: A♭ major."
+    }
+  ],
+  "app_only": true
+}

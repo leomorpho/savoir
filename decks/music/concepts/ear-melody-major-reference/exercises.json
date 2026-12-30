@@ -1,0 +1,490 @@
+{
+  "format": "text/1",
+  "sources": [
+    "eme_notation_major"
+  ],
+  "mistake": "The notes of the reference chord belong in the melody transcription.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating transcribe from a major tonic chord. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "id": "ear-melody-major-reference-1",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            7
+          ]
+        ],
+        "root": "C4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.12
+      },
+      "q": "The home chord establishes major. Write the following single-note melody as scale degrees, in order.",
+      "a": "1 → 2 → 3 → 5",
+      "why": "Keep the tonic reference and preserve the order of every heard note. Lowered degrees are measured against the parallel major scale."
+    },
+    {
+      "id": "ear-melody-major-reference-2",
+      "type": "match",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            7
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            2
+          ]
+        ],
+        "root": "C4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.15
+      },
+      "q": "After the opening harmony, match each melody note’s position to its scale degree. Count only the single-note melody.",
+      "pairs": [
+        [
+          "Note 1",
+          "5"
+        ],
+        [
+          "Note 2",
+          "3"
+        ],
+        [
+          "Note 3",
+          "4"
+        ],
+        [
+          "Note 4",
+          "2"
+        ]
+      ],
+      "why": "Keep the tonic fixed and match each position, preserving the full heard order."
+    },
+    {
+      "id": "ear-melody-major-reference-3",
+      "type": "multi_select",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0
+          ],
+          [
+            4
+          ],
+          [
+            7
+          ],
+          [
+            4
+          ]
+        ],
+        "root": "G4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.1
+      },
+      "q": "After the opening harmony, which scale degrees occur in the single-note melody? Select every heard degree; ignore repetitions.",
+      "options": [
+        "1",
+        "2",
+        "♭3",
+        "3",
+        "4",
+        "5",
+        "♭6",
+        "6",
+        "♭7",
+        "7"
+      ],
+      "answers": [
+        0,
+        3,
+        5
+      ],
+      "why": "Count a degree only if it appears in the melody, not merely inside the opening reference chords. Lowered degrees use parallel-major labels."
+    },
+    {
+      "id": "ear-melody-major-reference-4",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "root": "D4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.12
+      },
+      "q": "The home chord establishes major. Write the following single-note melody as scale degrees, in order.",
+      "a": "3 → 2 → 1 → 2",
+      "why": "Keep the tonic reference and preserve the order of every heard note. Lowered degrees are measured against the parallel major scale."
+    },
+    {
+      "id": "ear-melody-major-reference-5",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            9
+          ],
+          [
+            7
+          ]
+        ],
+        "root": "F4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.15
+      },
+      "q": "The home chord establishes major. Write the following single-note melody as scale degrees, in order.",
+      "a": "5 → 5 → 6 → 5",
+      "why": "Keep the tonic reference and preserve the order of every heard note. Lowered degrees are measured against the parallel major scale."
+    },
+    {
+      "id": "ear-melody-major-reference-6",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "root": "Eb4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.1
+      },
+      "q": "The home chord establishes major. Write the following single-note melody as scale degrees, in order.",
+      "a": "1 → 2 → 3 → 1",
+      "why": "Keep the tonic reference and preserve the order of every heard note. Lowered degrees are measured against the parallel major scale."
+    },
+    {
+      "id": "ear-melody-major-reference-7",
+      "type": "multi_select",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            12
+          ],
+          [
+            11
+          ],
+          [
+            7
+          ],
+          [
+            4
+          ]
+        ],
+        "root": "G4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.12
+      },
+      "q": "After the opening harmony, which scale degrees occur in the single-note melody? Select every heard degree; ignore repetitions.",
+      "options": [
+        "1",
+        "2",
+        "♭3",
+        "3",
+        "4",
+        "5",
+        "♭6",
+        "6",
+        "♭7",
+        "7"
+      ],
+      "answers": [
+        0,
+        3,
+        5,
+        9
+      ],
+      "why": "Count a degree only if it appears in the melody, not merely inside the opening reference chords. Lowered degrees use parallel-major labels."
+    },
+    {
+      "id": "ear-melody-major-reference-8",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            4
+          ]
+        ],
+        "root": "C4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.15
+      },
+      "q": "The home chord establishes major. Write the following single-note melody as scale degrees, in order.",
+      "a": "3 → 4 → 5 → 3",
+      "why": "Keep the tonic reference and preserve the order of every heard note. Lowered degrees are measured against the parallel major scale."
+    },
+    {
+      "id": "ear-melody-major-reference-9",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0
+          ],
+          [
+            7
+          ],
+          [
+            4
+          ],
+          [
+            7
+          ]
+        ],
+        "root": "D4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.1
+      },
+      "q": "The home chord establishes major. Write the following single-note melody as scale degrees, in order.",
+      "a": "1 → 5 → 3 → 5",
+      "why": "Keep the tonic reference and preserve the order of every heard note. Lowered degrees are measured against the parallel major scale."
+    },
+    {
+      "id": "ear-melody-major-reference-10",
+      "type": "match",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            2
+          ],
+          [
+            5
+          ],
+          [
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "root": "F4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.12
+      },
+      "q": "After the opening harmony, match each melody note’s position to its scale degree. Count only the single-note melody.",
+      "pairs": [
+        [
+          "Note 1",
+          "2"
+        ],
+        [
+          "Note 2",
+          "4"
+        ],
+        [
+          "Note 3",
+          "3"
+        ],
+        [
+          "Note 4",
+          "1"
+        ]
+      ],
+      "why": "Keep the tonic fixed and match each position, preserving the full heard order."
+    },
+    {
+      "id": "ear-melody-major-reference-11",
+      "type": "multi_select",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ]
+        ],
+        "root": "Eb4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.15
+      },
+      "q": "After the opening harmony, which scale degrees occur in the single-note melody? Select every heard degree; ignore repetitions.",
+      "options": [
+        "1",
+        "2",
+        "♭3",
+        "3",
+        "4",
+        "5",
+        "♭6",
+        "6",
+        "♭7",
+        "7"
+      ],
+      "answers": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "why": "Count a degree only if it appears in the melody, not merely inside the opening reference chords. Lowered degrees use parallel-major labels."
+    },
+    {
+      "id": "ear-melody-major-reference-12",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ],
+        "root": "G4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.1
+      },
+      "q": "The home chord establishes major. Write the following single-note melody as scale degrees, in order.",
+      "a": "1 → 1 → 5 → 5",
+      "why": "Keep the tonic reference and preserve the order of every heard note. Lowered degrees are measured against the parallel major scale."
+    }
+  ]
+}

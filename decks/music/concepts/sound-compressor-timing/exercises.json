@@ -1,0 +1,41 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy2_comp_att_rel"
+  ],
+  "mistake": "A slower compressor attack always softens the initial transient more.",
+  "animation_todo": "Use a silent transient envelope and overlaid gain-reduction trace. Change attack and release independently; add a second transient to reveal incomplete recovery.",
+  "exercises": [
+    {
+      "id": "sound-compressor-timing-1",
+      "type": "mcq",
+      "q": "A transient should pass more strongly before compression builds. Which starting change fits?",
+      "options": [
+        "Try a slower attack",
+        "Change only stereo pan",
+        "Always raise release to infinity"
+      ],
+      "answer": 0,
+      "why": "A slower onset of gain reduction can preserve more of the initial transient."
+    },
+    {
+      "id": "sound-compressor-timing-2",
+      "type": "qa",
+      "q": "A second hit arrives while gain reduction from the first remains. Which timing control directly affects that recovery?",
+      "a": "Release; a long release can leave reduction in place when the next hit arrives.",
+      "why": "Compressor attack and release determine how gain reduction follows a changing signal."
+    },
+    {
+      "id": "sound-compressor-timing-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "The same attack and release settings behave identically for every source and compressor.",
+        "Release controls recovery after reduction.",
+        "Compressor attack and release determine how gain reduction follows a changing signal."
+      ],
+      "wrong": 0,
+      "why": "Envelope shape, detector behavior and processor design affect the response, so settings must be checked in context."
+    }
+  ]
+}

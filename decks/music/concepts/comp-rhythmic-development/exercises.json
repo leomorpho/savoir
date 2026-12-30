@@ -1,0 +1,47 @@
+{
+  "format": "text/1",
+  "mistake": "Any slower-looking revision is uniform augmentation.",
+  "animation_todo": "Select uniform doubling, a single lengthened note or a repeated fragment. Align event lengths to reveal scaling versus selection.",
+  "sources": [
+    "ml2_aug_dim",
+    "fm_sentence"
+  ],
+  "exercises": [
+    {
+      "id": "comp-rhythmic-development-1",
+      "type": "mcq",
+      "q": "Every duration doubles and pitches stay fixed. What operation occurred?",
+      "why": "Uniform doubling keeps every duration ratio intact, so the rhythm is recognisable at a larger time scale.",
+      "options": [
+        "Fragmentation into smaller cells.",
+        "Rhythmic augmentation by a factor of two.",
+        "Changing only the final duration."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "comp-rhythmic-development-2",
+      "type": "qa",
+      "q": "Only one note doubles in length. Does it satisfy uniform augmentation?",
+      "a": "No. Every duration must use the same factor.",
+      "why": "A single extended note changes the proportions inside the figure rather than scaling the whole figure."
+    },
+    {
+      "id": "comp-rhythmic-development-3",
+      "type": "qa",
+      "q": "A continuation repeatedly uses just the opening cell. What development method is present?",
+      "a": "Fragmentation.",
+      "why": "Fragmentation selects a smaller cell from an established idea and develops that cell."
+    }
+  ],
+  "source_exercises": [
+    "ad-pick",
+    "ad-calc",
+    "ad-audio",
+    "ad-effect",
+    "se-audio",
+    "se-calc",
+    "se-effect",
+    "se-qa"
+  ]
+}

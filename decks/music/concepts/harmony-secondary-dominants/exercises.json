@@ -1,0 +1,31 @@
+{
+  "format": "text/1",
+  "sources": [
+    "chr_secondary_dom"
+  ],
+  "mistake": "A secondary dominant must become the dominant of a new permanent key.",
+  "animation_todo": "Choose a diatonic target chord; construct its dominant a fifth above and highlight the leading tone toward the target.",
+  "exercises": [
+    {
+      "id": "harmony-secondary-dominants-1",
+      "type": "qa",
+      "q": "What chord is V7/V in C major?",
+      "a": "D7.",
+      "why": "The dominant seventh of G is rooted a fifth above G, on D."
+    },
+    {
+      "id": "harmony-secondary-dominants-2",
+      "type": "qa",
+      "q": "Which note in D7 acts as leading tone to G?",
+      "a": "F♯.",
+      "why": "F♯ resolves upward by semitone to the local G target."
+    },
+    {
+      "id": "harmony-secondary-dominants-3",
+      "type": "qa",
+      "q": "What is V7/ii in G major?",
+      "a": "E7, targeting Am.",
+      "why": "ii in G major is A minor; its applied dominant has root E and leading tone G♯."
+    }
+  ]
+}

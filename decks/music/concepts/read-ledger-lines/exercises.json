@@ -1,0 +1,103 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rnn_treble_ledger",
+    "rnn_bass_ledger"
+  ],
+  "mistake": "Ledger lines continue the same alternating line-space letter sequence; they do not restart it.",
+  "animation_todo": "Move notes above and below the staff while adding ledger lines one at a time.",
+  "exercises": [
+    {
+      "id": "read-ledger-lines-1",
+      "type": "mcq",
+      "q": "Which note is drawn on the staff?",
+      "staff": {
+        "clef": "treble",
+        "measures": [
+          [
+            "C4/w"
+          ]
+        ]
+      },
+      "options": [
+        "C",
+        "E",
+        "B",
+        "D"
+      ],
+      "answer": 0,
+      "why": "The first ledger line below the staff is C4: E4 is the bottom line, D4 the space beneath it, C4 the first ledger line."
+    },
+    {
+      "id": "read-ledger-lines-2",
+      "type": "mcq",
+      "q": "Which note is drawn on the staff?",
+      "staff": {
+        "clef": "treble",
+        "measures": [
+          [
+            "A5/w"
+          ]
+        ]
+      },
+      "options": [
+        "F",
+        "A",
+        "G",
+        "B"
+      ],
+      "answer": 1,
+      "why": "F5 is the top line, G5 the space above it, A5 the first ledger line above."
+    },
+    {
+      "id": "read-ledger-lines-3",
+      "type": "mcq",
+      "q": "Which note is drawn on the staff?",
+      "staff": {
+        "clef": "treble",
+        "measures": [
+          [
+            "A3/w"
+          ]
+        ]
+      },
+      "options": [
+        "C",
+        "G",
+        "B",
+        "A"
+      ],
+      "answer": 3,
+      "why": "C4 is the first ledger line below, B3 the space under it, A3 the second ledger line."
+    },
+    {
+      "id": "read-ledger-lines-4",
+      "type": "mcq",
+      "q": "Which note is drawn on the staff?",
+      "staff": {
+        "clef": "bass",
+        "measures": [
+          [
+            "C4/w"
+          ]
+        ]
+      },
+      "options": [
+        "A",
+        "C",
+        "D",
+        "B"
+      ],
+      "answer": 1,
+      "why": "The first ledger line above the bass staff is C4: A3 is the top line, B3 the space above, C4 the first ledger line. It is the same pitch as the first ledger line below the treble staff."
+    },
+    {
+      "id": "read-ledger-lines-5",
+      "type": "qa",
+      "q": "A treble note is on the first ledger line below the staff. Move it up one staff position. What pitch results?",
+      "a": "D4, in the space just below the staff.",
+      "why": "The first ledger line is C4; one position upward advances one letter."
+    }
+  ],
+  "app_only": true
+}

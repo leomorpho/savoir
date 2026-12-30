@@ -1,0 +1,117 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rrh_count_onsets",
+    "rrh_dots_ties_count"
+  ],
+  "mistake": "A tie continues a sound without a new attack, while a rest delays the next attack.",
+  "animation_todo": "Move a cursor over notes, rests and ties; change one duration and track where later attacks fall.",
+  "exercises": [
+    {
+      "id": "read-onsets-1",
+      "type": "mcq",
+      "q": "In 4/4, counted 1 e & a 2 e & a, on which count does the final note of this bar start?",
+      "staff": {
+        "clef": "treble",
+        "time": "4/4",
+        "measures": [
+          [
+            "B4/q",
+            "B4/q",
+            "B4/8",
+            "B4/8",
+            "B4/q"
+          ]
+        ]
+      },
+      "options": [
+        "4",
+        "3 &",
+        "5",
+        "3"
+      ],
+      "answer": 0,
+      "why": "Eighths share one beat, so the five notes still only reach beat 4."
+    },
+    {
+      "id": "read-onsets-2",
+      "type": "mcq",
+      "q": "In 4/4, counted 1 e & a 2 e & a, on which count does the second eighth note of this bar start? The clicks play the bar.",
+      "staff": {
+        "clef": "treble",
+        "time": "4/4",
+        "measures": [
+          [
+            "B4/q",
+            "B4/8",
+            "B4/8",
+            "B4/q",
+            "B4/q"
+          ]
+        ]
+      },
+      "options": [
+        "3",
+        "2",
+        "1 &",
+        "2 &"
+      ],
+      "answer": 3,
+      "why": "The second of two eighths in a beat falls half-way through it, on the '&'."
+    },
+    {
+      "id": "read-onsets-3",
+      "type": "mcq",
+      "q": "In 4/4, counted 1 e & a 2 e & a, on which count does the third note of this bar start?",
+      "staff": {
+        "clef": "treble",
+        "time": "4/4",
+        "measures": [
+          [
+            "B4/q",
+            "B4/8",
+            "B4/8",
+            "B4/8",
+            "B4/8",
+            "B4/q"
+          ]
+        ]
+      },
+      "options": [
+        "3",
+        "2",
+        "2 &",
+        "3 &"
+      ],
+      "answer": 2,
+      "why": "Eighths pass in half-beats, so the third note is only half a beat after the second."
+    },
+    {
+      "id": "read-onsets-4",
+      "type": "mcq",
+      "q": "In 4/4, counted 1 e & a 2 e & a, on which count does the first quarter note of this bar start?",
+      "staff": {
+        "clef": "treble",
+        "time": "4/4",
+        "measures": [
+          [
+            "B4/8",
+            "B4/8",
+            "B4/q",
+            "B4/q",
+            "B4/q"
+          ]
+        ]
+      },
+      "options": [
+        "3",
+        "2",
+        "1 &",
+        "1"
+      ],
+      "answer": 1,
+      "why": "A pair of eighths lasts one beat, so the first quarter begins beat 2."
+    }
+  ],
+  "app_only": true
+}

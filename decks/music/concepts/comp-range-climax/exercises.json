@@ -1,0 +1,40 @@
+{
+  "format": "text/1",
+  "mistake": "One high note makes the entire line high in tessitura.",
+  "animation_todo": "Move one extreme note or a cluster of ordinary notes. Display extremes separately from the region containing most notes; count highest-note occurrences.",
+  "sources": [
+    "ml_range_tessitura",
+    "ml2_climax"
+  ],
+  "exercises": [
+    {
+      "id": "comp-range-climax-1",
+      "type": "qa",
+      "q": "Most notes stay low but one note is high. Which changes most directly: range or usual tessitura?",
+      "a": "Range expands; the usual tessitura can remain low.",
+      "why": "An isolated extreme changes the lowest-to-highest span without relocating most of the notes."
+    },
+    {
+      "id": "comp-range-climax-2",
+      "type": "qa",
+      "q": "A brief requires the highest pitch once. It appears in three phrases. Does the draft pass?",
+      "a": "No. Keep only one occurrence of that highest pitch.",
+      "why": "A unique highest event cannot also recur at the same pitch in other phrases."
+    },
+    {
+      "id": "comp-range-climax-3",
+      "type": "qa",
+      "q": "Why check tessitura as well as the extreme notes for a singer?",
+      "a": "A line can stay within the extremes yet spend too much time in a tiring region.",
+      "why": "Time spent in a region affects sustained vocal effort even when every individual pitch is attainable."
+    }
+  ],
+  "source_exercises": [
+    "rt-calc",
+    "rt-hear",
+    "rt-versus",
+    "clim-audio",
+    "clim-where",
+    "clim-effect"
+  ]
+}

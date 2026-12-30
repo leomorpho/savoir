@@ -1,0 +1,31 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ch2_diatonic7"
+  ],
+  "mistake": "Every diatonic seventh chord in major uses the same seventh interval.",
+  "animation_todo": "Move a root marker across the C-major scale and stack alternate scale notes, revealing the resulting seventh quality.",
+  "exercises": [
+    {
+      "id": "harmony-diatonic-sevenths-1",
+      "type": "qa",
+      "q": "What seventh chord is built diatonically on G in C major?",
+      "a": "G7: G B D F.",
+      "why": "Alternate C-major notes from G give G, B, D and F."
+    },
+    {
+      "id": "harmony-diatonic-sevenths-2",
+      "type": "qa",
+      "q": "Why is C7 not diatonic to C major?",
+      "a": "It contains B♭ instead of the scale’s B.",
+      "why": "B♭ changes the scale collection even though C remains the chord root."
+    },
+    {
+      "id": "harmony-diatonic-sevenths-3",
+      "type": "qa",
+      "q": "What is diatonic ii7 in G major?",
+      "a": "Am7: A C E G.",
+      "why": "All four notes belong to G major, and the resulting quality is minor seventh."
+    }
+  ]
+}

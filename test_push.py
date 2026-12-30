@@ -11,7 +11,7 @@ import push
 
 
 class FakeAnki:
-    writes = {"storeMediaFile", "updateModelTemplates", "updateModelStyling", "updateNoteFields", "addNote", "deleteMediaFile"}
+    writes = {"storeMediaFile", "updateModelTemplates", "updateModelStyling", "updateNoteFields", "addTags", "removeTags", "addNote", "deleteMediaFile"}
 
     def __init__(self, concepts=("Retry",), deck="Distributed Systems"):
         self.notes = {}
@@ -62,7 +62,7 @@ class FakeAnki:
                 return [nid for nid, note_model in self.note_models.items() if note_model == model]
             raise AssertionError(f"unknown findNotes query: {query}")
         if action == "notesInfo":
-            return [{"noteId": i, "fields": self.notes[i]} for i in p["notes"] if i in self.notes]
+            return [{"noteId": i, "fields": self.notes[i], "tags": getattr(self, "tags", {}).get(i, [])} for i in p["notes"] if i in self.notes]
         if action == "findCards":
             query = p["query"]
             if query == "deck:*": return list(self.cards)
@@ -91,12 +91,23 @@ class FakeAnki:
             if self.change_deck:
                 self.cards[next(cid for cid, c in self.cards.items() if c["note"] == nid)]["deckName"] = "Changed Deck"
             return None
+        if action in {"addTags", "removeTags"}:
+            self.tags = getattr(self, "tags", {})
+            for nid in p["notes"]:
+                current = self.tags.setdefault(nid, [])
+                if action == "addTags" and not any(t.casefold() == p["tags"].casefold() for t in current):
+                    current.append(p["tags"])
+                if action == "removeTags":
+                    self.tags[nid] = [t for t in current if t.casefold() != p["tags"].casefold()]
+            return None
         if action == "addNote":
             self.add_count += 1
             nid, cid = self.next_note, self.next_card
             self.next_note += 1; self.next_card += 1
             note = p["note"]
             self.notes[nid] = {k: {"value": v} for k, v in note["fields"].items()}
+            self.tags = getattr(self, "tags", {})
+            self.tags[nid] = list(note.get("tags", []))
             self.note_models[nid] = note["modelName"]
             deck = "Wrong Deck" if self.wrong_deck else note["deckName"]
             self.cards[cid] = self.card(cid, nid, deck)
@@ -129,9 +140,12 @@ class PushTests(unittest.TestCase):
         push.HERE = self.old_here
         self.temp.cleanup()
 
-    def build(self, concepts, media="_deck_v1.js", home=None):
+    def build(self, concepts, media="_deck_v1.js", home=None, app_only=None):
         (self.out / media).write_bytes(b"media")
         notes = [{"Concept": c, "Title": c, "Items": "[1,2,3]", "Lesson": "lesson"} for c in concepts]
+        if app_only:
+            for note in notes:
+                note["app_only"] = app_only.get(note["Concept"], False)
         u = {"deck": "Distributed Systems", "tags": ["distributed_systems"], "model": "Test Model", "template": "Play",
              "front": "front", "back": "back", "css": "css", "media": media, "notes": notes, **({"home": home} if home else {})}
         (self.out / "update.json").write_text(json.dumps(u))
@@ -153,6 +167,26 @@ class PushTests(unittest.TestCase):
         self.assertEqual(self.fake.cards[200]["queue"], 2)
         self.assertEqual(self.fake.notes[100]["Concept"]["value"], "Retry")
 
+    def test_app_only_tag_is_added_without_discarding_user_tags(self):
+        self.fake.tags = {100: ["kept-by-user", "distributed_systems"]}
+        self.build(["Retry"], app_only={"Retry": True})
+        self.run_push()
+        self.assertEqual(self.fake.tags[100], ["kept-by-user", "distributed_systems", "app-only"])
+
+    def test_app_only_tag_is_removed_without_discarding_user_tags(self):
+        self.fake.tags = {100: ["kept-by-user", "distributed_systems", "app-only"]}
+        self.build(["Retry"], app_only={"Retry": False})
+        self.run_push()
+        self.assertEqual(self.fake.tags[100], ["kept-by-user", "distributed_systems"])
+
+    def test_undeclared_build_preserves_existing_app_only_tag(self):
+        self.fake.tags = {100: ["kept-by-user", "APP-ONLY"]}
+        self.build(["Retry"])
+        self.run_push()
+        self.assertEqual(self.fake.tags[100], ["kept-by-user", "APP-ONLY"])
+        self.assertNotIn("addTags", [action for action, _ in self.fake.actions])
+        self.assertNotIn("removeTags", [action for action, _ in self.fake.actions])
+
     def test_insert_only_missing_note_in_target_deck(self):
         self.build(["Retry", "Timeout"])
         before = copy.deepcopy(self.fake.cards)
@@ -162,6 +196,13 @@ class PushTests(unittest.TestCase):
         self.assertNotIn(900, self.fake.cards_info_ids)
         self.assertEqual(self.fake.cards[201]["deckName"], "Distributed Systems")
         self.assertEqual((self.fake.cards[201]["type"], self.fake.cards[201]["reps"]), (0, 0))
+
+    def test_new_app_only_note_gets_tag(self):
+        self.build(["Retry", "Timeout"], app_only={"Timeout": True})
+        self.run_push()
+        self.assertEqual(self.fake.tags[101], ["distributed_systems", "app-only"])
+        added = next(p for a, p in self.fake.actions if a == "addNote")
+        self.assertNotIn("app_only", added["note"]["fields"])
 
     def test_new_card_goes_to_its_subject_and_old_ones_stay(self):
         self.build(["Retry", "Timeout"], home={"Retry": "Distributed Systems::1 Calls", "Timeout": "Distributed Systems::2 Time"})

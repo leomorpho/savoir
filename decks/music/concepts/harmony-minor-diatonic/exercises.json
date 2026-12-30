@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ch_diatonic_minor",
+    "dh2_minor_harmony"
+  ],
+  "mistake": "A minor key always has a major V without any altered scale notes.",
+  "animation_todo": "Toggle A natural minor and A major; show the changed root degrees and triad qualities.",
+  "exercises": [
+    {
+      "id": "harmony-minor-diatonic-1",
+      "type": "qa",
+      "q": "Which triad on E belongs to A natural minor?",
+      "a": "E minor: E–G–B.",
+      "why": "A natural minor contains G rather than G♯, giving E a minor third."
+    },
+    {
+      "id": "harmony-minor-diatonic-2",
+      "type": "qa",
+      "q": "Why is F major labelled ♭VI relative to A major?",
+      "a": "Its root is lowered degree six: F rather than F♯.",
+      "why": "The reference for the flat is degree six of parallel A major."
+    },
+    {
+      "id": "harmony-minor-diatonic-3",
+      "type": "qa",
+      "q": "Which triad on A belongs to D natural minor: A major or A minor?",
+      "a": "A minor: A C E.",
+      "why": "D natural minor contains C rather than C♯, so its fifth-degree triad is minor."
+    }
+  ]
+}

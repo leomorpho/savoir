@@ -1,0 +1,612 @@
+{
+  "format": "text/1",
+  "sources": [
+    "egr_poly_32",
+    "egr_poly_43",
+    "egr_poly_mixed"
+  ],
+  "mistake": "Two pulse layers must strike together on every beat.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear simultaneous pulse layers. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Two lines of even notes play together and repeat. How do their speeds relate?",
+      "audio": "_music_e16_pa_01.mp3",
+      "options": [
+        "3 against 2",
+        "2 against 1",
+        "4 against 3"
+      ],
+      "answer": 0,
+      "why": "Count the notes of the sparser line between two joint hits, then the denser line. Those two numbers are the ratio.",
+      "explanations": [
+        "3 against 2: in one cycle one line plays 3 even notes while the other plays 2. They hit together only at the start of the cycle.",
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 2 times. Trap: a pair heard as a double.",
+        "4 against 3 has four notes against three. Here the lines play 3 against 2. Trap: a neighbouring ratio."
+      ],
+      "id": "ear-rhythm-polyrhythm-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Two lines each play evenly spaced notes. Between two moments when they hit together, how do the note counts compare?",
+      "audio": "_music_e16_pa_02.mp3",
+      "options": [
+        "2 against 1",
+        "4 against 3",
+        "3 against 2"
+      ],
+      "answer": 0,
+      "why": "Wait for the joint hit, then count each line until the next one. Two against one, three against two and four against three differ by how many notes the sparse line has.",
+      "explanations": [
+        "2 against 1: in one cycle one line plays 2 even notes while the other plays 1. They hit together only at the start of the cycle.",
+        "4 against 3 has four notes against three. Here the lines play 2 against 1. Trap: a neighbouring ratio.",
+        "3 against 2 has three notes against two. Here the lines play 2 against 1. Trap: a neighbouring ratio."
+      ],
+      "id": "ear-rhythm-polyrhythm-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Two even lines repeat over the same stretch of time. Which ratio of notes do they play?",
+      "audio": "_music_e16_pa_03.mp3",
+      "options": [
+        "4 against 3",
+        "3 against 2",
+        "2 against 1"
+      ],
+      "answer": 1,
+      "why": "Count the notes of the sparser line between two joint hits, then the denser line. Those two numbers are the ratio.",
+      "explanations": [
+        "4 against 3 has four notes against three. Here the lines play 3 against 2. Trap: a neighbouring ratio.",
+        "3 against 2: in one cycle one line plays 3 even notes while the other plays 2. They hit together only at the start of the cycle.",
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 2 times. Trap: a pair heard as a double."
+      ],
+      "id": "ear-rhythm-polyrhythm-3"
+    },
+    {
+      "type": "mcq",
+      "q": "A fast line and a slower line play together. In one cycle, how many notes does each play?",
+      "audio": "_music_e16_pa_04.mp3",
+      "options": [
+        "3 against 2",
+        "2 against 1",
+        "4 against 3"
+      ],
+      "answer": 1,
+      "why": "Wait for the joint hit, then count each line until the next one. Two against one, three against two and four against three differ by how many notes the sparse line has.",
+      "explanations": [
+        "3 against 2 has three notes against two. Here the lines play 2 against 1. Trap: a neighbouring ratio.",
+        "2 against 1: in one cycle one line plays 2 even notes while the other plays 1. They hit together only at the start of the cycle.",
+        "4 against 3 has four notes against three. Here the lines play 2 against 1. Trap: a neighbouring ratio."
+      ],
+      "id": "ear-rhythm-polyrhythm-4"
+    },
+    {
+      "type": "mcq",
+      "q": "Two lines of even notes play together and repeat. How do their speeds relate?",
+      "audio": "_music_e16_pa_05.mp3",
+      "options": [
+        "2 against 1",
+        "4 against 3",
+        "3 against 2"
+      ],
+      "answer": 2,
+      "why": "Count the notes of the sparser line between two joint hits, then the denser line. Those two numbers are the ratio.",
+      "explanations": [
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 2 times. Trap: a pair heard as a double.",
+        "4 against 3 has four notes against three. Here the lines play 3 against 2. Trap: a neighbouring ratio.",
+        "3 against 2: in one cycle one line plays 3 even notes while the other plays 2. They hit together only at the start of the cycle."
+      ],
+      "id": "ear-rhythm-polyrhythm-5"
+    },
+    {
+      "type": "mcq",
+      "q": "Two lines each play evenly spaced notes. Between two moments when they hit together, how do the note counts compare?",
+      "audio": "_music_e16_pa_06.mp3",
+      "options": [
+        "4 against 3",
+        "3 against 2",
+        "2 against 1"
+      ],
+      "answer": 1,
+      "why": "Wait for the joint hit, then count each line until the next one. Two against one, three against two and four against three differ by how many notes the sparse line has.",
+      "explanations": [
+        "4 against 3 has four notes against three. Here the lines play 3 against 2. Trap: a neighbouring ratio.",
+        "3 against 2: in one cycle one line plays 3 even notes while the other plays 2. They hit together only at the start of the cycle.",
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 2 times. Trap: a pair heard as a double."
+      ],
+      "id": "ear-rhythm-polyrhythm-6"
+    },
+    {
+      "type": "mcq",
+      "q": "Two even lines repeat over the same stretch of time. Which ratio of notes do they play?",
+      "audio": "_music_e16_pa_07.mp3",
+      "options": [
+        "3 against 2",
+        "2 against 1",
+        "4 against 3"
+      ],
+      "answer": 1,
+      "why": "Count the notes of the sparser line between two joint hits, then the denser line. Those two numbers are the ratio.",
+      "explanations": [
+        "3 against 2 has three notes against two. Here the lines play 2 against 1. Trap: a neighbouring ratio.",
+        "2 against 1: in one cycle one line plays 2 even notes while the other plays 1. They hit together only at the start of the cycle.",
+        "4 against 3 has four notes against three. Here the lines play 2 against 1. Trap: a neighbouring ratio."
+      ],
+      "id": "ear-rhythm-polyrhythm-7"
+    },
+    {
+      "type": "mcq",
+      "q": "A fast line and a slower line play together. In one cycle, how many notes does each play?",
+      "audio": "_music_e16_pa_08.mp3",
+      "options": [
+        "2 against 1",
+        "4 against 3",
+        "3 against 2"
+      ],
+      "answer": 2,
+      "why": "Wait for the joint hit, then count each line until the next one. Two against one, three against two and four against three differ by how many notes the sparse line has.",
+      "explanations": [
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 2 times. Trap: a pair heard as a double.",
+        "4 against 3 has four notes against three. Here the lines play 3 against 2. Trap: a neighbouring ratio.",
+        "3 against 2: in one cycle one line plays 3 even notes while the other plays 2. They hit together only at the start of the cycle."
+      ],
+      "id": "ear-rhythm-polyrhythm-8"
+    },
+    {
+      "type": "mcq",
+      "q": "Two lines of even notes play together and repeat. How do their speeds relate?",
+      "audio": "_music_e16_pa_09.mp3",
+      "options": [
+        "4 against 3",
+        "3 against 2",
+        "2 against 1"
+      ],
+      "answer": 2,
+      "why": "Count the notes of the sparser line between two joint hits, then the denser line. Those two numbers are the ratio.",
+      "explanations": [
+        "4 against 3 has four notes against three. Here the lines play 2 against 1. Trap: a neighbouring ratio.",
+        "3 against 2 has three notes against two. Here the lines play 2 against 1. Trap: a neighbouring ratio.",
+        "2 against 1: in one cycle one line plays 2 even notes while the other plays 1. They hit together only at the start of the cycle."
+      ],
+      "id": "ear-rhythm-polyrhythm-9"
+    },
+    {
+      "type": "mcq",
+      "q": "Two lines each play evenly spaced notes. Between two moments when they hit together, how do the note counts compare?",
+      "audio": "_music_e16_pa_10.mp3",
+      "options": [
+        "3 against 2",
+        "2 against 1",
+        "4 against 3"
+      ],
+      "answer": 0,
+      "why": "Wait for the joint hit, then count each line until the next one. Two against one, three against two and four against three differ by how many notes the sparse line has.",
+      "explanations": [
+        "3 against 2: in one cycle one line plays 3 even notes while the other plays 2. They hit together only at the start of the cycle.",
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 2 times. Trap: a pair heard as a double.",
+        "4 against 3 has four notes against three. Here the lines play 3 against 2. Trap: a neighbouring ratio."
+      ],
+      "id": "ear-rhythm-polyrhythm-10"
+    },
+    {
+      "type": "mcq",
+      "q": "Two lines of even notes play together and repeat. How do their speeds relate?",
+      "audio": "_music_e16_pb_01.mp3",
+      "options": [
+        "4 against 3",
+        "3 against 2",
+        "2 against 1"
+      ],
+      "answer": 0,
+      "why": "Count the notes of the sparser line between two joint hits, then the denser line. Those two numbers are the ratio.",
+      "explanations": [
+        "4 against 3: in one cycle one line plays 4 even notes while the other plays 3. They hit together only at the start of the cycle.",
+        "3 against 2 has three notes against two. Here the lines play 4 against 3. Trap: a neighbouring ratio.",
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 3 times. Trap: a pair heard as a double."
+      ],
+      "id": "ear-rhythm-polyrhythm-11"
+    },
+    {
+      "type": "mcq",
+      "q": "Two lines each play evenly spaced notes. Between two moments when they hit together, how do the note counts compare?",
+      "audio": "_music_e16_pb_02.mp3",
+      "options": [
+        "3 against 2",
+        "2 against 1",
+        "4 against 3"
+      ],
+      "answer": 0,
+      "why": "Wait for the joint hit, then count each line until the next one. Two against one, three against two and four against three differ by how many notes the sparse line has.",
+      "explanations": [
+        "3 against 2: in one cycle one line plays 3 even notes while the other plays 2. They hit together only at the start of the cycle.",
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 2 times. Trap: a pair heard as a double.",
+        "4 against 3 has four notes against three. Here the lines play 3 against 2. Trap: a neighbouring ratio."
+      ],
+      "id": "ear-rhythm-polyrhythm-12"
+    },
+    {
+      "type": "mcq",
+      "q": "Two even lines repeat over the same stretch of time. Which ratio of notes do they play?",
+      "audio": "_music_e16_pb_03.mp3",
+      "options": [
+        "2 against 1",
+        "4 against 3",
+        "3 against 2"
+      ],
+      "answer": 1,
+      "why": "Count the notes of the sparser line between two joint hits, then the denser line. Those two numbers are the ratio.",
+      "explanations": [
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 3 times. Trap: a pair heard as a double.",
+        "4 against 3: in one cycle one line plays 4 even notes while the other plays 3. They hit together only at the start of the cycle.",
+        "3 against 2 has three notes against two. Here the lines play 4 against 3. Trap: a neighbouring ratio."
+      ],
+      "id": "ear-rhythm-polyrhythm-13"
+    },
+    {
+      "type": "mcq",
+      "q": "A fast line and a slower line play together. In one cycle, how many notes does each play?",
+      "audio": "_music_e16_pb_04.mp3",
+      "options": [
+        "4 against 3",
+        "3 against 2",
+        "2 against 1"
+      ],
+      "answer": 1,
+      "why": "Wait for the joint hit, then count each line until the next one. Two against one, three against two and four against three differ by how many notes the sparse line has.",
+      "explanations": [
+        "4 against 3 has four notes against three. Here the lines play 3 against 2. Trap: a neighbouring ratio.",
+        "3 against 2: in one cycle one line plays 3 even notes while the other plays 2. They hit together only at the start of the cycle.",
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 2 times. Trap: a pair heard as a double."
+      ],
+      "id": "ear-rhythm-polyrhythm-14"
+    },
+    {
+      "type": "mcq",
+      "q": "Two lines of even notes play together and repeat. How do their speeds relate?",
+      "audio": "_music_e16_pb_05.mp3",
+      "options": [
+        "3 against 2",
+        "2 against 1",
+        "4 against 3"
+      ],
+      "answer": 2,
+      "why": "Count the notes of the sparser line between two joint hits, then the denser line. Those two numbers are the ratio.",
+      "explanations": [
+        "3 against 2 has three notes against two. Here the lines play 4 against 3. Trap: a neighbouring ratio.",
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 3 times. Trap: a pair heard as a double.",
+        "4 against 3: in one cycle one line plays 4 even notes while the other plays 3. They hit together only at the start of the cycle."
+      ],
+      "id": "ear-rhythm-polyrhythm-15"
+    },
+    {
+      "type": "mcq",
+      "q": "Two lines each play evenly spaced notes. Between two moments when they hit together, how do the note counts compare?",
+      "audio": "_music_e16_pb_06.mp3",
+      "options": [
+        "2 against 1",
+        "4 against 3",
+        "3 against 2"
+      ],
+      "answer": 2,
+      "why": "Wait for the joint hit, then count each line until the next one. Two against one, three against two and four against three differ by how many notes the sparse line has.",
+      "explanations": [
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 2 times. Trap: a pair heard as a double.",
+        "4 against 3 has four notes against three. Here the lines play 3 against 2. Trap: a neighbouring ratio.",
+        "3 against 2: in one cycle one line plays 3 even notes while the other plays 2. They hit together only at the start of the cycle."
+      ],
+      "id": "ear-rhythm-polyrhythm-16"
+    },
+    {
+      "type": "mcq",
+      "q": "Two even lines repeat over the same stretch of time. Which ratio of notes do they play?",
+      "audio": "_music_e16_pb_07.mp3",
+      "options": [
+        "4 against 3",
+        "3 against 2",
+        "2 against 1"
+      ],
+      "answer": 0,
+      "why": "Count the notes of the sparser line between two joint hits, then the denser line. Those two numbers are the ratio.",
+      "explanations": [
+        "4 against 3: in one cycle one line plays 4 even notes while the other plays 3. They hit together only at the start of the cycle.",
+        "3 against 2 has three notes against two. Here the lines play 4 against 3. Trap: a neighbouring ratio.",
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 3 times. Trap: a pair heard as a double."
+      ],
+      "id": "ear-rhythm-polyrhythm-17"
+    },
+    {
+      "type": "mcq",
+      "q": "A fast line and a slower line play together. In one cycle, how many notes does each play?",
+      "audio": "_music_e16_pb_08.mp3",
+      "options": [
+        "3 against 2",
+        "2 against 1",
+        "4 against 3"
+      ],
+      "answer": 0,
+      "why": "Wait for the joint hit, then count each line until the next one. Two against one, three against two and four against three differ by how many notes the sparse line has.",
+      "explanations": [
+        "3 against 2: in one cycle one line plays 3 even notes while the other plays 2. They hit together only at the start of the cycle.",
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 2 times. Trap: a pair heard as a double.",
+        "4 against 3 has four notes against three. Here the lines play 3 against 2. Trap: a neighbouring ratio."
+      ],
+      "id": "ear-rhythm-polyrhythm-18"
+    },
+    {
+      "type": "mcq",
+      "q": "Two lines of even notes play together and repeat. How do their speeds relate?",
+      "audio": "_music_e16_pb_09.mp3",
+      "options": [
+        "2 against 1",
+        "4 against 3",
+        "3 against 2"
+      ],
+      "answer": 1,
+      "why": "Count the notes of the sparser line between two joint hits, then the denser line. Those two numbers are the ratio.",
+      "explanations": [
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 3 times. Trap: a pair heard as a double.",
+        "4 against 3: in one cycle one line plays 4 even notes while the other plays 3. They hit together only at the start of the cycle.",
+        "3 against 2 has three notes against two. Here the lines play 4 against 3. Trap: a neighbouring ratio."
+      ],
+      "id": "ear-rhythm-polyrhythm-19"
+    },
+    {
+      "type": "mcq",
+      "q": "Two lines each play evenly spaced notes. Between two moments when they hit together, how do the note counts compare?",
+      "audio": "_music_e16_pb_10.mp3",
+      "options": [
+        "4 against 3",
+        "3 against 2",
+        "2 against 1"
+      ],
+      "answer": 1,
+      "why": "Wait for the joint hit, then count each line until the next one. Two against one, three against two and four against three differ by how many notes the sparse line has.",
+      "explanations": [
+        "4 against 3 has four notes against three. Here the lines play 3 against 2. Trap: a neighbouring ratio.",
+        "3 against 2: in one cycle one line plays 3 even notes while the other plays 2. They hit together only at the start of the cycle.",
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 2 times. Trap: a pair heard as a double."
+      ],
+      "id": "ear-rhythm-polyrhythm-20"
+    },
+    {
+      "type": "mcq",
+      "q": "Two lines each play evenly spaced notes. Between two moments when they hit together, how do the note counts compare?",
+      "audio": "_music_e16_pc_01.mp3",
+      "options": [
+        "4 against 3",
+        "2 against 1",
+        "In step",
+        "3 against 2"
+      ],
+      "answer": 3,
+      "why": "Count the notes of the sparser line between two joint hits, then the denser line. Those two numbers are the ratio.",
+      "explanations": [
+        "4 against 3 has four notes against three. Here the lines play 3 against 2. Trap: a neighbouring ratio.",
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 2 times. Trap: a pair heard as a double.",
+        "In step would make every hit land together. Here the lines hit together only once per cycle, so one is faster. Trap: two lines heard as one.",
+        "3 against 2: in one cycle one line plays 3 even notes while the other plays 2. They hit together only at the start of the cycle."
+      ],
+      "id": "ear-rhythm-polyrhythm-21"
+    },
+    {
+      "type": "mcq",
+      "q": "Two even lines repeat over the same stretch of time. Which ratio of notes do they play?",
+      "audio": "_music_e16_pc_02.mp3",
+      "options": [
+        "2 against 1",
+        "In step",
+        "3 against 2",
+        "4 against 3"
+      ],
+      "answer": 3,
+      "why": "Wait for the joint hit, then count each line until the next one. Two against one, three against two and four against three differ by how many notes the sparse line has.",
+      "explanations": [
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 3 times. Trap: a pair heard as a double.",
+        "In step would make every hit land together. Here the lines hit together only once per cycle, so one is faster. Trap: two lines heard as one.",
+        "3 against 2 has three notes against two. Here the lines play 4 against 3. Trap: a neighbouring ratio.",
+        "4 against 3: in one cycle one line plays 4 even notes while the other plays 3. They hit together only at the start of the cycle."
+      ],
+      "id": "ear-rhythm-polyrhythm-22"
+    },
+    {
+      "type": "mcq",
+      "q": "A fast line and a slower line play together. In one cycle, how many notes does each play?",
+      "audio": "_music_e16_pc_03.mp3",
+      "options": [
+        "In step",
+        "3 against 2",
+        "4 against 3",
+        "2 against 1"
+      ],
+      "answer": 3,
+      "why": "Count the notes of the sparser line between two joint hits, then the denser line. Those two numbers are the ratio.",
+      "explanations": [
+        "In step would make every hit land together. Here the lines hit together only once per cycle, so one is faster. Trap: two lines heard as one.",
+        "3 against 2 has three notes against two. Here the lines play 2 against 1. Trap: a neighbouring ratio.",
+        "4 against 3 has four notes against three. Here the lines play 2 against 1. Trap: a neighbouring ratio.",
+        "2 against 1: in one cycle one line plays 2 even notes while the other plays 1. They hit together only at the start of the cycle."
+      ],
+      "id": "ear-rhythm-polyrhythm-23"
+    },
+    {
+      "type": "mcq",
+      "q": "Two lines of even notes play together and repeat. How do their speeds relate?",
+      "audio": "_music_e16_pc_04.mp3",
+      "options": [
+        "3 against 2",
+        "4 against 3",
+        "2 against 1",
+        "In step"
+      ],
+      "answer": 3,
+      "why": "Wait for the joint hit, then count each line until the next one. Two against one, three against two and four against three differ by how many notes the sparse line has.",
+      "explanations": [
+        "3 against 2 would have one line with 3 notes against 2; here both lines play 3 and land together. Trap: a ratio imagined where the lines are in step.",
+        "4 against 3 would have one line with 4 notes against 3; here both lines play 3 and land together. Trap: a ratio imagined where the lines are in step.",
+        "2 against 1 would have one line with 2 notes against 1; here both lines play 3 and land together. Trap: a ratio imagined where the lines are in step.",
+        "In step: both lines play 3 even notes per cycle, so every hit lands together and the lines never cross."
+      ],
+      "id": "ear-rhythm-polyrhythm-24"
+    },
+    {
+      "type": "mcq",
+      "q": "Two lines each play evenly spaced notes. Between two moments when they hit together, how do the note counts compare?",
+      "audio": "_music_e16_pc_05.mp3",
+      "options": [
+        "4 against 3",
+        "2 against 1",
+        "In step",
+        "3 against 2"
+      ],
+      "answer": 0,
+      "why": "Count the notes of the sparser line between two joint hits, then the denser line. Those two numbers are the ratio.",
+      "explanations": [
+        "4 against 3: in one cycle one line plays 4 even notes while the other plays 3. They hit together only at the start of the cycle.",
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 3 times. Trap: a pair heard as a double.",
+        "In step would make every hit land together. Here the lines hit together only once per cycle, so one is faster. Trap: two lines heard as one.",
+        "3 against 2 has three notes against two. Here the lines play 4 against 3. Trap: a neighbouring ratio."
+      ],
+      "id": "ear-rhythm-polyrhythm-25"
+    },
+    {
+      "type": "mcq",
+      "q": "Two even lines repeat over the same stretch of time. Which ratio of notes do they play?",
+      "audio": "_music_e16_pc_06.mp3",
+      "options": [
+        "2 against 1",
+        "In step",
+        "3 against 2",
+        "4 against 3"
+      ],
+      "answer": 0,
+      "why": "Wait for the joint hit, then count each line until the next one. Two against one, three against two and four against three differ by how many notes the sparse line has.",
+      "explanations": [
+        "2 against 1: in one cycle one line plays 2 even notes while the other plays 1. They hit together only at the start of the cycle.",
+        "In step would make every hit land together. Here the lines hit together only once per cycle, so one is faster. Trap: two lines heard as one.",
+        "3 against 2 has three notes against two. Here the lines play 2 against 1. Trap: a neighbouring ratio.",
+        "4 against 3 has four notes against three. Here the lines play 2 against 1. Trap: a neighbouring ratio."
+      ],
+      "id": "ear-rhythm-polyrhythm-26"
+    },
+    {
+      "type": "mcq",
+      "q": "A fast line and a slower line play together. In one cycle, how many notes does each play?",
+      "audio": "_music_e16_pc_07.mp3",
+      "options": [
+        "In step",
+        "3 against 2",
+        "4 against 3",
+        "2 against 1"
+      ],
+      "answer": 1,
+      "why": "Count the notes of the sparser line between two joint hits, then the denser line. Those two numbers are the ratio.",
+      "explanations": [
+        "In step would make every hit land together. Here the lines hit together only once per cycle, so one is faster. Trap: two lines heard as one.",
+        "3 against 2: in one cycle one line plays 3 even notes while the other plays 2. They hit together only at the start of the cycle.",
+        "4 against 3 has four notes against three. Here the lines play 3 against 2. Trap: a neighbouring ratio.",
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 2 times. Trap: a pair heard as a double."
+      ],
+      "id": "ear-rhythm-polyrhythm-27"
+    },
+    {
+      "type": "mcq",
+      "q": "Two lines of even notes play together and repeat. How do their speeds relate?",
+      "audio": "_music_e16_pc_08.mp3",
+      "options": [
+        "3 against 2",
+        "4 against 3",
+        "2 against 1",
+        "In step"
+      ],
+      "answer": 3,
+      "why": "Wait for the joint hit, then count each line until the next one. Two against one, three against two and four against three differ by how many notes the sparse line has.",
+      "explanations": [
+        "3 against 2 would have one line with 3 notes against 2; here both lines play 2 and land together. Trap: a ratio imagined where the lines are in step.",
+        "4 against 3 would have one line with 4 notes against 3; here both lines play 2 and land together. Trap: a ratio imagined where the lines are in step.",
+        "2 against 1 would have one line with 2 notes against 1; here both lines play 2 and land together. Trap: a ratio imagined where the lines are in step.",
+        "In step: both lines play 2 even notes per cycle, so every hit lands together and the lines never cross."
+      ],
+      "id": "ear-rhythm-polyrhythm-28"
+    },
+    {
+      "type": "mcq",
+      "q": "Two lines each play evenly spaced notes. Between two moments when they hit together, how do the note counts compare?",
+      "audio": "_music_e16_pc_09.mp3",
+      "options": [
+        "4 against 3",
+        "2 against 1",
+        "In step",
+        "3 against 2"
+      ],
+      "answer": 0,
+      "why": "Count the notes of the sparser line between two joint hits, then the denser line. Those two numbers are the ratio.",
+      "explanations": [
+        "4 against 3: in one cycle one line plays 4 even notes while the other plays 3. They hit together only at the start of the cycle.",
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 3 times. Trap: a pair heard as a double.",
+        "In step would make every hit land together. Here the lines hit together only once per cycle, so one is faster. Trap: two lines heard as one.",
+        "3 against 2 has three notes against two. Here the lines play 4 against 3. Trap: a neighbouring ratio."
+      ],
+      "id": "ear-rhythm-polyrhythm-29"
+    },
+    {
+      "type": "mcq",
+      "q": "Two even lines repeat over the same stretch of time. Which ratio of notes do they play?",
+      "audio": "_music_e16_pc_10.mp3",
+      "options": [
+        "2 against 1",
+        "In step",
+        "3 against 2",
+        "4 against 3"
+      ],
+      "answer": 0,
+      "why": "Wait for the joint hit, then count each line until the next one. Two against one, three against two and four against three differ by how many notes the sparse line has.",
+      "explanations": [
+        "2 against 1: in one cycle one line plays 2 even notes while the other plays 1. They hit together only at the start of the cycle.",
+        "In step would make every hit land together. Here the lines hit together only once per cycle, so one is faster. Trap: two lines heard as one.",
+        "3 against 2 has three notes against two. Here the lines play 2 against 1. Trap: a neighbouring ratio.",
+        "4 against 3 has four notes against three. Here the lines play 2 against 1. Trap: a neighbouring ratio."
+      ],
+      "id": "ear-rhythm-polyrhythm-30"
+    },
+    {
+      "type": "mcq",
+      "q": "Two lines of even notes play together and repeat. How do their speeds relate?",
+      "audio": "_music_e16_pc_11.mp3",
+      "options": [
+        "In step",
+        "3 against 2",
+        "4 against 3",
+        "2 against 1"
+      ],
+      "answer": 0,
+      "why": "Count the notes of the sparser line between two joint hits, then the denser line. Those two numbers are the ratio.",
+      "explanations": [
+        "In step: both lines play 4 even notes per cycle, so every hit lands together and the lines never cross.",
+        "3 against 2 would have one line with 3 notes against 2; here both lines play 4 and land together. Trap: a ratio imagined where the lines are in step.",
+        "4 against 3 would have one line with 4 notes against 3; here both lines play 4 and land together. Trap: a ratio imagined where the lines are in step.",
+        "2 against 1 would have one line with 2 notes against 1; here both lines play 4 and land together. Trap: a ratio imagined where the lines are in step."
+      ],
+      "id": "ear-rhythm-polyrhythm-31"
+    },
+    {
+      "type": "mcq",
+      "q": "Two lines of even notes play together and repeat. How do their speeds relate?",
+      "audio": "_music_e16_pc_12.mp3",
+      "options": [
+        "3 against 2",
+        "4 against 3",
+        "2 against 1",
+        "In step"
+      ],
+      "answer": 0,
+      "why": "Wait for the joint hit, then count each line until the next one. Two against one, three against two and four against three differ by how many notes the sparse line has.",
+      "explanations": [
+        "3 against 2: in one cycle one line plays 3 even notes while the other plays 2. They hit together only at the start of the cycle.",
+        "4 against 3 has four notes against three. Here the lines play 3 against 2. Trap: a neighbouring ratio.",
+        "2 against 1 would have the slow line play once per cycle, so the fast line's hits would double it. Here the slow line plays 2 times. Trap: a pair heard as a double.",
+        "In step would make every hit land together. Here the lines hit together only once per cycle, so one is faster. Trap: two lines heard as one."
+      ],
+      "id": "ear-rhythm-polyrhythm-32"
+    }
+  ]
+}

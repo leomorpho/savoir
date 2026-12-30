@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "mistake": "A chromatic approach must become a new harmony.",
+  "animation_todo": "Fix E as the target. Choose approach notes above, below or on both sides and trace whether the line surrounds the target.",
+  "sources": [
+    "ml2_approach",
+    "ml2_enclosure"
+  ],
+  "exercises": [
+    {
+      "id": "comp-target-notes-1",
+      "type": "qa",
+      "q": "F then D-sharp leads to E. Which pitch is the target?",
+      "a": "E.",
+      "why": "The notes on either side are approaches; E is the arrival they decorate."
+    },
+    {
+      "id": "comp-target-notes-2",
+      "type": "qa",
+      "q": "A brief requires an enclosure from both sides of E. A line uses D then D-sharp then E. Does it pass?",
+      "a": "No. Both approach notes are below E.",
+      "why": "An enclosure requires approach material on opposite sides of its target. Two lower notes do not surround E."
+    },
+    {
+      "id": "comp-target-notes-3",
+      "type": "qa",
+      "q": "What should be checked after writing a chromatic approach?",
+      "a": "That it reaches the intended target at the intended time, and fits the stated harmonic context.",
+      "why": "Chromatic decoration has a directional purpose. Missing its target or its planned arrival changes that purpose."
+    }
+  ],
+  "source_exercises": [
+    "appr-staff",
+    "appr-audio",
+    "appr-effect",
+    "appr-why",
+    "encl-staff",
+    "encl-audio",
+    "encl-effect",
+    "encl-vs-appr"
+  ]
+}

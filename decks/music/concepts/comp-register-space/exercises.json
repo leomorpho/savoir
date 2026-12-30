@@ -1,0 +1,51 @@
+{
+  "format": "text/1",
+  "mistake": "Making every competing part louder improves clarity.",
+  "animation_todo": "Move a competing part by an octave, thin its notes or stagger its attacks. Widen upper chord spacing while keeping the bass fixed.",
+  "sources": [
+    "ta_spacing",
+    "ta2_low_interval",
+    "ta2_masking",
+    "ta2_register_sep"
+  ],
+  "exercises": [
+    {
+      "id": "comp-register-space-1",
+      "type": "qa",
+      "q": "Two busy parts occupy the same register. Name an arrangement change that can separate them.",
+      "a": "Move one to another register, thin it or stagger its activity.",
+      "why": "Overlapping registers and simultaneous activity can make parts compete. Changing either reduces that overlap in the arrangement."
+    },
+    {
+      "id": "comp-register-space-2",
+      "type": "qa",
+      "q": "A brief preserves a low bass but clears a dense chord above it. Must the bass be moved too?",
+      "a": "No. Keep the bass and raise or thin the upper notes.",
+      "why": "Chord clarity can be improved above a retained bass by widening spacing or removing inner notes."
+    },
+    {
+      "id": "comp-register-space-3",
+      "type": "qa",
+      "q": "Why avoid teaching one absolute low-register cutoff for every instrument?",
+      "a": "Clarity also depends on timbre, dynamics, articulation and the musical context.",
+      "why": "Low-register blending changes with the sound and its use, so a universal pitch boundary would overstate the rule."
+    }
+  ],
+  "source_exercises": [
+    "sp-aud1",
+    "sp-aud2",
+    "sp-eff",
+    "sp-odd",
+    "sp-qa",
+    "li-audio",
+    "li-effect",
+    "li-calc",
+    "li-why",
+    "ms-audio",
+    "ms-lopsided",
+    "ms-fix",
+    "rs-audio",
+    "rs-effect",
+    "rs-odd"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ch_slash",
+    "vl_bass_roles"
+  ],
+  "mistake": "Every slash chord is an inversion of the chord before the slash.",
+  "animation_todo": "Choose E, G or D below a fixed C triad; classify chord-tone basses as inversions and D as a non-chord bass.",
+  "exercises": [
+    {
+      "id": "harmony-slash-chords-1",
+      "type": "qa",
+      "q": "What notes define the upper triad in C/E?",
+      "a": "C, E and G.",
+      "why": "The chord name before the slash remains C major despite its E bass."
+    },
+    {
+      "id": "harmony-slash-chords-2",
+      "type": "qa",
+      "q": "Is C/D a triad inversion of C major?",
+      "a": "No. D is not a tone of the C-major triad.",
+      "why": "An inversion must put one of the original chord tones in the bass."
+    },
+    {
+      "id": "harmony-slash-chords-3",
+      "type": "qa",
+      "q": "What does G/D specify?",
+      "a": "A G-major chord over bass D, second inversion.",
+      "why": "D is the fifth of G major, so this slash bass is a chord-tone inversion."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy2_distortion",
+    "sy2_amps_pedals",
+    "sy2_lofi"
+  ],
+  "mistake": "Distortion is only louder playback of the original waveform.",
+  "animation_todo": "Increase drive on a silent sine plot and display the changing spectrum. Keep a separate output fader for level matching, and swap a filter before or after the nonlinear stage.",
+  "exercises": [
+    {
+      "id": "sound-distortion-1",
+      "type": "mcq",
+      "q": "A driven sine gains upper harmonics even after output level is matched. What caused the change?",
+      "options": [
+        "Nonlinear waveform shaping",
+        "A simple linear gain increase",
+        "A new song tempo"
+      ],
+      "answer": 0,
+      "why": "Nonlinear processing changes shape and can introduce new frequency components."
+    },
+    {
+      "id": "sound-distortion-2",
+      "type": "qa",
+      "q": "Why are drive and output gain useful as separate controls?",
+      "a": "Drive sets how strongly the nonlinear stage is excited; output gain can compensate for level without undoing its shaping.",
+      "why": "Nonlinear waveform shaping can add frequencies absent from the input."
+    },
+    {
+      "id": "sound-distortion-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Nonlinear waveform shaping can add frequencies absent from the input.",
+        "If the processed and original peaks match, their spectra must match too.",
+        "Drive controls how strongly the stage is pushed; output level controls the later amplitude."
+      ],
+      "wrong": 1,
+      "why": "Different waveform shapes can share the same peak amplitude while containing different spectral components."
+    }
+  ]
+}

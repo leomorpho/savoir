@@ -1,0 +1,52 @@
+{
+  "format": "text/1",
+  "sources": [
+    "pk_ranges",
+    "sk2_key_voice",
+    "sk2_key_instrument"
+  ],
+  "mistake": "A correct transposition can still put notes outside the performer’s usable range.",
+  "animation_todo": "Transpose a short invented pitch pattern against a selectable voice range; highlight notes outside the range.",
+  "exercises": [
+    {
+      "id": "fund-range-1",
+      "type": "qa",
+      "q": "A song's highest note is F5 and a singer's highest comfortable note is D5. By how many semitones must the song move down to fit?",
+      "why": "F5 to D5: E5, E♭5, D5 is three semitones.",
+      "a": "3 semitones"
+    },
+    {
+      "id": "fund-range-2",
+      "type": "mcq",
+      "q": "A song spans 22 semitones and a singer's comfortable range is 19 semitones. What fixes it?",
+      "options": [
+        "No key fixes it: the song is wider than the range",
+        "Move the song up a semitone to lift it",
+        "Move the song down a whole step to fit",
+        "Change to the relative minor key instead"
+      ],
+      "answer": 0,
+      "why": "Only the position of a song changes with the key, not its width."
+    },
+    {
+      "id": "fund-range-3",
+      "type": "qa",
+      "q": "A piano runs from A0 to C8. How many octaves is that, to the nearest quarter?",
+      "why": "A0 to A7 is 7 octaves, and A7 to C8 adds 3 semitones, a quarter of 12: 7.25 octaves.",
+      "a": "7.25 octaves"
+    },
+    {
+      "id": "fund-range-4",
+      "type": "mcq",
+      "q": "Three of these can sound a note below C3. Which one cannot?",
+      "why": "Compare each instrument's lowest note with C3: A0, E1 and E2 are below it, G3 is above.",
+      "options": [
+        "Piano",
+        "Four-string bass guitar",
+        "Standard guitar",
+        "Violin"
+      ],
+      "answer": 3
+    }
+  ]
+}

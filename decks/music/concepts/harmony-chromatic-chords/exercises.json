@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "chr_chromatic_chord",
+    "chr2_find_chromatic"
+  ],
+  "mistake": "Any chromatic chord proves that modulation has happened.",
+  "animation_todo": "Highlight non-scale tones in D major and F minor under C major; reveal different possible jobs without changing key automatically.",
+  "exercises": [
+    {
+      "id": "harmony-chromatic-chords-1",
+      "type": "qa",
+      "q": "Why is F minor chromatic in C major?",
+      "a": "It contains A♭, outside C major.",
+      "why": "F and C belong to C major, but A♭ does not."
+    },
+    {
+      "id": "harmony-chromatic-chords-2",
+      "type": "qa",
+      "q": "Does one F♯ in a C-major passage prove a lasting move to G major?",
+      "a": "No. It may be a local chromatic event.",
+      "why": "One altered note can support a local target without replacing the larger tonic."
+    },
+    {
+      "id": "harmony-chromatic-chords-3",
+      "type": "qa",
+      "q": "In G major, is C minor chromatic? Which note shows it?",
+      "a": "Yes: E♭.",
+      "why": "G major contains E natural; the altered third of C minor lies outside that collection."
+    }
+  ]
+}

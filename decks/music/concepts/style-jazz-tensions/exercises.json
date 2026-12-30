@@ -1,0 +1,44 @@
+{
+  "format": "text/1",
+  "sources": [
+    "jz_tensions",
+    "jz_melody_compat",
+    "jz_altered",
+    "jz2_pick_scale"
+  ],
+  "mistake": "Every note in a recommended chord scale is equally stable at every moment.",
+  "animation_todo": "Use a silent chord-and-melody pitch display. Hold or shorten a clashing extension, move its register, then resolve it or change the underlying chord.",
+  "exercises": [
+    {
+      "id": "style-jazz-tensions-1",
+      "type": "mcq",
+      "q": "A scale note clashes when sustained against the chord’s third. Which response reflects the idea of an avoid-note warning?",
+      "options": [
+        "Inspect its duration, voicing and resolution",
+        "Assume the key must be wrong",
+        "Ban it from every melodic context"
+      ],
+      "answer": 0,
+      "why": "The warning concerns a particular sustained relationship, not universal prohibition."
+    },
+    {
+      "id": "style-jazz-tensions-2",
+      "type": "qa",
+      "q": "Why does key membership alone fail to judge a long melody note?",
+      "a": "The sounding chord and voicing determine its local relationship; a diatonic note can still create strong tension.",
+      "why": "A scale note can be usable without being equally stable as a sustained chord tone."
+    },
+    {
+      "id": "style-jazz-tensions-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "An altered dominant is intended to remove every tension before it reaches its target.",
+        "Check the actual chord, register, duration and intended tension.",
+        "A scale note can be usable without being equally stable as a sustained chord tone."
+      ],
+      "wrong": 0,
+      "why": "It often intensifies tensions whose motion into the target gives the approach its effect."
+    }
+  ]
+}

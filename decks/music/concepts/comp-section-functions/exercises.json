@@ -1,0 +1,62 @@
+{
+  "format": "text/1",
+  "mistake": "Any louder section must be the chorus.",
+  "animation_todo": "Move recurring ramp, post-chorus hook and one-time contrast blocks around a verse–chorus map. Compare their positions and jobs.",
+  "sources": [
+    "fm_prechorus",
+    "fm_bridge_vc",
+    "fm_postchorus",
+    "fm_aaba_bridge",
+    "fm2_song_map"
+  ],
+  "exercises": [
+    {
+      "id": "comp-section-functions-1",
+      "type": "qa",
+      "q": "A short section regularly connects verse to chorus and builds toward it. What role fits?",
+      "a": "Pre-chorus.",
+      "why": "Its recurring placement before the chorus and its preparatory function identify the pre-chorus."
+    },
+    {
+      "id": "comp-section-functions-2",
+      "type": "qa",
+      "q": "A brief places a post-chorus immediately after each chorus. It is placed before the verse’s pre-chorus instead. What fails?",
+      "a": "Its specified location after the chorus.",
+      "why": "A post-chorus follows the chorus; placing it in another part of the cycle removes that positional relationship."
+    },
+    {
+      "id": "comp-section-functions-3",
+      "type": "qa",
+      "q": "In an AABA map, which section provides the main contrast?",
+      "a": "B, the bridge.",
+      "why": "The B section contrasts with the surrounding returns of A rather than serving as another identical A."
+    }
+  ],
+  "source_exercises": [
+    "pc-audio",
+    "pc-effect",
+    "pc-cloze",
+    "pc-chord",
+    "br-seq",
+    "br-audio",
+    "br-qa",
+    "po-seq",
+    "po-id",
+    "po-audio",
+    "po-effect",
+    "ab-audio",
+    "ab-multi",
+    "ab-qa",
+    "map-fig1",
+    "map-fig2",
+    "map-fig3",
+    "map-p1",
+    "map-p2",
+    "map-p3",
+    "map-outro",
+    "map-order",
+    "map-cat",
+    "map-odd",
+    "map-bridge"
+  ]
+}

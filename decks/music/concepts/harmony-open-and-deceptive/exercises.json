@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "sources": [
+    "dh_half_cadence",
+    "dh_deceptive",
+    "chr2_avoid_closure"
+  ],
+  "mistake": "A deceptive cadence is simply another name for a half cadence.",
+  "animation_todo": "Choose stop-on-V or redirect-to-vi at a phrase boundary; keep the expected tonic destination visible as an unfilled target.",
+  "exercises": [
+    {
+      "id": "harmony-open-and-deceptive-1",
+      "type": "qa",
+      "q": "A C-major phrase ends on G without another chord. Which cadence is it?",
+      "a": "Half cadence.",
+      "why": "The last harmony is dominant, with no tonic resolution after it."
+    },
+    {
+      "id": "harmony-open-and-deceptive-2",
+      "type": "qa",
+      "q": "A C-major phrase redirects G to Am at its ending. What is the usual label?",
+      "a": "Deceptive cadence, V–vi.",
+      "why": "Am is vi; it redirects the anticipated tonic arrival without stopping on V itself."
+    },
+    {
+      "id": "harmony-open-and-deceptive-3",
+      "type": "qa",
+      "q": "In G major, a phrase-ending D goes to Em instead of G. Name the usual cadence.",
+      "a": "Deceptive cadence, V–vi.",
+      "why": "Em is the sixth-degree minor chord, replacing the expected tonic G."
+    }
+  ]
+}

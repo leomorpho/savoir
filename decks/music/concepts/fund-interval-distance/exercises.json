@@ -1,0 +1,44 @@
+{
+  "format": "text/1",
+  "sources": [
+    "iv_distance",
+    "iv_melodic_harmonic"
+  ],
+  "mistake": "Playing notes together changes their presentation, not the interval between them.",
+  "animation_todo": "Switch two fixed pitches between simultaneous and successive presentation without changing their distance.",
+  "exercises": [
+    {
+      "id": "fund-interval-distance-1",
+      "type": "mcq",
+      "q": "A tune moves from C up to G, and a chord later sounds C and G together. How do the two intervals compare?",
+      "options": [
+        "The harmonic one is larger, because both notes are heard at once",
+        "Same size, since both are the distance from C to G",
+        "The melodic one is larger, because the ear travels between the notes",
+        "They cannot be compared until a direction is given for the chord"
+      ],
+      "answer": 1,
+      "why": "Size depends on the two pitches alone, not on whether they sound in turn or together."
+    },
+    {
+      "id": "fund-interval-distance-2",
+      "type": "mcq",
+      "q": "Which statement about the distance between two notes is correct?",
+      "options": [
+        "It is counted only along the white keys of a keyboard",
+        "It equals the gap in hertz, so it is the same at every height",
+        "It is counted in semitones, black keys and white keys alike",
+        "It changes with the instrument that plays the two notes"
+      ],
+      "answer": 2,
+      "why": "Size is the number of semitone steps between the two pitches, and it is the same on any instrument."
+    },
+    {
+      "id": "fund-interval-distance-3",
+      "type": "qa",
+      "q": "C4 and E4 sound together rather than one after another. Has their interval changed?",
+      "a": "No. It is still a major third; the presentation changes from melodic to harmonic.",
+      "why": "Distance depends on the pitches, not their order in time."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ac_harmonic_series",
+    "ac_inharmonic",
+    "ac_string_harmonics"
+  ],
+  "mistake": "Every overtone of every instrument is an exact harmonic.",
+  "animation_todo": "Show frequency bars against a fundamental grid. Switch between harmonic and inharmonic partial positions; move the fundamental while preserving harmonic ratios.",
+  "exercises": [
+    {
+      "id": "sound-harmonic-series-1",
+      "type": "mcq",
+      "q": "A component above a fundamental is not a whole-number multiple of it. What is the precise label?",
+      "options": [
+        "An inharmonic partial",
+        "A harmonic by definition",
+        "The fundamental"
+      ],
+      "answer": 0,
+      "why": "Partial is the general term; harmonic requires a whole-number relationship."
+    },
+    {
+      "id": "sound-harmonic-series-2",
+      "type": "qa",
+      "q": "Why is the first overtone also called the second harmonic in a harmonic sound?",
+      "a": "The fundamental counts as harmonic one; overtone numbering starts above it.",
+      "why": "Harmonics are partials at whole-number multiples of a fundamental."
+    },
+    {
+      "id": "sound-harmonic-series-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "A bell may have strong partials that do not fit whole-number multiples of one fundamental.",
+        "Harmonics are partials at whole-number multiples of a fundamental.",
+        "A component at three times the fundamental is the third overtone."
+      ],
+      "wrong": 2,
+      "why": "It is the third harmonic, and the second overtone when all lower harmonics are present."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "format": "text/1",
+  "mistake": "A sequence inside one key always preserves exact semitone intervals.",
+  "animation_todo": "Switch between exact and diatonic copying of a step figure through C major. Show where accidentals or semitone sizes differ.",
+  "sources": [
+    "ml_sequence"
+  ],
+  "exercises": [
+    {
+      "id": "comp-sequence-1",
+      "type": "qa",
+      "q": "A copy stays in C major but turns a whole step into a half step. Can it be diatonic?",
+      "a": "Yes. It preserves scale-step structure rather than exact semitones.",
+      "why": "Scale steps are unequal in size. Copying through a diatonic collection can therefore change semitone intervals."
+    },
+    {
+      "id": "comp-sequence-2",
+      "type": "qa",
+      "q": "An exact copy changes a whole step into a half step. Does it meet an exact-transposition brief?",
+      "a": "No. Exact copying must preserve the interval size.",
+      "why": "Exact transposition preserves each directed semitone distance, even when that requires accidentals."
+    },
+    {
+      "id": "comp-sequence-3",
+      "type": "qa",
+      "q": "What stays fixed when a figure is exactly transposed?",
+      "a": "Its directed intervals and rhythm; its absolute pitch level changes.",
+      "why": "Moving the starting level is compatible with exact transposition; changing interval or duration relationships is not."
+    }
+  ],
+  "source_exercises": [
+    "sq-hear",
+    "sq-calc",
+    "sq-effect",
+    "sq-tonal"
+  ]
+}

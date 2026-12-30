@@ -1,0 +1,47 @@
+{
+  "format": "text/1",
+  "mistake": "A larger climax must simply be louder.",
+  "animation_todo": "Mute bass and drums for a breakdown, then restore them at the drop. Reserve or pre-use backing vocals before a final chorus while overall level stays fixed.",
+  "sources": [
+    "fm2_tension",
+    "fm_build_drop",
+    "fm2_lift",
+    "ta2_thin_fill"
+  ],
+  "exercises": [
+    {
+      "id": "comp-tension-curve-1",
+      "type": "qa",
+      "q": "A breakdown removes kick and bass; both return at the drop at the same overall level. What provides contrast?",
+      "a": "The removal and return of rhythmic and low-register layers.",
+      "why": "Bringing back absent low-frequency and rhythmic parts changes texture even if measured overall level is held fixed."
+    },
+    {
+      "id": "comp-tension-curve-2",
+      "type": "qa",
+      "q": "A brief reserves backing vocals for the last chorus. They appear in every chorus. What fails?",
+      "a": "The reserved-layer contrast.",
+      "why": "A layer already present cannot provide the specified first-time addition in the last chorus."
+    },
+    {
+      "id": "comp-tension-curve-3",
+      "type": "qa",
+      "q": "Name two controls for changing intensity without changing overall level.",
+      "a": "For example, texture density and rhythmic activity; register or harmonic tension also qualify.",
+      "why": "Layer count, note activity, register and harmonic pull can change while the overall gain setting stays fixed."
+    }
+  ],
+  "source_exercises": [
+    "ten-audio",
+    "ten-first",
+    "bd-seq",
+    "bd-cat",
+    "bd-audio",
+    "bd-qa",
+    "lift-audio",
+    "lift-calc",
+    "lift-why",
+    "tf-fix",
+    "tf-why"
+  ]
+}

@@ -10,7 +10,7 @@ A concept is one idea. If it does not teach, leave it out.
 4. **Let the learner change something.** A model has a few settings, and changing one changes the result. If nothing worth changing exists, use an ordinary question.
 5. **One question per review.** The learner answers, presses Show answer, and rates. No scores, no "play again", no way to get stuck.
 6. **About 30 seconds per exercise**, 60 at most.
-7. **Every exercise works as plain text.** AI tutors and reviewers read the text and never see the model.
+7. **Every tutor exercise works as plain text.** AI tutors read the text and never see the model. If the skill itself requires sound or a visual, mark the card app-only.
 
 ## The common mistake
 
@@ -145,3 +145,12 @@ Never rename a concept's folder or an exercise's `id`, or change the ids in `dec
 1. Create `decks/<deck>/` with a `README.md` that lists the concepts on one page. Agree on that list before writing any.
 2. Add `deck.json` (copy one, with two new random ids) and `deck.js`. Give every concept one subject in `subjects`. Each subject becomes a subdeck in Anki, so that people can study or pause it alone.
 3. Finish one concept, study it for a while, then write the next.
+
+
+## App-only cards
+
+Set `"app_only": true` in a concept’s `exercises.json` when the tutor cannot test the skill from text alone. It applies to the entire note and all its rotating exercises. Optional illustrations or sound alone do not require it.
+
+The same boolean in `deck.json` supplies a default. An entry such as `"subject_options": {"04 Ear Training": {"app_only": true}}` overrides that default for a subject. A concept wins over both. An explicit `false` switches it off.
+
+The package and updater use Anki's `app-only` tag. The tutor skips these notes. Without a declaration at any level, new cards get no exclusion and existing tags are left alone. The flag is metadata, outside the four note fields.

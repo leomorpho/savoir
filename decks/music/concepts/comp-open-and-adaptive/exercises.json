@@ -1,0 +1,51 @@
+{
+  "format": "text/1",
+  "mistake": "A loop that sounds fine once needs no exit design.",
+  "animation_todo": "Repeat a vamp until an exit cue. Independently set layer cycles to three or four bars and mark their common restart boundaries.",
+  "sources": [
+    "fm2_open_forms",
+    "fm2_adaptive",
+    "fm2_cue_structure",
+    "fm_head_solos"
+  ],
+  "exercises": [
+    {
+      "id": "comp-open-and-adaptive-1",
+      "type": "qa",
+      "q": "A vamp repeats while a performer waits. What tells players to move onward?",
+      "a": "An agreed cue and exit rule.",
+      "why": "An indefinite number of repeats leaves the exit time unknown until a shared signal activates the continuation."
+    },
+    {
+      "id": "comp-open-and-adaptive-2",
+      "type": "qa",
+      "q": "A layered-loop brief requires aligned four-bar cycles. One layer restarts every three bars. What fails?",
+      "a": "The required common cycle alignment.",
+      "why": "Different loop lengths do not restart together at every four-bar boundary, breaking the required common cycle."
+    },
+    {
+      "id": "comp-open-and-adaptive-3",
+      "type": "qa",
+      "q": "How does a solo chorus differ from an indefinitely held vamp?",
+      "a": "The chorus follows a complete fixed form; a vamp repeats its shorter unit until an exit cue.",
+      "why": "A solo chorus repeats a whole predetermined form; a vamp’s short unit can remain open until a cue."
+    }
+  ],
+  "source_exercises": [
+    "open-audio",
+    "open-who",
+    "open-effect",
+    "open-short",
+    "ad-audio",
+    "ad-same",
+    "ad-effect",
+    "cue-audio",
+    "cue-loop",
+    "cue-match",
+    "cue-effect",
+    "hs-seq",
+    "hs-const",
+    "hs-audio",
+    "hs-qa"
+  ]
+}

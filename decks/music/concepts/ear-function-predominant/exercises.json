@@ -1,0 +1,286 @@
+{
+  "format": "text/1",
+  "sources": [
+    "epc_func_predom_dom"
+  ],
+  "mistake": "Every chord away from tonic is dominant.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear predominant versus dominant. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "The piano starts on C major. Listen to the bass, the lowest note. Does it end on F or G?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "root": "C4"
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "pause_after": 2
+      },
+      "options": [
+        "Predominant: F major (IV)",
+        "Dominant: G major (V)"
+      ],
+      "answer": 0,
+      "why": "Play the answer. Compare C major → F major (IV) with C major → G major (V). Compare the last bass note of each pair: F versus G.",
+      "explanations": [
+        "The last chord is F major (IV), with F as its lowest note.",
+        "G major (V) would have G as its lowest note; the audio ends on F."
+      ],
+      "id": "ear-function-predominant-1"
+    },
+    {
+      "type": "mcq",
+      "q": "The piano starts on C major. Listen to the bass, the lowest note. Does it end on D or G?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -10,
+            5,
+            9,
+            14
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "root": "C4"
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -10,
+            5,
+            9,
+            14
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            7,
+            11,
+            14
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "pause_after": 2
+      },
+      "options": [
+        "Predominant: D minor (ii)",
+        "Dominant: G major (V)"
+      ],
+      "answer": 0,
+      "why": "Play the answer. Compare C major → D minor (ii) with C major → G major (V). Compare the last bass note of each pair: D versus G.",
+      "explanations": [
+        "The last chord is D minor (ii), with D as its lowest note.",
+        "G major (V) would have G as its lowest note; the audio ends on D."
+      ],
+      "id": "ear-function-predominant-2"
+    },
+    {
+      "type": "mcq",
+      "q": "The piano starts on C major. Listen to the bass, the lowest note. Does it end on F or G?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "root": "C4"
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "pause_after": 2
+      },
+      "options": [
+        "Predominant: F major (IV)",
+        "Dominant: G major (V)"
+      ],
+      "answer": 1,
+      "why": "Play the answer. Compare C major → F major (IV) with C major → G major (V). Compare the last bass note of each pair: F versus G.",
+      "explanations": [
+        "F major (IV) would have F as its lowest note; the audio ends on G.",
+        "The last chord is G major (V), with G as its lowest note."
+      ],
+      "id": "ear-function-predominant-3"
+    },
+    {
+      "type": "mcq",
+      "q": "The piano starts on C major. Listen to the bass, the lowest note. Does it end on D or G?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            7,
+            11,
+            14
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "root": "C4"
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -10,
+            5,
+            9,
+            14
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            7,
+            11,
+            14
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "pause_after": 2
+      },
+      "options": [
+        "Predominant: D minor (ii)",
+        "Dominant: G major (V)"
+      ],
+      "answer": 1,
+      "why": "Play the answer. Compare C major → D minor (ii) with C major → G major (V). Compare the last bass note of each pair: D versus G.",
+      "explanations": [
+        "D minor (ii) would have D as its lowest note; the audio ends on G.",
+        "The last chord is G major (V), with G as its lowest note."
+      ],
+      "id": "ear-function-predominant-4"
+    }
+  ]
+}

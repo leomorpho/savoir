@@ -1,0 +1,47 @@
+{
+  "format": "text/1",
+  "mistake": "All swing settings delay the same notes in every device.",
+  "animation_todo": "Choose eighth- or sixteenth-note pairs and delay their second attacks while beat starts stay fixed. Show which positions each setting targets.",
+  "sources": [
+    "gr_shuffle",
+    "gr_swing_feel",
+    "gr_swing_pct"
+  ],
+  "exercises": [
+    {
+      "id": "comp-swing-1",
+      "type": "qa",
+      "q": "The second eighth moves later while beat starts stay fixed. Does this require a tempo change?",
+      "a": "No. It changes subdivision timing.",
+      "why": "Delaying a subdivision within a fixed beat changes the internal division without changing the beat period."
+    },
+    {
+      "id": "comp-swing-2",
+      "type": "qa",
+      "q": "A brief swings sixteenths. A draft delays only the offbeat eighths. Is that the same operation?",
+      "a": "No. It targets a different subdivision level.",
+      "why": "Eighth-note swing and sixteenth-note swing target different alternating positions in the grid."
+    },
+    {
+      "id": "comp-swing-3",
+      "type": "qa",
+      "q": "What must be specified to reproduce a swing setting?",
+      "a": "The affected subdivision and the timing rule or device convention.",
+      "why": "The word swing alone does not identify which notes move or how far they move."
+    }
+  ],
+  "source_exercises": [
+    "sh-audio",
+    "sh-audio2",
+    "sh-calc",
+    "sh-why",
+    "sw-audio",
+    "sw-audio2",
+    "sw-calc",
+    "sw-tempo",
+    "sp-audio",
+    "sp-audio2",
+    "sp-calc",
+    "sp-match"
+  ]
+}

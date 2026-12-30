@@ -1,0 +1,49 @@
+{
+  "format": "text/1",
+  "mistake": "Any repeated line proves there is a separate chorus.",
+  "animation_todo": "Arrange verse music, changing words, an internal refrain and a separate chorus as blocks. Toggle full section returns in a through-composed map.",
+  "sources": [
+    "fm_strophic",
+    "fm_refrain",
+    "fm2_through",
+    "fm2_hook"
+  ],
+  "exercises": [
+    {
+      "id": "comp-recurring-form-1",
+      "type": "qa",
+      "q": "Every verse ends with the same line within the verse’s tune. Is a separate chorus established?",
+      "a": "No. That can be a refrain within the verse.",
+      "why": "A recurring line can remain inside each verse. A chorus requires a separate recurring section."
+    },
+    {
+      "id": "comp-recurring-form-2",
+      "type": "qa",
+      "q": "A through-composed brief is drafted with an entire earlier section returning unchanged. What fails?",
+      "a": "The no-full-section-return constraint.",
+      "why": "Full recurrence contradicts this through-composed brief even if instrumentation changes on the return."
+    },
+    {
+      "id": "comp-recurring-form-3",
+      "type": "qa",
+      "q": "Can a strophic arrangement change instrumentation between verses?",
+      "a": "Yes. The recurring music can retain its identity while the arrangement changes.",
+      "why": "Strophic identity concerns the recurring tune and musical plan; timbre and density can vary between verses."
+    }
+  ],
+  "source_exercises": [
+    "st-audio",
+    "st-cat",
+    "st-qa",
+    "rf-id",
+    "rf-cat",
+    "rf-audio",
+    "rf-qa",
+    "rf-effect",
+    "thr-audio",
+    "thr-cat",
+    "thr-myth",
+    "hook-myth",
+    "hook-why"
+  ]
+}

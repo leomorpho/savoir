@@ -1,0 +1,654 @@
+{
+  "format": "text/1",
+  "sources": [
+    "epc_prog_one_four_five"
+  ],
+  "mistake": "Recognising the chord set is enough to identify a progression.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear i, iv and v progressions. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A four-chord progression plays in a major key, starting on the home chord I. Which progression is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
+      },
+      "options": [
+        "I–IV–I–V",
+        "I–V–IV–I",
+        "I–IV–V–I"
+      ],
+      "answer": 2,
+      "explanations": [
+        "I–IV–I–V would have I (bass on 1) as chord 3; the progression played has V (bass on 5) there. Same chords in a different order.",
+        "I–V–IV–I would have V (bass on 5) as chord 2; the progression played has IV (bass on 4) there. Same chords in a different order.",
+        "I–IV–V–I: bass on degrees 1, 4, 5, 1. Out to IV, a step up to V, then home: the classic round trip."
+      ],
+      "id": "ear-primary-progressions-1",
+      "why": "Track chord order from the opening tonic, not just the set of chords."
+    },
+    {
+      "type": "mcq",
+      "q": "Four chords play in a major key; the first is the home chord I. Which progression do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.1
+      },
+      "options": [
+        "I–V–I–IV",
+        "I–V–IV–I",
+        "I–IV–V–I"
+      ],
+      "answer": 1,
+      "explanations": [
+        "I–V–I–IV would have I (bass on 1) as chord 3; the progression played has IV (bass on 4) there. Same chords in a different order.",
+        "I–V–IV–I: bass on degrees 1, 5, 4, 1. V, a step down to IV, then home: the bass falls into home.",
+        "I–IV–V–I would have IV (bass on 4) as chord 2; the progression played has V (bass on 5) there. Same chords in a different order."
+      ],
+      "id": "ear-primary-progressions-2",
+      "why": "Track chord order from the opening tonic, not just the set of chords."
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord progression plays in a major key, starting on the home chord I. Which progression is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.15
+      },
+      "options": [
+        "I–IV–I–V",
+        "I–V–IV–I",
+        "I–IV–V–I"
+      ],
+      "answer": 0,
+      "explanations": [
+        "I–IV–I–V: bass on degrees 1, 4, 1, 5. Away to IV, back home, then V: it ends on V, open.",
+        "I–V–IV–I would have V (bass on 5) as chord 2; the progression played has IV (bass on 4) there. Same chords in a different order.",
+        "I–IV–V–I would have V (bass on 5) as chord 3; the progression played has I (bass on 1) there. Same chords in a different order."
+      ],
+      "id": "ear-primary-progressions-3",
+      "why": "Track chord order from the opening tonic, not just the set of chords."
+    },
+    {
+      "type": "mcq",
+      "q": "Four chords play in a major key; the first is the home chord I. Which progression do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.75,
+        "gap": 0.1
+      },
+      "options": [
+        "I–V–IV–I",
+        "I–IV–I–V",
+        "I–V–I–IV"
+      ],
+      "answer": 2,
+      "explanations": [
+        "I–V–IV–I would have IV (bass on 4) as chord 3; the progression played has I (bass on 1) there. Same chords in a different order.",
+        "I–IV–I–V would have IV (bass on 4) as chord 2; the progression played has V (bass on 5) there. Same chords in a different order.",
+        "I–V–I–IV: bass on degrees 1, 5, 1, 4. V, back home, then IV: it ends away from home, on a soft chord."
+      ],
+      "id": "ear-primary-progressions-4",
+      "why": "Track chord order from the opening tonic, not just the set of chords."
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord progression plays in a major key, starting on the home chord I. Which progression is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.12
+      },
+      "options": [
+        "I–IV–V–I",
+        "I–V–I–IV",
+        "I–IV–I–V"
+      ],
+      "answer": 0,
+      "explanations": [
+        "I–IV–V–I: bass on degrees 1, 4, 5, 1. Out to IV, a step up to V, then home: the classic round trip.",
+        "I–V–I–IV would have V (bass on 5) as chord 2; the progression played has IV (bass on 4) there. Same chords in a different order.",
+        "I–IV–I–V would have I (bass on 1) as chord 3; the progression played has V (bass on 5) there. Same chords in a different order."
+      ],
+      "id": "ear-primary-progressions-5",
+      "why": "Track chord order from the opening tonic, not just the set of chords."
+    },
+    {
+      "type": "mcq",
+      "q": "Four chords play in a major key; the first is the home chord I. Which progression do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.85,
+        "gap": 0.14
+      },
+      "options": [
+        "I–IV–V–I",
+        "I–IV–I–V",
+        "I–V–IV–I"
+      ],
+      "answer": 2,
+      "explanations": [
+        "I–IV–V–I would have IV (bass on 4) as chord 2; the progression played has V (bass on 5) there. Same chords in a different order.",
+        "I–IV–I–V would have IV (bass on 4) as chord 2; the progression played has V (bass on 5) there. Same chords in a different order.",
+        "I–V–IV–I: bass on degrees 1, 5, 4, 1. V, a step down to IV, then home: the bass falls into home."
+      ],
+      "id": "ear-primary-progressions-6",
+      "why": "Track chord order from the opening tonic, not just the set of chords."
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord progression plays in a major key, starting on the home chord I. Which progression is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
+      },
+      "options": [
+        "I–IV–V–I",
+        "I–V–I–IV",
+        "I–IV–I–V"
+      ],
+      "answer": 2,
+      "explanations": [
+        "I–IV–V–I would have V (bass on 5) as chord 3; the progression played has I (bass on 1) there. Same chords in a different order.",
+        "I–V–I–IV would have V (bass on 5) as chord 2; the progression played has IV (bass on 4) there. Same chords in a different order.",
+        "I–IV–I–V: bass on degrees 1, 4, 1, 5. Away to IV, back home, then V: it ends on V, open."
+      ],
+      "id": "ear-primary-progressions-7",
+      "why": "Track chord order from the opening tonic, not just the set of chords."
+    },
+    {
+      "type": "mcq",
+      "q": "Four chords play in a major key; the first is the home chord I. Which progression do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.1
+      },
+      "options": [
+        "I–V–I–IV",
+        "I–V–IV–I",
+        "I–IV–V–I"
+      ],
+      "answer": 0,
+      "explanations": [
+        "I–V–I–IV: bass on degrees 1, 5, 1, 4. V, back home, then IV: it ends away from home, on a soft chord.",
+        "I–V–IV–I would have IV (bass on 4) as chord 3; the progression played has I (bass on 1) there. Same chords in a different order.",
+        "I–IV–V–I would have IV (bass on 4) as chord 2; the progression played has V (bass on 5) there. Same chords in a different order."
+      ],
+      "id": "ear-primary-progressions-8",
+      "why": "Track chord order from the opening tonic, not just the set of chords."
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord progression plays in a major key, starting on the home chord I. Which progression is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.15
+      },
+      "options": [
+        "I–V–IV–I",
+        "I–IV–V–I",
+        "I–V–I–IV",
+        "I–IV–I–V"
+      ],
+      "answer": 1,
+      "explanations": [
+        "I–V–IV–I would have V (bass on 5) as chord 2; the progression played has IV (bass on 4) there. Same chords in a different order.",
+        "I–IV–V–I: bass on degrees 1, 4, 5, 1. Out to IV, a step up to V, then home: the classic round trip.",
+        "I–V–I–IV would have V (bass on 5) as chord 2; the progression played has IV (bass on 4) there. Same chords in a different order.",
+        "I–IV–I–V would have I (bass on 1) as chord 3; the progression played has V (bass on 5) there. Same chords in a different order."
+      ],
+      "id": "ear-primary-progressions-9",
+      "why": "Track chord order from the opening tonic, not just the set of chords."
+    },
+    {
+      "type": "mcq",
+      "q": "Four chords play in a major key; the first is the home chord I. Which progression do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.75,
+        "gap": 0.1
+      },
+      "options": [
+        "I–IV–V–I",
+        "I–V–IV–I",
+        "I–IV–I–V",
+        "I–V–I–IV"
+      ],
+      "answer": 1,
+      "explanations": [
+        "I–IV–V–I would have IV (bass on 4) as chord 2; the progression played has V (bass on 5) there. Same chords in a different order.",
+        "I–V–IV–I: bass on degrees 1, 5, 4, 1. V, a step down to IV, then home: the bass falls into home.",
+        "I–IV–I–V would have IV (bass on 4) as chord 2; the progression played has V (bass on 5) there. Same chords in a different order.",
+        "I–V–I–IV would have I (bass on 1) as chord 3; the progression played has IV (bass on 4) there. Same chords in a different order."
+      ],
+      "id": "ear-primary-progressions-10",
+      "why": "Track chord order from the opening tonic, not just the set of chords."
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord progression plays in a major key, starting on the home chord I. Which progression is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.12
+      },
+      "options": [
+        "I–IV–I–V",
+        "I–V–I–IV",
+        "I–IV–V–I",
+        "I–V–IV–I"
+      ],
+      "answer": 0,
+      "explanations": [
+        "I–IV–I–V: bass on degrees 1, 4, 1, 5. Away to IV, back home, then V: it ends on V, open.",
+        "I–V–I–IV would have V (bass on 5) as chord 2; the progression played has IV (bass on 4) there. Same chords in a different order.",
+        "I–IV–V–I would have V (bass on 5) as chord 3; the progression played has I (bass on 1) there. Same chords in a different order.",
+        "I–V–IV–I would have V (bass on 5) as chord 2; the progression played has IV (bass on 4) there. Same chords in a different order."
+      ],
+      "id": "ear-primary-progressions-11",
+      "why": "Track chord order from the opening tonic, not just the set of chords."
+    },
+    {
+      "type": "mcq",
+      "q": "Four chords play in a major key; the first is the home chord I. Which progression do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.85,
+        "gap": 0.14
+      },
+      "options": [
+        "I–IV–V–I",
+        "I–V–I–IV",
+        "I–V–IV–I",
+        "I–IV–I–V"
+      ],
+      "answer": 1,
+      "explanations": [
+        "I–IV–V–I would have IV (bass on 4) as chord 2; the progression played has V (bass on 5) there. Same chords in a different order.",
+        "I–V–I–IV: bass on degrees 1, 5, 1, 4. V, back home, then IV: it ends away from home, on a soft chord.",
+        "I–V–IV–I would have IV (bass on 4) as chord 3; the progression played has I (bass on 1) there. Same chords in a different order.",
+        "I–IV–I–V would have IV (bass on 4) as chord 2; the progression played has V (bass on 5) there. Same chords in a different order."
+      ],
+      "id": "ear-primary-progressions-12",
+      "why": "Track chord order from the opening tonic, not just the set of chords."
+    }
+  ]
+}

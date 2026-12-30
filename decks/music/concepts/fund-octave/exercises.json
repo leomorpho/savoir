@@ -1,0 +1,37 @@
+{
+  "format": "text/1",
+  "sources": [
+    "pk_octave"
+  ],
+  "mistake": "An octave doubles frequency rather than adding a fixed number of hertz.",
+  "animation_todo": "Raise a frequency marker by one or two octaves; show successive doublings rather than equal hertz additions.",
+  "exercises": [
+    {
+      "id": "fund-octave-1",
+      "type": "qa",
+      "q": "Why does a note an octave above sound like the same note, higher?",
+      "a": "Its frequency is exactly double, so its wave fits two cycles into each cycle of the lower note.",
+      "why": "Doubling gives the simplest repeating relationship, and a string's own sound already contains a component at double its frequency."
+    },
+    {
+      "id": "fund-octave-2",
+      "type": "qa",
+      "q": "A note vibrates at 110 Hz. What is the frequency of the note two octaves above it?",
+      "why": "Each octave doubles: 110 × 2 = 220, then 220 × 2 = 440.",
+      "a": "440 Hz"
+    },
+    {
+      "id": "fund-octave-3",
+      "type": "mcq",
+      "q": "An octave is named for the number eight. How many semitones does it contain?",
+      "options": [
+        "8",
+        "12",
+        "7",
+        "10"
+      ],
+      "answer": 1,
+      "why": "The eight counts letters from C to the next C, both ends included. The step has twelve semitones."
+    }
+  ]
+}

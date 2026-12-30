@@ -1,0 +1,41 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy_envelopes"
+  ],
+  "mistake": "Sustain is how long a note rings after the key is released.",
+  "animation_todo": "Animate a silent ADSR graph with separate key-down and key-up markers. Change release, sustain level and modulation destination; show which segment each control changes.",
+  "exercises": [
+    {
+      "id": "sound-envelope-1",
+      "type": "mcq",
+      "q": "A held sound is correct, but it stops too abruptly after key-up. Which control directly addresses this?",
+      "options": [
+        "Longer release",
+        "Higher sustain",
+        "Slower attack"
+      ],
+      "answer": 0,
+      "why": "Release controls the post-key-up fade; sustain is a level during the hold."
+    },
+    {
+      "id": "sound-envelope-2",
+      "type": "qa",
+      "q": "How can one envelope make a note become duller while its volume remains steady?",
+      "a": "Route it to filter cutoff rather than amplitude, and lower the cutoff through the envelope.",
+      "why": "Attack, decay and release describe times; sustain describes a held level."
+    },
+    {
+      "id": "sound-envelope-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Attack, decay and release describe times; sustain describes a held level.",
+        "Decay always begins when the player releases the key.",
+        "For a sound that should fade slowly only after key-up, lengthen release."
+      ],
+      "wrong": 1,
+      "why": "Decay follows the attack toward sustain; release is the stage triggered by key-up in a conventional ADSR."
+    }
+  ]
+}

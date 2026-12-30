@@ -1,0 +1,45 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy2_sound_development",
+    "sy2_automation",
+    "sy_arp_seq",
+    "ot2_ambient_drone",
+    "ot2_minimalism"
+  ],
+  "mistake": "Electronic music with few chord changes has no structural development.",
+  "animation_todo": "Use silent parameter lanes over fixed abstract pitch blocks. Change cutoff, layer count and envelope shape, then compare a one-time automation arc with a recurring sequence.",
+  "exercises": [
+    {
+      "id": "style-electronic-development-1",
+      "type": "mcq",
+      "q": "A fixed harmony grows brighter and denser before a section boundary. Which description is supported?",
+      "options": [
+        "Timbre and texture are contributing to development",
+        "No development occurred because roots stayed fixed",
+        "Every layer must be a new modulation"
+      ],
+      "answer": 0,
+      "why": "Structural change can be carried by sound and texture rather than chord changes."
+    },
+    {
+      "id": "style-electronic-development-2",
+      "type": "qa",
+      "q": "What distinguishes a basic arpeggiator from a sequencer?",
+      "a": "An arpeggiator arranges supplied held notes into a pattern; a sequencer stores a chosen sequence of events or controls.",
+      "why": "In some electronic music, timbre and density carry development while pitch material stays limited."
+    },
+    {
+      "id": "style-electronic-development-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "In some electronic music, timbre and density carry development while pitch material stays limited.",
+        "Automation only changes volume and cannot shape musical form.",
+        "Automation records or draws parameter changes over time."
+      ],
+      "wrong": 1,
+      "why": "Automation can move many parameters, and their changes can help articulate sections and transitions."
+    }
+  ]
+}

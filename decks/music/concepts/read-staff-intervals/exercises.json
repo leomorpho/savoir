@@ -1,0 +1,93 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ris_number",
+    "ris_direction"
+  ],
+  "mistake": "Count the starting staff position as one; counting only gaps makes the interval number too small.",
+  "animation_todo": "Move one note by a line or space and count inclusive letter positions across ascending and descending intervals.",
+  "exercises": [
+    {
+      "id": "read-staff-intervals-1",
+      "type": "mcq",
+      "q": "Which interval is written on this treble-clef staff?",
+      "options": [
+        "a unison",
+        "a third",
+        "a second",
+        "a fourth"
+      ],
+      "answer": 1,
+      "why": "The next line up skips the space between: lines are every other letter, so the interval is a third.",
+      "staff": {
+        "clef": "treble",
+        "measures": [
+          [
+            "G4/h",
+            "B4/h"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "read-staff-intervals-2",
+      "type": "qa",
+      "q": "Why is the interval between these two notes a fifth, not a third?",
+      "a": "Both spaces between the lines count too, so five positions are counted.",
+      "why": "The number counts every line and space from the lower to the higher note, both ends included.",
+      "staff": {
+        "clef": "treble",
+        "measures": [
+          [
+            "E4/h",
+            "B4/h"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "read-staff-intervals-3",
+      "type": "mcq",
+      "q": "What is the number of the interval between the two notes on the staff (counting both notes)?",
+      "staff": {
+        "clef": "treble",
+        "measures": [
+          [
+            "E4/h",
+            "G4/h"
+          ]
+        ]
+      },
+      "options": [
+        "fourth",
+        "third",
+        "fifth",
+        "second"
+      ],
+      "answer": 1,
+      "why": "Count each line and space: E4 (line), F4 (space), G4 (line) is three positions, so a third."
+    },
+    {
+      "id": "read-staff-intervals-4",
+      "type": "mcq",
+      "q": "What is the number of the interval between the two notes on the staff (counting both notes)?",
+      "staff": {
+        "clef": "treble",
+        "measures": [
+          [
+            "G4+D5/w"
+          ]
+        ]
+      },
+      "options": [
+        "fifth",
+        "fourth",
+        "sixth",
+        "third"
+      ],
+      "answer": 0,
+      "why": "G4, A4, B4, C5, D5: five positions, so a fifth."
+    }
+  ],
+  "app_only": true
+}

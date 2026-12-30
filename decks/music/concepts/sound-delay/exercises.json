@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy2_delay",
+    "sy2_delay_sync",
+    "sy2_insert_send"
+  ],
+  "mistake": "More feedback makes the first repeat arrive later.",
+  "animation_todo": "Use a silent impulse timeline. Change delay time, feedback and wet level independently; display the direct path and a shared send path.",
+  "exercises": [
+    {
+      "id": "sound-delay-1",
+      "type": "mcq",
+      "q": "The repeat spacing is right, but repeats persist too long. Which control directly addresses that?",
+      "options": [
+        "Lower feedback",
+        "Longer delay time",
+        "Pan"
+      ],
+      "answer": 0,
+      "why": "Feedback governs recirculation; delay time governs spacing."
+    },
+    {
+      "id": "sound-delay-2",
+      "type": "qa",
+      "q": "What does a tempo-synced delay lock to that a freely set millisecond delay does not automatically follow?",
+      "a": "Its interval follows a chosen division of the tempo grid.",
+      "why": "Delay time sets repeat spacing; feedback sets how repeats continue."
+    },
+    {
+      "id": "sound-delay-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Increasing wet level necessarily increases the number of recirculated repeats.",
+        "A tempo-synced delay expresses time relative to the tempo grid.",
+        "Delay time sets repeat spacing; feedback sets how repeats continue."
+      ],
+      "wrong": 0,
+      "why": "Wet level changes the audible effect contribution; feedback controls recirculation in a conventional delay."
+    }
+  ]
+}

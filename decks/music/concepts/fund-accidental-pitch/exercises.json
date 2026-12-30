@@ -1,0 +1,50 @@
+{
+  "format": "text/1",
+  "sources": [
+    "pk_sharps_flats",
+    "pk_naturals"
+  ],
+  "mistake": "A sharp does not always mean a black key. E♯ is the white key F.",
+  "animation_todo": "Apply sharp, flat and natural to E and B; show that an accidental can land on a white key.",
+  "exercises": [
+    {
+      "id": "fund-accidental-pitch-1",
+      "type": "qa",
+      "q": "A natural sign is placed before a B♭. Which note sounds?",
+      "a": "B, the white key a semitone above B♭.",
+      "why": "The natural cancels the flat, so B♭ rises a semitone to B."
+    },
+    {
+      "id": "fund-accidental-pitch-2",
+      "type": "mcq",
+      "q": "A note is marked F♯. What does a natural sign ♮ on it do?",
+      "options": [
+        "Returns it to F",
+        "Raises it by a semitone",
+        "Lowers it by a semitone to F♭",
+        "Does nothing"
+      ],
+      "answer": 0,
+      "why": "A natural cancels the sharp, so F♯ becomes F, a semitone lower."
+    },
+    {
+      "id": "fund-accidental-pitch-3",
+      "type": "multi_select",
+      "q": "Which of these are natural notes (white keys)? Select all.",
+      "options": [
+        "A",
+        "C♯",
+        "E",
+        "B♭",
+        "G",
+        "F♯"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "why": "Naturals are the seven white keys: A, E and G. C♯, B♭ and F♯ are black keys."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "format": "text/1",
+  "sources": [
+    "pk_octave_numbers",
+    "pk_octave_numbers_software"
+  ],
+  "mistake": "The octave number changes at C, not A; B3 is followed by C4.",
+  "animation_todo": "Move across B3–C4 and toggle between octave-label conventions while keeping the MIDI note fixed.",
+  "exercises": [
+    {
+      "id": "fund-octave-labels-1",
+      "type": "mcq",
+      "q": "Which note is the same key as B♯3?",
+      "options": [
+        "C4",
+        "C3",
+        "A♯3",
+        "B4"
+      ],
+      "answer": 0,
+      "why": "B♯ is one semitone above B, which is C. The octave number follows the letter, so B♯3 is the key called C4."
+    },
+    {
+      "id": "fund-octave-labels-2",
+      "type": "mcq",
+      "q": "One program labels MIDI note 60 as C3 and another labels MIDI note 60 as C5. How do the two keys sound?",
+      "options": [
+        "Identical; only the label differs",
+        "The C5 key sounds two octaves higher",
+        "The C3 key sounds two octaves lower",
+        "One program is tuned wrongly"
+      ],
+      "answer": 0,
+      "why": "MIDI note 60 is the same pitch in every program. Only the octave number in its name changes."
+    },
+    {
+      "id": "fund-octave-labels-3",
+      "type": "qa",
+      "q": "A4 is 440 Hz. What is the frequency of A2?",
+      "why": "A2 is two octaves below A4: 440 ÷ 2 = 220, then 220 ÷ 2 = 110.",
+      "a": "110 Hz"
+    },
+    {
+      "id": "fund-octave-labels-4",
+      "type": "qa",
+      "q": "In scientific pitch notation, MIDI note 60 is C4. What MIDI number is C5?",
+      "why": "C5 is one octave above C4: 60 + 12 = 72.",
+      "a": "72 MIDI note"
+    }
+  ]
+}

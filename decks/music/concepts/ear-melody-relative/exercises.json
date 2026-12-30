@@ -1,0 +1,622 @@
+{
+  "format": "text/1",
+  "sources": [
+    "esg_back_longer"
+  ],
+  "mistake": "A list of pitch offsets is the same thing as successive intervals.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating transcribe a longer relative pattern. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "id": "ear-melody-relative-1",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.2
+      },
+      "q": "Listen to the pattern. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, +2, +4, +5",
+      "why": "Each offset is measured from the first pitch, not from the note immediately before it.",
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ],
+        "dur": 0.65,
+        "gap": 0.2
+      }
+    },
+    {
+      "id": "ear-melody-relative-2",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.2
+      },
+      "q": "Listen to the pattern. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, +2, +4, +2",
+      "why": "Each offset is measured from the first pitch, not from the note immediately before it.",
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ]
+        ],
+        "dur": 0.65,
+        "gap": 0.2
+      }
+    },
+    {
+      "id": "ear-melody-relative-3",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -2
+          ],
+          [
+            -4
+          ],
+          [
+            -5
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.2
+      },
+      "q": "Listen to the pattern. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, -2, -4, -5",
+      "why": "Each offset is measured from the first pitch, not from the note immediately before it.",
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -2
+          ],
+          [
+            -4
+          ],
+          [
+            -5
+          ]
+        ],
+        "dur": 0.65,
+        "gap": 0.2
+      }
+    },
+    {
+      "id": "ear-melody-relative-4",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.2
+      },
+      "q": "Listen to the pattern. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, +2, +4, +5, +7",
+      "why": "Each offset is measured from the first pitch, not from the note immediately before it.",
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ]
+        ],
+        "dur": 0.65,
+        "gap": 0.2
+      }
+    },
+    {
+      "id": "ear-melody-relative-5",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            4
+          ],
+          [
+            7
+          ],
+          [
+            4
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.2
+      },
+      "q": "Listen to the pattern. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, +4, +7, +4",
+      "why": "Each offset is measured from the first pitch, not from the note immediately before it.",
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            4
+          ],
+          [
+            7
+          ],
+          [
+            4
+          ]
+        ],
+        "dur": 0.65,
+        "gap": 0.2
+      }
+    },
+    {
+      "id": "ear-melody-relative-6",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            -2
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.2
+      },
+      "q": "Listen to the pattern. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, +2, 0, -2",
+      "why": "Each offset is measured from the first pitch, not from the note immediately before it.",
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            -2
+          ]
+        ],
+        "dur": 0.65,
+        "gap": 0.2
+      }
+    },
+    {
+      "id": "ear-melody-relative-7",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.2
+      },
+      "q": "Listen to the pattern. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, +2, +4, +7",
+      "why": "Each offset is measured from the first pitch, not from the note immediately before it.",
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            7
+          ]
+        ],
+        "dur": 0.65,
+        "gap": 0.2
+      }
+    },
+    {
+      "id": "ear-melody-relative-8",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            4
+          ],
+          [
+            7
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.2
+      },
+      "q": "Listen to the pattern. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, +4, +7, +12",
+      "why": "Each offset is measured from the first pitch, not from the note immediately before it.",
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            4
+          ],
+          [
+            7
+          ],
+          [
+            12
+          ]
+        ],
+        "dur": 0.65,
+        "gap": 0.2
+      }
+    },
+    {
+      "id": "ear-melody-relative-9",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            4
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.2
+      },
+      "q": "Listen to the pattern. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, +7, +5, +4",
+      "why": "Each offset is measured from the first pitch, not from the note immediately before it.",
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            4
+          ]
+        ],
+        "dur": 0.65,
+        "gap": 0.2
+      }
+    },
+    {
+      "id": "ear-melody-relative-10",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            4
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.2
+      },
+      "q": "Listen to the pattern. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, +2, +4, +5, +4",
+      "why": "Each offset is measured from the first pitch, not from the note immediately before it.",
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            4
+          ]
+        ],
+        "dur": 0.65,
+        "gap": 0.2
+      }
+    },
+    {
+      "id": "ear-melody-relative-11",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            4
+          ],
+          [
+            7
+          ],
+          [
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.2
+      },
+      "q": "Listen to the pattern. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, +4, +7, +4, 0",
+      "why": "Each offset is measured from the first pitch, not from the note immediately before it.",
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            4
+          ],
+          [
+            7
+          ],
+          [
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "dur": 0.65,
+        "gap": 0.2
+      }
+    },
+    {
+      "id": "ear-melody-relative-12",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.2
+      },
+      "q": "Listen to the pattern. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, +2, +3, +2, 0",
+      "why": "Each offset is measured from the first pitch, not from the note immediately before it.",
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "dur": 0.65,
+        "gap": 0.2
+      }
+    }
+  ]
+}

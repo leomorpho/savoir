@@ -1,0 +1,211 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ech_seventh_all"
+  ],
+  "mistake": "A single impression of tension uniquely names a seventh chord.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating identify five seventh-chord qualities. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Which chord do you hear?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.5,
+        "gap": 0.2
+      },
+      "options": [
+        "Half-diminished 7th chord",
+        "Diminished 7th chord",
+        "Minor 7th chord",
+        "Major 7th chord",
+        "Dominant 7th chord"
+      ],
+      "answer": 2,
+      "why": "Minor 7th: a minor third over a steady fifth with a minor seventh; soft and mellow, where the half-diminished lowers the fifth.",
+      "explanations": [
+        "Half-diminished 7th chord would put its fifth 1 semitone lower than this chord does. It would sound dark and tense, yet soft.",
+        "Diminished 7th chord would put its fifth 1 semitone lower and its seventh 1 semitone lower than this chord does. It would sound tense and symmetrical, with no clear home note.",
+        "Minor 7th chord: its notes sit 3, 7 and 10 semitones above the root, so it sounds soft and mellow.",
+        "Major 7th chord would put its third 1 semitone higher and its seventh 1 semitone higher than this chord does. It would sound bright and dreamy, with a gentle sharp edge.",
+        "Dominant 7th chord would put its third 1 semitone higher than this chord does. It would sound bluesy and restless, pulling onward."
+      ],
+      "id": "ear-chord-seventh-types-1"
+    },
+    {
+      "type": "mcq",
+      "q": "The notes sound together. Which chord is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.2,
+        "gap": 0.2
+      },
+      "options": [
+        "Major 7th chord",
+        "Diminished 7th chord",
+        "Half-diminished 7th chord",
+        "Dominant 7th chord",
+        "Minor 7th chord"
+      ],
+      "answer": 0,
+      "why": "Major 7th: a major third and a seventh only 1 semitone under the octave; bright and dreamy where the other four are bluesy, mellow or tense.",
+      "explanations": [
+        "Major 7th chord: its notes sit 4, 7 and 11 semitones above the root, so it sounds bright and dreamy, with a gentle sharp edge.",
+        "Diminished 7th chord would put its third 1 semitone lower and its fifth 1 semitone lower than this chord does. It would sound tense and symmetrical, with no clear home note.",
+        "Half-diminished 7th chord would put its third 1 semitone lower and its fifth 1 semitone lower than this chord does. It would sound dark and tense, yet soft.",
+        "Dominant 7th chord would put its seventh 1 semitone lower than this chord does. It would sound bluesy and restless, pulling onward.",
+        "Minor 7th chord would put its third 1 semitone lower and its seventh 1 semitone lower than this chord does. It would sound soft and mellow."
+      ],
+      "id": "ear-chord-seventh-types-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Which kind of chord is this?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.8,
+        "gap": 0.2
+      },
+      "options": [
+        "Major 7th chord",
+        "Diminished 7th chord",
+        "Half-diminished 7th chord",
+        "Minor 7th chord",
+        "Dominant 7th chord"
+      ],
+      "answer": 4,
+      "why": "Dominant 7th: a major third with a seventh 2 semitones under the octave; bluesy and restless, where the major 7th floats.",
+      "explanations": [
+        "Major 7th chord would put its seventh 1 semitone higher than this chord does. It would sound bright and dreamy, with a gentle sharp edge.",
+        "Diminished 7th chord would put its third 1 semitone lower and its fifth 1 semitone lower than this chord does. It would sound tense and symmetrical, with no clear home note.",
+        "Half-diminished 7th chord would put its third 1 semitone lower and its fifth 1 semitone lower than this chord does. It would sound dark and tense, yet soft.",
+        "Minor 7th chord would put its third 1 semitone lower than this chord does. It would sound soft and mellow.",
+        "Dominant 7th chord: its notes sit 4, 7 and 10 semitones above the root, so it sounds bluesy and restless, pulling onward."
+      ],
+      "id": "ear-chord-seventh-types-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the notes sounding together. Which chord is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            6,
+            9
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4,
+        "gap": 0.2
+      },
+      "options": [
+        "Major 7th chord",
+        "Diminished 7th chord",
+        "Minor 7th chord",
+        "Half-diminished 7th chord",
+        "Dominant 7th chord"
+      ],
+      "answer": 1,
+      "why": "Diminished 7th: three equal minor thirds (0, 3, 6, 9); the most tense and symmetrical, with no firm root.",
+      "explanations": [
+        "Major 7th chord would put its third 1 semitone higher and its fifth 1 semitone higher than this chord does. It would sound bright and dreamy, with a gentle sharp edge.",
+        "Diminished 7th chord: its notes sit 3, 6 and 9 semitones above the root, so it sounds tense and symmetrical, with no clear home note.",
+        "Minor 7th chord would put its fifth 1 semitone higher and its seventh 1 semitone higher than this chord does. It would sound soft and mellow.",
+        "Half-diminished 7th chord would put its seventh 1 semitone higher than this chord does. It would sound dark and tense, yet soft.",
+        "Dominant 7th chord would put its third 1 semitone higher and its fifth 1 semitone higher than this chord does. It would sound bluesy and restless, pulling onward."
+      ],
+      "id": "ear-chord-seventh-types-4"
+    },
+    {
+      "type": "mcq",
+      "q": "The notes of a chord play one after another, low to high. Which chord is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            6
+          ],
+          [
+            10
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.5,
+        "gap": 0.08
+      },
+      "options": [
+        "Diminished 7th chord",
+        "Half-diminished 7th chord",
+        "Minor 7th chord",
+        "Dominant 7th chord",
+        "Major 7th chord"
+      ],
+      "answer": 1,
+      "why": "Half-diminished 7th: minor third, lowered fifth (6) and minor seventh (10); dark and tense, but softer than the diminished 7th with its top note at 9.",
+      "explanations": [
+        "Diminished 7th chord would put its seventh 1 semitone lower than this chord does. It would sound tense and symmetrical, with no clear home note.",
+        "Half-diminished 7th chord: its notes sit 3, 6 and 10 semitones above the root, so it sounds dark and tense, yet soft.",
+        "Minor 7th chord would put its fifth 1 semitone higher than this chord does. It would sound soft and mellow.",
+        "Dominant 7th chord would put its third 1 semitone higher and its fifth 1 semitone higher than this chord does. It would sound bluesy and restless, pulling onward.",
+        "Major 7th chord would put its third 1 semitone higher and its fifth 1 semitone higher than this chord does. It would sound bright and dreamy, with a gentle sharp edge."
+      ],
+      "id": "ear-chord-seventh-types-5"
+    }
+  ]
+}

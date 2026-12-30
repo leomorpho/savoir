@@ -1,0 +1,58 @@
+{
+  "format": "text/1",
+  "sources": [
+    "pk_keyboard_layout",
+    "pk_find_c_and_f"
+  ],
+  "mistake": "Adjacent white keys are not always a whole tone apart; E–F and B–C are semitones.",
+  "animation_todo": "Slide a marker across adjacent black and white keys; switch the starting key between E and C and retain a one-semitone step.",
+  "exercises": [
+    {
+      "id": "fund-keyboard-steps-1",
+      "type": "qa",
+      "q": "A keyboard has 49 keys and starts and ends on a C. How many octaves does it span?",
+      "why": "49 keys give 48 steps between the first and last key. 48 ÷ 12 = 4 octaves.",
+      "a": "4 octaves"
+    },
+    {
+      "id": "fund-keyboard-steps-2",
+      "type": "multi_select",
+      "q": "Which white keys have a black key on both sides? Select all.",
+      "options": [
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "A",
+        "B"
+      ],
+      "answers": [
+        1,
+        4,
+        5
+      ],
+      "why": "D sits inside the group of two. G and A sit inside the group of three. C, E, F and B each lie at the edge of a group."
+    },
+    {
+      "id": "fund-keyboard-steps-3",
+      "type": "mcq",
+      "q": "On a keyboard, you move from a key to its right-hand neighbour, whether black or white. How far does the pitch rise?",
+      "options": [
+        "One semitone",
+        "One whole tone",
+        "One octave",
+        "It depends on the colour"
+      ],
+      "answer": 0,
+      "why": "Every neighbouring key is one semitone apart, so counting keys counts semitones."
+    },
+    {
+      "id": "fund-keyboard-steps-4",
+      "type": "qa",
+      "q": "How do you find the note F by sight on a keyboard?",
+      "a": "It is the white key just to the left of a group of three black keys.",
+      "why": "The two-black-key group marks C; the three-black-key group marks F."
+    }
+  ]
+}

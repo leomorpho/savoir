@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy2_compression",
+    "sy2_comp_thr_ratio",
+    "sy2_lufs"
+  ],
+  "mistake": "Compression is just an automatic volume increase.",
+  "animation_todo": "Show a silent input-output curve and a level envelope. Vary threshold and ratio with makeup gain off, then enable matched-level comparison.",
+  "exercises": [
+    {
+      "id": "sound-compression-1",
+      "type": "mcq",
+      "q": "A compressor reduces peaks with makeup gain off. Which description fits ordinary downward compression?",
+      "options": [
+        "It turns down above-threshold material",
+        "It raises all material equally",
+        "It must raise pitch"
+      ],
+      "answer": 0,
+      "why": "Gain reduction is distinct from any later makeup gain."
+    },
+    {
+      "id": "sound-compression-2",
+      "type": "qa",
+      "q": "What differs between lowering threshold and increasing ratio?",
+      "a": "Lowering threshold makes more signal eligible for reduction; increasing ratio restrains above-threshold growth more strongly.",
+      "why": "A compressor reduces gain according to a detector; it does not simply make everything louder."
+    },
+    {
+      "id": "sound-compression-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "A compressor reduces gain according to a detector; it does not simply make everything louder.",
+        "The louder compressed version necessarily has better dynamics.",
+        "Threshold decides where reduction begins; ratio determines how strongly output growth is restrained above it."
+      ],
+      "wrong": 1,
+      "why": "Match listening levels first; added gain can bias the comparison without demonstrating a useful dynamic change."
+    }
+  ]
+}

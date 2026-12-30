@@ -1,0 +1,60 @@
+{
+  "format": "text/1",
+  "mistake": "All non-chord tones reached on the beat are suspensions.",
+  "animation_todo": "Change approach, departure and accent of one non-chord event. Show which combination matches the stated appoggiatura or escape-tone definition.",
+  "sources": [
+    "ml2_appoggiatura",
+    "ml2_escape",
+    "ml2_label_nct"
+  ],
+  "exercises": [
+    {
+      "id": "comp-accented-tension-1",
+      "type": "mcq",
+      "q": "An accented dissonance is newly reached by leap and resolves by step. Under this convention, what is it?",
+      "why": "The accented leap into dissonance and stepwise resolution match the appoggiatura convention stated in this lesson.",
+      "options": [
+        "A prepared suspension.",
+        "An appoggiatura.",
+        "A weak-beat passing tone."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "comp-accented-tension-2",
+      "type": "qa",
+      "q": "A proposed escape tone steps in and continues by step in the same direction. What fails?",
+      "a": "Its departure must be a leap in the opposite direction.",
+      "why": "An escape tone changes direction with a leap away; continued stepwise motion describes a different path."
+    },
+    {
+      "id": "comp-accented-tension-3",
+      "type": "qa",
+      "q": "Why is chord membership alone insufficient to label a non-chord tone?",
+      "a": "Its surrounding motion, timing and preparation distinguish its function.",
+      "why": "The same non-chord pitch can be passing, neighbouring, held or accented depending on how the line reaches and leaves it."
+    }
+  ],
+  "source_exercises": [
+    "app-staff",
+    "app-audio",
+    "app-vs-pass",
+    "app-effect",
+    "esc-staff",
+    "esc-audio",
+    "esc-sort",
+    "esc-rule",
+    "nct-01",
+    "nct-02",
+    "nct-03",
+    "nct-04",
+    "nct-05",
+    "nct-06",
+    "nct-07",
+    "nct-08",
+    "nct-09",
+    "nct-10",
+    "nct-11",
+    "nct-12"
+  ]
+}

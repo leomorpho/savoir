@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ot_raga",
+    "ot_gamaka",
+    "ot_sargam_shruti"
+  ],
+  "mistake": "Any phrase using the listed notes automatically realizes the raga.",
+  "animation_todo": "Show two silent abstract contour paths using the same labeled pitch collection. Change allowed direction, emphasis and continuous pitch treatment without presenting a repertoire phrase.",
+  "exercises": [
+    {
+      "id": "style-raga-framework-1",
+      "type": "mcq",
+      "q": "Two examples use the same note collection but different characteristic motion. Must they represent the same raga?",
+      "options": [
+        "No, motion and treatment also matter",
+        "Only if their instruments match",
+        "Yes, the set decides everything"
+      ],
+      "answer": 0,
+      "why": "A raga is a melodic framework richer than an unordered pitch set."
+    },
+    {
+      "id": "style-raga-framework-2",
+      "type": "qa",
+      "q": "What does choosing Sa establish?",
+      "a": "It establishes the performance’s reference pitch; the relative note relationships are understood from that reference.",
+      "why": "A raga’s identity includes characteristic motion and pitch treatment, not just permitted notes."
+    },
+    {
+      "id": "style-raga-framework-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "An ornament can always be removed without changing a raga’s identity.",
+        "In Indian classical practice, Sa is a chosen reference pitch rather than one permanently fixed concert frequency.",
+        "A raga’s identity includes characteristic motion and pitch treatment, not just permitted notes."
+      ],
+      "wrong": 0,
+      "why": "Characteristic pitch treatment can be structurally important; its role depends on the raga and tradition."
+    }
+  ]
+}

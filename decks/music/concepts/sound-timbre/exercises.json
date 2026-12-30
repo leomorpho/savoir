@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ac_overtones_timbre",
+    "ac_formants"
+  ],
+  "mistake": "Timbre is completely specified by pitch or by one frozen spectrum.",
+  "animation_todo": "Use silent spectrum snapshots and amplitude envelopes. Keep pitch fixed while changing upper-partial strengths, attack time and resonant bands independently.",
+  "exercises": [
+    {
+      "id": "sound-timbre-1",
+      "type": "mcq",
+      "q": "Two matched-level tones share a fundamental but have different attacks. Can their timbres differ?",
+      "options": [
+        "Yes, their time shapes differ",
+        "Only if one is in another key",
+        "No, only pitch matters"
+      ],
+      "answer": 0,
+      "why": "The onset and decay contribute to timbre alongside the spectrum."
+    },
+    {
+      "id": "sound-timbre-2",
+      "type": "qa",
+      "q": "A singer changes vowel while holding pitch. What can change in the spectrum?",
+      "a": "The resonant bands, or formants, change which harmonics are emphasized while the fundamental can stay fixed.",
+      "why": "Timbre depends on both the spectrum and how a sound changes through time."
+    },
+    {
+      "id": "sound-timbre-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "A brighter sound must have a higher fundamental.",
+        "A spectrum shows the strengths of frequency components.",
+        "Timbre depends on both the spectrum and how a sound changes through time."
+      ],
+      "wrong": 0,
+      "why": "It may simply have stronger upper-frequency components at the same fundamental."
+    }
+  ]
+}

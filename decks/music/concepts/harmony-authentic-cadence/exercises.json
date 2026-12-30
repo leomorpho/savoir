@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "dh_pac",
+    "dh_iac"
+  ],
+  "mistake": "Every V–I ending is a perfect authentic cadence.",
+  "animation_todo": "Change final soprano between tonic and third, then change bass inversion; show which PAC conditions remain satisfied.",
+  "exercises": [
+    {
+      "id": "harmony-authentic-cadence-1",
+      "type": "qa",
+      "q": "A phrase ends root-position G–C with E on top of C. PAC or IAC?",
+      "a": "IAC. The final top voice is not tonic.",
+      "why": "The final third E prevents the strict top-voice condition for a PAC."
+    },
+    {
+      "id": "harmony-authentic-cadence-2",
+      "type": "qa",
+      "q": "What final top note is required for a PAC in D major?",
+      "a": "D, the tonic.",
+      "why": "The required final top pitch is the key’s tonic, not the third or fifth."
+    },
+    {
+      "id": "harmony-authentic-cadence-3",
+      "type": "qa",
+      "q": "A C-major phrase ends G/B to C with C on top. Is this a strict PAC?",
+      "a": "No. The dominant is inverted.",
+      "why": "A PAC requires root position in both V and I as well as tonic in the final top voice."
+    }
+  ]
+}

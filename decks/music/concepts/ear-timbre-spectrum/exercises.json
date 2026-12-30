@@ -1,0 +1,1613 @@
+{
+  "format": "text/1",
+  "sources": [
+    "etf_wave_four",
+    "etf_wave_sine_saw",
+    "etf_wave_square_saw",
+    "etf_eq_low_high",
+    "etf_eq_four_bands",
+    "etf_eq_boost_cut",
+    "etf_filter_open_closed",
+    "etf_filter_sweep"
+  ],
+  "mistake": "A brighter tone must have a higher pitch.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear waveform and spectral balance. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A synth plays a short phrase on one raw waveform. Which one is it?",
+      "audio": "_music_e18_w4_01.mp3",
+      "options": [
+        "Triangle wave",
+        "Square wave",
+        "Sawtooth wave",
+        "Sine wave"
+      ],
+      "answer": 0,
+      "why": "Rank them by brightness: sine, then triangle, then square, then sawtooth. Square and triangle share a hollow quality; sine and sawtooth do not.",
+      "explanations": [
+        "Triangle wave. A triangle has odd harmonics that fade very fast: soft with a faint hollow edge.",
+        "Square wave would sound hollow and reedy. This clip sounds soft with a faint hollow edge.",
+        "Sawtooth wave would sound bright and buzzy. This clip sounds soft with a faint hollow edge.",
+        "Sine wave would sound plain, round and smooth. This clip sounds soft with a faint hollow edge."
+      ],
+      "id": "ear-timbre-spectrum-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the four basic waveforms do you hear?",
+      "audio": "_music_e18_w4_02.mp3",
+      "options": [
+        "Triangle wave",
+        "Sine wave",
+        "Square wave",
+        "Sawtooth wave"
+      ],
+      "answer": 1,
+      "why": "Rank them by brightness: sine, then triangle, then square, then sawtooth. Square and triangle share a hollow quality; sine and sawtooth do not.",
+      "explanations": [
+        "Triangle wave would sound soft with a faint hollow edge. This clip sounds plain, round and smooth.",
+        "Sine wave. A sine wave is the base alone: plain, round, smooth.",
+        "Square wave would sound hollow and reedy. This clip sounds plain, round and smooth.",
+        "Sawtooth wave would sound bright and buzzy. This clip sounds plain, round and smooth."
+      ],
+      "id": "ear-timbre-spectrum-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the four notes. Which oscillator waveform is it?",
+      "audio": "_music_e18_w4_03.mp3",
+      "options": [
+        "Sine wave",
+        "Sawtooth wave",
+        "Triangle wave",
+        "Square wave"
+      ],
+      "answer": 2,
+      "why": "Rank them by brightness: sine, then triangle, then square, then sawtooth. Square and triangle share a hollow quality; sine and sawtooth do not.",
+      "explanations": [
+        "Sine wave would sound plain, round and smooth. This clip sounds soft with a faint hollow edge.",
+        "Sawtooth wave would sound bright and buzzy. This clip sounds soft with a faint hollow edge.",
+        "Triangle wave. A triangle has odd harmonics that fade very fast: soft with a faint hollow edge.",
+        "Square wave would sound hollow and reedy. This clip sounds soft with a faint hollow edge."
+      ],
+      "id": "ear-timbre-spectrum-3"
+    },
+    {
+      "type": "mcq",
+      "q": "One oscillator plays this melody with no filter. Which waveform is it?",
+      "audio": "_music_e18_w4_04.mp3",
+      "options": [
+        "Sawtooth wave",
+        "Triangle wave",
+        "Sine wave",
+        "Square wave"
+      ],
+      "answer": 3,
+      "why": "Rank them by brightness: sine, then triangle, then square, then sawtooth. Square and triangle share a hollow quality; sine and sawtooth do not.",
+      "explanations": [
+        "Sawtooth wave would sound bright and buzzy. This clip sounds hollow and reedy.",
+        "Triangle wave would sound soft with a faint hollow edge. This clip sounds hollow and reedy.",
+        "Sine wave would sound plain, round and smooth. This clip sounds hollow and reedy.",
+        "Square wave. A square wave has odd harmonics that fade slowly: hollow and reedy."
+      ],
+      "id": "ear-timbre-spectrum-4"
+    },
+    {
+      "type": "mcq",
+      "q": "Name the raw waveform.",
+      "audio": "_music_e18_w4_05.mp3",
+      "options": [
+        "Sawtooth wave",
+        "Triangle wave",
+        "Square wave",
+        "Sine wave"
+      ],
+      "answer": 0,
+      "why": "Rank them by brightness: sine, then triangle, then square, then sawtooth. Square and triangle share a hollow quality; sine and sawtooth do not.",
+      "explanations": [
+        "Sawtooth wave. A sawtooth has every harmonic fading slowly: bright and buzzy.",
+        "Triangle wave would sound soft with a faint hollow edge. This clip sounds bright and buzzy.",
+        "Square wave would sound hollow and reedy. This clip sounds bright and buzzy.",
+        "Sine wave would sound plain, round and smooth. This clip sounds bright and buzzy."
+      ],
+      "id": "ear-timbre-spectrum-5"
+    },
+    {
+      "type": "mcq",
+      "q": "A synth plays a short phrase on one raw waveform. Which one is it?",
+      "audio": "_music_e18_w4_06.mp3",
+      "options": [
+        "Sine wave",
+        "Triangle wave",
+        "Sawtooth wave",
+        "Square wave"
+      ],
+      "answer": 3,
+      "why": "Rank them by brightness: sine, then triangle, then square, then sawtooth. Square and triangle share a hollow quality; sine and sawtooth do not.",
+      "explanations": [
+        "Sine wave would sound plain, round and smooth. This clip sounds hollow and reedy.",
+        "Triangle wave would sound soft with a faint hollow edge. This clip sounds hollow and reedy.",
+        "Sawtooth wave would sound bright and buzzy. This clip sounds hollow and reedy.",
+        "Square wave. A square wave has odd harmonics that fade slowly: hollow and reedy."
+      ],
+      "id": "ear-timbre-spectrum-6"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the four basic waveforms do you hear?",
+      "audio": "_music_e18_w4_07.mp3",
+      "options": [
+        "Sawtooth wave",
+        "Triangle wave",
+        "Square wave",
+        "Sine wave"
+      ],
+      "answer": 0,
+      "why": "Rank them by brightness: sine, then triangle, then square, then sawtooth. Square and triangle share a hollow quality; sine and sawtooth do not.",
+      "explanations": [
+        "Sawtooth wave. A sawtooth has every harmonic fading slowly: bright and buzzy.",
+        "Triangle wave would sound soft with a faint hollow edge. This clip sounds bright and buzzy.",
+        "Square wave would sound hollow and reedy. This clip sounds bright and buzzy.",
+        "Sine wave would sound plain, round and smooth. This clip sounds bright and buzzy."
+      ],
+      "id": "ear-timbre-spectrum-7"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the four notes. Which oscillator waveform is it?",
+      "audio": "_music_e18_w4_08.mp3",
+      "options": [
+        "Sawtooth wave",
+        "Sine wave",
+        "Square wave",
+        "Triangle wave"
+      ],
+      "answer": 1,
+      "why": "Rank them by brightness: sine, then triangle, then square, then sawtooth. Square and triangle share a hollow quality; sine and sawtooth do not.",
+      "explanations": [
+        "Sawtooth wave would sound bright and buzzy. This clip sounds plain, round and smooth.",
+        "Sine wave. A sine wave is the base alone: plain, round, smooth.",
+        "Square wave would sound hollow and reedy. This clip sounds plain, round and smooth.",
+        "Triangle wave would sound soft with a faint hollow edge. This clip sounds plain, round and smooth."
+      ],
+      "id": "ear-timbre-spectrum-8"
+    },
+    {
+      "type": "mcq",
+      "q": "One oscillator plays this melody with no filter. Which waveform is it?",
+      "audio": "_music_e18_w4_09.mp3",
+      "options": [
+        "Square wave",
+        "Triangle wave",
+        "Sawtooth wave",
+        "Sine wave"
+      ],
+      "answer": 2,
+      "why": "Rank them by brightness: sine, then triangle, then square, then sawtooth. Square and triangle share a hollow quality; sine and sawtooth do not.",
+      "explanations": [
+        "Square wave would sound hollow and reedy. This clip sounds bright and buzzy.",
+        "Triangle wave would sound soft with a faint hollow edge. This clip sounds bright and buzzy.",
+        "Sawtooth wave. A sawtooth has every harmonic fading slowly: bright and buzzy.",
+        "Sine wave would sound plain, round and smooth. This clip sounds bright and buzzy."
+      ],
+      "id": "ear-timbre-spectrum-9"
+    },
+    {
+      "type": "mcq",
+      "q": "Name the raw waveform.",
+      "audio": "_music_e18_w4_10.mp3",
+      "options": [
+        "Square wave",
+        "Sawtooth wave",
+        "Sine wave",
+        "Triangle wave"
+      ],
+      "answer": 3,
+      "why": "Rank them by brightness: sine, then triangle, then square, then sawtooth. Square and triangle share a hollow quality; sine and sawtooth do not.",
+      "explanations": [
+        "Square wave would sound hollow and reedy. This clip sounds soft with a faint hollow edge.",
+        "Sawtooth wave would sound bright and buzzy. This clip sounds soft with a faint hollow edge.",
+        "Sine wave would sound plain, round and smooth. This clip sounds soft with a faint hollow edge.",
+        "Triangle wave. A triangle has odd harmonics that fade very fast: soft with a faint hollow edge."
+      ],
+      "id": "ear-timbre-spectrum-10"
+    },
+    {
+      "type": "mcq",
+      "q": "A synth plays a short phrase on one raw waveform. Which one is it?",
+      "audio": "_music_e18_w4_11.mp3",
+      "options": [
+        "Square wave",
+        "Triangle wave",
+        "Sine wave",
+        "Sawtooth wave"
+      ],
+      "answer": 2,
+      "why": "Rank them by brightness: sine, then triangle, then square, then sawtooth. Square and triangle share a hollow quality; sine and sawtooth do not.",
+      "explanations": [
+        "Square wave would sound hollow and reedy. This clip sounds plain, round and smooth.",
+        "Triangle wave would sound soft with a faint hollow edge. This clip sounds plain, round and smooth.",
+        "Sine wave. A sine wave is the base alone: plain, round, smooth.",
+        "Sawtooth wave would sound bright and buzzy. This clip sounds plain, round and smooth."
+      ],
+      "id": "ear-timbre-spectrum-11"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the four basic waveforms do you hear?",
+      "audio": "_music_e18_w4_12.mp3",
+      "options": [
+        "Sine wave",
+        "Square wave",
+        "Sawtooth wave",
+        "Triangle wave"
+      ],
+      "answer": 1,
+      "why": "Rank them by brightness: sine, then triangle, then square, then sawtooth. Square and triangle share a hollow quality; sine and sawtooth do not.",
+      "explanations": [
+        "Sine wave would sound plain, round and smooth. This clip sounds hollow and reedy.",
+        "Square wave. A square wave has odd harmonics that fade slowly: hollow and reedy.",
+        "Sawtooth wave would sound bright and buzzy. This clip sounds hollow and reedy.",
+        "Triangle wave would sound soft with a faint hollow edge. This clip sounds hollow and reedy."
+      ],
+      "id": "ear-timbre-spectrum-12"
+    },
+    {
+      "type": "mcq",
+      "q": "A synth plays a short phrase. Which waveform is it?",
+      "audio": "_music_e18_wsa_01.mp3",
+      "options": [
+        "Square wave",
+        "Sawtooth wave",
+        "Sine wave"
+      ],
+      "answer": 1,
+      "why": "Listen for overtones. A sine has none and sounds like a soft whistle; a sawtooth is full of them and buzzes. A square sits between, hollow rather than buzzy.",
+      "explanations": [
+        "Square wave would sound hollow and reedy. This clip sounds bright and buzzy.",
+        "Sawtooth wave. A sawtooth contains every harmonic, each weaker than the last, so it sounds bright and buzzy.",
+        "Sine wave would sound plain, round and smooth. This clip sounds bright and buzzy."
+      ],
+      "id": "ear-timbre-spectrum-13"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the four notes. Which oscillator waveform makes this sound?",
+      "audio": "_music_e18_wsa_02.mp3",
+      "options": [
+        "Sawtooth wave",
+        "Square wave",
+        "Sine wave"
+      ],
+      "answer": 2,
+      "why": "Listen for overtones. A sine has none and sounds like a soft whistle; a sawtooth is full of them and buzzes. A square sits between, hollow rather than buzzy.",
+      "explanations": [
+        "Sawtooth wave would sound bright and buzzy. This clip sounds plain, round and smooth.",
+        "Square wave would sound hollow and reedy. This clip sounds plain, round and smooth.",
+        "Sine wave. A sine wave is the base frequency alone, with no harmonics, so it sounds plain, round and smooth."
+      ],
+      "id": "ear-timbre-spectrum-14"
+    },
+    {
+      "type": "mcq",
+      "q": "A single oscillator plays a short melody. Which waveform is it?",
+      "audio": "_music_e18_wsa_03.mp3",
+      "options": [
+        "Sine wave",
+        "Sawtooth wave",
+        "Square wave"
+      ],
+      "answer": 0,
+      "why": "Listen for overtones. A sine has none and sounds like a soft whistle; a sawtooth is full of them and buzzes. A square sits between, hollow rather than buzzy.",
+      "explanations": [
+        "Sine wave. A sine wave is the base frequency alone, with no harmonics, so it sounds plain, round and smooth.",
+        "Sawtooth wave would sound bright and buzzy. This clip sounds plain, round and smooth.",
+        "Square wave would sound hollow and reedy. This clip sounds plain, round and smooth."
+      ],
+      "id": "ear-timbre-spectrum-15"
+    },
+    {
+      "type": "mcq",
+      "q": "Which basic waveform do you hear?",
+      "audio": "_music_e18_wsa_04.mp3",
+      "options": [
+        "Square wave",
+        "Sawtooth wave",
+        "Sine wave"
+      ],
+      "answer": 1,
+      "why": "Listen for overtones. A sine has none and sounds like a soft whistle; a sawtooth is full of them and buzzes. A square sits between, hollow rather than buzzy.",
+      "explanations": [
+        "Square wave would sound hollow and reedy. This clip sounds bright and buzzy.",
+        "Sawtooth wave. A sawtooth contains every harmonic, each weaker than the last, so it sounds bright and buzzy.",
+        "Sine wave would sound plain, round and smooth. This clip sounds bright and buzzy."
+      ],
+      "id": "ear-timbre-spectrum-16"
+    },
+    {
+      "type": "mcq",
+      "q": "This phrase is one raw waveform with nothing added. Which one?",
+      "audio": "_music_e18_wsa_05.mp3",
+      "options": [
+        "Square wave",
+        "Sine wave",
+        "Sawtooth wave"
+      ],
+      "answer": 2,
+      "why": "Listen for overtones. A sine has none and sounds like a soft whistle; a sawtooth is full of them and buzzes. A square sits between, hollow rather than buzzy.",
+      "explanations": [
+        "Square wave would sound hollow and reedy. This clip sounds bright and buzzy.",
+        "Sine wave would sound plain, round and smooth. This clip sounds bright and buzzy.",
+        "Sawtooth wave. A sawtooth contains every harmonic, each weaker than the last, so it sounds bright and buzzy."
+      ],
+      "id": "ear-timbre-spectrum-17"
+    },
+    {
+      "type": "mcq",
+      "q": "A synth plays a short phrase. Which waveform is it?",
+      "audio": "_music_e18_wsa_06.mp3",
+      "options": [
+        "Sine wave",
+        "Sawtooth wave",
+        "Square wave"
+      ],
+      "answer": 0,
+      "why": "Listen for overtones. A sine has none and sounds like a soft whistle; a sawtooth is full of them and buzzes. A square sits between, hollow rather than buzzy.",
+      "explanations": [
+        "Sine wave. A sine wave is the base frequency alone, with no harmonics, so it sounds plain, round and smooth.",
+        "Sawtooth wave would sound bright and buzzy. This clip sounds plain, round and smooth.",
+        "Square wave would sound hollow and reedy. This clip sounds plain, round and smooth."
+      ],
+      "id": "ear-timbre-spectrum-18"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the four notes. Which oscillator waveform makes this sound?",
+      "audio": "_music_e18_wsa_07.mp3",
+      "options": [
+        "Sine wave",
+        "Square wave",
+        "Sawtooth wave"
+      ],
+      "answer": 2,
+      "why": "Listen for overtones. A sine has none and sounds like a soft whistle; a sawtooth is full of them and buzzes. A square sits between, hollow rather than buzzy.",
+      "explanations": [
+        "Sine wave would sound plain, round and smooth. This clip sounds bright and buzzy.",
+        "Square wave would sound hollow and reedy. This clip sounds bright and buzzy.",
+        "Sawtooth wave. A sawtooth contains every harmonic, each weaker than the last, so it sounds bright and buzzy."
+      ],
+      "id": "ear-timbre-spectrum-19"
+    },
+    {
+      "type": "mcq",
+      "q": "A single oscillator plays a short melody. Which waveform is it?",
+      "audio": "_music_e18_wsa_08.mp3",
+      "options": [
+        "Sawtooth wave",
+        "Sine wave",
+        "Square wave"
+      ],
+      "answer": 0,
+      "why": "Listen for overtones. A sine has none and sounds like a soft whistle; a sawtooth is full of them and buzzes. A square sits between, hollow rather than buzzy.",
+      "explanations": [
+        "Sawtooth wave. A sawtooth contains every harmonic, each weaker than the last, so it sounds bright and buzzy.",
+        "Sine wave would sound plain, round and smooth. This clip sounds bright and buzzy.",
+        "Square wave would sound hollow and reedy. This clip sounds bright and buzzy."
+      ],
+      "id": "ear-timbre-spectrum-20"
+    },
+    {
+      "type": "mcq",
+      "q": "Which basic waveform do you hear?",
+      "audio": "_music_e18_wsa_09.mp3",
+      "options": [
+        "Square wave",
+        "Sine wave",
+        "Sawtooth wave"
+      ],
+      "answer": 1,
+      "why": "Listen for overtones. A sine has none and sounds like a soft whistle; a sawtooth is full of them and buzzes. A square sits between, hollow rather than buzzy.",
+      "explanations": [
+        "Square wave would sound hollow and reedy. This clip sounds plain, round and smooth.",
+        "Sine wave. A sine wave is the base frequency alone, with no harmonics, so it sounds plain, round and smooth.",
+        "Sawtooth wave would sound bright and buzzy. This clip sounds plain, round and smooth."
+      ],
+      "id": "ear-timbre-spectrum-21"
+    },
+    {
+      "type": "mcq",
+      "q": "This phrase is one raw waveform with nothing added. Which one?",
+      "audio": "_music_e18_wsa_10.mp3",
+      "options": [
+        "Sine wave",
+        "Sawtooth wave",
+        "Square wave"
+      ],
+      "answer": 0,
+      "why": "Listen for overtones. A sine has none and sounds like a soft whistle; a sawtooth is full of them and buzzes. A square sits between, hollow rather than buzzy.",
+      "explanations": [
+        "Sine wave. A sine wave is the base frequency alone, with no harmonics, so it sounds plain, round and smooth.",
+        "Sawtooth wave would sound bright and buzzy. This clip sounds plain, round and smooth.",
+        "Square wave would sound hollow and reedy. This clip sounds plain, round and smooth."
+      ],
+      "id": "ear-timbre-spectrum-22"
+    },
+    {
+      "type": "mcq",
+      "q": "A synth plays a short phrase on one raw waveform. Which one is it?",
+      "audio": "_music_e18_wqa_01.mp3",
+      "options": [
+        "Triangle wave",
+        "Square wave",
+        "Sawtooth wave"
+      ],
+      "answer": 2,
+      "why": "Square is hollow, as if a harmonic were missing; sawtooth is buzzy and full. Triangle is much softer than either.",
+      "explanations": [
+        "Triangle wave would sound soft and close to a sine. This clip sounds full and buzzy.",
+        "Square wave would sound hollow and reedy. This clip sounds full and buzzy.",
+        "Sawtooth wave. A sawtooth has every harmonic, so it is full and buzzy, like brass or a bowed string."
+      ],
+      "id": "ear-timbre-spectrum-23"
+    },
+    {
+      "type": "mcq",
+      "q": "Which waveform do you hear?",
+      "audio": "_music_e18_wqa_02.mp3",
+      "options": [
+        "Sawtooth wave",
+        "Square wave",
+        "Triangle wave"
+      ],
+      "answer": 1,
+      "why": "Square is hollow, as if a harmonic were missing; sawtooth is buzzy and full. Triangle is much softer than either.",
+      "explanations": [
+        "Sawtooth wave would sound full and buzzy. This clip sounds hollow and reedy.",
+        "Square wave. A square wave has only odd harmonics, so the tone is hollow and reedy, like a clarinet.",
+        "Triangle wave would sound soft and close to a sine. This clip sounds hollow and reedy."
+      ],
+      "id": "ear-timbre-spectrum-24"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the four notes. Which oscillator waveform makes this sound?",
+      "audio": "_music_e18_wqa_03.mp3",
+      "options": [
+        "Sawtooth wave",
+        "Square wave",
+        "Triangle wave"
+      ],
+      "answer": 0,
+      "why": "Square is hollow, as if a harmonic were missing; sawtooth is buzzy and full. Triangle is much softer than either.",
+      "explanations": [
+        "Sawtooth wave. A sawtooth has every harmonic, so it is full and buzzy, like brass or a bowed string.",
+        "Square wave would sound hollow and reedy. This clip sounds full and buzzy.",
+        "Triangle wave would sound soft and close to a sine. This clip sounds full and buzzy."
+      ],
+      "id": "ear-timbre-spectrum-25"
+    },
+    {
+      "type": "mcq",
+      "q": "One oscillator plays this melody with no filter. Which waveform is it?",
+      "audio": "_music_e18_wqa_04.mp3",
+      "options": [
+        "Triangle wave",
+        "Sawtooth wave",
+        "Square wave"
+      ],
+      "answer": 2,
+      "why": "Square is hollow, as if a harmonic were missing; sawtooth is buzzy and full. Triangle is much softer than either.",
+      "explanations": [
+        "Triangle wave would sound soft and close to a sine. This clip sounds hollow and reedy.",
+        "Sawtooth wave would sound full and buzzy. This clip sounds hollow and reedy.",
+        "Square wave. A square wave has only odd harmonics, so the tone is hollow and reedy, like a clarinet."
+      ],
+      "id": "ear-timbre-spectrum-26"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of these raw waveforms is playing?",
+      "audio": "_music_e18_wqa_05.mp3",
+      "options": [
+        "Square wave",
+        "Sawtooth wave",
+        "Triangle wave"
+      ],
+      "answer": 1,
+      "why": "Square is hollow, as if a harmonic were missing; sawtooth is buzzy and full. Triangle is much softer than either.",
+      "explanations": [
+        "Square wave would sound hollow and reedy. This clip sounds full and buzzy.",
+        "Sawtooth wave. A sawtooth has every harmonic, so it is full and buzzy, like brass or a bowed string.",
+        "Triangle wave would sound soft and close to a sine. This clip sounds full and buzzy."
+      ],
+      "id": "ear-timbre-spectrum-27"
+    },
+    {
+      "type": "mcq",
+      "q": "A synth plays a short phrase on one raw waveform. Which one is it?",
+      "audio": "_music_e18_wqa_06.mp3",
+      "options": [
+        "Square wave",
+        "Sawtooth wave",
+        "Triangle wave"
+      ],
+      "answer": 0,
+      "why": "Square is hollow, as if a harmonic were missing; sawtooth is buzzy and full. Triangle is much softer than either.",
+      "explanations": [
+        "Square wave. A square wave has only odd harmonics, so the tone is hollow and reedy, like a clarinet.",
+        "Sawtooth wave would sound full and buzzy. This clip sounds hollow and reedy.",
+        "Triangle wave would sound soft and close to a sine. This clip sounds hollow and reedy."
+      ],
+      "id": "ear-timbre-spectrum-28"
+    },
+    {
+      "type": "mcq",
+      "q": "Which waveform do you hear?",
+      "audio": "_music_e18_wqa_07.mp3",
+      "options": [
+        "Square wave",
+        "Triangle wave",
+        "Sawtooth wave"
+      ],
+      "answer": 2,
+      "why": "Square is hollow, as if a harmonic were missing; sawtooth is buzzy and full. Triangle is much softer than either.",
+      "explanations": [
+        "Square wave would sound hollow and reedy. This clip sounds full and buzzy.",
+        "Triangle wave would sound soft and close to a sine. This clip sounds full and buzzy.",
+        "Sawtooth wave. A sawtooth has every harmonic, so it is full and buzzy, like brass or a bowed string."
+      ],
+      "id": "ear-timbre-spectrum-29"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the four notes. Which oscillator waveform makes this sound?",
+      "audio": "_music_e18_wqa_08.mp3",
+      "options": [
+        "Square wave",
+        "Triangle wave",
+        "Sawtooth wave"
+      ],
+      "answer": 0,
+      "why": "Square is hollow, as if a harmonic were missing; sawtooth is buzzy and full. Triangle is much softer than either.",
+      "explanations": [
+        "Square wave. A square wave has only odd harmonics, so the tone is hollow and reedy, like a clarinet.",
+        "Triangle wave would sound soft and close to a sine. This clip sounds hollow and reedy.",
+        "Sawtooth wave would sound full and buzzy. This clip sounds hollow and reedy."
+      ],
+      "id": "ear-timbre-spectrum-30"
+    },
+    {
+      "type": "mcq",
+      "q": "One oscillator plays this melody with no filter. Which waveform is it?",
+      "audio": "_music_e18_wqa_09.mp3",
+      "options": [
+        "Square wave",
+        "Sawtooth wave",
+        "Triangle wave"
+      ],
+      "answer": 1,
+      "why": "Square is hollow, as if a harmonic were missing; sawtooth is buzzy and full. Triangle is much softer than either.",
+      "explanations": [
+        "Square wave would sound hollow and reedy. This clip sounds full and buzzy.",
+        "Sawtooth wave. A sawtooth has every harmonic, so it is full and buzzy, like brass or a bowed string.",
+        "Triangle wave would sound soft and close to a sine. This clip sounds full and buzzy."
+      ],
+      "id": "ear-timbre-spectrum-31"
+    },
+    {
+      "type": "mcq",
+      "q": "Which of these raw waveforms is playing?",
+      "audio": "_music_e18_wqa_10.mp3",
+      "options": [
+        "Square wave",
+        "Sawtooth wave",
+        "Triangle wave"
+      ],
+      "answer": 0,
+      "why": "Square is hollow, as if a harmonic were missing; sawtooth is buzzy and full. Triangle is much softer than either.",
+      "explanations": [
+        "Square wave. A square wave has only odd harmonics, so the tone is hollow and reedy, like a clarinet.",
+        "Sawtooth wave would sound full and buzzy. This clip sounds hollow and reedy.",
+        "Triangle wave would sound soft and close to a sine. This clip sounds hollow and reedy."
+      ],
+      "id": "ear-timbre-spectrum-32"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop plays twice: first as it was, then with one range of frequencies boosted. Which range was boosted?",
+      "audio": "_music_e18_el_01.mp3",
+      "options": [
+        "The low end (about 100 Hz)",
+        "The highs (about 10 kHz)",
+        "The middle (about 1 kHz)"
+      ],
+      "answer": 0,
+      "why": "Listen for what grew. Heavier kick and bass means the lows; brighter, sizzling hats means the highs. A boosted middle would make the whole loop sound nasal.",
+      "explanations": [
+        "The low end. A boost near 100 Hz makes the kick and bass heavier and bigger.",
+        "Boosting the highs would sound brighter and airier, with louder hats. This clip sounds heavier, with a bigger kick and bass.",
+        "Boosting the middle would sound honky and nasal. This clip sounds heavier, with a bigger kick and bass."
+      ],
+      "id": "ear-timbre-spectrum-33"
+    },
+    {
+      "type": "mcq",
+      "q": "The same loop plays twice, and the second playing has one band raised. Which band?",
+      "audio": "_music_e18_el_02.mp3",
+      "options": [
+        "The middle (about 1 kHz)",
+        "The low end (about 100 Hz)",
+        "The highs (about 10 kHz)"
+      ],
+      "answer": 2,
+      "why": "Listen for what grew. Heavier kick and bass means the lows; brighter, sizzling hats means the highs. A boosted middle would make the whole loop sound nasal.",
+      "explanations": [
+        "Boosting the middle would sound honky and nasal. This clip sounds brighter and airier, with louder hats.",
+        "Boosting the low end would sound heavier, with a bigger kick and bass. This clip sounds brighter and airier, with louder hats.",
+        "The highs. A boost near 10 kHz makes the hats and top end brighter, airier and more hissy."
+      ],
+      "id": "ear-timbre-spectrum-34"
+    },
+    {
+      "type": "mcq",
+      "q": "Compare the two playings of this loop. What did the EQ boost?",
+      "audio": "_music_e18_el_03.mp3",
+      "options": [
+        "The low end (about 100 Hz)",
+        "The middle (about 1 kHz)",
+        "The highs (about 10 kHz)"
+      ],
+      "answer": 0,
+      "why": "Listen for what grew. Heavier kick and bass means the lows; brighter, sizzling hats means the highs. A boosted middle would make the whole loop sound nasal.",
+      "explanations": [
+        "The low end. A boost near 100 Hz makes the kick and bass heavier and bigger.",
+        "Boosting the middle would sound honky and nasal. This clip sounds heavier, with a bigger kick and bass.",
+        "Boosting the highs would sound brighter and airier, with louder hats. This clip sounds heavier, with a bigger kick and bass."
+      ],
+      "id": "ear-timbre-spectrum-35"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop plays as it was, then through an EQ. Where is the boost?",
+      "audio": "_music_e18_el_04.mp3",
+      "options": [
+        "The low end (about 100 Hz)",
+        "The highs (about 10 kHz)",
+        "The middle (about 1 kHz)"
+      ],
+      "answer": 1,
+      "why": "Listen for what grew. Heavier kick and bass means the lows; brighter, sizzling hats means the highs. A boosted middle would make the whole loop sound nasal.",
+      "explanations": [
+        "Boosting the low end would sound heavier, with a bigger kick and bass. This clip sounds brighter and airier, with louder hats.",
+        "The highs. A boost near 10 kHz makes the hats and top end brighter, airier and more hissy.",
+        "Boosting the middle would sound honky and nasal. This clip sounds brighter and airier, with louder hats."
+      ],
+      "id": "ear-timbre-spectrum-36"
+    },
+    {
+      "type": "mcq",
+      "q": "The second playing has one region boosted by 12 dB. Which region?",
+      "audio": "_music_e18_el_05.mp3",
+      "options": [
+        "The middle (about 1 kHz)",
+        "The highs (about 10 kHz)",
+        "The low end (about 100 Hz)"
+      ],
+      "answer": 2,
+      "why": "Listen for what grew. Heavier kick and bass means the lows; brighter, sizzling hats means the highs. A boosted middle would make the whole loop sound nasal.",
+      "explanations": [
+        "Boosting the middle would sound honky and nasal. This clip sounds heavier, with a bigger kick and bass.",
+        "Boosting the highs would sound brighter and airier, with louder hats. This clip sounds heavier, with a bigger kick and bass.",
+        "The low end. A boost near 100 Hz makes the kick and bass heavier and bigger."
+      ],
+      "id": "ear-timbre-spectrum-37"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop plays twice: first as it was, then with one range of frequencies boosted. Which range was boosted?",
+      "audio": "_music_e18_el_06.mp3",
+      "options": [
+        "The highs (about 10 kHz)",
+        "The low end (about 100 Hz)",
+        "The middle (about 1 kHz)"
+      ],
+      "answer": 0,
+      "why": "Listen for what grew. Heavier kick and bass means the lows; brighter, sizzling hats means the highs. A boosted middle would make the whole loop sound nasal.",
+      "explanations": [
+        "The highs. A boost near 10 kHz makes the hats and top end brighter, airier and more hissy.",
+        "Boosting the low end would sound heavier, with a bigger kick and bass. This clip sounds brighter and airier, with louder hats.",
+        "Boosting the middle would sound honky and nasal. This clip sounds brighter and airier, with louder hats."
+      ],
+      "id": "ear-timbre-spectrum-38"
+    },
+    {
+      "type": "mcq",
+      "q": "The same loop plays twice, and the second playing has one band raised. Which band?",
+      "audio": "_music_e18_el_07.mp3",
+      "options": [
+        "The highs (about 10 kHz)",
+        "The low end (about 100 Hz)",
+        "The middle (about 1 kHz)"
+      ],
+      "answer": 1,
+      "why": "Listen for what grew. Heavier kick and bass means the lows; brighter, sizzling hats means the highs. A boosted middle would make the whole loop sound nasal.",
+      "explanations": [
+        "Boosting the highs would sound brighter and airier, with louder hats. This clip sounds heavier, with a bigger kick and bass.",
+        "The low end. A boost near 100 Hz makes the kick and bass heavier and bigger.",
+        "Boosting the middle would sound honky and nasal. This clip sounds heavier, with a bigger kick and bass."
+      ],
+      "id": "ear-timbre-spectrum-39"
+    },
+    {
+      "type": "mcq",
+      "q": "Compare the two playings of this loop. What did the EQ boost?",
+      "audio": "_music_e18_el_08.mp3",
+      "options": [
+        "The highs (about 10 kHz)",
+        "The middle (about 1 kHz)",
+        "The low end (about 100 Hz)"
+      ],
+      "answer": 0,
+      "why": "Listen for what grew. Heavier kick and bass means the lows; brighter, sizzling hats means the highs. A boosted middle would make the whole loop sound nasal.",
+      "explanations": [
+        "The highs. A boost near 10 kHz makes the hats and top end brighter, airier and more hissy.",
+        "Boosting the middle would sound honky and nasal. This clip sounds brighter and airier, with louder hats.",
+        "Boosting the low end would sound heavier, with a bigger kick and bass. This clip sounds brighter and airier, with louder hats."
+      ],
+      "id": "ear-timbre-spectrum-40"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop plays as it was, then through an EQ. Where is the boost?",
+      "audio": "_music_e18_el_09.mp3",
+      "options": [
+        "The highs (about 10 kHz)",
+        "The middle (about 1 kHz)",
+        "The low end (about 100 Hz)"
+      ],
+      "answer": 2,
+      "why": "Listen for what grew. Heavier kick and bass means the lows; brighter, sizzling hats means the highs. A boosted middle would make the whole loop sound nasal.",
+      "explanations": [
+        "Boosting the highs would sound brighter and airier, with louder hats. This clip sounds heavier, with a bigger kick and bass.",
+        "Boosting the middle would sound honky and nasal. This clip sounds heavier, with a bigger kick and bass.",
+        "The low end. A boost near 100 Hz makes the kick and bass heavier and bigger."
+      ],
+      "id": "ear-timbre-spectrum-41"
+    },
+    {
+      "type": "mcq",
+      "q": "The second playing has one region boosted by 12 dB. Which region?",
+      "audio": "_music_e18_el_10.mp3",
+      "options": [
+        "The low end (about 100 Hz)",
+        "The highs (about 10 kHz)",
+        "The middle (about 1 kHz)"
+      ],
+      "answer": 1,
+      "why": "Listen for what grew. Heavier kick and bass means the lows; brighter, sizzling hats means the highs. A boosted middle would make the whole loop sound nasal.",
+      "explanations": [
+        "Boosting the low end would sound heavier, with a bigger kick and bass. This clip sounds brighter and airier, with louder hats.",
+        "The highs. A boost near 10 kHz makes the hats and top end brighter, airier and more hissy.",
+        "Boosting the middle would sound honky and nasal. This clip sounds brighter and airier, with louder hats."
+      ],
+      "id": "ear-timbre-spectrum-42"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop plays twice: first as it was, then with one band boosted. Which band was boosted?",
+      "audio": "_music_e18_e4_01.mp3",
+      "options": [
+        "Upper-mid (about 3 kHz)",
+        "High (about 10 kHz)",
+        "Low (about 100 Hz)",
+        "Low-mid (about 400 Hz)"
+      ],
+      "answer": 1,
+      "why": "Name what changed in the instruments. Bigger kick: low. Boxy chord: low-mid. Pushy snare and lead: upper-mid. Brighter hats: high.",
+      "explanations": [
+        "A boost in the upper-mid region would sound pushy and sharp, with a biting snare. This clip sounds airy and bright, with sizzling hats.",
+        "High. A boost near 10 kHz adds air and sizzle: brighter, shimmery hats.",
+        "A boost in the low region would sound heavier, with a bigger kick and bass. This clip sounds airy and bright, with sizzling hats.",
+        "A boost in the low-mid region would sound boxy and muddy. This clip sounds airy and bright, with sizzling hats."
+      ],
+      "id": "ear-timbre-spectrum-43"
+    },
+    {
+      "type": "mcq",
+      "q": "The second playing of this loop has one region raised by 12 dB. Which one?",
+      "audio": "_music_e18_e4_02.mp3",
+      "options": [
+        "Low-mid (about 400 Hz)",
+        "High (about 10 kHz)",
+        "Upper-mid (about 3 kHz)",
+        "Low (about 100 Hz)"
+      ],
+      "answer": 0,
+      "why": "Name what changed in the instruments. Bigger kick: low. Boxy chord: low-mid. Pushy snare and lead: upper-mid. Brighter hats: high.",
+      "explanations": [
+        "Low-mid. A boost near 400 Hz adds body, and too much sounds boxy and muddy.",
+        "A boost in the high region would sound airy and bright, with sizzling hats. This clip sounds boxy and muddy.",
+        "A boost in the upper-mid region would sound pushy and sharp, with a biting snare. This clip sounds boxy and muddy.",
+        "A boost in the low region would sound heavier, with a bigger kick and bass. This clip sounds boxy and muddy."
+      ],
+      "id": "ear-timbre-spectrum-44"
+    },
+    {
+      "type": "mcq",
+      "q": "Compare the two playings. Which EQ band was boosted?",
+      "audio": "_music_e18_e4_03.mp3",
+      "options": [
+        "Low (about 100 Hz)",
+        "Upper-mid (about 3 kHz)",
+        "High (about 10 kHz)",
+        "Low-mid (about 400 Hz)"
+      ],
+      "answer": 1,
+      "why": "Name what changed in the instruments. Bigger kick: low. Boxy chord: low-mid. Pushy snare and lead: upper-mid. Brighter hats: high.",
+      "explanations": [
+        "A boost in the low region would sound heavier, with a bigger kick and bass. This clip sounds pushy and sharp, with a biting snare.",
+        "Upper-mid. A boost near 3 kHz adds presence and bite: a pushier snare and lead, and harshness if overdone.",
+        "A boost in the high region would sound airy and bright, with sizzling hats. This clip sounds pushy and sharp, with a biting snare.",
+        "A boost in the low-mid region would sound boxy and muddy. This clip sounds pushy and sharp, with a biting snare."
+      ],
+      "id": "ear-timbre-spectrum-45"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop plays flat, then through an EQ with one band raised. Which band?",
+      "audio": "_music_e18_e4_04.mp3",
+      "options": [
+        "Low-mid (about 400 Hz)",
+        "High (about 10 kHz)",
+        "Low (about 100 Hz)",
+        "Upper-mid (about 3 kHz)"
+      ],
+      "answer": 2,
+      "why": "Name what changed in the instruments. Bigger kick: low. Boxy chord: low-mid. Pushy snare and lead: upper-mid. Brighter hats: high.",
+      "explanations": [
+        "A boost in the low-mid region would sound boxy and muddy. This clip sounds heavier, with a bigger kick and bass.",
+        "A boost in the high region would sound airy and bright, with sizzling hats. This clip sounds heavier, with a bigger kick and bass.",
+        "Low. A boost near 100 Hz adds weight: a bigger kick and bass.",
+        "A boost in the upper-mid region would sound pushy and sharp, with a biting snare. This clip sounds heavier, with a bigger kick and bass."
+      ],
+      "id": "ear-timbre-spectrum-46"
+    },
+    {
+      "type": "mcq",
+      "q": "Which region does the boost sit in?",
+      "audio": "_music_e18_e4_05.mp3",
+      "options": [
+        "Low-mid (about 400 Hz)",
+        "Low (about 100 Hz)",
+        "Upper-mid (about 3 kHz)",
+        "High (about 10 kHz)"
+      ],
+      "answer": 3,
+      "why": "Name what changed in the instruments. Bigger kick: low. Boxy chord: low-mid. Pushy snare and lead: upper-mid. Brighter hats: high.",
+      "explanations": [
+        "A boost in the low-mid region would sound boxy and muddy. This clip sounds airy and bright, with sizzling hats.",
+        "A boost in the low region would sound heavier, with a bigger kick and bass. This clip sounds airy and bright, with sizzling hats.",
+        "A boost in the upper-mid region would sound pushy and sharp, with a biting snare. This clip sounds airy and bright, with sizzling hats.",
+        "High. A boost near 10 kHz adds air and sizzle: brighter, shimmery hats."
+      ],
+      "id": "ear-timbre-spectrum-47"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop plays twice: first as it was, then with one band boosted. Which band was boosted?",
+      "audio": "_music_e18_e4_06.mp3",
+      "options": [
+        "Upper-mid (about 3 kHz)",
+        "Low-mid (about 400 Hz)",
+        "Low (about 100 Hz)",
+        "High (about 10 kHz)"
+      ],
+      "answer": 2,
+      "why": "Name what changed in the instruments. Bigger kick: low. Boxy chord: low-mid. Pushy snare and lead: upper-mid. Brighter hats: high.",
+      "explanations": [
+        "A boost in the upper-mid region would sound pushy and sharp, with a biting snare. This clip sounds heavier, with a bigger kick and bass.",
+        "A boost in the low-mid region would sound boxy and muddy. This clip sounds heavier, with a bigger kick and bass.",
+        "Low. A boost near 100 Hz adds weight: a bigger kick and bass.",
+        "A boost in the high region would sound airy and bright, with sizzling hats. This clip sounds heavier, with a bigger kick and bass."
+      ],
+      "id": "ear-timbre-spectrum-48"
+    },
+    {
+      "type": "mcq",
+      "q": "The second playing of this loop has one region raised by 12 dB. Which one?",
+      "audio": "_music_e18_e4_07.mp3",
+      "options": [
+        "High (about 10 kHz)",
+        "Upper-mid (about 3 kHz)",
+        "Low (about 100 Hz)",
+        "Low-mid (about 400 Hz)"
+      ],
+      "answer": 3,
+      "why": "Name what changed in the instruments. Bigger kick: low. Boxy chord: low-mid. Pushy snare and lead: upper-mid. Brighter hats: high.",
+      "explanations": [
+        "A boost in the high region would sound airy and bright, with sizzling hats. This clip sounds boxy and muddy.",
+        "A boost in the upper-mid region would sound pushy and sharp, with a biting snare. This clip sounds boxy and muddy.",
+        "A boost in the low region would sound heavier, with a bigger kick and bass. This clip sounds boxy and muddy.",
+        "Low-mid. A boost near 400 Hz adds body, and too much sounds boxy and muddy."
+      ],
+      "id": "ear-timbre-spectrum-49"
+    },
+    {
+      "type": "mcq",
+      "q": "Compare the two playings. Which EQ band was boosted?",
+      "audio": "_music_e18_e4_08.mp3",
+      "options": [
+        "High (about 10 kHz)",
+        "Low (about 100 Hz)",
+        "Upper-mid (about 3 kHz)",
+        "Low-mid (about 400 Hz)"
+      ],
+      "answer": 0,
+      "why": "Name what changed in the instruments. Bigger kick: low. Boxy chord: low-mid. Pushy snare and lead: upper-mid. Brighter hats: high.",
+      "explanations": [
+        "High. A boost near 10 kHz adds air and sizzle: brighter, shimmery hats.",
+        "A boost in the low region would sound heavier, with a bigger kick and bass. This clip sounds airy and bright, with sizzling hats.",
+        "A boost in the upper-mid region would sound pushy and sharp, with a biting snare. This clip sounds airy and bright, with sizzling hats.",
+        "A boost in the low-mid region would sound boxy and muddy. This clip sounds airy and bright, with sizzling hats."
+      ],
+      "id": "ear-timbre-spectrum-50"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop plays flat, then through an EQ with one band raised. Which band?",
+      "audio": "_music_e18_e4_09.mp3",
+      "options": [
+        "Low-mid (about 400 Hz)",
+        "High (about 10 kHz)",
+        "Low (about 100 Hz)",
+        "Upper-mid (about 3 kHz)"
+      ],
+      "answer": 3,
+      "why": "Name what changed in the instruments. Bigger kick: low. Boxy chord: low-mid. Pushy snare and lead: upper-mid. Brighter hats: high.",
+      "explanations": [
+        "A boost in the low-mid region would sound boxy and muddy. This clip sounds pushy and sharp, with a biting snare.",
+        "A boost in the high region would sound airy and bright, with sizzling hats. This clip sounds pushy and sharp, with a biting snare.",
+        "A boost in the low region would sound heavier, with a bigger kick and bass. This clip sounds pushy and sharp, with a biting snare.",
+        "Upper-mid. A boost near 3 kHz adds presence and bite: a pushier snare and lead, and harshness if overdone."
+      ],
+      "id": "ear-timbre-spectrum-51"
+    },
+    {
+      "type": "mcq",
+      "q": "Which region does the boost sit in?",
+      "audio": "_music_e18_e4_10.mp3",
+      "options": [
+        "Upper-mid (about 3 kHz)",
+        "Low (about 100 Hz)",
+        "High (about 10 kHz)",
+        "Low-mid (about 400 Hz)"
+      ],
+      "answer": 1,
+      "why": "Name what changed in the instruments. Bigger kick: low. Boxy chord: low-mid. Pushy snare and lead: upper-mid. Brighter hats: high.",
+      "explanations": [
+        "A boost in the upper-mid region would sound pushy and sharp, with a biting snare. This clip sounds heavier, with a bigger kick and bass.",
+        "Low. A boost near 100 Hz adds weight: a bigger kick and bass.",
+        "A boost in the high region would sound airy and bright, with sizzling hats. This clip sounds heavier, with a bigger kick and bass.",
+        "A boost in the low-mid region would sound boxy and muddy. This clip sounds heavier, with a bigger kick and bass."
+      ],
+      "id": "ear-timbre-spectrum-52"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop plays twice: first as it was, then with one band boosted. Which band was boosted?",
+      "audio": "_music_e18_e4_11.mp3",
+      "options": [
+        "Upper-mid (about 3 kHz)",
+        "Low (about 100 Hz)",
+        "Low-mid (about 400 Hz)",
+        "High (about 10 kHz)"
+      ],
+      "answer": 0,
+      "why": "Name what changed in the instruments. Bigger kick: low. Boxy chord: low-mid. Pushy snare and lead: upper-mid. Brighter hats: high.",
+      "explanations": [
+        "Upper-mid. A boost near 3 kHz adds presence and bite: a pushier snare and lead, and harshness if overdone.",
+        "A boost in the low region would sound heavier, with a bigger kick and bass. This clip sounds pushy and sharp, with a biting snare.",
+        "A boost in the low-mid region would sound boxy and muddy. This clip sounds pushy and sharp, with a biting snare.",
+        "A boost in the high region would sound airy and bright, with sizzling hats. This clip sounds pushy and sharp, with a biting snare."
+      ],
+      "id": "ear-timbre-spectrum-53"
+    },
+    {
+      "type": "mcq",
+      "q": "The second playing of this loop has one region raised by 12 dB. Which one?",
+      "audio": "_music_e18_e4_12.mp3",
+      "options": [
+        "Low (about 100 Hz)",
+        "High (about 10 kHz)",
+        "Low-mid (about 400 Hz)",
+        "Upper-mid (about 3 kHz)"
+      ],
+      "answer": 2,
+      "why": "Name what changed in the instruments. Bigger kick: low. Boxy chord: low-mid. Pushy snare and lead: upper-mid. Brighter hats: high.",
+      "explanations": [
+        "A boost in the low region would sound heavier, with a bigger kick and bass. This clip sounds boxy and muddy.",
+        "A boost in the high region would sound airy and bright, with sizzling hats. This clip sounds boxy and muddy.",
+        "Low-mid. A boost near 400 Hz adds body, and too much sounds boxy and muddy.",
+        "A boost in the upper-mid region would sound pushy and sharp, with a biting snare. This clip sounds boxy and muddy."
+      ],
+      "id": "ear-timbre-spectrum-54"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop plays twice: first as it was, then through an EQ move on the upper mids (the bite of the snare and lead). What did the EQ do to it?",
+      "audio": "_music_e18_eb_01.mp3",
+      "options": [
+        "Its notes were shifted up in pitch",
+        "It was cut",
+        "It was boosted"
+      ],
+      "answer": 2,
+      "why": "Compare the same region in both playings. More of it means a boost; less of it, with the other instruments sounding relatively bigger, means a cut.",
+      "explanations": [
+        "'Its notes were shifted up in pitch' does not fit: an EQ band changes the level of a region, not the pitch, and the notes sound at the same pitches in both playings.",
+        "'It was cut' does not fit: that would leave the region weaker than before, while here it is stronger than before.",
+        "It was boosted. A boost makes the region louder, so it stands out more than before."
+      ],
+      "id": "ear-timbre-spectrum-55"
+    },
+    {
+      "type": "mcq",
+      "q": "The same loop plays twice. The second playing has an EQ move on the highs (the hats). Which description fits?",
+      "audio": "_music_e18_eb_02.mp3",
+      "options": [
+        "Its notes were shifted up in pitch",
+        "It was cut",
+        "It was boosted"
+      ],
+      "answer": 1,
+      "why": "Compare the same region in both playings. More of it means a boost; less of it, with the other instruments sounding relatively bigger, means a cut.",
+      "explanations": [
+        "'Its notes were shifted up in pitch' does not fit: an EQ band changes the level of a region, not the pitch, and the notes sound at the same pitches in both playings.",
+        "It was cut. A cut makes the region quieter, so it recedes and the rest of the loop stands out.",
+        "'It was boosted' does not fit: that would leave the region stronger than before, while here it is weaker than before."
+      ],
+      "id": "ear-timbre-spectrum-56"
+    },
+    {
+      "type": "mcq",
+      "q": "Compare the two playings. What did the EQ do to the low mids (the body of the chord)?",
+      "audio": "_music_e18_eb_03.mp3",
+      "options": [
+        "It was boosted",
+        "Its notes were shifted up in pitch",
+        "It was cut"
+      ],
+      "answer": 0,
+      "why": "Compare the same region in both playings. More of it means a boost; less of it, with the other instruments sounding relatively bigger, means a cut.",
+      "explanations": [
+        "It was boosted. A boost makes the region louder, so it stands out more than before.",
+        "'Its notes were shifted up in pitch' does not fit: an EQ band changes the level of a region, not the pitch, and the notes sound at the same pitches in both playings.",
+        "'It was cut' does not fit: that would leave the region weaker than before, while here it is stronger than before."
+      ],
+      "id": "ear-timbre-spectrum-57"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop plays flat, then through an EQ that touches the low end (the kick and bass). What was done to it?",
+      "audio": "_music_e18_eb_04.mp3",
+      "options": [
+        "It was boosted",
+        "It was cut",
+        "Its notes were shifted up in pitch"
+      ],
+      "answer": 1,
+      "why": "Compare the same region in both playings. More of it means a boost; less of it, with the other instruments sounding relatively bigger, means a cut.",
+      "explanations": [
+        "'It was boosted' does not fit: that would leave the region stronger than before, while here it is weaker than before.",
+        "It was cut. A cut makes the region quieter, so it recedes and the rest of the loop stands out.",
+        "'Its notes were shifted up in pitch' does not fit: an EQ band changes the level of a region, not the pitch, and the notes sound at the same pitches in both playings."
+      ],
+      "id": "ear-timbre-spectrum-58"
+    },
+    {
+      "type": "mcq",
+      "q": "In the second playing, an EQ move sits on the upper mids (the bite of the snare and lead). What kind of move is it?",
+      "audio": "_music_e18_eb_05.mp3",
+      "options": [
+        "It was boosted",
+        "Its notes were shifted up in pitch",
+        "It was cut"
+      ],
+      "answer": 0,
+      "why": "Compare the same region in both playings. More of it means a boost; less of it, with the other instruments sounding relatively bigger, means a cut.",
+      "explanations": [
+        "It was boosted. A boost makes the region louder, so it stands out more than before.",
+        "'Its notes were shifted up in pitch' does not fit: an EQ band changes the level of a region, not the pitch, and the notes sound at the same pitches in both playings.",
+        "'It was cut' does not fit: that would leave the region weaker than before, while here it is stronger than before."
+      ],
+      "id": "ear-timbre-spectrum-59"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop plays twice: first as it was, then through an EQ move on the highs (the hats). What did the EQ do to it?",
+      "audio": "_music_e18_eb_06.mp3",
+      "options": [
+        "Its notes were shifted up in pitch",
+        "It was cut",
+        "It was boosted"
+      ],
+      "answer": 1,
+      "why": "Compare the same region in both playings. More of it means a boost; less of it, with the other instruments sounding relatively bigger, means a cut.",
+      "explanations": [
+        "'Its notes were shifted up in pitch' does not fit: an EQ band changes the level of a region, not the pitch, and the notes sound at the same pitches in both playings.",
+        "It was cut. A cut makes the region quieter, so it recedes and the rest of the loop stands out.",
+        "'It was boosted' does not fit: that would leave the region stronger than before, while here it is weaker than before."
+      ],
+      "id": "ear-timbre-spectrum-60"
+    },
+    {
+      "type": "mcq",
+      "q": "The same loop plays twice. The second playing has an EQ move on the low mids (the body of the chord). Which description fits?",
+      "audio": "_music_e18_eb_07.mp3",
+      "options": [
+        "It was boosted",
+        "It was cut",
+        "Its notes were shifted up in pitch"
+      ],
+      "answer": 0,
+      "why": "Compare the same region in both playings. More of it means a boost; less of it, with the other instruments sounding relatively bigger, means a cut.",
+      "explanations": [
+        "It was boosted. A boost makes the region louder, so it stands out more than before.",
+        "'It was cut' does not fit: that would leave the region weaker than before, while here it is stronger than before.",
+        "'Its notes were shifted up in pitch' does not fit: an EQ band changes the level of a region, not the pitch, and the notes sound at the same pitches in both playings."
+      ],
+      "id": "ear-timbre-spectrum-61"
+    },
+    {
+      "type": "mcq",
+      "q": "Compare the two playings. What did the EQ do to the low end (the kick and bass)?",
+      "audio": "_music_e18_eb_08.mp3",
+      "options": [
+        "Its notes were shifted up in pitch",
+        "It was boosted",
+        "It was cut"
+      ],
+      "answer": 2,
+      "why": "Compare the same region in both playings. More of it means a boost; less of it, with the other instruments sounding relatively bigger, means a cut.",
+      "explanations": [
+        "'Its notes were shifted up in pitch' does not fit: an EQ band changes the level of a region, not the pitch, and the notes sound at the same pitches in both playings.",
+        "'It was boosted' does not fit: that would leave the region stronger than before, while here it is weaker than before.",
+        "It was cut. A cut makes the region quieter, so it recedes and the rest of the loop stands out."
+      ],
+      "id": "ear-timbre-spectrum-62"
+    },
+    {
+      "type": "mcq",
+      "q": "A loop plays flat, then through an EQ that touches the upper mids (the bite of the snare and lead). What was done to it?",
+      "audio": "_music_e18_eb_09.mp3",
+      "options": [
+        "It was boosted",
+        "Its notes were shifted up in pitch",
+        "It was cut"
+      ],
+      "answer": 0,
+      "why": "Compare the same region in both playings. More of it means a boost; less of it, with the other instruments sounding relatively bigger, means a cut.",
+      "explanations": [
+        "It was boosted. A boost makes the region louder, so it stands out more than before.",
+        "'Its notes were shifted up in pitch' does not fit: an EQ band changes the level of a region, not the pitch, and the notes sound at the same pitches in both playings.",
+        "'It was cut' does not fit: that would leave the region weaker than before, while here it is stronger than before."
+      ],
+      "id": "ear-timbre-spectrum-63"
+    },
+    {
+      "type": "mcq",
+      "q": "In the second playing, an EQ move sits on the highs (the hats). What kind of move is it?",
+      "audio": "_music_e18_eb_10.mp3",
+      "options": [
+        "It was boosted",
+        "Its notes were shifted up in pitch",
+        "It was cut"
+      ],
+      "answer": 2,
+      "why": "Compare the same region in both playings. More of it means a boost; less of it, with the other instruments sounding relatively bigger, means a cut.",
+      "explanations": [
+        "'It was boosted' does not fit: that would leave the region stronger than before, while here it is weaker than before.",
+        "'Its notes were shifted up in pitch' does not fit: an EQ band changes the level of a region, not the pitch, and the notes sound at the same pitches in both playings.",
+        "It was cut. A cut makes the region quieter, so it recedes and the rest of the loop stands out."
+      ],
+      "id": "ear-timbre-spectrum-64"
+    },
+    {
+      "type": "mcq",
+      "q": "A synth sawtooth line plays. What is the filter doing?",
+      "audio": "_music_e18_fo_01.mp3",
+      "options": [
+        "Open filter",
+        "High-pass filter",
+        "Closed filter"
+      ],
+      "answer": 0,
+      "why": "Listen for the top end. Bright and buzzy means the filter is open; dull, as if behind a door, means closed. A high-pass would also lose the low weight, which is still present here.",
+      "explanations": [
+        "Open filter. With the filter open nothing is removed, so the sawtooth keeps its full bright buzz.",
+        "High-pass filter would sound thin and tinny, with no weight. This clip sounds bright and buzzy.",
+        "Closed filter would sound dark and muffled, as if heard through a wall. This clip sounds bright and buzzy."
+      ],
+      "id": "ear-timbre-spectrum-65"
+    },
+    {
+      "type": "mcq",
+      "q": "A synth line plays through a filter. Which description fits?",
+      "audio": "_music_e18_fo_02.mp3",
+      "options": [
+        "High-pass filter",
+        "Open filter",
+        "Closed filter"
+      ],
+      "answer": 2,
+      "why": "Listen for the top end. Bright and buzzy means the filter is open; dull, as if behind a door, means closed. A high-pass would also lose the low weight, which is still present here.",
+      "explanations": [
+        "High-pass filter would sound thin and tinny, with no weight. This clip sounds dark and muffled, as if heard through a wall.",
+        "Open filter would sound bright and buzzy. This clip sounds dark and muffled, as if heard through a wall.",
+        "Closed filter. A low-pass filter closed to a few hundred hertz removes the upper harmonics, leaving a dark, muffled sound."
+      ],
+      "id": "ear-timbre-spectrum-66"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the four notes of this synth line. How is the filter set?",
+      "audio": "_music_e18_fo_03.mp3",
+      "options": [
+        "Closed filter",
+        "Open filter",
+        "High-pass filter"
+      ],
+      "answer": 1,
+      "why": "Listen for the top end. Bright and buzzy means the filter is open; dull, as if behind a door, means closed. A high-pass would also lose the low weight, which is still present here.",
+      "explanations": [
+        "Closed filter would sound dark and muffled, as if heard through a wall. This clip sounds bright and buzzy.",
+        "Open filter. With the filter open nothing is removed, so the sawtooth keeps its full bright buzz.",
+        "High-pass filter would sound thin and tinny, with no weight. This clip sounds bright and buzzy."
+      ],
+      "id": "ear-timbre-spectrum-67"
+    },
+    {
+      "type": "mcq",
+      "q": "This sawtooth phrase has a filter on it. Which setting is it?",
+      "audio": "_music_e18_fo_04.mp3",
+      "options": [
+        "Closed filter",
+        "Open filter",
+        "High-pass filter"
+      ],
+      "answer": 0,
+      "why": "Listen for the top end. Bright and buzzy means the filter is open; dull, as if behind a door, means closed. A high-pass would also lose the low weight, which is still present here.",
+      "explanations": [
+        "Closed filter. A low-pass filter closed to a few hundred hertz removes the upper harmonics, leaving a dark, muffled sound.",
+        "Open filter would sound bright and buzzy. This clip sounds dark and muffled, as if heard through a wall.",
+        "High-pass filter would sound thin and tinny, with no weight. This clip sounds dark and muffled, as if heard through a wall."
+      ],
+      "id": "ear-timbre-spectrum-68"
+    },
+    {
+      "type": "mcq",
+      "q": "What state is the filter in?",
+      "audio": "_music_e18_fo_05.mp3",
+      "options": [
+        "High-pass filter",
+        "Open filter",
+        "Closed filter"
+      ],
+      "answer": 1,
+      "why": "Listen for the top end. Bright and buzzy means the filter is open; dull, as if behind a door, means closed. A high-pass would also lose the low weight, which is still present here.",
+      "explanations": [
+        "High-pass filter would sound thin and tinny, with no weight. This clip sounds bright and buzzy.",
+        "Open filter. With the filter open nothing is removed, so the sawtooth keeps its full bright buzz.",
+        "Closed filter would sound dark and muffled, as if heard through a wall. This clip sounds bright and buzzy."
+      ],
+      "id": "ear-timbre-spectrum-69"
+    },
+    {
+      "type": "mcq",
+      "q": "A synth sawtooth line plays. What is the filter doing?",
+      "audio": "_music_e18_fo_06.mp3",
+      "options": [
+        "Open filter",
+        "High-pass filter",
+        "Closed filter"
+      ],
+      "answer": 2,
+      "why": "Listen for the top end. Bright and buzzy means the filter is open; dull, as if behind a door, means closed. A high-pass would also lose the low weight, which is still present here.",
+      "explanations": [
+        "Open filter would sound bright and buzzy. This clip sounds dark and muffled, as if heard through a wall.",
+        "High-pass filter would sound thin and tinny, with no weight. This clip sounds dark and muffled, as if heard through a wall.",
+        "Closed filter. A low-pass filter closed to a few hundred hertz removes the upper harmonics, leaving a dark, muffled sound."
+      ],
+      "id": "ear-timbre-spectrum-70"
+    },
+    {
+      "type": "mcq",
+      "q": "A synth line plays through a filter. Which description fits?",
+      "audio": "_music_e18_fo_07.mp3",
+      "options": [
+        "Open filter",
+        "High-pass filter",
+        "Closed filter"
+      ],
+      "answer": 0,
+      "why": "Listen for the top end. Bright and buzzy means the filter is open; dull, as if behind a door, means closed. A high-pass would also lose the low weight, which is still present here.",
+      "explanations": [
+        "Open filter. With the filter open nothing is removed, so the sawtooth keeps its full bright buzz.",
+        "High-pass filter would sound thin and tinny, with no weight. This clip sounds bright and buzzy.",
+        "Closed filter would sound dark and muffled, as if heard through a wall. This clip sounds bright and buzzy."
+      ],
+      "id": "ear-timbre-spectrum-71"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the four notes of this synth line. How is the filter set?",
+      "audio": "_music_e18_fo_08.mp3",
+      "options": [
+        "High-pass filter",
+        "Open filter",
+        "Closed filter"
+      ],
+      "answer": 2,
+      "why": "Listen for the top end. Bright and buzzy means the filter is open; dull, as if behind a door, means closed. A high-pass would also lose the low weight, which is still present here.",
+      "explanations": [
+        "High-pass filter would sound thin and tinny, with no weight. This clip sounds dark and muffled, as if heard through a wall.",
+        "Open filter would sound bright and buzzy. This clip sounds dark and muffled, as if heard through a wall.",
+        "Closed filter. A low-pass filter closed to a few hundred hertz removes the upper harmonics, leaving a dark, muffled sound."
+      ],
+      "id": "ear-timbre-spectrum-72"
+    },
+    {
+      "type": "mcq",
+      "q": "This sawtooth phrase has a filter on it. Which setting is it?",
+      "audio": "_music_e18_fo_09.mp3",
+      "options": [
+        "Closed filter",
+        "Open filter",
+        "High-pass filter"
+      ],
+      "answer": 1,
+      "why": "Listen for the top end. Bright and buzzy means the filter is open; dull, as if behind a door, means closed. A high-pass would also lose the low weight, which is still present here.",
+      "explanations": [
+        "Closed filter would sound dark and muffled, as if heard through a wall. This clip sounds bright and buzzy.",
+        "Open filter. With the filter open nothing is removed, so the sawtooth keeps its full bright buzz.",
+        "High-pass filter would sound thin and tinny, with no weight. This clip sounds bright and buzzy."
+      ],
+      "id": "ear-timbre-spectrum-73"
+    },
+    {
+      "type": "mcq",
+      "q": "What state is the filter in?",
+      "audio": "_music_e18_fo_10.mp3",
+      "options": [
+        "Closed filter",
+        "Open filter",
+        "High-pass filter"
+      ],
+      "answer": 0,
+      "why": "Listen for the top end. Bright and buzzy means the filter is open; dull, as if behind a door, means closed. A high-pass would also lose the low weight, which is still present here.",
+      "explanations": [
+        "Closed filter. A low-pass filter closed to a few hundred hertz removes the upper harmonics, leaving a dark, muffled sound.",
+        "Open filter would sound bright and buzzy. This clip sounds dark and muffled, as if heard through a wall.",
+        "High-pass filter would sound thin and tinny, with no weight. This clip sounds dark and muffled, as if heard through a wall."
+      ],
+      "id": "ear-timbre-spectrum-74"
+    },
+    {
+      "type": "mcq",
+      "q": "A held pair of synth notes plays. What does its filter do?",
+      "audio": "_music_e18_fs_01.mp3",
+      "options": [
+        "Cutoff falling: the filter closes",
+        "Cutoff not moving",
+        "Cutoff rising: the filter opens"
+      ],
+      "answer": 0,
+      "why": "Compare the start and the end of the tone. Brighter at the end means opening; duller at the end means closing; no change means a still cutoff.",
+      "explanations": [
+        "Cutoff falling. Upper harmonics drop out as the cutoff falls, so the tone goes from bright to dark.",
+        "Cutoff not moving would be a tone that keeps one brightness all the way through. This tone starts bright and ends dark.",
+        "Cutoff rising would be a tone that starts dark and ends bright. This tone starts bright and ends dark."
+      ],
+      "id": "ear-timbre-spectrum-75"
+    },
+    {
+      "type": "mcq",
+      "q": "A low sawtooth drone plays for a few seconds. Which filter move do you hear?",
+      "audio": "_music_e18_fs_02.mp3",
+      "options": [
+        "Cutoff falling: the filter closes",
+        "Cutoff not moving",
+        "Cutoff rising: the filter opens"
+      ],
+      "answer": 1,
+      "why": "Compare the start and the end of the tone. Brighter at the end means opening; duller at the end means closing; no change means a still cutoff.",
+      "explanations": [
+        "Cutoff falling would be a tone that starts bright and ends dark. This tone keeps one brightness all the way through.",
+        "Cutoff not moving. With the cutoff held in place the brightness never changes.",
+        "Cutoff rising would be a tone that starts dark and ends bright. This tone keeps one brightness all the way through."
+      ],
+      "id": "ear-timbre-spectrum-76"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the whole note. How does the filter move?",
+      "audio": "_music_e18_fs_03.mp3",
+      "options": [
+        "Cutoff not moving",
+        "Cutoff falling: the filter closes",
+        "Cutoff rising: the filter opens"
+      ],
+      "answer": 2,
+      "why": "Compare the start and the end of the tone. Brighter at the end means opening; duller at the end means closing; no change means a still cutoff.",
+      "explanations": [
+        "Cutoff not moving would be a tone that keeps one brightness all the way through. This tone starts dark and ends bright.",
+        "Cutoff falling would be a tone that starts bright and ends dark. This tone starts dark and ends bright.",
+        "Cutoff rising. Upper harmonics join in as the cutoff rises, so the tone goes from dark to bright."
+      ],
+      "id": "ear-timbre-spectrum-77"
+    },
+    {
+      "type": "mcq",
+      "q": "A sustained synth tone plays through a low-pass filter. What happens to the cutoff?",
+      "audio": "_music_e18_fs_04.mp3",
+      "options": [
+        "Cutoff falling: the filter closes",
+        "Cutoff not moving",
+        "Cutoff rising: the filter opens"
+      ],
+      "answer": 0,
+      "why": "Compare the start and the end of the tone. Brighter at the end means opening; duller at the end means closing; no change means a still cutoff.",
+      "explanations": [
+        "Cutoff falling. Upper harmonics drop out as the cutoff falls, so the tone goes from bright to dark.",
+        "Cutoff not moving would be a tone that keeps one brightness all the way through. This tone starts bright and ends dark.",
+        "Cutoff rising would be a tone that starts dark and ends bright. This tone starts bright and ends dark."
+      ],
+      "id": "ear-timbre-spectrum-78"
+    },
+    {
+      "type": "mcq",
+      "q": "Which description fits the filter during this tone?",
+      "audio": "_music_e18_fs_05.mp3",
+      "options": [
+        "Cutoff falling: the filter closes",
+        "Cutoff rising: the filter opens",
+        "Cutoff not moving"
+      ],
+      "answer": 2,
+      "why": "Compare the start and the end of the tone. Brighter at the end means opening; duller at the end means closing; no change means a still cutoff.",
+      "explanations": [
+        "Cutoff falling would be a tone that starts bright and ends dark. This tone keeps one brightness all the way through.",
+        "Cutoff rising would be a tone that starts dark and ends bright. This tone keeps one brightness all the way through.",
+        "Cutoff not moving. With the cutoff held in place the brightness never changes."
+      ],
+      "id": "ear-timbre-spectrum-79"
+    },
+    {
+      "type": "mcq",
+      "q": "A held pair of synth notes plays. What does its filter do?",
+      "audio": "_music_e18_fs_06.mp3",
+      "options": [
+        "Cutoff falling: the filter closes",
+        "Cutoff not moving",
+        "Cutoff rising: the filter opens"
+      ],
+      "answer": 0,
+      "why": "Compare the start and the end of the tone. Brighter at the end means opening; duller at the end means closing; no change means a still cutoff.",
+      "explanations": [
+        "Cutoff falling. Upper harmonics drop out as the cutoff falls, so the tone goes from bright to dark.",
+        "Cutoff not moving would be a tone that keeps one brightness all the way through. This tone starts bright and ends dark.",
+        "Cutoff rising would be a tone that starts dark and ends bright. This tone starts bright and ends dark."
+      ],
+      "id": "ear-timbre-spectrum-80"
+    },
+    {
+      "type": "mcq",
+      "q": "A low sawtooth drone plays for a few seconds. Which filter move do you hear?",
+      "audio": "_music_e18_fs_07.mp3",
+      "options": [
+        "Cutoff falling: the filter closes",
+        "Cutoff rising: the filter opens",
+        "Cutoff not moving"
+      ],
+      "answer": 1,
+      "why": "Compare the start and the end of the tone. Brighter at the end means opening; duller at the end means closing; no change means a still cutoff.",
+      "explanations": [
+        "Cutoff falling would be a tone that starts bright and ends dark. This tone starts dark and ends bright.",
+        "Cutoff rising. Upper harmonics join in as the cutoff rises, so the tone goes from dark to bright.",
+        "Cutoff not moving would be a tone that keeps one brightness all the way through. This tone starts dark and ends bright."
+      ],
+      "id": "ear-timbre-spectrum-81"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the whole note. How does the filter move?",
+      "audio": "_music_e18_fs_08.mp3",
+      "options": [
+        "Cutoff falling: the filter closes",
+        "Cutoff rising: the filter opens",
+        "Cutoff not moving"
+      ],
+      "answer": 2,
+      "why": "Compare the start and the end of the tone. Brighter at the end means opening; duller at the end means closing; no change means a still cutoff.",
+      "explanations": [
+        "Cutoff falling would be a tone that starts bright and ends dark. This tone keeps one brightness all the way through.",
+        "Cutoff rising would be a tone that starts dark and ends bright. This tone keeps one brightness all the way through.",
+        "Cutoff not moving. With the cutoff held in place the brightness never changes."
+      ],
+      "id": "ear-timbre-spectrum-82"
+    },
+    {
+      "type": "mcq",
+      "q": "A sustained synth tone plays through a low-pass filter. What happens to the cutoff?",
+      "audio": "_music_e18_fs_09.mp3",
+      "options": [
+        "Cutoff not moving",
+        "Cutoff rising: the filter opens",
+        "Cutoff falling: the filter closes"
+      ],
+      "answer": 1,
+      "why": "Compare the start and the end of the tone. Brighter at the end means opening; duller at the end means closing; no change means a still cutoff.",
+      "explanations": [
+        "Cutoff not moving would be a tone that keeps one brightness all the way through. This tone starts dark and ends bright.",
+        "Cutoff rising. Upper harmonics join in as the cutoff rises, so the tone goes from dark to bright.",
+        "Cutoff falling would be a tone that starts bright and ends dark. This tone starts dark and ends bright."
+      ],
+      "id": "ear-timbre-spectrum-83"
+    },
+    {
+      "type": "mcq",
+      "q": "Which description fits the filter during this tone?",
+      "audio": "_music_e18_fs_10.mp3",
+      "options": [
+        "Cutoff not moving",
+        "Cutoff rising: the filter opens",
+        "Cutoff falling: the filter closes"
+      ],
+      "answer": 2,
+      "why": "Compare the start and the end of the tone. Brighter at the end means opening; duller at the end means closing; no change means a still cutoff.",
+      "explanations": [
+        "Cutoff not moving would be a tone that keeps one brightness all the way through. This tone starts bright and ends dark.",
+        "Cutoff rising would be a tone that starts dark and ends bright. This tone starts bright and ends dark.",
+        "Cutoff falling. Upper harmonics drop out as the cutoff falls, so the tone goes from bright to dark."
+      ],
+      "id": "ear-timbre-spectrum-84"
+    },
+    {
+      "type": "mcq",
+      "q": "A held pair of synth notes plays. What does its filter do?",
+      "audio": "_music_e18_fs_11.mp3",
+      "options": [
+        "Cutoff not moving",
+        "Cutoff rising: the filter opens",
+        "Cutoff falling: the filter closes"
+      ],
+      "answer": 1,
+      "why": "Compare the start and the end of the tone. Brighter at the end means opening; duller at the end means closing; no change means a still cutoff.",
+      "explanations": [
+        "Cutoff not moving would be a tone that keeps one brightness all the way through. This tone starts dark and ends bright.",
+        "Cutoff rising. Upper harmonics join in as the cutoff rises, so the tone goes from dark to bright.",
+        "Cutoff falling would be a tone that starts bright and ends dark. This tone starts dark and ends bright."
+      ],
+      "id": "ear-timbre-spectrum-85"
+    },
+    {
+      "type": "mcq",
+      "q": "A low sawtooth drone plays for a few seconds. Which filter move do you hear?",
+      "audio": "_music_e18_fs_12.mp3",
+      "options": [
+        "Cutoff not moving",
+        "Cutoff falling: the filter closes",
+        "Cutoff rising: the filter opens"
+      ],
+      "answer": 0,
+      "why": "Compare the start and the end of the tone. Brighter at the end means opening; duller at the end means closing; no change means a still cutoff.",
+      "explanations": [
+        "Cutoff not moving. With the cutoff held in place the brightness never changes.",
+        "Cutoff falling would be a tone that starts bright and ends dark. This tone keeps one brightness all the way through.",
+        "Cutoff rising would be a tone that starts dark and ends bright. This tone keeps one brightness all the way through."
+      ],
+      "id": "ear-timbre-spectrum-86"
+    }
+  ]
+}

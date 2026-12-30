@@ -1,0 +1,37 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rm_six_eight_vs_three_four"
+  ],
+  "mistake": "6/8 and 3/4 contain the same total eighth-note duration but organize it into different pulses.",
+  "animation_todo": "Keep six equal eighths fixed and switch accents between 3+3 and 2+2+2.",
+  "exercises": [
+    {
+      "id": "fund-six-eight-1",
+      "type": "mcq",
+      "q": "A bar of 6/8 and a bar of 3/4 both hold six eighth notes. What differs?",
+      "options": [
+        "The grouping: 3 + 3 or 2 + 2 + 2",
+        "The total length of the bar",
+        "The speed of each eighth note",
+        "The number of eighth notes"
+      ],
+      "answer": 0,
+      "why": "Same six notes, different grouping."
+    },
+    {
+      "id": "fund-six-eight-2",
+      "type": "qa",
+      "q": "Six equal eighth notes fit both 6/8 and 3/4. What changes between the usual groupings?",
+      "a": "6/8 groups them as 3+3; 3/4 groups them as 2+2+2.",
+      "why": "Equal total duration does not imply the same beat grouping."
+    },
+    {
+      "id": "fund-six-eight-3",
+      "type": "qa",
+      "q": "A bar has two main pulses, each containing three equal eighths. Choose 6/8 or 3/4.",
+      "a": "6/8.",
+      "why": "The main pulse is a dotted quarter in compound duple meter."
+    }
+  ]
+}

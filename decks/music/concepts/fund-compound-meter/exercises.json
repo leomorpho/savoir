@@ -1,0 +1,37 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rm_compound_meter"
+  ],
+  "mistake": "The six in 6/8 normally counts eighth-note subdivisions, not six main beats.",
+  "animation_todo": "Switch 6/8, 9/8 and 12/8; bracket each dotted-quarter pulse around three eighths.",
+  "exercises": [
+    {
+      "id": "fund-compound-meter-1",
+      "type": "qa",
+      "q": "How many beats are in a bar of 9/8?",
+      "why": "9 ÷ 3 = 3 beats.",
+      "a": "3 beats"
+    },
+    {
+      "id": "fund-compound-meter-2",
+      "type": "mcq",
+      "q": "Which time signature has two beats in a bar, like 2/4, but divides each beat in three?",
+      "options": [
+        "6/8",
+        "3/4",
+        "4/4",
+        "12/8"
+      ],
+      "answer": 0,
+      "why": "Compound duple is 6/8."
+    },
+    {
+      "id": "fund-compound-meter-3",
+      "type": "qa",
+      "q": "In ordinary 12/8, should the main pulse usually mark four dotted quarters or twelve eighths?",
+      "a": "Four dotted quarters. Each main beat contains three eighth notes.",
+      "why": "The top number counts subdivisions in compound meter."
+    }
+  ]
+}

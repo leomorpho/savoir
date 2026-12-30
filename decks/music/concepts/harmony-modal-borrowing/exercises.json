@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "chr_mixture",
+    "brp_rock_palette"
+  ],
+  "mistake": "Borrowing from A minor is parallel-mode mixture in C major.",
+  "animation_todo": "Switch C major and C minor while fixing tonic C; move a shared chord panel between their palettes.",
+  "exercises": [
+    {
+      "id": "harmony-modal-borrowing-1",
+      "type": "qa",
+      "q": "What is the parallel minor of C major?",
+      "a": "C minor.",
+      "why": "Parallel keys retain a tonic while changing mode."
+    },
+    {
+      "id": "harmony-modal-borrowing-2",
+      "type": "qa",
+      "q": "Why can F minor be described as borrowed in C major?",
+      "a": "It belongs to parallel C minor and introduces A♭.",
+      "why": "F–A♭–C is available in C minor even though C major uses A natural."
+    },
+    {
+      "id": "harmony-modal-borrowing-3",
+      "type": "qa",
+      "q": "In G major, from which parallel key can C minor be borrowed?",
+      "a": "G minor.",
+      "why": "G minor contains C, E♭ and G, supplying the borrowed minor iv."
+    }
+  ]
+}

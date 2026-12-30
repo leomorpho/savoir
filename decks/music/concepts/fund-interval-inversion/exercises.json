@@ -1,0 +1,71 @@
+{
+  "format": "text/1",
+  "sources": [
+    "iv_inv_number",
+    "iv_inv_quality"
+  ],
+  "mistake": "Moving one endpoint by an octave changes both the interval number and its quality.",
+  "animation_todo": "Move the lower note of C–E above E and show the third becoming a sixth with complementary quality.",
+  "exercises": [
+    {
+      "id": "fund-interval-inversion-1",
+      "type": "mcq",
+      "q": "A major sixth is 9 semitones. What is its inversion?",
+      "options": [
+        "Minor third",
+        "Major third",
+        "Perfect fourth",
+        "Minor seventh"
+      ],
+      "answer": 0,
+      "why": "A sixth inverts to a third, and major to minor."
+    },
+    {
+      "id": "fund-interval-inversion-2",
+      "type": "qa",
+      "q": "A second is inverted. What interval number does the inversion have?",
+      "why": "9 − 2 = 7: a second inverts to a seventh.",
+      "a": "7 (interval number)"
+    },
+    {
+      "id": "fund-interval-inversion-3",
+      "type": "mcq",
+      "q": "Which two intervals are inversions of each other?",
+      "options": [
+        "Second and sixth",
+        "Third and sixth",
+        "Fourth and sixth",
+        "Fifth and seventh"
+      ],
+      "answer": 1,
+      "why": "Inversion pairs add to 9: 2 and 7, 3 and 6, 4 and 5."
+    },
+    {
+      "id": "fund-interval-inversion-4",
+      "type": "match",
+      "q": "Match each interval to its inversion.",
+      "pairs": [
+        [
+          "Major third",
+          "Minor sixth"
+        ],
+        [
+          "Minor seventh",
+          "Major second"
+        ],
+        [
+          "Perfect fifth",
+          "Perfect fourth"
+        ],
+        [
+          "Augmented fourth",
+          "Diminished fifth"
+        ]
+      ],
+      "extra": [
+        "Major sixth"
+      ],
+      "why": "Numbers add to 9; major and minor swap, augmented and diminished swap, perfect stays perfect."
+    }
+  ]
+}

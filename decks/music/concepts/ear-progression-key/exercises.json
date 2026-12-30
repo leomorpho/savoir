@@ -1,0 +1,646 @@
+{
+  "format": "text/1",
+  "sources": [
+    "epc_major_or_minor"
+  ],
+  "mistake": "A descending bass means a minor key.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear major and minor progressions. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A four-chord progression plays, starting on its home chord. Is the key major or minor?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
+      },
+      "options": [
+        "Minor key",
+        "Major key",
+        "A key change partway"
+      ],
+      "answer": 1,
+      "why": "The home chord sets the colour: a major third makes it bright, a minor third makes it dark.",
+      "explanations": [
+        "Minor key would have a minor home chord (i); this home chord is major.",
+        "Major key: the home chord is I, a major chord, and every chord belongs to one major key. The progression is I–IV–V–I.",
+        "Every chord here belongs to one key from start to end, so no key change happens."
+      ],
+      "id": "ear-progression-key-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to a progression that starts on its home chord. Does it sound major-key or minor-key?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            8,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            10
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.1
+      },
+      "options": [
+        "Minor key",
+        "Major key",
+        "A key change partway"
+      ],
+      "answer": 0,
+      "why": "The home chord sets the colour: a major third makes it bright, a minor third makes it dark.",
+      "explanations": [
+        "Minor key: the home chord is i, a minor chord, and every chord belongs to one minor key. The progression is i–iv–v–i.",
+        "Major key would have a major home chord (I); this home chord is minor.",
+        "Every chord here belongs to one key from start to end, so no key change happens."
+      ],
+      "id": "ear-progression-key-2"
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord progression plays, starting on its home chord. Is the key major or minor?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -15,
+            4,
+            9,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.15
+      },
+      "options": [
+        "Minor key",
+        "A key change partway",
+        "Major key"
+      ],
+      "answer": 2,
+      "why": "The home chord sets the colour: a major third makes it bright, a minor third makes it dark.",
+      "explanations": [
+        "Minor key would have a minor home chord (i); this home chord is major.",
+        "Every chord here belongs to one key from start to end, so no key change happens.",
+        "Major key: the home chord is I, a major chord, and every chord belongs to one major key. The progression is I–vi–IV–V."
+      ],
+      "id": "ear-progression-key-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to a progression that starts on its home chord. Does it sound major-key or minor-key?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            8,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.75,
+        "gap": 0.1
+      },
+      "options": [
+        "Major key",
+        "A key change partway",
+        "Minor key"
+      ],
+      "answer": 2,
+      "why": "The home chord sets the colour: a major third makes it bright, a minor third makes it dark.",
+      "explanations": [
+        "Major key would have a major home chord (I); this home chord is minor.",
+        "Every chord here belongs to one key from start to end, so no key change happens.",
+        "Minor key: the home chord is i, a minor chord, and every chord belongs to one minor key. The progression is i–iv–V–i."
+      ],
+      "id": "ear-progression-key-4"
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord progression plays, starting on its home chord. Is the key major or minor?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -3,
+            4,
+            9,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.12
+      },
+      "options": [
+        "A key change partway",
+        "Minor key",
+        "Major key"
+      ],
+      "answer": 2,
+      "why": "The home chord sets the colour: a major third makes it bright, a minor third makes it dark.",
+      "explanations": [
+        "Every chord here belongs to one key from start to end, so no key change happens.",
+        "Minor key would have a minor home chord (i); this home chord is major.",
+        "Major key: the home chord is I, a major chord, and every chord belongs to one major key. The progression is I–V–vi–IV."
+      ],
+      "id": "ear-progression-key-5"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to a progression that starts on its home chord. Does it sound major-key or minor-key?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -16,
+            3,
+            8,
+            12
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.85,
+        "gap": 0.14
+      },
+      "options": [
+        "Minor key",
+        "A key change partway",
+        "Major key"
+      ],
+      "answer": 0,
+      "why": "The home chord sets the colour: a major third makes it bright, a minor third makes it dark.",
+      "explanations": [
+        "Minor key: the home chord is i, a minor chord, and every chord belongs to one minor key. The progression is i–♭VI–♭VII–i.",
+        "Every chord here belongs to one key from start to end, so no key change happens.",
+        "Major key would have a major home chord (I); this home chord is minor."
+      ],
+      "id": "ear-progression-key-6"
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord progression plays, starting on its home chord. Is the key major or minor?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
+      },
+      "options": [
+        "Minor key",
+        "A key change partway",
+        "Major key"
+      ],
+      "answer": 2,
+      "why": "The home chord sets the colour: a major third makes it bright, a minor third makes it dark.",
+      "explanations": [
+        "Minor key would have a minor home chord (i); this home chord is major.",
+        "Every chord here belongs to one key from start to end, so no key change happens.",
+        "Major key: the home chord is I, a major chord, and every chord belongs to one major key. The progression is I–IV–I–V."
+      ],
+      "id": "ear-progression-key-7"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to a progression that starts on its home chord. Does it sound major-key or minor-key?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -14,
+            2,
+            5,
+            10
+          ],
+          [
+            -16,
+            0,
+            3,
+            8
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.1
+      },
+      "options": [
+        "A key change partway",
+        "Major key",
+        "Minor key"
+      ],
+      "answer": 2,
+      "why": "The home chord sets the colour: a major third makes it bright, a minor third makes it dark.",
+      "explanations": [
+        "Every chord here belongs to one key from start to end, so no key change happens.",
+        "Major key would have a major home chord (I); this home chord is minor.",
+        "Minor key: the home chord is i, a minor chord, and every chord belongs to one minor key. The progression is i–♭VII–♭VI–V."
+      ],
+      "id": "ear-progression-key-8"
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord progression plays, starting on its home chord. Is the key major or minor?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.15
+      },
+      "options": [
+        "A key change partway",
+        "Major key",
+        "Minor key"
+      ],
+      "answer": 1,
+      "why": "The home chord sets the colour: a major third makes it bright, a minor third makes it dark.",
+      "explanations": [
+        "Every chord here belongs to one key from start to end, so no key change happens.",
+        "Major key: the home chord is I, a major chord, and every chord belongs to one major key. The progression is I–V–IV–I.",
+        "Minor key would have a minor home chord (i); this home chord is major."
+      ],
+      "id": "ear-progression-key-9"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to a progression that starts on its home chord. Does it sound major-key or minor-key?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -16,
+            3,
+            8,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            10
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.75,
+        "gap": 0.1
+      },
+      "options": [
+        "Major key",
+        "A key change partway",
+        "Minor key"
+      ],
+      "answer": 2,
+      "why": "The home chord sets the colour: a major third makes it bright, a minor third makes it dark.",
+      "explanations": [
+        "Major key would have a major home chord (I); this home chord is minor.",
+        "Every chord here belongs to one key from start to end, so no key change happens.",
+        "Minor key: the home chord is i, a minor chord, and every chord belongs to one minor key. The progression is i–♭VI–v–i."
+      ],
+      "id": "ear-progression-key-10"
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord progression plays, starting on its home chord. Is the key major or minor?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -3,
+            4,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.12
+      },
+      "options": [
+        "Major key",
+        "Minor key",
+        "A key change partway"
+      ],
+      "answer": 0,
+      "why": "The home chord sets the colour: a major third makes it bright, a minor third makes it dark.",
+      "explanations": [
+        "Major key: the home chord is I, a major chord, and every chord belongs to one major key. The progression is I–IV–vi–V.",
+        "Minor key would have a minor home chord (i); this home chord is major.",
+        "Every chord here belongs to one key from start to end, so no key change happens."
+      ],
+      "id": "ear-progression-key-11"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to a progression that starts on its home chord. Does it sound major-key or minor-key?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -16,
+            3,
+            8,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.85,
+        "gap": 0.14
+      },
+      "options": [
+        "Minor key",
+        "A key change partway",
+        "Major key"
+      ],
+      "answer": 0,
+      "why": "The home chord sets the colour: a major third makes it bright, a minor third makes it dark.",
+      "explanations": [
+        "Minor key: the home chord is i, a minor chord, and every chord belongs to one minor key. The progression is i–♭VI–V–i.",
+        "Every chord here belongs to one key from start to end, so no key change happens.",
+        "Major key would have a major home chord (I); this home chord is minor."
+      ],
+      "id": "ear-progression-key-12"
+    }
+  ]
+}

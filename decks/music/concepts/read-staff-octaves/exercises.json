@@ -1,0 +1,82 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rnn_octave_numbers",
+    "rp_octave_signs",
+    "rp_clef_8"
+  ],
+  "mistake": "The letter alone leaves the octave unresolved; an octave sign changes sounding register.",
+  "animation_todo": "Toggle an 8va bracket over a fixed staff note and show the sounding pitch shifting an octave.",
+  "exercises": [
+    {
+      "id": "read-staff-octaves-1",
+      "type": "mcq",
+      "q": "A flute phrase would need four ledger lines above the staff. Which notation gives the same sound with fewer ledger lines?",
+      "options": [
+        "Write it an octave lower and put 8va above it",
+        "Write it an octave lower and put 8vb below it",
+        "Write it an octave higher",
+        "Switch to bass clef"
+      ],
+      "answer": 0,
+      "why": "An 8va sign lets the notes sit an octave lower on the page while still sounding an octave higher."
+    },
+    {
+      "id": "read-staff-octaves-2",
+      "type": "qa",
+      "q": "A note is written as A4 under an 8va sign. What frequency sounds? (A4 = 440 Hz, 12-tone equal temperament.)",
+      "why": "One octave up doubles 440 Hz to 880 Hz.",
+      "a": "880 Hz"
+    },
+    {
+      "id": "read-staff-octaves-3",
+      "type": "mcq",
+      "q": "Which note, with its octave number, is drawn on the staff?",
+      "staff": {
+        "clef": "treble",
+        "measures": [
+          [
+            "B4/w"
+          ]
+        ]
+      },
+      "options": [
+        "B5",
+        "B4",
+        "B3",
+        "A4"
+      ],
+      "answer": 1,
+      "why": "The middle line of the treble staff is B4. B3, the same letter an octave lower, sits below the staff."
+    },
+    {
+      "id": "read-staff-octaves-4",
+      "type": "mcq",
+      "q": "Which note, with its octave number, is drawn on the staff?",
+      "staff": {
+        "clef": "treble",
+        "measures": [
+          [
+            "C5/w"
+          ]
+        ]
+      },
+      "options": [
+        "C4",
+        "C6",
+        "C5",
+        "D5"
+      ],
+      "answer": 2,
+      "why": "The third space of the treble staff is C5, one octave above middle C (C4)."
+    },
+    {
+      "id": "read-staff-octaves-5",
+      "type": "qa",
+      "q": "A written C5 has an 8va bracket. What sounds, and what happens when the bracket ends?",
+      "a": "C6 sounds under the bracket; later unmarked notes return to their written register.",
+      "why": "8va shifts the sounding pitch up one octave for its marked span."
+    }
+  ],
+  "app_only": true
+}

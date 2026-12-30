@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "sources": [
+    "vl_guide_tones",
+    "jz_guide_tones",
+    "ch3_shell"
+  ],
+  "mistake": "The fifth always tells major, minor and dominant-seventh qualities apart.",
+  "animation_todo": "Toggle fifth present or absent in a shell while keeping third and seventh highlighted; compare which quality information remains.",
+  "exercises": [
+    {
+      "id": "harmony-guide-tones-1",
+      "type": "qa",
+      "q": "Which two guide tones belong to Dm7?",
+      "a": "F and C.",
+      "why": "F is Dm7’s minor third and C its minor seventh."
+    },
+    {
+      "id": "harmony-guide-tones-2",
+      "type": "qa",
+      "q": "What can a shell voicing of G7 omit while retaining root, third and seventh?",
+      "a": "D, the fifth.",
+      "why": "The fifth is not needed to retain the major-third/minor-seventh signature of G7."
+    },
+    {
+      "id": "harmony-guide-tones-3",
+      "type": "qa",
+      "q": "Which guide tones distinguish Cmaj7 from C7?",
+      "a": "Both have E as third, but Cmaj7 has B and C7 has B♭ as seventh.",
+      "why": "The changed seventh distinguishes these two major-triad-based chord types."
+    }
+  ]
+}

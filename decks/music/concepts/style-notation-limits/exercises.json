@@ -1,0 +1,45 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ot2_translating_notation",
+    "ot2_microtonal_edo",
+    "ot2_ji_practice",
+    "ot_pentatonic_east",
+    "ot_japanese_scales"
+  ],
+  "mistake": "The same number of scale notes means the same musical system.",
+  "animation_todo": "Show silent layers of a hypothetical transcription: discrete pitches, continuous inflection, grouping and emphasis. Toggle layers off and identify which distinctions disappear.",
+  "exercises": [
+    {
+      "id": "style-notation-limits-1",
+      "type": "mcq",
+      "q": "Two five-note collections come from different practices. What can be concluded from the shared count alone?",
+      "options": [
+        "Only that each listed collection contains five notes",
+        "They have identical tuning and phrasing",
+        "One is a copy of the other"
+      ],
+      "answer": 0,
+      "why": "A count does not specify interval sizes, hierarchy or performance behavior."
+    },
+    {
+      "id": "style-notation-limits-2",
+      "type": "qa",
+      "q": "What should a transcription disclose when fixed keyboard pitches only approximate the source intonation?",
+      "a": "It should state the approximation and, where possible, annotate the intended pitch relationships or inflections.",
+      "why": "A shared note count or notation does not make two musical practices equivalent."
+    },
+    {
+      "id": "style-notation-limits-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "A transcription chooses what to preserve.",
+        "A shared note count or notation does not make two musical practices equivalent.",
+        "A feature omitted by standard staff notation must be absent or unimportant in the original practice."
+      ],
+      "wrong": 2,
+      "why": "Notation is selective; omission may reflect the representation’s limits rather than the music’s structure."
+    }
+  ]
+}

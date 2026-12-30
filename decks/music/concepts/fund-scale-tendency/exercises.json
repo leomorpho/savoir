@@ -1,0 +1,63 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sk2_stable_unstable",
+    "sk2_tend_7_1",
+    "sk2_tend_4_3",
+    "sk_leading_subtonic"
+  ],
+  "mistake": "A tendency is a common tonal direction, not a rule that forbids every other continuation.",
+  "animation_todo": "Place B and F against a C tonic and let the learner move them toward C and E or away from those targets.",
+  "exercises": [
+    {
+      "id": "fund-scale-tendency-1",
+      "type": "mcq",
+      "q": "Over the C major home chord (C E G), which melody note lies outside that chord?",
+      "options": [
+        "D, degree 2",
+        "E, degree 3",
+        "G, degree 5"
+      ],
+      "answer": 0,
+      "why": "D can add movement or colour over this chord. Over a different chord it may itself be a chord note."
+    },
+    {
+      "id": "fund-scale-tendency-2",
+      "type": "qa",
+      "q": "Degrees 1, 3 and 5 are C E G in C major. Why are they called home-chord notes?",
+      "a": "C E G are the notes that make the C major home chord.",
+      "why": "A chord is a group of notes played together. If the chord changes, the set of chord notes changes too."
+    },
+    {
+      "id": "fund-scale-tendency-3",
+      "type": "match",
+      "q": "Match these common major-key moves to their note names in C major. Degree 1 is C. Other melodic moves are possible.",
+      "pairs": [
+        [
+          "2→1",
+          "D→C"
+        ],
+        [
+          "4→3",
+          "F→E"
+        ],
+        [
+          "6→5",
+          "A→G"
+        ],
+        [
+          "7→upper 1",
+          "B→C"
+        ]
+      ],
+      "why": "Each example moves to a note of the C E G home chord. Other moves are possible; for example, D (2) can also move up to E (3)."
+    },
+    {
+      "id": "fund-scale-tendency-4",
+      "type": "qa",
+      "q": "In B♭ major, the leading tone (degree 7) is A and home is B♭. How many semitones (keyboard steps) is A below B♭?",
+      "why": "A to B♭ is one semitone upward. A leading tone sits one semitone below home.",
+      "a": "1 semitones"
+    }
+  ]
+}

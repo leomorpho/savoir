@@ -1,0 +1,1444 @@
+{
+  "format": "text/1",
+  "sources": [
+    "etf_env_release",
+    "etf_env_shape",
+    "etf_fx_four",
+    "etf_fx_reverb_delay",
+    "etf_fx_reverb_size",
+    "etf_fx_dist_chorus",
+    "etf_fx_compression"
+  ],
+  "mistake": "Any lingering sound is delay, and any quieter sound is compression.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear envelopes and effects. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A single synth note plays and is then let go. How does it end?",
+      "audio": "_music_e18_er_01.mp3",
+      "options": [
+        "Short release: it stops as the key is let go",
+        "Slow attack: it fades in",
+        "Long release: it rings out after the key is let go"
+      ],
+      "answer": 2,
+      "why": "Listen to the moment the note ends. A clean stop is a short release; a tail that fades over a second or more is a long one.",
+      "explanations": [
+        "Short release would be a note that stops almost instantly. This note rings on and fades slowly.",
+        "Slow attack would be a note that starts gradually. This note rings on and fades slowly.",
+        "Long release. A long release lets the note fade slowly after the key is let go."
+      ],
+      "id": "ear-timbre-time-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the end of this note. Which description fits?",
+      "audio": "_music_e18_er_02.mp3",
+      "options": [
+        "Slow attack: it fades in",
+        "Short release: it stops as the key is let go",
+        "Long release: it rings out after the key is let go"
+      ],
+      "answer": 1,
+      "why": "Listen to the moment the note ends. A clean stop is a short release; a tail that fades over a second or more is a long one.",
+      "explanations": [
+        "Slow attack would be a note that starts gradually. This note stops almost instantly.",
+        "Short release. A short release cuts the note off almost at once.",
+        "Long release would be a note that rings on and fades slowly. This note stops almost instantly."
+      ],
+      "id": "ear-timbre-time-2"
+    },
+    {
+      "type": "mcq",
+      "q": "A synth note is held and released. How does it die away?",
+      "audio": "_music_e18_er_03.mp3",
+      "options": [
+        "Long release: it rings out after the key is let go",
+        "Slow attack: it fades in",
+        "Short release: it stops as the key is let go"
+      ],
+      "answer": 0,
+      "why": "Listen to the moment the note ends. A clean stop is a short release; a tail that fades over a second or more is a long one.",
+      "explanations": [
+        "Long release. A long release lets the note fade slowly after the key is let go.",
+        "Slow attack would be a note that starts gradually. This note rings on and fades slowly.",
+        "Short release would be a note that stops almost instantly. This note rings on and fades slowly."
+      ],
+      "id": "ear-timbre-time-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Which description of this note's ending is right?",
+      "audio": "_music_e18_er_04.mp3",
+      "options": [
+        "Slow attack: it fades in",
+        "Short release: it stops as the key is let go",
+        "Long release: it rings out after the key is let go"
+      ],
+      "answer": 1,
+      "why": "Listen to the moment the note ends. A clean stop is a short release; a tail that fades over a second or more is a long one.",
+      "explanations": [
+        "Slow attack would be a note that starts gradually. This note stops almost instantly.",
+        "Short release. A short release cuts the note off almost at once.",
+        "Long release would be a note that rings on and fades slowly. This note stops almost instantly."
+      ],
+      "id": "ear-timbre-time-4"
+    },
+    {
+      "type": "mcq",
+      "q": "What does the release of this note do?",
+      "audio": "_music_e18_er_05.mp3",
+      "options": [
+        "Long release: it rings out after the key is let go",
+        "Slow attack: it fades in",
+        "Short release: it stops as the key is let go"
+      ],
+      "answer": 0,
+      "why": "Listen to the moment the note ends. A clean stop is a short release; a tail that fades over a second or more is a long one.",
+      "explanations": [
+        "Long release. A long release lets the note fade slowly after the key is let go.",
+        "Slow attack would be a note that starts gradually. This note rings on and fades slowly.",
+        "Short release would be a note that stops almost instantly. This note rings on and fades slowly."
+      ],
+      "id": "ear-timbre-time-5"
+    },
+    {
+      "type": "mcq",
+      "q": "A single synth note plays and is then let go. How does it end?",
+      "audio": "_music_e18_er_06.mp3",
+      "options": [
+        "Long release: it rings out after the key is let go",
+        "Slow attack: it fades in",
+        "Short release: it stops as the key is let go"
+      ],
+      "answer": 2,
+      "why": "Listen to the moment the note ends. A clean stop is a short release; a tail that fades over a second or more is a long one.",
+      "explanations": [
+        "Long release would be a note that rings on and fades slowly. This note stops almost instantly.",
+        "Slow attack would be a note that starts gradually. This note stops almost instantly.",
+        "Short release. A short release cuts the note off almost at once."
+      ],
+      "id": "ear-timbre-time-6"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the end of this note. Which description fits?",
+      "audio": "_music_e18_er_07.mp3",
+      "options": [
+        "Slow attack: it fades in",
+        "Long release: it rings out after the key is let go",
+        "Short release: it stops as the key is let go"
+      ],
+      "answer": 1,
+      "why": "Listen to the moment the note ends. A clean stop is a short release; a tail that fades over a second or more is a long one.",
+      "explanations": [
+        "Slow attack would be a note that starts gradually. This note rings on and fades slowly.",
+        "Long release. A long release lets the note fade slowly after the key is let go.",
+        "Short release would be a note that stops almost instantly. This note rings on and fades slowly."
+      ],
+      "id": "ear-timbre-time-7"
+    },
+    {
+      "type": "mcq",
+      "q": "A synth note is held and released. How does it die away?",
+      "audio": "_music_e18_er_08.mp3",
+      "options": [
+        "Short release: it stops as the key is let go",
+        "Long release: it rings out after the key is let go",
+        "Slow attack: it fades in"
+      ],
+      "answer": 0,
+      "why": "Listen to the moment the note ends. A clean stop is a short release; a tail that fades over a second or more is a long one.",
+      "explanations": [
+        "Short release. A short release cuts the note off almost at once.",
+        "Long release would be a note that rings on and fades slowly. This note stops almost instantly.",
+        "Slow attack would be a note that starts gradually. This note stops almost instantly."
+      ],
+      "id": "ear-timbre-time-8"
+    },
+    {
+      "type": "mcq",
+      "q": "Which description of this note's ending is right?",
+      "audio": "_music_e18_er_09.mp3",
+      "options": [
+        "Slow attack: it fades in",
+        "Short release: it stops as the key is let go",
+        "Long release: it rings out after the key is let go"
+      ],
+      "answer": 2,
+      "why": "Listen to the moment the note ends. A clean stop is a short release; a tail that fades over a second or more is a long one.",
+      "explanations": [
+        "Slow attack would be a note that starts gradually. This note rings on and fades slowly.",
+        "Short release would be a note that stops almost instantly. This note rings on and fades slowly.",
+        "Long release. A long release lets the note fade slowly after the key is let go."
+      ],
+      "id": "ear-timbre-time-9"
+    },
+    {
+      "type": "mcq",
+      "q": "What does the release of this note do?",
+      "audio": "_music_e18_er_10.mp3",
+      "options": [
+        "Short release: it stops as the key is let go",
+        "Long release: it rings out after the key is let go",
+        "Slow attack: it fades in"
+      ],
+      "answer": 0,
+      "why": "Listen to the moment the note ends. A clean stop is a short release; a tail that fades over a second or more is a long one.",
+      "explanations": [
+        "Short release. A short release cuts the note off almost at once.",
+        "Long release would be a note that rings on and fades slowly. This note stops almost instantly.",
+        "Slow attack would be a note that starts gradually. This note stops almost instantly."
+      ],
+      "id": "ear-timbre-time-10"
+    },
+    {
+      "type": "mcq",
+      "q": "A single synth note plays. Which envelope shape does its loudness follow?",
+      "audio": "_music_e18_es_01.mp3",
+      "options": [
+        "Pluck: instant start, quick fade",
+        "Held: instant start, flat, abrupt stop",
+        "Swell: slow fade-in, then fade out"
+      ],
+      "answer": 1,
+      "why": "Listen to the very start and the middle. A slow start is a swell; a start that fades away on its own is a pluck; a flat middle that cuts off is a held note.",
+      "explanations": [
+        "Pluck would be a note that starts at full volume and dies away at once. This note starts at once, stays steady, then stops abruptly.",
+        "Held. A held note jumps to its level, stays flat, then stops abruptly, like an organ key.",
+        "Swell would be a note that fades in slowly. This note starts at once, stays steady, then stops abruptly."
+      ],
+      "id": "ear-timbre-time-11"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the loudness of this one note. Which shape is it?",
+      "audio": "_music_e18_es_02.mp3",
+      "options": [
+        "Pluck: instant start, quick fade",
+        "Held: instant start, flat, abrupt stop",
+        "Swell: slow fade-in, then fade out"
+      ],
+      "answer": 2,
+      "why": "Listen to the very start and the middle. A slow start is a swell; a start that fades away on its own is a pluck; a flat middle that cuts off is a held note.",
+      "explanations": [
+        "Pluck would be a note that starts at full volume and dies away at once. This note fades in slowly.",
+        "Held would be a note that starts at once, stays steady, then stops abruptly. This note fades in slowly.",
+        "Swell. A swell has a long attack: the note fades in gradually before it fades out."
+      ],
+      "id": "ear-timbre-time-12"
+    },
+    {
+      "type": "mcq",
+      "q": "Which envelope shape fits this note?",
+      "audio": "_music_e18_es_03.mp3",
+      "options": [
+        "Pluck: instant start, quick fade",
+        "Swell: slow fade-in, then fade out",
+        "Held: instant start, flat, abrupt stop"
+      ],
+      "answer": 0,
+      "why": "Listen to the very start and the middle. A slow start is a swell; a start that fades away on its own is a pluck; a flat middle that cuts off is a held note.",
+      "explanations": [
+        "Pluck. A pluck has an instant attack and then dies away at once, even if the key stays down.",
+        "Swell would be a note that fades in slowly. This note starts at full volume and dies away at once.",
+        "Held would be a note that starts at once, stays steady, then stops abruptly. This note starts at full volume and dies away at once."
+      ],
+      "id": "ear-timbre-time-13"
+    },
+    {
+      "type": "mcq",
+      "q": "A single note plays. How does its volume move from start to end?",
+      "audio": "_music_e18_es_04.mp3",
+      "options": [
+        "Pluck: instant start, quick fade",
+        "Swell: slow fade-in, then fade out",
+        "Held: instant start, flat, abrupt stop"
+      ],
+      "answer": 1,
+      "why": "Listen to the very start and the middle. A slow start is a swell; a start that fades away on its own is a pluck; a flat middle that cuts off is a held note.",
+      "explanations": [
+        "Pluck would be a note that starts at full volume and dies away at once. This note fades in slowly.",
+        "Swell. A swell has a long attack: the note fades in gradually before it fades out.",
+        "Held would be a note that starts at once, stays steady, then stops abruptly. This note fades in slowly."
+      ],
+      "id": "ear-timbre-time-14"
+    },
+    {
+      "type": "mcq",
+      "q": "Which description fits the volume of this note over time?",
+      "audio": "_music_e18_es_05.mp3",
+      "options": [
+        "Held: instant start, flat, abrupt stop",
+        "Swell: slow fade-in, then fade out",
+        "Pluck: instant start, quick fade"
+      ],
+      "answer": 0,
+      "why": "Listen to the very start and the middle. A slow start is a swell; a start that fades away on its own is a pluck; a flat middle that cuts off is a held note.",
+      "explanations": [
+        "Held. A held note jumps to its level, stays flat, then stops abruptly, like an organ key.",
+        "Swell would be a note that fades in slowly. This note starts at once, stays steady, then stops abruptly.",
+        "Pluck would be a note that starts at full volume and dies away at once. This note starts at once, stays steady, then stops abruptly."
+      ],
+      "id": "ear-timbre-time-15"
+    },
+    {
+      "type": "mcq",
+      "q": "A single synth note plays. Which envelope shape does its loudness follow?",
+      "audio": "_music_e18_es_06.mp3",
+      "options": [
+        "Pluck: instant start, quick fade",
+        "Swell: slow fade-in, then fade out",
+        "Held: instant start, flat, abrupt stop"
+      ],
+      "answer": 1,
+      "why": "Listen to the very start and the middle. A slow start is a swell; a start that fades away on its own is a pluck; a flat middle that cuts off is a held note.",
+      "explanations": [
+        "Pluck would be a note that starts at full volume and dies away at once. This note fades in slowly.",
+        "Swell. A swell has a long attack: the note fades in gradually before it fades out.",
+        "Held would be a note that starts at once, stays steady, then stops abruptly. This note fades in slowly."
+      ],
+      "id": "ear-timbre-time-16"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the loudness of this one note. Which shape is it?",
+      "audio": "_music_e18_es_07.mp3",
+      "options": [
+        "Pluck: instant start, quick fade",
+        "Held: instant start, flat, abrupt stop",
+        "Swell: slow fade-in, then fade out"
+      ],
+      "answer": 0,
+      "why": "Listen to the very start and the middle. A slow start is a swell; a start that fades away on its own is a pluck; a flat middle that cuts off is a held note.",
+      "explanations": [
+        "Pluck. A pluck has an instant attack and then dies away at once, even if the key stays down.",
+        "Held would be a note that starts at once, stays steady, then stops abruptly. This note starts at full volume and dies away at once.",
+        "Swell would be a note that fades in slowly. This note starts at full volume and dies away at once."
+      ],
+      "id": "ear-timbre-time-17"
+    },
+    {
+      "type": "mcq",
+      "q": "Which envelope shape fits this note?",
+      "audio": "_music_e18_es_08.mp3",
+      "options": [
+        "Swell: slow fade-in, then fade out",
+        "Pluck: instant start, quick fade",
+        "Held: instant start, flat, abrupt stop"
+      ],
+      "answer": 2,
+      "why": "Listen to the very start and the middle. A slow start is a swell; a start that fades away on its own is a pluck; a flat middle that cuts off is a held note.",
+      "explanations": [
+        "Swell would be a note that fades in slowly. This note starts at once, stays steady, then stops abruptly.",
+        "Pluck would be a note that starts at full volume and dies away at once. This note starts at once, stays steady, then stops abruptly.",
+        "Held. A held note jumps to its level, stays flat, then stops abruptly, like an organ key."
+      ],
+      "id": "ear-timbre-time-18"
+    },
+    {
+      "type": "mcq",
+      "q": "A single note plays. How does its volume move from start to end?",
+      "audio": "_music_e18_es_09.mp3",
+      "options": [
+        "Swell: slow fade-in, then fade out",
+        "Pluck: instant start, quick fade",
+        "Held: instant start, flat, abrupt stop"
+      ],
+      "answer": 1,
+      "why": "Listen to the very start and the middle. A slow start is a swell; a start that fades away on its own is a pluck; a flat middle that cuts off is a held note.",
+      "explanations": [
+        "Swell would be a note that fades in slowly. This note starts at full volume and dies away at once.",
+        "Pluck. A pluck has an instant attack and then dies away at once, even if the key stays down.",
+        "Held would be a note that starts at once, stays steady, then stops abruptly. This note starts at full volume and dies away at once."
+      ],
+      "id": "ear-timbre-time-19"
+    },
+    {
+      "type": "mcq",
+      "q": "Which description fits the volume of this note over time?",
+      "audio": "_music_e18_es_10.mp3",
+      "options": [
+        "Held: instant start, flat, abrupt stop",
+        "Pluck: instant start, quick fade",
+        "Swell: slow fade-in, then fade out"
+      ],
+      "answer": 2,
+      "why": "Listen to the very start and the middle. A slow start is a swell; a start that fades away on its own is a pluck; a flat middle that cuts off is a held note.",
+      "explanations": [
+        "Held would be a note that starts at once, stays steady, then stops abruptly. This note fades in slowly.",
+        "Pluck would be a note that starts at full volume and dies away at once. This note fades in slowly.",
+        "Swell. A swell has a long attack: the note fades in gradually before it fades out."
+      ],
+      "id": "ear-timbre-time-20"
+    },
+    {
+      "type": "mcq",
+      "q": "A single synth note plays. Which envelope shape does its loudness follow?",
+      "audio": "_music_e18_es_11.mp3",
+      "options": [
+        "Pluck: instant start, quick fade",
+        "Held: instant start, flat, abrupt stop",
+        "Swell: slow fade-in, then fade out"
+      ],
+      "answer": 0,
+      "why": "Listen to the very start and the middle. A slow start is a swell; a start that fades away on its own is a pluck; a flat middle that cuts off is a held note.",
+      "explanations": [
+        "Pluck. A pluck has an instant attack and then dies away at once, even if the key stays down.",
+        "Held would be a note that starts at once, stays steady, then stops abruptly. This note starts at full volume and dies away at once.",
+        "Swell would be a note that fades in slowly. This note starts at full volume and dies away at once."
+      ],
+      "id": "ear-timbre-time-21"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the loudness of this one note. Which shape is it?",
+      "audio": "_music_e18_es_12.mp3",
+      "options": [
+        "Pluck: instant start, quick fade",
+        "Swell: slow fade-in, then fade out",
+        "Held: instant start, flat, abrupt stop"
+      ],
+      "answer": 2,
+      "why": "Listen to the very start and the middle. A slow start is a swell; a start that fades away on its own is a pluck; a flat middle that cuts off is a held note.",
+      "explanations": [
+        "Pluck would be a note that starts at full volume and dies away at once. This note starts at once, stays steady, then stops abruptly.",
+        "Swell would be a note that fades in slowly. This note starts at once, stays steady, then stops abruptly.",
+        "Held. A held note jumps to its level, stays flat, then stops abruptly, like an organ key."
+      ],
+      "id": "ear-timbre-time-22"
+    },
+    {
+      "type": "mcq",
+      "q": "A synth phrase plays with one effect on it. Which effect?",
+      "audio": "_music_e18_f4_01.mp3",
+      "options": [
+        "Reverb",
+        "Distortion",
+        "Chorus",
+        "Delay"
+      ],
+      "answer": 2,
+      "why": "First ask whether something happens after the note: repeats you can count are a delay, a smooth fading wash is a reverb. If the note itself changed, gritty means distortion and shimmering means chorus.",
+      "explanations": [
+        "Reverb would sound a smooth wash after each note. This clip sounds wide and shimmering.",
+        "Distortion would sound fuzzy and gritty. This clip sounds wide and shimmering.",
+        "Chorus. Chorus adds slowly wobbling delayed copies, so the sound widens and shimmers.",
+        "Delay would sound separate repeats you can count. This clip sounds wide and shimmering."
+      ],
+      "id": "ear-timbre-time-23"
+    },
+    {
+      "type": "mcq",
+      "q": "Which effect is on this phrase?",
+      "audio": "_music_e18_f4_02.mp3",
+      "options": [
+        "Delay",
+        "Distortion",
+        "Chorus",
+        "Reverb"
+      ],
+      "answer": 0,
+      "why": "First ask whether something happens after the note: repeats you can count are a delay, a smooth fading wash is a reverb. If the note itself changed, gritty means distortion and shimmering means chorus.",
+      "explanations": [
+        "Delay. Delay adds separate repeats at a steady time, each quieter than the last.",
+        "Distortion would sound fuzzy and gritty. This clip sounds separate repeats you can count.",
+        "Chorus would sound wide and shimmering. This clip sounds separate repeats you can count.",
+        "Reverb would sound a smooth wash after each note. This clip sounds separate repeats you can count."
+      ],
+      "id": "ear-timbre-time-24"
+    },
+    {
+      "type": "mcq",
+      "q": "A short phrase plays through one processor. Which effect do you hear?",
+      "audio": "_music_e18_f4_03.mp3",
+      "options": [
+        "Delay",
+        "Chorus",
+        "Distortion",
+        "Reverb"
+      ],
+      "answer": 3,
+      "why": "First ask whether something happens after the note: repeats you can count are a delay, a smooth fading wash is a reverb. If the note itself changed, gritty means distortion and shimmering means chorus.",
+      "explanations": [
+        "Delay would sound separate repeats you can count. This clip sounds a smooth wash after each note.",
+        "Chorus would sound wide and shimmering. This clip sounds a smooth wash after each note.",
+        "Distortion would sound fuzzy and gritty. This clip sounds a smooth wash after each note.",
+        "Reverb. Reverb blurs reflections into a smooth wash that fades behind each note."
+      ],
+      "id": "ear-timbre-time-25"
+    },
+    {
+      "type": "mcq",
+      "q": "Name the effect on this sound.",
+      "audio": "_music_e18_f4_04.mp3",
+      "options": [
+        "Delay",
+        "Distortion",
+        "Chorus",
+        "Reverb"
+      ],
+      "answer": 2,
+      "why": "First ask whether something happens after the note: repeats you can count are a delay, a smooth fading wash is a reverb. If the note itself changed, gritty means distortion and shimmering means chorus.",
+      "explanations": [
+        "Delay would sound separate repeats you can count. This clip sounds wide and shimmering.",
+        "Distortion would sound fuzzy and gritty. This clip sounds wide and shimmering.",
+        "Chorus. Chorus adds slowly wobbling delayed copies, so the sound widens and shimmers.",
+        "Reverb would sound a smooth wash after each note. This clip sounds wide and shimmering."
+      ],
+      "id": "ear-timbre-time-26"
+    },
+    {
+      "type": "mcq",
+      "q": "One effect has been applied to this phrase. Which one?",
+      "audio": "_music_e18_f4_05.mp3",
+      "options": [
+        "Reverb",
+        "Delay",
+        "Chorus",
+        "Distortion"
+      ],
+      "answer": 1,
+      "why": "First ask whether something happens after the note: repeats you can count are a delay, a smooth fading wash is a reverb. If the note itself changed, gritty means distortion and shimmering means chorus.",
+      "explanations": [
+        "Reverb would sound a smooth wash after each note. This clip sounds separate repeats you can count.",
+        "Delay. Delay adds separate repeats at a steady time, each quieter than the last.",
+        "Chorus would sound wide and shimmering. This clip sounds separate repeats you can count.",
+        "Distortion would sound fuzzy and gritty. This clip sounds separate repeats you can count."
+      ],
+      "id": "ear-timbre-time-27"
+    },
+    {
+      "type": "mcq",
+      "q": "A synth phrase plays with one effect on it. Which effect?",
+      "audio": "_music_e18_f4_06.mp3",
+      "options": [
+        "Reverb",
+        "Delay",
+        "Chorus",
+        "Distortion"
+      ],
+      "answer": 3,
+      "why": "First ask whether something happens after the note: repeats you can count are a delay, a smooth fading wash is a reverb. If the note itself changed, gritty means distortion and shimmering means chorus.",
+      "explanations": [
+        "Reverb would sound a smooth wash after each note. This clip sounds fuzzy and gritty.",
+        "Delay would sound separate repeats you can count. This clip sounds fuzzy and gritty.",
+        "Chorus would sound wide and shimmering. This clip sounds fuzzy and gritty.",
+        "Distortion. Distortion adds harmonics by clipping, so the sound is fuzzy and its level even."
+      ],
+      "id": "ear-timbre-time-28"
+    },
+    {
+      "type": "mcq",
+      "q": "Which effect is on this phrase?",
+      "audio": "_music_e18_f4_07.mp3",
+      "options": [
+        "Delay",
+        "Reverb",
+        "Distortion",
+        "Chorus"
+      ],
+      "answer": 1,
+      "why": "First ask whether something happens after the note: repeats you can count are a delay, a smooth fading wash is a reverb. If the note itself changed, gritty means distortion and shimmering means chorus.",
+      "explanations": [
+        "Delay would sound separate repeats you can count. This clip sounds a smooth wash after each note.",
+        "Reverb. Reverb blurs reflections into a smooth wash that fades behind each note.",
+        "Distortion would sound fuzzy and gritty. This clip sounds a smooth wash after each note.",
+        "Chorus would sound wide and shimmering. This clip sounds a smooth wash after each note."
+      ],
+      "id": "ear-timbre-time-29"
+    },
+    {
+      "type": "mcq",
+      "q": "A short phrase plays through one processor. Which effect do you hear?",
+      "audio": "_music_e18_f4_08.mp3",
+      "options": [
+        "Distortion",
+        "Chorus",
+        "Reverb",
+        "Delay"
+      ],
+      "answer": 0,
+      "why": "First ask whether something happens after the note: repeats you can count are a delay, a smooth fading wash is a reverb. If the note itself changed, gritty means distortion and shimmering means chorus.",
+      "explanations": [
+        "Distortion. Distortion adds harmonics by clipping, so the sound is fuzzy and its level even.",
+        "Chorus would sound wide and shimmering. This clip sounds fuzzy and gritty.",
+        "Reverb would sound a smooth wash after each note. This clip sounds fuzzy and gritty.",
+        "Delay would sound separate repeats you can count. This clip sounds fuzzy and gritty."
+      ],
+      "id": "ear-timbre-time-30"
+    },
+    {
+      "type": "mcq",
+      "q": "Name the effect on this sound.",
+      "audio": "_music_e18_f4_09.mp3",
+      "options": [
+        "Chorus",
+        "Delay",
+        "Reverb",
+        "Distortion"
+      ],
+      "answer": 1,
+      "why": "First ask whether something happens after the note: repeats you can count are a delay, a smooth fading wash is a reverb. If the note itself changed, gritty means distortion and shimmering means chorus.",
+      "explanations": [
+        "Chorus would sound wide and shimmering. This clip sounds separate repeats you can count.",
+        "Delay. Delay adds separate repeats at a steady time, each quieter than the last.",
+        "Reverb would sound a smooth wash after each note. This clip sounds separate repeats you can count.",
+        "Distortion would sound fuzzy and gritty. This clip sounds separate repeats you can count."
+      ],
+      "id": "ear-timbre-time-31"
+    },
+    {
+      "type": "mcq",
+      "q": "One effect has been applied to this phrase. Which one?",
+      "audio": "_music_e18_f4_10.mp3",
+      "options": [
+        "Chorus",
+        "Reverb",
+        "Distortion",
+        "Delay"
+      ],
+      "answer": 2,
+      "why": "First ask whether something happens after the note: repeats you can count are a delay, a smooth fading wash is a reverb. If the note itself changed, gritty means distortion and shimmering means chorus.",
+      "explanations": [
+        "Chorus would sound wide and shimmering. This clip sounds fuzzy and gritty.",
+        "Reverb would sound a smooth wash after each note. This clip sounds fuzzy and gritty.",
+        "Distortion. Distortion adds harmonics by clipping, so the sound is fuzzy and its level even.",
+        "Delay would sound separate repeats you can count. This clip sounds fuzzy and gritty."
+      ],
+      "id": "ear-timbre-time-32"
+    },
+    {
+      "type": "mcq",
+      "q": "A synth phrase plays with one effect on it. Which effect?",
+      "audio": "_music_e18_f4_11.mp3",
+      "options": [
+        "Chorus",
+        "Reverb",
+        "Delay",
+        "Distortion"
+      ],
+      "answer": 0,
+      "why": "First ask whether something happens after the note: repeats you can count are a delay, a smooth fading wash is a reverb. If the note itself changed, gritty means distortion and shimmering means chorus.",
+      "explanations": [
+        "Chorus. Chorus adds slowly wobbling delayed copies, so the sound widens and shimmers.",
+        "Reverb would sound a smooth wash after each note. This clip sounds wide and shimmering.",
+        "Delay would sound separate repeats you can count. This clip sounds wide and shimmering.",
+        "Distortion would sound fuzzy and gritty. This clip sounds wide and shimmering."
+      ],
+      "id": "ear-timbre-time-33"
+    },
+    {
+      "type": "mcq",
+      "q": "Which effect is on this phrase?",
+      "audio": "_music_e18_f4_12.mp3",
+      "options": [
+        "Distortion",
+        "Delay",
+        "Chorus",
+        "Reverb"
+      ],
+      "answer": 3,
+      "why": "First ask whether something happens after the note: repeats you can count are a delay, a smooth fading wash is a reverb. If the note itself changed, gritty means distortion and shimmering means chorus.",
+      "explanations": [
+        "Distortion would sound fuzzy and gritty. This clip sounds a smooth wash after each note.",
+        "Delay would sound separate repeats you can count. This clip sounds a smooth wash after each note.",
+        "Chorus would sound wide and shimmering. This clip sounds a smooth wash after each note.",
+        "Reverb. Reverb blurs reflections into a smooth wash that fades behind each note."
+      ],
+      "id": "ear-timbre-time-34"
+    },
+    {
+      "type": "mcq",
+      "q": "Short plucked notes play with an effect on them. Which effect?",
+      "audio": "_music_e18_fr_01.mp3",
+      "options": [
+        "Reverb",
+        "No effect (dry)",
+        "Delay"
+      ],
+      "answer": 2,
+      "why": "Try to count the repeats. If you can, it is a delay. If the notes bloom into a smooth wash you cannot count, it is a reverb.",
+      "explanations": [
+        "Reverb would sound a smooth wash that fades behind each note. This clip sounds separate repeats you can count.",
+        "No effect would sound clean notes followed by silence. This clip sounds separate repeats you can count.",
+        "Delay. Delay adds separate repeats of each note, each quieter than the last."
+      ],
+      "id": "ear-timbre-time-35"
+    },
+    {
+      "type": "mcq",
+      "q": "A plucked phrase plays through one effect. Which is it?",
+      "audio": "_music_e18_fr_02.mp3",
+      "options": [
+        "Delay",
+        "Reverb",
+        "No effect (dry)"
+      ],
+      "answer": 1,
+      "why": "Try to count the repeats. If you can, it is a delay. If the notes bloom into a smooth wash you cannot count, it is a reverb.",
+      "explanations": [
+        "Delay would sound separate repeats you can count. This clip sounds a smooth wash that fades behind each note.",
+        "Reverb. Reverb blurs thousands of reflections into a smooth wash that fades behind each note.",
+        "No effect would sound clean notes followed by silence. This clip sounds a smooth wash that fades behind each note."
+      ],
+      "id": "ear-timbre-time-36"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to what follows each note. Which effect is on them?",
+      "audio": "_music_e18_fr_03.mp3",
+      "options": [
+        "No effect (dry)",
+        "Reverb",
+        "Delay"
+      ],
+      "answer": 2,
+      "why": "Try to count the repeats. If you can, it is a delay. If the notes bloom into a smooth wash you cannot count, it is a reverb.",
+      "explanations": [
+        "No effect would sound clean notes followed by silence. This clip sounds separate repeats you can count.",
+        "Reverb would sound a smooth wash that fades behind each note. This clip sounds separate repeats you can count.",
+        "Delay. Delay adds separate repeats of each note, each quieter than the last."
+      ],
+      "id": "ear-timbre-time-37"
+    },
+    {
+      "type": "mcq",
+      "q": "Which effect is on this plucked phrase?",
+      "audio": "_music_e18_fr_04.mp3",
+      "options": [
+        "Reverb",
+        "No effect (dry)",
+        "Delay"
+      ],
+      "answer": 0,
+      "why": "Try to count the repeats. If you can, it is a delay. If the notes bloom into a smooth wash you cannot count, it is a reverb.",
+      "explanations": [
+        "Reverb. Reverb blurs thousands of reflections into a smooth wash that fades behind each note.",
+        "No effect would sound clean notes followed by silence. This clip sounds a smooth wash that fades behind each note.",
+        "Delay would sound separate repeats you can count. This clip sounds a smooth wash that fades behind each note."
+      ],
+      "id": "ear-timbre-time-38"
+    },
+    {
+      "type": "mcq",
+      "q": "Each note is followed by something. Which effect is it?",
+      "audio": "_music_e18_fr_05.mp3",
+      "options": [
+        "No effect (dry)",
+        "Delay",
+        "Reverb"
+      ],
+      "answer": 1,
+      "why": "Try to count the repeats. If you can, it is a delay. If the notes bloom into a smooth wash you cannot count, it is a reverb.",
+      "explanations": [
+        "No effect would sound clean notes followed by silence. This clip sounds separate repeats you can count.",
+        "Delay. Delay adds separate repeats of each note, each quieter than the last.",
+        "Reverb would sound a smooth wash that fades behind each note. This clip sounds separate repeats you can count."
+      ],
+      "id": "ear-timbre-time-39"
+    },
+    {
+      "type": "mcq",
+      "q": "Short plucked notes play with an effect on them. Which effect?",
+      "audio": "_music_e18_fr_06.mp3",
+      "options": [
+        "Reverb",
+        "No effect (dry)",
+        "Delay"
+      ],
+      "answer": 0,
+      "why": "Try to count the repeats. If you can, it is a delay. If the notes bloom into a smooth wash you cannot count, it is a reverb.",
+      "explanations": [
+        "Reverb. Reverb blurs thousands of reflections into a smooth wash that fades behind each note.",
+        "No effect would sound clean notes followed by silence. This clip sounds a smooth wash that fades behind each note.",
+        "Delay would sound separate repeats you can count. This clip sounds a smooth wash that fades behind each note."
+      ],
+      "id": "ear-timbre-time-40"
+    },
+    {
+      "type": "mcq",
+      "q": "A plucked phrase plays through one effect. Which is it?",
+      "audio": "_music_e18_fr_07.mp3",
+      "options": [
+        "Reverb",
+        "Delay",
+        "No effect (dry)"
+      ],
+      "answer": 1,
+      "why": "Try to count the repeats. If you can, it is a delay. If the notes bloom into a smooth wash you cannot count, it is a reverb.",
+      "explanations": [
+        "Reverb would sound a smooth wash that fades behind each note. This clip sounds separate repeats you can count.",
+        "Delay. Delay adds separate repeats of each note, each quieter than the last.",
+        "No effect would sound clean notes followed by silence. This clip sounds separate repeats you can count."
+      ],
+      "id": "ear-timbre-time-41"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to what follows each note. Which effect is on them?",
+      "audio": "_music_e18_fr_08.mp3",
+      "options": [
+        "Reverb",
+        "No effect (dry)",
+        "Delay"
+      ],
+      "answer": 0,
+      "why": "Try to count the repeats. If you can, it is a delay. If the notes bloom into a smooth wash you cannot count, it is a reverb.",
+      "explanations": [
+        "Reverb. Reverb blurs thousands of reflections into a smooth wash that fades behind each note.",
+        "No effect would sound clean notes followed by silence. This clip sounds a smooth wash that fades behind each note.",
+        "Delay would sound separate repeats you can count. This clip sounds a smooth wash that fades behind each note."
+      ],
+      "id": "ear-timbre-time-42"
+    },
+    {
+      "type": "mcq",
+      "q": "Which effect is on this plucked phrase?",
+      "audio": "_music_e18_fr_09.mp3",
+      "options": [
+        "No effect (dry)",
+        "Reverb",
+        "Delay"
+      ],
+      "answer": 2,
+      "why": "Try to count the repeats. If you can, it is a delay. If the notes bloom into a smooth wash you cannot count, it is a reverb.",
+      "explanations": [
+        "No effect would sound clean notes followed by silence. This clip sounds separate repeats you can count.",
+        "Reverb would sound a smooth wash that fades behind each note. This clip sounds separate repeats you can count.",
+        "Delay. Delay adds separate repeats of each note, each quieter than the last."
+      ],
+      "id": "ear-timbre-time-43"
+    },
+    {
+      "type": "mcq",
+      "q": "Each note is followed by something. Which effect is it?",
+      "audio": "_music_e18_fr_10.mp3",
+      "options": [
+        "Reverb",
+        "Delay",
+        "No effect (dry)"
+      ],
+      "answer": 0,
+      "why": "Try to count the repeats. If you can, it is a delay. If the notes bloom into a smooth wash you cannot count, it is a reverb.",
+      "explanations": [
+        "Reverb. Reverb blurs thousands of reflections into a smooth wash that fades behind each note.",
+        "Delay would sound separate repeats you can count. This clip sounds a smooth wash that fades behind each note.",
+        "No effect would sound clean notes followed by silence. This clip sounds a smooth wash that fades behind each note."
+      ],
+      "id": "ear-timbre-time-44"
+    },
+    {
+      "type": "mcq",
+      "q": "Two plucked notes play in a space. How large is it?",
+      "audio": "_music_e18_fz_01.mp3",
+      "options": [
+        "Concert hall (tail around two seconds)",
+        "Small room (tail under a second)",
+        "Cathedral (tail four seconds or more)"
+      ],
+      "answer": 0,
+      "why": "Judge how long the tail takes to disappear after each note: well under a second is a room, a couple of seconds a hall, and a long wash that spans the silence is a cathedral.",
+      "explanations": [
+        "Concert hall. A concert hall's tail lasts about two seconds: spacious but still clear.",
+        "Small room would sound tight and close, with a tail under a second. This clip sounds spacious, with a tail around two seconds.",
+        "Cathedral would sound huge and distant, with a long tail. This clip sounds spacious, with a tail around two seconds."
+      ],
+      "id": "ear-timbre-time-45"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to how long each note lingers. Which space does the reverb suggest?",
+      "audio": "_music_e18_fz_02.mp3",
+      "options": [
+        "Small room (tail under a second)",
+        "Concert hall (tail around two seconds)",
+        "Cathedral (tail four seconds or more)"
+      ],
+      "answer": 2,
+      "why": "Judge how long the tail takes to disappear after each note: well under a second is a room, a couple of seconds a hall, and a long wash that spans the silence is a cathedral.",
+      "explanations": [
+        "Small room would sound tight and close, with a tail under a second. This clip sounds huge and distant, with a long tail.",
+        "Concert hall would sound spacious, with a tail around two seconds. This clip sounds huge and distant, with a long tail.",
+        "Cathedral. A cathedral's tail lasts four seconds or longer and blurs one note into the next."
+      ],
+      "id": "ear-timbre-time-46"
+    },
+    {
+      "type": "mcq",
+      "q": "Which space were these notes played in?",
+      "audio": "_music_e18_fz_03.mp3",
+      "options": [
+        "Cathedral (tail four seconds or more)",
+        "Concert hall (tail around two seconds)",
+        "Small room (tail under a second)"
+      ],
+      "answer": 1,
+      "why": "Judge how long the tail takes to disappear after each note: well under a second is a room, a couple of seconds a hall, and a long wash that spans the silence is a cathedral.",
+      "explanations": [
+        "Cathedral would sound huge and distant, with a long tail. This clip sounds spacious, with a tail around two seconds.",
+        "Concert hall. A concert hall's tail lasts about two seconds: spacious but still clear.",
+        "Small room would sound tight and close, with a tail under a second. This clip sounds spacious, with a tail around two seconds."
+      ],
+      "id": "ear-timbre-time-47"
+    },
+    {
+      "type": "mcq",
+      "q": "A reverb is on these plucked notes. How big does the space sound?",
+      "audio": "_music_e18_fz_04.mp3",
+      "options": [
+        "Cathedral (tail four seconds or more)",
+        "Concert hall (tail around two seconds)",
+        "Small room (tail under a second)"
+      ],
+      "answer": 2,
+      "why": "Judge how long the tail takes to disappear after each note: well under a second is a room, a couple of seconds a hall, and a long wash that spans the silence is a cathedral.",
+      "explanations": [
+        "Cathedral would sound huge and distant, with a long tail. This clip sounds tight and close, with a tail under a second.",
+        "Concert hall would sound spacious, with a tail around two seconds. This clip sounds tight and close, with a tail under a second.",
+        "Small room. A small room's reflections die within about half a second, so the notes sound close and tight."
+      ],
+      "id": "ear-timbre-time-48"
+    },
+    {
+      "type": "mcq",
+      "q": "How long does the tail last, and so how big is the space?",
+      "audio": "_music_e18_fz_05.mp3",
+      "options": [
+        "Cathedral (tail four seconds or more)",
+        "Concert hall (tail around two seconds)",
+        "Small room (tail under a second)"
+      ],
+      "answer": 1,
+      "why": "Judge how long the tail takes to disappear after each note: well under a second is a room, a couple of seconds a hall, and a long wash that spans the silence is a cathedral.",
+      "explanations": [
+        "Cathedral would sound huge and distant, with a long tail. This clip sounds spacious, with a tail around two seconds.",
+        "Concert hall. A concert hall's tail lasts about two seconds: spacious but still clear.",
+        "Small room would sound tight and close, with a tail under a second. This clip sounds spacious, with a tail around two seconds."
+      ],
+      "id": "ear-timbre-time-49"
+    },
+    {
+      "type": "mcq",
+      "q": "Two plucked notes play in a space. How large is it?",
+      "audio": "_music_e18_fz_06.mp3",
+      "options": [
+        "Small room (tail under a second)",
+        "Concert hall (tail around two seconds)",
+        "Cathedral (tail four seconds or more)"
+      ],
+      "answer": 0,
+      "why": "Judge how long the tail takes to disappear after each note: well under a second is a room, a couple of seconds a hall, and a long wash that spans the silence is a cathedral.",
+      "explanations": [
+        "Small room. A small room's reflections die within about half a second, so the notes sound close and tight.",
+        "Concert hall would sound spacious, with a tail around two seconds. This clip sounds tight and close, with a tail under a second.",
+        "Cathedral would sound huge and distant, with a long tail. This clip sounds tight and close, with a tail under a second."
+      ],
+      "id": "ear-timbre-time-50"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to how long each note lingers. Which space does the reverb suggest?",
+      "audio": "_music_e18_fz_07.mp3",
+      "options": [
+        "Small room (tail under a second)",
+        "Concert hall (tail around two seconds)",
+        "Cathedral (tail four seconds or more)"
+      ],
+      "answer": 2,
+      "why": "Judge how long the tail takes to disappear after each note: well under a second is a room, a couple of seconds a hall, and a long wash that spans the silence is a cathedral.",
+      "explanations": [
+        "Small room would sound tight and close, with a tail under a second. This clip sounds huge and distant, with a long tail.",
+        "Concert hall would sound spacious, with a tail around two seconds. This clip sounds huge and distant, with a long tail.",
+        "Cathedral. A cathedral's tail lasts four seconds or longer and blurs one note into the next."
+      ],
+      "id": "ear-timbre-time-51"
+    },
+    {
+      "type": "mcq",
+      "q": "Which space were these notes played in?",
+      "audio": "_music_e18_fz_08.mp3",
+      "options": [
+        "Concert hall (tail around two seconds)",
+        "Small room (tail under a second)",
+        "Cathedral (tail four seconds or more)"
+      ],
+      "answer": 1,
+      "why": "Judge how long the tail takes to disappear after each note: well under a second is a room, a couple of seconds a hall, and a long wash that spans the silence is a cathedral.",
+      "explanations": [
+        "Concert hall would sound spacious, with a tail around two seconds. This clip sounds tight and close, with a tail under a second.",
+        "Small room. A small room's reflections die within about half a second, so the notes sound close and tight.",
+        "Cathedral would sound huge and distant, with a long tail. This clip sounds tight and close, with a tail under a second."
+      ],
+      "id": "ear-timbre-time-52"
+    },
+    {
+      "type": "mcq",
+      "q": "A reverb is on these plucked notes. How big does the space sound?",
+      "audio": "_music_e18_fz_09.mp3",
+      "options": [
+        "Cathedral (tail four seconds or more)",
+        "Concert hall (tail around two seconds)",
+        "Small room (tail under a second)"
+      ],
+      "answer": 0,
+      "why": "Judge how long the tail takes to disappear after each note: well under a second is a room, a couple of seconds a hall, and a long wash that spans the silence is a cathedral.",
+      "explanations": [
+        "Cathedral. A cathedral's tail lasts four seconds or longer and blurs one note into the next.",
+        "Concert hall would sound spacious, with a tail around two seconds. This clip sounds huge and distant, with a long tail.",
+        "Small room would sound tight and close, with a tail under a second. This clip sounds huge and distant, with a long tail."
+      ],
+      "id": "ear-timbre-time-53"
+    },
+    {
+      "type": "mcq",
+      "q": "How long does the tail last, and so how big is the space?",
+      "audio": "_music_e18_fz_10.mp3",
+      "options": [
+        "Cathedral (tail four seconds or more)",
+        "Small room (tail under a second)",
+        "Concert hall (tail around two seconds)"
+      ],
+      "answer": 1,
+      "why": "Judge how long the tail takes to disappear after each note: well under a second is a room, a couple of seconds a hall, and a long wash that spans the silence is a cathedral.",
+      "explanations": [
+        "Cathedral would sound huge and distant, with a long tail. This clip sounds tight and close, with a tail under a second.",
+        "Small room. A small room's reflections die within about half a second, so the notes sound close and tight.",
+        "Concert hall would sound spacious, with a tail around two seconds. This clip sounds tight and close, with a tail under a second."
+      ],
+      "id": "ear-timbre-time-54"
+    },
+    {
+      "type": "mcq",
+      "q": "Two plucked notes play in a space. How large is it?",
+      "audio": "_music_e18_fz_11.mp3",
+      "options": [
+        "Concert hall (tail around two seconds)",
+        "Small room (tail under a second)",
+        "Cathedral (tail four seconds or more)"
+      ],
+      "answer": 2,
+      "why": "Judge how long the tail takes to disappear after each note: well under a second is a room, a couple of seconds a hall, and a long wash that spans the silence is a cathedral.",
+      "explanations": [
+        "Concert hall would sound spacious, with a tail around two seconds. This clip sounds huge and distant, with a long tail.",
+        "Small room would sound tight and close, with a tail under a second. This clip sounds huge and distant, with a long tail.",
+        "Cathedral. A cathedral's tail lasts four seconds or longer and blurs one note into the next."
+      ],
+      "id": "ear-timbre-time-55"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to how long each note lingers. Which space does the reverb suggest?",
+      "audio": "_music_e18_fz_12.mp3",
+      "options": [
+        "Concert hall (tail around two seconds)",
+        "Cathedral (tail four seconds or more)",
+        "Small room (tail under a second)"
+      ],
+      "answer": 0,
+      "why": "Judge how long the tail takes to disappear after each note: well under a second is a room, a couple of seconds a hall, and a long wash that spans the silence is a cathedral.",
+      "explanations": [
+        "Concert hall. A concert hall's tail lasts about two seconds: spacious but still clear.",
+        "Cathedral would sound huge and distant, with a long tail. This clip sounds spacious, with a tail around two seconds.",
+        "Small room would sound tight and close, with a tail under a second. This clip sounds spacious, with a tail around two seconds."
+      ],
+      "id": "ear-timbre-time-56"
+    },
+    {
+      "type": "mcq",
+      "q": "Sustained synth chords play with one effect on them. Which effect?",
+      "audio": "_music_e18_fd_01.mp3",
+      "options": [
+        "No effect (clean)",
+        "Distortion",
+        "Chorus"
+      ],
+      "answer": 2,
+      "why": "Fuzz and grit mean distortion. A slow shimmer, like several players slightly out of tune with each other, means chorus. The clean chords have neither.",
+      "explanations": [
+        "No effect would sound steady and plain. This clip sounds wide and shimmering, with a slow wobble.",
+        "Distortion would sound fuzzy and gritty, with an even level. This clip sounds wide and shimmering, with a slow wobble.",
+        "Chorus. Chorus adds slowly wobbling delayed copies, so the chords widen and shimmer."
+      ],
+      "id": "ear-timbre-time-57"
+    },
+    {
+      "type": "mcq",
+      "q": "A held chord progression plays through one effect. Which is it?",
+      "audio": "_music_e18_fd_02.mp3",
+      "options": [
+        "Chorus",
+        "Distortion",
+        "No effect (clean)"
+      ],
+      "answer": 1,
+      "why": "Fuzz and grit mean distortion. A slow shimmer, like several players slightly out of tune with each other, means chorus. The clean chords have neither.",
+      "explanations": [
+        "Chorus would sound wide and shimmering, with a slow wobble. This clip sounds fuzzy and gritty, with an even level.",
+        "Distortion. Distortion flattens the peaks and adds harmonics, so the chords turn fuzzy and gritty.",
+        "No effect would sound steady and plain. This clip sounds fuzzy and gritty, with an even level."
+      ],
+      "id": "ear-timbre-time-58"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the texture of the chords. Which effect is on them?",
+      "audio": "_music_e18_fd_03.mp3",
+      "options": [
+        "Chorus",
+        "Distortion",
+        "No effect (clean)"
+      ],
+      "answer": 0,
+      "why": "Fuzz and grit mean distortion. A slow shimmer, like several players slightly out of tune with each other, means chorus. The clean chords have neither.",
+      "explanations": [
+        "Chorus. Chorus adds slowly wobbling delayed copies, so the chords widen and shimmer.",
+        "Distortion would sound fuzzy and gritty, with an even level. This clip sounds wide and shimmering, with a slow wobble.",
+        "No effect would sound steady and plain. This clip sounds wide and shimmering, with a slow wobble."
+      ],
+      "id": "ear-timbre-time-59"
+    },
+    {
+      "type": "mcq",
+      "q": "Which effect is on these chords?",
+      "audio": "_music_e18_fd_04.mp3",
+      "options": [
+        "No effect (clean)",
+        "Distortion",
+        "Chorus"
+      ],
+      "answer": 1,
+      "why": "Fuzz and grit mean distortion. A slow shimmer, like several players slightly out of tune with each other, means chorus. The clean chords have neither.",
+      "explanations": [
+        "No effect would sound steady and plain. This clip sounds fuzzy and gritty, with an even level.",
+        "Distortion. Distortion flattens the peaks and adds harmonics, so the chords turn fuzzy and gritty.",
+        "Chorus would sound wide and shimmering, with a slow wobble. This clip sounds fuzzy and gritty, with an even level."
+      ],
+      "id": "ear-timbre-time-60"
+    },
+    {
+      "type": "mcq",
+      "q": "These chords have been processed. Which effect was used?",
+      "audio": "_music_e18_fd_05.mp3",
+      "options": [
+        "Chorus",
+        "No effect (clean)",
+        "Distortion"
+      ],
+      "answer": 0,
+      "why": "Fuzz and grit mean distortion. A slow shimmer, like several players slightly out of tune with each other, means chorus. The clean chords have neither.",
+      "explanations": [
+        "Chorus. Chorus adds slowly wobbling delayed copies, so the chords widen and shimmer.",
+        "No effect would sound steady and plain. This clip sounds wide and shimmering, with a slow wobble.",
+        "Distortion would sound fuzzy and gritty, with an even level. This clip sounds wide and shimmering, with a slow wobble."
+      ],
+      "id": "ear-timbre-time-61"
+    },
+    {
+      "type": "mcq",
+      "q": "Sustained synth chords play with one effect on them. Which effect?",
+      "audio": "_music_e18_fd_06.mp3",
+      "options": [
+        "No effect (clean)",
+        "Chorus",
+        "Distortion"
+      ],
+      "answer": 2,
+      "why": "Fuzz and grit mean distortion. A slow shimmer, like several players slightly out of tune with each other, means chorus. The clean chords have neither.",
+      "explanations": [
+        "No effect would sound steady and plain. This clip sounds fuzzy and gritty, with an even level.",
+        "Chorus would sound wide and shimmering, with a slow wobble. This clip sounds fuzzy and gritty, with an even level.",
+        "Distortion. Distortion flattens the peaks and adds harmonics, so the chords turn fuzzy and gritty."
+      ],
+      "id": "ear-timbre-time-62"
+    },
+    {
+      "type": "mcq",
+      "q": "A held chord progression plays through one effect. Which is it?",
+      "audio": "_music_e18_fd_07.mp3",
+      "options": [
+        "Chorus",
+        "Distortion",
+        "No effect (clean)"
+      ],
+      "answer": 0,
+      "why": "Fuzz and grit mean distortion. A slow shimmer, like several players slightly out of tune with each other, means chorus. The clean chords have neither.",
+      "explanations": [
+        "Chorus. Chorus adds slowly wobbling delayed copies, so the chords widen and shimmer.",
+        "Distortion would sound fuzzy and gritty, with an even level. This clip sounds wide and shimmering, with a slow wobble.",
+        "No effect would sound steady and plain. This clip sounds wide and shimmering, with a slow wobble."
+      ],
+      "id": "ear-timbre-time-63"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the texture of the chords. Which effect is on them?",
+      "audio": "_music_e18_fd_08.mp3",
+      "options": [
+        "Chorus",
+        "Distortion",
+        "No effect (clean)"
+      ],
+      "answer": 1,
+      "why": "Fuzz and grit mean distortion. A slow shimmer, like several players slightly out of tune with each other, means chorus. The clean chords have neither.",
+      "explanations": [
+        "Chorus would sound wide and shimmering, with a slow wobble. This clip sounds fuzzy and gritty, with an even level.",
+        "Distortion. Distortion flattens the peaks and adds harmonics, so the chords turn fuzzy and gritty.",
+        "No effect would sound steady and plain. This clip sounds fuzzy and gritty, with an even level."
+      ],
+      "id": "ear-timbre-time-64"
+    },
+    {
+      "type": "mcq",
+      "q": "Which effect is on these chords?",
+      "audio": "_music_e18_fd_09.mp3",
+      "options": [
+        "No effect (clean)",
+        "Distortion",
+        "Chorus"
+      ],
+      "answer": 2,
+      "why": "Fuzz and grit mean distortion. A slow shimmer, like several players slightly out of tune with each other, means chorus. The clean chords have neither.",
+      "explanations": [
+        "No effect would sound steady and plain. This clip sounds wide and shimmering, with a slow wobble.",
+        "Distortion would sound fuzzy and gritty, with an even level. This clip sounds wide and shimmering, with a slow wobble.",
+        "Chorus. Chorus adds slowly wobbling delayed copies, so the chords widen and shimmer."
+      ],
+      "id": "ear-timbre-time-65"
+    },
+    {
+      "type": "mcq",
+      "q": "These chords have been processed. Which effect was used?",
+      "audio": "_music_e18_fd_10.mp3",
+      "options": [
+        "Distortion",
+        "No effect (clean)",
+        "Chorus"
+      ],
+      "answer": 0,
+      "why": "Fuzz and grit mean distortion. A slow shimmer, like several players slightly out of tune with each other, means chorus. The clean chords have neither.",
+      "explanations": [
+        "Distortion. Distortion flattens the peaks and adds harmonics, so the chords turn fuzzy and gritty.",
+        "No effect would sound steady and plain. This clip sounds fuzzy and gritty, with an even level.",
+        "Chorus would sound wide and shimmering, with a slow wobble. This clip sounds fuzzy and gritty, with an even level."
+      ],
+      "id": "ear-timbre-time-66"
+    },
+    {
+      "type": "mcq",
+      "q": "The same phrase plays twice, with loud and soft notes mixed. How does the second playing differ from the first?",
+      "audio": "_music_e18_fc_01.mp3",
+      "options": [
+        "Expanded: loud and soft notes further apart",
+        "Turned up or down: the balance is unchanged",
+        "Compressed: loud and soft notes closer together"
+      ],
+      "answer": 1,
+      "why": "Ignore how loud the clip is and compare the soft notes with the loud ones. If the gap is smaller, it was compressed; if the gap is the same, only the volume moved.",
+      "explanations": [
+        "Expanded would mean loud and soft notes further apart. Here the second playing has the same balance, only louder or quieter.",
+        "Turned up or down. A plain volume change moves every note by the same amount, so the gap between loud and soft stays the same.",
+        "Compressed would mean loud and soft notes closer in level. Here the second playing has the same balance, only louder or quieter."
+      ],
+      "id": "ear-timbre-time-67"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase plays, then plays again. What was done to the second playing?",
+      "audio": "_music_e18_fc_02.mp3",
+      "options": [
+        "Turned up or down: the balance is unchanged",
+        "Expanded: loud and soft notes further apart",
+        "Compressed: loud and soft notes closer together"
+      ],
+      "answer": 2,
+      "why": "Ignore how loud the clip is and compare the soft notes with the loud ones. If the gap is smaller, it was compressed; if the gap is the same, only the volume moved.",
+      "explanations": [
+        "Turned up or down would mean the same balance, only louder or quieter. Here the second playing has loud and soft notes closer in level.",
+        "Expanded would mean loud and soft notes further apart. Here the second playing has loud and soft notes closer in level.",
+        "Compressed. A compressor turns down the loud notes, so the soft ones sit closer to them."
+      ],
+      "id": "ear-timbre-time-68"
+    },
+    {
+      "type": "mcq",
+      "q": "Compare the two playings of this phrase. Which description fits the second?",
+      "audio": "_music_e18_fc_03.mp3",
+      "options": [
+        "Turned up or down: the balance is unchanged",
+        "Expanded: loud and soft notes further apart",
+        "Compressed: loud and soft notes closer together"
+      ],
+      "answer": 0,
+      "why": "Ignore how loud the clip is and compare the soft notes with the loud ones. If the gap is smaller, it was compressed; if the gap is the same, only the volume moved.",
+      "explanations": [
+        "Turned up or down. A plain volume change moves every note by the same amount, so the gap between loud and soft stays the same.",
+        "Expanded would mean loud and soft notes further apart. Here the second playing has the same balance, only louder or quieter.",
+        "Compressed would mean loud and soft notes closer in level. Here the second playing has the same balance, only louder or quieter."
+      ],
+      "id": "ear-timbre-time-69"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase with loud and soft notes plays twice. What changed in the second playing?",
+      "audio": "_music_e18_fc_04.mp3",
+      "options": [
+        "Turned up or down: the balance is unchanged",
+        "Expanded: loud and soft notes further apart",
+        "Compressed: loud and soft notes closer together"
+      ],
+      "answer": 2,
+      "why": "Ignore how loud the clip is and compare the soft notes with the loud ones. If the gap is smaller, it was compressed; if the gap is the same, only the volume moved.",
+      "explanations": [
+        "Turned up or down would mean the same balance, only louder or quieter. Here the second playing has loud and soft notes closer in level.",
+        "Expanded would mean loud and soft notes further apart. Here the second playing has loud and soft notes closer in level.",
+        "Compressed. A compressor turns down the loud notes, so the soft ones sit closer to them."
+      ],
+      "id": "ear-timbre-time-70"
+    },
+    {
+      "type": "mcq",
+      "q": "What is different about the second playing?",
+      "audio": "_music_e18_fc_05.mp3",
+      "options": [
+        "Expanded: loud and soft notes further apart",
+        "Turned up or down: the balance is unchanged",
+        "Compressed: loud and soft notes closer together"
+      ],
+      "answer": 1,
+      "why": "Ignore how loud the clip is and compare the soft notes with the loud ones. If the gap is smaller, it was compressed; if the gap is the same, only the volume moved.",
+      "explanations": [
+        "Expanded would mean loud and soft notes further apart. Here the second playing has the same balance, only louder or quieter.",
+        "Turned up or down. A plain volume change moves every note by the same amount, so the gap between loud and soft stays the same.",
+        "Compressed would mean loud and soft notes closer in level. Here the second playing has the same balance, only louder or quieter."
+      ],
+      "id": "ear-timbre-time-71"
+    },
+    {
+      "type": "mcq",
+      "q": "The same phrase plays twice, with loud and soft notes mixed. How does the second playing differ from the first?",
+      "audio": "_music_e18_fc_06.mp3",
+      "options": [
+        "Compressed: loud and soft notes closer together",
+        "Turned up or down: the balance is unchanged",
+        "Expanded: loud and soft notes further apart"
+      ],
+      "answer": 0,
+      "why": "Ignore how loud the clip is and compare the soft notes with the loud ones. If the gap is smaller, it was compressed; if the gap is the same, only the volume moved.",
+      "explanations": [
+        "Compressed. A compressor turns down the loud notes, so the soft ones sit closer to them.",
+        "Turned up or down would mean the same balance, only louder or quieter. Here the second playing has loud and soft notes closer in level.",
+        "Expanded would mean loud and soft notes further apart. Here the second playing has loud and soft notes closer in level."
+      ],
+      "id": "ear-timbre-time-72"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase plays, then plays again. What was done to the second playing?",
+      "audio": "_music_e18_fc_07.mp3",
+      "options": [
+        "Compressed: loud and soft notes closer together",
+        "Turned up or down: the balance is unchanged",
+        "Expanded: loud and soft notes further apart"
+      ],
+      "answer": 1,
+      "why": "Ignore how loud the clip is and compare the soft notes with the loud ones. If the gap is smaller, it was compressed; if the gap is the same, only the volume moved.",
+      "explanations": [
+        "Compressed would mean loud and soft notes closer in level. Here the second playing has the same balance, only louder or quieter.",
+        "Turned up or down. A plain volume change moves every note by the same amount, so the gap between loud and soft stays the same.",
+        "Expanded would mean loud and soft notes further apart. Here the second playing has the same balance, only louder or quieter."
+      ],
+      "id": "ear-timbre-time-73"
+    },
+    {
+      "type": "mcq",
+      "q": "Compare the two playings of this phrase. Which description fits the second?",
+      "audio": "_music_e18_fc_08.mp3",
+      "options": [
+        "Compressed: loud and soft notes closer together",
+        "Turned up or down: the balance is unchanged",
+        "Expanded: loud and soft notes further apart"
+      ],
+      "answer": 0,
+      "why": "Ignore how loud the clip is and compare the soft notes with the loud ones. If the gap is smaller, it was compressed; if the gap is the same, only the volume moved.",
+      "explanations": [
+        "Compressed. A compressor turns down the loud notes, so the soft ones sit closer to them.",
+        "Turned up or down would mean the same balance, only louder or quieter. Here the second playing has loud and soft notes closer in level.",
+        "Expanded would mean loud and soft notes further apart. Here the second playing has loud and soft notes closer in level."
+      ],
+      "id": "ear-timbre-time-74"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase with loud and soft notes plays twice. What changed in the second playing?",
+      "audio": "_music_e18_fc_09.mp3",
+      "options": [
+        "Expanded: loud and soft notes further apart",
+        "Compressed: loud and soft notes closer together",
+        "Turned up or down: the balance is unchanged"
+      ],
+      "answer": 2,
+      "why": "Ignore how loud the clip is and compare the soft notes with the loud ones. If the gap is smaller, it was compressed; if the gap is the same, only the volume moved.",
+      "explanations": [
+        "Expanded would mean loud and soft notes further apart. Here the second playing has the same balance, only louder or quieter.",
+        "Compressed would mean loud and soft notes closer in level. Here the second playing has the same balance, only louder or quieter.",
+        "Turned up or down. A plain volume change moves every note by the same amount, so the gap between loud and soft stays the same."
+      ],
+      "id": "ear-timbre-time-75"
+    },
+    {
+      "type": "mcq",
+      "q": "What is different about the second playing?",
+      "audio": "_music_e18_fc_10.mp3",
+      "options": [
+        "Compressed: loud and soft notes closer together",
+        "Turned up or down: the balance is unchanged",
+        "Expanded: loud and soft notes further apart"
+      ],
+      "answer": 0,
+      "why": "Ignore how loud the clip is and compare the soft notes with the loud ones. If the gap is smaller, it was compressed; if the gap is the same, only the volume moved.",
+      "explanations": [
+        "Compressed. A compressor turns down the loud notes, so the soft ones sit closer to them.",
+        "Turned up or down would mean the same balance, only louder or quieter. Here the second playing has loud and soft notes closer in level.",
+        "Expanded would mean loud and soft notes further apart. Here the second playing has loud and soft notes closer in level."
+      ],
+      "id": "ear-timbre-time-76"
+    },
+    {
+      "type": "mcq",
+      "q": "The same phrase plays twice, with loud and soft notes mixed. How does the second playing differ from the first?",
+      "audio": "_music_e18_fc_11.mp3",
+      "options": [
+        "Compressed: loud and soft notes closer together",
+        "Expanded: loud and soft notes further apart",
+        "Turned up or down: the balance is unchanged"
+      ],
+      "answer": 2,
+      "why": "Ignore how loud the clip is and compare the soft notes with the loud ones. If the gap is smaller, it was compressed; if the gap is the same, only the volume moved.",
+      "explanations": [
+        "Compressed would mean loud and soft notes closer in level. Here the second playing has the same balance, only louder or quieter.",
+        "Expanded would mean loud and soft notes further apart. Here the second playing has the same balance, only louder or quieter.",
+        "Turned up or down. A plain volume change moves every note by the same amount, so the gap between loud and soft stays the same."
+      ],
+      "id": "ear-timbre-time-77"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase plays, then plays again. What was done to the second playing?",
+      "audio": "_music_e18_fc_12.mp3",
+      "options": [
+        "Turned up or down: the balance is unchanged",
+        "Compressed: loud and soft notes closer together",
+        "Expanded: loud and soft notes further apart"
+      ],
+      "answer": 1,
+      "why": "Ignore how loud the clip is and compare the soft notes with the loud ones. If the gap is smaller, it was compressed; if the gap is the same, only the volume moved.",
+      "explanations": [
+        "Turned up or down would mean the same balance, only louder or quieter. Here the second playing has loud and soft notes closer in level.",
+        "Compressed. A compressor turns down the loud notes, so the soft ones sit closer to them.",
+        "Expanded would mean loud and soft notes further apart. Here the second playing has loud and soft notes closer in level."
+      ],
+      "id": "ear-timbre-time-78"
+    }
+  ]
+}

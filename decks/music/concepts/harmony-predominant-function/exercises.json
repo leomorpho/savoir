@@ -1,0 +1,31 @@
+{
+  "format": "text/1",
+  "sources": [
+    "dh_predominant"
+  ],
+  "mistake": "IV always has dominant function because it is away from home.",
+  "animation_todo": "Choose ii or IV before V; show their tones moving toward the dominant while the functional labels remain distinct.",
+  "exercises": [
+    {
+      "id": "harmony-predominant-function-1",
+      "type": "qa",
+      "q": "What function does Dm have when it prepares G in C major?",
+      "a": "Predominant.",
+      "why": "Dm prepares the dominant G rather than supplying the final C-tonic arrival."
+    },
+    {
+      "id": "harmony-predominant-function-2",
+      "type": "qa",
+      "q": "Which chord commonly shares that preparing role with ii in a major key?",
+      "a": "IV.",
+      "why": "Both ii and IV commonly lead toward V in functional major-key harmony."
+    },
+    {
+      "id": "harmony-predominant-function-3",
+      "type": "qa",
+      "q": "In G major, Am prepares D before the return to G. What is Am’s function?",
+      "a": "Predominant.",
+      "why": "Am is ii in G major; its job here is to prepare V, D."
+    }
+  ]
+}

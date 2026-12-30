@@ -1,0 +1,46 @@
+{
+  "format": "text/1",
+  "mistake": "Every bass note must be the current chord root.",
+  "animation_todo": "Switch a bass row among a held pedal, root attacks and beat-level walking. Show upper chord boundaries and the next target arrival.",
+  "sources": [
+    "vl_bass_roles",
+    "vl_walking_bass",
+    "ta2_drone_pad"
+  ],
+  "exercises": [
+    {
+      "id": "comp-bass-design-1",
+      "type": "qa",
+      "q": "One low pitch stays fixed while upper chords change. What role does it play?",
+      "a": "A pedal or drone.",
+      "why": "A pedal preserves one bass pitch through upper harmonic motion rather than following every root."
+    },
+    {
+      "id": "comp-bass-design-2",
+      "type": "qa",
+      "q": "A walking-bass brief asks for one attack each beat. A draft holds one note for the whole bar. Does it pass?",
+      "a": "No. It lacks the specified walking pulse.",
+      "why": "Walking depends on a recurring beat-level line; a bar-long sustain supplies a different kind of support."
+    },
+    {
+      "id": "comp-bass-design-3",
+      "type": "qa",
+      "q": "Can an approach into the next root be a non-root bass note?",
+      "a": "Yes. Its job is connection rather than restating the current root.",
+      "why": "Connecting motion can lead toward the next arrival rather than represent the present chord’s root at every moment."
+    }
+  ],
+  "source_exercises": [
+    "br-audio",
+    "br-match",
+    "br-pedal",
+    "br-effect",
+    "wb-audio",
+    "wb-beats",
+    "wb-effect",
+    "wb-approach",
+    "dp-audio",
+    "dp-cat",
+    "dp-mud"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "sources": [
+    "md_dorian",
+    "md_characteristic",
+    "brp_dorian_vamp"
+  ],
+  "mistake": "Dorian is natural minor with a raised seventh.",
+  "animation_todo": "Toggle sixth B♭ or B over D-centred notes; show the change from minor iv to major IV.",
+  "exercises": [
+    {
+      "id": "harmony-dorian-harmony-1",
+      "type": "qa",
+      "q": "What pitch distinguishes D Dorian from D natural minor?",
+      "a": "B natural instead of B♭.",
+      "why": "The sixth above D changes from B♭ to B."
+    },
+    {
+      "id": "harmony-dorian-harmony-2",
+      "type": "qa",
+      "q": "In D Dorian, is the chord on G major or minor?",
+      "a": "Major: G B D.",
+      "why": "B natural makes the third above G major rather than minor."
+    },
+    {
+      "id": "harmony-dorian-harmony-3",
+      "type": "qa",
+      "q": "In A Dorian, is the chord on D major or minor?",
+      "a": "D major.",
+      "why": "A Dorian contains F♯, the major third of D and the characteristic natural sixth above A."
+    }
+  ]
+}

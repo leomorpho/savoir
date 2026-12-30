@@ -1,0 +1,68 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rst_written_vs_sounding",
+    "rst_bb_to_concert",
+    "rst_eb_to_concert",
+    "rst_concert_to_written"
+  ],
+  "mistake": "A transposing instrument’s written note and concert pitch may differ even when the player reads correctly.",
+  "animation_todo": "Toggle a part between concert pitch and B♭ instrument notation and track written C against sounding B♭.",
+  "exercises": [
+    {
+      "id": "read-written-sounding-1",
+      "type": "mcq",
+      "q": "Why are the different sizes of clarinet and saxophone usually written at pitches that differ from what sounds?",
+      "options": [
+        "Each size is tuned to its own reference pitch instead of A = 440 Hz",
+        "Printed music cannot show pitches below middle C",
+        "So one fingering reads as the same written note on every size of the family",
+        "It makes the parts harder, so only skilled players take them"
+      ],
+      "answer": 2,
+      "why": "Players of one family can move between sizes without learning new fingerings, because the written note stays tied to the fingering."
+    },
+    {
+      "id": "read-written-sounding-2",
+      "type": "mcq",
+      "q": "A flute and a B♭ clarinet read the same written note, the one shown. Which sounds lower?",
+      "staff": {
+        "clef": "treble",
+        "measures": [
+          [
+            "C5/w"
+          ]
+        ]
+      },
+      "options": [
+        "The clarinet",
+        "The flute",
+        "They sound the same pitch",
+        "It depends on the key signature"
+      ],
+      "answer": 0,
+      "why": "The B♭ clarinet sounds a major second below the written note; the flute sounds it as written."
+    },
+    {
+      "id": "read-written-sounding-3",
+      "type": "qa",
+      "q": "In music for transposing instruments, what is concert pitch?",
+      "a": "The pitch that actually sounds, as a piano or any non-transposing instrument would play it.",
+      "why": "Written pitch is what the player reads; concert pitch is what the listener hears."
+    },
+    {
+      "id": "read-written-sounding-4",
+      "type": "mcq",
+      "q": "Three of these instruments sound the pitch that is written. Which one does not?",
+      "why": "The alto saxophone is in E♭: written C sounds E♭, so it is the only one of the four that transposes.",
+      "options": [
+        "Flute",
+        "Oboe",
+        "Bassoon",
+        "Alto saxophone"
+      ],
+      "answer": 3
+    }
+  ],
+  "app_only": true
+}

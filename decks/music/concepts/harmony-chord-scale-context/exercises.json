@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "sources": [
+    "jz_chord_scale",
+    "jz2_pick_scale",
+    "jz_tensions"
+  ],
+  "mistake": "Every chord symbol has exactly one correct scale in all contexts.",
+  "animation_todo": "Keep a chord symbol fixed while selecting dominant, blues or modal context; highlight available chord tones separately from context-sensitive extensions.",
+  "exercises": [
+    {
+      "id": "harmony-chord-scale-context-1",
+      "type": "qa",
+      "q": "Can G7 used as blues home and G7 used as V of C demand different contextual choices?",
+      "a": "Yes. Their harmonic roles differ despite identical symbols.",
+      "why": "The same chord structure can serve different tonal grammars."
+    },
+    {
+      "id": "harmony-chord-scale-context-2",
+      "type": "qa",
+      "q": "Why is an “avoid note” not an absolute ban on a pitch?",
+      "a": "Its effect depends on voicing, register, duration and harmonic context.",
+      "why": "The clash depends on how and when notes sound together, not just their pitch names."
+    },
+    {
+      "id": "harmony-chord-scale-context-3",
+      "type": "qa",
+      "q": "A scale fits every chord tone but conflicts with the surrounding key and destination. Is chord-tone inclusion alone enough to choose it?",
+      "a": "No.",
+      "why": "Function, surrounding harmony and extension treatment also constrain a useful scale choice."
+    }
+  ]
+}

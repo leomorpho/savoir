@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ch3_close_open",
+    "ch3_voicing_choices"
+  ],
+  "mistake": "An open voicing must be an inversion.",
+  "animation_todo": "Spread upper chord tones apart while fixing bass C; show spacing changing while the inversion label stays root position.",
+  "exercises": [
+    {
+      "id": "harmony-voicing-and-spacing-1",
+      "type": "qa",
+      "q": "A wide C-major voicing has C lowest. What is its inversion?",
+      "a": "Root position.",
+      "why": "Root position depends on bass C, not the distance between upper tones."
+    },
+    {
+      "id": "harmony-voicing-and-spacing-2",
+      "type": "qa",
+      "q": "Does doubling G turn a C-major triad into a different chord quality?",
+      "a": "No. The chord tones remain C, E and G.",
+      "why": "Doubling repeats an existing chord tone rather than introducing a new quality-defining pitch."
+    },
+    {
+      "id": "harmony-voicing-and-spacing-3",
+      "type": "qa",
+      "q": "A compact C-major voicing has E lowest. Is it root position because the spacing is close?",
+      "a": "No. It is first inversion.",
+      "why": "Close spacing describes register layout; the third in the bass determines inversion."
+    }
+  ]
+}

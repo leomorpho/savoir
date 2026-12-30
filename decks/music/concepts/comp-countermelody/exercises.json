@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "mistake": "Any different pitch sung beside a lead is an independent countermelody.",
+  "animation_todo": "Place a second line under lead motion, a held lead note or a rest. Move its ending across the next vocal entry and mark the overlap.",
+  "sources": [
+    "ta2_countermelody",
+    "vl_riff_vocal"
+  ],
+  "exercises": [
+    {
+      "id": "comp-countermelody-1",
+      "type": "qa",
+      "q": "The lead holds while another line moves in its own rhythm. Which role fits the moving line?",
+      "a": "Countermelody.",
+      "why": "The moving part supplies its own melodic activity while the lead sustains, rather than matching the lead’s rhythm."
+    },
+    {
+      "id": "comp-countermelody-2",
+      "type": "qa",
+      "q": "A brief allows fills only in lead rests. A fill runs across the lead’s next entry. What fails?",
+      "a": "The fill exceeds its allowed gap.",
+      "why": "The next vocal entry ends the available rest. Extending the fill beyond it violates the specified turn-taking."
+    },
+    {
+      "id": "comp-countermelody-3",
+      "type": "qa",
+      "q": "How can the second line stay independent without becoming continuously busy?",
+      "a": "Give it its own shape and place activity around the lead’s rests or held notes.",
+      "why": "Independence comes from a separate musical path, not constant note density. Complementary activity protects the lead."
+    }
+  ],
+  "source_exercises": [
+    "cm-audio",
+    "cm-effect",
+    "cm-vs-harmony",
+    "cm-hook",
+    "rv-audio",
+    "rv-effect",
+    "rv-why",
+    "rv-blues"
+  ]
+}

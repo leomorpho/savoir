@@ -1,0 +1,712 @@
+{
+  "format": "text/1",
+  "sources": [
+    "emo_dorian_aeolian"
+  ],
+  "mistake": "Every minor mode has a lowered sixth.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear dorian versus aeolian. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Which mode is played?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            9
+          ],
+          [
+            10
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.08
+      },
+      "options": [
+        "Dorian",
+        "Aeolian",
+        "Mixolydian"
+      ],
+      "answer": 0,
+      "why": "Minor 3rd, then a bright 6th: that lifted 6th is what plain minor lacks.",
+      "explanations": [
+        "Dorian: minor with a raised 6th: a minor 3rd and minor 7th, but a major 6th (9 semitones).",
+        "Aeolian: its 6th note is a minor 6th (8 semitones above home) where the scale played has a major 6th (9). One note off.",
+        "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3). One note off."
+      ],
+      "id": "ear-scale-dorian-1"
+    },
+    {
+      "type": "mcq",
+      "q": "A mode is played, starting and ending on its home note. Which one is it?",
+      "audio": {
+        "notes": [
+          [
+            12
+          ],
+          [
+            10
+          ],
+          [
+            8
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "D3",
+          "max": "B4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.08
+      },
+      "options": [
+        "Mixolydian",
+        "Aeolian",
+        "Dorian"
+      ],
+      "answer": 1,
+      "why": "Minor 3rd with a low 6th, 8 semitones above home instead of Dorian's 9: heavy, not lifted.",
+      "explanations": [
+        "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3); its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). Two notes off.",
+        "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones).",
+        "Dorian: its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). One note off."
+      ],
+      "id": "ear-scale-dorian-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Which mode do you hear?",
+      "audio": {
+        "notes": [
+          [
+            12
+          ],
+          [
+            10
+          ],
+          [
+            9
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.08
+      },
+      "options": [
+        "Aeolian",
+        "Mixolydian",
+        "Dorian"
+      ],
+      "answer": 2,
+      "why": "Minor 3rd, then a bright 6th: that lifted 6th is what plain minor lacks.",
+      "explanations": [
+        "Aeolian: its 6th note is a minor 6th (8 semitones above home) where the scale played has a major 6th (9). One note off.",
+        "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3). One note off.",
+        "Dorian: minor with a raised 6th: a minor 3rd and minor 7th, but a major 6th (9 semitones)."
+      ],
+      "id": "ear-scale-dorian-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the notes in order. Which mode is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            8
+          ],
+          [
+            7
+          ],
+          [
+            10
+          ],
+          [
+            8
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "E3",
+          "max": "A4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.4,
+        "gap": 0.05
+      },
+      "options": [
+        "Mixolydian",
+        "Aeolian",
+        "Dorian"
+      ],
+      "answer": 1,
+      "why": "Minor 3rd with a low 6th, 8 semitones above home instead of Dorian's 9: heavy, not lifted.",
+      "explanations": [
+        "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3); its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). Two notes off.",
+        "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones).",
+        "Dorian: its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). One note off."
+      ],
+      "id": "ear-scale-dorian-4"
+    },
+    {
+      "type": "mcq",
+      "q": "Which mode is this?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            9
+          ],
+          [
+            7
+          ],
+          [
+            10
+          ],
+          [
+            9
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.4,
+        "gap": 0.05
+      },
+      "options": [
+        "Aeolian",
+        "Mixolydian",
+        "Dorian"
+      ],
+      "answer": 2,
+      "why": "Minor 3rd, then a bright 6th: that lifted 6th is what plain minor lacks.",
+      "explanations": [
+        "Aeolian: its 6th note is a minor 6th (8 semitones above home) where the scale played has a major 6th (9). One note off.",
+        "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3). One note off.",
+        "Dorian: minor with a raised 6th: a minor 3rd and minor 7th, but a major 6th (9 semitones)."
+      ],
+      "id": "ear-scale-dorian-5"
+    },
+    {
+      "type": "mcq",
+      "q": "The notes of a mode are played one after another. Which mode?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            10
+          ],
+          [
+            12
+          ],
+          [
+            10
+          ],
+          [
+            8
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.38,
+        "gap": 0.04
+      },
+      "options": [
+        "Aeolian",
+        "Mixolydian",
+        "Dorian"
+      ],
+      "answer": 0,
+      "why": "Minor 3rd with a low 6th, 8 semitones above home instead of Dorian's 9: heavy, not lifted.",
+      "explanations": [
+        "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones).",
+        "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3); its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). Two notes off.",
+        "Dorian: its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). One note off."
+      ],
+      "id": "ear-scale-dorian-6"
+    },
+    {
+      "type": "mcq",
+      "q": "Which mode is played?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            9
+          ],
+          [
+            10
+          ],
+          [
+            12
+          ],
+          [
+            10
+          ],
+          [
+            9
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.38,
+        "gap": 0.04
+      },
+      "options": [
+        "Aeolian",
+        "Mixolydian",
+        "Dorian"
+      ],
+      "answer": 2,
+      "why": "Minor 3rd, then a bright 6th: that lifted 6th is what plain minor lacks.",
+      "explanations": [
+        "Aeolian: its 6th note is a minor 6th (8 semitones above home) where the scale played has a major 6th (9). One note off.",
+        "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3). One note off.",
+        "Dorian: minor with a raised 6th: a minor 3rd and minor 7th, but a major 6th (9 semitones)."
+      ],
+      "id": "ear-scale-dorian-7"
+    },
+    {
+      "type": "mcq",
+      "q": "A mode is played, starting and ending on its home note. Which one is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            10
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "D3",
+          "max": "B4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.08
+      },
+      "options": [
+        "Aeolian",
+        "Mixolydian",
+        "Dorian"
+      ],
+      "answer": 0,
+      "why": "Minor 3rd with a low 6th, 8 semitones above home instead of Dorian's 9: heavy, not lifted.",
+      "explanations": [
+        "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones).",
+        "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3); its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). Two notes off.",
+        "Dorian: its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). One note off."
+      ],
+      "id": "ear-scale-dorian-8"
+    },
+    {
+      "type": "mcq",
+      "q": "Which mode do you hear?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            9
+          ],
+          [
+            10
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.08
+      },
+      "options": [
+        "Aeolian",
+        "Dorian",
+        "Mixolydian"
+      ],
+      "answer": 1,
+      "why": "Minor 3rd, then a bright 6th: that lifted 6th is what plain minor lacks.",
+      "explanations": [
+        "Aeolian: its 6th note is a minor 6th (8 semitones above home) where the scale played has a major 6th (9). One note off.",
+        "Dorian: minor with a raised 6th: a minor 3rd and minor 7th, but a major 6th (9 semitones).",
+        "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3). One note off."
+      ],
+      "id": "ear-scale-dorian-9"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the notes in order. Which mode is it?",
+      "audio": {
+        "notes": [
+          [
+            12
+          ],
+          [
+            10
+          ],
+          [
+            8
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "E3",
+          "max": "A4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.08
+      },
+      "options": [
+        "Aeolian",
+        "Mixolydian",
+        "Dorian"
+      ],
+      "answer": 0,
+      "why": "Minor 3rd with a low 6th, 8 semitones above home instead of Dorian's 9: heavy, not lifted.",
+      "explanations": [
+        "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones).",
+        "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3); its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). Two notes off.",
+        "Dorian: its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). One note off."
+      ],
+      "id": "ear-scale-dorian-10"
+    },
+    {
+      "type": "mcq",
+      "q": "Which mode is this?",
+      "audio": {
+        "notes": [
+          [
+            12
+          ],
+          [
+            10
+          ],
+          [
+            9
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.08
+      },
+      "options": [
+        "Aeolian",
+        "Dorian",
+        "Mixolydian"
+      ],
+      "answer": 1,
+      "why": "Minor 3rd, then a bright 6th: that lifted 6th is what plain minor lacks.",
+      "explanations": [
+        "Aeolian: its 6th note is a minor 6th (8 semitones above home) where the scale played has a major 6th (9). One note off.",
+        "Dorian: minor with a raised 6th: a minor 3rd and minor 7th, but a major 6th (9 semitones).",
+        "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3). One note off."
+      ],
+      "id": "ear-scale-dorian-11"
+    },
+    {
+      "type": "mcq",
+      "q": "The notes of a mode are played one after another. Which mode?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            10
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.08
+      },
+      "options": [
+        "Mixolydian",
+        "Dorian",
+        "Aeolian"
+      ],
+      "answer": 2,
+      "why": "Minor 3rd with a low 6th, 8 semitones above home instead of Dorian's 9: heavy, not lifted.",
+      "explanations": [
+        "Mixolydian: its 3rd note is a major 3rd (4 semitones above home) where the scale played has a minor 3rd (3); its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). Two notes off.",
+        "Dorian: its 6th note is a major 6th (9 semitones above home) where the scale played has a minor 6th (8). One note off.",
+        "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones)."
+      ],
+      "id": "ear-scale-dorian-12"
+    }
+  ]
+}

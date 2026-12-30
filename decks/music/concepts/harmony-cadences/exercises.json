@@ -1,0 +1,50 @@
+{
+  "format": "interactive/1",
+  "sources": [
+    "dh2_name_cadence",
+    "dh_pac",
+    "dh_half_cadence"
+  ],
+  "mistake": "Any move between two familiar chords is a cadence.",
+  "exercises": [
+    {
+      "id": "harmony-cadences-keys-tonic",
+      "type": "qa",
+      "task": "tonic",
+      "q": "In C major, follow V with the tonic triad (I).",
+      "a": "C",
+      "why": "The root of tonic triad (I) in C major is C.",
+      "see": "Two aligned keyboards show G and a choice of C, Am, F. Change the lower example and compare its highlighted keys with the upper one. Purple keys sound at exactly the same pitch in both."
+    },
+    {
+      "id": "harmony-cadences-keys-deceptive",
+      "type": "qa",
+      "task": "deceptive",
+      "q": "In C major, follow V with the submediant triad (vi).",
+      "a": "Am",
+      "why": "The root of submediant triad (vi) in C major is A.",
+      "see": "Two aligned keyboards show G and a choice of C, Am, F. Change the lower example and compare its highlighted keys with the upper one. Purple keys sound at exactly the same pitch in both."
+    },
+    {
+      "id": "harmony-cadences-1",
+      "type": "qa",
+      "q": "An internal V–I occurs halfway through a continuous phrase. Must it be a cadence?",
+      "a": "No. A cadence requires phrase-ending punctuation.",
+      "why": "Harmonic resolution can happen inside a phrase without punctuating its end."
+    },
+    {
+      "id": "harmony-cadences-2",
+      "type": "qa",
+      "q": "A phrase in C major ends on G. Which broad cadence type is this?",
+      "a": "A half cadence, ending on V.",
+      "why": "G is V of C; ending there leaves dominant tension open."
+    },
+    {
+      "id": "harmony-cadences-3",
+      "type": "qa",
+      "q": "A phrase in G major stops on D. What broad cadence type is this?",
+      "a": "Half cadence.",
+      "why": "D is the dominant of G, and the phrase boundary turns the stop into harmonic punctuation."
+    }
+  ]
+}

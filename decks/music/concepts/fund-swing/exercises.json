@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rm2_swing"
+  ],
+  "mistake": "Swing changes subdivision placement; it does not require speeding up the main pulse.",
+  "animation_todo": "Keep the beat endpoints fixed and shift the second eighth from halfway toward a triplet position.",
+  "exercises": [
+    {
+      "id": "fund-swing-1",
+      "type": "qa",
+      "q": "At 120 beats a minute a beat lasts 500 milliseconds. Swung 2 : 1, how long does the first eighth of a pair last?",
+      "why": "Two thirds of 500 milliseconds is about 333.",
+      "a": "333 milliseconds"
+    },
+    {
+      "id": "fund-swing-2",
+      "type": "mcq",
+      "q": "A drum-machine pattern sounds stiff and mechanical. Which change gives it a looser, skipping feel?",
+      "options": [
+        "Raise the tempo",
+        "Move every hit onto the beat",
+        "Shorten every note",
+        "Delay the second eighth of each pair"
+      ],
+      "answer": 3,
+      "why": "Swing is about when the offbeat falls inside the beat."
+    },
+    {
+      "id": "fund-swing-3",
+      "type": "mcq",
+      "q": "A chart shows plain eighth notes and the word swing. How are the eighths played?",
+      "options": [
+        "As even eighths, because that is what is written",
+        "Long then short, about 2 : 1",
+        "As sixteenth notes, twice as fast",
+        "As quarter notes, half as fast"
+      ],
+      "answer": 1,
+      "why": "The notation stays plain, and the marking tells the player how to divide the beat."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "sources": [
+    "md_modal_vs_tonal",
+    "brp_aeolian_rock",
+    "dh2_minor_pop_metal"
+  ],
+  "mistake": "Minor harmony without a raised leading tone is incomplete or incorrect.",
+  "animation_todo": "Compare A-centred collections with G or G♯; separate modal centring evidence from a leading-tone dominant arrow.",
+  "exercises": [
+    {
+      "id": "harmony-modal-and-tonal-1",
+      "type": "qa",
+      "q": "Must an A-minor-centred modal passage use E major?",
+      "a": "No. It can use natural-minor harmony without G♯.",
+      "why": "A centre can be reinforced by emphasis without a major V chord."
+    },
+    {
+      "id": "harmony-modal-and-tonal-2",
+      "type": "qa",
+      "q": "Which note would create the raised leading tone to A?",
+      "a": "G♯.",
+      "why": "G♯ lies a semitone below A; G natural lies a whole tone below it."
+    },
+    {
+      "id": "harmony-modal-and-tonal-3",
+      "type": "qa",
+      "q": "A D-centred passage uses C natural and A minor with no C♯. Must it be harmonically incorrect?",
+      "a": "No. It may use modal natural-minor harmony.",
+      "why": "A minor v and unraised seventh can support a modal centre rather than common-practice dominant syntax."
+    }
+  ]
+}

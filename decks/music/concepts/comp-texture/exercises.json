@@ -1,0 +1,59 @@
+{
+  "format": "text/1",
+  "mistake": "More players always mean more independent melodic lines.",
+  "animation_todo": "Switch among unison copies, chord support, independent lines and variants of one tune. Count melodic paths separately from player count.",
+  "sources": [
+    "ta_texture_types",
+    "ta2_name_texture"
+  ],
+  "exercises": [
+    {
+      "id": "comp-texture-1",
+      "type": "mcq",
+      "q": "Ten players perform one unaccompanied line in octaves. How many independent lines are present?",
+      "why": "Unison and octave copies reinforce one melodic path rather than creating independently shaped lines.",
+      "options": [
+        "Ten, because there are ten performers.",
+        "One; this remains a monophonic texture.",
+        "Two, because octave doubling adds an independent tune."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "comp-texture-2",
+      "type": "qa",
+      "q": "A polyphony brief asks for independently shaped parts. A second player exactly doubles the first. What fails?",
+      "a": "The second independent line is missing.",
+      "why": "Exact doubling supplies more performers and color but no separately composed melodic behavior."
+    },
+    {
+      "id": "comp-texture-3",
+      "type": "qa",
+      "q": "What separates heterophony from a chordal accompaniment?",
+      "a": "Heterophony uses simultaneous variants of one tune rather than a lead supported by separate chordal parts.",
+      "why": "Heterophonic parts elaborate the same tune differently at once; chordal accompaniment supplies a distinct supporting function."
+    }
+  ],
+  "source_exercises": [
+    "tx-aud-het",
+    "tx-fig-homo",
+    "tx-aud-poly",
+    "tx-cat",
+    "tx-eff",
+    "tx-01",
+    "tx-02",
+    "tx-03",
+    "tx-04",
+    "tx-05",
+    "tx-06",
+    "tx-07",
+    "tx-08",
+    "tx-09",
+    "tx-10",
+    "tx-11",
+    "tx-12",
+    "tx-13",
+    "tx-14",
+    "tx-15"
+  ]
+}

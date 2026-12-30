@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "dh2_ii_v_i",
+    "jz_ii_v_i"
+  ],
+  "mistake": "The V seventh chord in major is a major-seventh chord.",
+  "animation_todo": "Place the three functional roles under diatonic seventh stacks; switch V7 to Vmaj7 and highlight the altered seventh.",
+  "exercises": [
+    {
+      "id": "harmony-major-two-five-one-1",
+      "type": "qa",
+      "q": "What is V7 in D major?",
+      "a": "A7, containing G natural as its seventh.",
+      "why": "A’s diatonic seventh in D major is G, producing A7 rather than Amaj7."
+    },
+    {
+      "id": "harmony-major-two-five-one-2",
+      "type": "qa",
+      "q": "Which functional role belongs to ii7 in a ii–V–I outline?",
+      "a": "Predominant.",
+      "why": "The first chord prepares the dominant rather than supplying final tonic closure."
+    },
+    {
+      "id": "harmony-major-two-five-one-3",
+      "type": "qa",
+      "q": "Name ii7, V7 and Imaj7 in F major.",
+      "a": "Gm7, C7 and Fmaj7.",
+      "why": "The roots are degrees two, five and one of F; their diatonic seventh qualities differ."
+    }
+  ]
+}

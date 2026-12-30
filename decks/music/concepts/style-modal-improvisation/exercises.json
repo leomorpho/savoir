@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "jz2_modal",
+    "brp2_modal_vamp",
+    "jz2_comping"
+  ],
+  "mistake": "Interesting improvisation requires a new chord or scale at every moment.",
+  "animation_todo": "Show silent phrase blocks over a fixed harmony. Change register, density and characteristic-degree emphasis independently; compare with a lane of changing functional targets.",
+  "exercises": [
+    {
+      "id": "style-modal-improvisation-1",
+      "type": "mcq",
+      "q": "A passage holds one modal harmony. Which change can develop it without adding chord changes?",
+      "options": [
+        "Varying phrase register and density",
+        "Changing only the song title",
+        "Declaring a modulation after every note"
+      ],
+      "answer": 0,
+      "why": "Musical motion can come from parameters besides harmonic progression."
+    },
+    {
+      "id": "style-modal-improvisation-2",
+      "type": "qa",
+      "q": "Why does knowing a mode’s note list not determine the resulting improvisation?",
+      "a": "It does not specify phrasing, rhythmic placement, register, articulation or emphasis.",
+      "why": "When harmony stays still, phrasing, rhythm, register and modal color can supply development."
+    },
+    {
+      "id": "style-modal-improvisation-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Distinguish a static modal setting from a fast sequence of functional targets.",
+        "When harmony stays still, phrasing, rhythm, register and modal color can supply development.",
+        "A comping player must fill every gap with another chord."
+      ],
+      "wrong": 2,
+      "why": "Leaving space and responding to the soloist can be part of effective accompaniment."
+    }
+  ]
+}

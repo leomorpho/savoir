@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "md_mixolydian",
+    "brp_mixolydian_rock"
+  ],
+  "mistake": "A major tonic chord proves the full major scale is in use.",
+  "animation_todo": "Toggle F and F♯ above a G centre; show the lowered seventh and whether a semitone leading tone is present.",
+  "exercises": [
+    {
+      "id": "harmony-mixolydian-harmony-1",
+      "type": "qa",
+      "q": "Which note distinguishes G Mixolydian from G major?",
+      "a": "F natural rather than F♯.",
+      "why": "The tonic and third remain G and B; only degree seven lowers."
+    },
+    {
+      "id": "harmony-mixolydian-harmony-2",
+      "type": "qa",
+      "q": "Does G Mixolydian contain the leading tone F♯?",
+      "a": "No. Its seventh is F natural.",
+      "why": "F lies a whole tone below G, unlike the semitone F♯–G leading-tone approach."
+    },
+    {
+      "id": "harmony-mixolydian-harmony-3",
+      "type": "qa",
+      "q": "What is ♭VII in D Mixolydian?",
+      "a": "C major.",
+      "why": "D Mixolydian contains C natural, with E and G forming the major triad on that lowered seventh."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "format": "text/1",
+  "mistake": "A long syllable is automatically melismatic.",
+  "animation_todo": "Keep pitches fixed while shifting durations and accents. Assign re-PORT to the attacks and toggle one held pitch versus several pitches on PORT.",
+  "sources": [
+    "ml_melodic_rhythm",
+    "ml_prosody",
+    "ml_syllabic_melismatic",
+    "ml_flow"
+  ],
+  "exercises": [
+    {
+      "id": "comp-melodic-rhythm-1",
+      "type": "qa",
+      "q": "One syllable stays on one pitch for several beats. Is it melismatic?",
+      "a": "No. A melisma uses several pitches on one syllable.",
+      "why": "Duration and pitch count are different: one long pitch is still only one note assigned to the syllable."
+    },
+    {
+      "id": "comp-melodic-rhythm-2",
+      "type": "qa",
+      "q": "The brief matches spoken re-PORT. A draft strongly accents re and weakens PORT. What fails?",
+      "a": "The required word-stress alignment.",
+      "why": "The requested stress pattern emphasizes the second syllable; the draft reverses that relationship."
+    },
+    {
+      "id": "comp-melodic-rhythm-3",
+      "type": "qa",
+      "q": "A rapper keeps the words but moves syllable attacks to offbeats. Which aspect changed?",
+      "a": "The rhythmic placement of the flow.",
+      "why": "Syllable placement against the beat is part of flow independently of the words themselves."
+    }
+  ],
+  "source_exercises": [
+    "mr-hear",
+    "mr-beat",
+    "mr-effect",
+    "pr-hear",
+    "pr-tone",
+    "sy-hear",
+    "sy-sort",
+    "sy-held",
+    "fl-hear",
+    "fl-calc",
+    "fl-rhyme"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "mistake": "Every scale note is a chord tone over every chord in that key.",
+  "animation_todo": "Switch the backing triad between C major and D minor while keeping D and E melody events fixed. Relabel membership at each harmony.",
+  "sources": [
+    "ml2_chord_tones",
+    "ml2_melody_chord_fit"
+  ],
+  "exercises": [
+    {
+      "id": "comp-chord-fit-1",
+      "type": "qa",
+      "q": "D belongs to C major as a scale. Is it a member of the C-major triad?",
+      "a": "No. That triad contains C, E and G.",
+      "why": "Scale membership allows D in the key, but triad membership requires one of C, E or G."
+    },
+    {
+      "id": "comp-chord-fit-2",
+      "type": "qa",
+      "q": "A brief asks for chord-tone landings over D minor. A landing on E is chosen. Does it pass?",
+      "a": "No. D, F or A would satisfy that triad-membership rule.",
+      "why": "The D-minor triad consists of D, F and A; E lies outside that specified set."
+    },
+    {
+      "id": "comp-chord-fit-3",
+      "type": "qa",
+      "q": "Does a strong-beat non-chord tone necessarily need deleting?",
+      "a": "No. Check its intended tension, resolution and the stated style or brief.",
+      "why": "Accent can make a non-chord tone an intentional point of tension. Its treatment and the brief determine whether revision is needed."
+    }
+  ],
+  "source_exercises": [
+    "ct-audio",
+    "ct-select",
+    "ct-scale",
+    "ct-effect",
+    "ct-change",
+    "fit-pattern",
+    "fit-audio",
+    "fit-sort",
+    "fit-effect"
+  ]
+}

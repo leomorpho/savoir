@@ -1,0 +1,1710 @@
+{
+  "format": "text/1",
+  "sources": [
+    "etu_mixed",
+    "etu_sharp_flat_wide",
+    "etu_sharp_flat_medium",
+    "etu_sharp_flat_fine",
+    "etu_pair_wide",
+    "etu_pair_medium",
+    "etu_pair_fine",
+    "etu_pair_finest",
+    "etu_beats_speed"
+  ],
+  "mistake": "Beating alone tells whether a note is sharp or flat.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear sharp, flat and matching pitches. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_mx_01.mp3",
+      "options": [
+        "Flat",
+        "In tune",
+        "Sharp"
+      ],
+      "answer": 1,
+      "why": "Hear the step between the two notes: a step up is sharp, a step down is flat, no step is in tune. If it is too small to hear as a step, replay and listen for a slight rise (sharp) or sink (flat).",
+      "explanations": [
+        "The second note is not flat: it is the same pitch as the first.",
+        "Both notes are the same pitch.",
+        "The second note is not sharp: it is the same pitch as the first."
+      ],
+      "id": "ear-tuning-direction-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_mx_02.mp3",
+      "options": [
+        "Sharp",
+        "In tune",
+        "Flat"
+      ],
+      "answer": 2,
+      "why": "Compare the second note to the first as if sliding from one to the other: the direction of the slide is the answer. No slide at all means in tune.",
+      "explanations": [
+        "The second note is 25 cents flat, so it steps down, not up.",
+        "The second note is 25 cents flat, a small step down, so it is not in tune.",
+        "The second note is 25 cents flat: a small step down from the first."
+      ],
+      "id": "ear-tuning-direction-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_mx_03.mp3",
+      "options": [
+        "Sharp",
+        "Flat",
+        "In tune"
+      ],
+      "answer": 1,
+      "why": "Hear the step between the two notes: a step up is sharp, a step down is flat, no step is in tune. If it is too small to hear as a step, replay and listen for a slight rise (sharp) or sink (flat).",
+      "explanations": [
+        "The second note is 20 cents flat, so it steps down, not up.",
+        "The second note is 20 cents flat: a small step down from the first.",
+        "The second note is 20 cents flat, a small step down, so it is not in tune."
+      ],
+      "id": "ear-tuning-direction-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_mx_04.mp3",
+      "options": [
+        "Flat",
+        "Sharp",
+        "In tune"
+      ],
+      "answer": 2,
+      "why": "Compare the second note to the first as if sliding from one to the other: the direction of the slide is the answer. No slide at all means in tune.",
+      "explanations": [
+        "The second note is not flat: it is the same pitch as the first.",
+        "The second note is not sharp: it is the same pitch as the first.",
+        "Both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-4"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_mx_05.mp3",
+      "options": [
+        "Flat",
+        "In tune",
+        "Sharp"
+      ],
+      "answer": 0,
+      "why": "Hear the step between the two notes: a step up is sharp, a step down is flat, no step is in tune. If it is too small to hear as a step, replay and listen for a slight rise (sharp) or sink (flat).",
+      "explanations": [
+        "The second note is 12 cents flat: a small step down from the first.",
+        "The second note is 12 cents flat, a small step down, so it is not in tune.",
+        "The second note is 12 cents flat, so it steps down, not up."
+      ],
+      "id": "ear-tuning-direction-5"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_mx_06.mp3",
+      "options": [
+        "Flat",
+        "In tune",
+        "Sharp"
+      ],
+      "answer": 2,
+      "why": "Compare the second note to the first as if sliding from one to the other: the direction of the slide is the answer. No slide at all means in tune.",
+      "explanations": [
+        "The second note is 10 cents sharp, so it steps up, not down.",
+        "The second note is 10 cents sharp, a small step up, so it is not in tune.",
+        "The second note is 10 cents sharp: a small step up from the first."
+      ],
+      "id": "ear-tuning-direction-6"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_mx_07.mp3",
+      "options": [
+        "Sharp",
+        "Flat",
+        "In tune"
+      ],
+      "answer": 1,
+      "why": "Hear the step between the two notes: a step up is sharp, a step down is flat, no step is in tune. If it is too small to hear as a step, replay and listen for a slight rise (sharp) or sink (flat).",
+      "explanations": [
+        "The second note is 8 cents flat, so it steps down, not up.",
+        "The second note is 8 cents flat: a small step down from the first.",
+        "The second note is 8 cents flat, a small step down, so it is not in tune."
+      ],
+      "id": "ear-tuning-direction-7"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_mx_08.mp3",
+      "options": [
+        "In tune",
+        "Sharp",
+        "Flat"
+      ],
+      "answer": 1,
+      "why": "Compare the second note to the first as if sliding from one to the other: the direction of the slide is the answer. No slide at all means in tune.",
+      "explanations": [
+        "The second note is 6 cents sharp, a small step up, so it is not in tune.",
+        "The second note is 6 cents sharp: a small step up from the first.",
+        "The second note is 6 cents sharp, so it steps up, not down."
+      ],
+      "id": "ear-tuning-direction-8"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_mx_09.mp3",
+      "options": [
+        "In tune",
+        "Sharp",
+        "Flat"
+      ],
+      "answer": 0,
+      "why": "Hear the step between the two notes: a step up is sharp, a step down is flat, no step is in tune. If it is too small to hear as a step, replay and listen for a slight rise (sharp) or sink (flat).",
+      "explanations": [
+        "Both notes are the same pitch.",
+        "The second note is not sharp: it is the same pitch as the first.",
+        "The second note is not flat: it is the same pitch as the first."
+      ],
+      "id": "ear-tuning-direction-9"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_mx_10.mp3",
+      "options": [
+        "Sharp",
+        "Flat",
+        "In tune"
+      ],
+      "answer": 2,
+      "why": "Compare the second note to the first as if sliding from one to the other: the direction of the slide is the answer. No slide at all means in tune.",
+      "explanations": [
+        "The second note is not sharp: it is the same pitch as the first.",
+        "The second note is not flat: it is the same pitch as the first.",
+        "Both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-10"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_mx_11.mp3",
+      "options": [
+        "Flat",
+        "In tune",
+        "Sharp"
+      ],
+      "answer": 2,
+      "why": "Hear the step between the two notes: a step up is sharp, a step down is flat, no step is in tune. If it is too small to hear as a step, replay and listen for a slight rise (sharp) or sink (flat).",
+      "explanations": [
+        "The second note is 10 cents sharp, so it steps up, not down.",
+        "The second note is 10 cents sharp, a small step up, so it is not in tune.",
+        "The second note is 10 cents sharp: a small step up from the first."
+      ],
+      "id": "ear-tuning-direction-11"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_mx_12.mp3",
+      "options": [
+        "Sharp",
+        "In tune",
+        "Flat"
+      ],
+      "answer": 0,
+      "why": "Compare the second note to the first as if sliding from one to the other: the direction of the slide is the answer. No slide at all means in tune.",
+      "explanations": [
+        "The second note is 25 cents sharp: a small step up from the first.",
+        "The second note is 25 cents sharp, a small step up, so it is not in tune.",
+        "The second note is 25 cents sharp, so it steps up, not down."
+      ],
+      "id": "ear-tuning-direction-12"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sw_01.mp3",
+      "options": [
+        "Sharp",
+        "Flat",
+        "In tune"
+      ],
+      "answer": 1,
+      "why": "Hear the step: a step up from the first note is sharp, a step down is flat, and no step is in tune.",
+      "explanations": [
+        "The second note is 40 cents flat, so it steps down, not up.",
+        "The second note is 40 cents flat: a small step down from the first.",
+        "The second note is 40 cents flat, a small step down, so it is not in tune."
+      ],
+      "id": "ear-tuning-direction-13"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sw_02.mp3",
+      "options": [
+        "Sharp",
+        "Flat",
+        "In tune"
+      ],
+      "answer": 1,
+      "why": "Compare the second note with the first: higher than the first is sharp, lower is flat, and the same height is in tune.",
+      "explanations": [
+        "The second note is 35 cents flat, so it steps down, not up.",
+        "The second note is 35 cents flat: a small step down from the first.",
+        "The second note is 35 cents flat, a small step down, so it is not in tune."
+      ],
+      "id": "ear-tuning-direction-14"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sw_03.mp3",
+      "options": [
+        "Sharp",
+        "Flat",
+        "In tune"
+      ],
+      "answer": 0,
+      "why": "Hear the step: a step up from the first note is sharp, a step down is flat, and no step is in tune.",
+      "explanations": [
+        "The second note is 30 cents sharp: a small step up from the first.",
+        "The second note is 30 cents sharp, so it steps up, not down.",
+        "The second note is 30 cents sharp, a small step up, so it is not in tune."
+      ],
+      "id": "ear-tuning-direction-15"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sw_04.mp3",
+      "options": [
+        "In tune",
+        "Flat",
+        "Sharp"
+      ],
+      "answer": 1,
+      "why": "Compare the second note with the first: higher than the first is sharp, lower is flat, and the same height is in tune.",
+      "explanations": [
+        "The second note is 40 cents flat, a small step down, so it is not in tune.",
+        "The second note is 40 cents flat: a small step down from the first.",
+        "The second note is 40 cents flat, so it steps down, not up."
+      ],
+      "id": "ear-tuning-direction-16"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sw_05.mp3",
+      "options": [
+        "Sharp",
+        "In tune",
+        "Flat"
+      ],
+      "answer": 0,
+      "why": "Hear the step: a step up from the first note is sharp, a step down is flat, and no step is in tune.",
+      "explanations": [
+        "The second note is 35 cents sharp: a small step up from the first.",
+        "The second note is 35 cents sharp, a small step up, so it is not in tune.",
+        "The second note is 35 cents sharp, so it steps up, not down."
+      ],
+      "id": "ear-tuning-direction-17"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sw_06.mp3",
+      "options": [
+        "Sharp",
+        "Flat",
+        "In tune"
+      ],
+      "answer": 2,
+      "why": "Compare the second note with the first: higher than the first is sharp, lower is flat, and the same height is in tune.",
+      "explanations": [
+        "The second note is not sharp: it is the same pitch as the first.",
+        "The second note is not flat: it is the same pitch as the first.",
+        "Both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-18"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sw_07.mp3",
+      "options": [
+        "Flat",
+        "In tune",
+        "Sharp"
+      ],
+      "answer": 2,
+      "why": "Hear the step: a step up from the first note is sharp, a step down is flat, and no step is in tune.",
+      "explanations": [
+        "The second note is 35 cents sharp, so it steps up, not down.",
+        "The second note is 35 cents sharp, a small step up, so it is not in tune.",
+        "The second note is 35 cents sharp: a small step up from the first."
+      ],
+      "id": "ear-tuning-direction-19"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sw_08.mp3",
+      "options": [
+        "Flat",
+        "In tune",
+        "Sharp"
+      ],
+      "answer": 2,
+      "why": "Compare the second note with the first: higher than the first is sharp, lower is flat, and the same height is in tune.",
+      "explanations": [
+        "The second note is 30 cents sharp, so it steps up, not down.",
+        "The second note is 30 cents sharp, a small step up, so it is not in tune.",
+        "The second note is 30 cents sharp: a small step up from the first."
+      ],
+      "id": "ear-tuning-direction-20"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sw_09.mp3",
+      "options": [
+        "In tune",
+        "Sharp",
+        "Flat"
+      ],
+      "answer": 0,
+      "why": "Hear the step: a step up from the first note is sharp, a step down is flat, and no step is in tune.",
+      "explanations": [
+        "Both notes are the same pitch.",
+        "The second note is not sharp: it is the same pitch as the first.",
+        "The second note is not flat: it is the same pitch as the first."
+      ],
+      "id": "ear-tuning-direction-21"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sw_10.mp3",
+      "options": [
+        "Flat",
+        "Sharp",
+        "In tune"
+      ],
+      "answer": 0,
+      "why": "Compare the second note with the first: higher than the first is sharp, lower is flat, and the same height is in tune.",
+      "explanations": [
+        "The second note is 35 cents flat: a small step down from the first.",
+        "The second note is 35 cents flat, so it steps down, not up.",
+        "The second note is 35 cents flat, a small step down, so it is not in tune."
+      ],
+      "id": "ear-tuning-direction-22"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sm_01.mp3",
+      "options": [
+        "Sharp",
+        "Flat",
+        "In tune"
+      ],
+      "answer": 2,
+      "why": "Sharp is a lean up from the first note, flat a lean down. In tune has no lean.",
+      "explanations": [
+        "The second note is not sharp: it is the same pitch as the first.",
+        "The second note is not flat: it is the same pitch as the first.",
+        "Both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-23"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sm_02.mp3",
+      "options": [
+        "Flat",
+        "In tune",
+        "Sharp"
+      ],
+      "answer": 2,
+      "why": "Listen for which way the second note leans away from the first; no lean at all is in tune.",
+      "explanations": [
+        "The second note is 15 cents sharp, so it steps up, not down.",
+        "The second note is 15 cents sharp, a small step up, so it is not in tune.",
+        "The second note is 15 cents sharp: a small step up from the first."
+      ],
+      "id": "ear-tuning-direction-24"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sm_03.mp3",
+      "options": [
+        "Sharp",
+        "In tune",
+        "Flat"
+      ],
+      "answer": 0,
+      "why": "Sharp is a lean up from the first note, flat a lean down. In tune has no lean.",
+      "explanations": [
+        "The second note is 20 cents sharp: a small step up from the first.",
+        "The second note is 20 cents sharp, a small step up, so it is not in tune.",
+        "The second note is 20 cents sharp, so it steps up, not down."
+      ],
+      "id": "ear-tuning-direction-25"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sm_04.mp3",
+      "options": [
+        "Flat",
+        "Sharp",
+        "In tune"
+      ],
+      "answer": 1,
+      "why": "Listen for which way the second note leans away from the first; no lean at all is in tune.",
+      "explanations": [
+        "The second note is 15 cents sharp, so it steps up, not down.",
+        "The second note is 15 cents sharp: a small step up from the first.",
+        "The second note is 15 cents sharp, a small step up, so it is not in tune."
+      ],
+      "id": "ear-tuning-direction-26"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sm_05.mp3",
+      "options": [
+        "Sharp",
+        "In tune",
+        "Flat"
+      ],
+      "answer": 0,
+      "why": "Sharp is a lean up from the first note, flat a lean down. In tune has no lean.",
+      "explanations": [
+        "The second note is 25 cents sharp: a small step up from the first.",
+        "The second note is 25 cents sharp, a small step up, so it is not in tune.",
+        "The second note is 25 cents sharp, so it steps up, not down."
+      ],
+      "id": "ear-tuning-direction-27"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sm_06.mp3",
+      "options": [
+        "Flat",
+        "Sharp",
+        "In tune"
+      ],
+      "answer": 2,
+      "why": "Listen for which way the second note leans away from the first; no lean at all is in tune.",
+      "explanations": [
+        "The second note is not flat: it is the same pitch as the first.",
+        "The second note is not sharp: it is the same pitch as the first.",
+        "Both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-28"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sm_07.mp3",
+      "options": [
+        "Sharp",
+        "Flat",
+        "In tune"
+      ],
+      "answer": 1,
+      "why": "Sharp is a lean up from the first note, flat a lean down. In tune has no lean.",
+      "explanations": [
+        "The second note is 15 cents flat, so it steps down, not up.",
+        "The second note is 15 cents flat: a small step down from the first.",
+        "The second note is 15 cents flat, a small step down, so it is not in tune."
+      ],
+      "id": "ear-tuning-direction-29"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sm_08.mp3",
+      "options": [
+        "Flat",
+        "Sharp",
+        "In tune"
+      ],
+      "answer": 0,
+      "why": "Listen for which way the second note leans away from the first; no lean at all is in tune.",
+      "explanations": [
+        "The second note is 20 cents flat: a small step down from the first.",
+        "The second note is 20 cents flat, so it steps down, not up.",
+        "The second note is 20 cents flat, a small step down, so it is not in tune."
+      ],
+      "id": "ear-tuning-direction-30"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sm_09.mp3",
+      "options": [
+        "In tune",
+        "Sharp",
+        "Flat"
+      ],
+      "answer": 2,
+      "why": "Sharp is a lean up from the first note, flat a lean down. In tune has no lean.",
+      "explanations": [
+        "The second note is 15 cents flat, a small step down, so it is not in tune.",
+        "The second note is 15 cents flat, so it steps down, not up.",
+        "The second note is 15 cents flat: a small step down from the first."
+      ],
+      "id": "ear-tuning-direction-31"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sm_10.mp3",
+      "options": [
+        "Sharp",
+        "In tune",
+        "Flat"
+      ],
+      "answer": 2,
+      "why": "Listen for which way the second note leans away from the first; no lean at all is in tune.",
+      "explanations": [
+        "The second note is 25 cents flat, so it steps down, not up.",
+        "The second note is 25 cents flat, a small step down, so it is not in tune.",
+        "The second note is 25 cents flat: a small step down from the first."
+      ],
+      "id": "ear-tuning-direction-32"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sf_01.mp3",
+      "options": [
+        "Flat",
+        "In tune",
+        "Sharp"
+      ],
+      "answer": 1,
+      "why": "At this size the step is tiny: listen for the second note settling slightly above (sharp) or slightly below (flat) the first, and for no movement when in tune.",
+      "explanations": [
+        "The second note is not flat: it is the same pitch as the first.",
+        "Both notes are the same pitch.",
+        "The second note is not sharp: it is the same pitch as the first."
+      ],
+      "id": "ear-tuning-direction-33"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sf_02.mp3",
+      "options": [
+        "Flat",
+        "Sharp",
+        "In tune"
+      ],
+      "answer": 0,
+      "why": "Replay and compare the second note with the first: even a very small step up is sharp, a very small step down is flat.",
+      "explanations": [
+        "The second note is 8 cents flat: a small step down from the first.",
+        "The second note is 8 cents flat, so it steps down, not up.",
+        "The second note is 8 cents flat, a small step down, so it is not in tune."
+      ],
+      "id": "ear-tuning-direction-34"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sf_03.mp3",
+      "options": [
+        "Flat",
+        "In tune",
+        "Sharp"
+      ],
+      "answer": 2,
+      "why": "At this size the step is tiny: listen for the second note settling slightly above (sharp) or slightly below (flat) the first, and for no movement when in tune.",
+      "explanations": [
+        "The second note is 12 cents sharp, so it steps up, not down.",
+        "The second note is 12 cents sharp, a small step up, so it is not in tune.",
+        "The second note is 12 cents sharp: a small step up from the first."
+      ],
+      "id": "ear-tuning-direction-35"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sf_04.mp3",
+      "options": [
+        "Sharp",
+        "In tune",
+        "Flat"
+      ],
+      "answer": 0,
+      "why": "Replay and compare the second note with the first: even a very small step up is sharp, a very small step down is flat.",
+      "explanations": [
+        "The second note is 10 cents sharp: a small step up from the first.",
+        "The second note is 10 cents sharp, a small step up, so it is not in tune.",
+        "The second note is 10 cents sharp, so it steps up, not down."
+      ],
+      "id": "ear-tuning-direction-36"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sf_05.mp3",
+      "options": [
+        "Sharp",
+        "Flat",
+        "In tune"
+      ],
+      "answer": 0,
+      "why": "At this size the step is tiny: listen for the second note settling slightly above (sharp) or slightly below (flat) the first, and for no movement when in tune.",
+      "explanations": [
+        "The second note is 8 cents sharp: a small step up from the first.",
+        "The second note is 8 cents sharp, so it steps up, not down.",
+        "The second note is 8 cents sharp, a small step up, so it is not in tune."
+      ],
+      "id": "ear-tuning-direction-37"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sf_06.mp3",
+      "options": [
+        "Sharp",
+        "In tune",
+        "Flat"
+      ],
+      "answer": 2,
+      "why": "Replay and compare the second note with the first: even a very small step up is sharp, a very small step down is flat.",
+      "explanations": [
+        "The second note is 10 cents flat, so it steps down, not up.",
+        "The second note is 10 cents flat, a small step down, so it is not in tune.",
+        "The second note is 10 cents flat: a small step down from the first."
+      ],
+      "id": "ear-tuning-direction-38"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sf_07.mp3",
+      "options": [
+        "Sharp",
+        "Flat",
+        "In tune"
+      ],
+      "answer": 1,
+      "why": "At this size the step is tiny: listen for the second note settling slightly above (sharp) or slightly below (flat) the first, and for no movement when in tune.",
+      "explanations": [
+        "The second note is 8 cents flat, so it steps down, not up.",
+        "The second note is 8 cents flat: a small step down from the first.",
+        "The second note is 8 cents flat, a small step down, so it is not in tune."
+      ],
+      "id": "ear-tuning-direction-39"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sf_08.mp3",
+      "options": [
+        "Flat",
+        "Sharp",
+        "In tune"
+      ],
+      "answer": 2,
+      "why": "Replay and compare the second note with the first: even a very small step up is sharp, a very small step down is flat.",
+      "explanations": [
+        "The second note is not flat: it is the same pitch as the first.",
+        "The second note is not sharp: it is the same pitch as the first.",
+        "Both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-40"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sf_09.mp3",
+      "options": [
+        "Sharp",
+        "In tune",
+        "Flat"
+      ],
+      "answer": 0,
+      "why": "At this size the step is tiny: listen for the second note settling slightly above (sharp) or slightly below (flat) the first, and for no movement when in tune.",
+      "explanations": [
+        "The second note is 10 cents sharp: a small step up from the first.",
+        "The second note is 10 cents sharp, a small step up, so it is not in tune.",
+        "The second note is 10 cents sharp, so it steps up, not down."
+      ],
+      "id": "ear-tuning-direction-41"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, one after the other. Compared with the first, is the second note sharp, flat or in tune?",
+      "audio": "_music_e17_etu_sf_10.mp3",
+      "options": [
+        "Flat",
+        "In tune",
+        "Sharp"
+      ],
+      "answer": 0,
+      "why": "Replay and compare the second note with the first: even a very small step up is sharp, a very small step down is flat.",
+      "explanations": [
+        "The second note is 8 cents flat: a small step down from the first.",
+        "The second note is 8 cents flat, a small step down, so it is not in tune.",
+        "The second note is 8 cents flat, so it steps down, not up."
+      ],
+      "id": "ear-tuning-direction-42"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pw_01.mp3",
+      "options": [
+        "Neither pair",
+        "The first pair",
+        "The second pair"
+      ],
+      "answer": 0,
+      "why": "An in-tune pair repeats one pitch; a mistuned pair has a small step inside it. Hum the first note and notice whether the second one asks you to move.",
+      "explanations": [
+        "Both pairs are in tune: in each, the two notes are the same pitch.",
+        "The first pair is in tune: both notes are the same pitch.",
+        "The second pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-43"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pw_02.mp3",
+      "options": [
+        "Neither pair",
+        "The second pair",
+        "The first pair"
+      ],
+      "answer": 1,
+      "why": "In tune sounds like the same note played twice. Out of tune sounds like a tiny melody, a step too small to be a real note.",
+      "explanations": [
+        "One pair is 40 cents out, so not both are in tune.",
+        "In the second pair the second note is 40 cents flat of the first, a small step down inside a pair that should be one pitch.",
+        "The first pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-44"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pw_03.mp3",
+      "options": [
+        "Neither pair",
+        "The second pair",
+        "The first pair"
+      ],
+      "answer": 1,
+      "why": "An in-tune pair repeats one pitch; a mistuned pair has a small step inside it. Hum the first note and notice whether the second one asks you to move.",
+      "explanations": [
+        "One pair is 45 cents out, so not both are in tune.",
+        "In the second pair the second note is 45 cents sharp of the first, a small step up inside a pair that should be one pitch.",
+        "The first pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-45"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pw_04.mp3",
+      "options": [
+        "Neither pair",
+        "The second pair",
+        "The first pair"
+      ],
+      "answer": 2,
+      "why": "In tune sounds like the same note played twice. Out of tune sounds like a tiny melody, a step too small to be a real note.",
+      "explanations": [
+        "One pair is 35 cents out, so not both are in tune.",
+        "The second pair is in tune: both notes are the same pitch.",
+        "In the first pair the second note is 35 cents flat of the first, a small step down inside a pair that should be one pitch."
+      ],
+      "id": "ear-tuning-direction-46"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pw_05.mp3",
+      "options": [
+        "The second pair",
+        "Neither pair",
+        "The first pair"
+      ],
+      "answer": 2,
+      "why": "An in-tune pair repeats one pitch; a mistuned pair has a small step inside it. Hum the first note and notice whether the second one asks you to move.",
+      "explanations": [
+        "The second pair is in tune: both notes are the same pitch.",
+        "One pair is 50 cents out, so not both are in tune.",
+        "In the first pair the second note is 50 cents sharp of the first, a small step up inside a pair that should be one pitch."
+      ],
+      "id": "ear-tuning-direction-47"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pw_06.mp3",
+      "options": [
+        "The second pair",
+        "Neither pair",
+        "The first pair"
+      ],
+      "answer": 0,
+      "why": "In tune sounds like the same note played twice. Out of tune sounds like a tiny melody, a step too small to be a real note.",
+      "explanations": [
+        "In the second pair the second note is 40 cents sharp of the first, a small step up inside a pair that should be one pitch.",
+        "One pair is 40 cents out, so not both are in tune.",
+        "The first pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-48"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pw_07.mp3",
+      "options": [
+        "Neither pair",
+        "The second pair",
+        "The first pair"
+      ],
+      "answer": 2,
+      "why": "An in-tune pair repeats one pitch; a mistuned pair has a small step inside it. Hum the first note and notice whether the second one asks you to move.",
+      "explanations": [
+        "One pair is 45 cents out, so not both are in tune.",
+        "The second pair is in tune: both notes are the same pitch.",
+        "In the first pair the second note is 45 cents sharp of the first, a small step up inside a pair that should be one pitch."
+      ],
+      "id": "ear-tuning-direction-49"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pw_08.mp3",
+      "options": [
+        "Neither pair",
+        "The first pair",
+        "The second pair"
+      ],
+      "answer": 2,
+      "why": "In tune sounds like the same note played twice. Out of tune sounds like a tiny melody, a step too small to be a real note.",
+      "explanations": [
+        "One pair is 35 cents out, so not both are in tune.",
+        "The first pair is in tune: both notes are the same pitch.",
+        "In the second pair the second note is 35 cents flat of the first, a small step down inside a pair that should be one pitch."
+      ],
+      "id": "ear-tuning-direction-50"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pw_09.mp3",
+      "options": [
+        "The first pair",
+        "The second pair",
+        "Neither pair"
+      ],
+      "answer": 0,
+      "why": "An in-tune pair repeats one pitch; a mistuned pair has a small step inside it. Hum the first note and notice whether the second one asks you to move.",
+      "explanations": [
+        "In the first pair the second note is 50 cents sharp of the first, a small step up inside a pair that should be one pitch.",
+        "The second pair is in tune: both notes are the same pitch.",
+        "One pair is 50 cents out, so not both are in tune."
+      ],
+      "id": "ear-tuning-direction-51"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pw_10.mp3",
+      "options": [
+        "The first pair",
+        "The second pair",
+        "Neither pair"
+      ],
+      "answer": 2,
+      "why": "In tune sounds like the same note played twice. Out of tune sounds like a tiny melody, a step too small to be a real note.",
+      "explanations": [
+        "The first pair is in tune: both notes are the same pitch.",
+        "The second pair is in tune: both notes are the same pitch.",
+        "Both pairs are in tune: in each, the two notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-52"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pm_01.mp3",
+      "options": [
+        "Neither pair",
+        "The second pair",
+        "The first pair"
+      ],
+      "answer": 2,
+      "why": "A pair that repeats one pitch feels settled. A mistuned pair leans: the second note leans away, like a note that is not quite on its target.",
+      "explanations": [
+        "One pair is 25 cents out, so not both are in tune.",
+        "The second pair is in tune: both notes are the same pitch.",
+        "In the first pair the second note is 25 cents sharp of the first, a small step up inside a pair that should be one pitch."
+      ],
+      "id": "ear-tuning-direction-53"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pm_02.mp3",
+      "options": [
+        "The second pair",
+        "Neither pair",
+        "The first pair"
+      ],
+      "answer": 0,
+      "why": "Listen for the lean, not the note name: no lean means the notes match.",
+      "explanations": [
+        "In the second pair the second note is 20 cents sharp of the first, a small step up inside a pair that should be one pitch.",
+        "One pair is 20 cents out, so not both are in tune.",
+        "The first pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-54"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pm_03.mp3",
+      "options": [
+        "The second pair",
+        "Neither pair",
+        "The first pair"
+      ],
+      "answer": 0,
+      "why": "A pair that repeats one pitch feels settled. A mistuned pair leans: the second note leans away, like a note that is not quite on its target.",
+      "explanations": [
+        "In the second pair the second note is 30 cents flat of the first, a small step down inside a pair that should be one pitch.",
+        "One pair is 30 cents out, so not both are in tune.",
+        "The first pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-55"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pm_04.mp3",
+      "options": [
+        "Neither pair",
+        "The second pair",
+        "The first pair"
+      ],
+      "answer": 0,
+      "why": "Listen for the lean, not the note name: no lean means the notes match.",
+      "explanations": [
+        "Both pairs are in tune: in each, the two notes are the same pitch.",
+        "The second pair is in tune: both notes are the same pitch.",
+        "The first pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-56"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pm_05.mp3",
+      "options": [
+        "The second pair",
+        "The first pair",
+        "Neither pair"
+      ],
+      "answer": 1,
+      "why": "A pair that repeats one pitch feels settled. A mistuned pair leans: the second note leans away, like a note that is not quite on its target.",
+      "explanations": [
+        "The second pair is in tune: both notes are the same pitch.",
+        "In the first pair the second note is 20 cents sharp of the first, a small step up inside a pair that should be one pitch.",
+        "One pair is 20 cents out, so not both are in tune."
+      ],
+      "id": "ear-tuning-direction-57"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pm_06.mp3",
+      "options": [
+        "The first pair",
+        "Neither pair",
+        "The second pair"
+      ],
+      "answer": 0,
+      "why": "Listen for the lean, not the note name: no lean means the notes match.",
+      "explanations": [
+        "In the first pair the second note is 30 cents sharp of the first, a small step up inside a pair that should be one pitch.",
+        "One pair is 30 cents out, so not both are in tune.",
+        "The second pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-58"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pm_07.mp3",
+      "options": [
+        "The second pair",
+        "Neither pair",
+        "The first pair"
+      ],
+      "answer": 0,
+      "why": "A pair that repeats one pitch feels settled. A mistuned pair leans: the second note leans away, like a note that is not quite on its target.",
+      "explanations": [
+        "In the second pair the second note is 25 cents flat of the first, a small step down inside a pair that should be one pitch.",
+        "One pair is 25 cents out, so not both are in tune.",
+        "The first pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-59"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pm_08.mp3",
+      "options": [
+        "The first pair",
+        "Neither pair",
+        "The second pair"
+      ],
+      "answer": 2,
+      "why": "Listen for the lean, not the note name: no lean means the notes match.",
+      "explanations": [
+        "The first pair is in tune: both notes are the same pitch.",
+        "One pair is 20 cents out, so not both are in tune.",
+        "In the second pair the second note is 20 cents flat of the first, a small step down inside a pair that should be one pitch."
+      ],
+      "id": "ear-tuning-direction-60"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pm_09.mp3",
+      "options": [
+        "The second pair",
+        "Neither pair",
+        "The first pair"
+      ],
+      "answer": 2,
+      "why": "A pair that repeats one pitch feels settled. A mistuned pair leans: the second note leans away, like a note that is not quite on its target.",
+      "explanations": [
+        "The second pair is in tune: both notes are the same pitch.",
+        "One pair is 30 cents out, so not both are in tune.",
+        "In the first pair the second note is 30 cents flat of the first, a small step down inside a pair that should be one pitch."
+      ],
+      "id": "ear-tuning-direction-61"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pm_10.mp3",
+      "options": [
+        "Neither pair",
+        "The second pair",
+        "The first pair"
+      ],
+      "answer": 0,
+      "why": "Listen for the lean, not the note name: no lean means the notes match.",
+      "explanations": [
+        "Both pairs are in tune: in each, the two notes are the same pitch.",
+        "The second pair is in tune: both notes are the same pitch.",
+        "The first pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-62"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pf_01.mp3",
+      "options": [
+        "Neither pair",
+        "The first pair",
+        "The second pair"
+      ],
+      "answer": 2,
+      "why": "At this size there is no step to hear, only a faint sourness or sense of drift in one pair that the other pair lacks. Compare the two pairs against each other.",
+      "explanations": [
+        "One pair is 12 cents out, so not both are in tune.",
+        "The first pair is in tune: both notes are the same pitch.",
+        "In the second pair the second note is 12 cents flat of the first, a small step down inside a pair that should be one pitch."
+      ],
+      "id": "ear-tuning-direction-63"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pf_02.mp3",
+      "options": [
+        "Neither pair",
+        "The second pair",
+        "The first pair"
+      ],
+      "answer": 1,
+      "why": "The mistuned pair feels slightly off compared with the pure repeat of the other pair. Compare the pairs, not the notes.",
+      "explanations": [
+        "One pair is 10 cents out, so not both are in tune.",
+        "In the second pair the second note is 10 cents sharp of the first, a small step up inside a pair that should be one pitch.",
+        "The first pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-64"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pf_03.mp3",
+      "options": [
+        "Neither pair",
+        "The first pair",
+        "The second pair"
+      ],
+      "answer": 1,
+      "why": "At this size there is no step to hear, only a faint sourness or sense of drift in one pair that the other pair lacks. Compare the two pairs against each other.",
+      "explanations": [
+        "One pair is 15 cents out, so not both are in tune.",
+        "In the first pair the second note is 15 cents flat of the first, a small step down inside a pair that should be one pitch.",
+        "The second pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-65"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pf_04.mp3",
+      "options": [
+        "Neither pair",
+        "The first pair",
+        "The second pair"
+      ],
+      "answer": 1,
+      "why": "The mistuned pair feels slightly off compared with the pure repeat of the other pair. Compare the pairs, not the notes.",
+      "explanations": [
+        "One pair is 12 cents out, so not both are in tune.",
+        "In the first pair the second note is 12 cents sharp of the first, a small step up inside a pair that should be one pitch.",
+        "The second pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-66"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pf_05.mp3",
+      "options": [
+        "Neither pair",
+        "The first pair",
+        "The second pair"
+      ],
+      "answer": 0,
+      "why": "At this size there is no step to hear, only a faint sourness or sense of drift in one pair that the other pair lacks. Compare the two pairs against each other.",
+      "explanations": [
+        "Both pairs are in tune: in each, the two notes are the same pitch.",
+        "The first pair is in tune: both notes are the same pitch.",
+        "The second pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-67"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pf_06.mp3",
+      "options": [
+        "The first pair",
+        "Neither pair",
+        "The second pair"
+      ],
+      "answer": 0,
+      "why": "The mistuned pair feels slightly off compared with the pure repeat of the other pair. Compare the pairs, not the notes.",
+      "explanations": [
+        "In the first pair the second note is 15 cents sharp of the first, a small step up inside a pair that should be one pitch.",
+        "One pair is 15 cents out, so not both are in tune.",
+        "The second pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-68"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pf_07.mp3",
+      "options": [
+        "The second pair",
+        "The first pair",
+        "Neither pair"
+      ],
+      "answer": 0,
+      "why": "At this size there is no step to hear, only a faint sourness or sense of drift in one pair that the other pair lacks. Compare the two pairs against each other.",
+      "explanations": [
+        "In the second pair the second note is 12 cents flat of the first, a small step down inside a pair that should be one pitch.",
+        "The first pair is in tune: both notes are the same pitch.",
+        "One pair is 12 cents out, so not both are in tune."
+      ],
+      "id": "ear-tuning-direction-69"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pf_08.mp3",
+      "options": [
+        "Neither pair",
+        "The second pair",
+        "The first pair"
+      ],
+      "answer": 2,
+      "why": "The mistuned pair feels slightly off compared with the pure repeat of the other pair. Compare the pairs, not the notes.",
+      "explanations": [
+        "One pair is 10 cents out, so not both are in tune.",
+        "The second pair is in tune: both notes are the same pitch.",
+        "In the first pair the second note is 10 cents flat of the first, a small step down inside a pair that should be one pitch."
+      ],
+      "id": "ear-tuning-direction-70"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pf_09.mp3",
+      "options": [
+        "Neither pair",
+        "The second pair",
+        "The first pair"
+      ],
+      "answer": 0,
+      "why": "At this size there is no step to hear, only a faint sourness or sense of drift in one pair that the other pair lacks. Compare the two pairs against each other.",
+      "explanations": [
+        "Both pairs are in tune: in each, the two notes are the same pitch.",
+        "The second pair is in tune: both notes are the same pitch.",
+        "The first pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-71"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pf_10.mp3",
+      "options": [
+        "Neither pair",
+        "The second pair",
+        "The first pair"
+      ],
+      "answer": 1,
+      "why": "The mistuned pair feels slightly off compared with the pure repeat of the other pair. Compare the pairs, not the notes.",
+      "explanations": [
+        "One pair is 12 cents out, so not both are in tune.",
+        "In the second pair the second note is 12 cents flat of the first, a small step down inside a pair that should be one pitch.",
+        "The first pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-72"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pt_01.mp3",
+      "options": [
+        "Neither pair",
+        "The second pair",
+        "The first pair"
+      ],
+      "answer": 1,
+      "why": "The one-after-another cue is faint here; trust a vague sense that one pair is a little less settled. At this size, tuners play notes together to hear the wobble.",
+      "explanations": [
+        "One pair is 8 cents out, so not both are in tune.",
+        "In the second pair the second note is 8 cents sharp of the first, a small step up inside a pair that should be one pitch.",
+        "The first pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-73"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pt_02.mp3",
+      "options": [
+        "Neither pair",
+        "The first pair",
+        "The second pair"
+      ],
+      "answer": 1,
+      "why": "A tiny detune shows as a faint sourness, not a step. If you cannot hear it, that is the normal limit and the reason musicians rely on beating.",
+      "explanations": [
+        "One pair is 6 cents out, so not both are in tune.",
+        "In the first pair the second note is 6 cents sharp of the first, a small step up inside a pair that should be one pitch.",
+        "The second pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-74"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pt_03.mp3",
+      "options": [
+        "The first pair",
+        "Neither pair",
+        "The second pair"
+      ],
+      "answer": 2,
+      "why": "The one-after-another cue is faint here; trust a vague sense that one pair is a little less settled. At this size, tuners play notes together to hear the wobble.",
+      "explanations": [
+        "The first pair is in tune: both notes are the same pitch.",
+        "One pair is 8 cents out, so not both are in tune.",
+        "In the second pair the second note is 8 cents flat of the first, a small step down inside a pair that should be one pitch."
+      ],
+      "id": "ear-tuning-direction-75"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pt_04.mp3",
+      "options": [
+        "The second pair",
+        "Neither pair",
+        "The first pair"
+      ],
+      "answer": 1,
+      "why": "A tiny detune shows as a faint sourness, not a step. If you cannot hear it, that is the normal limit and the reason musicians rely on beating.",
+      "explanations": [
+        "The second pair is in tune: both notes are the same pitch.",
+        "Both pairs are in tune: in each, the two notes are the same pitch.",
+        "The first pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-76"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pt_05.mp3",
+      "options": [
+        "The second pair",
+        "The first pair",
+        "Neither pair"
+      ],
+      "answer": 0,
+      "why": "The one-after-another cue is faint here; trust a vague sense that one pair is a little less settled. At this size, tuners play notes together to hear the wobble.",
+      "explanations": [
+        "In the second pair the second note is 8 cents flat of the first, a small step down inside a pair that should be one pitch.",
+        "The first pair is in tune: both notes are the same pitch.",
+        "One pair is 8 cents out, so not both are in tune."
+      ],
+      "id": "ear-tuning-direction-77"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pt_06.mp3",
+      "options": [
+        "Neither pair",
+        "The second pair",
+        "The first pair"
+      ],
+      "answer": 2,
+      "why": "A tiny detune shows as a faint sourness, not a step. If you cannot hear it, that is the normal limit and the reason musicians rely on beating.",
+      "explanations": [
+        "One pair is 6 cents out, so not both are in tune.",
+        "The second pair is in tune: both notes are the same pitch.",
+        "In the first pair the second note is 6 cents sharp of the first, a small step up inside a pair that should be one pitch."
+      ],
+      "id": "ear-tuning-direction-78"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pt_07.mp3",
+      "options": [
+        "The first pair",
+        "Neither pair",
+        "The second pair"
+      ],
+      "answer": 1,
+      "why": "The one-after-another cue is faint here; trust a vague sense that one pair is a little less settled. At this size, tuners play notes together to hear the wobble.",
+      "explanations": [
+        "The first pair is in tune: both notes are the same pitch.",
+        "Both pairs are in tune: in each, the two notes are the same pitch.",
+        "The second pair is in tune: both notes are the same pitch."
+      ],
+      "id": "ear-tuning-direction-79"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pt_08.mp3",
+      "options": [
+        "Neither pair",
+        "The second pair",
+        "The first pair"
+      ],
+      "answer": 2,
+      "why": "A tiny detune shows as a faint sourness, not a step. If you cannot hear it, that is the normal limit and the reason musicians rely on beating.",
+      "explanations": [
+        "One pair is 6 cents out, so not both are in tune.",
+        "The second pair is in tune: both notes are the same pitch.",
+        "In the first pair the second note is 6 cents sharp of the first, a small step up inside a pair that should be one pitch."
+      ],
+      "id": "ear-tuning-direction-80"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pt_09.mp3",
+      "options": [
+        "Neither pair",
+        "The second pair",
+        "The first pair"
+      ],
+      "answer": 2,
+      "why": "The one-after-another cue is faint here; trust a vague sense that one pair is a little less settled. At this size, tuners play notes together to hear the wobble.",
+      "explanations": [
+        "One pair is 8 cents out, so not both are in tune.",
+        "The second pair is in tune: both notes are the same pitch.",
+        "In the first pair the second note is 8 cents sharp of the first, a small step up inside a pair that should be one pitch."
+      ],
+      "id": "ear-tuning-direction-81"
+    },
+    {
+      "type": "mcq",
+      "q": "Two pairs of notes play. Within each pair the two notes are meant to be the same pitch. Which pair is out of tune?",
+      "audio": "_music_e17_etu_pt_10.mp3",
+      "options": [
+        "The first pair",
+        "The second pair",
+        "Neither pair"
+      ],
+      "answer": 1,
+      "why": "A tiny detune shows as a faint sourness, not a step. If you cannot hear it, that is the normal limit and the reason musicians rely on beating.",
+      "explanations": [
+        "The first pair is in tune: both notes are the same pitch.",
+        "In the second pair the second note is 6 cents sharp of the first, a small step up inside a pair that should be one pitch.",
+        "One pair is 6 cents out, so not both are in tune."
+      ],
+      "id": "ear-tuning-direction-82"
+    },
+    {
+      "type": "mcq",
+      "q": "Two sustained notes sound at the same time, both meant to be the same pitch. Which describes what you hear?",
+      "audio": "_music_e17_etu_bt_01.mp3",
+      "options": [
+        "Out of tune: slow wobble",
+        "In tune: steady, no wobble",
+        "Out of tune: fast wobble"
+      ],
+      "answer": 0,
+      "why": "The wobble speed equals the gap in hertz: no wobble means no gap, a slow wobble a small gap, a fast wobble a wide one.",
+      "explanations": [
+        "The notes are 2.2 Hz apart (about 6 cents), so the sound swells and fades about 2.2 times a second.",
+        "The sound wobbles, so the two notes are not the same frequency.",
+        "Too fast. A fast wobble is several swells a second, a quick flutter; this one is a gentle 2.2 a second."
+      ],
+      "id": "ear-tuning-direction-83"
+    },
+    {
+      "type": "mcq",
+      "q": "Two sustained notes sound at the same time, both meant to be the same pitch. Which describes what you hear?",
+      "audio": "_music_e17_etu_bt_02.mp3",
+      "options": [
+        "Out of tune: slow wobble",
+        "In tune: steady, no wobble",
+        "Out of tune: fast wobble"
+      ],
+      "answer": 2,
+      "why": "Count wobbles over one second: one or two means close, several a second means far. Steady means the pitches match.",
+      "explanations": [
+        "Too slow. A slow wobble is one or two swells a second; this one is quick, 7.8 a second.",
+        "The sound pulses quickly, so the notes are not the same frequency.",
+        "The notes are 7.8 Hz apart (about 36 cents), so the sound swells and fades about 7.8 times a second, a quick flutter."
+      ],
+      "id": "ear-tuning-direction-84"
+    },
+    {
+      "type": "mcq",
+      "q": "Two sustained notes sound at the same time, both meant to be the same pitch. Which describes what you hear?",
+      "audio": "_music_e17_etu_bt_03.mp3",
+      "options": [
+        "Out of tune: fast wobble",
+        "Out of tune: slow wobble",
+        "In tune: steady, no wobble"
+      ],
+      "answer": 1,
+      "why": "The wobble speed equals the gap in hertz: no wobble means no gap, a slow wobble a small gap, a fast wobble a wide one.",
+      "explanations": [
+        "Too fast. A fast wobble is several swells a second, a quick flutter; this one is a gentle 2.4 a second.",
+        "The notes are 2.4 Hz apart (about 8 cents), so the sound swells and fades about 2.4 times a second.",
+        "The sound wobbles, so the two notes are not the same frequency."
+      ],
+      "id": "ear-tuning-direction-85"
+    },
+    {
+      "type": "mcq",
+      "q": "Two sustained notes sound at the same time, both meant to be the same pitch. Which describes what you hear?",
+      "audio": "_music_e17_etu_bt_04.mp3",
+      "options": [
+        "Out of tune: fast wobble",
+        "Out of tune: slow wobble",
+        "In tune: steady, no wobble"
+      ],
+      "answer": 0,
+      "why": "Count wobbles over one second: one or two means close, several a second means far. Steady means the pitches match.",
+      "explanations": [
+        "The notes are 6.5 Hz apart (about 34 cents), so the sound swells and fades about 6.5 times a second, a quick flutter.",
+        "Too slow. A slow wobble is one or two swells a second; this one is quick, 6.5 a second.",
+        "The sound pulses quickly, so the notes are not the same frequency."
+      ],
+      "id": "ear-tuning-direction-86"
+    },
+    {
+      "type": "mcq",
+      "q": "Two sustained notes sound at the same time, both meant to be the same pitch. Which describes what you hear?",
+      "audio": "_music_e17_etu_bt_05.mp3",
+      "options": [
+        "Out of tune: slow wobble",
+        "In tune: steady, no wobble",
+        "Out of tune: fast wobble"
+      ],
+      "answer": 1,
+      "why": "The wobble speed equals the gap in hertz: no wobble means no gap, a slow wobble a small gap, a fast wobble a wide one.",
+      "explanations": [
+        "A slow wobble needs a small gap in frequency; here there is none.",
+        "The two notes are the same frequency, so the sound is steady.",
+        "A fast wobble needs a wide gap in frequency; here there is none."
+      ],
+      "id": "ear-tuning-direction-87"
+    },
+    {
+      "type": "mcq",
+      "q": "Two sustained notes sound at the same time, both meant to be the same pitch. Which describes what you hear?",
+      "audio": "_music_e17_etu_bt_06.mp3",
+      "options": [
+        "In tune: steady, no wobble",
+        "Out of tune: slow wobble",
+        "Out of tune: fast wobble"
+      ],
+      "answer": 1,
+      "why": "Count wobbles over one second: one or two means close, several a second means far. Steady means the pitches match.",
+      "explanations": [
+        "The sound wobbles, so the two notes are not the same frequency.",
+        "The notes are 1.6 Hz apart (about 4 cents), so the sound swells and fades about 1.6 times a second.",
+        "Too fast. A fast wobble is several swells a second, a quick flutter; this one is a gentle 1.6 a second."
+      ],
+      "id": "ear-tuning-direction-88"
+    },
+    {
+      "type": "mcq",
+      "q": "Two sustained notes sound at the same time, both meant to be the same pitch. Which describes what you hear?",
+      "audio": "_music_e17_etu_bt_07.mp3",
+      "options": [
+        "In tune: steady, no wobble",
+        "Out of tune: slow wobble",
+        "Out of tune: fast wobble"
+      ],
+      "answer": 1,
+      "why": "The wobble speed equals the gap in hertz: no wobble means no gap, a slow wobble a small gap, a fast wobble a wide one.",
+      "explanations": [
+        "The sound wobbles, so the two notes are not the same frequency.",
+        "The notes are 1.5 Hz apart (about 5 cents), so the sound swells and fades about 1.5 times a second.",
+        "Too fast. A fast wobble is several swells a second, a quick flutter; this one is a gentle 1.5 a second."
+      ],
+      "id": "ear-tuning-direction-89"
+    },
+    {
+      "type": "mcq",
+      "q": "Two sustained notes sound at the same time, both meant to be the same pitch. Which describes what you hear?",
+      "audio": "_music_e17_etu_bt_08.mp3",
+      "options": [
+        "Out of tune: slow wobble",
+        "In tune: steady, no wobble",
+        "Out of tune: fast wobble"
+      ],
+      "answer": 1,
+      "why": "Count wobbles over one second: one or two means close, several a second means far. Steady means the pitches match.",
+      "explanations": [
+        "A slow wobble needs a small gap in frequency; here there is none.",
+        "The two notes are the same frequency, so the sound is steady.",
+        "A fast wobble needs a wide gap in frequency; here there is none."
+      ],
+      "id": "ear-tuning-direction-90"
+    },
+    {
+      "type": "mcq",
+      "q": "Two sustained notes sound at the same time, both meant to be the same pitch. Which describes what you hear?",
+      "audio": "_music_e17_etu_bt_09.mp3",
+      "options": [
+        "Out of tune: slow wobble",
+        "In tune: steady, no wobble",
+        "Out of tune: fast wobble"
+      ],
+      "answer": 2,
+      "why": "The wobble speed equals the gap in hertz: no wobble means no gap, a slow wobble a small gap, a fast wobble a wide one.",
+      "explanations": [
+        "Too slow. A slow wobble is one or two swells a second; this one is quick, 6.6 a second.",
+        "The sound pulses quickly, so the notes are not the same frequency.",
+        "The notes are 6.6 Hz apart (about 41 cents), so the sound swells and fades about 6.6 times a second, a quick flutter."
+      ],
+      "id": "ear-tuning-direction-91"
+    },
+    {
+      "type": "mcq",
+      "q": "Two sustained notes sound at the same time, both meant to be the same pitch. Which describes what you hear?",
+      "audio": "_music_e17_etu_bt_10.mp3",
+      "options": [
+        "In tune: steady, no wobble",
+        "Out of tune: fast wobble",
+        "Out of tune: slow wobble"
+      ],
+      "answer": 0,
+      "why": "Count wobbles over one second: one or two means close, several a second means far. Steady means the pitches match.",
+      "explanations": [
+        "The two notes are the same frequency, so the sound is steady.",
+        "A fast wobble needs a wide gap in frequency; here there is none.",
+        "A slow wobble needs a small gap in frequency; here there is none."
+      ],
+      "id": "ear-tuning-direction-92"
+    },
+    {
+      "type": "mcq",
+      "q": "Two sustained notes sound at the same time, both meant to be the same pitch. Which describes what you hear?",
+      "audio": "_music_e17_etu_bt_11.mp3",
+      "options": [
+        "Out of tune: fast wobble",
+        "Out of tune: slow wobble",
+        "In tune: steady, no wobble"
+      ],
+      "answer": 0,
+      "why": "The wobble speed equals the gap in hertz: no wobble means no gap, a slow wobble a small gap, a fast wobble a wide one.",
+      "explanations": [
+        "The notes are 6.5 Hz apart (about 41 cents), so the sound swells and fades about 6.5 times a second, a quick flutter.",
+        "Too slow. A slow wobble is one or two swells a second; this one is quick, 6.5 a second.",
+        "The sound pulses quickly, so the notes are not the same frequency."
+      ],
+      "id": "ear-tuning-direction-93"
+    },
+    {
+      "type": "mcq",
+      "q": "Two sustained notes sound at the same time, both meant to be the same pitch. Which describes what you hear?",
+      "audio": "_music_e17_etu_bt_12.mp3",
+      "options": [
+        "In tune: steady, no wobble",
+        "Out of tune: slow wobble",
+        "Out of tune: fast wobble"
+      ],
+      "answer": 0,
+      "why": "Count wobbles over one second: one or two means close, several a second means far. Steady means the pitches match.",
+      "explanations": [
+        "The two notes are the same frequency, so the sound is steady.",
+        "A slow wobble needs a small gap in frequency; here there is none.",
+        "A fast wobble needs a wide gap in frequency; here there is none."
+      ],
+      "id": "ear-tuning-direction-94"
+    }
+  ]
+}

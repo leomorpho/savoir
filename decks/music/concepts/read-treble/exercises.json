@@ -1,0 +1,103 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rnn_treble_staff",
+    "rp_treble"
+  ],
+  "mistake": "The same staff position receives a different pitch name under a different clef.",
+  "animation_todo": "Move a note between adjacent lines and spaces around the G4 clef landmark.",
+  "exercises": [
+    {
+      "id": "read-treble-1",
+      "type": "mcq",
+      "q": "Which note is drawn on the staff?",
+      "staff": {
+        "clef": "treble",
+        "measures": [
+          [
+            "G4/w"
+          ]
+        ]
+      },
+      "options": [
+        "B",
+        "G",
+        "F",
+        "A"
+      ],
+      "answer": 1,
+      "why": "The clef's curl circles the second line from the bottom: G4. Only a bass clef would call that position B."
+    },
+    {
+      "id": "read-treble-2",
+      "type": "mcq",
+      "q": "Which note is drawn on the staff?",
+      "staff": {
+        "clef": "treble",
+        "measures": [
+          [
+            "F5/w"
+          ]
+        ]
+      },
+      "options": [
+        "A",
+        "D",
+        "G",
+        "F"
+      ],
+      "answer": 3,
+      "why": "The top line of the treble staff is F5, an octave above the F4 in the first space."
+    },
+    {
+      "id": "read-treble-3",
+      "type": "mcq",
+      "q": "Which note is drawn on the staff?",
+      "staff": {
+        "clef": "treble",
+        "measures": [
+          [
+            "B4/w"
+          ]
+        ]
+      },
+      "options": [
+        "B",
+        "D",
+        "G",
+        "C"
+      ],
+      "answer": 0,
+      "why": "The middle line is B4: count up from G4 (second line) one letter step to A4 in the space, then B4 on the middle line."
+    },
+    {
+      "id": "read-treble-4",
+      "type": "mcq",
+      "q": "Which note is drawn on the staff?",
+      "staff": {
+        "clef": "treble",
+        "measures": [
+          [
+            "A4/w"
+          ]
+        ]
+      },
+      "options": [
+        "C",
+        "G",
+        "A",
+        "B"
+      ],
+      "answer": 2,
+      "why": "The second space sits between the G4 line and the B4 line, so it is A4."
+    },
+    {
+      "id": "read-treble-5",
+      "type": "qa",
+      "q": "The note on the second line from the bottom is read as B. The clef is treble. What went wrong?",
+      "a": "Bass-clef names were used. In treble clef that line is G4.",
+      "why": "The clef determines the pitch assigned to each staff position."
+    }
+  ],
+  "app_only": true
+}

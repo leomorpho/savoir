@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ot_clave",
+    "ot_bell_pattern",
+    "ot_cross_rhythm"
+  ],
+  "mistake": "Any two patterns with the same bar length automatically fit the same clave orientation.",
+  "animation_todo": "Use silent abstract onset markers over a labeled two-sided cycle without reproducing a repertoire pattern. Shift one accompaniment by a side and show alignment agreements or conflicts.",
+  "exercises": [
+    {
+      "id": "style-clave-alignment-1",
+      "type": "mcq",
+      "q": "Two parts fit the same cycle length but imply opposite clave sides. What does equal length establish?",
+      "options": [
+        "Only their shared duration, not compatible orientation",
+        "That they are automatically aligned",
+        "That orientation is irrelevant"
+      ],
+      "answer": 0,
+      "why": "Cycle length does not encode the asymmetric timeline relationship."
+    },
+    {
+      "id": "style-clave-alignment-2",
+      "type": "qa",
+      "q": "Why specify the particular practice before applying a clave rule?",
+      "a": "Different repertoires use different timelines and relationships; clave is not a universal rule for all Latin American music.",
+      "why": "In clave-based Afro-Cuban practices, parts must relate to the timeline’s orientation as well as its length."
+    },
+    {
+      "id": "style-clave-alignment-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Clave is not a label for every Latin American rhythm, and one timeline does not summarize all Afro-Cuban music.",
+        "In clave-based Afro-Cuban practices, parts must relate to the timeline’s orientation as well as its length.",
+        "A shared pulse count is enough to establish every ensemble relationship in timeline-based music."
+      ],
+      "wrong": 2,
+      "why": "Placement and orientation relative to the reference timeline also matter."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rm2_repeat_signs",
+    "rm2_endings",
+    "rm2_dc_ds",
+    "rm2_coda_fine"
+  ],
+  "mistake": "First and second endings are alternate paths; playing both on every pass changes the written form.",
+  "animation_todo": "Trace a cursor through two endings; toggle whether the repeat has already been taken.",
+  "exercises": [
+    {
+      "id": "read-repeat-roadmap-1",
+      "type": "qa",
+      "q": "A piece has 8 bars. A start-repeat sign opens bar 3 and an end-repeat sign closes bar 6. How many bars are played in all?",
+      "why": "The 8 bars plus the 4 repeated bars make 12.",
+      "a": "12 bars"
+    },
+    {
+      "id": "read-repeat-roadmap-2",
+      "type": "mcq",
+      "q": "A piece has an end-repeat sign after bar 4 and no start-repeat sign anywhere. Where does the repeat go back to?",
+      "options": [
+        "Bar 4",
+        "The middle of the piece",
+        "The beginning of the piece",
+        "Nowhere: it is ignored"
+      ],
+      "answer": 2,
+      "why": "An end-repeat sign needs somewhere to go back to, and the default is the start."
+    },
+    {
+      "id": "read-repeat-roadmap-3",
+      "type": "qa",
+      "q": "Bars 1 to 6 form a section. Bar 7 is a first ending closed by an end-repeat sign, and bar 8 is a second ending. How many bars are played in all?",
+      "why": "6 + 1 on the first pass and 6 + 1 on the second make 14.",
+      "a": "14 bars"
+    },
+    {
+      "id": "read-repeat-roadmap-4",
+      "type": "mcq",
+      "q": "A repeated verse should return to the start the first time but move on to a new section the second time. Which device does that?",
+      "options": [
+        "First and second endings",
+        "D.C. al Fine",
+        "A fermata on the last bar",
+        "A pickup bar"
+      ],
+      "answer": 0,
+      "why": "Endings give the repeat two different last bars."
+    }
+  ]
+}

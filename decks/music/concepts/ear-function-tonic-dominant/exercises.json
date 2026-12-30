@@ -1,0 +1,286 @@
+{
+  "format": "text/1",
+  "sources": [
+    "epc_func_tonic_dominant"
+  ],
+  "mistake": "A major chord always sounds like tonic.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear tonic versus dominant. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "The piano starts on C major. Listen to the bass, the lowest note. Does it end on C or G?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "root": "C4"
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "pause_after": 2
+      },
+      "options": [
+        "Tonic: C major (I), home",
+        "Dominant: G major (V)"
+      ],
+      "answer": 1,
+      "why": "Play the answer. Compare C major → C major (I) with C major → G major (V). Compare the last bass note of each pair: C versus G.",
+      "explanations": [
+        "C major (I) would have C as its lowest note; the audio ends on G.",
+        "The last chord is G major (V), with G as its lowest note."
+      ],
+      "id": "ear-function-tonic-dominant-1"
+    },
+    {
+      "type": "mcq",
+      "q": "The piano starts on C major. Listen to the bass, the lowest note. Does it end on C or G?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "root": "C4"
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -12,
+            7,
+            12,
+            16
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "pause_after": 2
+      },
+      "options": [
+        "Tonic: C major (I), home",
+        "Dominant: G major (V)"
+      ],
+      "answer": 1,
+      "why": "Play the answer. Compare C major → C major (I) with C major → G major (V). Compare the last bass note of each pair: C versus G.",
+      "explanations": [
+        "C major (I) would have C as its lowest note; the audio ends on G.",
+        "The last chord is G major (V), with G as its lowest note."
+      ],
+      "id": "ear-function-tonic-dominant-2"
+    },
+    {
+      "type": "mcq",
+      "q": "The piano starts on C major. Listen to the bass, the lowest note. Does it end on C or G?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "root": "C4"
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "pause_after": 2
+      },
+      "options": [
+        "Tonic: C major (I), home",
+        "Dominant: G major (V)"
+      ],
+      "answer": 0,
+      "why": "Play the answer. Compare C major → C major (I) with C major → G major (V). Compare the last bass note of each pair: C versus G.",
+      "explanations": [
+        "The last chord is C major (I), with C as its lowest note.",
+        "G major (V) would have G as its lowest note; the audio ends on C."
+      ],
+      "id": "ear-function-tonic-dominant-3"
+    },
+    {
+      "type": "mcq",
+      "q": "The piano starts on C major. Listen to the bass, the lowest note. Does it end on C or G?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -12,
+            7,
+            12,
+            16
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "root": "C4"
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -12,
+            7,
+            12,
+            16
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.85,
+        "gap": 0.22,
+        "pause_after": 2
+      },
+      "options": [
+        "Tonic: C major (I), home",
+        "Dominant: G major (V)"
+      ],
+      "answer": 0,
+      "why": "Play the answer. Compare C major → C major (I) with C major → G major (V). Compare the last bass note of each pair: C versus G.",
+      "explanations": [
+        "The last chord is C major (I), with C as its lowest note.",
+        "G major (V) would have G as its lowest note; the audio ends on C."
+      ],
+      "id": "ear-function-tonic-dominant-4"
+    }
+  ]
+}

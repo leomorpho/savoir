@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rdp_roll_pitch",
+    "rdp_roll_length",
+    "rdp_roll_melody"
+  ],
+  "mistake": "Measure a bar’s length between its edges; counting both endpoint beat numbers adds a nonexistent beat.",
+  "animation_todo": "Drag a bar vertically, move its left and right edges together, then resize only its right edge; show pitch, onset and duration independently.",
+  "exercises": [
+    {
+      "id": "read-piano-roll-1",
+      "type": "qa",
+      "q": "A piano-roll note lies on the F♯4 row, beginning at beat 2 and ending at beat 4. Give its pitch, onset and duration.",
+      "a": "F♯4; starts on beat 2; lasts two beats.",
+      "why": "Row gives pitch, left edge gives onset, and horizontal distance gives duration."
+    },
+    {
+      "id": "read-piano-roll-2",
+      "type": "qa",
+      "q": "A piano-roll bar moves upward one row on a chromatic grid without changing its horizontal edges. What changes?",
+      "a": "Pitch rises by one semitone; onset and duration stay the same.",
+      "why": "Vertical and horizontal positions encode separate properties."
+    },
+    {
+      "id": "read-piano-roll-3",
+      "type": "qa",
+      "q": "A piano-roll bar keeps its left edge at beat 1 but its right edge moves from beat 2 to beat 3. What changes?",
+      "a": "Its duration grows from one beat to two beats. Its onset and pitch stay the same.",
+      "why": "Moving only the right edge changes length, not the start time."
+    }
+  ]
+}

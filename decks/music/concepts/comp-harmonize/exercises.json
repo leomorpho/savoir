@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "mistake": "Every melody note needs a separate chord.",
+  "animation_todo": "Keep a sustained E and a short passing D fixed. Select C, A minor or F triads and compare membership without forcing a change on D.",
+  "sources": [
+    "dh_harmonize_melody",
+    "ml2_melody_chord_fit"
+  ],
+  "exercises": [
+    {
+      "id": "comp-harmonize-1",
+      "type": "qa",
+      "q": "A sustained E must be a triad member. Do C major and A minor both qualify?",
+      "a": "Yes. Both contain E.",
+      "why": "C major contains C, E, G and A minor contains A, C, E, so both can support the specified E as a chord tone."
+    },
+    {
+      "id": "comp-harmonize-2",
+      "type": "qa",
+      "q": "A draft puts F major under that E while claiming E is a triad member. What fails?",
+      "a": "F major contains F, A and C, not E.",
+      "why": "E is not among F, A and C. It may create another legitimate color, but it does not satisfy this triad-membership test."
+    },
+    {
+      "id": "comp-harmonize-3",
+      "type": "qa",
+      "q": "Why can a short D between C and E stay over a C-major triad?",
+      "a": "It can function as a passing tone; chord changes need not follow every melody attack.",
+      "why": "The melody’s intermediate note can decorate the sustained harmony instead of causing a chord change of its own."
+    }
+  ],
+  "source_exercises": [
+    "hm-prog",
+    "hm-audio",
+    "hm-ms",
+    "hm-qa",
+    "fit-pattern",
+    "fit-audio",
+    "fit-sort",
+    "fit-effect"
+  ]
+}

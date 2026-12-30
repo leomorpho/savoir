@@ -1,0 +1,54 @@
+{
+  "format": "text/1",
+  "mistake": "Every new accent pattern means the pulse sped up.",
+  "animation_todo": "Shift an intact riff against a fixed drum bar. Separately regroup six equal pulses as 3+3 or 2+2+2 without moving the pulses.",
+  "sources": [
+    "gr3_displacement",
+    "gr3_hemiola",
+    "gr3_polymeter",
+    "gr3_polyrhythm"
+  ],
+  "exercises": [
+    {
+      "id": "comp-displacement-1",
+      "type": "qa",
+      "q": "All riff attacks move an eighth later and the drums stay fixed. What changed?",
+      "a": "The riff’s metric position or displacement.",
+      "why": "The attacks retain their internal spacing but acquire different locations against the fixed bar."
+    },
+    {
+      "id": "comp-displacement-2",
+      "type": "qa",
+      "q": "A displacement-only brief is revised by shortening all riff durations. What fails?",
+      "a": "Its internal timing pattern is no longer preserved.",
+      "why": "Shortening durations changes the pattern itself; displacement alone shifts the intact pattern against a reference."
+    },
+    {
+      "id": "comp-displacement-3",
+      "type": "qa",
+      "q": "Six pulses keep their speed but accents change from 3+3 to 2+2+2. What changed?",
+      "a": "The grouping of the pulses, as in hemiola, rather than pulse speed.",
+      "why": "The six underlying pulses remain equal. Only their accent grouping changes between twos and threes."
+    }
+  ],
+  "source_exercises": [
+    "disp-audio",
+    "disp-cloze",
+    "disp-effect",
+    "disp-vs-ant",
+    "disp-calc",
+    "hem-audio",
+    "hem-calc",
+    "hem-cat",
+    "hem-effect",
+    "pm-audio",
+    "pm-calc",
+    "pm-cat",
+    "pm-effect",
+    "poly-audio",
+    "poly-audio2",
+    "poly-fig",
+    "poly-calc",
+    "poly-effect"
+  ]
+}

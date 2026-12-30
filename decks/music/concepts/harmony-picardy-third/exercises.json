@@ -1,0 +1,31 @@
+{
+  "format": "text/1",
+  "sources": [
+    "chr_picardy"
+  ],
+  "mistake": "A final major tonic proves the entire passage was in major.",
+  "animation_todo": "Keep A tonic fixed and toggle the final third C/C♯; preserve the earlier minor-key label while marking the closing alteration.",
+  "exercises": [
+    {
+      "id": "harmony-picardy-third-1",
+      "type": "qa",
+      "q": "Which note makes a final A-minor tonic into a Picardy-third A-major tonic?",
+      "a": "C rises to C♯.",
+      "why": "The final tonic’s minor third becomes major while A stays the root."
+    },
+    {
+      "id": "harmony-picardy-third-2",
+      "type": "qa",
+      "q": "Does the tonic root change in a Picardy third?",
+      "a": "No. Only the tonic chord quality changes.",
+      "why": "The altered third changes quality, not the home pitch."
+    },
+    {
+      "id": "harmony-picardy-third-3",
+      "type": "qa",
+      "q": "A D-minor passage finishes on D–F♯–A. What closing device is this?",
+      "a": "A Picardy third.",
+      "why": "The last tonic is major through F♯, despite the established D-minor context."
+    }
+  ]
+}

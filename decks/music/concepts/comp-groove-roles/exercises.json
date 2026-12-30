@@ -1,0 +1,59 @@
+{
+  "format": "text/1",
+  "mistake": "Half-time feel requires halving the tempo.",
+  "animation_todo": "Keep the beat grid fixed. Move snare hits from 2 and 4 to 3, and independently toggle a missing kick in a four-on-the-floor row.",
+  "sources": [
+    "gr_groove",
+    "gr_backbeat",
+    "gr_four_floor",
+    "gr_half_time",
+    "gr_double_time"
+  ],
+  "exercises": [
+    {
+      "id": "comp-groove-roles-1",
+      "type": "mcq",
+      "q": "The tempo stays fixed but the snare moves from 2 and 4 to just 3. What changed?",
+      "why": "The interval between quarter-note beats stays fixed; spacing the snare less often changes its reference pattern.",
+      "options": [
+        "The tempo is halved.",
+        "The backbeat design and perceived half-time feel.",
+        "The bar becomes half its old duration."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "comp-groove-roles-2",
+      "type": "qa",
+      "q": "A four-on-the-floor brief has no kick on beat 3. Does it pass?",
+      "a": "No. The kick must mark every quarter-note beat.",
+      "why": "Four-on-the-floor marks all four beats with the kick, so omitting beat 3 breaks its defining pattern."
+    },
+    {
+      "id": "comp-groove-roles-3",
+      "type": "qa",
+      "q": "Why keep a steady subdivision part under syncopated accents?",
+      "a": "It provides a reference against which the displaced accents can be understood.",
+      "why": "A regular reference makes the offbeat placements interpretable as syncopations rather than an unexplained change of pulse."
+    }
+  ],
+  "source_exercises": [
+    "gr-audio",
+    "gr-ingredients",
+    "bb-audio",
+    "bb-audio2",
+    "bb-calc",
+    "bb-effect",
+    "ff-audio",
+    "ff-odd",
+    "ff-calc",
+    "ht-audio",
+    "ht-fig",
+    "ht-calc",
+    "ht-effect",
+    "dt-audio",
+    "dt-fig",
+    "dt-calc",
+    "dt-why"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "format": "text/1",
+  "sources": [
+    "dh2_harmonic_rhythm"
+  ],
+  "mistake": "More melody notes always mean faster harmonic rhythm.",
+  "animation_todo": "Use separate sliders for note-event density and chord-change density; leave tempo fixed and highlight only harmonic changes.",
+  "exercises": [
+    {
+      "id": "harmony-harmonic-rhythm-1",
+      "type": "qa",
+      "q": "A held bass and unchanged chord support many quick melody notes. Has harmonic rhythm necessarily accelerated?",
+      "a": "No. The harmony has not changed.",
+      "why": "Melodic event density changed while the chord remained constant."
+    },
+    {
+      "id": "harmony-harmonic-rhythm-2",
+      "type": "qa",
+      "q": "At the same tempo, which has faster harmonic rhythm: one chord held through a phrase or several chord changes in it?",
+      "a": "Several chord changes.",
+      "why": "More changes within the same duration produce faster harmonic rhythm."
+    },
+    {
+      "id": "harmony-harmonic-rhythm-3",
+      "type": "qa",
+      "q": "A melody holds one pitch while the harmony changes underneath it. Is harmonic rhythm absent?",
+      "a": "No. The chord changes still create harmonic rhythm.",
+      "why": "The melody’s activity and the harmony’s rate of change are independent."
+    }
+  ]
+}

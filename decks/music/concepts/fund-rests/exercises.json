@@ -1,0 +1,37 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rm_rests"
+  ],
+  "mistake": "A rest occupies time. Silence does not pull later notes earlier.",
+  "animation_todo": "Replace beat 2 with silence while a cursor keeps crossing four evenly spaced beats.",
+  "exercises": [
+    {
+      "id": "fund-rests-1",
+      "type": "mcq",
+      "q": "In 3/4, a bar contains only a whole rest. How long is the silence?",
+      "options": [
+        "Three beats",
+        "Four beats",
+        "One beat",
+        "Two beats"
+      ],
+      "answer": 0,
+      "why": "A whole rest stands for a full bar in any time signature."
+    },
+    {
+      "id": "fund-rests-2",
+      "type": "qa",
+      "q": "Why does a rest need an exact value instead of just a pause?",
+      "a": "The pulse keeps going through it, so the next sound must start on the right beat.",
+      "why": "Silence takes time on the same grid as sound."
+    },
+    {
+      "id": "fund-rests-3",
+      "type": "qa",
+      "q": "In 4/4, a quarter rest replaces a quarter note on beat 2. Does beat 3 start earlier?",
+      "a": "No. The rest occupies the same beat of time.",
+      "why": "A rest suppresses sound, not elapsed duration."
+    }
+  ]
+}

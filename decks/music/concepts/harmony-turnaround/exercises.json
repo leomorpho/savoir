@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "sources": [
+    "brp_turnaround",
+    "jz_turnarounds",
+    "jz2_endings"
+  ],
+  "mistake": "A turnaround is one fixed progression in every style.",
+  "animation_todo": "Toggle repeat-next-cycle versus final-stop; show the same closing slot aiming at a new opening or ending locally.",
+  "exercises": [
+    {
+      "id": "harmony-turnaround-1",
+      "type": "qa",
+      "q": "What makes a closing harmonic link a turnaround?",
+      "a": "It prepares a return to the next cycle or opening.",
+      "why": "The link’s returning destination defines its role more than one fixed chord list."
+    },
+    {
+      "id": "harmony-turnaround-2",
+      "type": "qa",
+      "q": "Why might the final pass use a different ending from earlier passes?",
+      "a": "The final pass needs closure instead of preparing another repetition.",
+      "why": "A final ending no longer needs to launch another cycle."
+    },
+    {
+      "id": "harmony-turnaround-3",
+      "type": "qa",
+      "q": "A closing dominant points to the opening tonic of a repeated section. What job does it serve?",
+      "a": "Turnaround.",
+      "why": "Its forward pull prepares the next pass rather than simply ending the current one."
+    }
+  ]
+}

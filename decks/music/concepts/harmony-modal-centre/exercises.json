@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "sources": [
+    "md_rotation",
+    "md_name_mode",
+    "md_modal_vs_tonal"
+  ],
+  "mistake": "Starting a C-major scale on D automatically makes the music Dorian.",
+  "animation_todo": "Keep the white-note collection fixed; move an independent home marker between C and D and relabel interval degrees.",
+  "exercises": [
+    {
+      "id": "harmony-modal-centre-1",
+      "type": "qa",
+      "q": "White notes are used, but C remains home. Does a first note D prove D Dorian?",
+      "a": "No. The centre remains C.",
+      "why": "Beginning on D is a surface event; the continuing home is C."
+    },
+    {
+      "id": "harmony-modal-centre-2",
+      "type": "qa",
+      "q": "What must be established before naming a mode from its note collection?",
+      "a": "The tonal centre.",
+      "why": "The same collection yields different degree patterns when measured from different centres."
+    },
+    {
+      "id": "harmony-modal-centre-3",
+      "type": "qa",
+      "q": "The notes of G major are used, but A is established as home. Which major-scale mode is centred there?",
+      "a": "A Dorian.",
+      "why": "A is the second degree of the G-major collection; measured from A the pattern has minor third and natural sixth."
+    }
+  ]
+}

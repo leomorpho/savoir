@@ -1,0 +1,37 @@
+{
+  "format": "text/1",
+  "sources": [
+    "pk_chromatic_scale"
+  ],
+  "mistake": "A run through white keys skips semitones; chromatic motion visits every neighboring key.",
+  "animation_todo": "Switch a C-to-E walk between all keys and white keys only; highlight the skipped C♯ and D♯.",
+  "exercises": [
+    {
+      "id": "fund-chromatic-1",
+      "type": "mcq",
+      "q": "A bass line walks from C up to E by semitone steps, playing every key. Which notes does it play between C and E?",
+      "options": [
+        "C♯, D, D♯",
+        "D and E♭",
+        "C♯ and D",
+        "D only"
+      ],
+      "answer": 0,
+      "why": "Semitone steps from C are C♯, D, D♯ and then E. Each other option skips a key."
+    },
+    {
+      "id": "fund-chromatic-2",
+      "type": "qa",
+      "q": "What note lies between E and F in a chromatic ascent on a piano?",
+      "a": "None. E and F are already neighboring keys.",
+      "why": "Chromatic steps include white-to-white semitones."
+    },
+    {
+      "id": "fund-chromatic-3",
+      "type": "qa",
+      "q": "A player moves C, D, E and calls it chromatic. What is wrong?",
+      "a": "C♯ and D♯ are skipped. A chromatic ascent visits every semitone.",
+      "why": "White-key letter order does not always give neighboring pitches."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ch2_dom7",
+    "dh_dom7_tritone",
+    "brp_dom7_home"
+  ],
+  "mistake": "A dominant-seventh chord can only function as V of another tonic.",
+  "animation_todo": "Keep a dominant-seventh note stack fixed; switch its role between tonal V and blues home, changing the functional caption.",
+  "exercises": [
+    {
+      "id": "harmony-dominant-seventh-1",
+      "type": "qa",
+      "q": "What are the third and seventh of G7?",
+      "a": "B and F.",
+      "why": "B is a major third above G and F is a minor seventh above it."
+    },
+    {
+      "id": "harmony-dominant-seventh-2",
+      "type": "qa",
+      "q": "Can a dominant-seventh-type chord serve as tonic in blues?",
+      "a": "Yes. Chord type and function are separate.",
+      "why": "Blues can establish a tonic whose structure is a major triad plus minor seventh."
+    },
+    {
+      "id": "harmony-dominant-seventh-3",
+      "type": "qa",
+      "q": "Does D7’s symbol alone prove that G is the key tonic?",
+      "a": "No.",
+      "why": "The symbol identifies chord structure; D7 may be local dominant, blues home or another contextual role."
+    }
+  ]
+}

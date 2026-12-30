@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy_eq",
+    "sy_freq_bands"
+  ],
+  "mistake": "Boosting a frequency in a mixed signal boosts only the instrument you mean to improve.",
+  "animation_todo": "Overlay two silent track spectra and their sum. Move EQ frequency, gain and width on either a track or the mix; show both affected sources in the latter case.",
+  "exercises": [
+    {
+      "id": "sound-eq-masking-1",
+      "type": "mcq",
+      "q": "A vocal and guitar overlap in one band. An EQ boost on their shared mix affects which?",
+      "options": [
+        "Both sources in that band",
+        "Only whichever source was recorded first",
+        "Only the vocal"
+      ],
+      "answer": 0,
+      "why": "A mixed waveform does not label frequency energy by instrument."
+    },
+    {
+      "id": "sound-eq-masking-2",
+      "type": "qa",
+      "q": "An EQ cut removes too much neighboring material. Which band property should be reconsidered?",
+      "a": "Its width, along with frequency and gain; a narrower band can target a smaller region.",
+      "why": "EQ adjusts frequency regions; it cannot identify instruments sharing the same region."
+    },
+    {
+      "id": "sound-eq-masking-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "If an instrument is masked, boosting it is the only available remedy.",
+        "A parametric band has a center frequency, gain and width.",
+        "EQ adjusts frequency regions; it cannot identify instruments sharing the same region."
+      ],
+      "wrong": 0,
+      "why": "Reducing competing content, adjusting levels or changing the arrangement may expose it without adding more energy."
+    }
+  ]
+}

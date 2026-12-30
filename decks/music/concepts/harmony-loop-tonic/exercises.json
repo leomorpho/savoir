@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "dh2_loop_rotation",
+    "dh2_ambiguous"
+  ],
+  "mistake": "The first chord in a repeated list must be the tonic.",
+  "animation_todo": "Rotate four anonymous chord slots while keeping an independently chosen tonic emphasis fixed; then change the emphasis separately.",
+  "exercises": [
+    {
+      "id": "harmony-loop-tonic-1",
+      "type": "qa",
+      "q": "A loop is rewritten starting from its second chord. Has its tonic necessarily changed?",
+      "a": "No. That is a rotation; the tonal emphasis may remain the same.",
+      "why": "Changing the written starting point does not necessarily move the musical emphasis."
+    },
+    {
+      "id": "harmony-loop-tonic-2",
+      "type": "qa",
+      "q": "Do chords shared by C major and A minor alone prove which key is home?",
+      "a": "No. More contextual evidence is needed.",
+      "why": "Relative major and minor can use the same chord collection."
+    },
+    {
+      "id": "harmony-loop-tonic-3",
+      "type": "qa",
+      "q": "A repeated chord list starts on Em, but bass emphasis and phrase arrivals establish G. Must Em be tonic?",
+      "a": "No. G can remain tonic.",
+      "why": "The structural emphasis provides stronger evidence than list order alone."
+    }
+  ]
+}

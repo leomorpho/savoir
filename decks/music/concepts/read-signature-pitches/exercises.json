@@ -1,0 +1,90 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rks_sig_pitch",
+    "sk_key_signatures"
+  ],
+  "mistake": "A signature sharp or flat affects that letter in every octave, not only the drawn staff position.",
+  "animation_todo": "Add F♯ to the signature and move F between octaves; contrast an explicit natural at one position.",
+  "exercises": [
+    {
+      "id": "read-signature-pitches-1",
+      "type": "mcq",
+      "q": "In this staff, which statement about the four notes is true?",
+      "staff": {
+        "clef": "treble",
+        "key": "D",
+        "measures": [
+          [
+            "F#4/q",
+            "F#5/q",
+            "C#4/q",
+            "C#5/q"
+          ]
+        ]
+      },
+      "options": [
+        "All four are sharp, in every octave",
+        "Only the two notes level with a printed sharp are sharp",
+        "Only the notes on lines are sharp",
+        "None are sharp, since no sign sits beside a note"
+      ],
+      "answer": 0,
+      "why": "A key signature sharpens every F and every C, in every octave, until the key changes."
+    },
+    {
+      "id": "read-signature-pitches-2",
+      "type": "mcq",
+      "q": "A composer wants to avoid writing a sharp beside every F in a long piece in G major. Which device does that?",
+      "options": [
+        "A natural sign on every F",
+        "A sharp on the F line in the key signature",
+        "A flat on the B line in the key signature",
+        "A repeat sign at the start"
+      ],
+      "answer": 1,
+      "why": "The key signature is the place for accidentals that apply throughout."
+    },
+    {
+      "id": "read-signature-pitches-3",
+      "type": "multi_select",
+      "q": "A staff's key signature has three sharps. Which of these written letter names does the signature sharpen? Select all that apply.",
+      "options": [
+        "F",
+        "C",
+        "G",
+        "D",
+        "A"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "why": "Three sharps are F♯ C♯ G♯, the first three in the order F C G D A E B; D and A stay natural."
+    },
+    {
+      "id": "read-signature-pitches-4",
+      "type": "mcq",
+      "q": "With the key signature applied, what does the note on the staff sound as?",
+      "staff": {
+        "clef": "treble",
+        "key": "D",
+        "measures": [
+          [
+            "F#5/w"
+          ]
+        ]
+      },
+      "options": [
+        "F♮",
+        "E",
+        "F♯",
+        "G"
+      ],
+      "answer": 2,
+      "why": "The note is on the top line, F, and the two-sharp signature lists F, so it sounds F♯."
+    }
+  ],
+  "app_only": true
+}

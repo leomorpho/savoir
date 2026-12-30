@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "sources": [
+    "dh2_loop",
+    "dh2_i_v_vi_iv",
+    "dh2_fifties"
+  ],
+  "mistake": "Every return to the first chord of a loop is a perfect authentic cadence.",
+  "animation_todo": "Toggle loop restart and phrase-ending markers separately; show that the same restart can continue or close a phrase.",
+  "exercises": [
+    {
+      "id": "harmony-loop-harmony-1",
+      "type": "qa",
+      "q": "Does a loop restart alone establish a PAC?",
+      "a": "No. A PAC also needs phrase closure and specific V–I voicing conditions.",
+      "why": "A restart says where repetition begins; it does not supply the necessary cadential conditions."
+    },
+    {
+      "id": "harmony-loop-harmony-2",
+      "type": "qa",
+      "q": "Can a loop use tonic, predominant and dominant chords without closing every cycle?",
+      "a": "Yes. Their presence does not itself establish a phrase-ending cadence.",
+      "why": "Functional chord identities do not determine where the phrase ends."
+    },
+    {
+      "id": "harmony-loop-harmony-3",
+      "type": "qa",
+      "q": "A cycle returns to I from IV and continues without a phrase break. Is that alone a PAC?",
+      "a": "No.",
+      "why": "It is neither the required V–I relationship nor evidence of phrase-ending punctuation."
+    }
+  ]
+}

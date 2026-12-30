@@ -1,0 +1,41 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ac_missing_fundamental"
+  ],
+  "mistake": "The lowest present frequency always equals the heard pitch.",
+  "animation_todo": "Show a harmonic spectrum and remove its fundamental bar. Keep the upper harmonic spacing and inferred pitch label visible; compare with an irregularly spaced spectrum.",
+  "exercises": [
+    {
+      "id": "sound-missing-fundamental-1",
+      "type": "mcq",
+      "q": "A small speaker suggests a low pitch while its spectrum lacks that fundamental. Which explanation fits?",
+      "options": [
+        "Upper harmonics support an inferred pitch",
+        "The spectrum must contain that low component",
+        "The speaker has changed the speed of sound"
+      ],
+      "answer": 0,
+      "why": "Regularly spaced harmonics can support a missing fundamental percept."
+    },
+    {
+      "id": "sound-missing-fundamental-2",
+      "type": "qa",
+      "q": "Does an implied bass pitch prove that the speaker emits substantial energy at that bass frequency?",
+      "a": "No. The pitch may be inferred from higher harmonics even when that component is absent.",
+      "why": "A heard pitch need not have a matching fundamental component in the signal."
+    },
+    {
+      "id": "sound-missing-fundamental-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "A heard pitch need not have a matching fundamental component in the signal.",
+        "Removing the fundamental must always move the heard pitch up to the next partial.",
+        "A small speaker can therefore suggest a bass pitch whose fundamental it cannot reproduce."
+      ],
+      "wrong": 1,
+      "why": "The ear may retain the original pitch from the harmonic spacing; perception depends on the remaining signal and listener."
+    }
+  ]
+}

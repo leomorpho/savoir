@@ -1,0 +1,52 @@
+{
+  "format": "text/1",
+  "sources": [
+    "iv_aug_dim",
+    "iv_tritone",
+    "iv_enharmonic"
+  ],
+  "mistake": "Equal piano-key distance does not guarantee equal interval spelling: C–F♯ and C–G♭ have different numbers.",
+  "animation_todo": "Compare C–F♯ and C–G♭ on the same keys while changing the fourth/fifth letter bracket.",
+  "exercises": [
+    {
+      "id": "fund-altered-interval-1",
+      "type": "mcq",
+      "q": "C up to B♭♭: what interval is written?",
+      "options": [
+        "Diminished seventh",
+        "Minor seventh",
+        "Major sixth",
+        "Augmented seventh"
+      ],
+      "answer": 0,
+      "why": "The letters C to B make a seventh; with 9 semitones, one fewer than the minor seventh, it is diminished."
+    },
+    {
+      "id": "fund-altered-interval-2",
+      "type": "mcq",
+      "q": "A minor third is made one semitone narrower, keeping its letter names. What is it?",
+      "options": [
+        "A major second",
+        "An augmented third",
+        "A diminished third",
+        "A perfect third"
+      ],
+      "answer": 2,
+      "why": "Minor narrowed by a semitone is diminished; perfect narrowed by a semitone is also diminished."
+    },
+    {
+      "id": "fund-altered-interval-3",
+      "type": "qa",
+      "q": "How many semitones are in an augmented second?",
+      "why": "Major second 2, plus a semitone, gives 3.",
+      "a": "3 semitones"
+    },
+    {
+      "id": "fund-altered-interval-4",
+      "type": "qa",
+      "q": "In the key of C major, how many semitones are there from F up to B?",
+      "why": "Three whole tones are 6 semitones: the tritone, which a major scale holds once, between degrees 4 and 7.",
+      "a": "6 semitones"
+    }
+  ]
+}

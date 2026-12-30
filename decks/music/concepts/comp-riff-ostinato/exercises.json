@@ -1,0 +1,46 @@
+{
+  "format": "text/1",
+  "mistake": "A repeated riff must stay equally busy under every vocal phrase.",
+  "animation_todo": "Keep the recurring riff fixed but mute selected attacks under a vocal entry. Compare the exposed lead and the riff’s full return during a rest.",
+  "sources": [
+    "ml2_riff",
+    "ta_string_sections",
+    "vl_riff_vocal"
+  ],
+  "exercises": [
+    {
+      "id": "comp-riff-ostinato-1",
+      "type": "qa",
+      "q": "A repeated figure continues while the lead changes above it. What supplies continuity?",
+      "a": "The ostinato or recurring riff.",
+      "why": "A recurring figure provides a stable reference while the foreground material changes around it."
+    },
+    {
+      "id": "comp-riff-ostinato-2",
+      "type": "qa",
+      "q": "A brief reserves the vocal entry for the voice alone. The riff attacks throughout that entry. Does it pass?",
+      "a": "No. Remove or delay those attacks.",
+      "why": "An attack in the reserved entry removes the required moment of voice-only texture."
+    },
+    {
+      "id": "comp-riff-ostinato-3",
+      "type": "qa",
+      "q": "Can a riff act as foreground in one section and accompaniment in another?",
+      "a": "Yes. Its role depends on the surrounding parts and their prominence.",
+      "why": "The same notes can dominate a sparse passage and become supporting material when a more prominent lead enters."
+    }
+  ],
+  "source_exercises": [
+    "riff-def",
+    "riff-effect",
+    "riff-both",
+    "ss-aud",
+    "ss-cloze",
+    "ss-eff",
+    "ss-match",
+    "rv-audio",
+    "rv-effect",
+    "rv-why",
+    "rv-blues"
+  ]
+}

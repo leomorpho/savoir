@@ -1,0 +1,256 @@
+{
+  "format": "text/1",
+  "sources": [
+    "esd_unstable_degrees"
+  ],
+  "mistake": "A note that leads toward home must already be home.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear unstable neighbour degrees. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Hum the first note, C. Is the second note just below C or just above it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -1
+          ]
+        ],
+        "root": "C4",
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3,
+        "pause_after": 3
+      },
+      "options": [
+        "B (degree 7)",
+        "D (degree 2)"
+      ],
+      "answer": 0,
+      "why": "Play the answer and hum along. You’ll hear C–B–C, then C–D–C.",
+      "explanations": [
+        "B is just below C.",
+        "D is a step above C."
+      ],
+      "id": "ear-degree-neighbours-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Hum the first note, C. Is the second note just below C or just above it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "root": "C4",
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3,
+        "pause_after": 3
+      },
+      "options": [
+        "B (degree 7)",
+        "D (degree 2)"
+      ],
+      "answer": 1,
+      "why": "Play the answer and hum along. You’ll hear C–B–C, then C–D–C.",
+      "explanations": [
+        "B is just below C.",
+        "D is a step above C."
+      ],
+      "id": "ear-degree-neighbours-2"
+    },
+    {
+      "type": "mcq",
+      "q": "You hear C, then G. Hum G. Is the third note just below G or just above it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ]
+        ],
+        "root": "C4",
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            0
+          ],
+          [
+            7
+          ],
+          [
+            9
+          ],
+          [
+            7
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3,
+        "pause_after": 4
+      },
+      "options": [
+        "F (degree 4)",
+        "A (degree 6)"
+      ],
+      "answer": 0,
+      "why": "Play the answer and hum along. You’ll hear C–G–F–G, then C–G–A–G.",
+      "explanations": [
+        "F is a step below G.",
+        "A is a step above G."
+      ],
+      "id": "ear-degree-neighbours-3"
+    },
+    {
+      "type": "mcq",
+      "q": "You hear C, then G. Hum G. Is the third note just below G or just above it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            7
+          ],
+          [
+            9
+          ]
+        ],
+        "root": "C4",
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            0
+          ],
+          [
+            7
+          ],
+          [
+            9
+          ],
+          [
+            7
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3,
+        "pause_after": 4
+      },
+      "options": [
+        "F (degree 4)",
+        "A (degree 6)"
+      ],
+      "answer": 1,
+      "why": "Play the answer and hum along. You’ll hear C–G–F–G, then C–G–A–G.",
+      "explanations": [
+        "F is a step below G.",
+        "A is a step above G."
+      ],
+      "id": "ear-degree-neighbours-4"
+    }
+  ]
+}

@@ -1,0 +1,2716 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ebm_borrowed_or_diatonic",
+    "ebm_borrowed_three",
+    "ebm_bvi_vs_vi",
+    "ebm_bvii_vs_v",
+    "ebm_iv_minor"
+  ],
+  "mistake": "Any chromatic chord proves a modulation.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear borrowed chords in major. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A phrase of four chords starts on the home chord of a major key. Which describes it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "All chords are in the key",
+        "The home key changes midway",
+        "Some chords come from minor"
+      ],
+      "answer": 0,
+      "why": "Keep the home note in mind: a shaded chord that returns to it is borrowing; only a home note that moves is a new key. A lowered chord note, a darker colour in one chord, is the borrowing cue.",
+      "explanations": [
+        "Every chord uses only the major scale's notes, and the music keeps resting on one home note.",
+        "The music keeps resting on one home note, so the key never changes. A darker chord is borrowing, not a new key.",
+        "No chord here uses a note outside the major scale, so nothing is borrowed."
+      ],
+      "id": "ear-borrowed-chords-1"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase of four chords starts on the home chord of a major key. Which describes it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            8
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "The home key changes midway",
+        "All chords are in the key",
+        "Some chords come from minor"
+      ],
+      "answer": 2,
+      "why": "Keep the home note in mind: a shaded chord that returns to it is borrowing; only a home note that moves is a new key. A lowered chord note, a darker colour in one chord, is the borrowing cue.",
+      "explanations": [
+        "The music keeps resting on one home note, so the key never changes. A darker chord is borrowing, not a new key.",
+        "Every chord would stay inside the scale; here one chord has a lowered note, so it came from outside.",
+        "A chord carries a lowered note from the parallel minor, yet the music still rests on the same home note."
+      ],
+      "id": "ear-borrowed-chords-2"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase of four chords starts on the home chord of a major key. Which describes it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "The home key changes midway",
+        "All chords are in the key",
+        "Some chords come from minor"
+      ],
+      "answer": 1,
+      "why": "Keep the home note in mind: a shaded chord that returns to it is borrowing; only a home note that moves is a new key. A lowered chord note, a darker colour in one chord, is the borrowing cue.",
+      "explanations": [
+        "The music keeps resting on one home note, so the key never changes. A darker chord is borrowing, not a new key.",
+        "Every chord uses only the major scale's notes, and the music keeps resting on one home note.",
+        "No chord here uses a note outside the major scale, so nothing is borrowed."
+      ],
+      "id": "ear-borrowed-chords-3"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase of four chords starts on the home chord of a major key. Which describes it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -2,
+            2,
+            5,
+            10
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "The home key changes midway",
+        "Some chords come from minor",
+        "All chords are in the key"
+      ],
+      "answer": 1,
+      "why": "Keep the home note in mind: a shaded chord that returns to it is borrowing; only a home note that moves is a new key. A lowered chord note, a darker colour in one chord, is the borrowing cue.",
+      "explanations": [
+        "The music keeps resting on one home note, so the key never changes. A darker chord is borrowing, not a new key.",
+        "A chord carries a lowered note from the parallel minor, yet the music still rests on the same home note.",
+        "Every chord would stay inside the scale; here one chord has a lowered note, so it came from outside."
+      ],
+      "id": "ear-borrowed-chords-4"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase of four chords starts on the home chord of a major key. Which describes it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -10,
+            2,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "All chords are in the key",
+        "The home key changes midway",
+        "Some chords come from minor"
+      ],
+      "answer": 0,
+      "why": "Keep the home note in mind: a shaded chord that returns to it is borrowing; only a home note that moves is a new key. A lowered chord note, a darker colour in one chord, is the borrowing cue.",
+      "explanations": [
+        "Every chord uses only the major scale's notes, and the music keeps resting on one home note.",
+        "The music keeps resting on one home note, so the key never changes. A darker chord is borrowing, not a new key.",
+        "No chord here uses a note outside the major scale, so nothing is borrowed."
+      ],
+      "id": "ear-borrowed-chords-5"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase of four chords starts on the home chord of a major key. Which describes it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -4,
+            0,
+            3,
+            8
+          ],
+          [
+            -2,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "The home key changes midway",
+        "All chords are in the key",
+        "Some chords come from minor"
+      ],
+      "answer": 2,
+      "why": "Keep the home note in mind: a shaded chord that returns to it is borrowing; only a home note that moves is a new key. A lowered chord note, a darker colour in one chord, is the borrowing cue.",
+      "explanations": [
+        "The music keeps resting on one home note, so the key never changes. A darker chord is borrowing, not a new key.",
+        "Every chord would stay inside the scale; here one chord has a lowered note, so it came from outside.",
+        "A chord carries a lowered note from the parallel minor, yet the music still rests on the same home note."
+      ],
+      "id": "ear-borrowed-chords-6"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase of four chords starts on the home chord of a major key. Which describes it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "The home key changes midway",
+        "Some chords come from minor",
+        "All chords are in the key"
+      ],
+      "answer": 2,
+      "why": "Keep the home note in mind: a shaded chord that returns to it is borrowing; only a home note that moves is a new key. A lowered chord note, a darker colour in one chord, is the borrowing cue.",
+      "explanations": [
+        "The music keeps resting on one home note, so the key never changes. A darker chord is borrowing, not a new key.",
+        "No chord here uses a note outside the major scale, so nothing is borrowed.",
+        "Every chord uses only the major scale's notes, and the music keeps resting on one home note."
+      ],
+      "id": "ear-borrowed-chords-7"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase of four chords starts on the home chord of a major key. Which describes it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -4,
+            0,
+            3,
+            8
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "The home key changes midway",
+        "Some chords come from minor",
+        "All chords are in the key"
+      ],
+      "answer": 1,
+      "why": "Keep the home note in mind: a shaded chord that returns to it is borrowing; only a home note that moves is a new key. A lowered chord note, a darker colour in one chord, is the borrowing cue.",
+      "explanations": [
+        "The music keeps resting on one home note, so the key never changes. A darker chord is borrowing, not a new key.",
+        "A chord carries a lowered note from the parallel minor, yet the music still rests on the same home note.",
+        "Every chord would stay inside the scale; here one chord has a lowered note, so it came from outside."
+      ],
+      "id": "ear-borrowed-chords-8"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase of four chords starts on the home chord of a major key. Which describes it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -10,
+            2,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "All chords are in the key",
+        "The home key changes midway",
+        "Some chords come from minor"
+      ],
+      "answer": 0,
+      "why": "Keep the home note in mind: a shaded chord that returns to it is borrowing; only a home note that moves is a new key. A lowered chord note, a darker colour in one chord, is the borrowing cue.",
+      "explanations": [
+        "Every chord uses only the major scale's notes, and the music keeps resting on one home note.",
+        "The music keeps resting on one home note, so the key never changes. A darker chord is borrowing, not a new key.",
+        "No chord here uses a note outside the major scale, so nothing is borrowed."
+      ],
+      "id": "ear-borrowed-chords-9"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase of four chords starts on the home chord of a major key. Which describes it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            8
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Some chords come from minor",
+        "The home key changes midway",
+        "All chords are in the key"
+      ],
+      "answer": 0,
+      "why": "Keep the home note in mind: a shaded chord that returns to it is borrowing; only a home note that moves is a new key. A lowered chord note, a darker colour in one chord, is the borrowing cue.",
+      "explanations": [
+        "A chord carries a lowered note from the parallel minor, yet the music still rests on the same home note.",
+        "The music keeps resting on one home note, so the key never changes. A darker chord is borrowing, not a new key.",
+        "Every chord would stay inside the scale; here one chord has a lowered note, so it came from outside."
+      ],
+      "id": "ear-borrowed-chords-10"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase of four chords starts on the home chord of a major key. Which describes it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -8,
+            -1,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "The home key changes midway",
+        "Some chords come from minor",
+        "All chords are in the key"
+      ],
+      "answer": 2,
+      "why": "Keep the home note in mind: a shaded chord that returns to it is borrowing; only a home note that moves is a new key. A lowered chord note, a darker colour in one chord, is the borrowing cue.",
+      "explanations": [
+        "The music keeps resting on one home note, so the key never changes. A darker chord is borrowing, not a new key.",
+        "No chord here uses a note outside the major scale, so nothing is borrowed.",
+        "Every chord uses only the major scale's notes, and the music keeps resting on one home note."
+      ],
+      "id": "ear-borrowed-chords-11"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase of four chords starts on the home chord of a major key. Which describes it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -2,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "The home key changes midway",
+        "Some chords come from minor",
+        "All chords are in the key"
+      ],
+      "answer": 1,
+      "why": "Keep the home note in mind: a shaded chord that returns to it is borrowing; only a home note that moves is a new key. A lowered chord note, a darker colour in one chord, is the borrowing cue.",
+      "explanations": [
+        "The music keeps resting on one home note, so the key never changes. A darker chord is borrowing, not a new key.",
+        "A chord carries a lowered note from the parallel minor, yet the music still rests on the same home note.",
+        "Every chord would stay inside the scale; here one chord has a lowered note, so it came from outside."
+      ],
+      "id": "ear-borrowed-chords-12"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 3 chords, and one is borrowed from the parallel minor. Which borrowed chord is the second chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            8
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Minor iv",
+        "Major ♭VI",
+        "Major ♭VII"
+      ],
+      "answer": 0,
+      "why": "Follow the lowest note: a fourth above home is iv, a minor sixth above is ♭VI, a whole step below is ♭VII. The first two share the lowered sixth degree; ♭VII lowers the seventh instead.",
+      "explanations": [
+        "Minor iv: root on the fourth degree, minor in quality, with the lowered sixth degree inside it.",
+        "Major ♭VI would have its root 8 semitones above home and sound major; the heard chord has another root.",
+        "Major ♭VII would have its root a whole step below home and sound major; the heard chord has another root."
+      ],
+      "id": "ear-borrowed-chords-13"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords, and one is borrowed from the parallel minor. Which borrowed chord is the third chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -4,
+            0,
+            3,
+            8
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Minor iv",
+        "Major ♭VII",
+        "Major ♭VI"
+      ],
+      "answer": 2,
+      "why": "Follow the lowest note: a fourth above home is iv, a minor sixth above is ♭VI, a whole step below is ♭VII. The first two share the lowered sixth degree; ♭VII lowers the seventh instead.",
+      "explanations": [
+        "Minor iv would have its root on the fourth degree and sound minor; the heard chord has another root.",
+        "Major ♭VII would have its root a whole step below home and sound major; the heard chord has another root.",
+        "Major ♭VI: root on the lowered sixth degree (8 semitones above home), major in quality."
+      ],
+      "id": "ear-borrowed-chords-14"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords, and one is borrowed from the parallel minor. Which borrowed chord is the second chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -2,
+            2,
+            5,
+            10
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Minor iv",
+        "Major ♭VII",
+        "Major ♭VI"
+      ],
+      "answer": 1,
+      "why": "Follow the lowest note: a fourth above home is iv, a minor sixth above is ♭VI, a whole step below is ♭VII. The first two share the lowered sixth degree; ♭VII lowers the seventh instead.",
+      "explanations": [
+        "Minor iv would have its root on the fourth degree and sound minor; the heard chord has another root.",
+        "Major ♭VII: root on the lowered seventh degree, a whole step below home, major in quality.",
+        "Major ♭VI would have its root 8 semitones above home and sound major; the heard chord has another root."
+      ],
+      "id": "ear-borrowed-chords-15"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords, and one is borrowed from the parallel minor. Which borrowed chord is the third chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -10,
+            2,
+            5,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            8
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major ♭VI",
+        "Minor iv",
+        "Major ♭VII"
+      ],
+      "answer": 1,
+      "why": "Follow the lowest note: a fourth above home is iv, a minor sixth above is ♭VI, a whole step below is ♭VII. The first two share the lowered sixth degree; ♭VII lowers the seventh instead.",
+      "explanations": [
+        "Major ♭VI would have its root 8 semitones above home and sound major; the heard chord has another root.",
+        "Minor iv: root on the fourth degree, minor in quality, with the lowered sixth degree inside it.",
+        "Major ♭VII would have its root a whole step below home and sound major; the heard chord has another root."
+      ],
+      "id": "ear-borrowed-chords-16"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 3 chords, and one is borrowed from the parallel minor. Which borrowed chord is the second chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -2,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major ♭VII",
+        "Minor iv",
+        "Major ♭VI"
+      ],
+      "answer": 0,
+      "why": "Follow the lowest note: a fourth above home is iv, a minor sixth above is ♭VI, a whole step below is ♭VII. The first two share the lowered sixth degree; ♭VII lowers the seventh instead.",
+      "explanations": [
+        "Major ♭VII: root on the lowered seventh degree, a whole step below home, major in quality.",
+        "Minor iv would have its root on the fourth degree and sound minor; the heard chord has another root.",
+        "Major ♭VI would have its root 8 semitones above home and sound major; the heard chord has another root."
+      ],
+      "id": "ear-borrowed-chords-17"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords, and one is borrowed from the parallel minor. Which borrowed chord is the third chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            8
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major ♭VI",
+        "Major ♭VII",
+        "Minor iv"
+      ],
+      "answer": 2,
+      "why": "Follow the lowest note: a fourth above home is iv, a minor sixth above is ♭VI, a whole step below is ♭VII. The first two share the lowered sixth degree; ♭VII lowers the seventh instead.",
+      "explanations": [
+        "Major ♭VI would have its root 8 semitones above home and sound major; the heard chord has another root.",
+        "Major ♭VII would have its root a whole step below home and sound major; the heard chord has another root.",
+        "Minor iv: root on the fourth degree, minor in quality, with the lowered sixth degree inside it."
+      ],
+      "id": "ear-borrowed-chords-18"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords, and one is borrowed from the parallel minor. Which borrowed chord is the second chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -4,
+            0,
+            3,
+            8
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Minor iv",
+        "Major ♭VII",
+        "Major ♭VI"
+      ],
+      "answer": 2,
+      "why": "Follow the lowest note: a fourth above home is iv, a minor sixth above is ♭VI, a whole step below is ♭VII. The first two share the lowered sixth degree; ♭VII lowers the seventh instead.",
+      "explanations": [
+        "Minor iv would have its root on the fourth degree and sound minor; the heard chord has another root.",
+        "Major ♭VII would have its root a whole step below home and sound major; the heard chord has another root.",
+        "Major ♭VI: root on the lowered sixth degree (8 semitones above home), major in quality."
+      ],
+      "id": "ear-borrowed-chords-19"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords, and one is borrowed from the parallel minor. Which borrowed chord is the third chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -10,
+            2,
+            5,
+            9
+          ],
+          [
+            -2,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Minor iv",
+        "Major ♭VII",
+        "Major ♭VI"
+      ],
+      "answer": 1,
+      "why": "Follow the lowest note: a fourth above home is iv, a minor sixth above is ♭VI, a whole step below is ♭VII. The first two share the lowered sixth degree; ♭VII lowers the seventh instead.",
+      "explanations": [
+        "Minor iv would have its root on the fourth degree and sound minor; the heard chord has another root.",
+        "Major ♭VII: root on the lowered seventh degree, a whole step below home, major in quality.",
+        "Major ♭VI would have its root 8 semitones above home and sound major; the heard chord has another root."
+      ],
+      "id": "ear-borrowed-chords-20"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 3 chords, and one is borrowed from the parallel minor. Which borrowed chord is the second chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -4,
+            0,
+            3,
+            8
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major ♭VI",
+        "Minor iv",
+        "Major ♭VII"
+      ],
+      "answer": 0,
+      "why": "Follow the lowest note: a fourth above home is iv, a minor sixth above is ♭VI, a whole step below is ♭VII. The first two share the lowered sixth degree; ♭VII lowers the seventh instead.",
+      "explanations": [
+        "Major ♭VI: root on the lowered sixth degree (8 semitones above home), major in quality.",
+        "Minor iv would have its root on the fourth degree and sound minor; the heard chord has another root.",
+        "Major ♭VII would have its root a whole step below home and sound major; the heard chord has another root."
+      ],
+      "id": "ear-borrowed-chords-21"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords, and one is borrowed from the parallel minor. Which borrowed chord is the third chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -2,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major ♭VII",
+        "Minor iv",
+        "Major ♭VI"
+      ],
+      "answer": 0,
+      "why": "Follow the lowest note: a fourth above home is iv, a minor sixth above is ♭VI, a whole step below is ♭VII. The first two share the lowered sixth degree; ♭VII lowers the seventh instead.",
+      "explanations": [
+        "Major ♭VII: root on the lowered seventh degree, a whole step below home, major in quality.",
+        "Minor iv would have its root on the fourth degree and sound minor; the heard chord has another root.",
+        "Major ♭VI would have its root 8 semitones above home and sound major; the heard chord has another root."
+      ],
+      "id": "ear-borrowed-chords-22"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords, and one is borrowed from the parallel minor. Which borrowed chord is the second chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            8
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major ♭VI",
+        "Major ♭VII",
+        "Minor iv"
+      ],
+      "answer": 2,
+      "why": "Follow the lowest note: a fourth above home is iv, a minor sixth above is ♭VI, a whole step below is ♭VII. The first two share the lowered sixth degree; ♭VII lowers the seventh instead.",
+      "explanations": [
+        "Major ♭VI would have its root 8 semitones above home and sound major; the heard chord has another root.",
+        "Major ♭VII would have its root a whole step below home and sound major; the heard chord has another root.",
+        "Minor iv: root on the fourth degree, minor in quality, with the lowered sixth degree inside it."
+      ],
+      "id": "ear-borrowed-chords-23"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords, and one is borrowed from the parallel minor. Which borrowed chord is the third chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -10,
+            2,
+            5,
+            9
+          ],
+          [
+            -4,
+            0,
+            3,
+            8
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Minor iv",
+        "Major ♭VI",
+        "Major ♭VII"
+      ],
+      "answer": 1,
+      "why": "Follow the lowest note: a fourth above home is iv, a minor sixth above is ♭VI, a whole step below is ♭VII. The first two share the lowered sixth degree; ♭VII lowers the seventh instead.",
+      "explanations": [
+        "Minor iv would have its root on the fourth degree and sound minor; the heard chord has another root.",
+        "Major ♭VI: root on the lowered sixth degree (8 semitones above home), major in quality.",
+        "Major ♭VII would have its root a whole step below home and sound major; the heard chord has another root."
+      ],
+      "id": "ear-borrowed-chords-24"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords. What is the second chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Minor vi",
+        "Major ♭VI",
+        "Major ♭VII"
+      ],
+      "answer": 0,
+      "why": "Compare the chord's root and width: ♭VI is a major chord a semitone below vi's root, so it sounds wide and bright where vi sounds soft and minor.",
+      "explanations": [
+        "Minor vi, from the key's own notes, root a major sixth (9 semitones) above home. A soft, bittersweet minor chord.",
+        "Major ♭VI would put the root one semitone lower (8 above home) and make the chord major; the heard chord is minor.",
+        "Major ♭VII is also a major chord borrowed from the parallel minor, but its root is 10 semitones above home, two higher than ♭VI. Both borrowed, so easy to swap."
+      ],
+      "id": "ear-borrowed-chords-25"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords. What is the second chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -4,
+            0,
+            3,
+            8
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Minor vi",
+        "Major ♭VII",
+        "Major ♭VI"
+      ],
+      "answer": 2,
+      "why": "Compare the chord's root and width: ♭VI is a major chord a semitone below vi's root, so it sounds wide and bright where vi sounds soft and minor.",
+      "explanations": [
+        "Minor vi would put the root one semitone higher (9 above home) and make the chord minor; the heard chord is major.",
+        "Major ♭VII is also a major chord borrowed from the parallel minor, but its root is 10 semitones above home, two higher than ♭VI. Both borrowed, so easy to swap.",
+        "Major ♭VI, borrowed from the parallel minor, root a minor sixth (8 semitones) above home. A wide, bright major chord with a darkened root."
+      ],
+      "id": "ear-borrowed-chords-26"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 3 chords. What is the second chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major ♭VI",
+        "Minor vi",
+        "Major ♭VII"
+      ],
+      "answer": 1,
+      "why": "Compare the chord's root and width: ♭VI is a major chord a semitone below vi's root, so it sounds wide and bright where vi sounds soft and minor.",
+      "explanations": [
+        "Major ♭VI would put the root one semitone lower (8 above home) and make the chord major; the heard chord is minor.",
+        "Minor vi, from the key's own notes, root a major sixth (9 semitones) above home. A soft, bittersweet minor chord.",
+        "Major ♭VII is also a major chord borrowed from the parallel minor, but its root is 10 semitones above home, two higher than ♭VI. Both borrowed, so easy to swap."
+      ],
+      "id": "ear-borrowed-chords-27"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords. What is the third chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -4,
+            0,
+            3,
+            8
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major ♭VI",
+        "Minor vi",
+        "Major ♭VII"
+      ],
+      "answer": 0,
+      "why": "Compare the chord's root and width: ♭VI is a major chord a semitone below vi's root, so it sounds wide and bright where vi sounds soft and minor.",
+      "explanations": [
+        "Major ♭VI, borrowed from the parallel minor, root a minor sixth (8 semitones) above home. A wide, bright major chord with a darkened root.",
+        "Minor vi would put the root one semitone higher (9 above home) and make the chord minor; the heard chord is major.",
+        "Major ♭VII is also a major chord borrowed from the parallel minor, but its root is 10 semitones above home, two higher than ♭VI. Both borrowed, so easy to swap."
+      ],
+      "id": "ear-borrowed-chords-28"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts and ends on home and plays 4 chords. What is the third chord, the one just before home?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major V",
+        "Major ♭VII",
+        "Major IV"
+      ],
+      "answer": 0,
+      "why": "Listen to how the last chord arrives: a lean upward into home is V's leading tone; a relaxed drop in from below with no lean is ♭VII.",
+      "explanations": [
+        "Major V, a fifth above home. It contains the leading tone, one semitone under home, which pulls up into the final chord.",
+        "Major ♭VII would arrive from a whole step below with no lean; the heard chord leans up into home.",
+        "Major IV, a fourth above home, ends with the open 'amen' sound. It has no leading tone either, but its root is a fourth above home, not a whole step below. A plagal ending."
+      ],
+      "id": "ear-borrowed-chords-37"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts and ends on home and plays 3 chords. What is the second chord, the one just before home?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -2,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major V",
+        "Major ♭VII",
+        "Major IV"
+      ],
+      "answer": 1,
+      "why": "Listen to how the last chord arrives: a lean upward into home is V's leading tone; a relaxed drop in from below with no lean is ♭VII.",
+      "explanations": [
+        "Major V would lean a semitone up into home through its leading tone; the heard chord has no such lean.",
+        "Major ♭VII, a whole step below home. It has no note a semitone below home, so the final chord arrives softly, without a pull.",
+        "Major IV, a fourth above home, ends with the open 'amen' sound. It has no leading tone either, but its root is a fourth above home, not a whole step below. A plagal ending."
+      ],
+      "id": "ear-borrowed-chords-38"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts and ends on home and plays 4 chords. What is the third chord, the one just before home?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -8,
+            -1,
+            4,
+            7
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major ♭VII",
+        "Major IV",
+        "Major V"
+      ],
+      "answer": 2,
+      "why": "Listen to how the last chord arrives: a lean upward into home is V's leading tone; a relaxed drop in from below with no lean is ♭VII.",
+      "explanations": [
+        "Major ♭VII would arrive from a whole step below with no lean; the heard chord leans up into home.",
+        "Major IV, a fourth above home, ends with the open 'amen' sound. It has no leading tone either, but its root is a fourth above home, not a whole step below. A plagal ending.",
+        "Major V, a fifth above home. It contains the leading tone, one semitone under home, which pulls up into the final chord."
+      ],
+      "id": "ear-borrowed-chords-39"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts and ends on home and plays 4 chords. What is the third chord, the one just before home?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -10,
+            2,
+            5,
+            9
+          ],
+          [
+            -2,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major ♭VII",
+        "Major V",
+        "Major IV"
+      ],
+      "answer": 0,
+      "why": "Listen to how the last chord arrives: a lean upward into home is V's leading tone; a relaxed drop in from below with no lean is ♭VII.",
+      "explanations": [
+        "Major ♭VII, a whole step below home. It has no note a semitone below home, so the final chord arrives softly, without a pull.",
+        "Major V would lean a semitone up into home through its leading tone; the heard chord has no such lean.",
+        "Major IV, a fourth above home, ends with the open 'amen' sound. It has no leading tone either, but its root is a fourth above home, not a whole step below. A plagal ending."
+      ],
+      "id": "ear-borrowed-chords-40"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts and ends on home and plays 4 chords. What is the third chord, the one just before home?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major ♭VII",
+        "Major IV",
+        "Major V"
+      ],
+      "answer": 2,
+      "why": "Listen to how the last chord arrives: a lean upward into home is V's leading tone; a relaxed drop in from below with no lean is ♭VII.",
+      "explanations": [
+        "Major ♭VII would arrive from a whole step below with no lean; the heard chord leans up into home.",
+        "Major IV, a fourth above home, ends with the open 'amen' sound. It has no leading tone either, but its root is a fourth above home, not a whole step below. A plagal ending.",
+        "Major V, a fifth above home. It contains the leading tone, one semitone under home, which pulls up into the final chord."
+      ],
+      "id": "ear-borrowed-chords-41"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts and ends on home and plays 3 chords. What is the second chord, the one just before home?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -2,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major ♭VII",
+        "Major V",
+        "Major IV"
+      ],
+      "answer": 0,
+      "why": "Listen to how the last chord arrives: a lean upward into home is V's leading tone; a relaxed drop in from below with no lean is ♭VII.",
+      "explanations": [
+        "Major ♭VII, a whole step below home. It has no note a semitone below home, so the final chord arrives softly, without a pull.",
+        "Major V would lean a semitone up into home through its leading tone; the heard chord has no such lean.",
+        "Major IV, a fourth above home, ends with the open 'amen' sound. It has no leading tone either, but its root is a fourth above home, not a whole step below. A plagal ending."
+      ],
+      "id": "ear-borrowed-chords-42"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts and ends on home and plays 4 chords. What is the third chord, the one just before home?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -8,
+            -1,
+            4,
+            7
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major ♭VII",
+        "Major V",
+        "Major IV"
+      ],
+      "answer": 1,
+      "why": "Listen to how the last chord arrives: a lean upward into home is V's leading tone; a relaxed drop in from below with no lean is ♭VII.",
+      "explanations": [
+        "Major ♭VII would arrive from a whole step below with no lean; the heard chord leans up into home.",
+        "Major V, a fifth above home. It contains the leading tone, one semitone under home, which pulls up into the final chord.",
+        "Major IV, a fourth above home, ends with the open 'amen' sound. It has no leading tone either, but its root is a fourth above home, not a whole step below. A plagal ending."
+      ],
+      "id": "ear-borrowed-chords-43"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts and ends on home and plays 4 chords. What is the third chord, the one just before home?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -10,
+            2,
+            5,
+            9
+          ],
+          [
+            -2,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major V",
+        "Major IV",
+        "Major ♭VII"
+      ],
+      "answer": 2,
+      "why": "Listen to how the last chord arrives: a lean upward into home is V's leading tone; a relaxed drop in from below with no lean is ♭VII.",
+      "explanations": [
+        "Major V would lean a semitone up into home through its leading tone; the heard chord has no such lean.",
+        "Major IV, a fourth above home, ends with the open 'amen' sound. It has no leading tone either, but its root is a fourth above home, not a whole step below. A plagal ending.",
+        "Major ♭VII, a whole step below home. It has no note a semitone below home, so the final chord arrives softly, without a pull."
+      ],
+      "id": "ear-borrowed-chords-44"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts and ends on home and plays 4 chords. What is the third chord, the one just before home?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major ♭VII",
+        "Major V",
+        "Major IV"
+      ],
+      "answer": 1,
+      "why": "Listen to how the last chord arrives: a lean upward into home is V's leading tone; a relaxed drop in from below with no lean is ♭VII.",
+      "explanations": [
+        "Major ♭VII would arrive from a whole step below with no lean; the heard chord leans up into home.",
+        "Major V, a fifth above home. It contains the leading tone, one semitone under home, which pulls up into the final chord.",
+        "Major IV, a fourth above home, ends with the open 'amen' sound. It has no leading tone either, but its root is a fourth above home, not a whole step below. A plagal ending."
+      ],
+      "id": "ear-borrowed-chords-45"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts and ends on home and plays 3 chords. What is the second chord, the one just before home?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -2,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major V",
+        "Major IV",
+        "Major ♭VII"
+      ],
+      "answer": 2,
+      "why": "Listen to how the last chord arrives: a lean upward into home is V's leading tone; a relaxed drop in from below with no lean is ♭VII.",
+      "explanations": [
+        "Major V would lean a semitone up into home through its leading tone; the heard chord has no such lean.",
+        "Major IV, a fourth above home, ends with the open 'amen' sound. It has no leading tone either, but its root is a fourth above home, not a whole step below. A plagal ending.",
+        "Major ♭VII, a whole step below home. It has no note a semitone below home, so the final chord arrives softly, without a pull."
+      ],
+      "id": "ear-borrowed-chords-46"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts and ends on home and plays 4 chords. What is the third chord, the one just before home?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -8,
+            -1,
+            4,
+            7
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major V",
+        "Major ♭VII",
+        "Major IV"
+      ],
+      "answer": 0,
+      "why": "Listen to how the last chord arrives: a lean upward into home is V's leading tone; a relaxed drop in from below with no lean is ♭VII.",
+      "explanations": [
+        "Major V, a fifth above home. It contains the leading tone, one semitone under home, which pulls up into the final chord.",
+        "Major ♭VII would arrive from a whole step below with no lean; the heard chord leans up into home.",
+        "Major IV, a fourth above home, ends with the open 'amen' sound. It has no leading tone either, but its root is a fourth above home, not a whole step below. A plagal ending."
+      ],
+      "id": "ear-borrowed-chords-47"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts and ends on home and plays 4 chords. What is the third chord, the one just before home?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -10,
+            2,
+            5,
+            9
+          ],
+          [
+            -2,
+            2,
+            5,
+            10
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major V",
+        "Major ♭VII",
+        "Major IV"
+      ],
+      "answer": 1,
+      "why": "Listen to how the last chord arrives: a lean upward into home is V's leading tone; a relaxed drop in from below with no lean is ♭VII.",
+      "explanations": [
+        "Major V would lean a semitone up into home through its leading tone; the heard chord has no such lean.",
+        "Major ♭VII, a whole step below home. It has no note a semitone below home, so the final chord arrives softly, without a pull.",
+        "Major IV, a fourth above home, ends with the open 'amen' sound. It has no leading tone either, but its root is a fourth above home, not a whole step below. A plagal ending."
+      ],
+      "id": "ear-borrowed-chords-48"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 3 chords. What is the second chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major IV",
+        "Minor iv",
+        "Minor ii"
+      ],
+      "answer": 0,
+      "why": "Listen to the third of the chord: bright and open is major IV, one note slipping down into shade is minor iv. The lowest note is the same either way.",
+      "explanations": [
+        "Major IV, built from the key's own notes. Its third is the higher one, so the chord sounds open and bright.",
+        "Minor iv would have the lower third, one semitone below the heard chord's, and sound clouded.",
+        "Minor ii also sounds minor and also leads away from home, but its root sits a whole step above home, not a fourth. It is the trap of hearing 'minor' and stopping there."
+      ],
+      "id": "ear-borrowed-chords-49"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords. What is the second chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            8
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major IV",
+        "Minor ii",
+        "Minor iv"
+      ],
+      "answer": 2,
+      "why": "Listen to the third of the chord: bright and open is major IV, one note slipping down into shade is minor iv. The lowest note is the same either way.",
+      "explanations": [
+        "Major IV would have the higher third, one semitone above the heard chord's, and sound brighter.",
+        "Minor ii also sounds minor and also leads away from home, but its root sits a whole step above home, not a fourth. It is the trap of hearing 'minor' and stopping there.",
+        "Minor iv, borrowed from the parallel minor. Its third drops a semitone, so the chord clouds over while home stays the same."
+      ],
+      "id": "ear-borrowed-chords-50"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords. What is the third chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Minor iv",
+        "Major IV",
+        "Major ♭VI"
+      ],
+      "answer": 1,
+      "why": "Listen to the third of the chord: bright and open is major IV, one note slipping down into shade is minor iv. The lowest note is the same either way.",
+      "explanations": [
+        "Minor iv would have the lower third, one semitone below the heard chord's, and sound clouded.",
+        "Major IV, built from the key's own notes. Its third is the higher one, so the chord sounds open and bright.",
+        "Major ♭VI shares two notes with minor iv (the lowered sixth degree and the home note), but it is a major chord with its root a minor third higher. Same shaded notes, different bottom."
+      ],
+      "id": "ear-borrowed-chords-51"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords. What is the third chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            8
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major IV",
+        "Minor iv",
+        "Major ♭VI"
+      ],
+      "answer": 1,
+      "why": "Listen to the third of the chord: bright and open is major IV, one note slipping down into shade is minor iv. The lowest note is the same either way.",
+      "explanations": [
+        "Major IV would have the higher third, one semitone above the heard chord's, and sound brighter.",
+        "Minor iv, borrowed from the parallel minor. Its third drops a semitone, so the chord clouds over while home stays the same.",
+        "Major ♭VI shares two notes with minor iv (the lowered sixth degree and the home note), but it is a major chord with its root a minor third higher. Same shaded notes, different bottom."
+      ],
+      "id": "ear-borrowed-chords-52"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords. What is the fourth chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major IV",
+        "Minor iv",
+        "Minor ii"
+      ],
+      "answer": 0,
+      "why": "Listen to the third of the chord: bright and open is major IV, one note slipping down into shade is minor iv. The lowest note is the same either way.",
+      "explanations": [
+        "Major IV, built from the key's own notes. Its third is the higher one, so the chord sounds open and bright.",
+        "Minor iv would have the lower third, one semitone below the heard chord's, and sound clouded.",
+        "Minor ii also sounds minor and also leads away from home, but its root sits a whole step above home, not a fourth. It is the trap of hearing 'minor' and stopping there."
+      ],
+      "id": "ear-borrowed-chords-53"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords. What is the second chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            8
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major IV",
+        "Minor ii",
+        "Minor iv"
+      ],
+      "answer": 2,
+      "why": "Listen to the third of the chord: bright and open is major IV, one note slipping down into shade is minor iv. The lowest note is the same either way.",
+      "explanations": [
+        "Major IV would have the higher third, one semitone above the heard chord's, and sound brighter.",
+        "Minor ii also sounds minor and also leads away from home, but its root sits a whole step above home, not a fourth. It is the trap of hearing 'minor' and stopping there.",
+        "Minor iv, borrowed from the parallel minor. Its third drops a semitone, so the chord clouds over while home stays the same."
+      ],
+      "id": "ear-borrowed-chords-54"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 3 chords. What is the second chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Minor iv",
+        "Major ♭VI",
+        "Major IV"
+      ],
+      "answer": 2,
+      "why": "Listen to the third of the chord: bright and open is major IV, one note slipping down into shade is minor iv. The lowest note is the same either way.",
+      "explanations": [
+        "Minor iv would have the lower third, one semitone below the heard chord's, and sound clouded.",
+        "Major ♭VI shares two notes with minor iv (the lowered sixth degree and the home note), but it is a major chord with its root a minor third higher. Same shaded notes, different bottom.",
+        "Major IV, built from the key's own notes. Its third is the higher one, so the chord sounds open and bright."
+      ],
+      "id": "ear-borrowed-chords-55"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords. What is the second chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            8
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major IV",
+        "Minor iv",
+        "Major ♭VI"
+      ],
+      "answer": 1,
+      "why": "Listen to the third of the chord: bright and open is major IV, one note slipping down into shade is minor iv. The lowest note is the same either way.",
+      "explanations": [
+        "Major IV would have the higher third, one semitone above the heard chord's, and sound brighter.",
+        "Minor iv, borrowed from the parallel minor. Its third drops a semitone, so the chord clouds over while home stays the same.",
+        "Major ♭VI shares two notes with minor iv (the lowered sixth degree and the home note), but it is a major chord with its root a minor third higher. Same shaded notes, different bottom."
+      ],
+      "id": "ear-borrowed-chords-56"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords. What is the third chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major IV",
+        "Minor iv",
+        "Minor ii"
+      ],
+      "answer": 0,
+      "why": "Listen to the third of the chord: bright and open is major IV, one note slipping down into shade is minor iv. The lowest note is the same either way.",
+      "explanations": [
+        "Major IV, built from the key's own notes. Its third is the higher one, so the chord sounds open and bright.",
+        "Minor iv would have the lower third, one semitone below the heard chord's, and sound clouded.",
+        "Minor ii also sounds minor and also leads away from home, but its root sits a whole step above home, not a fourth. It is the trap of hearing 'minor' and stopping there."
+      ],
+      "id": "ear-borrowed-chords-57"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords. What is the third chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            8
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Minor iv",
+        "Major IV",
+        "Minor ii"
+      ],
+      "answer": 0,
+      "why": "Listen to the third of the chord: bright and open is major IV, one note slipping down into shade is minor iv. The lowest note is the same either way.",
+      "explanations": [
+        "Minor iv, borrowed from the parallel minor. Its third drops a semitone, so the chord clouds over while home stays the same.",
+        "Major IV would have the higher third, one semitone above the heard chord's, and sound brighter.",
+        "Minor ii also sounds minor and also leads away from home, but its root sits a whole step above home, not a fourth. It is the trap of hearing 'minor' and stopping there."
+      ],
+      "id": "ear-borrowed-chords-58"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords. What is the fourth chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Minor iv",
+        "Major ♭VI",
+        "Major IV"
+      ],
+      "answer": 2,
+      "why": "Listen to the third of the chord: bright and open is major IV, one note slipping down into shade is minor iv. The lowest note is the same either way.",
+      "explanations": [
+        "Minor iv would have the lower third, one semitone below the heard chord's, and sound clouded.",
+        "Major ♭VI shares two notes with minor iv (the lowered sixth degree and the home note), but it is a major chord with its root a minor third higher. Same shaded notes, different bottom.",
+        "Major IV, built from the key's own notes. Its third is the higher one, so the chord sounds open and bright."
+      ],
+      "id": "ear-borrowed-chords-59"
+    },
+    {
+      "type": "mcq",
+      "q": "A phrase in a major key starts on home and plays 4 chords. What is the second chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            8
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.1
+      },
+      "options": [
+        "Major IV",
+        "Minor iv",
+        "Major ♭VI"
+      ],
+      "answer": 1,
+      "why": "Listen to the third of the chord: bright and open is major IV, one note slipping down into shade is minor iv. The lowest note is the same either way.",
+      "explanations": [
+        "Major IV would have the higher third, one semitone above the heard chord's, and sound brighter.",
+        "Minor iv, borrowed from the parallel minor. Its third drops a semitone, so the chord clouds over while home stays the same.",
+        "Major ♭VI shares two notes with minor iv (the lowered sixth degree and the home note), but it is a major chord with its root a minor third higher. Same shaded notes, different bottom."
+      ],
+      "id": "ear-borrowed-chords-60"
+    }
+  ]
+}

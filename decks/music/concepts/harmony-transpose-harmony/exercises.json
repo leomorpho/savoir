@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "dh_transpose",
+    "ch_nashville"
+  ],
+  "mistake": "Transposition means keeping the old chord letters.",
+  "animation_todo": "Choose C, D or G as tonic; move a set of degree labels to their new roots without changing quality.",
+  "exercises": [
+    {
+      "id": "harmony-transpose-harmony-1",
+      "type": "qa",
+      "q": "Transpose ii from C major to D major.",
+      "a": "Em. Degree two of D major is E, and ii is minor.",
+      "why": "Transposing keeps the minor quality of ii while moving its root to E."
+    },
+    {
+      "id": "harmony-transpose-harmony-2",
+      "type": "qa",
+      "q": "A harmonic plan uses I and vi. What are those chords in G major?",
+      "a": "G major and E minor.",
+      "why": "Degrees one and six of G major are G and E."
+    },
+    {
+      "id": "harmony-transpose-harmony-3",
+      "type": "qa",
+      "q": "Transpose IV from G major to A major.",
+      "a": "D major.",
+      "why": "The fourth degree moves from C to D while the chord stays major."
+    }
+  ]
+}

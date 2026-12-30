@@ -1,0 +1,322 @@
+{
+  "format": "text/1",
+  "sources": [
+    "epc_dict_four"
+  ],
+  "mistake": "Matching first and last chords proves the whole transcription matches.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating dictate the middle of a four-chord phrase. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "qa",
+      "q": "A low note names home in a major key, then four different chords play. Write the Roman numerals in the order heard.",
+      "audio": {
+        "notes": [
+          [
+            -12
+          ],
+          [
+            -10,
+            5,
+            9,
+            14
+          ],
+          [
+            -17,
+            7,
+            11,
+            14
+          ],
+          [
+            -12,
+            7,
+            12,
+            16
+          ],
+          [
+            -15,
+            9,
+            12,
+            16
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.1
+      },
+      "why": "Name the bass degrees first, then give each its chord: 1 I, 2 ii, 3 iii, 4 IV, 5 V, 6 vi.",
+      "id": "ear-dictation-four-inner-1",
+      "a": "ii → V → I → vi"
+    },
+    {
+      "type": "qa",
+      "q": "A low note names home in a major key, then four different chords play. Write the Roman numerals in the order heard.",
+      "audio": {
+        "notes": [
+          [
+            -12
+          ],
+          [
+            -15,
+            4,
+            9,
+            12
+          ],
+          [
+            -10,
+            5,
+            9,
+            14
+          ],
+          [
+            -17,
+            7,
+            11,
+            14
+          ],
+          [
+            -12,
+            7,
+            12,
+            16
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.75,
+        "gap": 0.1
+      },
+      "why": "Name the bass degrees first, then give each its chord: 1 I, 2 ii, 3 iii, 4 IV, 5 V, 6 vi.",
+      "id": "ear-dictation-four-inner-2",
+      "a": "vi → ii → V → I"
+    },
+    {
+      "type": "qa",
+      "q": "A low note names home in a major key, then four different chords play. Write the Roman numerals in the order heard.",
+      "audio": {
+        "notes": [
+          [
+            -12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -3,
+            4,
+            9,
+            12
+          ],
+          [
+            -8,
+            4,
+            7,
+            11
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.85,
+        "gap": 0.14
+      },
+      "why": "Name the bass degrees first, then give each its chord: 1 I, 2 ii, 3 iii, 4 IV, 5 V, 6 vi.",
+      "id": "ear-dictation-four-inner-3",
+      "a": "V → vi → iii → IV"
+    },
+    {
+      "type": "mcq",
+      "q": "A low note names home in a major key, then four chords follow. Which Roman numerals did those chords play?",
+      "audio": {
+        "notes": [
+          [
+            -12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -3,
+            4,
+            9,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.1
+      },
+      "options": [
+        "V–I–vi–IV",
+        "I–V–vi–IV",
+        "I–V–IV–vi",
+        "I–V–V–IV"
+      ],
+      "answer": 1,
+      "why": "Follow the bass: it names each chord's root. Where two options differ, the bass at that position decides.",
+      "explanations": [
+        "V–I–vi–IV would have V (bass on 5) as chord 1; the chord played there is I (bass on 1). Same chords in a different order.",
+        "I–V–vi–IV: bass on degrees 1, 5, 6, 4, matching the bass heard.",
+        "I–V–IV–vi would have IV (bass on 4) as chord 3; the chord played there is vi (bass on 6). Same chords in a different order.",
+        "I–V–V–IV would have V (bass on 5) as chord 3; the chord played there is vi (bass on 6)."
+      ],
+      "id": "ear-dictation-four-inner-4"
+    },
+    {
+      "type": "mcq",
+      "q": "A low note names home in a major key, then four chords follow. Which Roman numerals did those chords play?",
+      "audio": {
+        "notes": [
+          [
+            -12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -3,
+            4,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.75,
+        "gap": 0.1
+      },
+      "options": [
+        "IV–I–vi–V",
+        "I–I–vi–V",
+        "I–IV–V–vi",
+        "I–IV–vi–V"
+      ],
+      "answer": 3,
+      "why": "Follow the bass: it names each chord's root. Where two options differ, the bass at that position decides.",
+      "explanations": [
+        "IV–I–vi–V would have IV (bass on 4) as chord 1; the chord played there is I (bass on 1). Same chords in a different order.",
+        "I–I–vi–V would have I (bass on 1) as chord 2; the chord played there is IV (bass on 4).",
+        "I–IV–V–vi would have V (bass on 5) as chord 3; the chord played there is vi (bass on 6). Same chords in a different order.",
+        "I–IV–vi–V: bass on degrees 1, 4, 6, 5, matching the bass heard."
+      ],
+      "id": "ear-dictation-four-inner-5"
+    },
+    {
+      "type": "mcq",
+      "q": "A low note names home in a major key, then four chords follow. Which Roman numerals did those chords play?",
+      "audio": {
+        "notes": [
+          [
+            -12
+          ],
+          [
+            -3,
+            4,
+            9,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.85,
+        "gap": 0.14
+      },
+      "options": [
+        "vi–IV–I–V",
+        "vi–IV–vi–V",
+        "vi–I–IV–V",
+        "IV–vi–I–V"
+      ],
+      "answer": 0,
+      "why": "Follow the bass: it names each chord's root. Where two options differ, the bass at that position decides.",
+      "explanations": [
+        "vi–IV–I–V: bass on degrees 6, 4, 1, 5, matching the bass heard.",
+        "vi–IV–vi–V would have vi (bass on 6) as chord 3; the chord played there is I (bass on 1).",
+        "vi–I–IV–V would have I (bass on 1) as chord 2; the chord played there is IV (bass on 4). Same chords in a different order.",
+        "IV–vi–I–V would have IV (bass on 4) as chord 1; the chord played there is vi (bass on 6). Same chords in a different order."
+      ],
+      "id": "ear-dictation-four-inner-6"
+    }
+  ]
+}

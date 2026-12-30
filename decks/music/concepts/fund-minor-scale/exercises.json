@@ -1,0 +1,39 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sk_natural_minor"
+  ],
+  "mistake": "Starting a major-scale fingering on a different tonic can change its scale pattern and tonal center.",
+  "animation_todo": "Build A natural minor and compare its step pattern with A major, highlighting lowered 3, 6 and 7.",
+  "exercises": [
+    {
+      "id": "fund-minor-scale-1",
+      "type": "mcq",
+      "q": "Natural minor follows W H W W H W W: whole and half steps. Which list gives A natural minor?",
+      "options": [
+        "A B C D E F G",
+        "A B C♯ D E F♯ G♯"
+      ],
+      "answer": 0,
+      "why": "A natural minor uses the white keys from A to the next A."
+    },
+    {
+      "id": "fund-minor-scale-2",
+      "type": "mcq",
+      "q": "Compare C major (C D E F G A B) with C natural minor (C D E♭ F G A♭ B♭). Which numbered notes are lower?",
+      "options": [
+        "3, 6 and 7",
+        "3 and 7 only"
+      ],
+      "answer": 0,
+      "why": "Count from C as 1. Each flat sign (♭) here lowers the note by one semitone, one keyboard step."
+    },
+    {
+      "id": "fund-minor-scale-3",
+      "type": "qa",
+      "q": "C natural minor starts C D E♭ F G A♭. How many semitones (keyboard steps) above C is its sixth note, A♭?",
+      "why": "Add the five gaps: 2 + 1 + 2 + 2 + 1 = 8 semitones.",
+      "a": "8 semitones"
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "format": "text/1",
+  "sources": [
+    "emr_dictation_short",
+    "emr_dictation_long",
+    "emr_match_rhythm"
+  ],
+  "mistake": "A silent beat can be omitted from a transcription.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating dictate rhythm cells. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "qa",
+      "q": "A rhythm plays after a four-tick count-in, one cell per beat, twice through. Put the cells in the order you hear them.",
+      "audio": "_music_e03_ds_01.mp3",
+      "why": "The silent beat still takes a place: keep tapping through it. Four fast notes are twice as dense as two even notes.",
+      "id": "ear-rhythm-dictation-1",
+      "a": "one note → two even notes → silence → four fast notes"
+    },
+    {
+      "type": "qa",
+      "q": "A rhythm plays after a four-tick count-in, one cell per beat, twice through. Put the cells in the order you hear them.",
+      "audio": "_music_e03_ds_02.mp3",
+      "why": "The silent beat still takes a place: keep tapping through it. Four fast notes are twice as dense as two even notes.",
+      "id": "ear-rhythm-dictation-2",
+      "a": "two even notes → silence → one note → four fast notes"
+    },
+    {
+      "type": "qa",
+      "q": "A rhythm plays after a four-tick count-in, one cell per beat, twice through. Put the cells in the order you hear them.",
+      "audio": "_music_e03_ds_03.mp3",
+      "why": "The silent beat still takes a place: keep tapping through it. Four fast notes are twice as dense as two even notes.",
+      "id": "ear-rhythm-dictation-3",
+      "a": "four fast notes → one note → two even notes → silence"
+    },
+    {
+      "type": "qa",
+      "q": "A rhythm plays after a four-tick count-in, one cell per beat, twice through. Put the cells in the order you hear them.",
+      "audio": "_music_e03_ds_04.mp3",
+      "why": "The silent beat still takes a place: keep tapping through it. Four fast notes are twice as dense as two even notes.",
+      "id": "ear-rhythm-dictation-4",
+      "a": "silence → four fast notes → two even notes → one note"
+    },
+    {
+      "type": "qa",
+      "q": "A rhythm plays after a four-tick count-in, one cell per beat, twice through. Put the cells in the order you hear them.",
+      "audio": "_music_e03_ds_05.mp3",
+      "why": "The silent beat still takes a place: keep tapping through it. A three-note cell has one slower note and two fast ones: ask whether the slower note starts the beat or ends it.",
+      "id": "ear-rhythm-dictation-5",
+      "a": "one note → a slower note, then two fast → two even notes → silence"
+    },
+    {
+      "type": "qa",
+      "q": "A rhythm plays after a four-tick count-in, one cell per beat, twice through. Put the cells in the order you hear them.",
+      "audio": "_music_e03_ds_06.mp3",
+      "why": "The silent beat still takes a place: keep tapping through it. A three-note cell has one slower note and two fast ones: ask whether the slower note starts the beat or ends it.",
+      "id": "ear-rhythm-dictation-6",
+      "a": "two fast notes, then a slower one → one note → silence → two even notes"
+    },
+    {
+      "type": "qa",
+      "q": "A rhythm plays after a four-tick count-in, one cell per beat, twice through. Put the cells in the order you hear them.",
+      "audio": "_music_e03_ds_07.mp3",
+      "why": "Silence then one note sounds only in the second half of its beat, so the first half is empty. Four fast notes are twice as dense as two even notes.",
+      "id": "ear-rhythm-dictation-7",
+      "a": "two even notes → silence, then one note → one note → four fast notes"
+    },
+    {
+      "type": "qa",
+      "q": "A rhythm plays after a four-tick count-in, one cell per beat, twice through. Put the cells in the order you hear them.",
+      "audio": "_music_e03_ds_08.mp3",
+      "why": "Tell the two three-note cells apart by where the slower note sits: first in one, last in the other.",
+      "id": "ear-rhythm-dictation-8",
+      "a": "a slower note, then two fast → two even notes → two fast notes, then a slower one → one note"
+    },
+    {
+      "type": "qa",
+      "q": "A rhythm plays after a four-tick count-in, one cell per beat, twice through. Put the cells in the order you hear them.",
+      "audio": "_music_e03_ds_09.mp3",
+      "why": "A three-note cell has one slower note and two fast ones: ask whether the slower note starts the beat or ends it. Silence then one note sounds only in the second half of its beat, so the first half is empty.",
+      "id": "ear-rhythm-dictation-9",
+      "a": "silence, then one note → one note → two fast notes, then a slower one → two even notes"
+    },
+    {
+      "type": "qa",
+      "q": "A rhythm plays after a four-tick count-in, one cell per beat, twice through. Put the cells in the order you hear them.",
+      "audio": "_music_e03_ds_10.mp3",
+      "why": "The silent beat still takes a place: keep tapping through it. A three-note cell has one slower note and two fast ones: ask whether the slower note starts the beat or ends it.",
+      "id": "ear-rhythm-dictation-10",
+      "a": "silence → a slower note, then two fast → one note → silence, then one note"
+    },
+    {
+      "type": "qa",
+      "q": "A rhythm plays after a four-tick count-in, one cell per beat, twice through. Put the cells in the order you hear them.",
+      "audio": "_music_e03_dl_01.mp3",
+      "why": "A three-note cell has one slower note and two fast ones: ask whether the slower note starts the beat or ends it. Silence then one note sounds only in the second half of its beat, so the first half is empty.",
+      "id": "ear-rhythm-dictation-11",
+      "a": "four fast notes → two fast notes, then a slower one → one note → silence, then one note → two even notes"
+    },
+    {
+      "type": "qa",
+      "q": "A rhythm plays after a four-tick count-in, one cell per beat, twice through. Put the cells in the order you hear them.",
+      "audio": "_music_e03_dl_02.mp3",
+      "why": "The silent beat still takes a place: keep tapping through it. A three-note cell has one slower note and two fast ones: ask whether the slower note starts the beat or ends it.",
+      "id": "ear-rhythm-dictation-12",
+      "a": "a slower note, then two fast → silence → silence, then one note → two even notes → one note"
+    },
+    {
+      "type": "qa",
+      "q": "A rhythm plays after a four-tick count-in, one cell per beat, twice through. Put the cells in the order you hear them.",
+      "audio": "_music_e03_dl_03.mp3",
+      "why": "The silent beat still takes a place: keep tapping through it. Tell the two three-note cells apart by where the slower note sits: first in one, last in the other.",
+      "id": "ear-rhythm-dictation-13",
+      "a": "one note → two fast notes, then a slower one → two even notes → silence, then one note → silence → a slower note, then two fast"
+    },
+    {
+      "type": "qa",
+      "q": "A rhythm plays after a four-tick count-in, one cell per beat, twice through. Put the cells in the order you hear them.",
+      "audio": "_music_e03_dl_04.mp3",
+      "why": "The silent beat still takes a place: keep tapping through it. Tell the two three-note cells apart by where the slower note sits: first in one, last in the other.",
+      "id": "ear-rhythm-dictation-14",
+      "a": "silence, then one note → a slower note, then two fast → four fast notes → two fast notes, then a slower one → one note → silence"
+    },
+    {
+      "type": "qa",
+      "q": "A rhythm plays after a four-tick count-in, one cell per beat, twice through. Put the cells in the order you hear them.",
+      "audio": "_music_e03_dl_05.mp3",
+      "why": "The silent beat still takes a place: keep tapping through it. Tell the two three-note cells apart by where the slower note sits: first in one, last in the other.",
+      "id": "ear-rhythm-dictation-15",
+      "a": "two even notes → silence → two fast notes, then a slower one → one note → a slower note, then two fast → silence, then one note"
+    },
+    {
+      "type": "qa",
+      "q": "A rhythm plays after a four-tick count-in, one cell per beat, twice through. Put the cells in the order you hear them.",
+      "audio": "_music_e03_dl_06.mp3",
+      "why": "The silent beat still takes a place: keep tapping through it. Tell the two three-note cells apart by where the slower note sits: first in one, last in the other.",
+      "id": "ear-rhythm-dictation-16",
+      "a": "two fast notes, then a slower one → four fast notes → silence → two even notes → silence, then one note → one note → a slower note, then two fast"
+    },
+    {
+      "type": "qa",
+      "q": "A rhythm plays after a four-tick count-in, one cell per beat, twice through. Put the cells in the order you hear them.",
+      "audio": "_music_e03_dl_07.mp3",
+      "why": "The silent beat still takes a place: keep tapping through it. Tell the two three-note cells apart by where the slower note sits: first in one, last in the other.",
+      "id": "ear-rhythm-dictation-17",
+      "a": "silence → silence, then one note → four fast notes → a slower note, then two fast → one note → two fast notes, then a slower one → two even notes"
+    },
+    {
+      "type": "qa",
+      "q": "A rhythm plays after a four-tick count-in, one cell per beat, twice through. Put the cells in the order you hear them.",
+      "audio": "_music_e03_dl_08.mp3",
+      "why": "The silent beat still takes a place: keep tapping through it. Tell the two three-note cells apart by where the slower note sits: first in one, last in the other.",
+      "id": "ear-rhythm-dictation-18",
+      "a": "a slower note, then two fast → one note → silence, then one note → two even notes → two fast notes, then a slower one → four fast notes → silence"
+    },
+    {
+      "type": "mcq",
+      "q": "A one-bar rhythm plays twice after a four-tick count-in, over a steady soft tick. Which description matches it?",
+      "audio": "_music_e03_mr_01.mp3",
+      "options": [
+        "quarter, two eighths, quarter, quarter",
+        "quarter, quarter, quarter, quarter",
+        "quarter, four sixteenths, quarter, quarter",
+        "quarter, two eighths, quarter rest, quarter"
+      ],
+      "answer": 0,
+      "why": "Find the beat first, then ask how many sounds each beat holds and whether any beat is silent.",
+      "explanations": [
+        "Matches: quarter, two eighths, quarter, quarter; 5 sounds across the four beats.",
+        "On beat 2 this reads 'quarter', but the recording has 'two eighths'.",
+        "On beat 2 this reads 'four sixteenths', but the recording has 'two eighths'.",
+        "On beat 3 this reads 'quarter rest', but the recording has 'quarter'."
+      ],
+      "id": "ear-rhythm-dictation-19"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the rhythm over the soft tick. Which description fits what is played?",
+      "audio": "_music_e03_mr_02.mp3",
+      "options": [
+        "two eighths, two eighths, quarter, quarter",
+        "two eighths, two eighths, quarter, quarter rest",
+        "two eighths, two eighths, two eighths, quarter rest",
+        "four sixteenths, two eighths, quarter, quarter rest"
+      ],
+      "answer": 1,
+      "why": "Find the beat first, then ask how many sounds each beat holds and whether any beat is silent.",
+      "explanations": [
+        "On beat 4 this reads 'quarter', but the recording has 'quarter rest'.",
+        "Matches: two eighths, two eighths, quarter, quarter rest; 5 sounds across the four beats.",
+        "On beat 3 this reads 'two eighths', but the recording has 'quarter'.",
+        "On beat 1 this reads 'four sixteenths', but the recording has 'two eighths'."
+      ],
+      "id": "ear-rhythm-dictation-20"
+    },
+    {
+      "type": "mcq",
+      "q": "A one-bar rhythm plays twice after a four-tick count-in, over a steady soft tick. Which description matches it?",
+      "audio": "_music_e03_mr_04.mp3",
+      "options": [
+        "two eighths, quarter, two eighths, quarter",
+        "eighth, two sixteenths, quarter, two eighths, quarter",
+        "four sixteenths, quarter, quarter, quarter",
+        "four sixteenths, quarter, two eighths, quarter"
+      ],
+      "answer": 3,
+      "why": "Find the beat first, then ask how many sounds each beat holds and whether any beat is silent.",
+      "explanations": [
+        "On beat 1 this reads 'two eighths', but the recording has 'four sixteenths'.",
+        "On beat 1 this reads 'eighth, two sixteenths', but the recording has 'four sixteenths'.",
+        "On beat 3 this reads 'quarter', but the recording has 'two eighths'.",
+        "Matches: four sixteenths, quarter, two eighths, quarter; 8 sounds across the four beats."
+      ],
+      "id": "ear-rhythm-dictation-21"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the rhythm over the soft tick. Which description fits what is played?",
+      "audio": "_music_e03_mr_05.mp3",
+      "options": [
+        "quarter, eighth, two sixteenths, quarter, two sixteenths, eighth",
+        "quarter, two sixteenths, eighth, quarter, two sixteenths, eighth",
+        "quarter, eighth, two sixteenths, quarter, eighth, two sixteenths",
+        "quarter, two eighths, quarter, two sixteenths, eighth"
+      ],
+      "answer": 0,
+      "why": "Find the beat first, then ask how many sounds each beat holds and whether any beat is silent.",
+      "explanations": [
+        "Matches: quarter, eighth, two sixteenths, quarter, two sixteenths, eighth; 8 sounds across the four beats.",
+        "On beat 2 this reads 'two sixteenths, eighth', but the recording has 'eighth, two sixteenths'.",
+        "On beat 4 this reads 'eighth, two sixteenths', but the recording has 'two sixteenths, eighth'.",
+        "On beat 2 this reads 'two eighths', but the recording has 'eighth, two sixteenths'."
+      ],
+      "id": "ear-rhythm-dictation-22"
+    },
+    {
+      "type": "mcq",
+      "q": "A one-bar rhythm plays twice after a four-tick count-in, over a steady soft tick. Which description matches it?",
+      "audio": "_music_e03_mr_07.mp3",
+      "options": [
+        "half, quarter, quarter",
+        "quarter, quarter, quarter, quarter",
+        "dotted quarter, eighth, quarter, quarter",
+        "dotted quarter, eighth, quarter, two eighths"
+      ],
+      "answer": 2,
+      "why": "Find the beat first, then ask how many sounds each beat holds and whether any beat is silent.",
+      "explanations": [
+        "On beat 1 this reads 'half', but the recording has 'dotted quarter, eighth'.",
+        "On beat 1 this reads 'quarter', but the recording has 'dotted quarter, eighth'.",
+        "Matches: dotted quarter, eighth, quarter, quarter; 4 sounds across the four beats.",
+        "On beat 4 this reads 'two eighths', but the recording has 'quarter'."
+      ],
+      "id": "ear-rhythm-dictation-23"
+    }
+  ]
+}

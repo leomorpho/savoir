@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "mistake": "Any dissonance moving downward is a suspension.",
+  "animation_todo": "Hold F across an F-to-C chord change, then resolve to E. Toggle preparation, a fresh attack and upward resolution separately.",
+  "sources": [
+    "ml2_suspension"
+  ],
+  "exercises": [
+    {
+      "id": "comp-suspension-1",
+      "type": "mcq",
+      "q": "F fits an F chord, is held over C major, then falls to E. Which stage makes the tension?",
+      "why": "F becomes dissonant only when the harmony changes beneath the held note; its earlier consonance prepares that event.",
+      "options": [
+        "The original F fitting the first chord.",
+        "Holding F while the harmony changes to C major.",
+        "The final E fitting the C-major triad."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "comp-suspension-2",
+      "type": "qa",
+      "q": "A draft attacks F only after the C chord arrives. Does it meet a prepared-suspension brief?",
+      "a": "No. It lacks the preparation and hold from the old harmony.",
+      "why": "A fresh attack after the change cannot supply the required hold from the preceding harmony."
+    },
+    {
+      "id": "comp-suspension-3",
+      "type": "qa",
+      "q": "What distinguishes a retardation in this teaching convention?",
+      "a": "The prepared held note resolves upward by step instead of downward.",
+      "why": "Both figures delay a prepared note’s resolution; the downward or upward departure distinguishes these names."
+    }
+  ],
+  "source_exercises": [
+    "susp-audio",
+    "susp-ret",
+    "susp-stages",
+    "susp-effect",
+    "susp-vs-app"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "format": "text/1",
+  "mistake": "Copying the same audio file creates the same effect as a new performance.",
+  "animation_todo": "Compare one line, an exact aligned copy, a separately performed double and a different harmony line. Display pitch and timing paths rather than claiming all are counterpoint.",
+  "sources": [
+    "ta_doubling",
+    "ta_vocal_doubling",
+    "ta_harmony_vocals",
+    "ta2_inst_color"
+  ],
+  "exercises": [
+    {
+      "id": "comp-doubling-color-1",
+      "type": "mcq",
+      "q": "Two instruments play the same rhythm and notes an octave apart. Is this an independent countermelody?",
+      "why": "Octave separation alters weight and color, but copying all notes and rhythms leaves only one melodic path.",
+      "options": [
+        "Yes; an octave difference always creates independence.",
+        "No. It is octave doubling.",
+        "Yes; any second instrument is a countermelody."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "comp-doubling-color-2",
+      "type": "qa",
+      "q": "A brief requests a separately performed vocal double. A perfectly aligned copy is supplied. What fails?",
+      "a": "There is no second performance.",
+      "why": "A duplicate contains exactly the same timing and pitch details; a new performance supplies the small differences sought by the brief."
+    },
+    {
+      "id": "comp-doubling-color-3",
+      "type": "qa",
+      "q": "How does a harmony vocal differ from a unison double?",
+      "a": "It supplies different pitches, often following the lead’s words and rhythm, instead of the same pitch line.",
+      "why": "Harmony adds a different pitch path even when the words and attack rhythm match; unison doubling reinforces the existing one."
+    }
+  ],
+  "source_exercises": [
+    "dg-aud",
+    "dg-staff",
+    "dg-eff",
+    "dg-qa",
+    "vd-copy",
+    "vd-qa",
+    "hv-aud",
+    "hv-apply",
+    "ic-bright",
+    "ic-match",
+    "ic-effect"
+  ]
+}

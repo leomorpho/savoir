@@ -1,0 +1,745 @@
+{
+  "format": "text/1",
+  "sources": [
+    "emo_locrian"
+  ],
+  "mistake": "Every scale with a lowered second is Phrygian.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear locrian. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Which mode is played?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            8
+          ],
+          [
+            10
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.08
+      },
+      "options": [
+        "Locrian",
+        "Phrygian",
+        "Aeolian"
+      ],
+      "answer": 0,
+      "why": "The 5th note is a tritone from home, so there is no stable fifth to rest on and home itself feels unsettled.",
+      "explanations": [
+        "Locrian: minor with a lowered 2nd and a lowered 5th: 1 and 6 semitones above home.",
+        "Phrygian: its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). One note off.",
+        "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1); its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). Two notes off."
+      ],
+      "id": "ear-scale-locrian-1"
+    },
+    {
+      "type": "mcq",
+      "q": "A mode is played, starting and ending on its home note. Which one is it?",
+      "audio": {
+        "notes": [
+          [
+            12
+          ],
+          [
+            10
+          ],
+          [
+            8
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "D3",
+          "max": "B4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.08
+      },
+      "options": [
+        "Aeolian",
+        "Phrygian",
+        "Locrian"
+      ],
+      "answer": 1,
+      "why": "The first step up is a half step, tight and dark, and the 5th is still a perfect fifth: that pairing is Phrygian.",
+      "explanations": [
+        "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1). One note off.",
+        "Phrygian: minor with a lowered 2nd: a minor 2nd (1 semitone) right above home.",
+        "Locrian: its 5th note is a lowered 5th (6 semitones above home) where the scale played has a perfect 5th (7). One note off."
+      ],
+      "id": "ear-scale-locrian-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Which mode do you hear?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            1
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            6
+          ],
+          [
+            5
+          ],
+          [
+            8
+          ],
+          [
+            6
+          ],
+          [
+            10
+          ],
+          [
+            8
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.4,
+        "gap": 0.05
+      },
+      "options": [
+        "Phrygian",
+        "Aeolian",
+        "Locrian"
+      ],
+      "answer": 2,
+      "why": "The 5th note is a tritone from home, so there is no stable fifth to rest on and home itself feels unsettled.",
+      "explanations": [
+        "Phrygian: its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). One note off.",
+        "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1); its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). Two notes off.",
+        "Locrian: minor with a lowered 2nd and a lowered 5th: 1 and 6 semitones above home."
+      ],
+      "id": "ear-scale-locrian-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the notes in order. Which mode is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            10
+          ],
+          [
+            12
+          ],
+          [
+            10
+          ],
+          [
+            8
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "E3",
+          "max": "A4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.38,
+        "gap": 0.04
+      },
+      "options": [
+        "Phrygian",
+        "Aeolian",
+        "Locrian"
+      ],
+      "answer": 1,
+      "why": "A minor 3rd, a whole-step 2nd and a perfect 5th: no half step above home and a stable 5th, unlike Phrygian or Locrian.",
+      "explanations": [
+        "Phrygian: its 2nd note is a minor 2nd (1 semitone above home) where the scale played has a major 2nd (2). One note off.",
+        "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones).",
+        "Locrian: its 2nd note is a minor 2nd (1 semitone above home) where the scale played has a major 2nd (2); its 5th note is a lowered 5th (6 semitones above home) where the scale played has a perfect 5th (7). Two notes off."
+      ],
+      "id": "ear-scale-locrian-4"
+    },
+    {
+      "type": "mcq",
+      "q": "Which mode is this?",
+      "audio": {
+        "notes": [
+          [
+            12
+          ],
+          [
+            10
+          ],
+          [
+            8
+          ],
+          [
+            6
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.08
+      },
+      "options": [
+        "Phrygian",
+        "Aeolian",
+        "Locrian"
+      ],
+      "answer": 2,
+      "why": "The 5th note is a tritone from home, so there is no stable fifth to rest on and home itself feels unsettled.",
+      "explanations": [
+        "Phrygian: its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). One note off.",
+        "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1); its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). Two notes off.",
+        "Locrian: minor with a lowered 2nd and a lowered 5th: 1 and 6 semitones above home."
+      ],
+      "id": "ear-scale-locrian-5"
+    },
+    {
+      "type": "mcq",
+      "q": "The notes of a mode are played one after another. Which mode?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            1
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            8
+          ],
+          [
+            7
+          ],
+          [
+            10
+          ],
+          [
+            8
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.4,
+        "gap": 0.05
+      },
+      "options": [
+        "Phrygian",
+        "Aeolian",
+        "Locrian"
+      ],
+      "answer": 0,
+      "why": "The first step up is a half step, tight and dark, and the 5th is still a perfect fifth: that pairing is Phrygian.",
+      "explanations": [
+        "Phrygian: minor with a lowered 2nd: a minor 2nd (1 semitone) right above home.",
+        "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1). One note off.",
+        "Locrian: its 5th note is a lowered 5th (6 semitones above home) where the scale played has a perfect 5th (7). One note off."
+      ],
+      "id": "ear-scale-locrian-6"
+    },
+    {
+      "type": "mcq",
+      "q": "Which mode is played?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            8
+          ],
+          [
+            10
+          ],
+          [
+            12
+          ],
+          [
+            10
+          ],
+          [
+            8
+          ],
+          [
+            6
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.38,
+        "gap": 0.04
+      },
+      "options": [
+        "Phrygian",
+        "Aeolian",
+        "Locrian"
+      ],
+      "answer": 2,
+      "why": "The 5th note is a tritone from home, so there is no stable fifth to rest on and home itself feels unsettled.",
+      "explanations": [
+        "Phrygian: its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). One note off.",
+        "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1); its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). Two notes off.",
+        "Locrian: minor with a lowered 2nd and a lowered 5th: 1 and 6 semitones above home."
+      ],
+      "id": "ear-scale-locrian-7"
+    },
+    {
+      "type": "mcq",
+      "q": "A mode is played, starting and ending on its home note. Which one is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            10
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "D3",
+          "max": "B4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.08
+      },
+      "options": [
+        "Aeolian",
+        "Phrygian",
+        "Locrian"
+      ],
+      "answer": 0,
+      "why": "A minor 3rd, a whole-step 2nd and a perfect 5th: no half step above home and a stable 5th, unlike Phrygian or Locrian.",
+      "explanations": [
+        "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones).",
+        "Phrygian: its 2nd note is a minor 2nd (1 semitone above home) where the scale played has a major 2nd (2). One note off.",
+        "Locrian: its 2nd note is a minor 2nd (1 semitone above home) where the scale played has a major 2nd (2); its 5th note is a lowered 5th (6 semitones above home) where the scale played has a perfect 5th (7). Two notes off."
+      ],
+      "id": "ear-scale-locrian-8"
+    },
+    {
+      "type": "mcq",
+      "q": "Which mode do you hear?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            1
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            6
+          ],
+          [
+            5
+          ],
+          [
+            8
+          ],
+          [
+            6
+          ],
+          [
+            10
+          ],
+          [
+            8
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.4,
+        "gap": 0.05
+      },
+      "options": [
+        "Phrygian",
+        "Locrian",
+        "Aeolian"
+      ],
+      "answer": 1,
+      "why": "The 5th note is a tritone from home, so there is no stable fifth to rest on and home itself feels unsettled.",
+      "explanations": [
+        "Phrygian: its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). One note off.",
+        "Locrian: minor with a lowered 2nd and a lowered 5th: 1 and 6 semitones above home.",
+        "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1); its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). Two notes off."
+      ],
+      "id": "ear-scale-locrian-9"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the notes in order. Which mode is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            10
+          ],
+          [
+            12
+          ],
+          [
+            10
+          ],
+          [
+            8
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "E3",
+          "max": "A4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.38,
+        "gap": 0.04
+      },
+      "options": [
+        "Phrygian",
+        "Aeolian",
+        "Locrian"
+      ],
+      "answer": 0,
+      "why": "The first step up is a half step, tight and dark, and the 5th is still a perfect fifth: that pairing is Phrygian.",
+      "explanations": [
+        "Phrygian: minor with a lowered 2nd: a minor 2nd (1 semitone) right above home.",
+        "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1). One note off.",
+        "Locrian: its 5th note is a lowered 5th (6 semitones above home) where the scale played has a perfect 5th (7). One note off."
+      ],
+      "id": "ear-scale-locrian-10"
+    },
+    {
+      "type": "mcq",
+      "q": "Which mode is this?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            8
+          ],
+          [
+            10
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.08
+      },
+      "options": [
+        "Phrygian",
+        "Locrian",
+        "Aeolian"
+      ],
+      "answer": 1,
+      "why": "The 5th note is a tritone from home, so there is no stable fifth to rest on and home itself feels unsettled.",
+      "explanations": [
+        "Phrygian: its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). One note off.",
+        "Locrian: minor with a lowered 2nd and a lowered 5th: 1 and 6 semitones above home.",
+        "Aeolian: its 2nd note is a major 2nd (2 semitones above home) where the scale played has a minor 2nd (1); its 5th note is a perfect 5th (7 semitones above home) where the scale played has a lowered 5th (6). Two notes off."
+      ],
+      "id": "ear-scale-locrian-11"
+    },
+    {
+      "type": "mcq",
+      "q": "The notes of a mode are played one after another. Which mode?",
+      "audio": {
+        "notes": [
+          [
+            12
+          ],
+          [
+            10
+          ],
+          [
+            8
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.08
+      },
+      "options": [
+        "Phrygian",
+        "Locrian",
+        "Aeolian"
+      ],
+      "answer": 2,
+      "why": "A minor 3rd, a whole-step 2nd and a perfect 5th: no half step above home and a stable 5th, unlike Phrygian or Locrian.",
+      "explanations": [
+        "Phrygian: its 2nd note is a minor 2nd (1 semitone above home) where the scale played has a major 2nd (2). One note off.",
+        "Locrian: its 2nd note is a minor 2nd (1 semitone above home) where the scale played has a major 2nd (2); its 5th note is a lowered 5th (6 semitones above home) where the scale played has a perfect 5th (7). Two notes off.",
+        "Aeolian: natural minor: minor 3rd, minor 6th and minor 7th, with a major 2nd (2 semitones)."
+      ],
+      "id": "ear-scale-locrian-12"
+    }
+  ]
+}

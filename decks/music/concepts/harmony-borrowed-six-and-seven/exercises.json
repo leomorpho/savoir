@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "chr_mixture",
+    "brp_rock_palette"
+  ],
+  "mistake": "♭VI means A minor in C major.",
+  "animation_todo": "Independently toggle root lowering and major/minor quality for degree six; update the numeral and chord spelling.",
+  "exercises": [
+    {
+      "id": "harmony-borrowed-six-and-seven-1",
+      "type": "qa",
+      "q": "Name ♭VI in C major.",
+      "a": "A♭ major.",
+      "why": "A♭ is the lowered sixth root; uppercase specifies a major triad."
+    },
+    {
+      "id": "harmony-borrowed-six-and-seven-2",
+      "type": "qa",
+      "q": "How does vi differ from ♭VI in C-centred notation?",
+      "a": "vi is A minor; ♭VI is A♭ major. Both root and quality differ.",
+      "why": "The flat and lowercase symbols encode independent root and quality changes."
+    },
+    {
+      "id": "harmony-borrowed-six-and-seven-3",
+      "type": "qa",
+      "q": "What is ♭VII in G-centred harmony?",
+      "a": "F major.",
+      "why": "The seventh root F♯ lowers to F while uppercase retains major quality."
+    }
+  ]
+}

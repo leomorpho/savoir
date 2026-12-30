@@ -1,0 +1,113 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rrh_beamed_beat",
+    "rm_beaming"
+  ],
+  "mistake": "Beams group subdivisions; the number of notes in a beam is not automatically the number of beats.",
+  "animation_todo": "Rebeam six eighths as 3+3 or 2+2+2 and show the main beat boundaries.",
+  "exercises": [
+    {
+      "id": "read-beams-1",
+      "type": "mcq",
+      "q": "In 4/4, on which beat does the beamed pair of eighth notes start?",
+      "staff": {
+        "clef": "treble",
+        "time": "4/4",
+        "measures": [
+          [
+            "B4/q",
+            "B4/8",
+            "B4/8",
+            "B4/q",
+            "B4/q"
+          ]
+        ]
+      },
+      "options": [
+        "2",
+        "1",
+        "3",
+        "2 &"
+      ],
+      "answer": 0,
+      "why": "A beam shows which notes share a beat; the first note under it starts that beat."
+    },
+    {
+      "id": "read-beams-2",
+      "type": "mcq",
+      "q": "In 4/4, on which beat does the beamed pair of eighth notes start?",
+      "staff": {
+        "clef": "treble",
+        "time": "4/4",
+        "measures": [
+          [
+            "B4/q",
+            "B4/q",
+            "B4/q",
+            "B4/8",
+            "B4/8"
+          ]
+        ]
+      },
+      "options": [
+        "3",
+        "4 &",
+        "5",
+        "4"
+      ],
+      "answer": 3,
+      "why": "The pair of eighths shares the last beat of the bar."
+    },
+    {
+      "id": "read-beams-3",
+      "type": "qa",
+      "q": "In 4/4, a quarter note is one beat. How many beats does the beamed group of four sixteenth notes last?",
+      "staff": {
+        "clef": "treble",
+        "time": "4/4",
+        "measures": [
+          [
+            "B4/16",
+            "B4/16",
+            "B4/16",
+            "B4/16",
+            "B4/q",
+            "B4/q",
+            "B4/q"
+          ]
+        ]
+      },
+      "why": "Each sixteenth is 1/4 beat, so four of them fill exactly one beat.",
+      "a": "1 beat"
+    },
+    {
+      "id": "read-beams-4",
+      "type": "mcq",
+      "q": "In 4/4, on which beat does the second beamed group start?",
+      "staff": {
+        "clef": "treble",
+        "time": "4/4",
+        "measures": [
+          [
+            "B4/8",
+            "B4/8",
+            "B4/8",
+            "B4/8",
+            "B4/q",
+            "B4/q"
+          ]
+        ]
+      },
+      "options": [
+        "3",
+        "2",
+        "2 &",
+        "1 &"
+      ],
+      "answer": 1,
+      "why": "Each beamed pair is one beat, so the second group starts on beat 2."
+    }
+  ],
+  "app_only": true
+}

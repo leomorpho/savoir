@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "sources": [
+    "md_lydian",
+    "md_phrygian",
+    "md_find_characteristic"
+  ],
+  "mistake": "Lydian and Phrygian are named by their starting letter alone.",
+  "animation_todo": "Choose Lydian or Phrygian and toggle its characteristic degree against the same-tonic reference scale.",
+  "exercises": [
+    {
+      "id": "harmony-lydian-and-phrygian-1",
+      "type": "qa",
+      "q": "What is the characteristic raised degree in C Lydian?",
+      "a": "F♯, raised fourth.",
+      "why": "The fourth above C changes from F to F♯."
+    },
+    {
+      "id": "harmony-lydian-and-phrygian-2",
+      "type": "qa",
+      "q": "What distinguishes E Phrygian from E natural minor?",
+      "a": "F natural, the lowered second.",
+      "why": "The minor-scale second above E lowers from F♯ to F."
+    },
+    {
+      "id": "harmony-lydian-and-phrygian-3",
+      "type": "qa",
+      "q": "Which note distinguishes G Lydian from G major?",
+      "a": "C♯ instead of C.",
+      "why": "Lydian raises the fourth relative to major on the same tonic."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "format": "text/1",
+  "mistake": "More melody notes always mean faster harmonic rhythm.",
+  "animation_todo": "Independently change chord spans, melody density and drum density. Keep chord boundaries visible to identify which change alters harmonic rhythm.",
+  "sources": [
+    "dh2_harmonic_rhythm",
+    "fm2_tension"
+  ],
+  "exercises": [
+    {
+      "id": "comp-harmonic-rhythm-1",
+      "type": "qa",
+      "q": "The drums add sixteenths but chords change at the same times. Does harmonic rhythm accelerate?",
+      "a": "No. Chord-change timing is unchanged.",
+      "why": "Additional drum attacks change surface activity. Harmonic rhythm tracks when the chords change."
+    },
+    {
+      "id": "comp-harmonic-rhythm-2",
+      "type": "qa",
+      "q": "A brief keeps one chord per bar. A revision changes harmony on every beat. What fails?",
+      "a": "The fixed harmonic-rhythm constraint.",
+      "why": "Beat-by-beat changes replace the requested bar-long harmonic spans."
+    },
+    {
+      "id": "comp-harmonic-rhythm-3",
+      "type": "qa",
+      "q": "What can be held constant to test the effect of faster harmonic rhythm?",
+      "a": "Keep melody rhythm, tempo and orchestration fixed while changing chord-change timing.",
+      "why": "Holding other layers fixed makes chord-change pace the variable responsible for the comparison."
+    }
+  ],
+  "source_exercises": [
+    "hr-def",
+    "hr-calc",
+    "hr-audio",
+    "ten-audio",
+    "ten-first"
+  ]
+}

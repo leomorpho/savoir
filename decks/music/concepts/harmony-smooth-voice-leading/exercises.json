@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "sources": [
+    "vl_smooth",
+    "vl_keyboard_voicing",
+    "vl_guitar_voicing"
+  ],
+  "mistake": "Root-position chords always give the smoothest connection.",
+  "animation_todo": "Compare two destinations for a fixed chord pair; display each voice path and its distance without generating audio.",
+  "exercises": [
+    {
+      "id": "harmony-smooth-voice-leading-1",
+      "type": "qa",
+      "q": "Two voicings of the same next chord differ only in octave placement. Can one require smaller voice movements?",
+      "a": "Yes. Chord identity does not determine register.",
+      "why": "Octave placement changes travel distance without changing the destination chord’s pitch classes."
+    },
+    {
+      "id": "harmony-smooth-voice-leading-2",
+      "type": "qa",
+      "q": "What should be checked before moving every voice to a new pitch?",
+      "a": "Whether a common tone can remain in the same voice.",
+      "why": "A held common tone can avoid an unnecessary move for that voice."
+    },
+    {
+      "id": "harmony-smooth-voice-leading-3",
+      "type": "qa",
+      "q": "A voice can move E to nearby F or leap to a much higher F in the same target chord. Which is smoother by distance?",
+      "a": "The nearby F.",
+      "why": "Both reach the same pitch class, but the nearer register uses less individual voice motion."
+    }
+  ]
+}

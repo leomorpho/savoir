@@ -1,0 +1,37 @@
+{
+  "format": "text/1",
+  "sources": [
+    "pk_pitch_class"
+  ],
+  "mistake": "Octave copies share a pitch class, but they are not the same exact pitch.",
+  "animation_todo": "Move a C marker between octaves while a second marker changes from C to C♯; show class and exact pitch separately.",
+  "exercises": [
+    {
+      "id": "fund-pitch-class-1",
+      "type": "qa",
+      "q": "Pitch classes are numbered C = 0, C♯ = 1, up to B = 11. What is the pitch class number of MIDI note 66 (the remainder after dividing by 12)?",
+      "why": "66 = 5 × 12 + 6, so the class number is 6. That is F♯ (also G♭).",
+      "a": "6 pitch class number"
+    },
+    {
+      "id": "fund-pitch-class-2",
+      "type": "mcq",
+      "q": "Which pair of notes shares a pitch class?",
+      "options": [
+        "A3 and A5",
+        "C4 and D4",
+        "E3 and B3",
+        "G4 and G♯4"
+      ],
+      "answer": 0,
+      "why": "A3 and A5 are both A, two octaves apart. The other pairs have different letters or an accidental, so they are different classes."
+    },
+    {
+      "id": "fund-pitch-class-3",
+      "type": "qa",
+      "q": "C4 changes to C5. What stays the same, and what changes?",
+      "a": "The pitch class remains C; the exact pitch rises one octave.",
+      "why": "Octave copies share a class but have different frequencies."
+    }
+  ]
+}

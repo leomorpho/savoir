@@ -1,0 +1,41 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy_fm"
+  ],
+  "mistake": "Frequency modulation can only make a note wobble without changing its spectrum.",
+  "animation_todo": "Show silent carrier and modulator traces with a sideband spectrum. Switch slow to audio-rate modulation and vary depth and frequency ratio.",
+  "exercises": [
+    {
+      "id": "sound-fm-1",
+      "type": "mcq",
+      "q": "A modulation signal moves from a slow wobble to audio rate. What new outcome is expected?",
+      "options": [
+        "Sidebands that change timbre",
+        "Guaranteed silence",
+        "Only a longer release"
+      ],
+      "answer": 0,
+      "why": "Rapid modulation produces additional spectral components rather than just a slow pitch fluctuation."
+    },
+    {
+      "id": "sound-fm-2",
+      "type": "qa",
+      "q": "Which two roles must be distinguished in a basic FM patch?",
+      "a": "The carrier is the oscillator whose output is heard; the modulator changes its frequency.",
+      "why": "Audio-rate frequency modulation can change timbre by creating sidebands."
+    },
+    {
+      "id": "sound-fm-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Increasing FM depth is simply the same as raising the carrier’s output fader.",
+        "Increasing modulation depth generally changes the spread and strengths of sidebands.",
+        "Audio-rate frequency modulation can change timbre by creating sidebands."
+      ],
+      "wrong": 0,
+      "why": "Depth changes how strongly the carrier is modulated and alters its spectrum; a fader mainly scales output level."
+    }
+  ]
+}

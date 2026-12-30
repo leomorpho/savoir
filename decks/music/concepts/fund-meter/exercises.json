@@ -1,0 +1,61 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rm_bars",
+    "rm_strong_weak",
+    "rm_time_sig"
+  ],
+  "mistake": "The number of attacks in a bar need not equal the number of beats.",
+  "animation_todo": "Move a barline through a steady pulse and change the grouping from three to four beats.",
+  "exercises": [
+    {
+      "id": "fund-meter-1",
+      "type": "qa",
+      "q": "A piece in 4/4 is 30 bars long. How many beats does it contain?",
+      "why": "30 × 4 = 120 beats.",
+      "a": "120 beats"
+    },
+    {
+      "id": "fund-meter-2",
+      "type": "mcq",
+      "q": "A rock drummer plays the snare on beats 2 and 4. What does that do to the feel?",
+      "options": [
+        "It stresses weak beats, giving snap",
+        "It moves the downbeat to beat 2",
+        "It slows the tempo of the groove",
+        "It removes the pulse from the bar"
+      ],
+      "answer": 0,
+      "why": "A backbeat is an accent placed against the meter's own weights."
+    },
+    {
+      "id": "fund-meter-3",
+      "type": "multi_select",
+      "q": "In a 4/4 bar, which beats tend to feel strong rather than weak?",
+      "options": [
+        "Beat 1",
+        "Beat 2",
+        "Beat 3",
+        "Beat 4"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "why": "Beat 1 is strongest and beat 3 next, while 2 and 4 are the weak beats."
+    },
+    {
+      "id": "fund-meter-4",
+      "type": "mcq",
+      "q": "A writer wants a chord change to sound like an arrival. Where in a 4/4 bar does it tend to feel most settled?",
+      "options": [
+        "On beat 1",
+        "On beat 2",
+        "On beat 4",
+        "Between beats 3 and 4"
+      ],
+      "answer": 0,
+      "why": "Strong beats carry arrivals."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rm_dotted",
+    "rm_double_dotted",
+    "rm_tie_slur"
+  ],
+  "mistake": "A dot adds half the original value; it does not simply add one beat.",
+  "animation_todo": "Switch a quarter between plain, dotted and tied-to-an-eighth; show the occupied timeline spans.",
+  "exercises": [
+    {
+      "id": "fund-dots-ties-1",
+      "type": "qa",
+      "q": "With a quarter note as one beat, how many beats does a dotted half note last?",
+      "why": "2 + 1 = 3 beats.",
+      "a": "3 beats"
+    },
+    {
+      "id": "fund-dots-ties-2",
+      "type": "mcq",
+      "q": "In 4/4, a bar holds a dotted half note. Which note completes the bar?",
+      "options": [
+        "Quarter note",
+        "Half note",
+        "Eighth note",
+        "Dotted quarter note"
+      ],
+      "answer": 0,
+      "why": "Dotted half (3) + quarter (1) = 4 beats."
+    },
+    {
+      "id": "fund-dots-ties-3",
+      "type": "mcq",
+      "q": "A melody should lean forward, with a short note hopping toward the next beat. Which rhythm does that?",
+      "options": [
+        "Dotted quarter, then eighth",
+        "Four even quarter notes",
+        "One whole note",
+        "Two half notes"
+      ],
+      "answer": 0,
+      "why": "Long-short pairs create forward motion."
+    },
+    {
+      "id": "fund-dots-ties-4",
+      "type": "qa",
+      "q": "With a quarter note as one beat, how many beats does a double-dotted half note last?",
+      "why": "2 + 1 + ½ = 3½ beats.",
+      "a": "3.5 beats"
+    }
+  ]
+}

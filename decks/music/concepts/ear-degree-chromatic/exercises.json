@@ -1,0 +1,787 @@
+{
+  "format": "text/1",
+  "sources": [
+    "esd_chromatic_all"
+  ],
+  "mistake": "Every heard pitch must belong to the seven-note major scale.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear all twelve pitch positions. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A major key is set by chords, then one note plays, and it may be outside the major scale. Which degree is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            3
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "3 (mi)",
+        "♭3 (me)",
+        "2 (re)",
+        "4 (fa)",
+        "♭2 (ra)",
+        "♯4 (fi)"
+      ],
+      "answer": 1,
+      "why": "Compared with 3 it is shaded and soft: the colour of a minor chord.",
+      "explanations": [
+        "3 (mi) sits a semitone above the note heard and would sound bright and calm, a restful note of the home chord.",
+        "♭3 (me) is the note heard: dark and soft, the minor colour.",
+        "2 (re) sits a semitone below the note heard and would sound light and open, a step over home, leaning down to it.",
+        "4 (fa) sits a whole step (2 semitones) above the note heard and would sound restless, leaning down onto 3.",
+        "♭2 (ra) sits a whole step (2 semitones) below the note heard and would sound tight and dark, a half step over home, pulling back down to it.",
+        "♯4 (fi) sits 3 semitones above the note heard and would sound bright and tense, leaning up onto 5."
+      ],
+      "id": "ear-degree-chromatic-1"
+    },
+    {
+      "type": "mcq",
+      "q": "After major-key chords, a single note plays. It may or may not belong to the key. Which degree is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            6
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "5 (sol)",
+        "4 (fa)",
+        "♯4 (fi)",
+        "♭6 (le)",
+        "3 (mi)",
+        "6 (la)"
+      ],
+      "answer": 2,
+      "why": "Between 4 and 5 and leaning up: it sounds bright and edgy and wants to climb to 5.",
+      "explanations": [
+        "5 (sol) sits a semitone above the note heard and would sound strong and open, restful but not home.",
+        "4 (fa) sits a semitone below the note heard and would sound restless, leaning down onto 3.",
+        "♯4 (fi) is the note heard: bright and tense, leaning up onto 5.",
+        "♭6 (le) sits a whole step (2 semitones) above the note heard and would sound dark and yearning, leaning down onto 5.",
+        "3 (mi) sits a whole step (2 semitones) below the note heard and would sound bright and calm, a restful note of the home chord.",
+        "6 (la) sits 3 semitones above the note heard and would sound sweet and airy, a step from 5."
+      ],
+      "id": "ear-degree-chromatic-2"
+    },
+    {
+      "type": "mcq",
+      "q": "A major key is set by chords, then one note plays, and it may be outside the major scale. Which degree is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            -3
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "♭7 (te)",
+        "♭6 (le)",
+        "7 (ti)",
+        "6 (la)",
+        "5 (sol)",
+        "1 (do)"
+      ],
+      "answer": 3,
+      "why": "Degree 6 is sweet and floating, one step above 5.",
+      "explanations": [
+        "♭7 (te) sits a semitone above the note heard and would sound relaxed and bluesy, a whole step under home.",
+        "♭6 (le) sits a semitone below the note heard and would sound dark and yearning, leaning down onto 5.",
+        "7 (ti) sits a whole step (2 semitones) above the note heard and would sound tense, a half step under home, pulling up to it.",
+        "6 (la) is the note heard: sweet and airy, a step from 5.",
+        "5 (sol) sits a whole step (2 semitones) below the note heard and would sound strong and open, restful but not home.",
+        "1 (do) sits 3 semitones above the note heard and would sound settled and finished, the note the key rests on."
+      ],
+      "id": "ear-degree-chromatic-3"
+    },
+    {
+      "type": "mcq",
+      "q": "After major-key chords, a single note plays. It may or may not belong to the key. Which degree is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            10
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "7 (ti)",
+        "6 (la)",
+        "1 (do)",
+        "♭6 (le)",
+        "♭7 (te)",
+        "♭2 (ra)"
+      ],
+      "answer": 4,
+      "why": "A whole step under home it is relaxed and bluesy, with none of the sharp pull of 7.",
+      "explanations": [
+        "7 (ti) sits a semitone above the note heard and would sound tense, a half step under home, pulling up to it.",
+        "6 (la) sits a semitone below the note heard and would sound sweet and airy, a step from 5.",
+        "1 (do) sits a whole step (2 semitones) above the note heard and would sound settled and finished, the note the key rests on.",
+        "♭6 (le) sits a whole step (2 semitones) below the note heard and would sound dark and yearning, leaning down onto 5.",
+        "♭7 (te) is the note heard: relaxed and bluesy, a whole step under home.",
+        "♭2 (ra) sits 3 semitones above the note heard and would sound tight and dark, a half step over home, pulling back down to it."
+      ],
+      "id": "ear-degree-chromatic-4"
+    },
+    {
+      "type": "mcq",
+      "q": "A major key is set by chords, then one note plays, and it may be outside the major scale. Which degree is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            13
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "2 (re)",
+        "1 (do)",
+        "♭3 (me)",
+        "7 (ti)",
+        "3 (mi)",
+        "♭2 (ra)"
+      ],
+      "answer": 5,
+      "why": "A half step above home, it grates and drops back down to 1.",
+      "explanations": [
+        "2 (re) sits a semitone above the note heard and would sound light and open, a step over home, leaning down to it.",
+        "1 (do) sits a semitone below the note heard and would sound settled and finished, the note the key rests on.",
+        "♭3 (me) sits a whole step (2 semitones) above the note heard and would sound dark and soft, the minor colour.",
+        "7 (ti) sits a whole step (2 semitones) below the note heard and would sound tense, a half step under home, pulling up to it.",
+        "3 (mi) sits 3 semitones above the note heard and would sound bright and calm, a restful note of the home chord.",
+        "♭2 (ra) is the note heard: tight and dark, a half step over home, pulling back down to it."
+      ],
+      "id": "ear-degree-chromatic-5"
+    },
+    {
+      "type": "mcq",
+      "q": "After major-key chords, a single note plays. It may or may not belong to the key. Which degree is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            8
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "♭6 (le)",
+        "6 (la)",
+        "5 (sol)",
+        "♭7 (te)",
+        "♯4 (fi)",
+        "7 (ti)"
+      ],
+      "answer": 0,
+      "why": "Lower than 6, it is dark and yearning and wants to fall to 5.",
+      "explanations": [
+        "♭6 (le) is the note heard: dark and yearning, leaning down onto 5.",
+        "6 (la) sits a semitone above the note heard and would sound sweet and airy, a step from 5.",
+        "5 (sol) sits a semitone below the note heard and would sound strong and open, restful but not home.",
+        "♭7 (te) sits a whole step (2 semitones) above the note heard and would sound relaxed and bluesy, a whole step under home.",
+        "♯4 (fi) sits a whole step (2 semitones) below the note heard and would sound bright and tense, leaning up onto 5.",
+        "7 (ti) sits 3 semitones above the note heard and would sound tense, a half step under home, pulling up to it."
+      ],
+      "id": "ear-degree-chromatic-6"
+    },
+    {
+      "type": "mcq",
+      "q": "A major key is set by chords, then one note plays, and it may be outside the major scale. Which degree is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            -1
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "1 (do)",
+        "7 (ti)",
+        "♭7 (te)",
+        "♭2 (ra)",
+        "6 (la)",
+        "2 (re)"
+      ],
+      "answer": 1,
+      "why": "A half step under home, it has the strongest pull: it wants to go up into 1.",
+      "explanations": [
+        "1 (do) sits a semitone above the note heard and would sound settled and finished, the note the key rests on.",
+        "7 (ti) is the note heard: tense, a half step under home, pulling up to it.",
+        "♭7 (te) sits a semitone below the note heard and would sound relaxed and bluesy, a whole step under home.",
+        "♭2 (ra) sits a whole step (2 semitones) above the note heard and would sound tight and dark, a half step over home, pulling back down to it.",
+        "6 (la) sits a whole step (2 semitones) below the note heard and would sound sweet and airy, a step from 5.",
+        "2 (re) sits 3 semitones above the note heard and would sound light and open, a step over home, leaning down to it."
+      ],
+      "id": "ear-degree-chromatic-7"
+    },
+    {
+      "type": "mcq",
+      "q": "After major-key chords, a single note plays. It may or may not belong to the key. Which degree is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            4
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "4 (fa)",
+        "♭3 (me)",
+        "3 (mi)",
+        "♯4 (fi)",
+        "2 (re)",
+        "5 (sol)"
+      ],
+      "answer": 2,
+      "why": "Degree 3 is bright and restful, the colour that makes the home chord major.",
+      "explanations": [
+        "4 (fa) sits a semitone above the note heard and would sound restless, leaning down onto 3.",
+        "♭3 (me) sits a semitone below the note heard and would sound dark and soft, the minor colour.",
+        "3 (mi) is the note heard: bright and calm, a restful note of the home chord.",
+        "♯4 (fi) sits a whole step (2 semitones) above the note heard and would sound bright and tense, leaning up onto 5.",
+        "2 (re) sits a whole step (2 semitones) below the note heard and would sound light and open, a step over home, leaning down to it.",
+        "5 (sol) sits 3 semitones above the note heard and would sound strong and open, restful but not home. Both belong to the home chord, so they blend easily."
+      ],
+      "id": "ear-degree-chromatic-8"
+    },
+    {
+      "type": "mcq",
+      "q": "A major key is set by chords, then one note plays, and it may be outside the major scale. Which degree is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            6
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "5 (sol)",
+        "4 (fa)",
+        "♭6 (le)",
+        "♯4 (fi)",
+        "3 (mi)",
+        "6 (la)"
+      ],
+      "answer": 3,
+      "why": "Between 4 and 5 and leaning up: it sounds bright and edgy and wants to climb to 5.",
+      "explanations": [
+        "5 (sol) sits a semitone above the note heard and would sound strong and open, restful but not home.",
+        "4 (fa) sits a semitone below the note heard and would sound restless, leaning down onto 3.",
+        "♭6 (le) sits a whole step (2 semitones) above the note heard and would sound dark and yearning, leaning down onto 5.",
+        "♯4 (fi) is the note heard: bright and tense, leaning up onto 5.",
+        "3 (mi) sits a whole step (2 semitones) below the note heard and would sound bright and calm, a restful note of the home chord.",
+        "6 (la) sits 3 semitones above the note heard and would sound sweet and airy, a step from 5."
+      ],
+      "id": "ear-degree-chromatic-9"
+    },
+    {
+      "type": "mcq",
+      "q": "After major-key chords, a single note plays. It may or may not belong to the key. Which degree is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            3
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "3 (mi)",
+        "2 (re)",
+        "4 (fa)",
+        "♭2 (ra)",
+        "♭3 (me)",
+        "♯4 (fi)"
+      ],
+      "answer": 4,
+      "why": "Compared with 3 it is shaded and soft: the colour of a minor chord.",
+      "explanations": [
+        "3 (mi) sits a semitone above the note heard and would sound bright and calm, a restful note of the home chord.",
+        "2 (re) sits a semitone below the note heard and would sound light and open, a step over home, leaning down to it.",
+        "4 (fa) sits a whole step (2 semitones) above the note heard and would sound restless, leaning down onto 3.",
+        "♭2 (ra) sits a whole step (2 semitones) below the note heard and would sound tight and dark, a half step over home, pulling back down to it.",
+        "♭3 (me) is the note heard: dark and soft, the minor colour.",
+        "♯4 (fi) sits 3 semitones above the note heard and would sound bright and tense, leaning up onto 5."
+      ],
+      "id": "ear-degree-chromatic-10"
+    },
+    {
+      "type": "mcq",
+      "q": "A major key is set by chords, then one note plays, and it may be outside the major scale. Which degree is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            8
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "6 (la)",
+        "5 (sol)",
+        "♭7 (te)",
+        "♯4 (fi)",
+        "7 (ti)",
+        "♭6 (le)"
+      ],
+      "answer": 5,
+      "why": "Lower than 6, it is dark and yearning and wants to fall to 5.",
+      "explanations": [
+        "6 (la) sits a semitone above the note heard and would sound sweet and airy, a step from 5.",
+        "5 (sol) sits a semitone below the note heard and would sound strong and open, restful but not home.",
+        "♭7 (te) sits a whole step (2 semitones) above the note heard and would sound relaxed and bluesy, a whole step under home.",
+        "♯4 (fi) sits a whole step (2 semitones) below the note heard and would sound bright and tense, leaning up onto 5.",
+        "7 (ti) sits 3 semitones above the note heard and would sound tense, a half step under home, pulling up to it.",
+        "♭6 (le) is the note heard: dark and yearning, leaning down onto 5."
+      ],
+      "id": "ear-degree-chromatic-11"
+    },
+    {
+      "type": "mcq",
+      "q": "After major-key chords, a single note plays. It may or may not belong to the key. Which degree is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            10
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "♭7 (te)",
+        "7 (ti)",
+        "6 (la)",
+        "1 (do)",
+        "♭6 (le)",
+        "♭2 (ra)"
+      ],
+      "answer": 0,
+      "why": "A whole step under home it is relaxed and bluesy, with none of the sharp pull of 7.",
+      "explanations": [
+        "♭7 (te) is the note heard: relaxed and bluesy, a whole step under home.",
+        "7 (ti) sits a semitone above the note heard and would sound tense, a half step under home, pulling up to it.",
+        "6 (la) sits a semitone below the note heard and would sound sweet and airy, a step from 5.",
+        "1 (do) sits a whole step (2 semitones) above the note heard and would sound settled and finished, the note the key rests on.",
+        "♭6 (le) sits a whole step (2 semitones) below the note heard and would sound dark and yearning, leaning down onto 5.",
+        "♭2 (ra) sits 3 semitones above the note heard and would sound tight and dark, a half step over home, pulling back down to it."
+      ],
+      "id": "ear-degree-chromatic-12"
+    },
+    {
+      "type": "mcq",
+      "q": "A major key is set by chords, then one note plays, and it may be outside the major scale. Which degree is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "♭6 (le)",
+        "5 (sol)",
+        "♯4 (fi)",
+        "6 (la)",
+        "4 (fa)",
+        "♭7 (te)"
+      ],
+      "answer": 1,
+      "why": "Degree 5 is strong and open, a firm resting place that still points back to 1.",
+      "explanations": [
+        "♭6 (le) sits a semitone above the note heard and would sound dark and yearning, leaning down onto 5.",
+        "5 (sol) is the note heard: strong and open, restful but not home.",
+        "♯4 (fi) sits a semitone below the note heard and would sound bright and tense, leaning up onto 5.",
+        "6 (la) sits a whole step (2 semitones) above the note heard and would sound sweet and airy, a step from 5.",
+        "4 (fa) sits a whole step (2 semitones) below the note heard and would sound restless, leaning down onto 3.",
+        "♭7 (te) sits 3 semitones above the note heard and would sound relaxed and bluesy, a whole step under home."
+      ],
+      "id": "ear-degree-chromatic-13"
+    },
+    {
+      "type": "mcq",
+      "q": "After major-key chords, a single note plays. It may or may not belong to the key. Which degree is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            1
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "2 (re)",
+        "1 (do)",
+        "♭2 (ra)",
+        "♭3 (me)",
+        "7 (ti)",
+        "3 (mi)"
+      ],
+      "answer": 2,
+      "why": "A half step above home, it grates and drops back down to 1.",
+      "explanations": [
+        "2 (re) sits a semitone above the note heard and would sound light and open, a step over home, leaning down to it.",
+        "1 (do) sits a semitone below the note heard and would sound settled and finished, the note the key rests on.",
+        "♭2 (ra) is the note heard: tight and dark, a half step over home, pulling back down to it.",
+        "♭3 (me) sits a whole step (2 semitones) above the note heard and would sound dark and soft, the minor colour.",
+        "7 (ti) sits a whole step (2 semitones) below the note heard and would sound tense, a half step under home, pulling up to it.",
+        "3 (mi) sits 3 semitones above the note heard and would sound bright and calm, a restful note of the home chord."
+      ],
+      "id": "ear-degree-chromatic-14"
+    }
+  ]
+}

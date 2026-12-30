@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy2_panning",
+    "sy_phase",
+    "sy2_mod_effects"
+  ],
+  "mistake": "Two channels automatically mean a wide, mono-compatible image.",
+  "animation_todo": "Show silent left and right waveforms, channel balance and their mono sum. Compare identical copies, a pan change and a small interchannel delay.",
+  "exercises": [
+    {
+      "id": "sound-stereo-space-1",
+      "type": "mcq",
+      "q": "An identical mono signal is copied equally to left and right. What is the likely result at a centered listening position?",
+      "options": [
+        "A centered image rather than newly created width",
+        "Guaranteed maximum stereo width",
+        "Guaranteed complete cancellation"
+      ],
+      "answer": 0,
+      "why": "Identical channel content supplies no interchannel difference for width."
+    },
+    {
+      "id": "sound-stereo-space-2",
+      "type": "qa",
+      "q": "Why check a widened sound in mono?",
+      "a": "Interchannel timing or phase differences can cancel parts of the signal when the channels are summed.",
+      "why": "Panning changes left-right balance; width depends on the relationship between channels."
+    },
+    {
+      "id": "sound-stereo-space-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Panning changes left-right balance; width depends on the relationship between channels.",
+        "Moving a mono source left is the same as increasing its stereo width.",
+        "Width can come from different signals or timing and phase relationships between channels."
+      ],
+      "wrong": 1,
+      "why": "Panning changes its position through channel balance; width concerns the spread and differences between channels."
+    }
+  ]
+}

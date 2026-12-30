@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "mistake": "A sentence is merely two question-and-answer phrases.",
+  "animation_todo": "Arrange an idea, its repeat and a continuation. Toggle full repeats versus smaller fragments inside the continuation and mark the cadence.",
+  "sources": [
+    "fm_sentence"
+  ],
+  "exercises": [
+    {
+      "id": "comp-sentence-1",
+      "type": "mcq",
+      "q": "An idea is stated, repeated, then fragmented into a drive to a cadence. What formal process fits?",
+      "why": "The repeated opening presents the idea; fragmentation and directed continuation develop it toward an ending.",
+      "options": [
+        "A period consisting only of open and closed phrases.",
+        "Sentence-like presentation and continuation.",
+        "A form defined only by changing instruments."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "comp-sentence-2",
+      "type": "qa",
+      "q": "A brief requires fragmentation after the repeat. The entire idea loops unchanged to the end. What is missing?",
+      "a": "The specified continuation through fragments.",
+      "why": "Unchanged looping repeats the presentation but does not perform the requested fragment-based continuation."
+    },
+    {
+      "id": "comp-sentence-3",
+      "type": "qa",
+      "q": "How does a typical sentence differ from a typical period?",
+      "a": "The sentence develops after its repeated opening; the period pairs less conclusive and more conclusive phrases.",
+      "why": "The distinction concerns formal functions, not simply whether the total happens to be eight bars."
+    }
+  ],
+  "source_exercises": [
+    "se-audio",
+    "se-calc",
+    "se-effect",
+    "se-qa"
+  ]
+}

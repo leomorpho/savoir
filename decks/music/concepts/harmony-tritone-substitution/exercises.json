@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "jz_tritone_sub",
+    "jz2_tritone_reharm"
+  ],
+  "mistake": "Tritone substitution keeps the original dominant root.",
+  "animation_todo": "Switch G7 and D♭7 before a C target; link equivalent guide-tone pitch classes while moving the root by a tritone.",
+  "exercises": [
+    {
+      "id": "harmony-tritone-substitution-1",
+      "type": "qa",
+      "q": "What dominant-seventh chord is the tritone substitute for G7?",
+      "a": "D♭7.",
+      "why": "D♭ is a tritone from G; both chords retain dominant-seventh quality."
+    },
+    {
+      "id": "harmony-tritone-substitution-2",
+      "type": "qa",
+      "q": "Which note of D♭7 is enharmonic with G7’s B?",
+      "a": "C♭, its seventh.",
+      "why": "C♭ and B sound alike in equal temperament while their spellings reflect different chord roles."
+    },
+    {
+      "id": "harmony-tritone-substitution-3",
+      "type": "qa",
+      "q": "What dominant-seventh chord can substitute by tritone for D7?",
+      "a": "A♭7.",
+      "why": "A♭ is a tritone from D, and its C and G♭ correspond enharmonically to D7’s F♯ and C guide-tone pitch classes."
+    }
+  ]
+}

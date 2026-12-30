@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "chr_tonicization",
+    "chr_modulation"
+  ],
+  "mistake": "Any V/V is automatically a modulation.",
+  "animation_todo": "Toggle a local target emphasis versus a continued new-key region after the same applied dominant; show the scope of the centre change.",
+  "exercises": [
+    {
+      "id": "harmony-tonicization-1",
+      "type": "qa",
+      "q": "A D7 points to G and the phrase continues firmly in C. Is modulation required as the analysis?",
+      "a": "No. A local tonicization of G can explain it.",
+      "why": "The larger C-major context survives the local emphasis on G."
+    },
+    {
+      "id": "harmony-tonicization-2",
+      "type": "qa",
+      "q": "What separates modulation from a brief tonicization?",
+      "a": "A new tonal centre becomes established beyond the local emphasis.",
+      "why": "A lasting shift needs continuing evidence beyond one applied approach."
+    },
+    {
+      "id": "harmony-tonicization-3",
+      "type": "qa",
+      "q": "An A7 briefly highlights Dm inside a continuing C-major phrase. What is the local process?",
+      "a": "Tonicization of ii.",
+      "why": "A7 targets Dm, but that local dominant relation need not displace C as the main tonic."
+    }
+  ]
+}

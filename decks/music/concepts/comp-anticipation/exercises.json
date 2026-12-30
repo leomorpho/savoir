@@ -1,0 +1,41 @@
+{
+  "format": "text/1",
+  "mistake": "Anticipation means keeping the old note late.",
+  "animation_todo": "Move the C melody entry before, onto or after the G-to-C chord boundary. Show whether melody or harmony arrives first.",
+  "sources": [
+    "ml2_anticipation"
+  ],
+  "exercises": [
+    {
+      "id": "comp-anticipation-1",
+      "type": "mcq",
+      "q": "A C sounds over G major just before C major arrives and remains. What is its role?",
+      "why": "C arrives before the chord to which it belongs, so melodic arrival precedes harmonic arrival.",
+      "options": [
+        "A suspension carried from the old chord.",
+        "An anticipation of the C chord.",
+        "A bass pedal that never changes."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "comp-anticipation-2",
+      "type": "qa",
+      "q": "The brief asks for an anticipation. The melody waits until the new chord starts. What fails?",
+      "a": "The note did not arrive early.",
+      "why": "A note beginning with its chord is a simultaneous arrival rather than an anticipation."
+    },
+    {
+      "id": "comp-anticipation-3",
+      "type": "qa",
+      "q": "How does anticipation differ from suspension in timing?",
+      "a": "Anticipation introduces a coming-chord note early; suspension retains an old-chord note late.",
+      "why": "The two devices put opposite sides of a chord change out of alignment: a coming note early or a previous note late."
+    }
+  ],
+  "source_exercises": [
+    "antic-staff",
+    "antic-audio",
+    "antic-effect"
+  ]
+}

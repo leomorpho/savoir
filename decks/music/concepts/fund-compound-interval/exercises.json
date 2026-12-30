@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "iv_compound"
+  ],
+  "mistake": "A tenth is not a different quality family from a third; it adds an octave to that third.",
+  "animation_todo": "Move E4 to E5 above C4 and show a third expanding to a tenth without changing its quality.",
+  "exercises": [
+    {
+      "id": "fund-compound-interval-1",
+      "type": "mcq",
+      "q": "Which note is a thirteenth above C?",
+      "options": [
+        "G",
+        "B",
+        "F",
+        "A"
+      ],
+      "answer": 3,
+      "why": "Subtract 7: 13 − 7 = 6, a sixth above C is A."
+    },
+    {
+      "id": "fund-compound-interval-2",
+      "type": "mcq",
+      "q": "A close second in a chord sounds crowded, and the writer wants the same two note names to sound more open. What change does that?",
+      "options": [
+        "Lower the upper note onto the lower one, making a unison",
+        "Raise the upper note an octave, making a ninth",
+        "Raise both notes by a semitone together",
+        "Swap the second for a repeated lower note"
+      ],
+      "answer": 1,
+      "why": "Adding an octave keeps the note names and widens the sound."
+    },
+    {
+      "id": "fund-compound-interval-3",
+      "type": "qa",
+      "q": "How many semitones are in a major tenth?",
+      "why": "12 + 4 = 16.",
+      "a": "16 semitones"
+    }
+  ]
+}

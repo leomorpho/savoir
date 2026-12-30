@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "vl_bass_inversions",
+    "vl_bass_roles"
+  ],
+  "mistake": "A stepwise bass requires stepwise chord roots.",
+  "animation_todo": "Select root or third as bass under each fixed triad; show bass contour and root track separately.",
+  "exercises": [
+    {
+      "id": "harmony-bass-line-inversions-1",
+      "type": "qa",
+      "q": "Does changing C to C/E change the chord root?",
+      "a": "No. The root remains C.",
+      "why": "The symbol C/E retains C as root and specifies E only as bass."
+    },
+    {
+      "id": "harmony-bass-line-inversions-2",
+      "type": "qa",
+      "q": "What must be true of a bass note for it to create an inversion of a triad?",
+      "a": "It must be a chord tone other than the root.",
+      "why": "A non-chord bass creates a slash sonority rather than an inversion of that triad."
+    },
+    {
+      "id": "harmony-bass-line-inversions-3",
+      "type": "qa",
+      "q": "A C-major chord puts G in the bass to connect a bass line. Has it become G major?",
+      "a": "No. It remains C major in second inversion.",
+      "why": "Changing the lowest chord tone does not replace the root or the other defining chord tones."
+    }
+  ]
+}

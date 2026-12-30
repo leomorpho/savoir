@@ -1,0 +1,1070 @@
+{
+  "format": "text/1",
+  "sources": [
+    "eiu_second_pair",
+    "eid_dn_second_pair",
+    "eid_hm_second_pair"
+  ],
+  "mistake": "A downward interval is automatically minor.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear half steps and whole steps. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Which interval do you hear, going up?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Major 2nd",
+        "Minor 2nd",
+        "Minor 3rd"
+      ],
+      "answer": 0,
+      "why": "Both are steps, but a minor 2nd is the cramped half step that leans and almost clashes, while a major 2nd is a whole step with room in it, like do to re.",
+      "explanations": [
+        "Major 2nd, 2 semitones up. A whole step: a relaxed, singable step like do to re, with room between the notes.",
+        "Minor 2nd is 1 semitone narrower than the interval played. It would sound tight and tense, almost clashing.",
+        "Minor 3rd is 1 semitone wider than the interval played. It would sound dark and soft."
+      ],
+      "id": "ear-interval-seconds-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, the second higher than the first. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "Major 2nd",
+        "Minor 3rd",
+        "Minor 2nd"
+      ],
+      "answer": 2,
+      "why": "Both are steps, but a minor 2nd is the cramped half step that leans and almost clashes, while a major 2nd is a whole step with room in it, like do to re.",
+      "explanations": [
+        "Major 2nd is 1 semitone wider than the interval played. It would sound like an ordinary scale step.",
+        "Minor 3rd is 2 semitones wider than the interval played. It would sound dark and soft.",
+        "Minor 2nd, 1 semitone up. The two notes sit a half step apart: tight, leaning, with no room for a scale note between them."
+      ],
+      "id": "ear-interval-seconds-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval is heard from the lower note up to the higher one?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "Minor 2nd",
+        "Minor 3rd",
+        "Major 2nd"
+      ],
+      "answer": 2,
+      "why": "Both are steps, but a minor 2nd is the cramped half step that leans and almost clashes, while a major 2nd is a whole step with room in it, like do to re.",
+      "explanations": [
+        "Minor 2nd is 1 semitone narrower than the interval played. It would sound tight and tense, almost clashing.",
+        "Minor 3rd is 1 semitone wider than the interval played. It would sound dark and soft.",
+        "Major 2nd, 2 semitones up. A whole step: a relaxed, singable step like do to re, with room between the notes."
+      ],
+      "id": "ear-interval-seconds-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the two notes in order. Which interval goes up from the first to the second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.0,
+        "gap": 0.35
+      },
+      "options": [
+        "Major 2nd",
+        "Minor 3rd",
+        "Minor 2nd"
+      ],
+      "answer": 0,
+      "why": "Both are steps, but a minor 2nd is the cramped half step that leans and almost clashes, while a major 2nd is a whole step with room in it, like do to re.",
+      "explanations": [
+        "Major 2nd, 2 semitones up. A whole step: a relaxed, singable step like do to re, with room between the notes.",
+        "Minor 3rd is 1 semitone wider than the interval played. It would sound dark and soft.",
+        "Minor 2nd is 1 semitone narrower than the interval played. It would sound tight and tense, almost clashing."
+      ],
+      "id": "ear-interval-seconds-4"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the size of this rising interval?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Minor 3rd",
+        "Major 2nd",
+        "Minor 2nd"
+      ],
+      "answer": 2,
+      "why": "Both are steps, but a minor 2nd is the cramped half step that leans and almost clashes, while a major 2nd is a whole step with room in it, like do to re.",
+      "explanations": [
+        "Minor 3rd is 2 semitones wider than the interval played. It would sound dark and soft.",
+        "Major 2nd is 1 semitone wider than the interval played. It would sound like an ordinary scale step.",
+        "Minor 2nd, 1 semitone up. The two notes sit a half step apart: tight, leaning, with no room for a scale note between them."
+      ],
+      "id": "ear-interval-seconds-5"
+    },
+    {
+      "type": "mcq",
+      "q": "The melody rises from one note to the next. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Major 2nd",
+        "Minor 3rd",
+        "Minor 2nd"
+      ],
+      "answer": 0,
+      "why": "Both are steps, but a minor 2nd is the cramped half step that leans and almost clashes, while a major 2nd is a whole step with room in it, like do to re.",
+      "explanations": [
+        "Major 2nd, 2 semitones up. A whole step: a relaxed, singable step like do to re, with room between the notes.",
+        "Minor 3rd is 1 semitone wider than the interval played. It would sound dark and soft.",
+        "Minor 2nd is 1 semitone narrower than the interval played. It would sound tight and tense, almost clashing."
+      ],
+      "id": "ear-interval-seconds-6"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval do you hear, going up?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "Major 2nd",
+        "Minor 3rd",
+        "Minor 2nd"
+      ],
+      "answer": 2,
+      "why": "Both are steps, but a minor 2nd is the cramped half step that leans and almost clashes, while a major 2nd is a whole step with room in it, like do to re.",
+      "explanations": [
+        "Major 2nd is 1 semitone wider than the interval played. It would sound like an ordinary scale step.",
+        "Minor 3rd is 2 semitones wider than the interval played. It would sound dark and soft.",
+        "Minor 2nd, 1 semitone up. The two notes sit a half step apart: tight, leaning, with no room for a scale note between them."
+      ],
+      "id": "ear-interval-seconds-7"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, the second higher than the first. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "Minor 2nd",
+        "Major 2nd",
+        "Minor 3rd"
+      ],
+      "answer": 1,
+      "why": "Both are steps, but a minor 2nd is the cramped half step that leans and almost clashes, while a major 2nd is a whole step with room in it, like do to re.",
+      "explanations": [
+        "Minor 2nd is 1 semitone narrower than the interval played. It would sound tight and tense, almost clashing.",
+        "Major 2nd, 2 semitones up. A whole step: a relaxed, singable step like do to re, with room between the notes.",
+        "Minor 3rd is 1 semitone wider than the interval played. It would sound dark and soft."
+      ],
+      "id": "ear-interval-seconds-8"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval is heard from the lower note up to the higher one?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.0,
+        "gap": 0.35
+      },
+      "options": [
+        "Major 2nd",
+        "Minor 3rd",
+        "Minor 2nd"
+      ],
+      "answer": 2,
+      "why": "Both are steps, but a minor 2nd is the cramped half step that leans and almost clashes, while a major 2nd is a whole step with room in it, like do to re.",
+      "explanations": [
+        "Major 2nd is 1 semitone wider than the interval played. It would sound like an ordinary scale step.",
+        "Minor 3rd is 2 semitones wider than the interval played. It would sound dark and soft.",
+        "Minor 2nd, 1 semitone up. The two notes sit a half step apart: tight, leaning, with no room for a scale note between them."
+      ],
+      "id": "ear-interval-seconds-9"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the two notes in order. Which interval goes up from the first to the second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Major 2nd",
+        "Minor 3rd",
+        "Minor 2nd"
+      ],
+      "answer": 0,
+      "why": "Both are steps, but a minor 2nd is the cramped half step that leans and almost clashes, while a major 2nd is a whole step with room in it, like do to re.",
+      "explanations": [
+        "Major 2nd, 2 semitones up. A whole step: a relaxed, singable step like do to re, with room between the notes.",
+        "Minor 3rd is 1 semitone wider than the interval played. It would sound dark and soft.",
+        "Minor 2nd is 1 semitone narrower than the interval played. It would sound tight and tense, almost clashing."
+      ],
+      "id": "ear-interval-seconds-10"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the size of this rising interval?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Minor 2nd",
+        "Minor 3rd",
+        "Major 2nd"
+      ],
+      "answer": 0,
+      "why": "Both are steps, but a minor 2nd is the cramped half step that leans and almost clashes, while a major 2nd is a whole step with room in it, like do to re.",
+      "explanations": [
+        "Minor 2nd, 1 semitone up. The two notes sit a half step apart: tight, leaning, with no room for a scale note between them.",
+        "Minor 3rd is 2 semitones wider than the interval played. It would sound dark and soft.",
+        "Major 2nd is 1 semitone wider than the interval played. It would sound like an ordinary scale step."
+      ],
+      "id": "ear-interval-seconds-11"
+    },
+    {
+      "type": "mcq",
+      "q": "The melody rises from one note to the next. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "Major 2nd",
+        "Minor 3rd",
+        "Minor 2nd"
+      ],
+      "answer": 2,
+      "why": "Both are steps, but a minor 2nd is the cramped half step that leans and almost clashes, while a major 2nd is a whole step with room in it, like do to re.",
+      "explanations": [
+        "Major 2nd is 1 semitone wider than the interval played. It would sound like an ordinary scale step.",
+        "Minor 3rd is 2 semitones wider than the interval played. It would sound dark and soft.",
+        "Minor 2nd, 1 semitone up. The two notes sit a half step apart: tight, leaning, with no room for a scale note between them."
+      ],
+      "id": "ear-interval-seconds-12"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval do you hear, going down?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -1
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Minor 2nd",
+        "Major 2nd",
+        "Minor 3rd"
+      ],
+      "answer": 0,
+      "why": "The minor 2nd sounds tight and tense, almost clashing; the major 2nd sounds like a relaxed step of a scale, with room between the notes. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Minor 2nd, 1 semitone down. It sounds tight and tense, almost clashing.",
+        "Major 2nd is 1 semitone wider than the interval played. It would sound like a relaxed step of a scale, with room between the notes. The classic one-semitone slip.",
+        "Minor 3rd is 2 semitones wider than the interval played. It would sound dark and soft."
+      ],
+      "id": "ear-interval-seconds-13"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, the second lower than the first. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -2
+          ]
+        ],
+        "root": {
+          "min": "C5",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "Minor 2nd",
+        "Minor 3rd",
+        "Major 2nd"
+      ],
+      "answer": 2,
+      "why": "The major 2nd sounds like a relaxed step of a scale, with room between the notes; the minor 3rd sounds dark and soft. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Minor 2nd is 1 semitone narrower than the interval played. It would sound tight and tense, almost clashing. The classic one-semitone slip.",
+        "Minor 3rd is 1 semitone wider than the interval played. It would sound dark and soft. The classic one-semitone slip.",
+        "Major 2nd, 2 semitones down. It sounds like a relaxed step of a scale, with room between the notes."
+      ],
+      "id": "ear-interval-seconds-14"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval is heard from the higher note down to the lower one?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -2
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "Minor 2nd",
+        "Major 2nd",
+        "Minor 3rd"
+      ],
+      "answer": 1,
+      "why": "The major 2nd sounds like a relaxed step of a scale, with room between the notes; the minor 3rd sounds dark and soft. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Minor 2nd is 1 semitone narrower than the interval played. It would sound tight and tense, almost clashing. The classic one-semitone slip.",
+        "Major 2nd, 2 semitones down. It sounds like a relaxed step of a scale, with room between the notes.",
+        "Minor 3rd is 1 semitone wider than the interval played. It would sound dark and soft. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-seconds-15"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the two notes in order. Which interval falls from the first to the second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -1
+          ]
+        ],
+        "root": {
+          "min": "C5",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.0,
+        "gap": 0.35
+      },
+      "options": [
+        "Minor 2nd",
+        "Major 2nd",
+        "Minor 3rd"
+      ],
+      "answer": 0,
+      "why": "The minor 2nd sounds tight and tense, almost clashing; the major 2nd sounds like a relaxed step of a scale, with room between the notes. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Minor 2nd, 1 semitone down. It sounds tight and tense, almost clashing.",
+        "Major 2nd is 1 semitone wider than the interval played. It would sound like a relaxed step of a scale, with room between the notes. The classic one-semitone slip.",
+        "Minor 3rd is 2 semitones wider than the interval played. It would sound dark and soft."
+      ],
+      "id": "ear-interval-seconds-16"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the size of this falling interval?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -2
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Minor 2nd",
+        "Minor 3rd",
+        "Major 2nd"
+      ],
+      "answer": 2,
+      "why": "The major 2nd sounds like a relaxed step of a scale, with room between the notes; the minor 3rd sounds dark and soft. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Minor 2nd is 1 semitone narrower than the interval played. It would sound tight and tense, almost clashing. The classic one-semitone slip.",
+        "Minor 3rd is 1 semitone wider than the interval played. It would sound dark and soft. The classic one-semitone slip.",
+        "Major 2nd, 2 semitones down. It sounds like a relaxed step of a scale, with room between the notes."
+      ],
+      "id": "ear-interval-seconds-17"
+    },
+    {
+      "type": "mcq",
+      "q": "The melody drops from one note to the next. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -1
+          ]
+        ],
+        "root": {
+          "min": "C5",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Major 2nd",
+        "Minor 2nd",
+        "Minor 3rd"
+      ],
+      "answer": 1,
+      "why": "The minor 2nd sounds tight and tense, almost clashing; the major 2nd sounds like a relaxed step of a scale, with room between the notes. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Major 2nd is 1 semitone wider than the interval played. It would sound like a relaxed step of a scale, with room between the notes. The classic one-semitone slip.",
+        "Minor 2nd, 1 semitone down. It sounds tight and tense, almost clashing.",
+        "Minor 3rd is 2 semitones wider than the interval played. It would sound dark and soft."
+      ],
+      "id": "ear-interval-seconds-18"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval do you hear, going down?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -1
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Major 2nd",
+        "Minor 3rd",
+        "Minor 2nd"
+      ],
+      "answer": 2,
+      "why": "The minor 2nd sounds tight and tense, almost clashing; the major 2nd sounds like a relaxed step of a scale, with room between the notes. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Major 2nd is 1 semitone wider than the interval played. It would sound like a relaxed step of a scale, with room between the notes. The classic one-semitone slip.",
+        "Minor 3rd is 2 semitones wider than the interval played. It would sound dark and soft.",
+        "Minor 2nd, 1 semitone down. It sounds tight and tense, almost clashing."
+      ],
+      "id": "ear-interval-seconds-19"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, the second lower than the first. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -2
+          ]
+        ],
+        "root": {
+          "min": "C5",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "Major 2nd",
+        "Minor 2nd",
+        "Minor 3rd"
+      ],
+      "answer": 0,
+      "why": "The major 2nd sounds like a relaxed step of a scale, with room between the notes; the minor 3rd sounds dark and soft. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Major 2nd, 2 semitones down. It sounds like a relaxed step of a scale, with room between the notes.",
+        "Minor 2nd is 1 semitone narrower than the interval played. It would sound tight and tense, almost clashing. The classic one-semitone slip.",
+        "Minor 3rd is 1 semitone wider than the interval played. It would sound dark and soft. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-seconds-20"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval is heard from the higher note down to the lower one?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -1
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "Major 2nd",
+        "Minor 2nd",
+        "Minor 3rd"
+      ],
+      "answer": 1,
+      "why": "The minor 2nd sounds tight and tense, almost clashing; the major 2nd sounds like a relaxed step of a scale, with room between the notes. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Major 2nd is 1 semitone wider than the interval played. It would sound like a relaxed step of a scale, with room between the notes. The classic one-semitone slip.",
+        "Minor 2nd, 1 semitone down. It sounds tight and tense, almost clashing.",
+        "Minor 3rd is 2 semitones wider than the interval played. It would sound dark and soft."
+      ],
+      "id": "ear-interval-seconds-21"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the two notes in order. Which interval falls from the first to the second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -2
+          ]
+        ],
+        "root": {
+          "min": "C5",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.0,
+        "gap": 0.35
+      },
+      "options": [
+        "Minor 2nd",
+        "Minor 3rd",
+        "Major 2nd"
+      ],
+      "answer": 2,
+      "why": "The major 2nd sounds like a relaxed step of a scale, with room between the notes; the minor 3rd sounds dark and soft. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Minor 2nd is 1 semitone narrower than the interval played. It would sound tight and tense, almost clashing. The classic one-semitone slip.",
+        "Minor 3rd is 1 semitone wider than the interval played. It would sound dark and soft. The classic one-semitone slip.",
+        "Major 2nd, 2 semitones down. It sounds like a relaxed step of a scale, with room between the notes."
+      ],
+      "id": "ear-interval-seconds-22"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes sound at the same time. Which interval do they form?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            1
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.6
+      },
+      "options": [
+        "Major 2nd",
+        "Minor 3rd",
+        "Minor 2nd"
+      ],
+      "answer": 2,
+      "why": "The minor 2nd sounds harsh, with a rubbing, beating clash; the major 2nd sounds buzzy, a milder rub than a half step. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Major 2nd is 1 semitone wider than the interval played. It would sound buzzy, a milder rub than a half step. The classic one-semitone slip.",
+        "Minor 3rd is 2 semitones wider than the interval played. It would sound smooth and dark-leaning.",
+        "Minor 2nd, 1 semitone apart, sounded together. It sounds harsh, with a rubbing, beating clash."
+      ],
+      "id": "ear-interval-seconds-23"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval do you hear when both notes ring together?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            2
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4
+      },
+      "options": [
+        "Major 2nd",
+        "Minor 2nd",
+        "Minor 3rd"
+      ],
+      "answer": 0,
+      "why": "The major 2nd sounds buzzy, a milder rub than a half step; the minor 3rd sounds smooth and dark-leaning. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Major 2nd, 2 semitones apart, sounded together. It sounds buzzy, a milder rub than a half step.",
+        "Minor 2nd is 1 semitone narrower than the interval played. It would sound harsh, with a rubbing, beating clash. The classic one-semitone slip.",
+        "Minor 3rd is 1 semitone wider than the interval played. It would sound smooth and dark-leaning. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-seconds-24"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the size of this interval, played with both notes at once?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            2
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.8
+      },
+      "options": [
+        "Minor 2nd",
+        "Major 2nd",
+        "Minor 3rd"
+      ],
+      "answer": 1,
+      "why": "The major 2nd sounds buzzy, a milder rub than a half step; the minor 3rd sounds smooth and dark-leaning. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Minor 2nd is 1 semitone narrower than the interval played. It would sound harsh, with a rubbing, beating clash. The classic one-semitone slip.",
+        "Major 2nd, 2 semitones apart, sounded together. It sounds buzzy, a milder rub than a half step.",
+        "Minor 3rd is 1 semitone wider than the interval played. It would sound smooth and dark-leaning. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-seconds-25"
+    },
+    {
+      "type": "mcq",
+      "q": "A pair of notes is struck together. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            1
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.5
+      },
+      "options": [
+        "Major 2nd",
+        "Minor 3rd",
+        "Minor 2nd"
+      ],
+      "answer": 2,
+      "why": "The minor 2nd sounds harsh, with a rubbing, beating clash; the major 2nd sounds buzzy, a milder rub than a half step. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Major 2nd is 1 semitone wider than the interval played. It would sound buzzy, a milder rub than a half step. The classic one-semitone slip.",
+        "Minor 3rd is 2 semitones wider than the interval played. It would sound smooth and dark-leaning.",
+        "Minor 2nd, 1 semitone apart, sounded together. It sounds harsh, with a rubbing, beating clash."
+      ],
+      "id": "ear-interval-seconds-26"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the two notes sounding together. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            2
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.7
+      },
+      "options": [
+        "Minor 2nd",
+        "Major 2nd",
+        "Minor 3rd"
+      ],
+      "answer": 1,
+      "why": "The major 2nd sounds buzzy, a milder rub than a half step; the minor 3rd sounds smooth and dark-leaning. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Minor 2nd is 1 semitone narrower than the interval played. It would sound harsh, with a rubbing, beating clash. The classic one-semitone slip.",
+        "Major 2nd, 2 semitones apart, sounded together. It sounds buzzy, a milder rub than a half step.",
+        "Minor 3rd is 1 semitone wider than the interval played. It would sound smooth and dark-leaning. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-seconds-27"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval lies between the two notes sounding together?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            1
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4
+      },
+      "options": [
+        "Minor 2nd",
+        "Major 2nd",
+        "Minor 3rd"
+      ],
+      "answer": 0,
+      "why": "The minor 2nd sounds harsh, with a rubbing, beating clash; the major 2nd sounds buzzy, a milder rub than a half step. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Minor 2nd, 1 semitone apart, sounded together. It sounds harsh, with a rubbing, beating clash.",
+        "Major 2nd is 1 semitone wider than the interval played. It would sound buzzy, a milder rub than a half step. The classic one-semitone slip.",
+        "Minor 3rd is 2 semitones wider than the interval played. It would sound smooth and dark-leaning."
+      ],
+      "id": "ear-interval-seconds-28"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval do you hear when both notes ring together?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            2
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4
+      },
+      "options": [
+        "Minor 2nd",
+        "Major 2nd",
+        "Minor 3rd"
+      ],
+      "answer": 1,
+      "why": "The major 2nd sounds buzzy, a milder rub than a half step; the minor 3rd sounds smooth and dark-leaning. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Minor 2nd is 1 semitone narrower than the interval played. It would sound harsh, with a rubbing, beating clash. The classic one-semitone slip.",
+        "Major 2nd, 2 semitones apart, sounded together. It sounds buzzy, a milder rub than a half step.",
+        "Minor 3rd is 1 semitone wider than the interval played. It would sound smooth and dark-leaning. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-seconds-30"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the size of this interval, played with both notes at once?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            1
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.8
+      },
+      "options": [
+        "Minor 2nd",
+        "Major 2nd",
+        "Minor 3rd"
+      ],
+      "answer": 0,
+      "why": "The minor 2nd sounds harsh, with a rubbing, beating clash; the major 2nd sounds buzzy, a milder rub than a half step. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Minor 2nd, 1 semitone apart, sounded together. It sounds harsh, with a rubbing, beating clash.",
+        "Major 2nd is 1 semitone wider than the interval played. It would sound buzzy, a milder rub than a half step. The classic one-semitone slip.",
+        "Minor 3rd is 2 semitones wider than the interval played. It would sound smooth and dark-leaning."
+      ],
+      "id": "ear-interval-seconds-31"
+    },
+    {
+      "type": "mcq",
+      "q": "A pair of notes is struck together. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            2
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.5
+      },
+      "options": [
+        "Minor 2nd",
+        "Minor 3rd",
+        "Major 2nd"
+      ],
+      "answer": 2,
+      "why": "The major 2nd sounds buzzy, a milder rub than a half step; the minor 3rd sounds smooth and dark-leaning. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Minor 2nd is 1 semitone narrower than the interval played. It would sound harsh, with a rubbing, beating clash. The classic one-semitone slip.",
+        "Minor 3rd is 1 semitone wider than the interval played. It would sound smooth and dark-leaning. The classic one-semitone slip.",
+        "Major 2nd, 2 semitones apart, sounded together. It sounds buzzy, a milder rub than a half step."
+      ],
+      "id": "ear-interval-seconds-32"
+    }
+  ]
+}

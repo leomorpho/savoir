@@ -1,0 +1,60 @@
+{
+  "format": "text/1",
+  "mistake": "A note name alone tells you its non-chord-tone type.",
+  "animation_todo": "Switch the ending of C–D–E to C–D–C. Keep D highlighted while the path changes from connection to return.",
+  "sources": [
+    "ml2_passing",
+    "ml2_neighbour",
+    "ml2_label_nct"
+  ],
+  "exercises": [
+    {
+      "id": "comp-passing-neighbour-1",
+      "type": "mcq",
+      "q": "Over C major, C–D–E moves in scale steps. What is D?",
+      "why": "D fills the scale-step gap between two different chord tones while motion continues in one direction.",
+      "options": [
+        "A lower neighbour.",
+        "A passing tone.",
+        "An anticipation of a new chord."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "comp-passing-neighbour-2",
+      "type": "qa",
+      "q": "Over C major, E–D–E returns to its starting pitch. What is D?",
+      "a": "A lower neighbour.",
+      "why": "The line leaves E by step and returns to E, so D decorates a stationary target."
+    },
+    {
+      "id": "comp-passing-neighbour-3",
+      "type": "qa",
+      "q": "A brief asks for an upper neighbour around E. Does E–F–G meet it?",
+      "a": "No. It continues onward; return to E to complete the neighbour pattern.",
+      "why": "E–F–G continues upward. A neighbour figure must return to the note it left."
+    }
+  ],
+  "source_exercises": [
+    "pass-staff",
+    "pass-audio",
+    "pass-vs-neigh",
+    "pass-effect",
+    "neigh-staff",
+    "neigh-audio",
+    "neigh-sort",
+    "neigh-effect",
+    "nct-01",
+    "nct-02",
+    "nct-03",
+    "nct-04",
+    "nct-05",
+    "nct-06",
+    "nct-07",
+    "nct-08",
+    "nct-09",
+    "nct-10",
+    "nct-11",
+    "nct-12"
+  ]
+}

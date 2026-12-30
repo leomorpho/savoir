@@ -1,0 +1,733 @@
+{
+  "format": "text/1",
+  "sources": [
+    "eme_steps_major"
+  ],
+  "mistake": "Recognising the contour is enough without locating the first degree.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating dictate a stepwise melody. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A short progression sets a major key, then a three-note melody plays. Which scale degrees does it use?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.12
+      },
+      "options": [
+        "3–2–1",
+        "1–2–3",
+        "2–3–4"
+      ],
+      "answer": 1,
+      "why": "Name the first note against home, then follow the direction of each step. The closest option, 3–2–1, is the melody played backwards.",
+      "explanations": [
+        "3–2–1 is the melody played backwards: note 1 would be 3, 4 semitones above the 1 heard; note 3 would be 1, 4 semitones below the 3 heard.",
+        "1–2–3 is the melody: it starts on 1, steps up to 2, steps up to 3.",
+        "2–3–4 is the whole melody a step off: it would start on 2 and end on 4, where the melody starts on 1 and ends on 3."
+      ],
+      "id": "ear-melody-steps-1"
+    },
+    {
+      "id": "ear-melody-steps-2",
+      "type": "match",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.15
+      },
+      "q": "After the opening harmony, match each melody note’s position to its scale degree. Count only the single-note melody.",
+      "pairs": [
+        [
+          "Note 1",
+          "3"
+        ],
+        [
+          "Note 2",
+          "2"
+        ],
+        [
+          "Note 3",
+          "1"
+        ]
+      ],
+      "why": "Keep the tonic fixed and match each position, preserving the full heard order."
+    },
+    {
+      "id": "ear-melody-steps-3",
+      "type": "multi_select",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.1
+      },
+      "q": "After the opening harmony, which scale degrees occur in the single-note melody? Select every heard degree; ignore repetitions.",
+      "options": [
+        "1",
+        "2",
+        "♭3",
+        "3",
+        "4",
+        "5",
+        "♭6",
+        "6",
+        "♭7",
+        "7"
+      ],
+      "answers": [
+        3,
+        4,
+        5
+      ],
+      "why": "Count a degree only if it appears in the melody, not merely inside the opening reference chords. Lowered degrees use parallel-major labels."
+    },
+    {
+      "type": "mcq",
+      "q": "A short progression sets a major key, then a three-note melody plays. Which scale degrees does it use?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            4
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.12
+      },
+      "options": [
+        "3–4–5",
+        "5–4–3",
+        "6–5–4"
+      ],
+      "answer": 1,
+      "why": "Name the first note against home, then follow the direction of each step. The closest option, 3–4–5, is the melody played backwards.",
+      "explanations": [
+        "3–4–5 is the melody played backwards: note 1 would be 3, 3 semitones below the 5 heard; note 3 would be 5, 3 semitones above the 3 heard.",
+        "5–4–3 is the melody: it starts on 5, steps down to 4, steps down to 3.",
+        "6–5–4 is the whole melody a step off: it would start on 6 and end on 4, where the melody starts on 5 and ends on 3."
+      ],
+      "id": "ear-melody-steps-4"
+    },
+    {
+      "type": "mcq",
+      "q": "The chords establish a major key, then three notes play in turn. Which degrees are they, in order?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.15
+      },
+      "options": [
+        "4–3–2",
+        "1–2–3",
+        "2–3–4"
+      ],
+      "answer": 2,
+      "why": "Listen first for up or down, then for where the line starts relative to home. The closest option, 4–3–2, is the melody played backwards.",
+      "explanations": [
+        "4–3–2 is the melody played backwards: note 1 would be 4, 3 semitones above the 2 heard; note 3 would be 2, 3 semitones below the 4 heard.",
+        "1–2–3 is the whole melody a step off: it would start on 1 and end on 3, where the melody starts on 2 and ends on 4.",
+        "2–3–4 is the melody: it starts on 2, steps up to 3, steps up to 4."
+      ],
+      "id": "ear-melody-steps-5"
+    },
+    {
+      "id": "ear-melody-steps-6",
+      "type": "match",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            7
+          ],
+          [
+            9
+          ],
+          [
+            11
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.1
+      },
+      "q": "After the opening harmony, match each melody note’s position to its scale degree. Count only the single-note melody.",
+      "pairs": [
+        [
+          "Note 1",
+          "5"
+        ],
+        [
+          "Note 2",
+          "6"
+        ],
+        [
+          "Note 3",
+          "7"
+        ]
+      ],
+      "why": "Keep the tonic fixed and match each position, preserving the full heard order."
+    },
+    {
+      "id": "ear-melody-steps-7",
+      "type": "multi_select",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.12
+      },
+      "q": "After the opening harmony, which scale degrees occur in the single-note melody? Select every heard degree; ignore repetitions.",
+      "options": [
+        "1",
+        "2",
+        "♭3",
+        "3",
+        "4",
+        "5",
+        "♭6",
+        "6",
+        "♭7",
+        "7"
+      ],
+      "answers": [
+        1,
+        3
+      ],
+      "why": "Count a degree only if it appears in the melody, not merely inside the opening reference chords. Lowered degrees use parallel-major labels."
+    },
+    {
+      "type": "mcq",
+      "q": "The chords establish a major key, then three notes play in turn. Which degrees are they, in order?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.15
+      },
+      "options": [
+        "5–6–5",
+        "4–3–4",
+        "5–4–5"
+      ],
+      "answer": 2,
+      "why": "Listen first for up or down, then for where the line starts relative to home. The closest option, 5–6–5, is one note a leap off.",
+      "explanations": [
+        "5–6–5 is one note a leap off: note 2 would be 6, 4 semitones above the 4 heard.",
+        "4–3–4 is the whole melody a step off: it would start on 4 and end on 4, where the melody starts on 5 and ends on 5.",
+        "5–4–5 is the melody: it starts on 5, steps down to 4, steps up to 5."
+      ],
+      "id": "ear-melody-steps-8"
+    },
+    {
+      "type": "mcq",
+      "q": "After four chords that set the key, a three-note melody plays. What degrees does it use?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            9
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.1
+      },
+      "options": [
+        "4–5–6",
+        "6–5–4",
+        "7–6–5"
+      ],
+      "answer": 1,
+      "why": "Each step is the next degree: once you have the start and the direction, the rest follows. The closest option, 4–5–6, is the melody played backwards.",
+      "explanations": [
+        "4–5–6 is the melody played backwards: note 1 would be 4, 4 semitones below the 6 heard; note 3 would be 6, 4 semitones above the 4 heard.",
+        "6–5–4 is the melody: it starts on 6, steps down to 5, steps down to 4.",
+        "7–6–5 is the whole melody a step off: it would start on 7 and end on 5, where the melody starts on 6 and ends on 4."
+      ],
+      "id": "ear-melody-steps-9"
+    },
+    {
+      "id": "ear-melody-steps-10",
+      "type": "match",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            5
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.12
+      },
+      "q": "After the opening harmony, match each melody note’s position to its scale degree. Count only the single-note melody.",
+      "pairs": [
+        [
+          "Note 1",
+          "4"
+        ],
+        [
+          "Note 2",
+          "3"
+        ],
+        [
+          "Note 3",
+          "2"
+        ]
+      ],
+      "why": "Keep the tonic fixed and match each position, preserving the full heard order."
+    },
+    {
+      "id": "ear-melody-steps-11",
+      "type": "multi_select",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.55,
+        "gap": 0.15
+      },
+      "q": "After the opening harmony, which scale degrees occur in the single-note melody? Select every heard degree; ignore repetitions.",
+      "options": [
+        "1",
+        "2",
+        "♭3",
+        "3",
+        "4",
+        "5",
+        "♭6",
+        "6",
+        "♭7",
+        "7"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "why": "Count a degree only if it appears in the melody, not merely inside the opening reference chords. Lowered degrees use parallel-major labels."
+    },
+    {
+      "type": "mcq",
+      "q": "After four chords that set the key, a three-note melody plays. What degrees does it use?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            -1,
+            2,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            9
+          ],
+          [
+            11
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.1
+      },
+      "options": [
+        "8–7–6",
+        "6–7–8",
+        "5–6–7",
+        "6–7–7"
+      ],
+      "answer": 1,
+      "why": "Each step is the next degree: once you have the start and the direction, the rest follows. The closest option, 8–7–6, is the melody played backwards.",
+      "explanations": [
+        "8–7–6 is the melody played backwards: note 1 would be 8, 3 semitones above the 6 heard; note 3 would be 6, 3 semitones below the 8 heard.",
+        "6–7–8 is the melody: it starts on 6, steps up to 7, steps up to 8.",
+        "5–6–7 is the whole melody a step off: it would start on 5 and end on 7, where the melody starts on 6 and ends on 8.",
+        "6–7–7 is one note a step off: note 3 would be 7, 1 semitone below the 8 heard."
+      ],
+      "id": "ear-melody-steps-12"
+    }
+  ]
+}

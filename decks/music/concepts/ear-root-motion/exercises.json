@@ -1,0 +1,584 @@
+{
+  "format": "text/1",
+  "sources": [
+    "epc_root_motion"
+  ],
+  "mistake": "Any smooth upper voice means the roots moved by step.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear the distance between chord roots. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Two chords play in a major key. How far does the bass move from the first chord to the second?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -15,
+            4,
+            9,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
+      },
+      "options": [
+        "Third (3 or 4 semitones)",
+        "Step (1 or 2 semitones)",
+        "Fourth or fifth (5 or 7 semitones)"
+      ],
+      "answer": 0,
+      "why": "A third keeps two notes the same, so the change sounds like a shift of colour, not a journey.",
+      "explanations": [
+        "I to vi: the roots are 3 semitones apart, a minor third. A third: the chords share two notes, so the change is gentle.",
+        "Step would be 1 or 2 semitones; these roots are 3 semitones apart, wider than that.",
+        "Fourth or fifth would be 5 or 7 semitones; these roots are 3 semitones apart, narrower than that."
+      ],
+      "id": "ear-root-motion-1"
+    },
+    {
+      "type": "mcq",
+      "q": "A bass note moves as one chord changes to another. How big is the move, counting the root of each chord?",
+      "audio": {
+        "notes": [
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.1
+      },
+      "options": [
+        "Fourth or fifth (5 or 7 semitones)",
+        "Third (3 or 4 semitones)",
+        "Step (1 or 2 semitones)"
+      ],
+      "answer": 2,
+      "why": "A step is the smallest bass move: the roots touch like neighbours on a scale, and the two chords share no note.",
+      "explanations": [
+        "Fourth or fifth would be 5 or 7 semitones; these roots are 2 semitones apart, narrower than that.",
+        "Third would be 3 or 4 semitones; these roots are 2 semitones apart, narrower than that.",
+        "IV to V: the roots are 2 semitones apart, a whole step. A step: the bass moves to an adjacent scale note and the chords share no notes."
+      ],
+      "id": "ear-root-motion-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Two chords play in a major key. How far does the bass move from the first chord to the second?",
+      "audio": {
+        "notes": [
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.15
+      },
+      "options": [
+        "Step (1 or 2 semitones)",
+        "Fourth or fifth (5 or 7 semitones)",
+        "Third (3 or 4 semitones)"
+      ],
+      "answer": 1,
+      "why": "A fourth or fifth is the largest leap the bass usually makes between chords; it sounds like going somewhere.",
+      "explanations": [
+        "Step would be 1 or 2 semitones; these roots are 5 semitones apart, wider than that.",
+        "V to I: the roots are 5 semitones apart, a fourth (or a fifth the other way). A fourth or fifth: the strongest root motion, with one shared note.",
+        "Third would be 3 or 4 semitones; these roots are 5 semitones apart, wider than that."
+      ],
+      "id": "ear-root-motion-3"
+    },
+    {
+      "type": "mcq",
+      "q": "A bass note moves as one chord changes to another. How big is the move, counting the root of each chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -8,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.75,
+        "gap": 0.1
+      },
+      "options": [
+        "Fourth or fifth (5 or 7 semitones)",
+        "Third (3 or 4 semitones)",
+        "Step (1 or 2 semitones)"
+      ],
+      "answer": 1,
+      "why": "A third keeps two notes the same, so the change sounds like a shift of colour, not a journey.",
+      "explanations": [
+        "Fourth or fifth would be 5 or 7 semitones; these roots are 4 semitones apart, narrower than that.",
+        "I to iii: the roots are 4 semitones apart, a major third. A third: the chords share two notes, so the change is gentle.",
+        "Step would be 1 or 2 semitones; these roots are 4 semitones apart, wider than that."
+      ],
+      "id": "ear-root-motion-4"
+    },
+    {
+      "type": "mcq",
+      "q": "Two chords play in a major key. How far does the bass move from the first chord to the second?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            14
+          ],
+          [
+            -5,
+            7,
+            11,
+            14
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.12
+      },
+      "options": [
+        "Step (1 or 2 semitones)",
+        "Fourth or fifth (5 or 7 semitones)",
+        "Third (3 or 4 semitones)"
+      ],
+      "answer": 1,
+      "why": "A fourth or fifth is the largest leap the bass usually makes between chords; it sounds like going somewhere.",
+      "explanations": [
+        "Step would be 1 or 2 semitones; these roots are 5 semitones apart, wider than that.",
+        "ii to V: the roots are 5 semitones apart, a fourth (or a fifth the other way). A fourth or fifth: the strongest root motion, with one shared note.",
+        "Third would be 3 or 4 semitones; these roots are 5 semitones apart, wider than that."
+      ],
+      "id": "ear-root-motion-5"
+    },
+    {
+      "type": "mcq",
+      "q": "A bass note moves as one chord changes to another. How big is the move, counting the root of each chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -10,
+            5,
+            9,
+            14
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.85,
+        "gap": 0.14
+      },
+      "options": [
+        "Third (3 or 4 semitones)",
+        "Step (1 or 2 semitones)",
+        "Fourth or fifth (5 or 7 semitones)"
+      ],
+      "answer": 1,
+      "why": "A step is the smallest bass move: the roots touch like neighbours on a scale, and the two chords share no note.",
+      "explanations": [
+        "Third would be 3 or 4 semitones; these roots are 2 semitones apart, narrower than that.",
+        "I to ii: the roots are 2 semitones apart, a whole step. A step: the bass moves to an adjacent scale note and the chords share no notes.",
+        "Fourth or fifth would be 5 or 7 semitones; these roots are 2 semitones apart, narrower than that."
+      ],
+      "id": "ear-root-motion-6"
+    },
+    {
+      "type": "mcq",
+      "q": "Two chords play in a major key. How far does the bass move from the first chord to the second?",
+      "audio": {
+        "notes": [
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -3,
+            4,
+            9,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
+      },
+      "options": [
+        "Fourth or fifth (5 or 7 semitones)",
+        "Step (1 or 2 semitones)",
+        "Third (3 or 4 semitones)"
+      ],
+      "answer": 2,
+      "why": "A third keeps two notes the same, so the change sounds like a shift of colour, not a journey.",
+      "explanations": [
+        "Fourth or fifth would be 5 or 7 semitones; these roots are 4 semitones apart, narrower than that.",
+        "Step would be 1 or 2 semitones; these roots are 4 semitones apart, wider than that.",
+        "IV to vi: the roots are 4 semitones apart, a major third. A third: the chords share two notes, so the change is gentle."
+      ],
+      "id": "ear-root-motion-7"
+    },
+    {
+      "type": "mcq",
+      "q": "A bass note moves as one chord changes to another. How big is the move, counting the root of each chord?",
+      "audio": {
+        "notes": [
+          [
+            -8,
+            4,
+            7,
+            11
+          ],
+          [
+            -3,
+            4,
+            9,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.1
+      },
+      "options": [
+        "Fourth or fifth (5 or 7 semitones)",
+        "Third (3 or 4 semitones)",
+        "Step (1 or 2 semitones)"
+      ],
+      "answer": 0,
+      "why": "A fourth or fifth is the largest leap the bass usually makes between chords; it sounds like going somewhere.",
+      "explanations": [
+        "iii to vi: the roots are 5 semitones apart, a fourth (or a fifth the other way). A fourth or fifth: the strongest root motion, with one shared note.",
+        "Third would be 3 or 4 semitones; these roots are 5 semitones apart, wider than that.",
+        "Step would be 1 or 2 semitones; these roots are 5 semitones apart, wider than that."
+      ],
+      "id": "ear-root-motion-8"
+    },
+    {
+      "type": "mcq",
+      "q": "Two chords play in a major key. How far does the bass move from the first chord to the second?",
+      "audio": {
+        "notes": [
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -15,
+            4,
+            9,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.15
+      },
+      "options": [
+        "Step (1 or 2 semitones)",
+        "Fourth or fifth (5 or 7 semitones)",
+        "Third (3 or 4 semitones)"
+      ],
+      "answer": 0,
+      "why": "A step is the smallest bass move: the roots touch like neighbours on a scale, and the two chords share no note.",
+      "explanations": [
+        "V to vi: the roots are 2 semitones apart, a whole step. A step: the bass moves to an adjacent scale note and the chords share no notes.",
+        "Fourth or fifth would be 5 or 7 semitones; these roots are 2 semitones apart, narrower than that.",
+        "Third would be 3 or 4 semitones; these roots are 2 semitones apart, narrower than that."
+      ],
+      "id": "ear-root-motion-9"
+    },
+    {
+      "type": "mcq",
+      "q": "A bass note moves as one chord changes to another. How big is the move, counting the root of each chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.75,
+        "gap": 0.1
+      },
+      "options": [
+        "Fourth or fifth (5 or 7 semitones)",
+        "Step (1 or 2 semitones)",
+        "Third (3 or 4 semitones)"
+      ],
+      "answer": 0,
+      "why": "A fourth or fifth is the largest leap the bass usually makes between chords; it sounds like going somewhere.",
+      "explanations": [
+        "I to IV: the roots are 5 semitones apart, a fourth (or a fifth the other way). A fourth or fifth: the strongest root motion, with one shared note.",
+        "Step would be 1 or 2 semitones; these roots are 5 semitones apart, wider than that.",
+        "Third would be 3 or 4 semitones; these roots are 5 semitones apart, wider than that."
+      ],
+      "id": "ear-root-motion-10"
+    },
+    {
+      "type": "mcq",
+      "q": "Two chords play in a major key. How far does the bass move from the first chord to the second?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            14
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.12
+      },
+      "options": [
+        "Fourth or fifth (5 or 7 semitones)",
+        "Step (1 or 2 semitones)",
+        "Third (3 or 4 semitones)"
+      ],
+      "answer": 2,
+      "why": "A third keeps two notes the same, so the change sounds like a shift of colour, not a journey.",
+      "explanations": [
+        "Fourth or fifth would be 5 or 7 semitones; these roots are 3 semitones apart, narrower than that.",
+        "Step would be 1 or 2 semitones; these roots are 3 semitones apart, wider than that.",
+        "ii to IV: the roots are 3 semitones apart, a minor third. A third: the chords share two notes, so the change is gentle."
+      ],
+      "id": "ear-root-motion-11"
+    },
+    {
+      "type": "mcq",
+      "q": "A bass note moves as one chord changes to another. How big is the move, counting the root of each chord?",
+      "audio": {
+        "notes": [
+          [
+            -8,
+            4,
+            7,
+            11
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.85,
+        "gap": 0.14
+      },
+      "options": [
+        "Third (3 or 4 semitones)",
+        "Step (1 or 2 semitones)",
+        "Fourth or fifth (5 or 7 semitones)"
+      ],
+      "answer": 1,
+      "why": "A step is the smallest bass move: the roots touch like neighbours on a scale, and the two chords share no note.",
+      "explanations": [
+        "Third would be 3 or 4 semitones; these roots are 1 semitone apart, narrower than that.",
+        "iii to IV: the roots are 1 semitone apart, a half step. A step: the bass moves to an adjacent scale note and the chords share no notes.",
+        "Fourth or fifth would be 5 or 7 semitones; these roots are 1 semitone apart, narrower than that."
+      ],
+      "id": "ear-root-motion-12"
+    },
+    {
+      "type": "mcq",
+      "q": "Two chords play in a major key. How far does the bass move from the first chord to the second?",
+      "audio": {
+        "notes": [
+          [
+            -15,
+            4,
+            9,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
+      },
+      "options": [
+        "Fourth or fifth (5 or 7 semitones)",
+        "Step (1 or 2 semitones)",
+        "Third (3 or 4 semitones)"
+      ],
+      "answer": 1,
+      "why": "A step is the smallest bass move: the roots touch like neighbours on a scale, and the two chords share no note.",
+      "explanations": [
+        "Fourth or fifth would be 5 or 7 semitones; these roots are 2 semitones apart, narrower than that.",
+        "vi to V: the roots are 2 semitones apart, a whole step. A step: the bass moves to an adjacent scale note and the chords share no notes.",
+        "Third would be 3 or 4 semitones; these roots are 2 semitones apart, narrower than that."
+      ],
+      "id": "ear-root-motion-13"
+    },
+    {
+      "type": "mcq",
+      "q": "A bass note moves as one chord changes to another. How big is the move, counting the root of each chord?",
+      "audio": {
+        "notes": [
+          [
+            -3,
+            4,
+            9,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.1
+      },
+      "options": [
+        "Fourth or fifth (5 or 7 semitones)",
+        "Third (3 or 4 semitones)",
+        "Step (1 or 2 semitones)"
+      ],
+      "answer": 1,
+      "why": "A third keeps two notes the same, so the change sounds like a shift of colour, not a journey.",
+      "explanations": [
+        "Fourth or fifth would be 5 or 7 semitones; these roots are 4 semitones apart, narrower than that.",
+        "vi to IV: the roots are 4 semitones apart, a major third. A third: the chords share two notes, so the change is gentle.",
+        "Step would be 1 or 2 semitones; these roots are 4 semitones apart, wider than that."
+      ],
+      "id": "ear-root-motion-14"
+    }
+  ]
+}

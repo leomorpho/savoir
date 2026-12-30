@@ -1,0 +1,448 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ech_maj7_dom7"
+  ],
+  "mistake": "Every seventh chord built on a major triad is a major seventh.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear major seventh versus dominant seventh. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Which chord do you hear?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.5,
+        "gap": 0.2
+      },
+      "options": [
+        "Major triad",
+        "Dominant 7th chord",
+        "Major 7th chord"
+      ],
+      "answer": 1,
+      "why": "Dominant 7th: the top note sits 2 semitones below the octave, which gives a bluesy restlessness; raise it a semitone and it turns dreamy.",
+      "explanations": [
+        "Major triad has 3 notes; the chord played has 4. It would sound bright and settled.",
+        "Dominant 7th chord: its notes sit 4, 7 and 10 semitones above the root, so it sounds bluesy and restless, pulling onward.",
+        "Major 7th chord would put its seventh 1 semitone higher than this chord does. It would sound bright and dreamy, with a gentle sharp edge."
+      ],
+      "id": "ear-chord-major-dominant-seventh-1"
+    },
+    {
+      "type": "mcq",
+      "q": "The notes sound together. Which chord is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.2,
+        "gap": 0.2
+      },
+      "options": [
+        "Dominant 7th chord",
+        "Major triad",
+        "Major 7th chord"
+      ],
+      "answer": 2,
+      "why": "Major 7th: the top note sits only 1 semitone below the octave, a bright sharp edge that sounds dreamy; lower it a semitone and it turns bluesy.",
+      "explanations": [
+        "Dominant 7th chord would put its seventh 1 semitone lower than this chord does. It would sound bluesy and restless, pulling onward.",
+        "Major triad has 3 notes; the chord played has 4. It would sound bright and settled.",
+        "Major 7th chord: its notes sit 4, 7 and 11 semitones above the root, so it sounds bright and dreamy, with a gentle sharp edge."
+      ],
+      "id": "ear-chord-major-dominant-seventh-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Which kind of chord is this?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.8,
+        "gap": 0.2
+      },
+      "options": [
+        "Dominant 7th chord",
+        "Major 7th chord",
+        "Minor 7th chord"
+      ],
+      "answer": 0,
+      "why": "Dominant 7th: the top note sits 2 semitones below the octave, which gives a bluesy restlessness; raise it a semitone and it turns dreamy.",
+      "explanations": [
+        "Dominant 7th chord: its notes sit 4, 7 and 10 semitones above the root, so it sounds bluesy and restless, pulling onward.",
+        "Major 7th chord would put its seventh 1 semitone higher than this chord does. It would sound bright and dreamy, with a gentle sharp edge.",
+        "Minor 7th chord would put its third 1 semitone lower than this chord does. It would sound soft and mellow."
+      ],
+      "id": "ear-chord-major-dominant-seventh-3"
+    },
+    {
+      "type": "mcq",
+      "q": "The notes of a chord play one after another, low to high. Which chord is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            4
+          ],
+          [
+            7
+          ],
+          [
+            11
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.1
+      },
+      "options": [
+        "Major 7th chord",
+        "Minor 7th chord",
+        "Dominant 7th chord"
+      ],
+      "answer": 0,
+      "why": "Major 7th: the top note sits only 1 semitone below the octave, a bright sharp edge that sounds dreamy; lower it a semitone and it turns bluesy.",
+      "explanations": [
+        "Major 7th chord: its notes sit 4, 7 and 11 semitones above the root, so it sounds bright and dreamy, with a gentle sharp edge.",
+        "Minor 7th chord would put its third 1 semitone lower and its seventh 1 semitone lower than this chord does. It would sound soft and mellow.",
+        "Dominant 7th chord would put its seventh 1 semitone lower than this chord does. It would sound bluesy and restless, pulling onward."
+      ],
+      "id": "ear-chord-major-dominant-seventh-4"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the notes sounding together. Which chord is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Major 7th chord",
+        "Minor 7th chord",
+        "Dominant 7th chord"
+      ],
+      "answer": 2,
+      "why": "Dominant 7th: the top note sits 2 semitones below the octave, which gives a bluesy restlessness; raise it a semitone and it turns dreamy.",
+      "explanations": [
+        "Major 7th chord would put its seventh 1 semitone higher than this chord does. It would sound bright and dreamy, with a gentle sharp edge.",
+        "Minor 7th chord would put its third 1 semitone lower than this chord does. It would sound soft and mellow.",
+        "Dominant 7th chord: its notes sit 4, 7 and 10 semitones above the root, so it sounds bluesy and restless, pulling onward."
+      ],
+      "id": "ear-chord-major-dominant-seventh-5"
+    },
+    {
+      "type": "mcq",
+      "q": "What kind of chord plays?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "E3",
+          "max": "E5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.3,
+        "gap": 0.2
+      },
+      "options": [
+        "Major 7th chord",
+        "Major triad",
+        "Dominant 7th chord"
+      ],
+      "answer": 0,
+      "why": "Major 7th: the top note sits only 1 semitone below the octave, a bright sharp edge that sounds dreamy; lower it a semitone and it turns bluesy.",
+      "explanations": [
+        "Major 7th chord: its notes sit 4, 7 and 11 semitones above the root, so it sounds bright and dreamy, with a gentle sharp edge.",
+        "Major triad has 3 notes; the chord played has 4. It would sound bright and settled.",
+        "Dominant 7th chord would put its seventh 1 semitone lower than this chord does. It would sound bluesy and restless, pulling onward."
+      ],
+      "id": "ear-chord-major-dominant-seventh-6"
+    },
+    {
+      "type": "mcq",
+      "q": "Which chord is played?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.5,
+        "gap": 0.2
+      },
+      "options": [
+        "Major triad",
+        "Dominant 7th chord",
+        "Major 7th chord"
+      ],
+      "answer": 1,
+      "why": "Dominant 7th: the top note sits 2 semitones below the octave, which gives a bluesy restlessness; raise it a semitone and it turns dreamy.",
+      "explanations": [
+        "Major triad has 3 notes; the chord played has 4. It would sound bright and settled.",
+        "Dominant 7th chord: its notes sit 4, 7 and 10 semitones above the root, so it sounds bluesy and restless, pulling onward.",
+        "Major 7th chord would put its seventh 1 semitone higher than this chord does. It would sound bright and dreamy, with a gentle sharp edge."
+      ],
+      "id": "ear-chord-major-dominant-seventh-7"
+    },
+    {
+      "type": "mcq",
+      "q": "A chord is played note by note, rising. Which chord is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            4
+          ],
+          [
+            7
+          ],
+          [
+            11
+          ]
+        ],
+        "root": {
+          "min": "A3",
+          "max": "A4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.5,
+        "gap": 0.08
+      },
+      "options": [
+        "Major 7th chord",
+        "Dominant 7th chord",
+        "Major triad"
+      ],
+      "answer": 0,
+      "why": "Major 7th: the top note sits only 1 semitone below the octave, a bright sharp edge that sounds dreamy; lower it a semitone and it turns bluesy.",
+      "explanations": [
+        "Major 7th chord: its notes sit 4, 7 and 11 semitones above the root, so it sounds bright and dreamy, with a gentle sharp edge.",
+        "Dominant 7th chord would put its seventh 1 semitone lower than this chord does. It would sound bluesy and restless, pulling onward.",
+        "Major triad has 3 notes; the chord played has 4. It would sound bright and settled."
+      ],
+      "id": "ear-chord-major-dominant-seventh-8"
+    },
+    {
+      "type": "mcq",
+      "q": "Which chord do you hear?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.8,
+        "gap": 0.2
+      },
+      "options": [
+        "Major 7th chord",
+        "Dominant 7th chord",
+        "Minor 7th chord"
+      ],
+      "answer": 1,
+      "why": "Dominant 7th: the top note sits 2 semitones below the octave, which gives a bluesy restlessness; raise it a semitone and it turns dreamy.",
+      "explanations": [
+        "Major 7th chord would put its seventh 1 semitone higher than this chord does. It would sound bright and dreamy, with a gentle sharp edge.",
+        "Dominant 7th chord: its notes sit 4, 7 and 10 semitones above the root, so it sounds bluesy and restless, pulling onward.",
+        "Minor 7th chord would put its third 1 semitone lower than this chord does. It would sound soft and mellow."
+      ],
+      "id": "ear-chord-major-dominant-seventh-9"
+    },
+    {
+      "type": "mcq",
+      "q": "The notes sound together. Which chord is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4,
+        "gap": 0.2
+      },
+      "options": [
+        "Dominant 7th chord",
+        "Minor 7th chord",
+        "Major 7th chord"
+      ],
+      "answer": 2,
+      "why": "Major 7th: the top note sits only 1 semitone below the octave, a bright sharp edge that sounds dreamy; lower it a semitone and it turns bluesy.",
+      "explanations": [
+        "Dominant 7th chord would put its seventh 1 semitone lower than this chord does. It would sound bluesy and restless, pulling onward.",
+        "Minor 7th chord would put its third 1 semitone lower and its seventh 1 semitone lower than this chord does. It would sound soft and mellow.",
+        "Major 7th chord: its notes sit 4, 7 and 11 semitones above the root, so it sounds bright and dreamy, with a gentle sharp edge."
+      ],
+      "id": "ear-chord-major-dominant-seventh-10"
+    },
+    {
+      "type": "mcq",
+      "q": "Which kind of chord is this?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Major 7th chord",
+        "Dominant 7th chord",
+        "Minor 7th chord"
+      ],
+      "answer": 1,
+      "why": "Dominant 7th: the top note sits 2 semitones below the octave, which gives a bluesy restlessness; raise it a semitone and it turns dreamy.",
+      "explanations": [
+        "Major 7th chord would put its seventh 1 semitone higher than this chord does. It would sound bright and dreamy, with a gentle sharp edge.",
+        "Dominant 7th chord: its notes sit 4, 7 and 10 semitones above the root, so it sounds bluesy and restless, pulling onward.",
+        "Minor 7th chord would put its third 1 semitone lower than this chord does. It would sound soft and mellow."
+      ],
+      "id": "ear-chord-major-dominant-seventh-11"
+    },
+    {
+      "type": "mcq",
+      "q": "Which chord is outlined by these rising notes?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            4
+          ],
+          [
+            7
+          ],
+          [
+            11
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.15
+      },
+      "options": [
+        "Dominant 7th chord",
+        "Major triad",
+        "Major 7th chord"
+      ],
+      "answer": 2,
+      "why": "Major 7th: the top note sits only 1 semitone below the octave, a bright sharp edge that sounds dreamy; lower it a semitone and it turns bluesy.",
+      "explanations": [
+        "Dominant 7th chord would put its seventh 1 semitone lower than this chord does. It would sound bluesy and restless, pulling onward.",
+        "Major triad has 3 notes; the chord played has 4. It would sound bright and settled.",
+        "Major 7th chord: its notes sit 4, 7 and 11 semitones above the root, so it sounds bright and dreamy, with a gentle sharp edge."
+      ],
+      "id": "ear-chord-major-dominant-seventh-12"
+    }
+  ]
+}

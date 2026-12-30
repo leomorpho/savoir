@@ -1,0 +1,37 @@
+{
+  "format": "text/1",
+  "sources": [
+    "iv_perfect"
+  ],
+  "mistake": "There is no standard major fifth: widening a perfect fifth produces an augmented fifth.",
+  "animation_todo": "Change C–G to C–G♯; retain the fifth span and change the quality from perfect to augmented.",
+  "exercises": [
+    {
+      "id": "fund-perfect-interval-1",
+      "type": "qa",
+      "q": "Why is there no major fourth or minor fifth?",
+      "a": "Fourths and fifths have only one standard size, so they are perfect, not major or minor.",
+      "why": "Perfect intervals have a single standard size; only seconds, thirds, sixths and sevenths split into major and minor."
+    },
+    {
+      "id": "fund-perfect-interval-2",
+      "type": "mcq",
+      "q": "Three of these intervals are perfect, meaning they have only one standard size. Which one is not perfect?",
+      "why": "Only unisons, fourths, fifths and octaves are perfect; thirds are major or minor.",
+      "options": [
+        "Fifth",
+        "Third",
+        "Fourth",
+        "Octave"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "fund-perfect-interval-3",
+      "type": "qa",
+      "q": "C to G is a perfect fifth. Raise G to G♯. Is the result a major fifth?",
+      "a": "No. It is an augmented fifth.",
+      "why": "Unisons, fourths, fifths and octaves use the perfect quality family."
+    }
+  ]
+}

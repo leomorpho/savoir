@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ac_freq_amp_loudness",
+    "ac_loudness_sensitivity"
+  ],
+  "mistake": "A meter reading fully predicts how loud every sound will seem.",
+  "animation_todo": "Compare silent level meters with schematic equal-loudness curves. Switch frequency and playback level while holding pressure level constant.",
+  "exercises": [
+    {
+      "id": "sound-level-loudness-1",
+      "type": "mcq",
+      "q": "Two tones have equal pressure level but one is low and one is midrange. What follows?",
+      "options": [
+        "Their perceived loudness can differ",
+        "The lower one must have a higher frequency",
+        "They must sound equally loud"
+      ],
+      "answer": 0,
+      "why": "The ear weights frequencies differently; pressure level alone is insufficient."
+    },
+    {
+      "id": "sound-level-loudness-2",
+      "type": "qa",
+      "q": "An EQ version seems clearer but is also louder. What comparison removes a major confound?",
+      "a": "Match the listening levels of the original and processed versions before judging their tonal difference.",
+      "why": "Equal measured level does not guarantee equal perceived loudness."
+    },
+    {
+      "id": "sound-level-loudness-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Adding a fixed number of decibels always produces the same exact subjective loudness change for every sound.",
+        "Decibels describe a ratio relative to a reference.",
+        "Equal measured level does not guarantee equal perceived loudness."
+      ],
+      "wrong": 0,
+      "why": "Perceived loudness also depends on frequency, duration, context and listener; decibels measure a physical or signal ratio."
+    }
+  ]
+}

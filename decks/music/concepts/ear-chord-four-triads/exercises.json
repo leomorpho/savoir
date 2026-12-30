@@ -1,0 +1,454 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ech_four_triads"
+  ],
+  "mistake": "The third alone identifies every triad.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating identify four triad qualities. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Which chord do you hear?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.5,
+        "gap": 0.2
+      },
+      "options": [
+        "Augmented triad",
+        "Diminished triad",
+        "Major triad",
+        "Minor triad"
+      ],
+      "answer": 2,
+      "why": "Of the four triads, only the major one is bright and settled with a perfect fifth: a stable stack, 4 then 3 semitones.",
+      "explanations": [
+        "Augmented triad would put its fifth 1 semitone higher than this chord does. It would sound wide and glowing, with no firm ground.",
+        "Diminished triad would put its third 1 semitone lower and its fifth 1 semitone lower than this chord does. It would sound tight and tense, leaning forward.",
+        "Major triad: its notes sit 4 and 7 semitones above the root, so it sounds bright and settled.",
+        "Minor triad would put its third 1 semitone lower than this chord does. It would sound darker and softer."
+      ],
+      "id": "ear-chord-four-triads-1"
+    },
+    {
+      "type": "mcq",
+      "q": "The notes sound together. Which chord is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            8
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.2,
+        "gap": 0.2
+      },
+      "options": [
+        "Major triad",
+        "Minor triad",
+        "Augmented triad",
+        "Diminished triad"
+      ],
+      "answer": 2,
+      "why": "The augmented triad has the widest fifth (8 semitones), so it sounds stretched and floating rather than pressed.",
+      "explanations": [
+        "Major triad would put its fifth 1 semitone lower than this chord does. It would sound bright and settled.",
+        "Minor triad would put its third 1 semitone lower and its fifth 1 semitone lower than this chord does. It would sound darker and softer.",
+        "Augmented triad: its notes sit 4 and 8 semitones above the root, so it sounds wide and glowing, with no firm ground.",
+        "Diminished triad would put its third 1 semitone lower and its fifth 2 semitones lower than this chord does. It would sound tight and tense, leaning forward."
+      ],
+      "id": "ear-chord-four-triads-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Which kind of chord is this?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            6
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.8,
+        "gap": 0.2
+      },
+      "options": [
+        "Minor triad",
+        "Augmented triad",
+        "Major triad",
+        "Diminished triad"
+      ],
+      "answer": 3,
+      "why": "The diminished triad has the narrowest fifth (6 semitones), so it sounds tight and pressed rather than soft.",
+      "explanations": [
+        "Minor triad would put its fifth 1 semitone higher than this chord does. It would sound darker and softer.",
+        "Augmented triad would put its third 1 semitone higher and its fifth 2 semitones higher than this chord does. It would sound wide and glowing, with no firm ground.",
+        "Major triad would put its third 1 semitone higher and its fifth 1 semitone higher than this chord does. It would sound bright and settled.",
+        "Diminished triad: its notes sit 3 and 6 semitones above the root, so it sounds tight and tense, leaning forward."
+      ],
+      "id": "ear-chord-four-triads-3"
+    },
+    {
+      "type": "mcq",
+      "q": "The notes of a chord play one after another, low to high. Which chord is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.1
+      },
+      "options": [
+        "Major triad",
+        "Minor triad",
+        "Augmented triad",
+        "Diminished triad"
+      ],
+      "answer": 1,
+      "why": "The minor triad keeps the stable fifth of the major triad but lowers the middle note, so it sounds soft and shaded rather than tense.",
+      "explanations": [
+        "Major triad would put its third 1 semitone higher than this chord does. It would sound bright and settled.",
+        "Minor triad: its notes sit 3 and 7 semitones above the root, so it sounds darker and softer.",
+        "Augmented triad would put its third 1 semitone higher and its fifth 1 semitone higher than this chord does. It would sound wide and glowing, with no firm ground.",
+        "Diminished triad would put its fifth 1 semitone lower than this chord does. It would sound tight and tense, leaning forward."
+      ],
+      "id": "ear-chord-four-triads-4"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the notes sounding together. Which chord is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            6
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Diminished triad",
+        "Major triad",
+        "Augmented triad",
+        "Minor triad"
+      ],
+      "answer": 0,
+      "why": "The diminished triad has the narrowest fifth (6 semitones), so it sounds tight and pressed rather than soft.",
+      "explanations": [
+        "Diminished triad: its notes sit 3 and 6 semitones above the root, so it sounds tight and tense, leaning forward.",
+        "Major triad would put its third 1 semitone higher and its fifth 1 semitone higher than this chord does. It would sound bright and settled.",
+        "Augmented triad would put its third 1 semitone higher and its fifth 2 semitones higher than this chord does. It would sound wide and glowing, with no firm ground.",
+        "Minor triad would put its fifth 1 semitone higher than this chord does. It would sound darker and softer."
+      ],
+      "id": "ear-chord-four-triads-5"
+    },
+    {
+      "type": "mcq",
+      "q": "What kind of chord plays?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "E3",
+          "max": "E5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.3,
+        "gap": 0.2
+      },
+      "options": [
+        "Diminished triad",
+        "Augmented triad",
+        "Major triad",
+        "Minor triad"
+      ],
+      "answer": 2,
+      "why": "Of the four triads, only the major one is bright and settled with a perfect fifth: a stable stack, 4 then 3 semitones.",
+      "explanations": [
+        "Diminished triad would put its third 1 semitone lower and its fifth 1 semitone lower than this chord does. It would sound tight and tense, leaning forward.",
+        "Augmented triad would put its fifth 1 semitone higher than this chord does. It would sound wide and glowing, with no firm ground.",
+        "Major triad: its notes sit 4 and 7 semitones above the root, so it sounds bright and settled.",
+        "Minor triad would put its third 1 semitone lower than this chord does. It would sound darker and softer."
+      ],
+      "id": "ear-chord-four-triads-6"
+    },
+    {
+      "type": "mcq",
+      "q": "Which chord is played?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.5,
+        "gap": 0.2
+      },
+      "options": [
+        "Diminished triad",
+        "Minor triad",
+        "Major triad",
+        "Augmented triad"
+      ],
+      "answer": 1,
+      "why": "The minor triad keeps the stable fifth of the major triad but lowers the middle note, so it sounds soft and shaded rather than tense.",
+      "explanations": [
+        "Diminished triad would put its fifth 1 semitone lower than this chord does. It would sound tight and tense, leaning forward.",
+        "Minor triad: its notes sit 3 and 7 semitones above the root, so it sounds darker and softer.",
+        "Major triad would put its third 1 semitone higher than this chord does. It would sound bright and settled.",
+        "Augmented triad would put its third 1 semitone higher and its fifth 1 semitone higher than this chord does. It would sound wide and glowing, with no firm ground."
+      ],
+      "id": "ear-chord-four-triads-7"
+    },
+    {
+      "type": "mcq",
+      "q": "A chord is played note by note, rising. Which chord is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            4
+          ],
+          [
+            8
+          ]
+        ],
+        "root": {
+          "min": "A3",
+          "max": "A4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.5,
+        "gap": 0.08
+      },
+      "options": [
+        "Minor triad",
+        "Diminished triad",
+        "Major triad",
+        "Augmented triad"
+      ],
+      "answer": 3,
+      "why": "The augmented triad has the widest fifth (8 semitones), so it sounds stretched and floating rather than pressed.",
+      "explanations": [
+        "Minor triad would put its third 1 semitone lower and its fifth 1 semitone lower than this chord does. It would sound darker and softer.",
+        "Diminished triad would put its third 1 semitone lower and its fifth 2 semitones lower than this chord does. It would sound tight and tense, leaning forward.",
+        "Major triad would put its fifth 1 semitone lower than this chord does. It would sound bright and settled.",
+        "Augmented triad: its notes sit 4 and 8 semitones above the root, so it sounds wide and glowing, with no firm ground."
+      ],
+      "id": "ear-chord-four-triads-8"
+    },
+    {
+      "type": "mcq",
+      "q": "Which chord do you hear?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.8,
+        "gap": 0.2
+      },
+      "options": [
+        "Augmented triad",
+        "Diminished triad",
+        "Major triad",
+        "Minor triad"
+      ],
+      "answer": 2,
+      "why": "Of the four triads, only the major one is bright and settled with a perfect fifth: a stable stack, 4 then 3 semitones.",
+      "explanations": [
+        "Augmented triad would put its fifth 1 semitone higher than this chord does. It would sound wide and glowing, with no firm ground.",
+        "Diminished triad would put its third 1 semitone lower and its fifth 1 semitone lower than this chord does. It would sound tight and tense, leaning forward.",
+        "Major triad: its notes sit 4 and 7 semitones above the root, so it sounds bright and settled.",
+        "Minor triad would put its third 1 semitone lower than this chord does. It would sound darker and softer."
+      ],
+      "id": "ear-chord-four-triads-9"
+    },
+    {
+      "type": "mcq",
+      "q": "The notes sound together. Which chord is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            6
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4,
+        "gap": 0.2
+      },
+      "options": [
+        "Minor triad",
+        "Diminished triad",
+        "Augmented triad",
+        "Major triad"
+      ],
+      "answer": 1,
+      "why": "The diminished triad has the narrowest fifth (6 semitones), so it sounds tight and pressed rather than soft.",
+      "explanations": [
+        "Minor triad would put its fifth 1 semitone higher than this chord does. It would sound darker and softer.",
+        "Diminished triad: its notes sit 3 and 6 semitones above the root, so it sounds tight and tense, leaning forward.",
+        "Augmented triad would put its third 1 semitone higher and its fifth 2 semitones higher than this chord does. It would sound wide and glowing, with no firm ground.",
+        "Major triad would put its third 1 semitone higher and its fifth 1 semitone higher than this chord does. It would sound bright and settled."
+      ],
+      "id": "ear-chord-four-triads-10"
+    },
+    {
+      "type": "mcq",
+      "q": "Which kind of chord is this?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            8
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Diminished triad",
+        "Augmented triad",
+        "Minor triad",
+        "Major triad"
+      ],
+      "answer": 1,
+      "why": "The augmented triad has the widest fifth (8 semitones), so it sounds stretched and floating rather than pressed.",
+      "explanations": [
+        "Diminished triad would put its third 1 semitone lower and its fifth 2 semitones lower than this chord does. It would sound tight and tense, leaning forward.",
+        "Augmented triad: its notes sit 4 and 8 semitones above the root, so it sounds wide and glowing, with no firm ground.",
+        "Minor triad would put its third 1 semitone lower and its fifth 1 semitone lower than this chord does. It would sound darker and softer.",
+        "Major triad would put its fifth 1 semitone lower than this chord does. It would sound bright and settled."
+      ],
+      "id": "ear-chord-four-triads-11"
+    },
+    {
+      "type": "mcq",
+      "q": "Which chord is outlined by these rising notes?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.15
+      },
+      "options": [
+        "Diminished triad",
+        "Major triad",
+        "Minor triad",
+        "Augmented triad"
+      ],
+      "answer": 2,
+      "why": "The minor triad keeps the stable fifth of the major triad but lowers the middle note, so it sounds soft and shaded rather than tense.",
+      "explanations": [
+        "Diminished triad would put its fifth 1 semitone lower than this chord does. It would sound tight and tense, leaning forward.",
+        "Major triad would put its third 1 semitone higher than this chord does. It would sound bright and settled.",
+        "Minor triad: its notes sit 3 and 7 semitones above the root, so it sounds darker and softer.",
+        "Augmented triad would put its third 1 semitone higher and its fifth 1 semitone higher than this chord does. It would sound wide and glowing, with no firm ground."
+      ],
+      "id": "ear-chord-four-triads-12"
+    }
+  ]
+}

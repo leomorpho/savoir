@@ -1,0 +1,142 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rnn_alto_staff",
+    "rnn_tenor_staff",
+    "rp_c_clefs"
+  ],
+  "mistake": "A C clef moves the middle-C landmark; the same line does not keep its old treble name.",
+  "animation_todo": "Move the C-clef center from the third line to the fourth and track the same middle C.",
+  "exercises": [
+    {
+      "id": "read-c-clefs-1",
+      "type": "mcq",
+      "q": "A viola part lies mostly just above and below middle C. Which clef lets it stay on the staff with few ledger lines?",
+      "options": [
+        "Alto clef",
+        "Treble clef",
+        "Bass clef",
+        "Percussion clef"
+      ],
+      "answer": 0,
+      "why": "Alto clef puts middle C in the centre of the staff, so a part around middle C fits. Below, the same four notes in treble clef and in alto clef.",
+      "why_staff": [
+        {
+          "caption": "Treble clef: ledger lines",
+          "staff": {
+            "clef": "treble",
+            "measures": [
+              [
+                "A3/q",
+                "C4/q",
+                "D4/q",
+                "B3/q"
+              ]
+            ]
+          }
+        },
+        {
+          "caption": "Alto clef: on the staff",
+          "staff": {
+            "clef": "alto",
+            "measures": [
+              [
+                "A3/q",
+                "C4/q",
+                "D4/q",
+                "B3/q"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "read-c-clefs-2",
+      "type": "qa",
+      "q": "Why does a C clef help a part that stays near middle C?",
+      "a": "It puts middle C on a line near the staff's centre, so the part fits with few ledger lines.",
+      "why": "The clef sets where the nine positions sit on the pitch ladder; the C clefs centre them on middle C. Below, the same four notes in treble clef and in alto clef.",
+      "why_staff": [
+        {
+          "caption": "Treble clef: ledger lines",
+          "staff": {
+            "clef": "treble",
+            "measures": [
+              [
+                "A3/q",
+                "C4/q",
+                "D4/q",
+                "B3/q"
+              ]
+            ]
+          }
+        },
+        {
+          "caption": "Alto clef: on the staff",
+          "staff": {
+            "clef": "alto",
+            "measures": [
+              [
+                "A3/q",
+                "C4/q",
+                "D4/q",
+                "B3/q"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "read-c-clefs-3",
+      "type": "mcq",
+      "q": "Which note is drawn on the staff?",
+      "staff": {
+        "clef": "alto",
+        "measures": [
+          [
+            "C4/w"
+          ]
+        ]
+      },
+      "options": [
+        "B",
+        "E",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "why": "The clef's centre sits on the middle line, which is middle C (C4). Read as treble, that middle line would be B."
+    },
+    {
+      "id": "read-c-clefs-4",
+      "type": "mcq",
+      "q": "Which note is drawn on the staff?",
+      "staff": {
+        "clef": "alto",
+        "measures": [
+          [
+            "E4/w"
+          ]
+        ]
+      },
+      "options": [
+        "E",
+        "D",
+        "C",
+        "F"
+      ],
+      "answer": 0,
+      "why": "The fourth line is E4: one line above the middle-line C4, with D4 in the space between."
+    },
+    {
+      "id": "read-c-clefs-5",
+      "type": "qa",
+      "q": "An alto-clef part places C4 on its middle line. The clef changes to tenor. Which line now locates C4?",
+      "a": "The fourth line from the bottom.",
+      "why": "The center of a C clef marks middle C, wherever the clef is placed."
+    }
+  ],
+  "app_only": true
+}

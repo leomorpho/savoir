@@ -1,0 +1,407 @@
+{
+  "format": "text/1",
+  "sources": [
+    "egr_swing_straight",
+    "egr_swing_amount"
+  ],
+  "mistake": "Swing is simply a faster or slower tempo.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear straight versus swung timing. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Each beat holds two eighth notes. How is the beat split between them?",
+      "audio": "_music_e16_sw_01.mp3",
+      "options": [
+        "Evenly (straight)",
+        "Long, then short (swung)",
+        "Short, then long"
+      ],
+      "answer": 1,
+      "why": "Tap the beat and listen for the second note of each pair: halfway is straight, late is swung. A pair that is short then long is a snap, not swing.",
+      "explanations": [
+        "Even pairs would put the second eighth exactly halfway through the beat. Here it arrives late. Trap: swing heard as straight (light swing taken for even).",
+        "Swung: each pair is long, then short, about 2:1: the second eighth lands two thirds of the way through the beat.",
+        "Short-then-long (a snap) would put the second note early, before halfway. Swing delays it, and straight keeps it in the middle. Trap: the order of the pair reversed."
+      ],
+      "id": "ear-rhythm-swing-1"
+    },
+    {
+      "type": "mcq",
+      "q": "A pattern of eighth notes repeats. How are the two eighths of each beat spaced?",
+      "audio": "_music_e16_sw_02.mp3",
+      "options": [
+        "Long, then short (swung)",
+        "Short, then long",
+        "Evenly (straight)"
+      ],
+      "answer": 2,
+      "why": "Compare the gap before the second eighth with the gap after it. Equal gaps are straight; a long gap then a short one is swung.",
+      "explanations": [
+        "Swung would delay the second eighth of every pair into a long-short bounce. Here the pairs are even. Trap: speed or syncopation heard as swing.",
+        "Short-then-long (a snap) would put the second note early, before halfway. Swing delays it, and straight keeps it in the middle. Trap: the order of the pair reversed.",
+        "Straight: the second eighth of each beat lands exactly halfway between beats, so the line steps along in even pairs."
+      ],
+      "id": "ear-rhythm-swing-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the pairs of eighth notes. How is each beat divided?",
+      "audio": "_music_e16_sw_03.mp3",
+      "options": [
+        "Short, then long",
+        "Evenly (straight)",
+        "Long, then short (swung)"
+      ],
+      "answer": 2,
+      "why": "Tap the beat and listen for the second note of each pair: halfway is straight, late is swung. A pair that is short then long is a snap, not swing.",
+      "explanations": [
+        "Short-then-long (a snap) would put the second note early, before halfway. Swing delays it, and straight keeps it in the middle. Trap: the order of the pair reversed.",
+        "Even pairs would put the second eighth exactly halfway through the beat. Here it arrives late. Trap: swing heard as straight (light swing taken for even).",
+        "Swung: each pair is long, then short, about 2:1: the second eighth lands two thirds of the way through the beat."
+      ],
+      "id": "ear-rhythm-swing-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Each beat holds two eighth notes. How is the beat split between them?",
+      "audio": "_music_e16_sw_04.mp3",
+      "options": [
+        "Evenly (straight)",
+        "Long, then short (swung)",
+        "Short, then long"
+      ],
+      "answer": 0,
+      "why": "Compare the gap before the second eighth with the gap after it. Equal gaps are straight; a long gap then a short one is swung.",
+      "explanations": [
+        "Straight: the kicks land between the beats, but the hats show the spacing is even. Syncopation is about which positions carry notes; swing is about how the beat is split.",
+        "Swung would delay the second eighth of every pair into a long-short bounce. Here the pairs are even. Trap: off-beat notes heard as bounce.",
+        "Short-then-long (a snap) would put the second note early, before halfway. Swing delays it, and straight keeps it in the middle. Trap: the order of the pair reversed."
+      ],
+      "id": "ear-rhythm-swing-4"
+    },
+    {
+      "type": "mcq",
+      "q": "A pattern of eighth notes repeats. How are the two eighths of each beat spaced?",
+      "audio": "_music_e16_sw_05.mp3",
+      "options": [
+        "Long, then short (swung)",
+        "Short, then long",
+        "Evenly (straight)"
+      ],
+      "answer": 0,
+      "why": "Tap the beat and listen for the second note of each pair: halfway is straight, late is swung. A pair that is short then long is a snap, not swing.",
+      "explanations": [
+        "Swung: each pair is long, then short, about 3:1: the second eighth lands three quarters of the way through the beat, a hard skip.",
+        "Short-then-long (a snap) would put the second note early, before halfway. Swing delays it, and straight keeps it in the middle. Trap: the order of the pair reversed.",
+        "Even pairs would put the second eighth exactly halfway through the beat. Here it arrives late. Trap: swing heard as straight (a hard skip taken for even)."
+      ],
+      "id": "ear-rhythm-swing-5"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the pairs of eighth notes. How is each beat divided?",
+      "audio": "_music_e16_sw_06.mp3",
+      "options": [
+        "Short, then long",
+        "Evenly (straight)",
+        "Long, then short (swung)"
+      ],
+      "answer": 1,
+      "why": "Compare the gap before the second eighth with the gap after it. Equal gaps are straight; a long gap then a short one is swung.",
+      "explanations": [
+        "Short-then-long (a snap) would put the second note early, before halfway. Swing delays it, and straight keeps it in the middle. Trap: the order of the pair reversed.",
+        "Straight: the second eighth of each beat lands exactly halfway between beats, so the line steps along in even pairs. A brisk tempo can feel bouncy; the spacing is what counts.",
+        "Swung would delay the second eighth of every pair into a long-short bounce. Here the pairs are even. Trap: speed or syncopation heard as swing."
+      ],
+      "id": "ear-rhythm-swing-6"
+    },
+    {
+      "type": "mcq",
+      "q": "Each beat holds two eighth notes. How is the beat split between them?",
+      "audio": "_music_e16_sw_07.mp3",
+      "options": [
+        "Evenly (straight)",
+        "Long, then short (swung)",
+        "Short, then long"
+      ],
+      "answer": 0,
+      "why": "Tap the beat and listen for the second note of each pair: halfway is straight, late is swung. A pair that is short then long is a snap, not swing.",
+      "explanations": [
+        "Straight: the second eighth of each beat lands exactly halfway between beats, so the hits are evenly spaced.",
+        "Swung would delay the second eighth of every pair into a long-short bounce. Here the pairs are even. Trap: speed or syncopation heard as swing.",
+        "Short-then-long (a snap) would put the second note early, before halfway. Swing delays it, and straight keeps it in the middle. Trap: the order of the pair reversed."
+      ],
+      "id": "ear-rhythm-swing-7"
+    },
+    {
+      "type": "mcq",
+      "q": "A pattern of eighth notes repeats. How are the two eighths of each beat spaced?",
+      "audio": "_music_e16_sw_08.mp3",
+      "options": [
+        "Long, then short (swung)",
+        "Short, then long",
+        "Evenly (straight)"
+      ],
+      "answer": 0,
+      "why": "Compare the gap before the second eighth with the gap after it. Equal gaps are straight; a long gap then a short one is swung.",
+      "explanations": [
+        "Swung: each pair is long, then short, about 2:1: the second eighth lands two thirds of the way through the beat.",
+        "Short-then-long (a snap) would put the second note early, before halfway. Swing delays it, and straight keeps it in the middle. Trap: the order of the pair reversed.",
+        "Even pairs would put the second eighth exactly halfway through the beat. Here it arrives late. Trap: swing heard as straight (light swing taken for even)."
+      ],
+      "id": "ear-rhythm-swing-8"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the pairs of eighth notes. How is each beat divided?",
+      "audio": "_music_e16_sw_09.mp3",
+      "options": [
+        "Short, then long",
+        "Evenly (straight)",
+        "Long, then short (swung)"
+      ],
+      "answer": 1,
+      "why": "Tap the beat and listen for the second note of each pair: halfway is straight, late is swung. A pair that is short then long is a snap, not swing.",
+      "explanations": [
+        "Short-then-long (a snap) would put the second note early, before halfway. Swing delays it, and straight keeps it in the middle. Trap: the order of the pair reversed.",
+        "Straight: the notes sit between the beats, but each one lands exactly halfway, so the spacing is even. Syncopation is about which positions carry notes; swing is about how the beat is split.",
+        "Swung would delay the second eighth of every pair into a long-short bounce. Here the pairs are even. Trap: off-beat notes heard as bounce."
+      ],
+      "id": "ear-rhythm-swing-9"
+    },
+    {
+      "type": "mcq",
+      "q": "Each beat holds two eighth notes. How is the beat split between them?",
+      "audio": "_music_e16_sw_10.mp3",
+      "options": [
+        "Evenly (straight)",
+        "Long, then short (swung)",
+        "Short, then long"
+      ],
+      "answer": 1,
+      "why": "Compare the gap before the second eighth with the gap after it. Equal gaps are straight; a long gap then a short one is swung.",
+      "explanations": [
+        "Even pairs would put the second eighth exactly halfway through the beat. Here it arrives late. Trap: swing heard as straight at a fast tempo.",
+        "Swung: each pair is long, then short, about 2:1: the second eighth lands two thirds of the way through the beat.",
+        "Short-then-long (a snap) would put the second note early, before halfway. Swing delays it, and straight keeps it in the middle. Trap: the order of the pair reversed."
+      ],
+      "id": "ear-rhythm-swing-10"
+    },
+    {
+      "type": "mcq",
+      "q": "A pattern of eighth notes repeats. How are the two eighths of each beat spaced?",
+      "audio": "_music_e16_sw_11.mp3",
+      "options": [
+        "Long, then short (swung)",
+        "Short, then long",
+        "Evenly (straight)"
+      ],
+      "answer": 0,
+      "why": "Tap the beat and listen for the second note of each pair: halfway is straight, late is swung. A pair that is short then long is a snap, not swing.",
+      "explanations": [
+        "Swung: each pair is long, then short, about 2:1: the second eighth lands two thirds of the way through the beat.",
+        "Short-then-long (a snap) would put the second note early, before halfway. Swing delays it, and straight keeps it in the middle. Trap: the order of the pair reversed.",
+        "Even pairs would put the second eighth exactly halfway through the beat. Here it arrives late. Trap: swing heard as straight (light swing taken for even)."
+      ],
+      "id": "ear-rhythm-swing-11"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the pairs of eighth notes. How is each beat divided?",
+      "audio": "_music_e16_sw_12.mp3",
+      "options": [
+        "Short, then long",
+        "Evenly (straight)",
+        "Long, then short (swung)"
+      ],
+      "answer": 1,
+      "why": "Compare the gap before the second eighth with the gap after it. Equal gaps are straight; a long gap then a short one is swung.",
+      "explanations": [
+        "Short-then-long (a snap) would put the second note early, before halfway. Swing delays it, and straight keeps it in the middle. Trap: the order of the pair reversed.",
+        "Straight: the second eighth of each beat lands exactly halfway between beats, so the line steps along in even pairs.",
+        "Swung would delay the second eighth of every pair into a long-short bounce. Here the pairs are even. Trap: speed or syncopation heard as swing."
+      ],
+      "id": "ear-rhythm-swing-12"
+    },
+    {
+      "type": "mcq",
+      "q": "How are the pairs of eighth notes spaced?",
+      "audio": "_music_e16_sa_01.mp3",
+      "options": [
+        "Even split (straight)",
+        "Long-short 2:1 (triplet swing)",
+        "Long-short 3:1 (hard swing)"
+      ],
+      "answer": 1,
+      "why": "Judge how close the second eighth sits to the next beat: halfway is straight, two thirds is triplet swing, three quarters is hard swing.",
+      "explanations": [
+        "This would put the second eighth halfway through the beat. Here it lands two thirds of the way through. Trap: swing underestimated.",
+        "Long-short 2:1: the second eighth lands two thirds of the way through the beat, the skip of triplet swing.",
+        "This would put the second eighth three quarters of the way through the beat. Here it lands two thirds of the way through. Trap: swing overestimated."
+      ],
+      "id": "ear-rhythm-swing-13"
+    },
+    {
+      "type": "mcq",
+      "q": "Each beat holds two eighth notes. How uneven is the split?",
+      "audio": "_music_e16_sa_02.mp3",
+      "options": [
+        "Long-short 2:1 (triplet swing)",
+        "Long-short 3:1 (hard swing)",
+        "Even split (straight)"
+      ],
+      "answer": 1,
+      "why": "Compare the long note to the short one: equal is straight, twice as long is triplet swing, three times as long is hard swing.",
+      "explanations": [
+        "This would put the second eighth two thirds of the way through the beat. Here it lands three quarters of the way through. Trap: swing underestimated.",
+        "Long-short 3:1: the second eighth lands three quarters of the way through the beat, a hard, clipped skip.",
+        "This would put the second eighth halfway through the beat. Here it lands three quarters of the way through. Trap: swing underestimated."
+      ],
+      "id": "ear-rhythm-swing-14"
+    },
+    {
+      "type": "mcq",
+      "q": "Which timing do the eighth notes have?",
+      "audio": "_music_e16_sa_03.mp3",
+      "options": [
+        "Long-short 3:1 (hard swing)",
+        "Even split (straight)",
+        "Long-short 2:1 (triplet swing)"
+      ],
+      "answer": 1,
+      "why": "Judge how close the second eighth sits to the next beat: halfway is straight, two thirds is triplet swing, three quarters is hard swing.",
+      "explanations": [
+        "This would put the second eighth three quarters of the way through the beat. Here it lands halfway through. Trap: swing overestimated.",
+        "Even split: the second eighth lands exactly halfway through the beat.",
+        "This would put the second eighth two thirds of the way through the beat. Here it lands halfway through. Trap: swing overestimated."
+      ],
+      "id": "ear-rhythm-swing-15"
+    },
+    {
+      "type": "mcq",
+      "q": "How are the pairs of eighth notes spaced?",
+      "audio": "_music_e16_sa_04.mp3",
+      "options": [
+        "Even split (straight)",
+        "Long-short 2:1 (triplet swing)",
+        "Long-short 3:1 (hard swing)"
+      ],
+      "answer": 2,
+      "why": "Compare the long note to the short one: equal is straight, twice as long is triplet swing, three times as long is hard swing.",
+      "explanations": [
+        "This would put the second eighth halfway through the beat. Here it lands three quarters of the way through. Trap: swing underestimated.",
+        "This would put the second eighth two thirds of the way through the beat. Here it lands three quarters of the way through. Trap: swing underestimated.",
+        "Long-short 3:1: the second eighth lands three quarters of the way through the beat, a hard, clipped skip."
+      ],
+      "id": "ear-rhythm-swing-16"
+    },
+    {
+      "type": "mcq",
+      "q": "Each beat holds two eighth notes. How uneven is the split?",
+      "audio": "_music_e16_sa_05.mp3",
+      "options": [
+        "Long-short 2:1 (triplet swing)",
+        "Long-short 3:1 (hard swing)",
+        "Even split (straight)"
+      ],
+      "answer": 0,
+      "why": "Judge how close the second eighth sits to the next beat: halfway is straight, two thirds is triplet swing, three quarters is hard swing.",
+      "explanations": [
+        "Long-short 2:1: the second eighth lands two thirds of the way through the beat, the skip of triplet swing.",
+        "This would put the second eighth three quarters of the way through the beat. Here it lands two thirds of the way through. Trap: swing overestimated.",
+        "This would put the second eighth halfway through the beat. Here it lands two thirds of the way through. Trap: swing underestimated."
+      ],
+      "id": "ear-rhythm-swing-17"
+    },
+    {
+      "type": "mcq",
+      "q": "Which timing do the eighth notes have?",
+      "audio": "_music_e16_sa_06.mp3",
+      "options": [
+        "Long-short 3:1 (hard swing)",
+        "Even split (straight)",
+        "Long-short 2:1 (triplet swing)"
+      ],
+      "answer": 1,
+      "why": "Compare the long note to the short one: equal is straight, twice as long is triplet swing, three times as long is hard swing.",
+      "explanations": [
+        "This would put the second eighth three quarters of the way through the beat. Here it lands halfway through. Trap: swing overestimated.",
+        "Even split: the second eighth lands exactly halfway through the beat.",
+        "This would put the second eighth two thirds of the way through the beat. Here it lands halfway through. Trap: swing overestimated."
+      ],
+      "id": "ear-rhythm-swing-18"
+    },
+    {
+      "type": "mcq",
+      "q": "How are the pairs of eighth notes spaced?",
+      "audio": "_music_e16_sa_07.mp3",
+      "options": [
+        "Even split (straight)",
+        "Long-short 2:1 (triplet swing)",
+        "Long-short 3:1 (hard swing)"
+      ],
+      "answer": 1,
+      "why": "Judge how close the second eighth sits to the next beat: halfway is straight, two thirds is triplet swing, three quarters is hard swing.",
+      "explanations": [
+        "This would put the second eighth halfway through the beat. Here it lands two thirds of the way through. Trap: swing underestimated.",
+        "Long-short 2:1: the second eighth lands two thirds of the way through the beat, the skip of triplet swing.",
+        "This would put the second eighth three quarters of the way through the beat. Here it lands two thirds of the way through. Trap: swing overestimated."
+      ],
+      "id": "ear-rhythm-swing-19"
+    },
+    {
+      "type": "mcq",
+      "q": "Each beat holds two eighth notes. How uneven is the split?",
+      "audio": "_music_e16_sa_08.mp3",
+      "options": [
+        "Long-short 2:1 (triplet swing)",
+        "Long-short 3:1 (hard swing)",
+        "Even split (straight)"
+      ],
+      "answer": 1,
+      "why": "Compare the long note to the short one: equal is straight, twice as long is triplet swing, three times as long is hard swing.",
+      "explanations": [
+        "This would put the second eighth two thirds of the way through the beat. Here it lands three quarters of the way through. Trap: swing underestimated.",
+        "Long-short 3:1: the second eighth lands three quarters of the way through the beat, a hard, clipped skip.",
+        "This would put the second eighth halfway through the beat. Here it lands three quarters of the way through. Trap: swing underestimated."
+      ],
+      "id": "ear-rhythm-swing-20"
+    },
+    {
+      "type": "mcq",
+      "q": "Which timing do the eighth notes have?",
+      "audio": "_music_e16_sa_09.mp3",
+      "options": [
+        "Long-short 3:1 (hard swing)",
+        "Even split (straight)",
+        "Long-short 2:1 (triplet swing)"
+      ],
+      "answer": 2,
+      "why": "Judge how close the second eighth sits to the next beat: halfway is straight, two thirds is triplet swing, three quarters is hard swing.",
+      "explanations": [
+        "This would put the second eighth three quarters of the way through the beat. Here it lands two thirds of the way through. Trap: swing overestimated.",
+        "This would put the second eighth halfway through the beat. Here it lands two thirds of the way through. Trap: swing underestimated.",
+        "Long-short 2:1: the second eighth lands two thirds of the way through the beat, the skip of triplet swing."
+      ],
+      "id": "ear-rhythm-swing-21"
+    },
+    {
+      "type": "mcq",
+      "q": "How are the pairs of eighth notes spaced?",
+      "audio": "_music_e16_sa_10.mp3",
+      "options": [
+        "Even split (straight)",
+        "Long-short 2:1 (triplet swing)",
+        "Long-short 3:1 (hard swing)"
+      ],
+      "answer": 0,
+      "why": "Compare the long note to the short one: equal is straight, twice as long is triplet swing, three times as long is hard swing.",
+      "explanations": [
+        "Even split: the second eighth lands exactly halfway through the beat.",
+        "This would put the second eighth two thirds of the way through the beat. Here it lands halfway through. Trap: swing overestimated.",
+        "This would put the second eighth three quarters of the way through the beat. Here it lands halfway through. Trap: swing overestimated."
+      ],
+      "id": "ear-rhythm-swing-22"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy_filters"
+  ],
+  "mistake": "A high-pass filter removes high frequencies.",
+  "animation_todo": "Show an input spectrum and output spectrum. Switch filter type, move cutoff and change slope; show gradual attenuation rather than hard deletion.",
+  "exercises": [
+    {
+      "id": "sound-filter-types-1",
+      "type": "mcq",
+      "q": "A recording has unwanted low rumble below the useful material. Which filter is the direct starting point?",
+      "options": [
+        "High-pass",
+        "A filter that passes only the rumble",
+        "Low-pass"
+      ],
+      "answer": 0,
+      "why": "High-pass attenuates lows while retaining higher content."
+    },
+    {
+      "id": "sound-filter-types-2",
+      "type": "qa",
+      "q": "Why can a low-pass make a note duller without changing its fundamental?",
+      "a": "It reduces upper harmonics while leaving the fundamental largely intact when cutoff stays above it.",
+      "why": "A filter name describes the frequencies it passes, not those it removes."
+    },
+    {
+      "id": "sound-filter-types-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Everything above a low-pass cutoff vanishes completely.",
+        "If low rumble contaminates a recording, a suitable high-pass can reduce it.",
+        "A filter name describes the frequencies it passes, not those it removes."
+      ],
+      "wrong": 0,
+      "why": "A real filter has a slope and transition region; attenuation usually grows with distance above cutoff."
+    }
+  ]
+}

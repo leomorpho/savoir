@@ -1,0 +1,109 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rrh_count_compound",
+    "rrh_compound_vs_simple"
+  ],
+  "mistake": "In ordinary compound meter, three eighths form one dotted-quarter beat.",
+  "animation_todo": "Switch a bar from 6/8 to 9/8 and bracket each group of three eighths under one pulse.",
+  "exercises": [
+    {
+      "id": "read-compound-counting-1",
+      "type": "mcq",
+      "q": "In 6/8, counted 1 la li 2 la li, on which count does the second note of this bar start?",
+      "staff": {
+        "clef": "treble",
+        "time": "6/8",
+        "measures": [
+          [
+            "B4/q.",
+            "B4/q."
+          ]
+        ]
+      },
+      "options": [
+        "2",
+        "4",
+        "1 li",
+        "2 la"
+      ],
+      "answer": 0,
+      "why": "In compound meter the beat number goes on the first eighth of each group of three."
+    },
+    {
+      "id": "read-compound-counting-2",
+      "type": "mcq",
+      "q": "In 6/8, counted 1 la li 2 la li, on which count does the second note of this bar start?",
+      "staff": {
+        "clef": "treble",
+        "time": "6/8",
+        "measures": [
+          [
+            "B4/q",
+            "B4/8",
+            "B4/q",
+            "B4/8"
+          ]
+        ]
+      },
+      "options": [
+        "1 la",
+        "1 li",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "why": "The quarter fills the first two thirds of the beat; the eighth takes the last third."
+    },
+    {
+      "id": "read-compound-counting-3",
+      "type": "mcq",
+      "q": "In 6/8, counted 1 la li 2 la li, on which count does the final note of this bar start?",
+      "staff": {
+        "clef": "treble",
+        "time": "6/8",
+        "measures": [
+          [
+            "B4/8",
+            "B4/q",
+            "B4/8",
+            "B4/q"
+          ]
+        ]
+      },
+      "options": [
+        "2 li",
+        "3",
+        "2",
+        "2 la"
+      ],
+      "answer": 3,
+      "why": "The eighth takes one third of the beat, so the quarter after it starts on 'la'."
+    },
+    {
+      "id": "read-compound-counting-4",
+      "type": "mcq",
+      "q": "In 6/8, counted 1 la li 2 la li, on which count does the final note of this bar start?",
+      "staff": {
+        "clef": "treble",
+        "time": "6/8",
+        "measures": [
+          [
+            "B4/q.",
+            "B4/q",
+            "B4/8"
+          ]
+        ]
+      },
+      "options": [
+        "2 li",
+        "2 la",
+        "3",
+        "2"
+      ],
+      "answer": 0,
+      "why": "Beat 2 is a quarter plus an eighth: the eighth is the last third of the beat."
+    }
+  ],
+  "app_only": true
+}

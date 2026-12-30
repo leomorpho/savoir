@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ot_maqam",
+    "ot2_translating_notation"
+  ],
+  "mistake": "Adding quarter-tone accidentals to a Western scale is a complete account of maqam.",
+  "animation_todo": "Display silent movable pitch positions and abstract paths through labeled pitch groups. Compare a twelve-key quantized view with flexible intonation and a path-based view.",
+  "exercises": [
+    {
+      "id": "style-maqam-path-1",
+      "type": "mcq",
+      "q": "A transcription lists pitches between piano keys but omits melodic development. What remains missing from a maqam account?",
+      "options": [
+        "Characteristic paths and behavior",
+        "Only a louder playback level",
+        "Nothing; accidentals fully define it"
+      ],
+      "answer": 0,
+      "why": "Pitch inventory alone does not capture the melodic framework."
+    },
+    {
+      "id": "style-maqam-path-2",
+      "type": "qa",
+      "q": "Why is a keyboard-only rendering potentially incomplete?",
+      "a": "Twelve equal-tempered fixed positions may not preserve the intended intonation, and they do not encode characteristic melodic behavior.",
+      "why": "An Arabic maqam is not fully specified by an equal-tempered scale or a set of quarter-tone symbols."
+    },
+    {
+      "id": "style-maqam-path-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "An Arabic maqam is not fully specified by an equal-tempered scale or a set of quarter-tone symbols.",
+        "Every interval in Arabic maqam practice is exactly one quarter tone.",
+        "Some pitches fall between the twelve equal-tempered keyboard positions, but not every interval is a quarter tone and intonation varies with practice."
+      ],
+      "wrong": 1,
+      "why": "Intervals vary; some pitches lie between equal-tempered positions, but the practice cannot be reduced to equal quarter-tone steps."
+    }
+  ]
+}

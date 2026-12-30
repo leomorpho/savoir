@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "dh2_fifths_seq",
+    "dh_root_fifth"
+  ],
+  "mistake": "A fifths sequence must use the same chord quality on every root.",
+  "animation_todo": "Advance roots by the diatonic fifth pattern; preserve scale membership and reveal the varying chord qualities.",
+  "exercises": [
+    {
+      "id": "harmony-fifths-sequences-1",
+      "type": "qa",
+      "q": "In a diatonic C-major sequence, must every chord be major?",
+      "a": "No. The scale supplies major, minor and diminished qualities.",
+      "why": "Diatonic membership determines quality instead of preserving a fixed major shape."
+    },
+    {
+      "id": "harmony-fifths-sequences-2",
+      "type": "qa",
+      "q": "Is a root move C to F an ascending fourth or the equivalent descending-fifth destination by pitch class?",
+      "a": "Both descriptions lead to F by pitch class.",
+      "why": "Root destinations agree modulo the octave even though the interval directions differ."
+    },
+    {
+      "id": "harmony-fifths-sequences-3",
+      "type": "qa",
+      "q": "After root A, what is the next root a descending fifth away?",
+      "a": "D.",
+      "why": "A down a fifth reaches D, equivalently D lies an ascending fourth above A by pitch class."
+    }
+  ]
+}

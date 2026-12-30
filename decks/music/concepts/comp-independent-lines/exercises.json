@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "mistake": "Correct chord stacks automatically create independent melodies.",
+  "animation_todo": "Toggle shared attacks versus one line holding while the other moves. Solo each row and then inspect simultaneous intervals.",
+  "sources": [
+    "vl_independent_lines",
+    "vl_voices_chords"
+  ],
+  "exercises": [
+    {
+      "id": "comp-independent-lines-1",
+      "type": "qa",
+      "q": "Two parts use separate rhythms and each forms a coherent tune. What makes them more than block chords?",
+      "a": "Each has its own horizontal activity and shape.",
+      "why": "Separate rhythms and shapes give each line a path to follow instead of treating every vertical stack as one attack."
+    },
+    {
+      "id": "comp-independent-lines-2",
+      "type": "qa",
+      "q": "A brief requires staggered attacks. Every note starts together in both parts. What fails?",
+      "a": "The rhythmic-independence constraint.",
+      "why": "Simultaneous attacks remove the required staggering even when the pitches produce valid chords."
+    },
+    {
+      "id": "comp-independent-lines-3",
+      "type": "qa",
+      "q": "What two readings should a counterpoint review include?",
+      "a": "Follow each line over time, then examine the simultaneous intervals and accents.",
+      "why": "Horizontal checks reveal each melody’s behavior; vertical checks reveal what those melodies produce together."
+    }
+  ],
+  "source_exercises": [
+    "il-audio",
+    "il-def",
+    "il-effect",
+    "il-why",
+    "vc-audio",
+    "vc-voice",
+    "vc-effect",
+    "vc-select"
+  ]
+}

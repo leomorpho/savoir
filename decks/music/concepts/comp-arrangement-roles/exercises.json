@@ -1,0 +1,48 @@
+{
+  "format": "text/1",
+  "mistake": "A given instrument has one permanent musical role.",
+  "animation_todo": "Assign melody, bass, chords, pulse and fills to instrument rows. Swap instruments while checking that locked melody and harmony events stay fixed.",
+  "sources": [
+    "ta_roles",
+    "ta_rock_band",
+    "ta2_elec_layers",
+    "ta2_two_styles"
+  ],
+  "exercises": [
+    {
+      "id": "comp-arrangement-roles-1",
+      "type": "qa",
+      "q": "A guitar plays a solo, then sustained chords under a singer. Did its role change?",
+      "a": "Yes: from melodic lead to harmonic support.",
+      "why": "The same instrument first carries foreground melody and then supplies chord support beneath another lead."
+    },
+    {
+      "id": "comp-arrangement-roles-2",
+      "type": "qa",
+      "q": "A brief keeps melody and harmony fixed while changing instrumentation. The melody is rewritten. What fails?",
+      "a": "The fixed-material constraint.",
+      "why": "Instrumentation may change under this brief; the melody is one of the materials explicitly required to remain fixed."
+    },
+    {
+      "id": "comp-arrangement-roles-3",
+      "type": "qa",
+      "q": "Why list roles before adding more instruments?",
+      "a": "It exposes missing support or duplicated jobs and helps each added part have a purpose.",
+      "why": "A role list shows what each part contributes and whether another part already supplies that function."
+    }
+  ],
+  "source_exercises": [
+    "ro-aud-pad",
+    "ro-aud-bass",
+    "ro-cat",
+    "ro-cloze",
+    "rb-aud",
+    "rb-match",
+    "rb-qa",
+    "el-match",
+    "el-audio",
+    "el-effect",
+    "ts-cat",
+    "ts-effect"
+  ]
+}

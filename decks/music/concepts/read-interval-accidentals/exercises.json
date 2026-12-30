@@ -1,0 +1,83 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ris_accidentals",
+    "ris_major_minor",
+    "ris_perfect",
+    "ris_key_signature"
+  ],
+  "mistake": "An accidental changes interval size while the written letter distance stays fixed.",
+  "animation_todo": "Keep the staff positions C and E fixed while switching the upper accidental between flat, natural and sharp.",
+  "exercises": [
+    {
+      "id": "read-interval-accidentals-1",
+      "type": "mcq",
+      "q": "A major third is written on the staff. A flat is then put in front of its upper note. What is the interval now?",
+      "options": [
+        "a major second",
+        "a minor third",
+        "a diminished third",
+        "a perfect fourth"
+      ],
+      "answer": 1,
+      "why": "A flat lowers the upper note by one semitone and the letters stay the same, so the number stays third while the size shrinks: major becomes minor."
+    },
+    {
+      "id": "read-interval-accidentals-2",
+      "type": "mcq",
+      "q": "C up to G♯ spans eight semitones, the same as a minor sixth. Why is it named an augmented fifth?",
+      "options": [
+        "The sharp turns the G into an A, so the number grows",
+        "The letters C to G span five",
+        "Augmented always means the lower note moved up",
+        "The staff has no way to write a minor sixth"
+      ],
+      "answer": 1,
+      "why": "The number comes from the letter names, the quality from the semitones, so the same sound can have two spellings and two names."
+    },
+    {
+      "id": "read-interval-accidentals-3",
+      "type": "mcq",
+      "q": "Name the interval between the two notes on the staff, from the lower note up to the higher.",
+      "staff": {
+        "clef": "treble",
+        "measures": [
+          [
+            "E4+G#4/w"
+          ]
+        ]
+      },
+      "options": [
+        "major third",
+        "augmented third",
+        "diminished fourth",
+        "minor third"
+      ],
+      "answer": 0,
+      "why": "E to G♯: three letter names, four semitones: a major third. The sharp widens the minor third E to G."
+    },
+    {
+      "id": "read-interval-accidentals-4",
+      "type": "mcq",
+      "q": "Name the interval from the first note to the second note on the staff, ignoring direction.",
+      "staff": {
+        "clef": "treble",
+        "measures": [
+          [
+            "E4/h",
+            "Gb4/h"
+          ]
+        ]
+      },
+      "options": [
+        "major second",
+        "diminished third",
+        "major third",
+        "minor third"
+      ],
+      "answer": 1,
+      "why": "E to G♭: three letter names, two semitones: a diminished third. The flat narrows the minor third by one more semitone."
+    }
+  ],
+  "app_only": true
+}

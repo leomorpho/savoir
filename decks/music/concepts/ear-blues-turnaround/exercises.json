@@ -1,0 +1,496 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ebl_turnaround"
+  ],
+  "mistake": "All twelve-bar blues endings have the same final chord.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear the final blues turnaround. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Bars 9 to 12 of a 12-bar blues play, then the music stops. Which chord is bar 12?",
+      "audio": {
+        "notes": [
+          [
+            -17,
+            -1,
+            2,
+            5
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Home (I)",
+        "Fifth up (V)",
+        "Fourth up (IV)"
+      ],
+      "answer": 0,
+      "why": "A last chord that sounds at rest and holds: the home chord closes the chorus.",
+      "explanations": [
+        "Home. All of bars 11 and 12 stay on the home chord, so the chorus settles.",
+        "V in bar 12 would point back to bar 1 and make the chorus keep going.",
+        "IV was bar 10; bar 12 is two bars later."
+      ],
+      "id": "ear-blues-turnaround-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Bars 9 to 12 of a 12-bar blues play, then the next chorus begins. Which chord is bar 12?",
+      "audio": {
+        "notes": [
+          [
+            -17,
+            -1,
+            2,
+            5
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Home chord",
+        "IV",
+        "V"
+      ],
+      "answer": 2,
+      "why": "Bar 12 sounds unfinished and lands naturally on home in bar 1: that is V.",
+      "explanations": [
+        "Home chord would sound settled; here bar 12 leans forward into the next chorus.",
+        "IV sits 5 semitones above home; V sits 7 and pulls harder back to the start.",
+        "V: bar 12 plays the chord a fifth above home, which leans into home at the next bar 1."
+      ],
+      "id": "ear-blues-turnaround-2"
+    },
+    {
+      "type": "mcq",
+      "q": "A 12-bar blues plays one full chorus, one chord per bar, and the next chorus begins. In which bars does V play within the first chorus?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Bar 9 only",
+        "Bars 9 and 12",
+        "Bars 9 and 10"
+      ],
+      "answer": 1,
+      "why": "V twice: once in the middle of the form, once as the final lead back to bar 1.",
+      "explanations": [
+        "Bar 9 only would be the plain form; here V comes back at the end.",
+        "Bars 9 and 12: V arrives at bar 9, then returns at bar 12 as the turnaround.",
+        "Bar 10 is IV, a step down from V, not V again."
+      ],
+      "id": "ear-blues-turnaround-3"
+    },
+    {
+      "type": "mcq",
+      "q": "A full 12-bar blues plays, one chord per bar. Does the last chord point back to bar 1 or settle?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "It settles: the tune ends",
+        "It points back to bar 1",
+        "It moves on to a new key"
+      ],
+      "answer": 1,
+      "why": "An unfinished last chord means a turnaround.",
+      "explanations": [
+        "Settling would be the home chord in bar 12; this bar is not at rest.",
+        "It points back: bar 12 is V, which leans into home at the start of the next chorus.",
+        "The chord stays inside the same key; V belongs to it."
+      ],
+      "id": "ear-blues-turnaround-4"
+    },
+    {
+      "type": "mcq",
+      "q": "A full 12-bar blues plays, one chord per bar. Does the last chord point back to bar 1 or settle?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "It points back to bar 1",
+        "It moves on to a new key",
+        "It settles: the tune can end"
+      ],
+      "answer": 2,
+      "why": "Two bars on the same home chord: nothing leans forward.",
+      "explanations": [
+        "Pointing back would need V in bar 12; this one stays on home.",
+        "The chord stays inside the same key.",
+        "It settles: bars 11 and 12 are both the home chord."
+      ],
+      "id": "ear-blues-turnaround-5"
+    },
+    {
+      "type": "mcq",
+      "q": "These four chords are bars 11 and 12 of one chorus, then bars 1 and 2 of the next. Which chord is bar 12?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "IV",
+        "V",
+        "Home chord"
+      ],
+      "answer": 1,
+      "why": "The second chord is the one that pulls: it is V, the turnaround.",
+      "explanations": [
+        "IV is 5 semitones above home and does not lean back as strongly.",
+        "V: the second chord of the four leans into the third.",
+        "Home chord would mean four chords of one colour."
+      ],
+      "id": "ear-blues-turnaround-6"
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "format": "text/1",
+  "sources": [
+    "emr_duple_triple",
+    "emr_odd_meters"
+  ],
+  "mistake": "Every accent starts a new bar.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear beat grouping. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A groove plays. How are its beats grouped into bars?",
+      "audio": "_music_e03_dt_01.mp3",
+      "options": [
+        "Threes: 3 beats per bar",
+        "Twos: 2 or 4 beats per bar",
+        "No regular grouping"
+      ],
+      "answer": 0,
+      "why": "Count the beats from one strong low hit to the next. Two or four beats is a duple feel, three beats a triple feel.",
+      "explanations": [
+        "Threes: the strong low hit returns every 3 beats, so you count 1-2-3, 1-2-3.",
+        "Twos would bring the strong hit back after 2 or 4 beats; here 3 beats pass before it returns.",
+        "The strong hit returns at a fixed spacing (every 3 beats), so the grouping is regular."
+      ],
+      "id": "ear-rhythm-meter-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen for the strong low hit that starts each bar. How are the beats grouped?",
+      "audio": "_music_e03_dt_02.mp3",
+      "options": [
+        "Threes: 3 beats per bar",
+        "Twos: 2 or 4 beats per bar",
+        "No regular grouping"
+      ],
+      "answer": 1,
+      "why": "Count the beats from one strong low hit to the next. Two or four beats is a duple feel, three beats a triple feel.",
+      "explanations": [
+        "Threes would bring the strong hit back after 3 beats; here it returns after 4.",
+        "Twos: the strong low hit returns every 4 beats; a lighter accent falls on beat 3 and the count stays in twos (1-2-3-4).",
+        "The strong hit returns at a fixed spacing (every 4 beats), so the grouping is regular."
+      ],
+      "id": "ear-rhythm-meter-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Count along with the beat. Which grouping fits what you hear?",
+      "audio": "_music_e03_dt_03.mp3",
+      "options": [
+        "Threes: 3 beats per bar",
+        "No regular grouping",
+        "Twos: 2 or 4 beats per bar"
+      ],
+      "answer": 2,
+      "why": "Count the beats from one strong low hit to the next. Two or four beats is a duple feel, three beats a triple feel.",
+      "explanations": [
+        "Threes would bring the strong hit back after 3 beats; here it returns after 2.",
+        "The strong hit returns at a fixed spacing (every 2 beats), so the grouping is regular.",
+        "Twos: the strong low hit returns every 2 beats, so you count 1-2, 1-2."
+      ],
+      "id": "ear-rhythm-meter-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Which grouping of beats does this groove have?",
+      "audio": "_music_e03_dt_04.mp3",
+      "options": [
+        "Threes: 3 beats per bar",
+        "Twos: 2 or 4 beats per bar",
+        "No regular grouping"
+      ],
+      "answer": 0,
+      "why": "Count the beats from one strong low hit to the next. Two or four beats is a duple feel, three beats a triple feel.",
+      "explanations": [
+        "Threes: the strong low hit returns every 3 beats, so you count 1-2-3, 1-2-3.",
+        "Twos would bring the strong hit back after 2 or 4 beats; here 3 beats pass before it returns.",
+        "The strong hit returns at a fixed spacing (every 3 beats), so the grouping is regular."
+      ],
+      "id": "ear-rhythm-meter-4"
+    },
+    {
+      "type": "mcq",
+      "q": "A groove plays. How are its beats grouped into bars?",
+      "audio": "_music_e03_dt_05.mp3",
+      "options": [
+        "Threes: 3 beats per bar",
+        "Twos: 2 or 4 beats per bar",
+        "No regular grouping"
+      ],
+      "answer": 1,
+      "why": "Count the beats from one strong low hit to the next. Two or four beats is a duple feel, three beats a triple feel.",
+      "explanations": [
+        "Threes would bring the strong hit back after 3 beats; here it returns after 4.",
+        "Twos: the strong low hit returns every 4 beats; a lighter accent falls on beat 3 and the count stays in twos (1-2-3-4).",
+        "The strong hit returns at a fixed spacing (every 4 beats), so the grouping is regular."
+      ],
+      "id": "ear-rhythm-meter-5"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen for the strong low hit that starts each bar. How are the beats grouped?",
+      "audio": "_music_e03_dt_06.mp3",
+      "options": [
+        "Twos: 2 or 4 beats per bar",
+        "No regular grouping",
+        "Threes: 3 beats per bar"
+      ],
+      "answer": 2,
+      "why": "Count the beats from one strong low hit to the next. Two or four beats is a duple feel, three beats a triple feel.",
+      "explanations": [
+        "Twos would bring the strong hit back after 2 or 4 beats; here 3 beats pass before it returns.",
+        "The strong hit returns at a fixed spacing (every 3 beats), so the grouping is regular.",
+        "Threes: the strong low hit returns every 3 beats, so you count 1-2-3, 1-2-3."
+      ],
+      "id": "ear-rhythm-meter-6"
+    },
+    {
+      "type": "mcq",
+      "q": "Count along with the beat. Which grouping fits what you hear?",
+      "audio": "_music_e03_dt_07.mp3",
+      "options": [
+        "Twos: 2 or 4 beats per bar",
+        "Threes: 3 beats per bar",
+        "No regular grouping"
+      ],
+      "answer": 0,
+      "why": "Count the beats from one strong low hit to the next. Two or four beats is a duple feel, three beats a triple feel.",
+      "explanations": [
+        "Twos: the strong low hit returns every 2 beats, so you count 1-2, 1-2.",
+        "Threes would bring the strong hit back after 3 beats; here it returns after 2.",
+        "The strong hit returns at a fixed spacing (every 2 beats), so the grouping is regular."
+      ],
+      "id": "ear-rhythm-meter-7"
+    },
+    {
+      "type": "mcq",
+      "q": "Which grouping of beats does this groove have?",
+      "audio": "_music_e03_dt_08.mp3",
+      "options": [
+        "Threes: 3 beats per bar",
+        "Twos: 2 or 4 beats per bar",
+        "No regular grouping"
+      ],
+      "answer": 1,
+      "why": "Count the beats from one strong low hit to the next. Two or four beats is a duple feel, three beats a triple feel.",
+      "explanations": [
+        "Threes would bring the strong hit back after 3 beats; here it returns after 4.",
+        "Twos: the strong low hit returns every 4 beats; a lighter accent falls on beat 3 and the count stays in twos (1-2-3-4).",
+        "The strong hit returns at a fixed spacing (every 4 beats), so the grouping is regular."
+      ],
+      "id": "ear-rhythm-meter-8"
+    },
+    {
+      "type": "mcq",
+      "q": "A groove plays. How are its beats grouped into bars?",
+      "audio": "_music_e03_dt_09.mp3",
+      "options": [
+        "Twos: 2 or 4 beats per bar",
+        "No regular grouping",
+        "Threes: 3 beats per bar"
+      ],
+      "answer": 2,
+      "why": "Count the beats from one strong low hit to the next. Two or four beats is a duple feel, three beats a triple feel.",
+      "explanations": [
+        "Twos would bring the strong hit back after 2 or 4 beats; here 3 beats pass before it returns.",
+        "The strong hit returns at a fixed spacing (every 3 beats), so the grouping is regular.",
+        "Threes: the strong low hit returns every 3 beats, so you count 1-2-3, 1-2-3."
+      ],
+      "id": "ear-rhythm-meter-9"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen for the strong low hit that starts each bar. How are the beats grouped?",
+      "audio": "_music_e03_dt_10.mp3",
+      "options": [
+        "Twos: 2 or 4 beats per bar",
+        "Threes: 3 beats per bar",
+        "No regular grouping"
+      ],
+      "answer": 0,
+      "why": "Count the beats from one strong low hit to the next. Two or four beats is a duple feel, three beats a triple feel.",
+      "explanations": [
+        "Twos: the strong low hit returns every 2 beats, so you count 1-2, 1-2.",
+        "Threes would bring the strong hit back after 3 beats; here it returns after 2.",
+        "The strong hit returns at a fixed spacing (every 2 beats), so the grouping is regular."
+      ],
+      "id": "ear-rhythm-meter-10"
+    },
+    {
+      "type": "mcq",
+      "q": "A low drum starts each bar and a steady tick runs under it. How many ticks make one bar, counting the tick that lands with the low drum?",
+      "audio": "_music_e03_om_01.mp3",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 1,
+      "why": "Count the steady ticks from one low-drum hit up to, but not including, the next. That count is the bar length.",
+      "explanations": [
+        "4 ticks would bring the low drum back too soon; 5 ticks pass before it returns.",
+        "5 ticks pass between low-drum hits: 3 + 2.",
+        "6 ticks would be too many; the low drum is back after 5.",
+        "7 ticks would be too many; the low drum is back after 5."
+      ],
+      "id": "ear-rhythm-meter-11"
+    },
+    {
+      "type": "mcq",
+      "q": "A low drum starts each bar and a steady tick runs under it. How many ticks make one bar, counting the tick that lands with the low drum?",
+      "audio": "_music_e03_om_02.mp3",
+      "options": [
+        "4",
+        "5",
+        "7",
+        "6"
+      ],
+      "answer": 2,
+      "why": "Count the steady ticks from one low-drum hit up to, but not including, the next. That count is the bar length.",
+      "explanations": [
+        "4 ticks would bring the low drum back too soon; 7 ticks pass before it returns.",
+        "5 ticks would bring the low drum back too soon; 7 ticks pass before it returns.",
+        "7 ticks pass between low-drum hits: 2 + 2 + 3.",
+        "6 ticks would bring the low drum back too soon; 7 ticks pass before it returns."
+      ],
+      "id": "ear-rhythm-meter-12"
+    },
+    {
+      "type": "mcq",
+      "q": "A low drum starts each bar and a steady tick runs under it. How many ticks make one bar, counting the tick that lands with the low drum?",
+      "audio": "_music_e03_om_03.mp3",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "4"
+      ],
+      "answer": 3,
+      "why": "Count the steady ticks from one low-drum hit up to, but not including, the next. That count is the bar length.",
+      "explanations": [
+        "5 ticks would be too many; the low drum is back after 4.",
+        "6 ticks would be too many; the low drum is back after 4.",
+        "7 ticks would be too many; the low drum is back after 4.",
+        "4 ticks pass between low-drum hits: one group of four."
+      ],
+      "id": "ear-rhythm-meter-13"
+    },
+    {
+      "type": "mcq",
+      "q": "A low drum starts each bar and a steady tick runs under it. How many ticks make one bar, counting the tick that lands with the low drum?",
+      "audio": "_music_e03_om_04.mp3",
+      "options": [
+        "7",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 0,
+      "why": "Count the steady ticks from one low-drum hit up to, but not including, the next. That count is the bar length.",
+      "explanations": [
+        "7 ticks pass between low-drum hits: 3 + 2 + 2.",
+        "4 ticks would bring the low drum back too soon; 7 ticks pass before it returns.",
+        "5 ticks would bring the low drum back too soon; 7 ticks pass before it returns.",
+        "6 ticks would bring the low drum back too soon; 7 ticks pass before it returns."
+      ],
+      "id": "ear-rhythm-meter-14"
+    },
+    {
+      "type": "mcq",
+      "q": "A low drum starts each bar and a steady tick runs under it. How many ticks make one bar, counting the tick that lands with the low drum?",
+      "audio": "_music_e03_om_05.mp3",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 1,
+      "why": "Count the steady ticks from one low-drum hit up to, but not including, the next. That count is the bar length.",
+      "explanations": [
+        "4 ticks would bring the low drum back too soon; 5 ticks pass before it returns.",
+        "5 ticks pass between low-drum hits: 2 + 3.",
+        "6 ticks would be too many; the low drum is back after 5.",
+        "7 ticks would be too many; the low drum is back after 5."
+      ],
+      "id": "ear-rhythm-meter-15"
+    },
+    {
+      "type": "mcq",
+      "q": "Each bar has 5 steady ticks. The low drum marks the start of the bar and a second accent sound (a click, clap or tom) marks the start of each later group. How are the ticks grouped?",
+      "audio": "_music_e03_om_06.mp3",
+      "options": [
+        "3 + 2",
+        "2 + 3",
+        "4 + 1"
+      ],
+      "answer": 0,
+      "why": "Count the ticks from the low drum to the second accent, then to the following hit: those counts are the group sizes, in order.",
+      "explanations": [
+        "The second accent lands on tick 4, so the groups are 3 + 2.",
+        "2 + 3 would put the second accent on tick 3; here it falls on tick 4.",
+        "4 + 1 would put the second accent on tick 5; here it falls on tick 4."
+      ],
+      "id": "ear-rhythm-meter-16"
+    },
+    {
+      "type": "mcq",
+      "q": "Each bar has 5 steady ticks. The low drum marks the start of the bar and a second accent sound (a click, clap or tom) marks the start of each later group. How are the ticks grouped?",
+      "audio": "_music_e03_om_07.mp3",
+      "options": [
+        "3 + 2",
+        "2 + 3",
+        "4 + 1"
+      ],
+      "answer": 1,
+      "why": "Count the ticks from the low drum to the second accent, then to the following hit: those counts are the group sizes, in order.",
+      "explanations": [
+        "3 + 2 would put the second accent on tick 4; here it falls on tick 3.",
+        "The second accent lands on tick 3, so the groups are 2 + 3.",
+        "4 + 1 would put the second accent on tick 5; here it falls on tick 3."
+      ],
+      "id": "ear-rhythm-meter-17"
+    },
+    {
+      "type": "mcq",
+      "q": "Each bar has 7 steady ticks. The low drum marks the start of the bar and a second accent sound (a click, clap or tom) marks the start of each later group. How are the ticks grouped?",
+      "audio": "_music_e03_om_08.mp3",
+      "options": [
+        "2 + 2 + 3",
+        "3 + 2 + 2",
+        "2 + 3 + 2",
+        "4 + 3"
+      ],
+      "answer": 0,
+      "why": "Count the ticks from the low drum to the second accent, then to the following hit: those counts are the group sizes, in order.",
+      "explanations": [
+        "The second accent lands on ticks 3 and 5, so the groups are 2 + 2 + 3.",
+        "3 + 2 + 2 would put the second accent on ticks 4 and 6; here it falls on ticks 3 and 5.",
+        "2 + 3 + 2 would put the second accent on ticks 3 and 6; here it falls on ticks 3 and 5.",
+        "4 + 3 would put the second accent on tick 5; here it falls on ticks 3 and 5."
+      ],
+      "id": "ear-rhythm-meter-18"
+    },
+    {
+      "type": "mcq",
+      "q": "Each bar has 7 steady ticks. The low drum marks the start of the bar and a second accent sound (a click, clap or tom) marks the start of each later group. How are the ticks grouped?",
+      "audio": "_music_e03_om_09.mp3",
+      "options": [
+        "2 + 2 + 3",
+        "3 + 2 + 2",
+        "2 + 3 + 2",
+        "4 + 3"
+      ],
+      "answer": 1,
+      "why": "Count the ticks from the low drum to the second accent, then to the following hit: those counts are the group sizes, in order.",
+      "explanations": [
+        "2 + 2 + 3 would put the second accent on ticks 3 and 5; here it falls on ticks 4 and 6.",
+        "The second accent lands on ticks 4 and 6, so the groups are 3 + 2 + 2.",
+        "2 + 3 + 2 would put the second accent on ticks 3 and 6; here it falls on ticks 4 and 6.",
+        "4 + 3 would put the second accent on tick 5; here it falls on ticks 4 and 6."
+      ],
+      "id": "ear-rhythm-meter-19"
+    },
+    {
+      "type": "mcq",
+      "q": "Each bar has 7 steady ticks. The low drum marks the start of the bar and a second accent sound (a click, clap or tom) marks the start of each later group. How are the ticks grouped?",
+      "audio": "_music_e03_om_10.mp3",
+      "options": [
+        "2 + 2 + 3",
+        "3 + 2 + 2",
+        "2 + 3 + 2",
+        "4 + 3"
+      ],
+      "answer": 2,
+      "why": "Count the ticks from the low drum to the second accent, then to the following hit: those counts are the group sizes, in order.",
+      "explanations": [
+        "2 + 2 + 3 would put the second accent on ticks 3 and 5; here it falls on ticks 3 and 6.",
+        "3 + 2 + 2 would put the second accent on ticks 4 and 6; here it falls on ticks 3 and 6.",
+        "The second accent lands on ticks 3 and 6, so the groups are 2 + 3 + 2.",
+        "4 + 3 would put the second accent on tick 5; here it falls on ticks 3 and 6."
+      ],
+      "id": "ear-rhythm-meter-20"
+    }
+  ]
+}

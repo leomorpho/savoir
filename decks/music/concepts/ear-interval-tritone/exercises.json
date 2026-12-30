@@ -1,0 +1,1169 @@
+{
+  "format": "text/1",
+  "sources": [
+    "eiu_tritone_fourth_fifth",
+    "eid_dn_tritone_fourth_fifth",
+    "eid_hm_tritone_fourth_fifth"
+  ],
+  "mistake": "Every tense interval is a narrow interval.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating locate the tritone. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Which interval do you hear, going up?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            5
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Tritone",
+        "Perfect 4th",
+        "Perfect 5th"
+      ],
+      "answer": 1,
+      "why": "A perfect 4th comes to rest; the tritone, one semitone wider, hangs and leans instead of settling.",
+      "explanations": [
+        "Tritone is 1 semitone wider than the interval played. It would sound unsettled, neither a 4th nor a 5th.",
+        "Perfect 4th, 5 semitones up. An open, steady leap that rests: do to fa, four scale notes counting the start.",
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong."
+      ],
+      "id": "ear-interval-tritone-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, the second higher than the first. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            6
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "Tritone",
+        "Perfect 4th",
+        "Perfect 5th"
+      ],
+      "answer": 0,
+      "why": "A perfect 4th comes to rest; the tritone, one semitone wider, hangs and leans instead of settling.",
+      "explanations": [
+        "Tritone, 6 semitones up. Exactly half an octave: the top note hangs and wants to move, unlike the resting 4th and 5th.",
+        "Perfect 4th is 1 semitone narrower than the interval played. It would sound open and steady.",
+        "Perfect 5th is 1 semitone wider than the interval played. It would sound hollow and strong."
+      ],
+      "id": "ear-interval-tritone-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval is heard from the lower note up to the higher one?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "Tritone",
+        "Perfect 4th",
+        "Perfect 5th"
+      ],
+      "answer": 2,
+      "why": "A perfect 5th is hollow and rock-steady; the tritone, one semitone narrower, is the tense one.",
+      "explanations": [
+        "Tritone is 1 semitone narrower than the interval played. It would sound unsettled, neither a 4th nor a 5th.",
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady.",
+        "Perfect 5th, 7 semitones up. A wide, hollow, rock-steady leap: do to sol, five scale notes counting the start."
+      ],
+      "id": "ear-interval-tritone-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the two notes in order. Which interval goes up from the first to the second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            5
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.0,
+        "gap": 0.35
+      },
+      "options": [
+        "Perfect 4th",
+        "Perfect 5th",
+        "Tritone"
+      ],
+      "answer": 0,
+      "why": "A perfect 4th comes to rest; the tritone, one semitone wider, hangs and leans instead of settling.",
+      "explanations": [
+        "Perfect 4th, 5 semitones up. An open, steady leap that rests: do to fa, four scale notes counting the start.",
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong.",
+        "Tritone is 1 semitone wider than the interval played. It would sound unsettled, neither a 4th nor a 5th."
+      ],
+      "id": "ear-interval-tritone-4"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the size of this rising interval?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            6
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Perfect 5th",
+        "Tritone",
+        "Perfect 4th"
+      ],
+      "answer": 1,
+      "why": "A perfect 4th comes to rest; the tritone, one semitone wider, hangs and leans instead of settling.",
+      "explanations": [
+        "Perfect 5th is 1 semitone wider than the interval played. It would sound hollow and strong.",
+        "Tritone, 6 semitones up. Exactly half an octave: the top note hangs and wants to move, unlike the resting 4th and 5th.",
+        "Perfect 4th is 1 semitone narrower than the interval played. It would sound open and steady."
+      ],
+      "id": "ear-interval-tritone-5"
+    },
+    {
+      "type": "mcq",
+      "q": "The melody rises from one note to the next. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            5
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Tritone",
+        "Perfect 5th",
+        "Perfect 4th"
+      ],
+      "answer": 2,
+      "why": "A perfect 4th comes to rest; the tritone, one semitone wider, hangs and leans instead of settling.",
+      "explanations": [
+        "Tritone is 1 semitone wider than the interval played. It would sound unsettled, neither a 4th nor a 5th.",
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong.",
+        "Perfect 4th, 5 semitones up. An open, steady leap that rests: do to fa, four scale notes counting the start."
+      ],
+      "id": "ear-interval-tritone-6"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval do you hear, going up?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            6
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "Tritone",
+        "Perfect 4th",
+        "Perfect 5th"
+      ],
+      "answer": 0,
+      "why": "A perfect 4th comes to rest; the tritone, one semitone wider, hangs and leans instead of settling.",
+      "explanations": [
+        "Tritone, 6 semitones up. Exactly half an octave: the top note hangs and wants to move, unlike the resting 4th and 5th.",
+        "Perfect 4th is 1 semitone narrower than the interval played. It would sound open and steady.",
+        "Perfect 5th is 1 semitone wider than the interval played. It would sound hollow and strong."
+      ],
+      "id": "ear-interval-tritone-7"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, the second higher than the first. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            7
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "Perfect 5th",
+        "Tritone",
+        "Perfect 4th"
+      ],
+      "answer": 0,
+      "why": "A perfect 5th is hollow and rock-steady; the tritone, one semitone narrower, is the tense one.",
+      "explanations": [
+        "Perfect 5th, 7 semitones up. A wide, hollow, rock-steady leap: do to sol, five scale notes counting the start.",
+        "Tritone is 1 semitone narrower than the interval played. It would sound unsettled, neither a 4th nor a 5th.",
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady."
+      ],
+      "id": "ear-interval-tritone-8"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval is heard from the lower note up to the higher one?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            5
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.0,
+        "gap": 0.35
+      },
+      "options": [
+        "Perfect 4th",
+        "Tritone",
+        "Perfect 5th"
+      ],
+      "answer": 0,
+      "why": "A perfect 4th comes to rest; the tritone, one semitone wider, hangs and leans instead of settling.",
+      "explanations": [
+        "Perfect 4th, 5 semitones up. An open, steady leap that rests: do to fa, four scale notes counting the start.",
+        "Tritone is 1 semitone wider than the interval played. It would sound unsettled, neither a 4th nor a 5th.",
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong."
+      ],
+      "id": "ear-interval-tritone-9"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the two notes in order. Which interval goes up from the first to the second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Tritone",
+        "Perfect 5th",
+        "Perfect 4th"
+      ],
+      "answer": 1,
+      "why": "A perfect 5th is hollow and rock-steady; the tritone, one semitone narrower, is the tense one.",
+      "explanations": [
+        "Tritone is 1 semitone narrower than the interval played. It would sound unsettled, neither a 4th nor a 5th.",
+        "Perfect 5th, 7 semitones up. A wide, hollow, rock-steady leap: do to sol, five scale notes counting the start.",
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady."
+      ],
+      "id": "ear-interval-tritone-10"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the size of this rising interval?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            6
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Tritone",
+        "Perfect 5th",
+        "Perfect 4th"
+      ],
+      "answer": 0,
+      "why": "A perfect 4th comes to rest; the tritone, one semitone wider, hangs and leans instead of settling.",
+      "explanations": [
+        "Tritone, 6 semitones up. Exactly half an octave: the top note hangs and wants to move, unlike the resting 4th and 5th.",
+        "Perfect 5th is 1 semitone wider than the interval played. It would sound hollow and strong.",
+        "Perfect 4th is 1 semitone narrower than the interval played. It would sound open and steady."
+      ],
+      "id": "ear-interval-tritone-11"
+    },
+    {
+      "type": "mcq",
+      "q": "The melody rises from one note to the next. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "Perfect 5th",
+        "Tritone",
+        "Perfect 4th"
+      ],
+      "answer": 0,
+      "why": "A perfect 5th is hollow and rock-steady; the tritone, one semitone narrower, is the tense one.",
+      "explanations": [
+        "Perfect 5th, 7 semitones up. A wide, hollow, rock-steady leap: do to sol, five scale notes counting the start.",
+        "Tritone is 1 semitone narrower than the interval played. It would sound unsettled, neither a 4th nor a 5th.",
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady."
+      ],
+      "id": "ear-interval-tritone-12"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval do you hear, going down?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -6
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Tritone",
+        "Perfect 4th",
+        "Perfect 5th"
+      ],
+      "answer": 0,
+      "why": "The tritone sounds unsettled, hanging between a fourth and a fifth; the perfect 5th sounds strong, hollow and stable. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Tritone, 6 semitones down. It sounds unsettled, hanging between a fourth and a fifth.",
+        "Perfect 4th is 1 semitone narrower than the interval played. It would sound open and steady, a step short of a fifth. The classic one-semitone slip.",
+        "Perfect 5th is 1 semitone wider than the interval played. It would sound strong, hollow and stable. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-tritone-13"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, the second lower than the first. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -5
+          ]
+        ],
+        "root": {
+          "min": "C5",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "Tritone",
+        "Perfect 5th",
+        "Perfect 4th"
+      ],
+      "answer": 2,
+      "why": "The perfect 4th sounds open and steady, a step short of a fifth; the tritone sounds unsettled, hanging between a fourth and a fifth. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging between a fourth and a fifth. The classic one-semitone slip.",
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound strong, hollow and stable.",
+        "Perfect 4th, 5 semitones down. It sounds open and steady, a step short of a fifth."
+      ],
+      "id": "ear-interval-tritone-14"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval is heard from the higher note down to the lower one?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -7
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "Perfect 4th",
+        "Perfect 5th",
+        "Tritone"
+      ],
+      "answer": 1,
+      "why": "The perfect 5th sounds strong, hollow and stable; the tritone sounds unsettled, hanging between a fourth and a fifth. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady, a step short of a fifth.",
+        "Perfect 5th, 7 semitones down. It sounds strong, hollow and stable.",
+        "Tritone is 1 semitone narrower than the interval played. It would sound unsettled, hanging between a fourth and a fifth. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-tritone-15"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the two notes in order. Which interval falls from the first to the second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -6
+          ]
+        ],
+        "root": {
+          "min": "C5",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.0,
+        "gap": 0.35
+      },
+      "options": [
+        "Perfect 4th",
+        "Perfect 5th",
+        "Tritone"
+      ],
+      "answer": 2,
+      "why": "The tritone sounds unsettled, hanging between a fourth and a fifth; the perfect 5th sounds strong, hollow and stable. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Perfect 4th is 1 semitone narrower than the interval played. It would sound open and steady, a step short of a fifth. The classic one-semitone slip.",
+        "Perfect 5th is 1 semitone wider than the interval played. It would sound strong, hollow and stable. The classic one-semitone slip.",
+        "Tritone, 6 semitones down. It sounds unsettled, hanging between a fourth and a fifth."
+      ],
+      "id": "ear-interval-tritone-16"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the size of this falling interval?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -7
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Perfect 5th",
+        "Perfect 4th",
+        "Tritone"
+      ],
+      "answer": 0,
+      "why": "The perfect 5th sounds strong, hollow and stable; the tritone sounds unsettled, hanging between a fourth and a fifth. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Perfect 5th, 7 semitones down. It sounds strong, hollow and stable.",
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady, a step short of a fifth.",
+        "Tritone is 1 semitone narrower than the interval played. It would sound unsettled, hanging between a fourth and a fifth. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-tritone-17"
+    },
+    {
+      "type": "mcq",
+      "q": "The melody drops from one note to the next. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -5
+          ]
+        ],
+        "root": {
+          "min": "C5",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Tritone",
+        "Perfect 4th",
+        "Perfect 5th"
+      ],
+      "answer": 1,
+      "why": "The perfect 4th sounds open and steady, a step short of a fifth; the tritone sounds unsettled, hanging between a fourth and a fifth. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging between a fourth and a fifth. The classic one-semitone slip.",
+        "Perfect 4th, 5 semitones down. It sounds open and steady, a step short of a fifth.",
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound strong, hollow and stable."
+      ],
+      "id": "ear-interval-tritone-18"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, the second lower than the first. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -7
+          ]
+        ],
+        "root": {
+          "min": "C5",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "Perfect 4th",
+        "Perfect 5th",
+        "Tritone"
+      ],
+      "answer": 1,
+      "why": "The perfect 5th sounds strong, hollow and stable; the tritone sounds unsettled, hanging between a fourth and a fifth. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady, a step short of a fifth.",
+        "Perfect 5th, 7 semitones down. It sounds strong, hollow and stable.",
+        "Tritone is 1 semitone narrower than the interval played. It would sound unsettled, hanging between a fourth and a fifth. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-tritone-20"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval is heard from the higher note down to the lower one?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -5
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "Tritone",
+        "Perfect 5th",
+        "Perfect 4th"
+      ],
+      "answer": 2,
+      "why": "The perfect 4th sounds open and steady, a step short of a fifth; the tritone sounds unsettled, hanging between a fourth and a fifth. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging between a fourth and a fifth. The classic one-semitone slip.",
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound strong, hollow and stable.",
+        "Perfect 4th, 5 semitones down. It sounds open and steady, a step short of a fifth."
+      ],
+      "id": "ear-interval-tritone-21"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the two notes in order. Which interval falls from the first to the second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -6
+          ]
+        ],
+        "root": {
+          "min": "C5",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.0,
+        "gap": 0.35
+      },
+      "options": [
+        "Tritone",
+        "Perfect 4th",
+        "Perfect 5th"
+      ],
+      "answer": 0,
+      "why": "The tritone sounds unsettled, hanging between a fourth and a fifth; the perfect 5th sounds strong, hollow and stable. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Tritone, 6 semitones down. It sounds unsettled, hanging between a fourth and a fifth.",
+        "Perfect 4th is 1 semitone narrower than the interval played. It would sound open and steady, a step short of a fifth. The classic one-semitone slip.",
+        "Perfect 5th is 1 semitone wider than the interval played. It would sound strong, hollow and stable. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-tritone-22"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the size of this falling interval?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -5
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Tritone",
+        "Perfect 4th",
+        "Perfect 5th"
+      ],
+      "answer": 1,
+      "why": "The perfect 4th sounds open and steady, a step short of a fifth; the tritone sounds unsettled, hanging between a fourth and a fifth. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Tritone is 1 semitone wider than the interval played. It would sound unsettled, hanging between a fourth and a fifth. The classic one-semitone slip.",
+        "Perfect 4th, 5 semitones down. It sounds open and steady, a step short of a fifth.",
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound strong, hollow and stable."
+      ],
+      "id": "ear-interval-tritone-23"
+    },
+    {
+      "type": "mcq",
+      "q": "The melody drops from one note to the next. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -7
+          ]
+        ],
+        "root": {
+          "min": "C5",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Perfect 4th",
+        "Tritone",
+        "Perfect 5th"
+      ],
+      "answer": 2,
+      "why": "The perfect 5th sounds strong, hollow and stable; the tritone sounds unsettled, hanging between a fourth and a fifth. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and steady, a step short of a fifth.",
+        "Tritone is 1 semitone narrower than the interval played. It would sound unsettled, hanging between a fourth and a fifth. The classic one-semitone slip.",
+        "Perfect 5th, 7 semitones down. It sounds strong, hollow and stable."
+      ],
+      "id": "ear-interval-tritone-24"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes sound at the same time. Which interval do they form?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            6
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.6
+      },
+      "options": [
+        "Tritone",
+        "Perfect 4th",
+        "Perfect 5th"
+      ],
+      "answer": 0,
+      "why": "The tritone sounds tense and rough, wanting to resolve; the perfect 5th sounds hollow and strong, the most solid blend after the octave. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Tritone, 6 semitones apart, sounded together. It sounds tense and rough, wanting to resolve.",
+        "Perfect 4th is 1 semitone narrower than the interval played. It would sound open and slightly hollow, steady but less solid than a fifth. The classic one-semitone slip.",
+        "Perfect 5th is 1 semitone wider than the interval played. It would sound hollow and strong, the most solid blend after the octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-tritone-25"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval do you hear when both notes ring together?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            5
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4
+      },
+      "options": [
+        "Tritone",
+        "Perfect 4th",
+        "Perfect 5th"
+      ],
+      "answer": 1,
+      "why": "The perfect 4th sounds open and slightly hollow, steady but less solid than a fifth; the tritone sounds tense and rough, wanting to resolve. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Tritone is 1 semitone wider than the interval played. It would sound tense and rough, wanting to resolve. The classic one-semitone slip.",
+        "Perfect 4th, 5 semitones apart, sounded together. It sounds open and slightly hollow, steady but less solid than a fifth.",
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong, the most solid blend after the octave."
+      ],
+      "id": "ear-interval-tritone-26"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the size of this interval, played with both notes at once?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.8
+      },
+      "options": [
+        "Perfect 4th",
+        "Tritone",
+        "Perfect 5th"
+      ],
+      "answer": 2,
+      "why": "The perfect 5th sounds hollow and strong, the most solid blend after the octave; the tritone sounds tense and rough, wanting to resolve. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and slightly hollow, steady but less solid than a fifth.",
+        "Tritone is 1 semitone narrower than the interval played. It would sound tense and rough, wanting to resolve. The classic one-semitone slip.",
+        "Perfect 5th, 7 semitones apart, sounded together. It sounds hollow and strong, the most solid blend after the octave."
+      ],
+      "id": "ear-interval-tritone-27"
+    },
+    {
+      "type": "mcq",
+      "q": "A pair of notes is struck together. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            6
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.5
+      },
+      "options": [
+        "Tritone",
+        "Perfect 4th",
+        "Perfect 5th"
+      ],
+      "answer": 0,
+      "why": "The tritone sounds tense and rough, wanting to resolve; the perfect 5th sounds hollow and strong, the most solid blend after the octave. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Tritone, 6 semitones apart, sounded together. It sounds tense and rough, wanting to resolve.",
+        "Perfect 4th is 1 semitone narrower than the interval played. It would sound open and slightly hollow, steady but less solid than a fifth. The classic one-semitone slip.",
+        "Perfect 5th is 1 semitone wider than the interval played. It would sound hollow and strong, the most solid blend after the octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-tritone-28"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the two notes sounding together. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.7
+      },
+      "options": [
+        "Perfect 4th",
+        "Tritone",
+        "Perfect 5th"
+      ],
+      "answer": 2,
+      "why": "The perfect 5th sounds hollow and strong, the most solid blend after the octave; the tritone sounds tense and rough, wanting to resolve. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and slightly hollow, steady but less solid than a fifth.",
+        "Tritone is 1 semitone narrower than the interval played. It would sound tense and rough, wanting to resolve. The classic one-semitone slip.",
+        "Perfect 5th, 7 semitones apart, sounded together. It sounds hollow and strong, the most solid blend after the octave."
+      ],
+      "id": "ear-interval-tritone-29"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval lies between the two notes sounding together?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            5
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4
+      },
+      "options": [
+        "Tritone",
+        "Perfect 4th",
+        "Perfect 5th"
+      ],
+      "answer": 1,
+      "why": "The perfect 4th sounds open and slightly hollow, steady but less solid than a fifth; the tritone sounds tense and rough, wanting to resolve. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Tritone is 1 semitone wider than the interval played. It would sound tense and rough, wanting to resolve. The classic one-semitone slip.",
+        "Perfect 4th, 5 semitones apart, sounded together. It sounds open and slightly hollow, steady but less solid than a fifth.",
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong, the most solid blend after the octave."
+      ],
+      "id": "ear-interval-tritone-30"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval do you hear when both notes ring together?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4
+      },
+      "options": [
+        "Perfect 4th",
+        "Tritone",
+        "Perfect 5th"
+      ],
+      "answer": 2,
+      "why": "The perfect 5th sounds hollow and strong, the most solid blend after the octave; the tritone sounds tense and rough, wanting to resolve. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and slightly hollow, steady but less solid than a fifth.",
+        "Tritone is 1 semitone narrower than the interval played. It would sound tense and rough, wanting to resolve. The classic one-semitone slip.",
+        "Perfect 5th, 7 semitones apart, sounded together. It sounds hollow and strong, the most solid blend after the octave."
+      ],
+      "id": "ear-interval-tritone-32"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the size of this interval, played with both notes at once?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            5
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.8
+      },
+      "options": [
+        "Tritone",
+        "Perfect 4th",
+        "Perfect 5th"
+      ],
+      "answer": 1,
+      "why": "The perfect 4th sounds open and slightly hollow, steady but less solid than a fifth; the tritone sounds tense and rough, wanting to resolve. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Tritone is 1 semitone wider than the interval played. It would sound tense and rough, wanting to resolve. The classic one-semitone slip.",
+        "Perfect 4th, 5 semitones apart, sounded together. It sounds open and slightly hollow, steady but less solid than a fifth.",
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong, the most solid blend after the octave."
+      ],
+      "id": "ear-interval-tritone-33"
+    },
+    {
+      "type": "mcq",
+      "q": "A pair of notes is struck together. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            6
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.5
+      },
+      "options": [
+        "Perfect 4th",
+        "Perfect 5th",
+        "Tritone"
+      ],
+      "answer": 2,
+      "why": "The tritone sounds tense and rough, wanting to resolve; the perfect 5th sounds hollow and strong, the most solid blend after the octave. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Perfect 4th is 1 semitone narrower than the interval played. It would sound open and slightly hollow, steady but less solid than a fifth. The classic one-semitone slip.",
+        "Perfect 5th is 1 semitone wider than the interval played. It would sound hollow and strong, the most solid blend after the octave. The classic one-semitone slip.",
+        "Tritone, 6 semitones apart, sounded together. It sounds tense and rough, wanting to resolve."
+      ],
+      "id": "ear-interval-tritone-34"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the two notes sounding together. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            5
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.7
+      },
+      "options": [
+        "Tritone",
+        "Perfect 4th",
+        "Perfect 5th"
+      ],
+      "answer": 1,
+      "why": "The perfect 4th sounds open and slightly hollow, steady but less solid than a fifth; the tritone sounds tense and rough, wanting to resolve. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Tritone is 1 semitone wider than the interval played. It would sound tense and rough, wanting to resolve. The classic one-semitone slip.",
+        "Perfect 4th, 5 semitones apart, sounded together. It sounds open and slightly hollow, steady but less solid than a fifth.",
+        "Perfect 5th is 2 semitones wider than the interval played. It would sound hollow and strong, the most solid blend after the octave."
+      ],
+      "id": "ear-interval-tritone-35"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval lies between the two notes sounding together?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4
+      },
+      "options": [
+        "Perfect 5th",
+        "Perfect 4th",
+        "Tritone"
+      ],
+      "answer": 0,
+      "why": "The perfect 5th sounds hollow and strong, the most solid blend after the octave; the tritone sounds tense and rough, wanting to resolve. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Perfect 5th, 7 semitones apart, sounded together. It sounds hollow and strong, the most solid blend after the octave.",
+        "Perfect 4th is 2 semitones narrower than the interval played. It would sound open and slightly hollow, steady but less solid than a fifth.",
+        "Tritone is 1 semitone narrower than the interval played. It would sound tense and rough, wanting to resolve. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-tritone-36"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "jz2_rootless",
+    "ch3_shell"
+  ],
+  "mistake": "A rootless voicing has no root in harmonic analysis.",
+  "animation_todo": "Hide or reveal the bass under fixed guide tones; show how bass context narrows the chord interpretation.",
+  "exercises": [
+    {
+      "id": "harmony-rootless-voicings-1",
+      "type": "qa",
+      "q": "A bass supplies G while the upper part plays B and F. Are G7’s guide tones present?",
+      "a": "Yes. B is its third and F its seventh.",
+      "why": "The upper pair contains the dominant third and seventh even without the root."
+    },
+    {
+      "id": "harmony-rootless-voicings-2",
+      "type": "qa",
+      "q": "Can an isolated rootless note set always determine one unique chord name?",
+      "a": "No. Context can distinguish several possible roots.",
+      "why": "Several roots can account for the same upper pitch set, so bass and context resolve ambiguity."
+    },
+    {
+      "id": "harmony-rootless-voicings-3",
+      "type": "qa",
+      "q": "A pianist omits C from a Cmaj7 voicing while the bassist supplies C. Has the harmony lost its theoretical root?",
+      "a": "No.",
+      "why": "The ensemble supplies the root; omitting it from one part changes voicing rather than harmonic identity."
+    }
+  ]
+}

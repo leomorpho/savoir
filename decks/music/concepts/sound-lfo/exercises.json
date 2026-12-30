@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy_lfo",
+    "sy2_automation"
+  ],
+  "mistake": "Any slow modulation is vibrato.",
+  "animation_todo": "Run one silent LFO curve into pitch, amplitude or cutoff diagrams. Vary rate and depth independently and compare a repeating curve with one-time automation.",
+  "exercises": [
+    {
+      "id": "sound-lfo-1",
+      "type": "mcq",
+      "q": "A sound swells and fades regularly while its pitch stays steady. Which route explains it?",
+      "options": [
+        "LFO to amplitude",
+        "LFO to pitch",
+        "LFO to note length only"
+      ],
+      "answer": 0,
+      "why": "Regular amplitude modulation is tremolo; vibrato varies pitch."
+    },
+    {
+      "id": "sound-lfo-2",
+      "type": "qa",
+      "q": "A wobble should be wider but not faster. Which property changes?",
+      "a": "Increase modulation depth while keeping rate fixed.",
+      "why": "A repeating control shape has different effects depending on the parameter it moves."
+    },
+    {
+      "id": "sound-lfo-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Rate sets how quickly the control repeats; depth sets how far the destination moves.",
+        "A repeating control shape has different effects depending on the parameter it moves.",
+        "A single brightness rise must use a repeating LFO."
+      ],
+      "wrong": 2,
+      "why": "A one-time envelope or automation path can create the rise without repeating it."
+    }
+  ]
+}

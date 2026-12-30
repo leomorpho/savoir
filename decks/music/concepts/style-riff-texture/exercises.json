@@ -1,0 +1,45 @@
+{
+  "format": "text/1",
+  "sources": [
+    "brp_riff_songs",
+    "brp_metal_riffs",
+    "brp2_drop_tuning",
+    "vl_parallel_rock",
+    "vl_riff_vocal"
+  ],
+  "mistake": "A passage has no musical structure unless its chords change often.",
+  "animation_todo": "Use silent abstract event lanes for riff and vocal, without pitches from a song. Change overlap and repetition; separately show power-chord pitch classes with the third absent.",
+  "exercises": [
+    {
+      "id": "style-riff-texture-1",
+      "type": "mcq",
+      "q": "A riff stays the same while the vocal develops. What can give the passage continuity?",
+      "options": [
+        "The recurring riff itself",
+        "Only an unseen key change",
+        "A requirement that all parts double each other"
+      ],
+      "answer": 0,
+      "why": "Repeated figures can organize form and texture independently of frequent chord changes."
+    },
+    {
+      "id": "style-riff-texture-2",
+      "type": "qa",
+      "q": "Why does a root-and-fifth power chord not decide major versus minor by itself?",
+      "a": "It lacks the third, the chord member that distinguishes those triad qualities.",
+      "why": "A repeated riff can organize a passage even when the chord progression barely moves."
+    },
+    {
+      "id": "style-riff-texture-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "A repeated riff can organize a passage even when the chord progression barely moves.",
+        "Changing guitar tuning automatically changes the harmonic function of every chord.",
+        "A power chord contains root and fifth, often with octaves, but no third."
+      ],
+      "wrong": 1,
+      "why": "Tuning changes string pitches and available fingerings; harmonic function still depends on the sounding notes and context."
+    }
+  ]
+}

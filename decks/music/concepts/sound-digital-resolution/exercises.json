@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy_sample_rate",
+    "sy_bit_depth"
+  ],
+  "mistake": "More bit depth automatically captures higher frequencies.",
+  "animation_todo": "Show silent sample points on a waveform. Change sample spacing separately from available amplitude steps; mark Nyquist and a folded alias when prefiltering is disabled.",
+  "exercises": [
+    {
+      "id": "sound-digital-resolution-1",
+      "type": "mcq",
+      "q": "A system needs to represent a higher band of frequencies without aliasing. Which change directly raises its Nyquist limit?",
+      "options": [
+        "Higher sample rate",
+        "A longer release time",
+        "More bit depth"
+      ],
+      "answer": 0,
+      "why": "Nyquist is half the sample rate; bit depth affects amplitude resolution."
+    },
+    {
+      "id": "sound-digital-resolution-2",
+      "type": "qa",
+      "q": "What problem does an anti-alias filter address before sampling?",
+      "a": "It attenuates frequencies that would otherwise be misrepresented as lower frequencies after sampling.",
+      "why": "Sample rate concerns time sampling; bit depth concerns amplitude resolution."
+    },
+    {
+      "id": "sound-digital-resolution-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Doubling bit depth doubles the highest representable frequency.",
+        "Frequencies above half the sampling rate cannot be represented unambiguously without suitable band limiting.",
+        "Sample rate concerns time sampling; bit depth concerns amplitude resolution."
+      ],
+      "wrong": 0,
+      "why": "The highest unambiguous frequency depends on sample rate and band limiting, not bit depth."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "format": "text/1",
+  "sources": [
+    "brp_dom7_home",
+    "brp_12bar",
+    "brp_quick_change",
+    "brp_turnaround",
+    "brp_minor_blues",
+    "brp_8_16_bar"
+  ],
+  "mistake": "Every dominant-seventh-quality chord must act as a V7 that resolves to a different tonic.",
+  "animation_todo": "Show a silent twelve-slot form with home, away and return regions. Change tonic chord quality, quick-change choice and turnaround while preserving or deliberately breaking the cycle.",
+  "exercises": [
+    {
+      "id": "style-blues-function-1",
+      "type": "mcq",
+      "q": "A blues repeatedly rests on a dominant-seventh-quality tonic. How should that chord be understood?",
+      "options": [
+        "As home in that context",
+        "As automatic proof of modulation",
+        "As an impossible chord"
+      ],
+      "answer": 0,
+      "why": "Function comes from the musical context, not the seventh-chord quality alone."
+    },
+    {
+      "id": "style-blues-function-2",
+      "type": "qa",
+      "q": "Why can a quick-change blues still be a twelve-bar blues?",
+      "a": "Its early move to the subdominant changes a local harmonic detail while the twelve-bar cycle and return can remain intact.",
+      "why": "Chord quality does not determine harmonic function by itself."
+    },
+    {
+      "id": "style-blues-function-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Chord quality does not determine harmonic function by itself.",
+        "If a blues uses minor tonic harmony, it can no longer organize a twelve-bar cycle.",
+        "A twelve-bar blues organizes recurring tonic, subdominant and dominant regions."
+      ],
+      "wrong": 1,
+      "why": "Minor blues can retain the cycle while changing chord qualities and some harmonic details."
+    }
+  ]
+}

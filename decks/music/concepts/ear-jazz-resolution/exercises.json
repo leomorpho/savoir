@@ -1,0 +1,1163 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ejz_resolve_or_hang",
+    "ejz_mixed_251"
+  ],
+  "mistake": "Hearing ii–V guarantees that the next chord is I.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear a ii–v resolve or hang. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A ii–V progression plays. What happens on the third chord?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            12
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4,
+        "gap": 0.15
+      },
+      "options": [
+        "It stays on V, so nothing arrives",
+        "It lands on a different chord, a surprise",
+        "It lands on the home chord"
+      ],
+      "answer": 2,
+      "why": "Ask two questions: is the third chord new, and does it feel like rest? New and restful is home; the same as the last is staying on V; new but not quite rest is a different chord.",
+      "explanations": [
+        "Staying on V would repeat the tense chord. Here the third chord is new and restful.",
+        "A surprise would land on a chord other than home. Here the third chord is the home chord, which sounds settled.",
+        "The third chord is the home chord (bright), so the tension of V is released."
+      ],
+      "id": "ear-jazz-resolution-1"
+    },
+    {
+      "type": "mcq",
+      "q": "The first two chords are a ii and a V. How does the progression end?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            8,
+            12
+          ],
+          [
+            -17,
+            5,
+            8,
+            11
+          ],
+          [
+            -17,
+            5,
+            8,
+            11
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.2,
+        "gap": 0.1
+      },
+      "options": [
+        "It lands on the home chord",
+        "It stays on V, so nothing arrives",
+        "It lands on a different chord, a surprise"
+      ],
+      "answer": 1,
+      "why": "Ask two questions: is the third chord new, and does it feel like rest? New and restful is home; the same as the last is staying on V; new but not quite rest is a different chord.",
+      "explanations": [
+        "Home would be a new, restful chord. The third chord here is the V chord again, still tense.",
+        "The V chord is struck again, still tense, so the progression never arrives.",
+        "A different chord would be new. The third chord here is the same as the second."
+      ],
+      "id": "ear-jazz-resolution-2"
+    },
+    {
+      "type": "mcq",
+      "q": "A ii–V is played. Where does it go next?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            12
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -15,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.6,
+        "gap": 0.25
+      },
+      "options": [
+        "It lands on a different chord, a surprise",
+        "It lands on the home chord",
+        "It stays on V, so nothing arrives"
+      ],
+      "answer": 0,
+      "why": "Ask two questions: is the third chord new, and does it feel like rest? New and restful is home; the same as the last is staying on V; new but not quite rest is a different chord.",
+      "explanations": [
+        "The V moves to vi, a minor chord that sounds like home with a different face, so the ending is a gentle surprise.",
+        "Home would sound like a full stop. This chord is new but not home, so the tension is only half released.",
+        "Staying on V would repeat the second chord. The third chord here is new."
+      ],
+      "id": "ear-jazz-resolution-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Two chords build a ii–V. What does the third chord do?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            8,
+            12
+          ],
+          [
+            -17,
+            5,
+            8,
+            11
+          ],
+          [
+            -12,
+            3,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.3,
+        "gap": 0.2
+      },
+      "options": [
+        "It stays on V, so nothing arrives",
+        "It lands on a different chord, a surprise",
+        "It lands on the home chord"
+      ],
+      "answer": 2,
+      "why": "Ask two questions: is the third chord new, and does it feel like rest? New and restful is home; the same as the last is staying on V; new but not quite rest is a different chord.",
+      "explanations": [
+        "Staying on V would repeat the tense chord. Here the third chord is new and restful.",
+        "A surprise would land on a chord other than home. Here the third chord is the home chord, which sounds settled.",
+        "The third chord is the home chord (dark), so the tension of V is released."
+      ],
+      "id": "ear-jazz-resolution-4"
+    },
+    {
+      "type": "mcq",
+      "q": "A ii–V progression plays. What happens on the third chord?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            12
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.5,
+        "gap": 0.1
+      },
+      "options": [
+        "It lands on the home chord",
+        "It stays on V, so nothing arrives",
+        "It lands on a different chord, a surprise"
+      ],
+      "answer": 1,
+      "why": "Ask two questions: is the third chord new, and does it feel like rest? New and restful is home; the same as the last is staying on V; new but not quite rest is a different chord.",
+      "explanations": [
+        "Home would be a new, restful chord. The third chord here is the V chord again, still tense.",
+        "The V chord is struck again, still tense, so the progression never arrives.",
+        "A different chord would be new. The third chord here is the same as the second."
+      ],
+      "id": "ear-jazz-resolution-5"
+    },
+    {
+      "type": "mcq",
+      "q": "The first two chords are a ii and a V. How does the progression end?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            8,
+            12
+          ],
+          [
+            -17,
+            5,
+            8,
+            11
+          ],
+          [
+            -16,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.1,
+        "gap": 0.3
+      },
+      "options": [
+        "It lands on a different chord, a surprise",
+        "It lands on the home chord",
+        "It stays on V, so nothing arrives"
+      ],
+      "answer": 0,
+      "why": "Ask two questions: is the third chord new, and does it feel like rest? New and restful is home; the same as the last is staying on V; new but not quite rest is a different chord.",
+      "explanations": [
+        "The V moves to ♭VI, a warm major chord that shares two notes with the minor home chord, so it nearly sounds like home but is not: a gentle surprise.",
+        "Home would sound like a full stop. This chord is new but not home, so the tension is only half released.",
+        "Staying on V would repeat the second chord. The third chord here is new."
+      ],
+      "id": "ear-jazz-resolution-6"
+    },
+    {
+      "type": "mcq",
+      "q": "A ii–V is played. Where does it go next?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            8,
+            12
+          ],
+          [
+            -17,
+            5,
+            8,
+            11
+          ],
+          [
+            -12,
+            3,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4,
+        "gap": 0.15
+      },
+      "options": [
+        "It stays on V, so nothing arrives",
+        "It lands on a different chord, a surprise",
+        "It lands on the home chord"
+      ],
+      "answer": 2,
+      "why": "Ask two questions: is the third chord new, and does it feel like rest? New and restful is home; the same as the last is staying on V; new but not quite rest is a different chord.",
+      "explanations": [
+        "Staying on V would repeat the tense chord. Here the third chord is new and restful.",
+        "A surprise would land on a chord other than home. Here the third chord is the home chord, which sounds settled.",
+        "The third chord is the home chord (dark), so the tension of V is released."
+      ],
+      "id": "ear-jazz-resolution-7"
+    },
+    {
+      "type": "mcq",
+      "q": "Two chords build a ii–V. What does the third chord do?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            12
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -15,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.2,
+        "gap": 0.1
+      },
+      "options": [
+        "It lands on the home chord",
+        "It stays on V, so nothing arrives",
+        "It lands on a different chord, a surprise"
+      ],
+      "answer": 2,
+      "why": "Ask two questions: is the third chord new, and does it feel like rest? New and restful is home; the same as the last is staying on V; new but not quite rest is a different chord.",
+      "explanations": [
+        "Home would sound like a full stop. This chord is new but not home, so the tension is only half released.",
+        "Staying on V would repeat the second chord. The third chord here is new.",
+        "The V moves to vi, a minor chord that sounds like home with a different face, so the ending is a gentle surprise."
+      ],
+      "id": "ear-jazz-resolution-8"
+    },
+    {
+      "type": "mcq",
+      "q": "A ii–V progression plays. What happens on the third chord?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            12
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.6,
+        "gap": 0.25
+      },
+      "options": [
+        "It lands on a different chord, a surprise",
+        "It lands on the home chord",
+        "It stays on V, so nothing arrives"
+      ],
+      "answer": 2,
+      "why": "Ask two questions: is the third chord new, and does it feel like rest? New and restful is home; the same as the last is staying on V; new but not quite rest is a different chord.",
+      "explanations": [
+        "A different chord would be new. The third chord here is the same as the second.",
+        "Home would be a new, restful chord. The third chord here is the V chord again, still tense.",
+        "The V chord is struck again, still tense, so the progression never arrives."
+      ],
+      "id": "ear-jazz-resolution-9"
+    },
+    {
+      "type": "mcq",
+      "q": "The first two chords are a ii and a V. How does the progression end?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            8,
+            12
+          ],
+          [
+            -17,
+            5,
+            8,
+            11
+          ],
+          [
+            -16,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.3,
+        "gap": 0.2
+      },
+      "options": [
+        "It stays on V, so nothing arrives",
+        "It lands on a different chord, a surprise",
+        "It lands on the home chord"
+      ],
+      "answer": 1,
+      "why": "Ask two questions: is the third chord new, and does it feel like rest? New and restful is home; the same as the last is staying on V; new but not quite rest is a different chord.",
+      "explanations": [
+        "Staying on V would repeat the second chord. The third chord here is new.",
+        "The V moves to ♭VI, a warm major chord that shares two notes with the minor home chord, so it nearly sounds like home but is not: a gentle surprise.",
+        "Home would sound like a full stop. This chord is new but not home, so the tension is only half released."
+      ],
+      "id": "ear-jazz-resolution-10"
+    },
+    {
+      "type": "mcq",
+      "q": "A ii–V is played. Where does it go next?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            12
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.5,
+        "gap": 0.1
+      },
+      "options": [
+        "It lands on the home chord",
+        "It stays on V, so nothing arrives",
+        "It lands on a different chord, a surprise"
+      ],
+      "answer": 0,
+      "why": "Ask two questions: is the third chord new, and does it feel like rest? New and restful is home; the same as the last is staying on V; new but not quite rest is a different chord.",
+      "explanations": [
+        "The third chord is the home chord (bright), so the tension of V is released.",
+        "Staying on V would repeat the tense chord. Here the third chord is new and restful.",
+        "A surprise would land on a chord other than home. Here the third chord is the home chord, which sounds settled."
+      ],
+      "id": "ear-jazz-resolution-11"
+    },
+    {
+      "type": "mcq",
+      "q": "Two chords build a ii–V. What does the third chord do?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            8,
+            12
+          ],
+          [
+            -17,
+            5,
+            8,
+            11
+          ],
+          [
+            -17,
+            5,
+            8,
+            11
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.1,
+        "gap": 0.3
+      },
+      "options": [
+        "It lands on a different chord, a surprise",
+        "It lands on the home chord",
+        "It stays on V, so nothing arrives"
+      ],
+      "answer": 2,
+      "why": "Ask two questions: is the third chord new, and does it feel like rest? New and restful is home; the same as the last is staying on V; new but not quite rest is a different chord.",
+      "explanations": [
+        "A different chord would be new. The third chord here is the same as the second.",
+        "Home would be a new, restful chord. The third chord here is the V chord again, still tense.",
+        "The V chord is struck again, still tense, so the progression never arrives."
+      ],
+      "id": "ear-jazz-resolution-12"
+    },
+    {
+      "type": "mcq",
+      "q": "A progression that starts with a ii chord plays. Which describes it?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            12
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4,
+        "gap": 0.15
+      },
+      "options": [
+        "Minor ii–V–i",
+        "ii–V that stays on V",
+        "ii–V that swerves away",
+        "Major ii–V–I"
+      ],
+      "answer": 3,
+      "why": "Ask two questions in order: does the last chord repeat the second (stays on V)? If not, is it bright or dark home (major or minor), or a chord that sounds like a swerve?",
+      "explanations": [
+        "Minor ii–V–i would land on a dark minor chord. This one lands on a bright chord.",
+        "Staying on V would repeat the second chord. Here the third chord is new and restful.",
+        "A different chord would feel like a swerve. Here the third chord is the settled home chord.",
+        "Major ii–V–I: a soft first chord, a tense V and a bright landing on the home chord."
+      ],
+      "id": "ear-jazz-resolution-13"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen from the first chord to the last. Which description fits?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            8,
+            12
+          ],
+          [
+            -17,
+            5,
+            8,
+            11
+          ],
+          [
+            -17,
+            5,
+            8,
+            11
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.2,
+        "gap": 0.1
+      },
+      "options": [
+        "ii–V that swerves away",
+        "Major ii–V–I",
+        "Minor ii–V–i",
+        "ii–V that stays on V"
+      ],
+      "answer": 3,
+      "why": "Ask two questions in order: does the last chord repeat the second (stays on V)? If not, is it bright or dark home (major or minor), or a chord that sounds like a swerve?",
+      "explanations": [
+        "A different chord would be new. Here the third chord is the same as the second.",
+        "Major ii–V–I would end on a new bright chord. The last chord here repeats the V.",
+        "Minor ii–V–i would end on a new dark chord. The last chord here repeats the V.",
+        "The V is struck again and nothing arrives, so the phrase hangs."
+      ],
+      "id": "ear-jazz-resolution-14"
+    },
+    {
+      "type": "mcq",
+      "q": "Three chords play. Which one describes how they move?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            8,
+            12
+          ],
+          [
+            -17,
+            5,
+            8,
+            11
+          ],
+          [
+            -16,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.6,
+        "gap": 0.25
+      },
+      "options": [
+        "Minor ii–V–i",
+        "ii–V that stays on V",
+        "ii–V that swerves away",
+        "Major ii–V–I"
+      ],
+      "answer": 2,
+      "why": "Ask two questions in order: does the last chord repeat the second (stays on V)? If not, is it bright or dark home (major or minor), or a chord that sounds like a swerve?",
+      "explanations": [
+        "Minor ii–V–i would land on the dark minor home chord. The last chord here is a warm major chord, not home.",
+        "Staying on V would repeat the second chord. Here the third chord is new.",
+        "The V moves to ♭VI, a warm major chord instead of the minor home chord, so the ending is a gentle surprise.",
+        "Major ii–V–I would end on a bright home chord. The last chord here is not home, and the progression is in minor."
+      ],
+      "id": "ear-jazz-resolution-15"
+    },
+    {
+      "type": "mcq",
+      "q": "Which progression do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            8,
+            12
+          ],
+          [
+            -17,
+            5,
+            8,
+            11
+          ],
+          [
+            -12,
+            3,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.3,
+        "gap": 0.2
+      },
+      "options": [
+        "ii–V that swerves away",
+        "Major ii–V–I",
+        "Minor ii–V–i",
+        "ii–V that stays on V"
+      ],
+      "answer": 2,
+      "why": "Ask two questions in order: does the last chord repeat the second (stays on V)? If not, is it bright or dark home (major or minor), or a chord that sounds like a swerve?",
+      "explanations": [
+        "A different chord would feel like a swerve. Here the third chord is the settled home chord.",
+        "Major ii–V–I would land on a bright chord. This one lands on a dark minor chord.",
+        "Minor ii–V–i: a hollow first chord, a bitter V and a dark minor landing.",
+        "Staying on V would repeat the second chord. Here the third chord is new and restful."
+      ],
+      "id": "ear-jazz-resolution-16"
+    },
+    {
+      "type": "mcq",
+      "q": "A progression that starts with a ii chord plays. Which describes it?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            12
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -15,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.5,
+        "gap": 0.1
+      },
+      "options": [
+        "Minor ii–V–i",
+        "ii–V that stays on V",
+        "ii–V that swerves away",
+        "Major ii–V–I"
+      ],
+      "answer": 2,
+      "why": "Ask two questions in order: does the last chord repeat the second (stays on V)? If not, is it bright or dark home (major or minor), or a chord that sounds like a swerve?",
+      "explanations": [
+        "Minor ii–V–i would start with a hollow chord. This one starts with a plain soft minor seventh and is in major.",
+        "Staying on V would repeat the second chord. Here the third chord is new.",
+        "The V moves to vi, a minor chord that stands in for home, so the ending is a gentle surprise.",
+        "Major ii–V–I would end on a bright home chord. The last chord here is a minor chord, not home."
+      ],
+      "id": "ear-jazz-resolution-17"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen from the first chord to the last. Which description fits?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            12
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.1,
+        "gap": 0.3
+      },
+      "options": [
+        "ii–V that swerves away",
+        "Major ii–V–I",
+        "Minor ii–V–i",
+        "ii–V that stays on V"
+      ],
+      "answer": 3,
+      "why": "Ask two questions in order: does the last chord repeat the second (stays on V)? If not, is it bright or dark home (major or minor), or a chord that sounds like a swerve?",
+      "explanations": [
+        "A different chord would be new. Here the third chord is the same as the second.",
+        "Major ii–V–I would end on a new bright chord. The last chord here repeats the V.",
+        "Minor ii–V–i would end on a new dark chord. The last chord here repeats the V.",
+        "The V is struck again and nothing arrives, so the phrase hangs."
+      ],
+      "id": "ear-jazz-resolution-18"
+    },
+    {
+      "type": "mcq",
+      "q": "Three chords play. Which one describes how they move?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            8,
+            12
+          ],
+          [
+            -17,
+            5,
+            8,
+            11
+          ],
+          [
+            -12,
+            3,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4,
+        "gap": 0.15
+      },
+      "options": [
+        "Minor ii–V–i",
+        "ii–V that stays on V",
+        "ii–V that swerves away",
+        "Major ii–V–I"
+      ],
+      "answer": 0,
+      "why": "Ask two questions in order: does the last chord repeat the second (stays on V)? If not, is it bright or dark home (major or minor), or a chord that sounds like a swerve?",
+      "explanations": [
+        "Minor ii–V–i: a hollow first chord, a bitter V and a dark minor landing.",
+        "Staying on V would repeat the second chord. Here the third chord is new and restful.",
+        "A different chord would feel like a swerve. Here the third chord is the settled home chord.",
+        "Major ii–V–I would land on a bright chord. This one lands on a dark minor chord."
+      ],
+      "id": "ear-jazz-resolution-19"
+    },
+    {
+      "type": "mcq",
+      "q": "Which progression do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            12
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.2,
+        "gap": 0.1
+      },
+      "options": [
+        "ii–V that swerves away",
+        "Major ii–V–I",
+        "Minor ii–V–i",
+        "ii–V that stays on V"
+      ],
+      "answer": 1,
+      "why": "Ask two questions in order: does the last chord repeat the second (stays on V)? If not, is it bright or dark home (major or minor), or a chord that sounds like a swerve?",
+      "explanations": [
+        "A different chord would feel like a swerve. Here the third chord is the settled home chord.",
+        "Major ii–V–I: a soft first chord, a tense V and a bright landing on the home chord.",
+        "Minor ii–V–i would land on a dark minor chord. This one lands on a bright chord.",
+        "Staying on V would repeat the second chord. Here the third chord is new and restful."
+      ],
+      "id": "ear-jazz-resolution-20"
+    },
+    {
+      "type": "mcq",
+      "q": "A progression that starts with a ii chord plays. Which describes it?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            8,
+            12
+          ],
+          [
+            -17,
+            5,
+            8,
+            11
+          ],
+          [
+            -16,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.6,
+        "gap": 0.25
+      },
+      "options": [
+        "Minor ii–V–i",
+        "ii–V that stays on V",
+        "ii–V that swerves away",
+        "Major ii–V–I"
+      ],
+      "answer": 2,
+      "why": "Ask two questions in order: does the last chord repeat the second (stays on V)? If not, is it bright or dark home (major or minor), or a chord that sounds like a swerve?",
+      "explanations": [
+        "Minor ii–V–i would land on the dark minor home chord. The last chord here is a warm major chord, not home.",
+        "Staying on V would repeat the second chord. Here the third chord is new.",
+        "The V moves to ♭VI, a warm major chord instead of the minor home chord, so the ending is a gentle surprise.",
+        "Major ii–V–I would end on a bright home chord. The last chord here is not home, and the progression is in minor."
+      ],
+      "id": "ear-jazz-resolution-21"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen from the first chord to the last. Which description fits?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            12
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.3,
+        "gap": 0.2
+      },
+      "options": [
+        "ii–V that swerves away",
+        "Major ii–V–I",
+        "Minor ii–V–i",
+        "ii–V that stays on V"
+      ],
+      "answer": 3,
+      "why": "Ask two questions in order: does the last chord repeat the second (stays on V)? If not, is it bright or dark home (major or minor), or a chord that sounds like a swerve?",
+      "explanations": [
+        "A different chord would be new. Here the third chord is the same as the second.",
+        "Major ii–V–I would end on a new bright chord. The last chord here repeats the V.",
+        "Minor ii–V–i would end on a new dark chord. The last chord here repeats the V.",
+        "The V is struck again and nothing arrives, so the phrase hangs."
+      ],
+      "id": "ear-jazz-resolution-22"
+    },
+    {
+      "type": "mcq",
+      "q": "Three chords play. Which one describes how they move?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            9,
+            12
+          ],
+          [
+            -17,
+            5,
+            9,
+            11
+          ],
+          [
+            -15,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.5,
+        "gap": 0.1
+      },
+      "options": [
+        "Minor ii–V–i",
+        "ii–V that stays on V",
+        "ii–V that swerves away",
+        "Major ii–V–I"
+      ],
+      "answer": 2,
+      "why": "Ask two questions in order: does the last chord repeat the second (stays on V)? If not, is it bright or dark home (major or minor), or a chord that sounds like a swerve?",
+      "explanations": [
+        "Minor ii–V–i would start with a hollow chord. This one starts with a plain soft minor seventh and is in major.",
+        "Staying on V would repeat the second chord. Here the third chord is new.",
+        "The V moves to vi, a minor chord that stands in for home, so the ending is a gentle surprise.",
+        "Major ii–V–I would end on a bright home chord. The last chord here is a minor chord, not home."
+      ],
+      "id": "ear-jazz-resolution-23"
+    },
+    {
+      "type": "mcq",
+      "q": "Which progression do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -10,
+            5,
+            8,
+            12
+          ],
+          [
+            -17,
+            5,
+            8,
+            11
+          ],
+          [
+            -12,
+            3,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.1,
+        "gap": 0.3
+      },
+      "options": [
+        "ii–V that swerves away",
+        "Major ii–V–I",
+        "Minor ii–V–i",
+        "ii–V that stays on V"
+      ],
+      "answer": 2,
+      "why": "Ask two questions in order: does the last chord repeat the second (stays on V)? If not, is it bright or dark home (major or minor), or a chord that sounds like a swerve?",
+      "explanations": [
+        "A different chord would feel like a swerve. Here the third chord is the settled home chord.",
+        "Major ii–V–I would land on a bright chord. This one lands on a dark minor chord.",
+        "Minor ii–V–i: a hollow first chord, a bitter V and a dark minor landing.",
+        "Staying on V would repeat the second chord. Here the third chord is new and restful."
+      ],
+      "id": "ear-jazz-resolution-24"
+    }
+  ]
+}

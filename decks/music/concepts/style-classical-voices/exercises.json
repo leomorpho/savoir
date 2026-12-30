@@ -1,0 +1,44 @@
+{
+  "format": "text/1",
+  "sources": [
+    "vl_parallel_classical",
+    "vl_satb",
+    "vl_species",
+    "vl_parallel_rock"
+  ],
+  "mistake": "Parallel fifths are mistakes in every kind of music.",
+  "animation_todo": "Show two silent pairs of voice paths with the same vertical intervals but different motion. Switch the stated task between independent four-part lines and a fused power-chord texture.",
+  "exercises": [
+    {
+      "id": "style-classical-voices-1",
+      "type": "mcq",
+      "q": "A rock passage deliberately moves power chords together. Which judgment is justified?",
+      "options": [
+        "Its success cannot be judged by importing a four-part independence rule alone",
+        "Every voice must be rewritten as a canon",
+        "It violates a universal acoustic law"
+      ],
+      "answer": 0,
+      "why": "A convention for independent voices does not apply unchanged to a deliberately fused texture."
+    },
+    {
+      "id": "style-classical-voices-2",
+      "type": "qa",
+      "q": "In a four-part exercise, why inspect the same pair of voices across two chords?",
+      "a": "Parallel fifths and octaves concern how a pair moves between sonorities; an isolated chord cannot show that motion.",
+      "why": "Judge voice leading against the practice being used, not a universal ban."
+    },
+    {
+      "id": "style-classical-voices-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "A perfect fifth anywhere in a chord is a forbidden parallel fifth.",
+        "Conventions for common-practice four-part writing need not govern a fused rock power-chord texture.",
+        "Judge voice leading against the practice being used, not a universal ban."
+      ],
+      "wrong": 0,
+      "why": "A parallel interval requires motion between moments by the same voice pair; a single perfect fifth is not enough."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "brp_dom7_home",
+    "brp_minor_blues"
+  ],
+  "mistake": "C7 always proves that F is the tonic.",
+  "animation_todo": "Switch a C7 stack between blues tonic and applied-dominant contexts; show that identical notes can receive different functional labels.",
+  "exercises": [
+    {
+      "id": "harmony-blues-home-1",
+      "type": "qa",
+      "q": "Can C7 be tonic in a C blues?",
+      "a": "Yes. Its seventh-chord type does not force dominant function.",
+      "why": "In blues, the tonic can use a minor seventh over a major triad."
+    },
+    {
+      "id": "harmony-blues-home-2",
+      "type": "qa",
+      "q": "Would replacing a C7 home chord with Cm7 preserve its third?",
+      "a": "No. E becomes E♭.",
+      "why": "The tonic third changes from major to minor, altering the home chord’s quality."
+    },
+    {
+      "id": "harmony-blues-home-3",
+      "type": "qa",
+      "q": "A G blues uses G7 as home. Must C become tonic because G7 contains F?",
+      "a": "No.",
+      "why": "The blues context can keep G as home despite the dominant-seventh chord type."
+    }
+  ]
+}

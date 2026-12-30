@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "dh2_minor_harmony",
+    "dh_leading_tone"
+  ],
+  "mistake": "Using G♯ in A minor means every chord must come from A harmonic minor.",
+  "animation_todo": "Raise or lower degree seven in A minor; transform v into V and reveal the semitone approach to tonic.",
+  "exercises": [
+    {
+      "id": "harmony-minor-dominant-1",
+      "type": "qa",
+      "q": "Which note changes Em into E major in A minor?",
+      "a": "G becomes G♯.",
+      "why": "G♯ is the major third above E; G is its minor third."
+    },
+    {
+      "id": "harmony-minor-dominant-2",
+      "type": "qa",
+      "q": "What harmonic purpose can that G♯ serve?",
+      "a": "It acts as the leading tone toward tonic A.",
+      "why": "The raised note creates a semitone approach to A rather than merely adding a new chord colour."
+    },
+    {
+      "id": "harmony-minor-dominant-3",
+      "type": "qa",
+      "q": "In D minor, which note turns A minor into a major dominant?",
+      "a": "C♯ replaces C.",
+      "why": "C♯ is both A’s major third and D’s raised leading tone."
+    }
+  ]
+}

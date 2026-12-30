@@ -1,0 +1,44 @@
+{
+  "format": "text/1",
+  "sources": [
+    "brp_mixolydian_rock",
+    "brp_aeolian_rock",
+    "brp_dorian_vamp",
+    "brp_rock_palette"
+  ],
+  "mistake": "Every centered passage must use the major-key leading tone and dominant.",
+  "animation_todo": "Show a silent home marker and scale-degree palette. Hold the center fixed while changing the sixth and seventh degrees, then compare bass and phrase-ending emphasis.",
+  "exercises": [
+    {
+      "id": "style-rock-modes-1",
+      "type": "mcq",
+      "q": "A passage keeps a major home chord and consistently uses a lowered seventh degree. Which description is plausible?",
+      "options": [
+        "Mixolydian color around that center",
+        "Automatically atonal",
+        "Necessarily harmonic minor"
+      ],
+      "answer": 0,
+      "why": "A lowered seventh can coexist with a clear major tonic in modal practice."
+    },
+    {
+      "id": "style-rock-modes-2",
+      "type": "qa",
+      "q": "What scale-degree distinction separates Dorian from natural minor?",
+      "a": "Dorian has a raised sixth relative to natural minor, while retaining a minor third and lowered seventh.",
+      "why": "A tonal center can remain clear without a leading-tone dominant cadence."
+    },
+    {
+      "id": "style-rock-modes-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Natural-minor rock often retains a lowered seventh rather than raising it for a major dominant.",
+        "A tonal center can remain clear without a leading-tone dominant cadence.",
+        "A flattened seventh always proves the previous tonic has been abandoned."
+      ],
+      "wrong": 2,
+      "why": "A lowered seventh can be part of the established modal vocabulary around the same center."
+    }
+  ]
+}

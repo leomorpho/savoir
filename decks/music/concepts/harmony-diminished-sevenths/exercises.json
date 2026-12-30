@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ch2_halfdim7",
+    "ch2_dim7",
+    "chr2_dim7_symmetry"
+  ],
+  "mistake": "Half-diminished and fully diminished seventh chords have identical sevenths.",
+  "animation_todo": "Switch the seventh above a fixed diminished triad; label minor versus diminished seventh and retain the spelling.",
+  "exercises": [
+    {
+      "id": "harmony-diminished-sevenths-1",
+      "type": "qa",
+      "q": "Which note distinguishes Bø7 from B°7?",
+      "a": "A in Bø7 versus A♭ in B°7.",
+      "why": "The upper seventh changes while B–D–F remains a diminished triad."
+    },
+    {
+      "id": "harmony-diminished-sevenths-2",
+      "type": "qa",
+      "q": "Which symbol is equivalent to m7♭5?",
+      "a": "ø7, half-diminished seventh.",
+      "why": "m7♭5 combines a diminished triad with a minor seventh, the half-diminished structure."
+    },
+    {
+      "id": "harmony-diminished-sevenths-3",
+      "type": "qa",
+      "q": "Which is fully diminished: D–F–A♭–C or D–F–A♭–C♭?",
+      "a": "D–F–A♭–C♭.",
+      "why": "C♭ is a diminished seventh above D; C would give a half-diminished chord."
+    }
+  ]
+}

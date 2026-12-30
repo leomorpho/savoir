@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "dh_tonic",
+    "dh_prolongation"
+  ],
+  "mistake": "Any chord sharing two notes with I is equally final.",
+  "animation_todo": "Choose C, Am or Em as an arrival; show shared tones and the distinct root relationship to C.",
+  "exercises": [
+    {
+      "id": "harmony-tonic-function-1",
+      "type": "qa",
+      "q": "In a confirmed C-major key, which triad gives the clearest tonic arrival: C or Em?",
+      "a": "C major, the chord on the tonic.",
+      "why": "C has the tonic root; Em shares tones but has a different root and degree."
+    },
+    {
+      "id": "harmony-tonic-function-2",
+      "type": "qa",
+      "q": "Does using Am during a C-major passage prove a change to A minor?",
+      "a": "No. Am can be vi within C major.",
+      "why": "A chord on degree six can remain within the established C-major key."
+    },
+    {
+      "id": "harmony-tonic-function-3",
+      "type": "qa",
+      "q": "A passage remains in G major but rests briefly on Em. Has E necessarily become its tonic?",
+      "a": "No. Em can prolong the tonic area as vi.",
+      "why": "A local rest on a related chord is weaker evidence than the passage’s continuing tonal centre."
+    }
+  ]
+}

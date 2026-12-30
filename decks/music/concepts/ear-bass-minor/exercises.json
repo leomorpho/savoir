@@ -1,0 +1,622 @@
+{
+  "format": "text/1",
+  "sources": [
+    "epc_minor_v"
+  ],
+  "mistake": "The bass alone determines whether the chord is major or minor.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear major v versus minor v. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A progression in a minor key plays, starting on the minor home chord i. Which one is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            8,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            10
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
+      },
+      "options": [
+        "i–iv–v–i",
+        "i–iv–♭VII–i",
+        "i–iv–V–i"
+      ],
+      "answer": 0,
+      "explanations": [
+        "i–iv–v–i: bass on degrees 1, 4, 5, 1. The minor home, a minor iv, a minor v, then home: all minor chords, soft and without a leading tone.",
+        "i–iv–♭VII–i would have ♭VII (bass on ♭7) as chord 3; the progression played has v (bass on 5) there.",
+        "i–iv–V–i would have V (bass on 5) as chord 3; the progression played has v (bass on 5) there."
+      ],
+      "id": "ear-bass-minor-1",
+      "why": "A minor key can use either minor v or a raised-leading-note major V."
+    },
+    {
+      "type": "mcq",
+      "q": "A short minor-key progression starts and ends on the home chord i. Which progression do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            8,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.1
+      },
+      "options": [
+        "i–iv–V–i",
+        "i–iv–♭VII–i",
+        "i–iv–v–i"
+      ],
+      "answer": 0,
+      "explanations": [
+        "i–iv–V–i: bass on degrees 1, 4, 5, 1. The minor home, iv, then a major V whose raised seventh pulls into home.",
+        "i–iv–♭VII–i would have ♭VII (bass on ♭7) as chord 3; the progression played has V (bass on 5) there.",
+        "i–iv–v–i would have v (bass on 5) as chord 3; the progression played has V (bass on 5) there."
+      ],
+      "id": "ear-bass-minor-2",
+      "why": "A minor key can use either minor v or a raised-leading-note major V."
+    },
+    {
+      "type": "mcq",
+      "q": "A progression in a minor key plays, starting on the minor home chord i. Which one is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -16,
+            3,
+            8,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            10
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.15
+      },
+      "options": [
+        "i–♭VI–V–i",
+        "i–♭VI–v–i",
+        "i–♭VI–♭VII–i"
+      ],
+      "answer": 1,
+      "explanations": [
+        "i–♭VI–V–i would have V (bass on 5) as chord 3; the progression played has v (bass on 5) there.",
+        "i–♭VI–v–i: bass on degrees 1, ♭6, 5, 1. Home, ♭VI, a minor v, home.",
+        "i–♭VI–♭VII–i would have ♭VII (bass on ♭7) as chord 3; the progression played has v (bass on 5) there."
+      ],
+      "id": "ear-bass-minor-3",
+      "why": "A minor key can use either minor v or a raised-leading-note major V."
+    },
+    {
+      "type": "mcq",
+      "q": "A short minor-key progression starts and ends on the home chord i. Which progression do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -16,
+            3,
+            8,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.75,
+        "gap": 0.1
+      },
+      "options": [
+        "i–♭VI–v–i",
+        "i–♭VI–♭VII–i",
+        "i–♭VI–V–i"
+      ],
+      "answer": 2,
+      "explanations": [
+        "i–♭VI–v–i would have v (bass on 5) as chord 3; the progression played has V (bass on 5) there.",
+        "i–♭VI–♭VII–i would have ♭VII (bass on ♭7) as chord 3; the progression played has V (bass on 5) there.",
+        "i–♭VI–V–i: bass on degrees 1, ♭6, 5, 1. Home, ♭VI, a major V with its leading tone, home."
+      ],
+      "id": "ear-bass-minor-4",
+      "why": "A minor key can use either minor v or a raised-leading-note major V."
+    },
+    {
+      "type": "mcq",
+      "q": "A progression in a minor key plays, starting on the minor home chord i. Which one is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            10
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.12
+      },
+      "options": [
+        "i–v–i",
+        "i–♭VII–i",
+        "i–V–i"
+      ],
+      "answer": 0,
+      "explanations": [
+        "i–v–i: bass on degrees 1, 5, 1. Home, a minor v, home.",
+        "i–♭VII–i would have ♭VII (bass on ♭7) as chord 2; the progression played has v (bass on 5) there.",
+        "i–V–i would have V (bass on 5) as chord 2; the progression played has v (bass on 5) there."
+      ],
+      "id": "ear-bass-minor-5",
+      "why": "A minor key can use either minor v or a raised-leading-note major V."
+    },
+    {
+      "type": "mcq",
+      "q": "A short minor-key progression starts and ends on the home chord i. Which progression do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.85,
+        "gap": 0.14
+      },
+      "options": [
+        "i–v–i",
+        "i–♭VII–i",
+        "i–V–i"
+      ],
+      "answer": 2,
+      "explanations": [
+        "i–v–i would have v (bass on 5) as chord 2; the progression played has V (bass on 5) there.",
+        "i–♭VII–i would have ♭VII (bass on ♭7) as chord 2; the progression played has V (bass on 5) there.",
+        "i–V–i: bass on degrees 1, 5, 1. Home, a major V with its leading tone, home."
+      ],
+      "id": "ear-bass-minor-6",
+      "why": "A minor key can use either minor v or a raised-leading-note major V."
+    },
+    {
+      "type": "mcq",
+      "q": "A progression in a minor key plays, starting on the minor home chord i. Which one is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            8,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
+      },
+      "options": [
+        "i–♭VI–v–i",
+        "i–iv–v–i",
+        "i–iv–V–i"
+      ],
+      "answer": 2,
+      "explanations": [
+        "i–♭VI–v–i would have ♭VI (bass on ♭6) as chord 2; the progression played has iv (bass on 4) there.",
+        "i–iv–v–i would have v (bass on 5) as chord 3; the progression played has V (bass on 5) there.",
+        "i–iv–V–i: bass on degrees 1, 4, 5, 1. The minor home, iv, then a major V whose raised seventh pulls into home."
+      ],
+      "id": "ear-bass-minor-7",
+      "why": "A minor key can use either minor v or a raised-leading-note major V."
+    },
+    {
+      "type": "mcq",
+      "q": "A short minor-key progression starts and ends on the home chord i. Which progression do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            8,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            10
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.1
+      },
+      "options": [
+        "i–iv–v–i",
+        "i–iv–V–i",
+        "i–♭VI–v–i"
+      ],
+      "answer": 0,
+      "explanations": [
+        "i–iv–v–i: bass on degrees 1, 4, 5, 1. The minor home, a minor iv, a minor v, then home: all minor chords, soft and without a leading tone.",
+        "i–iv–V–i would have V (bass on 5) as chord 3; the progression played has v (bass on 5) there.",
+        "i–♭VI–v–i would have ♭VI (bass on ♭6) as chord 2; the progression played has iv (bass on 4) there."
+      ],
+      "id": "ear-bass-minor-8",
+      "why": "A minor key can use either minor v or a raised-leading-note major V."
+    },
+    {
+      "type": "mcq",
+      "q": "A progression in a minor key plays, starting on the minor home chord i. Which one is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -16,
+            3,
+            8,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.15
+      },
+      "options": [
+        "i–♭VI–V–i",
+        "i–♭VI–v–i",
+        "i–iv–v–i"
+      ],
+      "answer": 0,
+      "explanations": [
+        "i–♭VI–V–i: bass on degrees 1, ♭6, 5, 1. Home, ♭VI, a major V with its leading tone, home.",
+        "i–♭VI–v–i would have v (bass on 5) as chord 3; the progression played has V (bass on 5) there.",
+        "i–iv–v–i would have iv (bass on 4) as chord 2; the progression played has ♭VI (bass on ♭6) there."
+      ],
+      "id": "ear-bass-minor-9",
+      "why": "A minor key can use either minor v or a raised-leading-note major V."
+    },
+    {
+      "type": "mcq",
+      "q": "A short minor-key progression starts and ends on the home chord i. Which progression do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -16,
+            3,
+            8,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            10
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.75,
+        "gap": 0.1
+      },
+      "options": [
+        "i–iv–v–i",
+        "i–♭VI–v–i",
+        "i–♭VI–V–i"
+      ],
+      "answer": 1,
+      "explanations": [
+        "i–iv–v–i would have iv (bass on 4) as chord 2; the progression played has ♭VI (bass on ♭6) there.",
+        "i–♭VI–v–i: bass on degrees 1, ♭6, 5, 1. Home, ♭VI, a minor v, home.",
+        "i–♭VI–V–i would have V (bass on 5) as chord 3; the progression played has v (bass on 5) there."
+      ],
+      "id": "ear-bass-minor-10",
+      "why": "A minor key can use either minor v or a raised-leading-note major V."
+    },
+    {
+      "type": "mcq",
+      "q": "A progression in a minor key plays, starting on the minor home chord i. Which one is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.12
+      },
+      "options": [
+        "i–♭VII–i",
+        "i–V–i",
+        "i–v–i"
+      ],
+      "answer": 1,
+      "explanations": [
+        "i–♭VII–i would have ♭VII (bass on ♭7) as chord 2; the progression played has V (bass on 5) there.",
+        "i–V–i: bass on degrees 1, 5, 1. Home, a major V with its leading tone, home.",
+        "i–v–i would have v (bass on 5) as chord 2; the progression played has V (bass on 5) there."
+      ],
+      "id": "ear-bass-minor-11",
+      "why": "A minor key can use either minor v or a raised-leading-note major V."
+    },
+    {
+      "type": "mcq",
+      "q": "A short minor-key progression starts and ends on the home chord i. Which progression do you hear?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            3,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            10
+          ],
+          [
+            -12,
+            3,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.85,
+        "gap": 0.14
+      },
+      "options": [
+        "i–♭VII–i",
+        "i–V–i",
+        "i–v–i"
+      ],
+      "answer": 2,
+      "explanations": [
+        "i–♭VII–i would have ♭VII (bass on ♭7) as chord 2; the progression played has v (bass on 5) there.",
+        "i–V–i would have V (bass on 5) as chord 2; the progression played has v (bass on 5) there.",
+        "i–v–i: bass on degrees 1, 5, 1. Home, a minor v, home."
+      ],
+      "id": "ear-bass-minor-12",
+      "why": "A minor key can use either minor v or a raised-leading-note major V."
+    }
+  ]
+}

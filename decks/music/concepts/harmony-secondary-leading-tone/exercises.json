@@ -1,0 +1,31 @@
+{
+  "format": "text/1",
+  "sources": [
+    "chr_secondary_lt"
+  ],
+  "mistake": "Any chromatic diminished chord is automatically a secondary leading-tone chord.",
+  "animation_todo": "Move a target marker and place an applied diminished chord one semitone below it, showing each spelled leading-tone approach.",
+  "exercises": [
+    {
+      "id": "harmony-secondary-leading-tone-1",
+      "type": "qa",
+      "q": "What is the root of vii°/V in C major?",
+      "a": "F♯, a semitone below G.",
+      "why": "G is the target dominant, so its leading tone is F♯."
+    },
+    {
+      "id": "harmony-secondary-leading-tone-2",
+      "type": "qa",
+      "q": "Which temporary target is implied by C♯ diminished in D-minor tonicization?",
+      "a": "D.",
+      "why": "The chord root lies a semitone below its temporary tonic."
+    },
+    {
+      "id": "harmony-secondary-leading-tone-3",
+      "type": "qa",
+      "q": "What is the root of vii°/ii in C major?",
+      "a": "C♯.",
+      "why": "ii is D minor; C♯ is the leading tone a semitone below D."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ch2_add_vs_ext",
+    "ch2_ninths"
+  ],
+  "mistake": "Cadd9 and C9 differ only in octave placement.",
+  "animation_todo": "Toggle seventh absent, minor or major under the same ninth D; update add9, 9 and maj9 symbols.",
+  "exercises": [
+    {
+      "id": "harmony-add-and-extended-1",
+      "type": "qa",
+      "q": "Which note appears in C9 but not in Cadd9?",
+      "a": "B♭, the minor seventh.",
+      "why": "The unqualified 9 symbol includes dominant-seventh quality."
+    },
+    {
+      "id": "harmony-add-and-extended-2",
+      "type": "qa",
+      "q": "Which seventh does Cmaj9 imply?",
+      "a": "B, the major seventh above C.",
+      "why": "The maj part specifies a major seventh, not just a major triad."
+    },
+    {
+      "id": "harmony-add-and-extended-3",
+      "type": "qa",
+      "q": "Does Dadd9 imply C natural?",
+      "a": "No.",
+      "why": "Dadd9 adds E to the D-major triad without implying any seventh."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ch_fig_triads",
+    "ch_fig_sevenths",
+    "ch3_figured_bass"
+  ],
+  "mistake": "I6 means a tonic triad with an added sixth.",
+  "animation_todo": "Choose a bass chord tone and draw intervals above it, revealing the corresponding figured-bass abbreviation.",
+  "exercises": [
+    {
+      "id": "harmony-inversion-figures-1",
+      "type": "qa",
+      "q": "What does I6 mean in C major?",
+      "a": "A C-major triad with E in the bass, first inversion.",
+      "why": "The 6 abbreviates intervals above a third-in-the-bass triad."
+    },
+    {
+      "id": "harmony-inversion-figures-2",
+      "type": "qa",
+      "q": "Which seventh-chord inversion has its seventh in the bass?",
+      "a": "Third inversion, labelled 4/2 or 2.",
+      "why": "The fourth distinct bass choice puts the chordal seventh lowest."
+    },
+    {
+      "id": "harmony-inversion-figures-3",
+      "type": "qa",
+      "q": "In C major, what does I6/4 place in the bass?",
+      "a": "G.",
+      "why": "Second inversion puts the tonic triad’s fifth below C and E."
+    }
+  ]
+}

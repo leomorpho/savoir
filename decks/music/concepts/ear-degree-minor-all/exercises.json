@@ -1,0 +1,759 @@
+{
+  "format": "text/1",
+  "sources": [
+    "esd_minor_degrees"
+  ],
+  "mistake": "Minor simply means every note is lower.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear natural minor degrees. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A short minor progression establishes the key, then a single note sounds. Which degree of the key is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            -4,
+            0,
+            3
+          ],
+          [
+            -2,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            3
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "3 (mi)",
+        "♭3 (me)",
+        "2 (re)",
+        "4 (fa)",
+        "1 (do)"
+      ],
+      "answer": 1,
+      "why": "In minor, ♭3 is the calm, restful note of the home chord; it sounds dark but settled.",
+      "explanations": [
+        "3 (mi) sits a semitone above the note heard and would sound bright, a major third that does not belong to this minor key.",
+        "♭3 (me) is the note heard: dark and calm, a restful note of the minor home chord.",
+        "2 (re) sits a semitone below the note heard and would sound light and open, a step over home, leaning down to it.",
+        "4 (fa) sits a whole step (2 semitones) above the note heard and would sound restless, leaning down onto ♭3.",
+        "1 (do) sits 3 semitones below the note heard and would sound settled and finished, the note the key rests on. Both belong to the home chord, so they blend easily."
+      ],
+      "id": "ear-degree-minor-all-1"
+    },
+    {
+      "type": "mcq",
+      "q": "After the minor chords, one note plays. Which degree of the key is the note?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            10
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "7 (ti)",
+        "♭6 (le)",
+        "♭7 (te)",
+        "1 (do)",
+        "5 (sol)"
+      ],
+      "answer": 2,
+      "why": "A whole step under home, it sounds soft and easy, not sharp: the natural minor seventh.",
+      "explanations": [
+        "7 (ti) sits a semitone above the note heard and would sound sharp, a half step under home, which natural minor does not use.",
+        "♭6 (le) sits a whole step (2 semitones) below the note heard and would sound dark and heavy, leaning down onto 5.",
+        "♭7 (te) is the note heard: soft, a whole step under home, easy rather than pulling.",
+        "1 (do) sits a whole step (2 semitones) above the note heard and would sound settled and finished, the note the key rests on.",
+        "5 (sol) sits 3 semitones below the note heard and would sound strong and open, restful but not home."
+      ],
+      "id": "ear-degree-minor-all-2"
+    },
+    {
+      "type": "mcq",
+      "q": "The minor chords end at home, then one note plays. Which scale degree do you hear?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            -4,
+            0,
+            3
+          ],
+          [
+            -2,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "♭7 (te)",
+        "2 (re)",
+        "♭3 (me)",
+        "1 (do)",
+        "5 (sol)"
+      ],
+      "answer": 3,
+      "why": "Degree 1 sounds finished, as if the tune could stop; each of the other degrees still points somewhere.",
+      "explanations": [
+        "♭7 (te) sits a whole step (2 semitones) below the note heard and would sound soft, a whole step under home, easy rather than pulling.",
+        "2 (re) sits a whole step (2 semitones) above the note heard and would sound light and open, a step over home, leaning down to it.",
+        "♭3 (me) sits 3 semitones above the note heard and would sound dark and calm, a restful note of the minor home chord. Both belong to the home chord, so they blend easily.",
+        "1 (do) is the note heard: settled and finished, the note the key rests on.",
+        "5 (sol) sits 5 semitones below the note heard and would sound strong and open, restful but not home. Both belong to the home chord, so they blend easily."
+      ],
+      "id": "ear-degree-minor-all-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Minor-key chords set the key, then one note plays. Counting from the minor home note, which degree is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            8
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "6 (la)",
+        "5 (sol)",
+        "♭7 (te)",
+        "4 (fa)",
+        "♭6 (le)"
+      ],
+      "answer": 4,
+      "why": "Heavy and leaning down onto 5, the sound of a minor key's darker side.",
+      "explanations": [
+        "6 (la) sits a semitone above the note heard and would sound bright, a raised sixth that does not belong to this minor key.",
+        "5 (sol) sits a semitone below the note heard and would sound strong and open, restful but not home.",
+        "♭7 (te) sits a whole step (2 semitones) above the note heard and would sound soft, a whole step under home, easy rather than pulling.",
+        "4 (fa) sits 3 semitones below the note heard and would sound restless, leaning down onto ♭3.",
+        "♭6 (le) is the note heard: dark and heavy, leaning down onto 5."
+      ],
+      "id": "ear-degree-minor-all-4"
+    },
+    {
+      "type": "mcq",
+      "q": "A short minor progression establishes the key, then a single note sounds. Which degree of the key is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            -4,
+            0,
+            3
+          ],
+          [
+            -2,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            19
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "5 (sol)",
+        "4 (fa)",
+        "♭6 (le)",
+        "♭3 (me)",
+        "1 (do)"
+      ],
+      "answer": 0,
+      "why": "Degree 5 is strong and open, a firm resting place that still points back to 1.",
+      "explanations": [
+        "5 (sol) is the note heard: strong and open, restful but not home.",
+        "4 (fa) sits a whole step (2 semitones) below the note heard and would sound restless, leaning down onto ♭3.",
+        "♭6 (le) sits a semitone above the note heard and would sound dark and heavy, leaning down onto 5.",
+        "♭3 (me) sits 4 semitones below the note heard and would sound dark and calm, a restful note of the minor home chord. Both belong to the home chord, so they blend easily.",
+        "1 (do) sits 5 semitones above the note heard and would sound settled and finished, the note the key rests on. Both belong to the home chord, so they blend easily."
+      ],
+      "id": "ear-degree-minor-all-5"
+    },
+    {
+      "type": "mcq",
+      "q": "After the minor chords, one note plays. Which degree of the key is the note?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            2
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "1 (do)",
+        "2 (re)",
+        "♭3 (me)",
+        "♭7 (te)",
+        "4 (fa)"
+      ],
+      "answer": 1,
+      "why": "Degree 2 sits a step over home and sounds like it wants to sink onto 1.",
+      "explanations": [
+        "1 (do) sits a whole step (2 semitones) below the note heard and would sound settled and finished, the note the key rests on.",
+        "2 (re) is the note heard: light and open, a step over home, leaning down to it.",
+        "♭3 (me) sits a semitone above the note heard and would sound dark and calm, a restful note of the minor home chord.",
+        "♭7 (te) sits 4 semitones below the note heard and would sound soft, a whole step under home, easy rather than pulling.",
+        "4 (fa) sits 3 semitones above the note heard and would sound restless, leaning down onto ♭3."
+      ],
+      "id": "ear-degree-minor-all-6"
+    },
+    {
+      "type": "mcq",
+      "q": "The minor chords end at home, then one note plays. Which scale degree do you hear?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            -4,
+            0,
+            3
+          ],
+          [
+            -2,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            -7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "♭3 (me)",
+        "5 (sol)",
+        "4 (fa)",
+        "2 (re)",
+        "♭6 (le)"
+      ],
+      "answer": 2,
+      "why": "Degree 4 is restless and wants to sink onto ♭3.",
+      "explanations": [
+        "♭3 (me) sits a whole step (2 semitones) below the note heard and would sound dark and calm, a restful note of the minor home chord.",
+        "5 (sol) sits a whole step (2 semitones) above the note heard and would sound strong and open, restful but not home.",
+        "4 (fa) is the note heard: restless, leaning down onto ♭3.",
+        "2 (re) sits 3 semitones below the note heard and would sound light and open, a step over home, leaning down to it.",
+        "♭6 (le) sits 3 semitones above the note heard and would sound dark and heavy, leaning down onto 5."
+      ],
+      "id": "ear-degree-minor-all-7"
+    },
+    {
+      "type": "mcq",
+      "q": "Minor-key chords set the key, then one note plays. Counting from the minor home note, which degree is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            10
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "7 (ti)",
+        "♭6 (le)",
+        "1 (do)",
+        "♭7 (te)",
+        "5 (sol)"
+      ],
+      "answer": 3,
+      "why": "A whole step under home, it sounds soft and easy, not sharp: the natural minor seventh.",
+      "explanations": [
+        "7 (ti) sits a semitone above the note heard and would sound sharp, a half step under home, which natural minor does not use.",
+        "♭6 (le) sits a whole step (2 semitones) below the note heard and would sound dark and heavy, leaning down onto 5.",
+        "1 (do) sits a whole step (2 semitones) above the note heard and would sound settled and finished, the note the key rests on.",
+        "♭7 (te) is the note heard: soft, a whole step under home, easy rather than pulling.",
+        "5 (sol) sits 3 semitones below the note heard and would sound strong and open, restful but not home."
+      ],
+      "id": "ear-degree-minor-all-8"
+    },
+    {
+      "type": "mcq",
+      "q": "A short minor progression establishes the key, then a single note sounds. Which degree of the key is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            -4,
+            0,
+            3
+          ],
+          [
+            -2,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            3
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "3 (mi)",
+        "2 (re)",
+        "4 (fa)",
+        "1 (do)",
+        "♭3 (me)"
+      ],
+      "answer": 4,
+      "why": "In minor, ♭3 is the calm, restful note of the home chord; it sounds dark but settled.",
+      "explanations": [
+        "3 (mi) sits a semitone above the note heard and would sound bright, a major third that does not belong to this minor key.",
+        "2 (re) sits a semitone below the note heard and would sound light and open, a step over home, leaning down to it.",
+        "4 (fa) sits a whole step (2 semitones) above the note heard and would sound restless, leaning down onto ♭3.",
+        "1 (do) sits 3 semitones below the note heard and would sound settled and finished, the note the key rests on. Both belong to the home chord, so they blend easily.",
+        "♭3 (me) is the note heard: dark and calm, a restful note of the minor home chord."
+      ],
+      "id": "ear-degree-minor-all-9"
+    },
+    {
+      "type": "mcq",
+      "q": "After the minor chords, one note plays. Which degree of the key is the note?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            -4
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "♭6 (le)",
+        "6 (la)",
+        "5 (sol)",
+        "♭7 (te)",
+        "4 (fa)"
+      ],
+      "answer": 0,
+      "why": "Heavy and leaning down onto 5, the sound of a minor key's darker side.",
+      "explanations": [
+        "♭6 (le) is the note heard: dark and heavy, leaning down onto 5.",
+        "6 (la) sits a semitone above the note heard and would sound bright, a raised sixth that does not belong to this minor key.",
+        "5 (sol) sits a semitone below the note heard and would sound strong and open, restful but not home.",
+        "♭7 (te) sits a whole step (2 semitones) above the note heard and would sound soft, a whole step under home, easy rather than pulling.",
+        "4 (fa) sits 3 semitones below the note heard and would sound restless, leaning down onto ♭3."
+      ],
+      "id": "ear-degree-minor-all-10"
+    },
+    {
+      "type": "mcq",
+      "q": "The minor chords end at home, then one note plays. Which scale degree do you hear?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            -4,
+            0,
+            3
+          ],
+          [
+            -2,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "4 (fa)",
+        "5 (sol)",
+        "♭6 (le)",
+        "♭3 (me)",
+        "1 (do)"
+      ],
+      "answer": 1,
+      "why": "Degree 5 is strong and open, a firm resting place that still points back to 1.",
+      "explanations": [
+        "4 (fa) sits a whole step (2 semitones) below the note heard and would sound restless, leaning down onto ♭3.",
+        "5 (sol) is the note heard: strong and open, restful but not home.",
+        "♭6 (le) sits a semitone above the note heard and would sound dark and heavy, leaning down onto 5.",
+        "♭3 (me) sits 4 semitones below the note heard and would sound dark and calm, a restful note of the minor home chord. Both belong to the home chord, so they blend easily.",
+        "1 (do) sits 5 semitones above the note heard and would sound settled and finished, the note the key rests on. Both belong to the home chord, so they blend easily."
+      ],
+      "id": "ear-degree-minor-all-11"
+    },
+    {
+      "type": "mcq",
+      "q": "Minor-key chords set the key, then one note plays. Counting from the minor home note, which degree is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "♭7 (te)",
+        "2 (re)",
+        "1 (do)",
+        "♭3 (me)",
+        "5 (sol)"
+      ],
+      "answer": 2,
+      "why": "Degree 1 sounds finished, as if the tune could stop; each of the other degrees still points somewhere.",
+      "explanations": [
+        "♭7 (te) sits a whole step (2 semitones) below the note heard and would sound soft, a whole step under home, easy rather than pulling.",
+        "2 (re) sits a whole step (2 semitones) above the note heard and would sound light and open, a step over home, leaning down to it.",
+        "1 (do) is the note heard: settled and finished, the note the key rests on.",
+        "♭3 (me) sits 3 semitones above the note heard and would sound dark and calm, a restful note of the minor home chord. Both belong to the home chord, so they blend easily.",
+        "5 (sol) sits 5 semitones below the note heard and would sound strong and open, restful but not home. Both belong to the home chord, so they blend easily."
+      ],
+      "id": "ear-degree-minor-all-12"
+    },
+    {
+      "type": "mcq",
+      "q": "A short minor progression establishes the key, then a single note sounds. Which degree of the key is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            -4,
+            0,
+            3
+          ],
+          [
+            -2,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            5
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "♭3 (me)",
+        "5 (sol)",
+        "2 (re)",
+        "4 (fa)",
+        "♭6 (le)"
+      ],
+      "answer": 3,
+      "why": "Degree 4 is restless and wants to sink onto ♭3.",
+      "explanations": [
+        "♭3 (me) sits a whole step (2 semitones) below the note heard and would sound dark and calm, a restful note of the minor home chord.",
+        "5 (sol) sits a whole step (2 semitones) above the note heard and would sound strong and open, restful but not home.",
+        "2 (re) sits 3 semitones below the note heard and would sound light and open, a step over home, leaning down to it.",
+        "4 (fa) is the note heard: restless, leaning down onto ♭3.",
+        "♭6 (le) sits 3 semitones above the note heard and would sound dark and heavy, leaning down onto 5."
+      ],
+      "id": "ear-degree-minor-all-13"
+    },
+    {
+      "type": "mcq",
+      "q": "After the minor chords, one note plays. Which degree of the key is the note?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            2
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.25
+      },
+      "options": [
+        "1 (do)",
+        "♭3 (me)",
+        "♭7 (te)",
+        "4 (fa)",
+        "2 (re)"
+      ],
+      "answer": 4,
+      "why": "Degree 2 sits a step over home and sounds like it wants to sink onto 1.",
+      "explanations": [
+        "1 (do) sits a whole step (2 semitones) below the note heard and would sound settled and finished, the note the key rests on.",
+        "♭3 (me) sits a semitone above the note heard and would sound dark and calm, a restful note of the minor home chord.",
+        "♭7 (te) sits 4 semitones below the note heard and would sound soft, a whole step under home, easy rather than pulling.",
+        "4 (fa) sits 3 semitones above the note heard and would sound restless, leaning down onto ♭3.",
+        "2 (re) is the note heard: light and open, a step over home, leaning down to it."
+      ],
+      "id": "ear-degree-minor-all-14"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rcs_symbol_seventh"
+  ],
+  "mistake": "C7 and Cmaj7 have different sevenths; the unqualified 7 means a minor seventh above the root.",
+  "animation_todo": "Toggle C7, Cmaj7 and Cm7 while retaining C as root; show third and seventh separately.",
+  "exercises": [
+    {
+      "id": "read-seventh-symbols-1",
+      "type": "qa",
+      "q": "The chord Cm7♭5 lowers the fifth of Cm7 by one semitone. How many semitones is that lowered fifth above the root C?",
+      "why": "The ♭5 is G♭, 6 semitones above C.",
+      "a": "6 semitones"
+    },
+    {
+      "id": "read-seventh-symbols-2",
+      "type": "mcq",
+      "q": "Three of these chords contain a B♭ (a minor seventh above C). Which one does not?",
+      "why": "Only Cmaj7 has the major seventh; the other three share the minor seventh B♭.",
+      "options": [
+        "C7",
+        "Cm7",
+        "Cm7♭5",
+        "Cmaj7"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "read-seventh-symbols-3",
+      "type": "mcq",
+      "q": "Which notes spell the chord Cmaj7?",
+      "options": [
+        "C E G B",
+        "C E G B♭",
+        "C E♭ G B♭",
+        "C E♭ G♭ B♭"
+      ],
+      "answer": 0,
+      "why": "Cmaj7: root, then the third, fifth and seventh at 4, 7 and 11 semitones above it."
+    },
+    {
+      "id": "read-seventh-symbols-4",
+      "type": "mcq",
+      "q": "Which notes spell the chord B♭7?",
+      "options": [
+        "B♭ D♭ F A♭",
+        "B♭ D F A♭",
+        "B♭ D F A",
+        "B♭ D♭ F♭ A♭"
+      ],
+      "answer": 1,
+      "why": "B♭7: root, then the third, fifth and seventh at 4, 7 and 10 semitones above it."
+    }
+  ]
+}

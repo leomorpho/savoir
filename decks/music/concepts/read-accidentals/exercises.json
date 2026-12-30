@@ -1,0 +1,95 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rp_accidental",
+    "rp_acc_duration",
+    "rks_acc_bar"
+  ],
+  "mistake": "An accidental normally persists for the same staff pitch through its bar, then the signature resumes.",
+  "animation_todo": "Place F♯ in a bar, repeat F in the same octave, then cross the barline and compare the effective pitch.",
+  "exercises": [
+    {
+      "id": "read-accidentals-1",
+      "type": "mcq",
+      "q": "Which key on a piano keyboard plays the note shown?",
+      "options": [
+        "The black key between A and B",
+        "The white key B",
+        "The white key A",
+        "The black key between C and D"
+      ],
+      "answer": 0,
+      "staff": {
+        "clef": "treble",
+        "measures": [
+          [
+            "Bb4/w"
+          ]
+        ]
+      },
+      "why": "A flat lowers the plain note on that line by a semitone; B lowered is the black key between A and B."
+    },
+    {
+      "id": "read-accidentals-2",
+      "type": "mcq",
+      "q": "How does the third note sound?",
+      "options": [
+        "F♯: the sharp lasts to the barline",
+        "F natural: it has no sign",
+        "F♯ one octave higher",
+        "F♭"
+      ],
+      "answer": 0,
+      "staff": {
+        "clef": "treble",
+        "measures": [
+          [
+            "F#4/q",
+            "A4/q",
+            "F#4/q",
+            "A4/q"
+          ]
+        ]
+      },
+      "why": "An accidental stays in force for the rest of the bar, so a repeat of the same space needs no new sign."
+    },
+    {
+      "id": "read-accidentals-3",
+      "type": "match",
+      "q": "Match each accidental to what it does to the pitch of its note.",
+      "pairs": [
+        [
+          "Sharp ♯",
+          "Raises the note by a semitone"
+        ],
+        [
+          "Flat ♭",
+          "Lowers the note by a semitone"
+        ],
+        [
+          "Natural ♮",
+          "Cancels an earlier sharp or flat"
+        ],
+        [
+          "Double sharp 𝄪",
+          "Raises the note by two semitones"
+        ]
+      ],
+      "why": "Sharp up one semitone, flat down one, natural back to the plain note, double sharp up two."
+    },
+    {
+      "id": "read-accidentals-4",
+      "type": "mcq",
+      "q": "Which of these written notes is played on a white key of a piano?",
+      "options": [
+        "E♯",
+        "D♯",
+        "G♭",
+        "A♯"
+      ],
+      "answer": 0,
+      "why": "A sharp or flat moves a note by one semitone; between E and F, and between B and C, that neighbour is a white key."
+    }
+  ],
+  "app_only": true
+}

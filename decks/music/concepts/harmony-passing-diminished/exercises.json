@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "chr2_passing_dim",
+    "jz2_passing_dim"
+  ],
+  "mistake": "Every diminished seventh chord demands a new key centre.",
+  "animation_todo": "Insert or remove a connector between fixed endpoints; highlight stepwise paths and distinguish structural chords from the passing slot.",
+  "exercises": [
+    {
+      "id": "harmony-passing-diminished-1",
+      "type": "qa",
+      "q": "What evidence supports calling a diminished chord passing?",
+      "a": "It connects surrounding structural chords through passing voice movements.",
+      "why": "The chord’s location and note paths identify its connective role."
+    },
+    {
+      "id": "harmony-passing-diminished-2",
+      "type": "qa",
+      "q": "Why is its note set alone insufficient to prove modulation?",
+      "a": "The same set can serve several local spellings and functions; a new centre needs context.",
+      "why": "Symmetry allows multiple readings that must be narrowed by local motion and context."
+    },
+    {
+      "id": "harmony-passing-diminished-3",
+      "type": "qa",
+      "q": "A diminished chord lasts briefly between two structural harmonies and connects their lines by step. Does its chromaticism alone establish a new key?",
+      "a": "No.",
+      "why": "Its passing function can explain the alteration without a new tonal centre."
+    }
+  ]
+}

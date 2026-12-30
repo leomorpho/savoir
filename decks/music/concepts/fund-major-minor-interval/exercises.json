@@ -1,0 +1,50 @@
+{
+  "format": "text/1",
+  "sources": [
+    "iv_major_minor"
+  ],
+  "mistake": "Minor means one semitone smaller than the matching major interval, not a different letter span.",
+  "animation_todo": "Lower the upper note of C–E by a semitone; retain the third letter span while changing quality.",
+  "exercises": [
+    {
+      "id": "fund-major-minor-interval-1",
+      "type": "mcq",
+      "q": "A phrase has a leap of a major sixth, and the writer wants it darker with the same letter names. What change does that?",
+      "options": [
+        "Lower the upper note by a semitone to make it a minor sixth",
+        "Raise the upper note by a semitone to make it augmented",
+        "Move the upper note up an octave",
+        "Lower the upper note by two semitones to make it a fifth"
+      ],
+      "answer": 0,
+      "why": "Major becomes minor by lowering the upper note a semitone, keeping the letter."
+    },
+    {
+      "id": "fund-major-minor-interval-2",
+      "type": "multi_select",
+      "q": "Which of these interval numbers come in a major and a minor form?",
+      "options": [
+        "Second",
+        "Third",
+        "Fourth",
+        "Fifth",
+        "Sixth",
+        "Seventh"
+      ],
+      "answers": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "why": "Seconds, thirds, sixths and sevenths split into major and minor; fourths and fifths are perfect."
+    },
+    {
+      "id": "fund-major-minor-interval-3",
+      "type": "qa",
+      "q": "C up to E is a major third. Lower only E by one semitone. What interval results?",
+      "a": "C to E♭ is a minor third.",
+      "why": "A minor interval is one semitone smaller than the corresponding major interval."
+    }
+  ]
+}

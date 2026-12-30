@@ -1,0 +1,646 @@
+{
+  "format": "text/1",
+  "sources": [
+    "epc_bass_one_four_five"
+  ],
+  "mistake": "A common upper note means the bass has not moved.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear bass degrees 1, 4 and 5. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A progression of four chords plays in a major key. What scale degree does the bass play in the third chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
+      },
+      "options": [
+        "1 (do)",
+        "4 (fa)",
+        "5 (sol)"
+      ],
+      "answer": 1,
+      "why": "Degree 4 sits a step under 5: an open, bright bass that leaves home without the pull back that 5 has.",
+      "explanations": [
+        "1 (do) sits 5 semitones below the bass heard. It would be the bass of I: home itself, settled.",
+        "4 (fa) is the bass of the IV chord, 5 semitones above home: open and bright, leaving home.",
+        "5 (sol) sits 2 semitones above the bass heard. It would be the bass of V: strong, pointing back to home."
+      ],
+      "id": "ear-bass-primary-1"
+    },
+    {
+      "type": "mcq",
+      "q": "In a major key, four chords play in a row. Which scale degree is the bass note of the second chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.1
+      },
+      "options": [
+        "5 (sol)",
+        "1 (do)",
+        "4 (fa)"
+      ],
+      "answer": 2,
+      "why": "Degree 4 sits a step under 5: an open, bright bass that leaves home without the pull back that 5 has.",
+      "explanations": [
+        "5 (sol) sits 2 semitones above the bass heard. It would be the bass of V: strong, pointing back to home.",
+        "1 (do) sits 5 semitones below the bass heard. It would be the bass of I: home itself, settled.",
+        "4 (fa) is the bass of the IV chord, 5 semitones above home: open and bright, leaving home."
+      ],
+      "id": "ear-bass-primary-2"
+    },
+    {
+      "type": "mcq",
+      "q": "A progression of four chords plays in a major key. What scale degree does the bass play in the third chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.15
+      },
+      "options": [
+        "5 (sol)",
+        "4 (fa)",
+        "1 (do)"
+      ],
+      "answer": 0,
+      "why": "Degree 5 is steady but not settled: the bass leans back toward 1, a fifth below.",
+      "explanations": [
+        "5 (sol) is the bass of the V chord, 7 semitones above home: strong, pointing back to home.",
+        "4 (fa) sits 2 semitones below the bass heard. It would be the bass of IV: open and bright, leaving home.",
+        "1 (do) sits 7 semitones below the bass heard. It would be the bass of I: home itself, settled."
+      ],
+      "id": "ear-bass-primary-3"
+    },
+    {
+      "type": "mcq",
+      "q": "In a major key, four chords play in a row. Which scale degree is the bass note of the final chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.75,
+        "gap": 0.1
+      },
+      "options": [
+        "5 (sol)",
+        "4 (fa)",
+        "1 (do)"
+      ],
+      "answer": 1,
+      "why": "Degree 4 sits a step under 5: an open, bright bass that leaves home without the pull back that 5 has.",
+      "explanations": [
+        "5 (sol) sits 2 semitones above the bass heard. It would be the bass of V: strong, pointing back to home.",
+        "4 (fa) is the bass of the IV chord, 5 semitones above home: open and bright, leaving home.",
+        "1 (do) sits 5 semitones below the bass heard. It would be the bass of I: home itself, settled."
+      ],
+      "id": "ear-bass-primary-4"
+    },
+    {
+      "type": "mcq",
+      "q": "A progression of four chords plays in a major key. What scale degree does the bass play in the final chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.12
+      },
+      "options": [
+        "1 (do)",
+        "4 (fa)",
+        "5 (sol)"
+      ],
+      "answer": 2,
+      "why": "Degree 5 is steady but not settled: the bass leans back toward 1, a fifth below.",
+      "explanations": [
+        "1 (do) sits 7 semitones below the bass heard. It would be the bass of I: home itself, settled.",
+        "4 (fa) sits 2 semitones below the bass heard. It would be the bass of IV: open and bright, leaving home.",
+        "5 (sol) is the bass of the V chord, 7 semitones above home: strong, pointing back to home."
+      ],
+      "id": "ear-bass-primary-5"
+    },
+    {
+      "type": "mcq",
+      "q": "In a major key, four chords play in a row. Which scale degree is the bass note of the second chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.85,
+        "gap": 0.14
+      },
+      "options": [
+        "4 (fa)",
+        "5 (sol)",
+        "1 (do)"
+      ],
+      "answer": 1,
+      "why": "Degree 5 is steady but not settled: the bass leans back toward 1, a fifth below.",
+      "explanations": [
+        "4 (fa) sits 2 semitones below the bass heard. It would be the bass of IV: open and bright, leaving home.",
+        "5 (sol) is the bass of the V chord, 7 semitones above home: strong, pointing back to home.",
+        "1 (do) sits 7 semitones below the bass heard. It would be the bass of I: home itself, settled."
+      ],
+      "id": "ear-bass-primary-6"
+    },
+    {
+      "type": "mcq",
+      "q": "A progression of four chords plays in a major key. What scale degree does the bass play in the third chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
+      },
+      "options": [
+        "1 (do)",
+        "4 (fa)",
+        "5 (sol)"
+      ],
+      "answer": 2,
+      "why": "Degree 5 is steady but not settled: the bass leans back toward 1, a fifth below.",
+      "explanations": [
+        "1 (do) sits 7 semitones below the bass heard. It would be the bass of I: home itself, settled.",
+        "4 (fa) sits 2 semitones below the bass heard. It would be the bass of IV: open and bright, leaving home.",
+        "5 (sol) is the bass of the V chord, 7 semitones above home: strong, pointing back to home."
+      ],
+      "id": "ear-bass-primary-7"
+    },
+    {
+      "type": "mcq",
+      "q": "In a major key, four chords play in a row. Which scale degree is the bass note of the final chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.1
+      },
+      "options": [
+        "5 (sol)",
+        "1 (do)",
+        "4 (fa)"
+      ],
+      "answer": 2,
+      "why": "Degree 4 sits a step under 5: an open, bright bass that leaves home without the pull back that 5 has.",
+      "explanations": [
+        "5 (sol) sits 2 semitones above the bass heard. It would be the bass of V: strong, pointing back to home.",
+        "1 (do) sits 5 semitones below the bass heard. It would be the bass of I: home itself, settled.",
+        "4 (fa) is the bass of the IV chord, 5 semitones above home: open and bright, leaving home."
+      ],
+      "id": "ear-bass-primary-8"
+    },
+    {
+      "type": "mcq",
+      "q": "A progression of four chords plays in a major key. What scale degree does the bass play in the third chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.15
+      },
+      "options": [
+        "1 (do)",
+        "4 (fa)",
+        "5 (sol)"
+      ],
+      "answer": 1,
+      "why": "Degree 4 sits a step under 5: an open, bright bass that leaves home without the pull back that 5 has.",
+      "explanations": [
+        "1 (do) sits 5 semitones below the bass heard. It would be the bass of I: home itself, settled.",
+        "4 (fa) is the bass of the IV chord, 5 semitones above home: open and bright, leaving home.",
+        "5 (sol) sits 2 semitones above the bass heard. It would be the bass of V: strong, pointing back to home."
+      ],
+      "id": "ear-bass-primary-9"
+    },
+    {
+      "type": "mcq",
+      "q": "In a major key, four chords play in a row. Which scale degree is the bass note of the second chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.75,
+        "gap": 0.1
+      },
+      "options": [
+        "4 (fa)",
+        "1 (do)",
+        "5 (sol)"
+      ],
+      "answer": 2,
+      "why": "Degree 5 is steady but not settled: the bass leans back toward 1, a fifth below.",
+      "explanations": [
+        "4 (fa) sits 2 semitones below the bass heard. It would be the bass of IV: open and bright, leaving home.",
+        "1 (do) sits 7 semitones below the bass heard. It would be the bass of I: home itself, settled.",
+        "5 (sol) is the bass of the V chord, 7 semitones above home: strong, pointing back to home."
+      ],
+      "id": "ear-bass-primary-10"
+    },
+    {
+      "type": "mcq",
+      "q": "A progression of four chords plays in a major key. What scale degree does the bass play in the second chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.12
+      },
+      "options": [
+        "1 (do)",
+        "4 (fa)",
+        "5 (sol)"
+      ],
+      "answer": 1,
+      "why": "Degree 4 sits a step under 5: an open, bright bass that leaves home without the pull back that 5 has.",
+      "explanations": [
+        "1 (do) sits 5 semitones below the bass heard. It would be the bass of I: home itself, settled.",
+        "4 (fa) is the bass of the IV chord, 5 semitones above home: open and bright, leaving home.",
+        "5 (sol) sits 2 semitones above the bass heard. It would be the bass of V: strong, pointing back to home."
+      ],
+      "id": "ear-bass-primary-11"
+    },
+    {
+      "type": "mcq",
+      "q": "In a major key, four chords play in a row. Which scale degree is the bass note of the final chord?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.85,
+        "gap": 0.14
+      },
+      "options": [
+        "1 (do)",
+        "5 (sol)",
+        "4 (fa)"
+      ],
+      "answer": 0,
+      "why": "Degree 1 is where the bass rests: the progression could stop there. Every other degree leans somewhere.",
+      "explanations": [
+        "1 (do) is the bass of the I chord, 0 semitones above home: home itself, settled.",
+        "5 (sol) sits 7 semitones above the bass heard. It would be the bass of V: strong, pointing back to home.",
+        "4 (fa) sits 5 semitones above the bass heard. It would be the bass of IV: open and bright, leaving home."
+      ],
+      "id": "ear-bass-primary-12"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rcs_symbol_triad",
+    "ch_sym_major",
+    "ch_sym_minor",
+    "ch_sym_dim_aug"
+  ],
+  "mistake": "A plain chord letter means a major triad; a minor third needs a minor marker.",
+  "animation_todo": "Change C to Cm, Cdim and Caug and reveal which third or fifth changes.",
+  "exercises": [
+    {
+      "id": "read-chord-symbols-1",
+      "type": "mcq",
+      "q": "Three of these note sets spell a minor triad (a minor third, then a perfect fifth above the root). Which one does not?",
+      "why": "A minor third has 3 semitones; G B D has the 4-semitone third of a major triad.",
+      "options": [
+        "A C E",
+        "D F A",
+        "E G B",
+        "G B D"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "read-chord-symbols-2",
+      "type": "mcq",
+      "q": "In F♯m, why is the third A and not A♯?",
+      "options": [
+        "Because F♯ to A is 3 semitones.",
+        "A♯ would be 3 semitones above F♯.",
+        "Because every third is a white-key note.",
+        "Minor chords always avoid sharps."
+      ],
+      "answer": 0,
+      "why": "Count the semitones: F♯ to A is 3, which makes the third minor; F♯ to A♯ is 4, which would be major."
+    },
+    {
+      "id": "read-chord-symbols-3",
+      "type": "mcq",
+      "q": "Which notes spell the chord Am?",
+      "options": [
+        "A C E",
+        "A C♯ E",
+        "A C E♭",
+        "A C♯ E♯"
+      ],
+      "answer": 0,
+      "why": "Am is a minor triad on A: third 3 and fifth 7 semitones above the root."
+    },
+    {
+      "id": "read-chord-symbols-4",
+      "type": "mcq",
+      "q": "Which notes spell the chord E♭?",
+      "options": [
+        "E♭ G♭ B♭",
+        "E♭ G B♭",
+        "E♭ G B"
+      ],
+      "answer": 1,
+      "why": "E♭ is a major triad on E♭: third 4 and fifth 7 semitones above the root."
+    }
+  ]
+}

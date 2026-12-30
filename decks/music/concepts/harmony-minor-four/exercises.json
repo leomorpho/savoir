@@ -1,0 +1,31 @@
+{
+  "format": "text/1",
+  "sources": [
+    "chr_minor_iv"
+  ],
+  "mistake": "Changing IV to iv lowers the chord root.",
+  "animation_todo": "Keep root F and fifth C fixed while lowering A to A♭; show a possible semitone path from A♭ to G.",
+  "exercises": [
+    {
+      "id": "harmony-minor-four-1",
+      "type": "qa",
+      "q": "Which pitch changes when F major becomes F minor?",
+      "a": "A lowers to A♭.",
+      "why": "The root and fifth remain F and C; the third alone lowers."
+    },
+    {
+      "id": "harmony-minor-four-2",
+      "type": "qa",
+      "q": "What is borrowed iv in G major?",
+      "a": "C minor: C E♭ G.",
+      "why": "Degree four of G is C, and borrowing minor iv gives E♭ rather than E."
+    },
+    {
+      "id": "harmony-minor-four-3",
+      "type": "qa",
+      "q": "What pitch changes IV to iv in D major?",
+      "a": "G major’s B lowers to B♭, giving G minor.",
+      "why": "The lowercase quality change affects the third of the IV chord, not its G root."
+    }
+  ]
+}

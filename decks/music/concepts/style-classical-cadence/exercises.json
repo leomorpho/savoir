@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "vl_resolution_tendencies",
+    "vl_cadential_64",
+    "chr_picardy"
+  ],
+  "mistake": "Any tonic-shaped sonority is already a stable tonic arrival.",
+  "animation_todo": "Display silent bass and upper-voice paths around a cadential six-four. Toggle whether the upper notes resolve over the dominant bass; contrast a minor close with a major final tonic.",
+  "exercises": [
+    {
+      "id": "style-classical-cadence-1",
+      "type": "mcq",
+      "q": "A tonic-shaped chord sits over the dominant bass and resolves into a dominant chord. What is its likely role in common-practice cadence analysis?",
+      "options": [
+        "A cadential six-four within dominant preparation",
+        "A complete tonic arrival by shape alone",
+        "Proof of a new key"
+      ],
+      "answer": 0,
+      "why": "Bass and resolution reveal its cadential role; the upper-note stack alone is insufficient."
+    },
+    {
+      "id": "style-classical-cadence-2",
+      "type": "qa",
+      "q": "What conventional motion would you expect for the seventh of a dominant seventh at a tonal cadence?",
+      "a": "It usually resolves downward by step in common-practice writing, with context-dependent exceptions.",
+      "why": "In common-practice tonal writing, a cadence depends on voice motion and harmonic context."
+    },
+    {
+      "id": "style-classical-cadence-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "A cadential six-four places tonic-shaped upper notes over the dominant bass before they resolve into dominant harmony.",
+        "In common-practice tonal writing, a cadence depends on voice motion and harmonic context.",
+        "A major final tonic proves that the whole preceding minor passage was actually in major."
+      ],
+      "wrong": 2,
+      "why": "A Picardy third can change only the final tonic quality while the passage retains its minor-key context."
+    }
+  ]
+}

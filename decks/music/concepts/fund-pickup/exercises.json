@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rm2_pickup"
+  ],
+  "mistake": "The first sound need not be beat 1. A pickup leads into the first complete downbeat.",
+  "animation_todo": "Add one pickup beat before a four-beat bar and show that the first complete downbeat remains beat 1.",
+  "exercises": [
+    {
+      "id": "fund-pickup-1",
+      "type": "qa",
+      "q": "A 3/4 piece starts with a one-beat pickup. Its last bar is shortened so the two partial bars equal one full bar. How many beats does the last bar hold?",
+      "why": "3 beats in a full bar, minus the pickup's 1 beat, leaves 2.",
+      "a": "2 beats"
+    },
+    {
+      "id": "fund-pickup-2",
+      "type": "mcq",
+      "q": "A 4/4 song starts with a pickup of one quarter note. On which beat of the bar does it fall?",
+      "options": [
+        "Beat 4",
+        "Beat 1",
+        "Beat 2",
+        "Beat 3"
+      ],
+      "answer": 0,
+      "why": "The pickup counts back from beat 1 of the first full bar."
+    },
+    {
+      "id": "fund-pickup-3",
+      "type": "mcq",
+      "q": "A phrase should start with momentum that lands on the first full beat, not with a heavy first beat. Which device does that?",
+      "options": [
+        "A fermata on beat 1",
+        "A pickup before the downbeat",
+        "A repeat sign",
+        "A ritardando"
+      ],
+      "answer": 1,
+      "why": "A weak run-up makes the strong beat after it feel more arrived at."
+    }
+  ]
+}

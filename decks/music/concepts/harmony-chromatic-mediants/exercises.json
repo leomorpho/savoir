@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "chr_chromatic_mediants",
+    "chr2_chromatic_vl"
+  ],
+  "mistake": "A smooth chromatic chord connection must be a dominant resolution.",
+  "animation_todo": "Hold shared E while connecting the other tones of C major and E major by nearby moves; display root relation separately.",
+  "exercises": [
+    {
+      "id": "harmony-chromatic-mediants-1",
+      "type": "qa",
+      "q": "Do C major and E major share a chord tone?",
+      "a": "Yes, E.",
+      "why": "Both triads contain E even though their other notes differ."
+    },
+    {
+      "id": "harmony-chromatic-mediants-2",
+      "type": "qa",
+      "q": "Does their third-related root relationship alone prove a V–I function?",
+      "a": "No. Their roots are not a dominant-to-tonic fifth relationship.",
+      "why": "A third-related root motion is distinct from the fifth relation of V–I."
+    },
+    {
+      "id": "harmony-chromatic-mediants-3",
+      "type": "qa",
+      "q": "C major connects to A♭ major while C is held. Must the held note prove a modulation?",
+      "a": "No.",
+      "why": "A common-tone chromatic connection can occur without establishing a new tonic."
+    }
+  ]
+}

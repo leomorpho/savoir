@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy2_sidechain",
+    "sy2_buses"
+  ],
+  "mistake": "A compressor always listens only to the track it turns down.",
+  "animation_todo": "Draw separate silent detector and audio lanes. Switch the detector between bass and kick, then trigger each lane and show which events reduce bass gain.",
+  "exercises": [
+    {
+      "id": "sound-sidechain-1",
+      "type": "mcq",
+      "q": "A steady bass ducks at each kick hit. Which setup explains it?",
+      "options": [
+        "A bass compressor uses the kick as detector input",
+        "The bass is pitched down by the kick",
+        "The kick must be added to the bass waveform"
+      ],
+      "answer": 0,
+      "why": "External sidechain detection separates the trigger from the processed audio."
+    },
+    {
+      "id": "sound-sidechain-2",
+      "type": "qa",
+      "q": "Must a sidechain control signal be audible in the compressor’s output?",
+      "a": "No. It can control gain without being included in the output audio.",
+      "why": "A sidechain can control gain with a signal different from the one being turned down."
+    },
+    {
+      "id": "sound-sidechain-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "The detector signal need not be mixed audibly into the output.",
+        "A sidechain can control gain with a signal different from the one being turned down.",
+        "If the kick triggers gain reduction, the compressor must be reducing the kick track."
+      ],
+      "wrong": 2,
+      "why": "The detector may receive the kick while gain reduction acts on a different track, such as bass."
+    }
+  ]
+}

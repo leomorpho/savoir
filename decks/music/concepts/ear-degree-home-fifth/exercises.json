@@ -1,0 +1,220 @@
+{
+  "format": "text/1",
+  "sources": [
+    "esd_one_five"
+  ],
+  "mistake": "Degree 1 always means the note C.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear home and its fifth. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Hum the first note, C. Which note comes second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "root": "C4",
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            7
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3,
+        "pause_after": 2
+      },
+      "options": [
+        "C (degree 1)",
+        "G (degree 5)"
+      ],
+      "answer": 0,
+      "why": "Play the answer and hum along. Compare C–C with C–G.",
+      "explanations": [
+        "C repeats the home note.",
+        "G is seven piano keys above C, counting black keys."
+      ],
+      "id": "ear-degree-home-fifth-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Hum the first note, C. Which note comes second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            7
+          ]
+        ],
+        "root": "C4",
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            7
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3,
+        "pause_after": 2
+      },
+      "options": [
+        "C (degree 1)",
+        "G (degree 5)"
+      ],
+      "answer": 1,
+      "why": "Play the answer and hum along. Compare C–C with C–G.",
+      "explanations": [
+        "C repeats the home note.",
+        "G is seven piano keys above C, counting black keys."
+      ],
+      "id": "ear-degree-home-fifth-2"
+    },
+    {
+      "type": "mcq",
+      "q": "The first pitch establishes home (degree 1). Listen to the second pitch. Does it repeat home or rise to degree 5?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            7
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3,
+        "pause_after": 2
+      },
+      "options": [
+        "Degree 1: repeats home",
+        "Degree 5: a perfect fifth above home"
+      ],
+      "answer": 0,
+      "why": "The reference can move to a new register or tonic. The unchanged pitch is degree 1; seven semitones above it is degree 5.",
+      "explanations": [
+        "The second pitch matches the reference.",
+        "The second pitch is seven semitones above the reference."
+      ],
+      "id": "ear-degree-home-fifth-transposed-1"
+    },
+    {
+      "type": "mcq",
+      "q": "The first pitch establishes home (degree 1). Listen to the second pitch. Does it repeat home or rise to degree 5?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            7
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3,
+        "pause_after": 2
+      },
+      "options": [
+        "Degree 1: repeats home",
+        "Degree 5: a perfect fifth above home"
+      ],
+      "answer": 1,
+      "why": "The reference can move to a new register or tonic. The unchanged pitch is degree 1; seven semitones above it is degree 5.",
+      "explanations": [
+        "The second pitch matches the reference.",
+        "The second pitch is seven semitones above the reference."
+      ],
+      "id": "ear-degree-home-fifth-transposed-2"
+    }
+  ]
+}

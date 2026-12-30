@@ -1,0 +1,64 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rcn_nashville_numbers",
+    "ch_nashville",
+    "ch_roman"
+  ],
+  "mistake": "A number names a degree relative to the current key; changing the key changes its chord root.",
+  "animation_todo": "Change the chart key from C to G and update a 1–4–5 chart while retaining degree numbers.",
+  "exercises": [
+    {
+      "id": "read-number-charts-1",
+      "type": "mcq",
+      "q": "A Nashville chart in the key of E calls for ♭7. Which chord is that?",
+      "options": [
+        "D♯",
+        "D",
+        "F",
+        "B"
+      ],
+      "answer": 1,
+      "why": "A flat sign before a number lowers that scale note by a semitone and the chord is major."
+    },
+    {
+      "id": "read-number-charts-2",
+      "type": "mcq",
+      "q": "A chart is written in Nashville numbers. The band moves the song from G to A. What has to change in the chart?",
+      "options": [
+        "Each number goes up by two",
+        "Every chord is rewritten as a letter",
+        "Only the key named at the top",
+        "The minus signs are removed"
+      ],
+      "answer": 2,
+      "why": "A number names a chord by its place in the key, so a new key changes the letters but not the chart."
+    },
+    {
+      "id": "read-number-charts-3",
+      "type": "mcq",
+      "q": "A Nashville chart in the key of G reads 1 | 4 | 5 | 1. Which chord list is it?",
+      "options": [
+        "G D C G",
+        "G C D G",
+        "C F G C",
+        "G Cm D G"
+      ],
+      "answer": 1,
+      "why": "Count up the major scale from the key's first note: the 4 is the fourth note and the 5 the fifth, each a major chord."
+    },
+    {
+      "id": "read-number-charts-4",
+      "type": "mcq",
+      "q": "A Nashville chart in the key of E reads 1 | 6- | 4 | 5. Which chord list is it?",
+      "options": [
+        "E C♯m B A",
+        "E C♯ A B",
+        "E Cm A B",
+        "E C♯m A B"
+      ],
+      "answer": 3,
+      "why": "Spell the major scale with the key's own sharps or flats, take the numbered note, and add m for a minus sign."
+    }
+  ]
+}

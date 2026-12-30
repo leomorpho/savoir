@@ -1,0 +1,77 @@
+{
+  "format": "interactive/1",
+  "sources": [
+    "ch_triad_thirds",
+    "ch_chord_root",
+    "ch_formula"
+  ],
+  "mistake": "Any three notes are not automatically a tertian triad; the notes must form stacked thirds when reordered.",
+  "exercises": [
+    {
+      "id": "fund-triad-stack-keys-third",
+      "type": "qa",
+      "task": "third",
+      "q": "Complete a C major triad between C and G.",
+      "a": "E",
+      "why": "C to E and E to G each span three letters.",
+      "see": "Two aligned keyboards show C · G and a choice of D, E, F. Change the lower example and compare its highlighted keys with the upper one. Purple keys sound at exactly the same pitch in both."
+    },
+    {
+      "id": "fund-triad-stack-keys-fifth",
+      "type": "qa",
+      "task": "fifth",
+      "q": "Add a fifth above the root to complete F major from F and A.",
+      "a": "C",
+      "why": "A to C spans a third, making F–A–C.",
+      "see": "Two aligned keyboards show F · A and a choice of B, D, C. Change the lower example and compare its highlighted keys with the upper one. Purple keys sound at exactly the same pitch in both."
+    },
+    {
+      "id": "fund-triad-stack-1",
+      "type": "qa",
+      "q": "A chord formula is 1 ♭3 5. How many semitones above the root is its middle note?",
+      "why": "The 3 of a major scale is 4 semitones up; the ♭ makes it 3.",
+      "a": "3 semitones"
+    },
+    {
+      "id": "fund-triad-stack-2",
+      "type": "multi_select",
+      "q": "Which notes make the chord with formula 1 ♭3 5 built on D?",
+      "options": [
+        "D",
+        "F",
+        "A",
+        "F♯",
+        "B♭",
+        "A♭"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "why": "The D major scale has F♯ as its third; the flat lowers it to F. The 5 is A."
+    },
+    {
+      "id": "fund-triad-stack-3",
+      "type": "mcq",
+      "q": "Count letter names from C through E: C, D, E. What is the distance called?",
+      "options": [
+        "A third",
+        "A second"
+      ],
+      "answer": 0,
+      "why": "C–D–E spans three letter names."
+    },
+    {
+      "id": "fund-triad-stack-4",
+      "type": "mcq",
+      "q": "Which set stacks two thirds, skipping one letter each time?",
+      "options": [
+        "C–E–G",
+        "C–D–E"
+      ],
+      "answer": 0,
+      "why": "C–E–G stacks two thirds."
+    }
+  ]
+}

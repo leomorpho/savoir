@@ -1,0 +1,82 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ch3_lead_sheet",
+    "rcn_chart_to_chords",
+    "rm2_chart_how"
+  ],
+  "mistake": "Chord symbols specify harmonic content without prescribing every accompaniment rhythm or voicing.",
+  "animation_todo": "Keep a written melody fixed while changing chord symbols and accompaniment register independently.",
+  "exercises": [
+    {
+      "id": "read-lead-sheets-1",
+      "type": "mcq",
+      "q": "Chart in 4/4, one chord per bar: |: A | F♯m | D |1. E7 :|2. A |. Which chord list is played from start to finish?",
+      "options": [
+        "A F♯m D E7, then A F♯m D E7 A",
+        "A F♯m D E7, then A F♯m D A",
+        "A F♯m D E7, then A F♯m D E7",
+        "A F♯m D E7, then A"
+      ],
+      "answer": 1,
+      "why": "The first ending is played only on the first pass; on the second pass the band skips it and plays the second ending."
+    },
+    {
+      "id": "read-lead-sheets-2",
+      "type": "mcq",
+      "q": "A section repeats. The first time its last bar should lead back to the start; the second time it should land on the home chord and stay. Which chart device writes that without printing the section twice?",
+      "options": [
+        "D.C. al Fine",
+        "First and second endings",
+        "A % bar",
+        "A closing repeat sign alone"
+      ],
+      "answer": 1,
+      "why": "Brackets marked 1 and 2 give each pass its own last bars; everything before them is shared."
+    },
+    {
+      "id": "read-lead-sheets-3",
+      "type": "mcq",
+      "q": "On a chord chart, a bar contains only the sign %. What does the band play in that bar?",
+      "options": [
+        "Nothing: a bar of rest",
+        "The previous bar again",
+        "The next bar's chord early",
+        "A chord of the player's choice"
+      ],
+      "answer": 1,
+      "why": "% is a shorthand for the previous bar's content."
+    },
+    {
+      "id": "read-lead-sheets-4",
+      "type": "match",
+      "q": "Match each chart sign to what the band does.",
+      "pairs": [
+        [
+          "%",
+          "Repeat the previous bar"
+        ],
+        [
+          "N.C.",
+          "Play no chord"
+        ],
+        [
+          "Repeat sign at the end of a section",
+          "Go back and play the section again"
+        ],
+        [
+          "Two chord symbols in one bar",
+          "Split the bar between them"
+        ],
+        [
+          "D.S. al Coda",
+          "Jump back to the sign, then to the coda"
+        ]
+      ],
+      "extra": [
+        "Play the chord louder"
+      ],
+      "why": "Each sign is a shortcut that saves writing out bars."
+    }
+  ]
+}

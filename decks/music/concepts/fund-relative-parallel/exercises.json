@@ -1,0 +1,51 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sk_relative",
+    "sk_parallel"
+  ],
+  "mistake": "Relative keys share a signature; parallel keys share a tonic. These are different relationships.",
+  "animation_todo": "Switch A minor's comparison between C major and A major; show shared notes versus shared tonic.",
+  "exercises": [
+    {
+      "id": "fund-relative-parallel-1",
+      "type": "mcq",
+      "q": "The relative minor starts on the sixth note of major. E♭ major is E♭ F G A♭ B♭ C D. What is its relative minor?",
+      "options": [
+        "C minor",
+        "E♭ minor"
+      ],
+      "answer": 0,
+      "why": "Count E♭ 1, F 2, G 3, A♭ 4, B♭ 5, C 6."
+    },
+    {
+      "id": "fund-relative-parallel-2",
+      "type": "mcq",
+      "q": "C major uses C D E F G A B. Which minor key has the same basic seven-note scale but A as home?",
+      "options": [
+        "A minor",
+        "C minor"
+      ],
+      "answer": 0,
+      "why": "C major and A minor are relatives: shared basic notes, different home notes."
+    },
+    {
+      "id": "fund-relative-parallel-3",
+      "type": "qa",
+      "q": "C major and A minor are relatives. Count downward C→B→B♭→A. How many semitones (keyboard steps) is that?",
+      "why": "Three semitones down from C reaches A. The relative minor is also found on the sixth note of the major scale.",
+      "a": "3 semitones"
+    },
+    {
+      "id": "fund-relative-parallel-4",
+      "type": "mcq",
+      "q": "Parallel major and minor share a tonic (home note). What is the parallel minor of G major?",
+      "options": [
+        "G minor",
+        "E minor"
+      ],
+      "answer": 0,
+      "why": "Parallel pairs keep the home note: G major → G minor."
+    }
+  ]
+}

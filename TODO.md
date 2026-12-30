@@ -4,6 +4,8 @@ Keep this current: update it in the same change as the work. Finished things mov
 
 ## Next
 
+- [ ] Music. Check the keyboard comparisons, listening controls and staff layout on a physical phone. Additional models are sketched in the remaining cards’ `animation_todo` fields.
+
 - [ ] **Review the [six learning prototypes](prototypes/README.md).** Test transfer before selecting a pilot.
 - [ ] **Move the other 80 models to the timeline** (settings above, playback below; see `STYLE.md`). Take the ones due soonest in Anki first.
   - ai-agents (18): `call-cost`, `prompt-injection`, `grounded-answer`, `fixed-or-agent`, `current-facts`, `tool-permission`, `finished-wrong`, `tool-turn`, `prompt-cache`, `approve-action`, `first-word`, `stuck-loop`, `use-evidence`, `keep-apart`, `model-choice`, `hand-off`, `compare-versions`, `model-judge`
@@ -27,6 +29,8 @@ Keep this current: update it in the same change as the work. Finished things mov
 - [ ] Move props that several cards still draw themselves into `cards/parts.js`: the stack of discs (`cache-age`, `cache-hits`, `cache-race`, `fallback`, `read-overlap`), flags (`fixed-or-agent`, `replay`, `cache-only-copy`), clocks (`all-not-alone`, `old-versions`, `bulk`, `lease`, `skew`).
 
 ## Done
+
+- 2026-12-30. Added 320 Music cards, including five interactive keyboards and a separate Ear Training subject. App-only cards share the tutor's exclusion tag.
 
 - 2026-12-29: timeline layout for hands-on models, on the 12 due first: `heartbeats`, `idempotency`, `long-wait`, `long-history`, `skew`, `write-conflict`, `lease`, `split-brain`, `health-check`, `what-first`, `all-not-alone`, `old-versions`.
 - 2026-12-29: settings are a switch for two values, minus and plus for numbers in order, and a menu for the rest. The timeline now also covers the next 20 cards: `deadlines`, `in-flight`, `ask-around`, `retry`, `bulk`, `stamp`, `code-change`, `waiting-lines`, `never-heal`, `overload-loop`, `fair-line`, `two-saves`, `record-answer`, `stale-read`, `saga`, `run-graph`, `branch-fails`, `stop-clean`, `py-threads-or-processes`, `tool-call`.

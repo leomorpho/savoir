@@ -1,0 +1,49 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sk_degrees",
+    "sk_degrees_accidentals",
+    "sk_solfege_movable"
+  ],
+  "mistake": "A degree number is relative to the tonic; it is not a fixed letter name.",
+  "animation_todo": "Change the tonic from C to G; show the same pitch receiving a different scale-degree number.",
+  "exercises": [
+    {
+      "id": "fund-degrees-1",
+      "type": "mcq",
+      "q": "A scale degree counts from home as 1. In which list is D degree 5?",
+      "options": [
+        "G major: G A B C D E F♯",
+        "C major: C D E F G A B"
+      ],
+      "answer": 0,
+      "why": "G 1, A 2, B 3, C 4, D 5. The same note can have different degree numbers in different keys."
+    },
+    {
+      "id": "fund-degrees-2",
+      "type": "qa",
+      "q": "In C major, 1 3 5 is C E G. In G major, it is G B D. What do the degree numbers preserve?",
+      "a": "The notes’ positions in the major scale.",
+      "why": "Degree numbers count from home. They help move a melody to another key while the note names change."
+    },
+    {
+      "id": "fund-degrees-3",
+      "type": "mcq",
+      "q": "A scale degree is a note’s number from home. In A major (A B C♯ D E F♯ G♯), which degree is E?",
+      "options": [
+        "3",
+        "5",
+        "6"
+      ],
+      "answer": 1,
+      "why": "Count the starting note A as 1."
+    },
+    {
+      "id": "fund-degrees-4",
+      "type": "qa",
+      "q": "A note is the ♭7 of its key. How many semitones above the tonic is it?",
+      "why": "11 − 1 = 10: the ♭7 sits ten semitones above the tonic.",
+      "a": "10 semitones"
+    }
+  ]
+}

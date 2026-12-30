@@ -1,0 +1,148 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ech_seventh_all"
+  ],
+  "mistake": "A major third makes every four-note chord a major seventh.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating distinguish seventh chords with a major third. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Which chord do you hear?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "A3",
+          "max": "A4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.2,
+        "gap": 0.2
+      },
+      "options": [
+        "Major 7th chord",
+        "Dominant 7th chord"
+      ],
+      "answer": 0,
+      "why": "Major 7th: a major third and a seventh only 1 semitone under the octave; bright and dreamy where the other four are bluesy, mellow or tense.",
+      "explanations": [
+        "Major 7th chord: its notes sit 4, 7 and 11 semitones above the root, so it sounds bright and dreamy, with a gentle sharp edge.",
+        "Dominant 7th chord would put its seventh 1 semitone lower than this chord does. It would sound bluesy and restless, pulling onward."
+      ],
+      "id": "ear-chord-seventh-major-frame-1"
+    },
+    {
+      "type": "mcq",
+      "q": "A chord is played note by note, rising. Which chord is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            4
+          ],
+          [
+            7
+          ],
+          [
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.1
+      },
+      "options": [
+        "Dominant 7th chord",
+        "Major 7th chord"
+      ],
+      "answer": 0,
+      "why": "Dominant 7th: a major third with a seventh 2 semitones under the octave; bluesy and restless, where the major 7th floats.",
+      "explanations": [
+        "Dominant 7th chord: its notes sit 4, 7 and 10 semitones above the root, so it sounds bluesy and restless, pulling onward.",
+        "Major 7th chord would put its seventh 1 semitone higher than this chord does. It would sound bright and dreamy, with a gentle sharp edge."
+      ],
+      "id": "ear-chord-seventh-major-frame-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the notes sounding together. Which chord is it?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.3,
+        "gap": 0.2
+      },
+      "options": [
+        "Major 7th chord",
+        "Dominant 7th chord"
+      ],
+      "answer": 1,
+      "why": "Dominant 7th: a major third with a seventh 2 semitones under the octave; bluesy and restless, where the major 7th floats.",
+      "explanations": [
+        "Major 7th chord would put its seventh 1 semitone higher than this chord does. It would sound bright and dreamy, with a gentle sharp edge.",
+        "Dominant 7th chord: its notes sit 4, 7 and 10 semitones above the root, so it sounds bluesy and restless, pulling onward."
+      ],
+      "id": "ear-chord-seventh-major-frame-3"
+    },
+    {
+      "type": "mcq",
+      "q": "What kind of chord plays?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.5,
+        "gap": 0.2
+      },
+      "options": [
+        "Major 7th chord",
+        "Dominant 7th chord"
+      ],
+      "answer": 0,
+      "why": "Major 7th: a major third and a seventh only 1 semitone under the octave; bright and dreamy where the other four are bluesy, mellow or tense.",
+      "explanations": [
+        "Major 7th chord: its notes sit 4, 7 and 11 semitones above the root, so it sounds bright and dreamy, with a gentle sharp edge.",
+        "Dominant 7th chord would put its seventh 1 semitone lower than this chord does. It would sound bluesy and restless, pulling onward."
+      ],
+      "id": "ear-chord-seventh-major-frame-4"
+    }
+  ]
+}

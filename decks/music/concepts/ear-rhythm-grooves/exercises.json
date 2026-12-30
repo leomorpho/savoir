@@ -1,0 +1,1142 @@
+{
+  "format": "text/1",
+  "sources": [
+    "egr_groove_all_five",
+    "egr_groove_floor_back",
+    "egr_groove_breakbeat",
+    "egr_groove_one_drop",
+    "egr_groove_shuffle"
+  ],
+  "mistake": "A groove can be named from tempo alone.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating identify drum-pattern landmarks. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A drum pattern repeats. Which groove is it?",
+      "audio": "_music_e16_gx_01.mp3",
+      "options": [
+        "Four-on-the-floor",
+        "Backbeat pattern",
+        "Shuffle pattern",
+        "Breakbeat pattern",
+        "One-drop pattern"
+      ],
+      "answer": 1,
+      "why": "Check in order: a kick on every beat is four-on-the-floor, an empty beat 1 is a one-drop, long-short hats are a shuffle, kicks and soft snare taps off the beat are a breakbeat, otherwise a backbeat.",
+      "explanations": [
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat.",
+        "Backbeat: the snare accents 2 and 4 and the kick plays on 1 and 3, with no kick on 2 and 4.",
+        "A shuffle plays its hi-hat pairs long, short; here the hat eighths are even. Trap: a busy hat heard as swing.",
+        "A breakbeat has kicks scattered between the beats and quiet snare taps. Here the kick stays on 1 and 3 (with at most one push) and the snare is clean. Trap: an extra kick heard as a break.",
+        "A one-drop leaves beat 1 empty and drops kick and rim together on 3. Here the kick lands on 1 and the snare on 2 and 4. Trap: a slow tempo heard as reggae."
+      ],
+      "id": "ear-rhythm-grooves-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the drums. Which groove do they play?",
+      "audio": "_music_e16_gx_02.mp3",
+      "options": [
+        "Backbeat pattern",
+        "Shuffle pattern",
+        "Breakbeat pattern",
+        "One-drop pattern",
+        "Four-on-the-floor"
+      ],
+      "answer": 3,
+      "why": "Ask four questions: how many kicks, is beat 1 empty, are the hats even, are there quiet snare taps. The answers sort the five grooves.",
+      "explanations": [
+        "A backbeat has a kick on 1 and a snare on 2 and 4; here beats 1, 2 and 4 carry no kick or snare and kick and rim land together on 3. Trap: the rim on 3 heard as a snare backbeat.",
+        "A shuffle has a kick on 1 and 3 and a snare on 2 and 4; here the hats are even and only beat 3 is struck. Trap: a slow tempo heard as a swing.",
+        "A breakbeat is busy, with kicks between the beats and quiet snare taps; this bar is sparse, with kick and rim together on 3. Trap: space heard as syncopation.",
+        "One-drop: beat 1 is empty and the kick and rim land together on beat 3, with guitar chops on the offbeats.",
+        "Four-on-the-floor has four kicks a bar; here there is one, on beat 3. Trap: offbeat chops heard as a pulse."
+      ],
+      "id": "ear-rhythm-grooves-2"
+    },
+    {
+      "type": "mcq",
+      "q": "A band plays one repeating drum pattern. What is the groove?",
+      "audio": "_music_e16_gx_03.mp3",
+      "options": [
+        "Shuffle pattern",
+        "Breakbeat pattern",
+        "One-drop pattern",
+        "Four-on-the-floor",
+        "Backbeat pattern"
+      ],
+      "answer": 3,
+      "why": "Check in order: a kick on every beat is four-on-the-floor, an empty beat 1 is a one-drop, long-short hats are a shuffle, kicks and soft snare taps off the beat are a breakbeat, otherwise a backbeat.",
+      "explanations": [
+        "A shuffle swings its hi-hat pairs long, short; here the hats are even. Trap: offbeat hats heard as swing.",
+        "A breakbeat scatters kicks between the beats; here the kick is a steady pulse on every beat. Trap: a busy top (hats, bass) heard as a broken pattern.",
+        "A one-drop leaves beat 1 empty; here the kick lands on it, and on every other beat too. Trap: offbeat bass or chops heard as a reggae feel.",
+        "Four-on-the-floor: the kick lands on every beat (1, 2, 3 and 4), with a clap on 2 and 4 and open hats between the beats.",
+        "A backbeat keeps the kick on 1 and 3 only; here it hits every beat. The clap or snare on 2 and 4 is the backbeat part, but the kick on every beat makes it four-on-the-floor. Trap: the accent on 2 and 4 taken for the whole groove."
+      ],
+      "id": "ear-rhythm-grooves-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Which groove is this?",
+      "audio": "_music_e16_gx_04.mp3",
+      "options": [
+        "Breakbeat pattern",
+        "One-drop pattern",
+        "Four-on-the-floor",
+        "Backbeat pattern",
+        "Shuffle pattern"
+      ],
+      "answer": 4,
+      "why": "Ask four questions: how many kicks, is beat 1 empty, are the hats even, are there quiet snare taps. The answers sort the five grooves.",
+      "explanations": [
+        "A breakbeat scatters kicks between the beats; here the kick stays on 1 and 3 and only the hats are uneven. Trap: swing heard as a broken pattern.",
+        "A one-drop leaves beat 1 empty; here the kick lands on it and the snare plays 2 and 4. Trap: a slow bounce heard as reggae.",
+        "Four-on-the-floor needs a kick on every beat; here the kick sits on 1 and 3 and the snare on 2 and 4. Trap: swung hats heard as a driving pulse.",
+        "A straight backbeat plays the same kick and snare with even eighths; here the second hat of each pair arrives late. Trap: the kick and snare matched, the hat spacing ignored.",
+        "Shuffle: kick on 1 and 3 and snare on 2 and 4, but the hat eighths are paired long, short, a triplet feel."
+      ],
+      "id": "ear-rhythm-grooves-4"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum pattern repeats. Which groove is it?",
+      "audio": "_music_e16_gx_05.mp3",
+      "options": [
+        "One-drop pattern",
+        "Four-on-the-floor",
+        "Backbeat pattern",
+        "Shuffle pattern",
+        "Breakbeat pattern"
+      ],
+      "answer": 4,
+      "why": "Check in order: a kick on every beat is four-on-the-floor, an empty beat 1 is a one-drop, long-short hats are a shuffle, kicks and soft snare taps off the beat are a breakbeat, otherwise a backbeat.",
+      "explanations": [
+        "A one-drop is sparse, with one kick per bar on beat 3; here the kick hits several times, starting on 1. Trap: a laid-back tempo heard as reggae.",
+        "Four-on-the-floor is a kick on every beat; here the kicks fall between the beats. Trap: a busy kick heard as a steady one.",
+        "A plain backbeat keeps the kick on 1 and 3 with a clean snare; here kicks drop between the beats and quiet snare taps sit around 2 and 4. Trap: the snare on 2 and 4 matched, the rest ignored.",
+        "A shuffle swings its hats long, short; here the hats sit on an even grid and the unevenness is in the kicks and snare taps. Trap: a loose, busy pattern heard as swing.",
+        "Breakbeat: in the first of its two bars, kicks on 1, the a of 1, the & of 2 and the & of 3, some off the beat, and quiet snare taps on the a of 2 and the e of 3, around the snare on 2 and 4."
+      ],
+      "id": "ear-rhythm-grooves-5"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the drums. Which groove do they play?",
+      "audio": "_music_e16_gx_06.mp3",
+      "options": [
+        "Four-on-the-floor",
+        "Backbeat pattern",
+        "Shuffle pattern",
+        "Breakbeat pattern",
+        "One-drop pattern"
+      ],
+      "answer": 1,
+      "why": "Ask four questions: how many kicks, is beat 1 empty, are the hats even, are there quiet snare taps. The answers sort the five grooves.",
+      "explanations": [
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat.",
+        "Backbeat: the snare accents 2 and 4 and the kick plays on 1, 3 and the & of 3, with no kick on 2 and 4.",
+        "A shuffle plays its hi-hat pairs long, short; here the hat eighths are even. Trap: a busy hat heard as swing.",
+        "A breakbeat has kicks scattered between the beats and quiet snare taps. Here the kick stays on 1 and 3 (with at most one push) and the snare is clean. Trap: an extra kick heard as a break.",
+        "A one-drop leaves beat 1 empty and drops kick and rim together on 3. Here the kick lands on 1 and the snare on 2 and 4. Trap: a slow tempo heard as reggae."
+      ],
+      "id": "ear-rhythm-grooves-6"
+    },
+    {
+      "type": "mcq",
+      "q": "A band plays one repeating drum pattern. What is the groove?",
+      "audio": "_music_e16_gx_07.mp3",
+      "options": [
+        "Backbeat pattern",
+        "Shuffle pattern",
+        "Breakbeat pattern",
+        "One-drop pattern",
+        "Four-on-the-floor"
+      ],
+      "answer": 3,
+      "why": "Check in order: a kick on every beat is four-on-the-floor, an empty beat 1 is a one-drop, long-short hats are a shuffle, kicks and soft snare taps off the beat are a breakbeat, otherwise a backbeat.",
+      "explanations": [
+        "A backbeat has a kick on 1 and a snare on 2 and 4; here beats 1, 2 and 4 carry no kick or snare and kick and rim land together on 3. Trap: the rim on 3 heard as a snare backbeat.",
+        "A shuffle has a kick on 1 and 3 and a snare on 2 and 4; here the hats are even and only beat 3 is struck. Trap: a slow tempo heard as a swing.",
+        "A breakbeat is busy, with kicks between the beats and quiet snare taps; this bar is sparse, with kick and rim together on 3. Trap: space heard as syncopation.",
+        "One-drop: beat 1 is empty and the kick and rim land together on beat 3, with piano chops on the offbeats.",
+        "Four-on-the-floor has four kicks a bar; here there is one, on beat 3. Trap: offbeat chops heard as a pulse."
+      ],
+      "id": "ear-rhythm-grooves-7"
+    },
+    {
+      "type": "mcq",
+      "q": "Which groove is this?",
+      "audio": "_music_e16_gx_08.mp3",
+      "options": [
+        "Shuffle pattern",
+        "Breakbeat pattern",
+        "One-drop pattern",
+        "Four-on-the-floor",
+        "Backbeat pattern"
+      ],
+      "answer": 0,
+      "why": "Ask four questions: how many kicks, is beat 1 empty, are the hats even, are there quiet snare taps. The answers sort the five grooves.",
+      "explanations": [
+        "Shuffle: kick on 1 and 3 and snare on 2 and 4, but the hat eighths are paired long, short, a triplet feel.",
+        "A breakbeat scatters kicks between the beats; here the kick stays on 1 and 3 and only the hats are uneven. Trap: swing heard as a broken pattern.",
+        "A one-drop leaves beat 1 empty; here the kick lands on it and the snare plays 2 and 4. Trap: a slow bounce heard as reggae.",
+        "Four-on-the-floor needs a kick on every beat; here the kick sits on 1 and 3 and the snare on 2 and 4. Trap: swung hats heard as a driving pulse.",
+        "A straight backbeat plays the same kick and snare with even eighths; here the second hat of each pair arrives late. Trap: the kick and snare matched, the hat spacing ignored."
+      ],
+      "id": "ear-rhythm-grooves-8"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum pattern repeats. Which groove is it?",
+      "audio": "_music_e16_gx_09.mp3",
+      "options": [
+        "Breakbeat pattern",
+        "One-drop pattern",
+        "Four-on-the-floor",
+        "Backbeat pattern",
+        "Shuffle pattern"
+      ],
+      "answer": 0,
+      "why": "Check in order: a kick on every beat is four-on-the-floor, an empty beat 1 is a one-drop, long-short hats are a shuffle, kicks and soft snare taps off the beat are a breakbeat, otherwise a backbeat.",
+      "explanations": [
+        "Breakbeat: kicks on 1, the & of 1, the & of 2, 4 and the & of 4, some off the beat, and quiet snare taps on the a of 2, the e of 3 and the a of 4, around the snare on 2 and 4.",
+        "A one-drop is sparse, with one kick per bar on beat 3; here the kick hits several times, starting on 1. Trap: a laid-back tempo heard as reggae.",
+        "Four-on-the-floor is a kick on every beat; here the kicks fall between the beats. Trap: a busy kick heard as a steady one.",
+        "A plain backbeat keeps the kick on 1 and 3 with a clean snare; here kicks drop between the beats and quiet snare taps sit around 2 and 4. Trap: the snare on 2 and 4 matched, the rest ignored.",
+        "A shuffle swings its hats long, short; here the hats sit on an even grid and the unevenness is in the kicks and snare taps. Trap: a loose, busy pattern heard as swing."
+      ],
+      "id": "ear-rhythm-grooves-9"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the drums. Which groove do they play?",
+      "audio": "_music_e16_gx_10.mp3",
+      "options": [
+        "One-drop pattern",
+        "Four-on-the-floor",
+        "Backbeat pattern",
+        "Shuffle pattern",
+        "Breakbeat pattern"
+      ],
+      "answer": 1,
+      "why": "Ask four questions: how many kicks, is beat 1 empty, are the hats even, are there quiet snare taps. The answers sort the five grooves.",
+      "explanations": [
+        "A one-drop leaves beat 1 empty; here the kick lands on it, and on every other beat too. Trap: offbeat bass or chops heard as a reggae feel.",
+        "Four-on-the-floor: the kick lands on every beat (1, 2, 3 and 4), with no snare, a rim on 2 and 4 and offbeat hats.",
+        "A backbeat keeps the kick on 1 and 3 only; here it hits every beat. The clap or snare on 2 and 4 is the backbeat part, but the kick on every beat makes it four-on-the-floor. Trap: the accent on 2 and 4 taken for the whole groove.",
+        "A shuffle swings its hi-hat pairs long, short; here the hats are even. Trap: offbeat hats heard as swing.",
+        "A breakbeat scatters kicks between the beats; here the kick is a steady pulse on every beat. Trap: a busy top (hats, bass) heard as a broken pattern."
+      ],
+      "id": "ear-rhythm-grooves-10"
+    },
+    {
+      "type": "mcq",
+      "q": "A band plays one repeating drum pattern. What is the groove?",
+      "audio": "_music_e16_gx_11.mp3",
+      "options": [
+        "Four-on-the-floor",
+        "Backbeat pattern",
+        "Shuffle pattern",
+        "Breakbeat pattern",
+        "One-drop pattern"
+      ],
+      "answer": 1,
+      "why": "Check in order: a kick on every beat is four-on-the-floor, an empty beat 1 is a one-drop, long-short hats are a shuffle, kicks and soft snare taps off the beat are a breakbeat, otherwise a backbeat.",
+      "explanations": [
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat.",
+        "Backbeat: the clap accents 2 and 4 and the kick plays on 1 and 3, with no kick on 2 and 4.",
+        "A shuffle plays its hi-hat pairs long, short; here the hat eighths are even. Trap: a busy hat heard as swing.",
+        "A breakbeat has kicks scattered between the beats and quiet snare taps. Here the kick stays on 1 and 3 (with at most one push) and the snare is clean. Trap: an extra kick heard as a break.",
+        "A one-drop leaves beat 1 empty and drops kick and rim together on 3. Here the kick lands on 1 and the snare on 2 and 4. Trap: a slow tempo heard as reggae."
+      ],
+      "id": "ear-rhythm-grooves-11"
+    },
+    {
+      "type": "mcq",
+      "q": "Which groove is this?",
+      "audio": "_music_e16_gx_12.mp3",
+      "options": [
+        "Backbeat pattern",
+        "Shuffle pattern",
+        "Breakbeat pattern",
+        "One-drop pattern",
+        "Four-on-the-floor"
+      ],
+      "answer": 2,
+      "why": "Ask four questions: how many kicks, is beat 1 empty, are the hats even, are there quiet snare taps. The answers sort the five grooves.",
+      "explanations": [
+        "A plain backbeat keeps the kick on 1 and 3 with a clean snare; here kicks drop between the beats and quiet snare taps sit around 2 and 4. Trap: the snare on 2 and 4 matched, the rest ignored.",
+        "A shuffle swings its hats long, short; here the hats sit on an even grid and the unevenness is in the kicks and snare taps. Trap: a loose, busy pattern heard as swing.",
+        "Breakbeat: kicks on 1, the & of 1, 3 and the a of 3, some off the beat, and quiet snare taps on the & of 2 and the & of 3, around the snare on 2 and 4.",
+        "A one-drop is sparse, with one kick per bar on beat 3; here the kick hits several times, starting on 1. Trap: a laid-back tempo heard as reggae.",
+        "Four-on-the-floor is a kick on every beat; here the kicks fall between the beats. Trap: a busy kick heard as a steady one."
+      ],
+      "id": "ear-rhythm-grooves-12"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum pattern repeats. Which groove is it?",
+      "audio": "_music_e16_gf_01.mp3",
+      "options": [
+        "Four-on-the-floor",
+        "Backbeat pattern",
+        "One-drop pattern"
+      ],
+      "answer": 0,
+      "why": "Count the kick, not the snare: a kick on every beat is four-on-the-floor; a kick on 1 and 3 only is a backbeat. Both can put a clap or snare on 2 and 4.",
+      "explanations": [
+        "Four-on-the-floor: the kick lands on every beat (1, 2, 3 and 4), with a clap on 2 and 4 and open hats between the beats.",
+        "A backbeat keeps the kick on 1 and 3 only; here it hits every beat. The clap or snare on 2 and 4 is the backbeat part, but the kick on every beat makes it four-on-the-floor. Trap: the accent on 2 and 4 taken for the whole groove.",
+        "A one-drop leaves beat 1 empty; here the kick lands on it, and on every other beat too. Trap: offbeat bass or chops heard as a reggae feel."
+      ],
+      "id": "ear-rhythm-grooves-13"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the drums. Which groove do they play?",
+      "audio": "_music_e16_gf_02.mp3",
+      "options": [
+        "Backbeat pattern",
+        "One-drop pattern",
+        "Four-on-the-floor"
+      ],
+      "answer": 0,
+      "why": "Tap the beat and listen for the kick on 2 and 4: if it is there, it is four-on-the-floor; if the snare is alone there, it is a backbeat.",
+      "explanations": [
+        "Backbeat: the snare accents 2 and 4 and the kick plays on 1 and 3, with no kick on 2 and 4.",
+        "A one-drop leaves beat 1 empty and drops kick and rim together on 3. Here the kick lands on 1 and the snare on 2 and 4. Trap: a slow tempo heard as reggae.",
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat."
+      ],
+      "id": "ear-rhythm-grooves-14"
+    },
+    {
+      "type": "mcq",
+      "q": "A band plays one repeating drum pattern. What is the groove?",
+      "audio": "_music_e16_gf_03.mp3",
+      "options": [
+        "One-drop pattern",
+        "Four-on-the-floor",
+        "Backbeat pattern"
+      ],
+      "answer": 1,
+      "why": "Count the kick, not the snare: a kick on every beat is four-on-the-floor; a kick on 1 and 3 only is a backbeat. Both can put a clap or snare on 2 and 4.",
+      "explanations": [
+        "A one-drop leaves beat 1 empty; here the kick lands on it, and on every other beat too. Trap: offbeat bass or chops heard as a reggae feel.",
+        "Four-on-the-floor: the kick lands on every beat (1, 2, 3 and 4), with the snare on 2 and 4 and open hats on the offbeats.",
+        "A backbeat keeps the kick on 1 and 3 only; here it hits every beat. The clap or snare on 2 and 4 is the backbeat part, but the kick on every beat makes it four-on-the-floor. Trap: the accent on 2 and 4 taken for the whole groove."
+      ],
+      "id": "ear-rhythm-grooves-15"
+    },
+    {
+      "type": "mcq",
+      "q": "Which groove is this?",
+      "audio": "_music_e16_gf_04.mp3",
+      "options": [
+        "Four-on-the-floor",
+        "Backbeat pattern",
+        "One-drop pattern"
+      ],
+      "answer": 1,
+      "why": "Tap the beat and listen for the kick on 2 and 4: if it is there, it is four-on-the-floor; if the snare is alone there, it is a backbeat.",
+      "explanations": [
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat.",
+        "Backbeat: the snare accents 2 and 4 and the kick plays on 1, 3 and the & of 3, with no kick on 2 and 4.",
+        "A one-drop leaves beat 1 empty and drops kick and rim together on 3. Here the kick lands on 1 and the snare on 2 and 4. Trap: a slow tempo heard as reggae."
+      ],
+      "id": "ear-rhythm-grooves-16"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum pattern repeats. Which groove is it?",
+      "audio": "_music_e16_gf_05.mp3",
+      "options": [
+        "Backbeat pattern",
+        "One-drop pattern",
+        "Four-on-the-floor"
+      ],
+      "answer": 0,
+      "why": "Count the kick, not the snare: a kick on every beat is four-on-the-floor; a kick on 1 and 3 only is a backbeat. Both can put a clap or snare on 2 and 4.",
+      "explanations": [
+        "Backbeat: the snare accents 2 and 4 and the kick plays on 1 and 3, with no kick on 2 and 4.",
+        "A one-drop leaves beat 1 empty and drops kick and rim together on 3. Here the kick lands on 1 and the snare on 2 and 4. Trap: a slow tempo heard as reggae.",
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat."
+      ],
+      "id": "ear-rhythm-grooves-17"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the drums. Which groove do they play?",
+      "audio": "_music_e16_gf_06.mp3",
+      "options": [
+        "One-drop pattern",
+        "Four-on-the-floor",
+        "Backbeat pattern"
+      ],
+      "answer": 1,
+      "why": "Tap the beat and listen for the kick on 2 and 4: if it is there, it is four-on-the-floor; if the snare is alone there, it is a backbeat.",
+      "explanations": [
+        "A one-drop leaves beat 1 empty; here the kick lands on it, and on every other beat too. Trap: offbeat bass or chops heard as a reggae feel.",
+        "Four-on-the-floor: the kick lands on every beat (1, 2, 3 and 4), with no snare, a rim on 2 and 4 and offbeat hats.",
+        "A backbeat keeps the kick on 1 and 3 only; here it hits every beat. The clap or snare on 2 and 4 is the backbeat part, but the kick on every beat makes it four-on-the-floor. Trap: the accent on 2 and 4 taken for the whole groove."
+      ],
+      "id": "ear-rhythm-grooves-18"
+    },
+    {
+      "type": "mcq",
+      "q": "A band plays one repeating drum pattern. What is the groove?",
+      "audio": "_music_e16_gf_07.mp3",
+      "options": [
+        "Four-on-the-floor",
+        "Backbeat pattern",
+        "One-drop pattern"
+      ],
+      "answer": 1,
+      "why": "Count the kick, not the snare: a kick on every beat is four-on-the-floor; a kick on 1 and 3 only is a backbeat. Both can put a clap or snare on 2 and 4.",
+      "explanations": [
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat.",
+        "Backbeat: the clap accents 2 and 4 and the kick plays on 1 and 3, with no kick on 2 and 4.",
+        "A one-drop leaves beat 1 empty and drops kick and rim together on 3. Here the kick lands on 1 and the snare on 2 and 4. Trap: a slow tempo heard as reggae."
+      ],
+      "id": "ear-rhythm-grooves-19"
+    },
+    {
+      "type": "mcq",
+      "q": "Which groove is this?",
+      "audio": "_music_e16_gf_08.mp3",
+      "options": [
+        "Backbeat pattern",
+        "One-drop pattern",
+        "Four-on-the-floor"
+      ],
+      "answer": 2,
+      "why": "Tap the beat and listen for the kick on 2 and 4: if it is there, it is four-on-the-floor; if the snare is alone there, it is a backbeat.",
+      "explanations": [
+        "A backbeat keeps the kick on 1 and 3 only; here it hits every beat. The clap or snare on 2 and 4 is the backbeat part, but the kick on every beat makes it four-on-the-floor. Trap: the accent on 2 and 4 taken for the whole groove.",
+        "A one-drop leaves beat 1 empty; here the kick lands on it, and on every other beat too. Trap: offbeat bass or chops heard as a reggae feel.",
+        "Four-on-the-floor: the kick lands on every beat (1, 2, 3 and 4), with a ride on the eighths and a clap on 2 and 4."
+      ],
+      "id": "ear-rhythm-grooves-20"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum pattern repeats. Which groove is it?",
+      "audio": "_music_e16_gf_09.mp3",
+      "options": [
+        "One-drop pattern",
+        "Four-on-the-floor",
+        "Backbeat pattern"
+      ],
+      "answer": 1,
+      "why": "Count the kick, not the snare: a kick on every beat is four-on-the-floor; a kick on 1 and 3 only is a backbeat. Both can put a clap or snare on 2 and 4.",
+      "explanations": [
+        "A one-drop leaves beat 1 empty; here the kick lands on it, and on every other beat too. Trap: offbeat bass or chops heard as a reggae feel.",
+        "Four-on-the-floor: the kick lands on every beat (1, 2, 3 and 4), with a clap on 2 and 4 and open hats between the beats.",
+        "A backbeat keeps the kick on 1 and 3 only; here it hits every beat. The clap or snare on 2 and 4 is the backbeat part, but the kick on every beat makes it four-on-the-floor. Trap: the accent on 2 and 4 taken for the whole groove."
+      ],
+      "id": "ear-rhythm-grooves-21"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the drums. Which groove do they play?",
+      "audio": "_music_e16_gf_10.mp3",
+      "options": [
+        "Four-on-the-floor",
+        "Backbeat pattern",
+        "One-drop pattern"
+      ],
+      "answer": 1,
+      "why": "Tap the beat and listen for the kick on 2 and 4: if it is there, it is four-on-the-floor; if the snare is alone there, it is a backbeat.",
+      "explanations": [
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat.",
+        "Backbeat: the snare accents 2 and 4 and the kick plays on 1, 3 and the & of 4, with no kick on 2 and 4.",
+        "A one-drop leaves beat 1 empty and drops kick and rim together on 3. Here the kick lands on 1 and the snare on 2 and 4. Trap: a slow tempo heard as reggae."
+      ],
+      "id": "ear-rhythm-grooves-22"
+    },
+    {
+      "type": "mcq",
+      "q": "A band plays one repeating drum pattern. What is the groove?",
+      "audio": "_music_e16_gf_11.mp3",
+      "options": [
+        "Backbeat pattern",
+        "One-drop pattern",
+        "Four-on-the-floor"
+      ],
+      "answer": 0,
+      "why": "Count the kick, not the snare: a kick on every beat is four-on-the-floor; a kick on 1 and 3 only is a backbeat. Both can put a clap or snare on 2 and 4.",
+      "explanations": [
+        "Backbeat: the snare accents 2 and 4 and the kick plays on 1 and 3, with no kick on 2 and 4.",
+        "A one-drop leaves beat 1 empty and drops kick and rim together on 3. Here the kick lands on 1 and the snare on 2 and 4. Trap: a slow tempo heard as reggae.",
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat."
+      ],
+      "id": "ear-rhythm-grooves-23"
+    },
+    {
+      "type": "mcq",
+      "q": "Which groove is this?",
+      "audio": "_music_e16_gf_12.mp3",
+      "options": [
+        "One-drop pattern",
+        "Four-on-the-floor",
+        "Backbeat pattern"
+      ],
+      "answer": 1,
+      "why": "Tap the beat and listen for the kick on 2 and 4: if it is there, it is four-on-the-floor; if the snare is alone there, it is a backbeat.",
+      "explanations": [
+        "A one-drop leaves beat 1 empty; here the kick lands on it, and on every other beat too. Trap: offbeat bass or chops heard as a reggae feel.",
+        "Four-on-the-floor: the kick lands on every beat (1, 2, 3 and 4), with the snare on 2 and 4 and open hats on the offbeats.",
+        "A backbeat keeps the kick on 1 and 3 only; here it hits every beat. The clap or snare on 2 and 4 is the backbeat part, but the kick on every beat makes it four-on-the-floor. Trap: the accent on 2 and 4 taken for the whole groove."
+      ],
+      "id": "ear-rhythm-grooves-24"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum pattern repeats. Which groove is it?",
+      "audio": "_music_e16_gb_01.mp3",
+      "options": [
+        "Breakbeat pattern",
+        "Backbeat pattern",
+        "Four-on-the-floor"
+      ],
+      "answer": 0,
+      "why": "Listen between the beats: kicks off the beat and quiet snare taps make a breakbeat; a backbeat keeps the kick on the beat and the snare clean.",
+      "explanations": [
+        "Breakbeat: kicks on 1, the & of 2, the e of 3 and the a of 3, some off the beat, and quiet snare taps on the a of 2 and the a of 4, around the snare on 2 and 4.",
+        "A plain backbeat keeps the kick on 1 and 3 with a clean snare; here kicks drop between the beats and quiet snare taps sit around 2 and 4. Trap: the snare on 2 and 4 matched, the rest ignored.",
+        "Four-on-the-floor is a kick on every beat; here the kicks fall between the beats. Trap: a busy kick heard as a steady one."
+      ],
+      "id": "ear-rhythm-grooves-25"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the drums. Which groove do they play?",
+      "audio": "_music_e16_gb_02.mp3",
+      "options": [
+        "Backbeat pattern",
+        "Four-on-the-floor",
+        "Breakbeat pattern"
+      ],
+      "answer": 0,
+      "why": "Count the kicks: a backbeat has one on 1 and one on 3. A breakbeat has more, scattered between the beats, with soft snare taps beside the snare.",
+      "explanations": [
+        "Backbeat: the snare accents 2 and 4 and the kick plays on 1 and 3, with no kick on 2 and 4.",
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat.",
+        "A breakbeat has kicks scattered between the beats and quiet snare taps. Here the kick stays on 1 and 3 (with at most one push) and the snare is clean. Trap: an extra kick heard as a break."
+      ],
+      "id": "ear-rhythm-grooves-26"
+    },
+    {
+      "type": "mcq",
+      "q": "A band plays one repeating drum pattern. What is the groove?",
+      "audio": "_music_e16_gb_03.mp3",
+      "options": [
+        "Four-on-the-floor",
+        "Breakbeat pattern",
+        "Backbeat pattern"
+      ],
+      "answer": 1,
+      "why": "Listen between the beats: kicks off the beat and quiet snare taps make a breakbeat; a backbeat keeps the kick on the beat and the snare clean.",
+      "explanations": [
+        "Four-on-the-floor is a kick on every beat; here the kicks fall between the beats. Trap: a busy kick heard as a steady one.",
+        "Breakbeat: kicks on 1, the & of 1, 3 and the a of 3, some off the beat, and quiet snare taps on the & of 2 and the & of 3, around the snare on 2 and 4.",
+        "A plain backbeat keeps the kick on 1 and 3 with a clean snare; here kicks drop between the beats and quiet snare taps sit around 2 and 4. Trap: the snare on 2 and 4 matched, the rest ignored."
+      ],
+      "id": "ear-rhythm-grooves-27"
+    },
+    {
+      "type": "mcq",
+      "q": "Which groove is this?",
+      "audio": "_music_e16_gb_04.mp3",
+      "options": [
+        "Breakbeat pattern",
+        "Backbeat pattern",
+        "Four-on-the-floor"
+      ],
+      "answer": 2,
+      "why": "Count the kicks: a backbeat has one on 1 and one on 3. A breakbeat has more, scattered between the beats, with soft snare taps beside the snare.",
+      "explanations": [
+        "A breakbeat scatters kicks between the beats; here the kick is a steady pulse on every beat. Trap: a busy top (hats, bass) heard as a broken pattern.",
+        "A backbeat keeps the kick on 1 and 3 only; here it hits every beat. The clap or snare on 2 and 4 is the backbeat part, but the kick on every beat makes it four-on-the-floor. Trap: the accent on 2 and 4 taken for the whole groove.",
+        "Four-on-the-floor: the kick lands on every beat (1, 2, 3 and 4), with no snare, a rim on 2 and 4 and offbeat hats."
+      ],
+      "id": "ear-rhythm-grooves-28"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum pattern repeats. Which groove is it?",
+      "audio": "_music_e16_gb_05.mp3",
+      "options": [
+        "Backbeat pattern",
+        "Four-on-the-floor",
+        "Breakbeat pattern"
+      ],
+      "answer": 2,
+      "why": "Listen between the beats: kicks off the beat and quiet snare taps make a breakbeat; a backbeat keeps the kick on the beat and the snare clean.",
+      "explanations": [
+        "A plain backbeat keeps the kick on 1 and 3 with a clean snare; here kicks drop between the beats and quiet snare taps sit around 2 and 4. Trap: the snare on 2 and 4 matched, the rest ignored.",
+        "Four-on-the-floor is a kick on every beat; here the kicks fall between the beats. Trap: a busy kick heard as a steady one.",
+        "Breakbeat: in the first of its two bars, kicks on 1, the a of 1, the & of 2 and the & of 3, some off the beat, and quiet snare taps on the a of 2 and the e of 3, around the snare on 2 and 4."
+      ],
+      "id": "ear-rhythm-grooves-29"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the drums. Which groove do they play?",
+      "audio": "_music_e16_gb_06.mp3",
+      "options": [
+        "Four-on-the-floor",
+        "Breakbeat pattern",
+        "Backbeat pattern"
+      ],
+      "answer": 2,
+      "why": "Count the kicks: a backbeat has one on 1 and one on 3. A breakbeat has more, scattered between the beats, with soft snare taps beside the snare.",
+      "explanations": [
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat.",
+        "A breakbeat has kicks scattered between the beats and quiet snare taps. Here the kick stays on 1 and 3 (with at most one push) and the snare is clean. Trap: an extra kick heard as a break.",
+        "Backbeat: the snare accents 2 and 4 and the kick plays on 1, 3 and the & of 3, with no kick on 2 and 4."
+      ],
+      "id": "ear-rhythm-grooves-30"
+    },
+    {
+      "type": "mcq",
+      "q": "A band plays one repeating drum pattern. What is the groove?",
+      "audio": "_music_e16_gb_07.mp3",
+      "options": [
+        "Breakbeat pattern",
+        "Backbeat pattern",
+        "Four-on-the-floor"
+      ],
+      "answer": 0,
+      "why": "Listen between the beats: kicks off the beat and quiet snare taps make a breakbeat; a backbeat keeps the kick on the beat and the snare clean.",
+      "explanations": [
+        "Breakbeat: kicks on 1, the a of 1, the e of 2, the & of 3 and the e of 4, some off the beat, and quiet snare taps on the a of 2, the & of 3 and the & of 4, around the snare on 2 and 4.",
+        "A plain backbeat keeps the kick on 1 and 3 with a clean snare; here kicks drop between the beats and quiet snare taps sit around 2 and 4. Trap: the snare on 2 and 4 matched, the rest ignored.",
+        "Four-on-the-floor is a kick on every beat; here the kicks fall between the beats. Trap: a busy kick heard as a steady one."
+      ],
+      "id": "ear-rhythm-grooves-31"
+    },
+    {
+      "type": "mcq",
+      "q": "Which groove is this?",
+      "audio": "_music_e16_gb_08.mp3",
+      "options": [
+        "Backbeat pattern",
+        "Four-on-the-floor",
+        "Breakbeat pattern"
+      ],
+      "answer": 0,
+      "why": "Count the kicks: a backbeat has one on 1 and one on 3. A breakbeat has more, scattered between the beats, with soft snare taps beside the snare.",
+      "explanations": [
+        "Backbeat: the clap accents 2 and 4 and the kick plays on 1 and 3, with no kick on 2 and 4.",
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat.",
+        "A breakbeat has kicks scattered between the beats and quiet snare taps. Here the kick stays on 1 and 3 (with at most one push) and the snare is clean. Trap: an extra kick heard as a break."
+      ],
+      "id": "ear-rhythm-grooves-32"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum pattern repeats. Which groove is it?",
+      "audio": "_music_e16_gb_09.mp3",
+      "options": [
+        "Four-on-the-floor",
+        "Breakbeat pattern",
+        "Backbeat pattern"
+      ],
+      "answer": 1,
+      "why": "Listen between the beats: kicks off the beat and quiet snare taps make a breakbeat; a backbeat keeps the kick on the beat and the snare clean.",
+      "explanations": [
+        "Four-on-the-floor is a kick on every beat; here the kicks fall between the beats. Trap: a busy kick heard as a steady one.",
+        "Breakbeat: kicks on 1, the & of 1, the & of 2, 4 and the & of 4, some off the beat, and quiet snare taps on the a of 2, the e of 3 and the a of 4, around the snare on 2 and 4.",
+        "A plain backbeat keeps the kick on 1 and 3 with a clean snare; here kicks drop between the beats and quiet snare taps sit around 2 and 4. Trap: the snare on 2 and 4 matched, the rest ignored."
+      ],
+      "id": "ear-rhythm-grooves-33"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the drums. Which groove do they play?",
+      "audio": "_music_e16_gb_10.mp3",
+      "options": [
+        "Breakbeat pattern",
+        "Backbeat pattern",
+        "Four-on-the-floor"
+      ],
+      "answer": 2,
+      "why": "Count the kicks: a backbeat has one on 1 and one on 3. A breakbeat has more, scattered between the beats, with soft snare taps beside the snare.",
+      "explanations": [
+        "A breakbeat scatters kicks between the beats; here the kick is a steady pulse on every beat. Trap: a busy top (hats, bass) heard as a broken pattern.",
+        "A backbeat keeps the kick on 1 and 3 only; here it hits every beat. The clap or snare on 2 and 4 is the backbeat part, but the kick on every beat makes it four-on-the-floor. Trap: the accent on 2 and 4 taken for the whole groove.",
+        "Four-on-the-floor: the kick lands on every beat (1, 2, 3 and 4), with a ride on the eighths and a clap on 2 and 4."
+      ],
+      "id": "ear-rhythm-grooves-34"
+    },
+    {
+      "type": "mcq",
+      "q": "A band plays one repeating drum pattern. What is the groove?",
+      "audio": "_music_e16_gb_11.mp3",
+      "options": [
+        "Backbeat pattern",
+        "Four-on-the-floor",
+        "Breakbeat pattern"
+      ],
+      "answer": 2,
+      "why": "Listen between the beats: kicks off the beat and quiet snare taps make a breakbeat; a backbeat keeps the kick on the beat and the snare clean.",
+      "explanations": [
+        "A plain backbeat keeps the kick on 1 and 3 with a clean snare; here kicks drop between the beats and quiet snare taps sit around 2 and 4. Trap: the snare on 2 and 4 matched, the rest ignored.",
+        "Four-on-the-floor is a kick on every beat; here the kicks fall between the beats. Trap: a busy kick heard as a steady one.",
+        "Breakbeat: kicks on 1, the & of 2, the e of 3 and the a of 3, some off the beat, and quiet snare taps on the a of 2 and the a of 4, around the snare on 2 and 4."
+      ],
+      "id": "ear-rhythm-grooves-35"
+    },
+    {
+      "type": "mcq",
+      "q": "Which groove is this?",
+      "audio": "_music_e16_gb_12.mp3",
+      "options": [
+        "Four-on-the-floor",
+        "Breakbeat pattern",
+        "Backbeat pattern"
+      ],
+      "answer": 2,
+      "why": "Count the kicks: a backbeat has one on 1 and one on 3. A breakbeat has more, scattered between the beats, with soft snare taps beside the snare.",
+      "explanations": [
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat.",
+        "A breakbeat has kicks scattered between the beats and quiet snare taps. Here the kick stays on 1 and 3 (with at most one push) and the snare is clean. Trap: an extra kick heard as a break.",
+        "Backbeat: the snare accents 2 and 4 and the kick plays on 1, 3 and the & of 4, with no kick on 2 and 4."
+      ],
+      "id": "ear-rhythm-grooves-36"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum pattern repeats. Which groove is it?",
+      "audio": "_music_e16_go_01.mp3",
+      "options": [
+        "One-drop pattern",
+        "Backbeat pattern",
+        "Four-on-the-floor"
+      ],
+      "answer": 0,
+      "why": "Listen for beat 1: if the bar's first beat is empty and kick and rim land together on 3, it is a one-drop; a backbeat starts with a kick on 1.",
+      "explanations": [
+        "One-drop: beat 1 is empty and the kick and rim land together on beat 3, with guitar chops on the offbeats.",
+        "A backbeat has a kick on 1 and a snare on 2 and 4; here beats 1, 2 and 4 carry no kick or snare and kick and rim land together on 3. Trap: the rim on 3 heard as a snare backbeat.",
+        "Four-on-the-floor has four kicks a bar; here there is one, on beat 3. Trap: offbeat chops heard as a pulse."
+      ],
+      "id": "ear-rhythm-grooves-37"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the drums. Which groove do they play?",
+      "audio": "_music_e16_go_02.mp3",
+      "options": [
+        "Backbeat pattern",
+        "Four-on-the-floor",
+        "One-drop pattern"
+      ],
+      "answer": 0,
+      "why": "Count to four and find the kick. Once per bar on 3 is a one-drop; on 1 and 3 with snare on 2 and 4 is a backbeat; on every beat is four-on-the-floor.",
+      "explanations": [
+        "Backbeat: the snare accents 2 and 4 and the kick plays on 1 and 3, with no kick on 2 and 4. The offbeat guitar chops are borrowed from reggae; the kick count decides.",
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat.",
+        "A one-drop leaves beat 1 empty and drops kick and rim together on 3. Here the kick lands on 1 and the snare on 2 and 4. Trap: offbeat chops heard as a reggae feel."
+      ],
+      "id": "ear-rhythm-grooves-38"
+    },
+    {
+      "type": "mcq",
+      "q": "A band plays one repeating drum pattern. What is the groove?",
+      "audio": "_music_e16_go_03.mp3",
+      "options": [
+        "Four-on-the-floor",
+        "One-drop pattern",
+        "Backbeat pattern"
+      ],
+      "answer": 1,
+      "why": "Listen for beat 1: if the bar's first beat is empty and kick and rim land together on 3, it is a one-drop; a backbeat starts with a kick on 1.",
+      "explanations": [
+        "Four-on-the-floor has four kicks a bar; here there is one, on beat 3. Trap: offbeat chops heard as a pulse.",
+        "One-drop: beat 1 is empty and the kick and rim land together on beat 3, with organ chops on the offbeats.",
+        "A backbeat has a kick on 1 and a snare on 2 and 4; here beats 1, 2 and 4 carry no kick or snare and kick and rim land together on 3. Trap: the rim on 3 heard as a snare backbeat."
+      ],
+      "id": "ear-rhythm-grooves-39"
+    },
+    {
+      "type": "mcq",
+      "q": "Which groove is this?",
+      "audio": "_music_e16_go_04.mp3",
+      "options": [
+        "One-drop pattern",
+        "Backbeat pattern",
+        "Four-on-the-floor"
+      ],
+      "answer": 2,
+      "why": "Count to four and find the kick. Once per bar on 3 is a one-drop; on 1 and 3 with snare on 2 and 4 is a backbeat; on every beat is four-on-the-floor.",
+      "explanations": [
+        "A one-drop leaves beat 1 empty; here the kick lands on it, and on every other beat too. Trap: offbeat bass or chops heard as a reggae feel.",
+        "A backbeat keeps the kick on 1 and 3 only; here it hits every beat. The clap or snare on 2 and 4 is the backbeat part, but the kick on every beat makes it four-on-the-floor. Trap: the accent on 2 and 4 taken for the whole groove.",
+        "Four-on-the-floor: the kick lands on every beat (1, 2, 3 and 4), with a clap on 2 and 4 and open hats between the beats. The offbeat organ chops are borrowed from reggae; the kick count decides."
+      ],
+      "id": "ear-rhythm-grooves-40"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum pattern repeats. Which groove is it?",
+      "audio": "_music_e16_go_05.mp3",
+      "options": [
+        "Backbeat pattern",
+        "Four-on-the-floor",
+        "One-drop pattern"
+      ],
+      "answer": 2,
+      "why": "Listen for beat 1: if the bar's first beat is empty and kick and rim land together on 3, it is a one-drop; a backbeat starts with a kick on 1.",
+      "explanations": [
+        "A backbeat has a kick on 1 and a snare on 2 and 4; here beats 1, 2 and 4 carry no kick or snare and kick and rim land together on 3. Trap: the rim on 3 heard as a snare backbeat.",
+        "Four-on-the-floor has four kicks a bar; here there is one, on beat 3. Trap: offbeat chops heard as a pulse.",
+        "One-drop: beat 1 is empty and the kick and rim land together on beat 3, with piano chops on the offbeats."
+      ],
+      "id": "ear-rhythm-grooves-41"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the drums. Which groove do they play?",
+      "audio": "_music_e16_go_06.mp3",
+      "options": [
+        "Four-on-the-floor",
+        "One-drop pattern",
+        "Backbeat pattern"
+      ],
+      "answer": 2,
+      "why": "Count to four and find the kick. Once per bar on 3 is a one-drop; on 1 and 3 with snare on 2 and 4 is a backbeat; on every beat is four-on-the-floor.",
+      "explanations": [
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat.",
+        "A one-drop leaves beat 1 empty and drops kick and rim together on 3. Here the kick lands on 1 and the snare on 2 and 4. Trap: a slow tempo heard as reggae.",
+        "Backbeat: the snare accents 2 and 4 and the kick plays on 1 and 3, with no kick on 2 and 4."
+      ],
+      "id": "ear-rhythm-grooves-42"
+    },
+    {
+      "type": "mcq",
+      "q": "A band plays one repeating drum pattern. What is the groove?",
+      "audio": "_music_e16_go_07.mp3",
+      "options": [
+        "One-drop pattern",
+        "Backbeat pattern",
+        "Four-on-the-floor"
+      ],
+      "answer": 0,
+      "why": "Listen for beat 1: if the bar's first beat is empty and kick and rim land together on 3, it is a one-drop; a backbeat starts with a kick on 1.",
+      "explanations": [
+        "One-drop: beat 1 is empty and the kick and rim land together on beat 3, with guitar chops on the offbeats.",
+        "A backbeat has a kick on 1 and a snare on 2 and 4; here beats 1, 2 and 4 carry no kick or snare and kick and rim land together on 3. Trap: the rim on 3 heard as a snare backbeat.",
+        "Four-on-the-floor has four kicks a bar; here there is one, on beat 3. Trap: offbeat chops heard as a pulse."
+      ],
+      "id": "ear-rhythm-grooves-43"
+    },
+    {
+      "type": "mcq",
+      "q": "Which groove is this?",
+      "audio": "_music_e16_go_08.mp3",
+      "options": [
+        "Backbeat pattern",
+        "Four-on-the-floor",
+        "One-drop pattern"
+      ],
+      "answer": 0,
+      "why": "Count to four and find the kick. Once per bar on 3 is a one-drop; on 1 and 3 with snare on 2 and 4 is a backbeat; on every beat is four-on-the-floor.",
+      "explanations": [
+        "Backbeat: the clap accents 2 and 4 and the kick plays on 1 and 3, with no kick on 2 and 4. The offbeat piano chops are borrowed from reggae; the kick count decides.",
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat.",
+        "A one-drop leaves beat 1 empty and drops kick and rim together on 3. Here the kick lands on 1 and the snare on 2 and 4. Trap: offbeat chops heard as a reggae feel."
+      ],
+      "id": "ear-rhythm-grooves-44"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum pattern repeats. Which groove is it?",
+      "audio": "_music_e16_go_09.mp3",
+      "options": [
+        "Four-on-the-floor",
+        "One-drop pattern",
+        "Backbeat pattern"
+      ],
+      "answer": 1,
+      "why": "Listen for beat 1: if the bar's first beat is empty and kick and rim land together on 3, it is a one-drop; a backbeat starts with a kick on 1.",
+      "explanations": [
+        "Four-on-the-floor has four kicks a bar; here there is one, on beat 3. Trap: offbeat chops heard as a pulse.",
+        "One-drop: beat 1 is empty and the kick and rim land together on beat 3, with organ chops on the offbeats.",
+        "A backbeat has a kick on 1 and a snare on 2 and 4; here beats 1, 2 and 4 carry no kick or snare and kick and rim land together on 3. Trap: the rim on 3 heard as a snare backbeat."
+      ],
+      "id": "ear-rhythm-grooves-45"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the drums. Which groove do they play?",
+      "audio": "_music_e16_go_10.mp3",
+      "options": [
+        "One-drop pattern",
+        "Backbeat pattern",
+        "Four-on-the-floor"
+      ],
+      "answer": 2,
+      "why": "Count to four and find the kick. Once per bar on 3 is a one-drop; on 1 and 3 with snare on 2 and 4 is a backbeat; on every beat is four-on-the-floor.",
+      "explanations": [
+        "A one-drop leaves beat 1 empty; here the kick lands on it, and on every other beat too. Trap: offbeat bass or chops heard as a reggae feel.",
+        "A backbeat keeps the kick on 1 and 3 only; here it hits every beat. The clap or snare on 2 and 4 is the backbeat part, but the kick on every beat makes it four-on-the-floor. Trap: the accent on 2 and 4 taken for the whole groove.",
+        "Four-on-the-floor: the kick lands on every beat (1, 2, 3 and 4), with the snare on 2 and 4 and open hats on the offbeats."
+      ],
+      "id": "ear-rhythm-grooves-46"
+    },
+    {
+      "type": "mcq",
+      "q": "A band plays one repeating drum pattern. What is the groove?",
+      "audio": "_music_e16_go_11.mp3",
+      "options": [
+        "Backbeat pattern",
+        "Four-on-the-floor",
+        "One-drop pattern"
+      ],
+      "answer": 2,
+      "why": "Listen for beat 1: if the bar's first beat is empty and kick and rim land together on 3, it is a one-drop; a backbeat starts with a kick on 1.",
+      "explanations": [
+        "A backbeat has a kick on 1 and a snare on 2 and 4; here beats 1, 2 and 4 carry no kick or snare and kick and rim land together on 3. Trap: the rim on 3 heard as a snare backbeat.",
+        "Four-on-the-floor has four kicks a bar; here there is one, on beat 3. Trap: offbeat chops heard as a pulse.",
+        "One-drop: beat 1 is empty and the kick and rim land together on beat 3, with piano chops on the offbeats."
+      ],
+      "id": "ear-rhythm-grooves-47"
+    },
+    {
+      "type": "mcq",
+      "q": "Which groove is this?",
+      "audio": "_music_e16_go_12.mp3",
+      "options": [
+        "Four-on-the-floor",
+        "One-drop pattern",
+        "Backbeat pattern"
+      ],
+      "answer": 2,
+      "why": "Count to four and find the kick. Once per bar on 3 is a one-drop; on 1 and 3 with snare on 2 and 4 is a backbeat; on every beat is four-on-the-floor.",
+      "explanations": [
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat.",
+        "A one-drop leaves beat 1 empty and drops kick and rim together on 3. Here the kick lands on 1 and the snare on 2 and 4. Trap: offbeat chops heard as a reggae feel.",
+        "Backbeat: the snare accents 2 and 4 and the kick plays on 1, 3 and the & of 4, with no kick on 2 and 4. The offbeat guitar chops are borrowed from reggae; the kick count decides."
+      ],
+      "id": "ear-rhythm-grooves-48"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum pattern repeats. Which groove is it?",
+      "audio": "_music_e16_gs_01.mp3",
+      "options": [
+        "Shuffle",
+        "Straight backbeat",
+        "Four-on-the-floor"
+      ],
+      "answer": 0,
+      "why": "Listen to the hat pairs: even is straight, long-short is a shuffle. Kick and snare sit on the beats either way.",
+      "explanations": [
+        "Shuffle: kick on 1 and 3 and snare on 2 and 4, but the hat eighths are paired long, short, a triplet feel.",
+        "A straight backbeat plays the same kick and snare with even eighths; here the second hat of each pair arrives late. Trap: the kick and snare matched, the hat spacing ignored.",
+        "Four-on-the-floor needs a kick on every beat; here the kick sits on 1 and 3 and the snare on 2 and 4. Trap: swung hats heard as a driving pulse."
+      ],
+      "id": "ear-rhythm-grooves-49"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the drums. Which groove do they play?",
+      "audio": "_music_e16_gs_02.mp3",
+      "options": [
+        "Straight backbeat",
+        "Four-on-the-floor",
+        "Shuffle"
+      ],
+      "answer": 0,
+      "why": "Ignore kick and snare, which match. The hat decides: halfway between the beats is straight, two thirds of the way is a shuffle.",
+      "explanations": [
+        "Straight backbeat: kick on 1 and 3, snare on 2 and 4, and even eighth notes on the hat.",
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat.",
+        "A shuffle plays its hi-hat pairs long, short; here the hat eighths are even. Trap: a busy hat heard as swing."
+      ],
+      "id": "ear-rhythm-grooves-50"
+    },
+    {
+      "type": "mcq",
+      "q": "A band plays one repeating drum pattern. What is the groove?",
+      "audio": "_music_e16_gs_03.mp3",
+      "options": [
+        "Four-on-the-floor",
+        "Shuffle",
+        "Straight backbeat"
+      ],
+      "answer": 1,
+      "why": "Listen to the hat pairs: even is straight, long-short is a shuffle. Kick and snare sit on the beats either way.",
+      "explanations": [
+        "Four-on-the-floor needs a kick on every beat; here the kick sits on 1 and 3 and the snare on 2 and 4. Trap: swung hats heard as a driving pulse.",
+        "Shuffle: kick on 1 and 3 and snare on 2 and 4, but the hat eighths are paired long, short, a triplet feel.",
+        "A straight backbeat plays the same kick and snare with even eighths; here the second hat of each pair arrives late. Trap: the kick and snare matched, the hat spacing ignored."
+      ],
+      "id": "ear-rhythm-grooves-51"
+    },
+    {
+      "type": "mcq",
+      "q": "Which groove is this?",
+      "audio": "_music_e16_gs_04.mp3",
+      "options": [
+        "Shuffle",
+        "Straight backbeat",
+        "Four-on-the-floor"
+      ],
+      "answer": 1,
+      "why": "Ignore kick and snare, which match. The hat decides: halfway between the beats is straight, two thirds of the way is a shuffle.",
+      "explanations": [
+        "A shuffle plays its hi-hat pairs long, short; here the hat eighths are even. Trap: a busy hat heard as swing.",
+        "Straight backbeat: kick on 1 and 3, snare on 2 and 4, and even eighth notes on the hat.",
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat."
+      ],
+      "id": "ear-rhythm-grooves-52"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum pattern repeats. Which groove is it?",
+      "audio": "_music_e16_gs_05.mp3",
+      "options": [
+        "Straight backbeat",
+        "Four-on-the-floor",
+        "Shuffle"
+      ],
+      "answer": 0,
+      "why": "Listen to the hat pairs: even is straight, long-short is a shuffle. Kick and snare sit on the beats either way.",
+      "explanations": [
+        "Straight backbeat: kick on 1 and 3, snare on 2 and 4, and even eighth notes on the hat.",
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat.",
+        "A shuffle plays its hi-hat pairs long, short; here the hat eighths are even. Trap: a busy hat heard as swing."
+      ],
+      "id": "ear-rhythm-grooves-53"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the drums. Which groove do they play?",
+      "audio": "_music_e16_gs_06.mp3",
+      "options": [
+        "Four-on-the-floor",
+        "Shuffle",
+        "Straight backbeat"
+      ],
+      "answer": 1,
+      "why": "Ignore kick and snare, which match. The hat decides: halfway between the beats is straight, two thirds of the way is a shuffle.",
+      "explanations": [
+        "Four-on-the-floor needs a kick on every beat; here the kick sits on 1 and 3 and the snare on 2 and 4. Trap: swung hats heard as a driving pulse.",
+        "Shuffle: kick on 1 and 3 and snare on 2 and 4, but the hat eighths are paired long, short, a triplet feel.",
+        "A straight backbeat plays the same kick and snare with even eighths; here the second hat of each pair arrives late. Trap: the kick and snare matched, the hat spacing ignored."
+      ],
+      "id": "ear-rhythm-grooves-54"
+    },
+    {
+      "type": "mcq",
+      "q": "A band plays one repeating drum pattern. What is the groove?",
+      "audio": "_music_e16_gs_07.mp3",
+      "options": [
+        "Shuffle",
+        "Straight backbeat",
+        "Four-on-the-floor"
+      ],
+      "answer": 0,
+      "why": "Listen to the hat pairs: even is straight, long-short is a shuffle. Kick and snare sit on the beats either way.",
+      "explanations": [
+        "Shuffle: kick on 1 and 3 and snare on 2 and 4, but the hat eighths are paired long, short, a triplet feel.",
+        "A straight backbeat plays the same kick and snare with even eighths; here the second hat of each pair arrives late. Trap: the kick and snare matched, the hat spacing ignored.",
+        "Four-on-the-floor needs a kick on every beat; here the kick sits on 1 and 3 and the snare on 2 and 4. Trap: swung hats heard as a driving pulse."
+      ],
+      "id": "ear-rhythm-grooves-55"
+    },
+    {
+      "type": "mcq",
+      "q": "Which groove is this?",
+      "audio": "_music_e16_gs_08.mp3",
+      "options": [
+        "Straight backbeat",
+        "Four-on-the-floor",
+        "Shuffle"
+      ],
+      "answer": 0,
+      "why": "Ignore kick and snare, which match. The hat decides: halfway between the beats is straight, two thirds of the way is a shuffle.",
+      "explanations": [
+        "Straight backbeat: kick on 1 and 3, snare on 2 and 4, and even eighth notes on the hat.",
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat.",
+        "A shuffle plays its hi-hat pairs long, short; here the hat eighths are even. Trap: a busy hat heard as swing."
+      ],
+      "id": "ear-rhythm-grooves-56"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum pattern repeats. Which groove is it?",
+      "audio": "_music_e16_gs_09.mp3",
+      "options": [
+        "Four-on-the-floor",
+        "Shuffle",
+        "Straight backbeat"
+      ],
+      "answer": 2,
+      "why": "Listen to the hat pairs: even is straight, long-short is a shuffle. Kick and snare sit on the beats either way.",
+      "explanations": [
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat.",
+        "A shuffle plays its hi-hat pairs long, short; here the hat eighths are even. Trap: a busy hat heard as swing.",
+        "Straight backbeat: kick on 1 and 3, snare on 2 and 4, and even eighth notes on the hat."
+      ],
+      "id": "ear-rhythm-grooves-57"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the drums. Which groove do they play?",
+      "audio": "_music_e16_gs_10.mp3",
+      "options": [
+        "Shuffle",
+        "Straight backbeat",
+        "Four-on-the-floor"
+      ],
+      "answer": 0,
+      "why": "Ignore kick and snare, which match. The hat decides: halfway between the beats is straight, two thirds of the way is a shuffle.",
+      "explanations": [
+        "Shuffle: kick on 1 and 3 and snare on 2 and 4, but the hat eighths are paired long, short, a triplet feel.",
+        "A straight backbeat plays the same kick and snare with even eighths; here the second hat of each pair arrives late. Trap: the kick and snare matched, the hat spacing ignored.",
+        "Four-on-the-floor needs a kick on every beat; here the kick sits on 1 and 3 and the snare on 2 and 4. Trap: swung hats heard as a driving pulse."
+      ],
+      "id": "ear-rhythm-grooves-58"
+    },
+    {
+      "type": "mcq",
+      "q": "A band plays one repeating drum pattern. What is the groove?",
+      "audio": "_music_e16_gs_11.mp3",
+      "options": [
+        "Straight backbeat",
+        "Four-on-the-floor",
+        "Shuffle"
+      ],
+      "answer": 2,
+      "why": "Listen to the hat pairs: even is straight, long-short is a shuffle. Kick and snare sit on the beats either way.",
+      "explanations": [
+        "A straight backbeat plays the same kick and snare with even eighths; here the second hat of each pair arrives late. Trap: the kick and snare matched, the hat spacing ignored.",
+        "Four-on-the-floor needs a kick on every beat; here the kick sits on 1 and 3 and the snare on 2 and 4. Trap: swung hats heard as a driving pulse.",
+        "Shuffle: kick on 1 and 3 and snare on 2 and 4, but the hat eighths are paired long, short, a triplet feel."
+      ],
+      "id": "ear-rhythm-grooves-59"
+    },
+    {
+      "type": "mcq",
+      "q": "Which groove is this?",
+      "audio": "_music_e16_gs_12.mp3",
+      "options": [
+        "Four-on-the-floor",
+        "Shuffle",
+        "Straight backbeat"
+      ],
+      "answer": 2,
+      "why": "Ignore kick and snare, which match. The hat decides: halfway between the beats is straight, two thirds of the way is a shuffle.",
+      "explanations": [
+        "Four-on-the-floor needs a kick on all four beats; here beats 2 and 4 belong to the snare and the kick sits on 1 and 3. Trap: a steady pulse heard as a kick on every beat.",
+        "A shuffle plays its hi-hat pairs long, short; here the hat eighths are even. Trap: a busy hat heard as swing.",
+        "Straight backbeat: kick on 1 and 3, snare on 2 and 4, and even eighth notes on the hat."
+      ],
+      "id": "ear-rhythm-grooves-60"
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "format": "text/1",
+  "sources": [
+    "epc_dict_three"
+  ],
+  "mistake": "The tonic reference is part of the requested progression.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating dictate three primary chords. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "qa",
+      "q": "A low note names home in a major key, then three different chords play. Write the Roman numerals in the order heard.",
+      "audio": {
+        "notes": [
+          [
+            -12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
+      },
+      "why": "The bass names each chord: degree 1 is I, 4 is IV, 5 is V. Write the three degrees in order, then convert.",
+      "id": "ear-dictation-three-1",
+      "a": "I → IV → V"
+    },
+    {
+      "type": "qa",
+      "q": "A low note names home in a major key, then three different chords play. Write the Roman numerals in the order heard.",
+      "audio": {
+        "notes": [
+          [
+            -12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.15
+      },
+      "why": "The bass names each chord: degree 1 is I, 4 is IV, 5 is V. Write the three degrees in order, then convert.",
+      "id": "ear-dictation-three-2",
+      "a": "IV → I → V"
+    },
+    {
+      "type": "qa",
+      "q": "A low note names home in a major key, then three different chords play. Write the Roman numerals in the order heard.",
+      "audio": {
+        "notes": [
+          [
+            -12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.12
+      },
+      "why": "The bass names each chord: degree 1 is I, 4 is IV, 5 is V. Write the three degrees in order, then convert.",
+      "id": "ear-dictation-three-3",
+      "a": "V → I → IV"
+    },
+    {
+      "type": "mcq",
+      "q": "A low note names home in a major key, then three chords follow. Which Roman numerals did those chords play?",
+      "audio": {
+        "notes": [
+          [
+            -12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
+      },
+      "options": [
+        "IV–V–I",
+        "IV–I–I",
+        "IV–I–V",
+        "I–IV–V"
+      ],
+      "answer": 2,
+      "why": "Follow the bass: it names each chord's root. Where two options differ, the bass at that position decides.",
+      "explanations": [
+        "IV–V–I would have V (bass on 5) as chord 2; the chord played there is I (bass on 1). Same chords in a different order.",
+        "IV–I–I would have I (bass on 1) as chord 3; the chord played there is V (bass on 5).",
+        "IV–I–V: bass on degrees 4, 1, 5, matching the bass heard.",
+        "I–IV–V would have I (bass on 1) as chord 1; the chord played there is IV (bass on 4). Same chords in a different order."
+      ],
+      "id": "ear-dictation-three-4"
+    },
+    {
+      "type": "mcq",
+      "q": "A low note names home in a major key, then three chords follow. Which Roman numerals did those chords play?",
+      "audio": {
+        "notes": [
+          [
+            -12
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.15
+      },
+      "options": [
+        "V–I–IV",
+        "V–IV–I",
+        "IV–I–IV",
+        "I–V–IV"
+      ],
+      "answer": 0,
+      "why": "Follow the bass: it names each chord's root. Where two options differ, the bass at that position decides.",
+      "explanations": [
+        "V–I–IV: bass on degrees 5, 1, 4, matching the bass heard.",
+        "V–IV–I would have IV (bass on 4) as chord 2; the chord played there is I (bass on 1). Same chords in a different order.",
+        "IV–I–IV would have IV (bass on 4) as chord 1; the chord played there is V (bass on 5). It starts on a different chord.",
+        "I–V–IV would have I (bass on 1) as chord 1; the chord played there is V (bass on 5). Same chords in a different order."
+      ],
+      "id": "ear-dictation-three-5"
+    },
+    {
+      "type": "mcq",
+      "q": "A low note names home in a major key, then three chords follow. Which Roman numerals did those chords play?",
+      "audio": {
+        "notes": [
+          [
+            -12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.12
+      },
+      "options": [
+        "IV–I–V",
+        "I–V–IV",
+        "I–V–V",
+        "I–IV–V"
+      ],
+      "answer": 3,
+      "why": "Follow the bass: it names each chord's root. Where two options differ, the bass at that position decides.",
+      "explanations": [
+        "IV–I–V would have IV (bass on 4) as chord 1; the chord played there is I (bass on 1). Same chords in a different order.",
+        "I–V–IV would have V (bass on 5) as chord 2; the chord played there is IV (bass on 4). Same chords in a different order.",
+        "I–V–V would have V (bass on 5) as chord 2; the chord played there is IV (bass on 4).",
+        "I–IV–V: bass on degrees 1, 4, 5, matching the bass heard."
+      ],
+      "id": "ear-dictation-three-6"
+    }
+  ]
+}

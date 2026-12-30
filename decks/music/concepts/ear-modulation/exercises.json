@@ -1,0 +1,3096 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ebm_mod_same_or_new",
+    "ebm_mod_lift_loop",
+    "ebm_mod_up_step"
+  ],
+  "mistake": "Every unexpected pitch is a key change.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear a changed tonal centre. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -10,
+            2,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "Same key",
+        "New key, home note higher",
+        "New key, home note lower"
+      ],
+      "answer": 0,
+      "why": "Find the chord that feels like rest at the end of each phrase. If the second phrase rests on a different note, the key has moved, and a higher or lower resting note tells you which way.",
+      "explanations": [
+        "The second phrase rests on the same home note as the first: the key has not changed.",
+        "The home note stays put, so there is no new key. A new progression on the same home note is not a key change.",
+        "The home note stays put, so there is no new key. A new progression on the same home note is not a key change."
+      ],
+      "id": "ear-modulation-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -5,
+            7,
+            11,
+            14
+          ],
+          [
+            4,
+            7,
+            11,
+            16
+          ],
+          [
+            0,
+            7,
+            12,
+            16
+          ],
+          [
+            -5,
+            7,
+            11,
+            14
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "Same key",
+        "New key, home note lower",
+        "New key, home note higher"
+      ],
+      "answer": 2,
+      "why": "Find the chord that feels like rest at the end of each phrase. If the second phrase rests on a different note, the key has moved, and a higher or lower resting note tells you which way.",
+      "explanations": [
+        "The home note moves up 7 semitones, so the key did change.",
+        "The home note moves up 7 semitones, not down: the key changed, but the other way.",
+        "The second phrase rests on a home note 7 semitones higher: the key has changed."
+      ],
+      "id": "ear-modulation-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -10,
+            2,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -17,
+            -5,
+            -1,
+            2
+          ],
+          [
+            -8,
+            -5,
+            -1,
+            4
+          ],
+          [
+            -10,
+            -6,
+            -3,
+            2
+          ],
+          [
+            -17,
+            -5,
+            -1,
+            2
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "F4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "Same key",
+        "New key, home note lower",
+        "New key, home note higher"
+      ],
+      "answer": 1,
+      "why": "Find the chord that feels like rest at the end of each phrase. If the second phrase rests on a different note, the key has moved, and a higher or lower resting note tells you which way.",
+      "explanations": [
+        "The home note moves down 5 semitones, so the key did change.",
+        "The second phrase rests on a home note 5 semitones lower: the key has changed.",
+        "The home note moves down 5 semitones, not up: the key changed, but the other way."
+      ],
+      "id": "ear-modulation-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "Same key",
+        "New key, home note higher",
+        "New key, home note lower"
+      ],
+      "answer": 0,
+      "why": "Find the chord that feels like rest at the end of each phrase. If the second phrase rests on a different note, the key has moved, and a higher or lower resting note tells you which way.",
+      "explanations": [
+        "The second phrase rests on the same home note as the first: the key has not changed.",
+        "The home note stays put, so there is no new key. A new progression on the same home note is not a key change.",
+        "The home note stays put, so there is no new key. A new progression on the same home note is not a key change."
+      ],
+      "id": "ear-modulation-4"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            2,
+            5,
+            9,
+            14
+          ],
+          [
+            -2,
+            5,
+            10,
+            14
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "New key, home note higher",
+        "Same key",
+        "New key, home note lower"
+      ],
+      "answer": 0,
+      "why": "Find the chord that feels like rest at the end of each phrase. If the second phrase rests on a different note, the key has moved, and a higher or lower resting note tells you which way.",
+      "explanations": [
+        "The second phrase rests on a home note 5 semitones higher: the key has changed.",
+        "The home note moves up 5 semitones, so the key did change.",
+        "The home note moves up 5 semitones, not down: the key changed, but the other way."
+      ],
+      "id": "ear-modulation-5"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -19,
+            -7,
+            -3,
+            0
+          ],
+          [
+            -10,
+            -7,
+            -3,
+            2
+          ],
+          [
+            -12,
+            -8,
+            -5,
+            0
+          ],
+          [
+            -19,
+            -7,
+            -3,
+            0
+          ]
+        ],
+        "root": {
+          "min": "G3",
+          "max": "G4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "Same key",
+        "New key, home note higher",
+        "New key, home note lower"
+      ],
+      "answer": 2,
+      "why": "Find the chord that feels like rest at the end of each phrase. If the second phrase rests on a different note, the key has moved, and a higher or lower resting note tells you which way.",
+      "explanations": [
+        "The home note moves down 7 semitones, so the key did change.",
+        "The home note moves down 7 semitones, not up: the key changed, but the other way.",
+        "The second phrase rests on a home note 7 semitones lower: the key has changed."
+      ],
+      "id": "ear-modulation-6"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -10,
+            2,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "New key, home note higher",
+        "Same key",
+        "New key, home note lower"
+      ],
+      "answer": 1,
+      "why": "Find the chord that feels like rest at the end of each phrase. If the second phrase rests on a different note, the key has moved, and a higher or lower resting note tells you which way.",
+      "explanations": [
+        "The home note stays put, so there is no new key. A new progression on the same home note is not a key change.",
+        "The second phrase rests on the same home note as the first: the key has not changed.",
+        "The home note stays put, so there is no new key. A new progression on the same home note is not a key change."
+      ],
+      "id": "ear-modulation-7"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -8,
+            4,
+            8,
+            11
+          ],
+          [
+            -6,
+            6,
+            9,
+            13
+          ],
+          [
+            -1,
+            3,
+            6,
+            11
+          ],
+          [
+            -8,
+            4,
+            8,
+            11
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "New key, home note higher",
+        "Same key",
+        "New key, home note lower"
+      ],
+      "answer": 0,
+      "why": "Find the chord that feels like rest at the end of each phrase. If the second phrase rests on a different note, the key has moved, and a higher or lower resting note tells you which way.",
+      "explanations": [
+        "The second phrase rests on a home note 4 semitones higher: the key has changed.",
+        "The home note moves up 4 semitones, so the key did change.",
+        "The home note moves up 4 semitones, not down: the key changed, but the other way."
+      ],
+      "id": "ear-modulation-8"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -16,
+            -4,
+            0,
+            3
+          ],
+          [
+            -7,
+            -4,
+            0,
+            5
+          ],
+          [
+            -9,
+            -5,
+            -2,
+            3
+          ],
+          [
+            -16,
+            -4,
+            0,
+            3
+          ]
+        ],
+        "root": {
+          "min": "E3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "New key, home note lower",
+        "Same key",
+        "New key, home note higher"
+      ],
+      "answer": 0,
+      "why": "Find the chord that feels like rest at the end of each phrase. If the second phrase rests on a different note, the key has moved, and a higher or lower resting note tells you which way.",
+      "explanations": [
+        "The second phrase rests on a home note 4 semitones lower: the key has changed.",
+        "The home note moves down 4 semitones, so the key did change.",
+        "The home note moves down 4 semitones, not up: the key changed, but the other way."
+      ],
+      "id": "ear-modulation-9"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "New key, home note higher",
+        "New key, home note lower",
+        "Same key"
+      ],
+      "answer": 2,
+      "why": "Find the chord that feels like rest at the end of each phrase. If the second phrase rests on a different note, the key has moved, and a higher or lower resting note tells you which way.",
+      "explanations": [
+        "The home note stays put, so there is no new key. A new progression on the same home note is not a key change.",
+        "The home note stays put, so there is no new key. A new progression on the same home note is not a key change.",
+        "The second phrase rests on the same home note as the first: the key has not changed."
+      ],
+      "id": "ear-modulation-10"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -10,
+            2,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -9,
+            3,
+            7,
+            10
+          ],
+          [
+            -7,
+            5,
+            8,
+            12
+          ],
+          [
+            -2,
+            2,
+            5,
+            10
+          ],
+          [
+            -9,
+            3,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "Same key",
+        "New key, home note higher",
+        "New key, home note lower"
+      ],
+      "answer": 1,
+      "why": "Find the chord that feels like rest at the end of each phrase. If the second phrase rests on a different note, the key has moved, and a higher or lower resting note tells you which way.",
+      "explanations": [
+        "The home note moves up 3 semitones, so the key did change.",
+        "The second phrase rests on a home note 3 semitones higher: the key has changed.",
+        "The home note moves up 3 semitones, not down: the key changed, but the other way."
+      ],
+      "id": "ear-modulation-11"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -15,
+            -3,
+            1,
+            4
+          ],
+          [
+            -6,
+            -3,
+            1,
+            6
+          ],
+          [
+            -10,
+            -3,
+            2,
+            6
+          ],
+          [
+            -15,
+            -3,
+            1,
+            4
+          ]
+        ],
+        "root": {
+          "min": "D#3",
+          "max": "D#4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "New key, home note lower",
+        "Same key",
+        "New key, home note higher"
+      ],
+      "answer": 0,
+      "why": "Find the chord that feels like rest at the end of each phrase. If the second phrase rests on a different note, the key has moved, and a higher or lower resting note tells you which way.",
+      "explanations": [
+        "The second phrase rests on a home note 3 semitones lower: the key has changed.",
+        "The home note moves down 3 semitones, so the key did change.",
+        "The home note moves down 3 semitones, not up: the key changed, but the other way."
+      ],
+      "id": "ear-modulation-12"
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord loop plays twice, then once more. What happens on the last pass?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -11,
+            1,
+            5,
+            8
+          ],
+          [
+            -4,
+            0,
+            3,
+            8
+          ],
+          [
+            -2,
+            1,
+            5,
+            10
+          ],
+          [
+            -6,
+            1,
+            6,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Up a half step",
+        "Same key",
+        "Up a whole step",
+        "Down a whole step"
+      ],
+      "answer": 0,
+      "why": "Listen for the third pass's first chord: higher by a nudge is a half step, higher by a clear step is a whole step, lower is a drop, and the same place is no move.",
+      "explanations": [
+        "The home note moves up 1 semitone. A tight lift: the pattern sits just above where it was.",
+        "Same key would mean the home note stays put; it actually moves up 1 semitone.",
+        "Up a whole step would move the home note up 2 semitones; it actually moves up 1 semitone, 1 semitone too wide.",
+        "Down a whole step would move the home note down 2 semitones; it actually moves up 1 semitone, the wrong direction."
+      ],
+      "id": "ear-modulation-13"
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord loop plays twice, then once more. What happens on the last pass?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -10,
+            2,
+            6,
+            9
+          ],
+          [
+            -1,
+            2,
+            6,
+            11
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -3,
+            1,
+            4,
+            9
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Same key",
+        "Up a half step",
+        "Down a whole step",
+        "Up a whole step"
+      ],
+      "answer": 3,
+      "why": "Listen for the third pass's first chord: higher by a nudge is a half step, higher by a clear step is a whole step, lower is a drop, and the same place is no move.",
+      "explanations": [
+        "Same key would mean the home note stays put; it actually moves up 2 semitones.",
+        "Up a half step would move the home note up 1 semitone; it actually moves up 2 semitones, 1 semitone too narrow.",
+        "Down a whole step would move the home note down 2 semitones; it actually moves up 2 semitones, the wrong direction.",
+        "The home note moves up 2 semitones. A clear step up, one key skipped."
+      ],
+      "id": "ear-modulation-14"
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord loop plays twice, then once more. What happens on the last pass?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -14,
+            -2,
+            2,
+            5
+          ],
+          [
+            -9,
+            -2,
+            3,
+            7
+          ],
+          [
+            -7,
+            -3,
+            0,
+            5
+          ],
+          [
+            -9,
+            -2,
+            3,
+            7
+          ]
+        ],
+        "root": {
+          "min": "D3",
+          "max": "D4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Same key",
+        "Up a half step",
+        "Down a whole step",
+        "Up a whole step"
+      ],
+      "answer": 2,
+      "why": "Listen for the third pass's first chord: higher by a nudge is a half step, higher by a clear step is a whole step, lower is a drop, and the same place is no move.",
+      "explanations": [
+        "Same key would mean the home note stays put; it actually moves down 2 semitones.",
+        "Up a half step would move the home note up 1 semitone; it actually moves down 2 semitones, the wrong direction.",
+        "The home note moves down 2 semitones. The pattern sits lower: relaxed and darker.",
+        "Up a whole step would move the home note up 2 semitones; it actually moves down 2 semitones, the wrong direction."
+      ],
+      "id": "ear-modulation-15"
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord loop plays twice, then once more. What happens on the last pass?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Up a half step",
+        "Same key",
+        "Up a whole step",
+        "Down a whole step"
+      ],
+      "answer": 1,
+      "why": "Listen for the third pass's first chord: higher by a nudge is a half step, higher by a clear step is a whole step, lower is a drop, and the same place is no move.",
+      "explanations": [
+        "Up a half step would move the home note up 1 semitone; it actually stays put.",
+        "The home note stays put. The loop comes round again on the same home note: no lift.",
+        "Up a whole step would move the home note up 2 semitones; it actually stays put.",
+        "Down a whole step would move the home note down 2 semitones; it actually stays put."
+      ],
+      "id": "ear-modulation-16"
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord loop plays twice, then once more. What happens on the last pass?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -10,
+            2,
+            6,
+            9
+          ],
+          [
+            -3,
+            1,
+            4,
+            9
+          ],
+          [
+            -1,
+            2,
+            6,
+            11
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Same key",
+        "Up a whole step",
+        "Up a half step",
+        "Down a whole step"
+      ],
+      "answer": 1,
+      "why": "Listen for the third pass's first chord: higher by a nudge is a half step, higher by a clear step is a whole step, lower is a drop, and the same place is no move.",
+      "explanations": [
+        "Same key would mean the home note stays put; it actually moves up 2 semitones.",
+        "The home note moves up 2 semitones. A clear step up, one key skipped.",
+        "Up a half step would move the home note up 1 semitone; it actually moves up 2 semitones, 1 semitone too narrow.",
+        "Down a whole step would move the home note down 2 semitones; it actually moves up 2 semitones, the wrong direction."
+      ],
+      "id": "ear-modulation-17"
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord loop plays twice, then once more. What happens on the last pass?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -11,
+            1,
+            5,
+            8
+          ],
+          [
+            -6,
+            1,
+            6,
+            10
+          ],
+          [
+            -4,
+            0,
+            3,
+            8
+          ],
+          [
+            -6,
+            1,
+            6,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Up a half step",
+        "Same key",
+        "Up a whole step",
+        "Down a whole step"
+      ],
+      "answer": 0,
+      "why": "Listen for the third pass's first chord: higher by a nudge is a half step, higher by a clear step is a whole step, lower is a drop, and the same place is no move.",
+      "explanations": [
+        "The home note moves up 1 semitone. A tight lift: the pattern sits just above where it was.",
+        "Same key would mean the home note stays put; it actually moves up 1 semitone.",
+        "Up a whole step would move the home note up 2 semitones; it actually moves up 1 semitone, 1 semitone too wide.",
+        "Down a whole step would move the home note down 2 semitones; it actually moves up 1 semitone, the wrong direction."
+      ],
+      "id": "ear-modulation-18"
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord loop plays twice, then once more. What happens on the last pass?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Up a half step",
+        "Up a whole step",
+        "Down a whole step",
+        "Same key"
+      ],
+      "answer": 3,
+      "why": "Listen for the third pass's first chord: higher by a nudge is a half step, higher by a clear step is a whole step, lower is a drop, and the same place is no move.",
+      "explanations": [
+        "Up a half step would move the home note up 1 semitone; it actually stays put.",
+        "Up a whole step would move the home note up 2 semitones; it actually stays put.",
+        "Down a whole step would move the home note down 2 semitones; it actually stays put.",
+        "The home note stays put. The loop comes round again on the same home note: no lift."
+      ],
+      "id": "ear-modulation-19"
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord loop plays twice, then once more. What happens on the last pass?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -14,
+            -2,
+            2,
+            5
+          ],
+          [
+            -5,
+            -2,
+            2,
+            7
+          ],
+          [
+            -9,
+            -2,
+            3,
+            7
+          ],
+          [
+            -7,
+            -3,
+            0,
+            5
+          ]
+        ],
+        "root": {
+          "min": "D3",
+          "max": "D4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Same key",
+        "Up a half step",
+        "Down a whole step",
+        "Up a whole step"
+      ],
+      "answer": 2,
+      "why": "Listen for the third pass's first chord: higher by a nudge is a half step, higher by a clear step is a whole step, lower is a drop, and the same place is no move.",
+      "explanations": [
+        "Same key would mean the home note stays put; it actually moves down 2 semitones.",
+        "Up a half step would move the home note up 1 semitone; it actually moves down 2 semitones, the wrong direction.",
+        "The home note moves down 2 semitones. The pattern sits lower: relaxed and darker.",
+        "Up a whole step would move the home note up 2 semitones; it actually moves down 2 semitones, the wrong direction."
+      ],
+      "id": "ear-modulation-20"
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord loop plays twice, then once more. What happens on the last pass?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -11,
+            1,
+            5,
+            8
+          ],
+          [
+            -2,
+            1,
+            5,
+            10
+          ],
+          [
+            -6,
+            1,
+            6,
+            10
+          ],
+          [
+            -4,
+            0,
+            3,
+            8
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Same key",
+        "Up a whole step",
+        "Up a half step",
+        "Down a whole step"
+      ],
+      "answer": 2,
+      "why": "Listen for the third pass's first chord: higher by a nudge is a half step, higher by a clear step is a whole step, lower is a drop, and the same place is no move.",
+      "explanations": [
+        "Same key would mean the home note stays put; it actually moves up 1 semitone.",
+        "Up a whole step would move the home note up 2 semitones; it actually moves up 1 semitone, 1 semitone too wide.",
+        "The home note moves up 1 semitone. A tight lift: the pattern sits just above where it was.",
+        "Down a whole step would move the home note down 2 semitones; it actually moves up 1 semitone, the wrong direction."
+      ],
+      "id": "ear-modulation-21"
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord loop plays twice, then once more. What happens on the last pass?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -14,
+            -2,
+            2,
+            5
+          ],
+          [
+            -7,
+            -3,
+            0,
+            5
+          ],
+          [
+            -5,
+            -2,
+            2,
+            7
+          ],
+          [
+            -9,
+            -2,
+            3,
+            7
+          ]
+        ],
+        "root": {
+          "min": "D3",
+          "max": "D4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Same key",
+        "Down a whole step",
+        "Up a half step",
+        "Up a whole step"
+      ],
+      "answer": 1,
+      "why": "Listen for the third pass's first chord: higher by a nudge is a half step, higher by a clear step is a whole step, lower is a drop, and the same place is no move.",
+      "explanations": [
+        "Same key would mean the home note stays put; it actually moves down 2 semitones.",
+        "The home note moves down 2 semitones. The pattern sits lower: relaxed and darker.",
+        "Up a half step would move the home note up 1 semitone; it actually moves down 2 semitones, the wrong direction.",
+        "Up a whole step would move the home note up 2 semitones; it actually moves down 2 semitones, the wrong direction."
+      ],
+      "id": "ear-modulation-22"
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord loop plays twice, then once more. What happens on the last pass?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Same key",
+        "Up a half step",
+        "Up a whole step",
+        "Down a whole step"
+      ],
+      "answer": 0,
+      "why": "Listen for the third pass's first chord: higher by a nudge is a half step, higher by a clear step is a whole step, lower is a drop, and the same place is no move.",
+      "explanations": [
+        "The home note stays put. The loop comes round again on the same home note: no lift.",
+        "Up a half step would move the home note up 1 semitone; it actually stays put.",
+        "Up a whole step would move the home note up 2 semitones; it actually stays put.",
+        "Down a whole step would move the home note down 2 semitones; it actually stays put."
+      ],
+      "id": "ear-modulation-23"
+    },
+    {
+      "type": "mcq",
+      "q": "A four-chord loop plays twice, then once more. What happens on the last pass?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -10,
+            2,
+            6,
+            9
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -3,
+            1,
+            4,
+            9
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Same key",
+        "Up a half step",
+        "Down a whole step",
+        "Up a whole step"
+      ],
+      "answer": 3,
+      "why": "Listen for the third pass's first chord: higher by a nudge is a half step, higher by a clear step is a whole step, lower is a drop, and the same place is no move.",
+      "explanations": [
+        "Same key would mean the home note stays put; it actually moves up 2 semitones.",
+        "Up a half step would move the home note up 1 semitone; it actually moves up 2 semitones, 1 semitone too narrow.",
+        "Down a whole step would move the home note down 2 semitones; it actually moves up 2 semitones, the wrong direction.",
+        "The home note moves up 2 semitones. A clear step up, one key skipped."
+      ],
+      "id": "ear-modulation-24"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -11,
+            1,
+            5,
+            8
+          ],
+          [
+            -2,
+            1,
+            5,
+            10
+          ],
+          [
+            -6,
+            1,
+            6,
+            10
+          ],
+          [
+            -11,
+            1,
+            5,
+            8
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "Up a half step",
+        "Same key",
+        "Up a whole step"
+      ],
+      "answer": 0,
+      "why": "Compare the two resting chords. A half step is the tightest move there is, a nudge; a whole step leaves one note between them, a clear gear change.",
+      "explanations": [
+        "The home note moves up 1 semitone. A tight, bright lift, like the next piano key.",
+        "Same key would mean the home note stays put; it actually moves up 1 semitone.",
+        "Up a whole step would move the home note up 2 semitones; it actually moves up 1 semitone, 1 semitone too wide."
+      ],
+      "id": "ear-modulation-25"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -10,
+            2,
+            6,
+            9
+          ],
+          [
+            -1,
+            2,
+            6,
+            11
+          ],
+          [
+            -3,
+            1,
+            4,
+            9
+          ],
+          [
+            -10,
+            2,
+            6,
+            9
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "Same key",
+        "Up a half step",
+        "Up a whole step"
+      ],
+      "answer": 2,
+      "why": "Compare the two resting chords. A half step is the tightest move there is, a nudge; a whole step leaves one note between them, a clear gear change.",
+      "explanations": [
+        "Same key would mean the home note stays put; it actually moves up 2 semitones.",
+        "Up a half step would move the home note up 1 semitone; it actually moves up 2 semitones, 1 semitone too narrow.",
+        "The home note moves up 2 semitones. A wider, steadier lift: one key skipped."
+      ],
+      "id": "ear-modulation-26"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -10,
+            2,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "Up a half step",
+        "Same key",
+        "Up a whole step"
+      ],
+      "answer": 1,
+      "why": "Compare the two resting chords. A half step is the tightest move there is, a nudge; a whole step leaves one note between them, a clear gear change.",
+      "explanations": [
+        "Up a half step would move the home note up 1 semitone; it actually stays put.",
+        "The home note stays put. No lift: the second phrase rests where the first did.",
+        "Up a whole step would move the home note up 2 semitones; it actually stays put."
+      ],
+      "id": "ear-modulation-27"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -10,
+            2,
+            6,
+            9
+          ],
+          [
+            -8,
+            4,
+            7,
+            11
+          ],
+          [
+            -3,
+            1,
+            4,
+            9
+          ],
+          [
+            -10,
+            2,
+            6,
+            9
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "Same key",
+        "Up a whole step",
+        "Up a half step"
+      ],
+      "answer": 1,
+      "why": "Compare the two resting chords. A half step is the tightest move there is, a nudge; a whole step leaves one note between them, a clear gear change.",
+      "explanations": [
+        "Same key would mean the home note stays put; it actually moves up 2 semitones.",
+        "The home note moves up 2 semitones. A wider, steadier lift: one key skipped.",
+        "Up a half step would move the home note up 1 semitone; it actually moves up 2 semitones, 1 semitone too narrow."
+      ],
+      "id": "ear-modulation-28"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -11,
+            1,
+            5,
+            8
+          ],
+          [
+            -2,
+            1,
+            5,
+            10
+          ],
+          [
+            -4,
+            0,
+            3,
+            8
+          ],
+          [
+            -11,
+            1,
+            5,
+            8
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "Up a half step",
+        "Same key",
+        "Up a whole step"
+      ],
+      "answer": 0,
+      "why": "Compare the two resting chords. A half step is the tightest move there is, a nudge; a whole step leaves one note between them, a clear gear change.",
+      "explanations": [
+        "The home note moves up 1 semitone. A tight, bright lift, like the next piano key.",
+        "Same key would mean the home note stays put; it actually moves up 1 semitone.",
+        "Up a whole step would move the home note up 2 semitones; it actually moves up 1 semitone, 1 semitone too wide."
+      ],
+      "id": "ear-modulation-29"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "Up a half step",
+        "Up a whole step",
+        "Same key"
+      ],
+      "answer": 2,
+      "why": "Compare the two resting chords. A half step is the tightest move there is, a nudge; a whole step leaves one note between them, a clear gear change.",
+      "explanations": [
+        "Up a half step would move the home note up 1 semitone; it actually stays put.",
+        "Up a whole step would move the home note up 2 semitones; it actually stays put.",
+        "The home note stays put. No lift: the second phrase rests where the first did."
+      ],
+      "id": "ear-modulation-30"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -10,
+            2,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -11,
+            1,
+            5,
+            8
+          ],
+          [
+            -9,
+            3,
+            6,
+            10
+          ],
+          [
+            -4,
+            0,
+            3,
+            8
+          ],
+          [
+            -11,
+            1,
+            5,
+            8
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "Same key",
+        "Up a whole step",
+        "Up a half step"
+      ],
+      "answer": 2,
+      "why": "Compare the two resting chords. A half step is the tightest move there is, a nudge; a whole step leaves one note between them, a clear gear change.",
+      "explanations": [
+        "Same key would mean the home note stays put; it actually moves up 1 semitone.",
+        "Up a whole step would move the home note up 2 semitones; it actually moves up 1 semitone, 1 semitone too wide.",
+        "The home note moves up 1 semitone. A tight, bright lift, like the next piano key."
+      ],
+      "id": "ear-modulation-31"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -10,
+            2,
+            6,
+            9
+          ],
+          [
+            -1,
+            2,
+            6,
+            11
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -10,
+            2,
+            6,
+            9
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "Same key",
+        "Up a whole step",
+        "Up a half step"
+      ],
+      "answer": 1,
+      "why": "Compare the two resting chords. A half step is the tightest move there is, a nudge; a whole step leaves one note between them, a clear gear change.",
+      "explanations": [
+        "Same key would mean the home note stays put; it actually moves up 2 semitones.",
+        "The home note moves up 2 semitones. A wider, steadier lift: one key skipped.",
+        "Up a half step would move the home note up 1 semitone; it actually moves up 2 semitones, 1 semitone too narrow."
+      ],
+      "id": "ear-modulation-32"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "Same key",
+        "Up a half step",
+        "Up a whole step"
+      ],
+      "answer": 0,
+      "why": "Compare the two resting chords. A half step is the tightest move there is, a nudge; a whole step leaves one note between them, a clear gear change.",
+      "explanations": [
+        "The home note stays put. No lift: the second phrase rests where the first did.",
+        "Up a half step would move the home note up 1 semitone; it actually stays put.",
+        "Up a whole step would move the home note up 2 semitones; it actually stays put."
+      ],
+      "id": "ear-modulation-33"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -10,
+            2,
+            6,
+            9
+          ],
+          [
+            -8,
+            4,
+            7,
+            11
+          ],
+          [
+            -3,
+            1,
+            4,
+            9
+          ],
+          [
+            -10,
+            2,
+            6,
+            9
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "Up a whole step",
+        "Same key",
+        "Up a half step"
+      ],
+      "answer": 0,
+      "why": "Compare the two resting chords. A half step is the tightest move there is, a nudge; a whole step leaves one note between them, a clear gear change.",
+      "explanations": [
+        "The home note moves up 2 semitones. A wider, steadier lift: one key skipped.",
+        "Same key would mean the home note stays put; it actually moves up 2 semitones.",
+        "Up a half step would move the home note up 1 semitone; it actually moves up 2 semitones, 1 semitone too narrow."
+      ],
+      "id": "ear-modulation-34"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -10,
+            2,
+            5,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -11,
+            1,
+            5,
+            8
+          ],
+          [
+            -2,
+            1,
+            5,
+            10
+          ],
+          [
+            -6,
+            1,
+            6,
+            10
+          ],
+          [
+            -11,
+            1,
+            5,
+            8
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "Same key",
+        "Up a whole step",
+        "Up a half step"
+      ],
+      "answer": 2,
+      "why": "Compare the two resting chords. A half step is the tightest move there is, a nudge; a whole step leaves one note between them, a clear gear change.",
+      "explanations": [
+        "Same key would mean the home note stays put; it actually moves up 1 semitone.",
+        "Up a whole step would move the home note up 2 semitones; it actually moves up 1 semitone, 1 semitone too wide.",
+        "The home note moves up 1 semitone. A tight, bright lift, like the next piano key."
+      ],
+      "id": "ear-modulation-35"
+    },
+    {
+      "type": "mcq",
+      "q": "Two four-chord phrases play in a row. How does the second phrase's home note compare with the first's?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -3,
+            0,
+            4,
+            9
+          ],
+          [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          [
+            -12,
+            0,
+            4,
+            7
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.1
+      },
+      "options": [
+        "Up a half step",
+        "Same key",
+        "Up a whole step"
+      ],
+      "answer": 1,
+      "why": "Compare the two resting chords. A half step is the tightest move there is, a nudge; a whole step leaves one note between them, a clear gear change.",
+      "explanations": [
+        "Up a half step would move the home note up 1 semitone; it actually stays put.",
+        "The home note stays put. No lift: the second phrase rests where the first did.",
+        "Up a whole step would move the home note up 2 semitones; it actually stays put."
+      ],
+      "id": "ear-modulation-36"
+    }
+  ]
+}

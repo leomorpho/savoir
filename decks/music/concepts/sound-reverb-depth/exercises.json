@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy2_reverb",
+    "sy2_depth",
+    "ac_room_acoustics"
+  ],
+  "mistake": "A longer reverb tail and a longer gap before reverb are the same change.",
+  "animation_todo": "Display a silent impulse response with direct hit, early reflections and tail. Vary predelay, decay and direct-to-reverberant ratio separately; mark the cue each change affects.",
+  "exercises": [
+    {
+      "id": "sound-reverb-depth-1",
+      "type": "mcq",
+      "q": "The reverb should begin later but fade over the same duration once it starts. What changes?",
+      "options": [
+        "Predelay",
+        "Decay only",
+        "Pitch only"
+      ],
+      "answer": 0,
+      "why": "Predelay moves the response onset; decay governs its fading duration."
+    },
+    {
+      "id": "sound-reverb-depth-2",
+      "type": "qa",
+      "q": "Why can reducing direct sound relative to reverb suggest a more distant source?",
+      "a": "It makes reflected energy more prominent relative to the immediate source, a common cue to distance.",
+      "why": "Reverb describes reflected sound; its amount and timing are separate spatial cues."
+    },
+    {
+      "id": "sound-reverb-depth-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "A lower direct-to-reverberant ratio often suggests greater distance.",
+        "Reverb describes reflected sound; its amount and timing are separate spatial cues.",
+        "One reverb setting alone determines an exact physical source distance in every mix."
+      ],
+      "wrong": 2,
+      "why": "Distance is inferred from multiple cues, including direct-to-reverberant ratio, level, spectrum and context."
+    }
+  ]
+}

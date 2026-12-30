@@ -1,0 +1,39 @@
+{
+  "format": "text/1",
+  "mistake": "Every variation must change everything to be interesting.",
+  "animation_todo": "Lock phrase length and harmony. Toggle ending-only edits, ornaments and an extra bar; mark which fixed layers changed.",
+  "sources": [
+    "ml_repetition_variation",
+    "fm2_variations"
+  ],
+  "exercises": [
+    {
+      "id": "comp-variation-1",
+      "type": "qa",
+      "q": "A brief fixes phrase length and harmony. Extra melody notes are added inside the same bars. Is that allowed?",
+      "a": "Yes, if the added notes leave the specified length and harmony intact.",
+      "why": "Ornamentation can change the melodic surface while the underlying phrase and harmonic plan remain fixed."
+    },
+    {
+      "id": "comp-variation-2",
+      "type": "qa",
+      "q": "A version adds two bars despite a fixed four-bar brief. What fails?",
+      "a": "The phrase-length constraint.",
+      "why": "Adding bars changes the formal span rather than merely varying material inside it."
+    },
+    {
+      "id": "comp-variation-3",
+      "type": "qa",
+      "q": "How can you verify an ending-only variation?",
+      "a": "Compare the versions before the ending: those notes and durations must match.",
+      "why": "An ending-only change requires the material before that ending to remain identical, not just vaguely similar."
+    }
+  ],
+  "source_exercises": [
+    "rv-hear",
+    "rv-sort",
+    "var-audio",
+    "var-multi",
+    "var-stays"
+  ]
+}

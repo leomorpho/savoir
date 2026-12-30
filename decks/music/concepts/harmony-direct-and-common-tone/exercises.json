@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "chr_direct_mod",
+    "chr_common_tone_mod"
+  ],
+  "mistake": "Every modulation requires a chord shared by both keys.",
+  "animation_todo": "Choose no bridge, shared pitch or shared chord; display the bridge type separately from later evidence that confirms the new centre.",
+  "exercises": [
+    {
+      "id": "harmony-direct-and-common-tone-1",
+      "type": "qa",
+      "q": "What distinguishes a direct modulation from a pivot-chord modulation?",
+      "a": "The direct modulation uses no shared pivot chord to bridge the keys.",
+      "why": "A direct shift establishes the destination without a shared-chord bridge."
+    },
+    {
+      "id": "harmony-direct-and-common-tone-2",
+      "type": "qa",
+      "q": "Does one sustained common tone by itself prove a completed modulation?",
+      "a": "No. The destination key still needs to become established.",
+      "why": "A connection note can smooth the change without supplying tonic-confirming context."
+    },
+    {
+      "id": "harmony-direct-and-common-tone-3",
+      "type": "qa",
+      "q": "A key shift sustains one pitch across the boundary but uses no whole shared chord. What bridge technique is available?",
+      "a": "Common-tone modulation.",
+      "why": "One pitch can connect the two regions even when no pivot chord mediates the change."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "format": "text/1",
+  "sources": [
+    "chr2_planing",
+    "ch3_quartal",
+    "ch3_cluster"
+  ],
+  "mistake": "All parallel chord motion remains diatonic automatically.",
+  "animation_todo": "Move a fixed shape through chromatic steps, then constrain it to a scale; show where exact spacing and diatonic membership diverge.",
+  "exercises": [
+    {
+      "id": "harmony-planing-and-quartal-1",
+      "type": "qa",
+      "q": "What does chromatic planing preserve?",
+      "a": "The exact interval structure of the moving chord shape.",
+      "why": "Exact transposition moves every voice by the same interval and preserves the shape."
+    },
+    {
+      "id": "harmony-planing-and-quartal-2",
+      "type": "qa",
+      "q": "How is a quartal voicing organised?",
+      "a": "By stacked fourths rather than stacked thirds.",
+      "why": "Fourth-based spacing is structurally different from the stacked thirds of ordinary triads."
+    },
+    {
+      "id": "harmony-planing-and-quartal-3",
+      "type": "qa",
+      "q": "A parallel chord shift adjusts one interval so every note stays in C major. Is this exact chromatic planing?",
+      "a": "No. It is diatonic planing.",
+      "why": "Staying in one scale can require changing interval sizes rather than preserving the exact shape."
+    }
+  ]
+}

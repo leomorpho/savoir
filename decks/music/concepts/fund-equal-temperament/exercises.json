@@ -1,0 +1,46 @@
+{
+  "format": "text/1",
+  "sources": [
+    "pk_equal_temperament"
+  ],
+  "mistake": "Equal semitones have equal frequency ratios, not equal hertz differences.",
+  "animation_todo": "Move a fixed semitone span to a higher register; keep the frequency ratio fixed while the hertz gap grows.",
+  "exercises": [
+    {
+      "id": "fund-equal-temperament-1",
+      "type": "multi_select",
+      "q": "Which statements about twelve-tone equal temperament are true?",
+      "options": [
+        "Each semitone multiplies the frequency by the same number",
+        "Twelve semitones double the frequency",
+        "Each semitone adds the same number of hertz",
+        "Every interval except the octave is an exact whole-number ratio"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "why": "Equal ratios, not equal hertz, make the steps sound equal, and twelve of them make 2:1. The price is that intervals other than the octave are slightly off pure ratios."
+    },
+    {
+      "id": "fund-equal-temperament-2",
+      "type": "mcq",
+      "q": "Why can a melody start on any key of an equal-tempered piano and keep its shape?",
+      "options": [
+        "Every semitone has the same frequency ratio",
+        "Every semitone is the same number of hertz",
+        "The piano is tuned in pure whole-number ratios",
+        "The reference pitch changes with the key"
+      ],
+      "answer": 0,
+      "why": "Equal ratios mean the distance between two steps depends only on how many semitones apart they are, not where they start."
+    },
+    {
+      "id": "fund-equal-temperament-3",
+      "type": "qa",
+      "q": "A4 is 440 Hz. E5 is a fifth above it, 7 semitones up. What frequency is E5, to the nearest 20 Hz?",
+      "why": "A fifth is about ×1.5: 440 × 1.5 = 440 + 220 = 660 Hz (E5 is 659 Hz).",
+      "a": "660 Hz"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sk2_harmonic_minor",
+    "sk2_melodic_minor"
+  ],
+  "mistake": "Minor-key music can raise degrees 6 or 7; natural minor is not its only available collection.",
+  "animation_todo": "Toggle F/F♯ and G/G♯ in A minor to compare natural, harmonic and melodic forms.",
+  "exercises": [
+    {
+      "id": "fund-minor-variants-1",
+      "type": "qa",
+      "q": "A harmonic minor scale starts on A. How many semitones is the step from its 6th note (F) up to its 7th (G♯)?",
+      "why": "F to G♯ covers F♯, G, G♯: three semitones, an augmented second.",
+      "a": "3 semitones"
+    },
+    {
+      "id": "fund-minor-variants-2",
+      "type": "mcq",
+      "q": "A minor-key phrase should lead into home with a tight semitone pull from below. Which change to natural minor does that?",
+      "options": [
+        "Raise the 7th by a semitone",
+        "Raise the 3rd by a semitone",
+        "Lower the 2nd by a semitone",
+        "Raise the 5th by a semitone"
+      ],
+      "answer": 0,
+      "why": "A semitone under home is what produces the upward pull; natural minor's 7th is a whole step down."
+    },
+    {
+      "id": "fund-minor-variants-3",
+      "type": "multi_select",
+      "q": "Which statements about harmonic minor are true?",
+      "options": [
+        "Its 7th note is a semitone higher than in natural minor",
+        "It has a three-semitone step between its 6th and 7th notes",
+        "Its 6th note is raised",
+        "Its 3rd note is major",
+        "Its 7th note sits a semitone below home"
+      ],
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "why": "Only the 7th is raised; the 3rd and 6th stay low, which leaves the wide step."
+    },
+    {
+      "id": "fund-minor-variants-4",
+      "type": "mcq",
+      "q": "In classical practice, which notes does a melodic minor scale use coming down?",
+      "options": [
+        "Natural minor, with the 6th and 7th lowered again",
+        "The same raised 6th and 7th as going up",
+        "Harmonic minor, with only the 7th raised",
+        "The major scale"
+      ],
+      "answer": 0,
+      "why": "Raised notes lead up into home, so classical practice drops them when falling."
+    }
+  ]
+}

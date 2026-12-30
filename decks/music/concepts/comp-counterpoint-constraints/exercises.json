@@ -1,0 +1,47 @@
+{
+  "format": "text/1",
+  "mistake": "Parallel fifths are wrong in every style.",
+  "animation_todo": "Choose a note-against-note exercise or a fused parallel-fifth riff brief. Compare the same paired events against their different explicit rules.",
+  "sources": [
+    "vl_species",
+    "vl_parallel_classical",
+    "vl_parallel_rock"
+  ],
+  "exercises": [
+    {
+      "id": "comp-counterpoint-constraints-1",
+      "type": "qa",
+      "q": "A first-species brief requires one note against one. A draft adds four attacks against each held note. What fails?",
+      "a": "The note-against-note texture.",
+      "why": "Four attacks against one note belong to a different rhythmic species from the specified one-against-one exercise."
+    },
+    {
+      "id": "comp-counterpoint-constraints-2",
+      "type": "qa",
+      "q": "A rock brief requests one thick parallel-fifth riff. Does that violate its independence goal?",
+      "a": "No. That brief asks for fusion rather than independent lines.",
+      "why": "Parallel fifths can intentionally fuse parts into one riff. This arrangement is not seeking classical contrapuntal independence."
+    },
+    {
+      "id": "comp-counterpoint-constraints-3",
+      "type": "qa",
+      "q": "Why state the allowed interval set in a counterpoint exercise?",
+      "a": "So correctness can be tested against a defined practice rather than an assumed universal rule.",
+      "why": "The allowed intervals determine a reproducible correctness test for the exercise’s particular learning goal."
+    }
+  ],
+  "source_exercises": [
+    "sp-first",
+    "sp-match",
+    "sp-why",
+    "sp-audio",
+    "pc-audio",
+    "pc-which",
+    "pc-why",
+    "pc-fine",
+    "pr-audio",
+    "pr-effect",
+    "pr-why",
+    "pr-sort"
+  ]
+}

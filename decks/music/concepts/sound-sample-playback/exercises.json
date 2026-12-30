@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sy_sampling",
+    "sy_chopping",
+    "sy_midi"
+  ],
+  "mistake": "Changing sample pitch always preserves its original duration.",
+  "animation_todo": "Show a silent waveform played across a time ruler. Switch simple resampling and independent time-stretching; compare stored audio with a separate MIDI instruction lane.",
+  "exercises": [
+    {
+      "id": "sound-sample-playback-1",
+      "type": "mcq",
+      "q": "A sample uses simple playback-speed transposition and is played faster. What happens?",
+      "options": [
+        "Pitch rises and duration shortens",
+        "Pitch rises but duration must stay fixed",
+        "Pitch falls and duration lengthens"
+      ],
+      "answer": 0,
+      "why": "Faster traversal compresses time and raises all frequencies."
+    },
+    {
+      "id": "sound-sample-playback-2",
+      "type": "qa",
+      "q": "Why can the same MIDI notes produce different sounds in two sessions?",
+      "a": "MIDI carries instructions; the chosen instrument and its settings generate the audio.",
+      "why": "Ordinary faster sample playback raises pitch and shortens duration together."
+    },
+    {
+      "id": "sound-sample-playback-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Ordinary faster sample playback raises pitch and shortens duration together.",
+        "A MIDI file contains the same recorded waveform as the sampler’s audio file.",
+        "Time-stretching and pitch-shifting algorithms can separate pitch and duration, with possible artifacts."
+      ],
+      "wrong": 1,
+      "why": "MIDI usually carries note and control messages, whereas an audio sample stores measurements of a sound signal."
+    }
+  ]
+}

@@ -9,6 +9,8 @@ import urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+APP_ONLY_TAG = "app-only"
+FIELDS = ("Concept", "Title", "Items", "Lesson")
 
 
 def call(action, **params):
@@ -25,6 +27,10 @@ def norm(concept):
 
 def note_rows(model):
     return call("notesInfo", notes=call("findNotes", query='"note:%s"' % model))
+
+
+def note_fields(note):
+    return {field: note[field] for field in FIELDS}
 
 
 def card_state(cards):
@@ -47,6 +53,9 @@ def main(argv=None):
     if "deck" not in u or "tags" not in u:
         sys.exit("update.json is missing deck or tags; run build.py again")
     concepts = [n.get("Concept", "") for n in u.get("notes", [])]
+    for n in u.get("notes", []):
+        if "app_only" in n and not isinstance(n["app_only"], bool):
+            sys.exit(f"build app_only for {n.get('Concept', '')!r} must be a boolean")
     seen = set()
     for concept in concepts:
         key = norm(concept) if isinstance(concept, str) else ""
@@ -57,6 +66,10 @@ def main(argv=None):
         seen.add(key)
     model = u["model"]
 
+    assets = u.get("assets", [])
+    for name in assets:
+        if Path(name).name != name or not (out / "media" / name).is_file():
+            sys.exit("Missing media. Stage the files and rebuild.")
     call("sync")
     models = call("modelNames")
     if model not in models:
@@ -84,8 +97,9 @@ def main(argv=None):
     absent = {home[n["Concept"]] for n in missing} - set(call("deckNames")) if missing else set()
     if absent:
         sys.exit(f"target deck {', '.join(sorted(absent))} does not exist; import the .apkg first")
-    add_payloads = [(n["Concept"], {"deckName": home[n["Concept"]], "modelName": model, "fields": n,
-                                    "tags": u["tags"], "options": {"allowDuplicate": False}}) for n in missing]
+    add_payloads = [(n["Concept"], {"deckName": home[n["Concept"]], "modelName": model, "fields": note_fields(n),
+                                    "tags": u["tags"] + ([APP_ONLY_TAG] if n.get("app_only", False) else []),
+                                    "options": {"allowDuplicate": False}}) for n in missing]
     if add_payloads:
         refused = call("canAddNotes", notes=[payload for _, payload in add_payloads])
         if any(not ok for ok in refused):
@@ -94,6 +108,14 @@ def main(argv=None):
     before_ids = set(call("findCards", query="deck:*"))
     model_cards_before = call("cardsInfo", cards=call("findCards", query='"note:%s"' % model))
     before = card_state(model_cards_before)
+    # Shared recordings may already belong to another deck. Never overwrite them.
+    if assets:
+        present = set(call("getMediaFilesNames", pattern="*"))
+        for name in assets:
+            if name not in present:
+                path = out / "media" / name
+                if call("storeMediaFile", filename=name, path=str(path), deleteExisting=False) != name:
+                    sys.exit(f"Could not add {name}")
     js = out / u["media"]
     if call("storeMediaFile", filename=u["media"], path=str(js), deleteExisting=True) != u["media"]:
         sys.exit("media differs")
@@ -101,7 +123,16 @@ def main(argv=None):
     call("updateModelStyling", model={"name": model, "css": u["css"]})
     for n in u["notes"]:
         if n["Concept"] in exact_ids:
-            call("updateNoteFields", note={"id": exact_ids[n["Concept"]], "fields": n})
+            nid = exact_ids[n["Concept"]]
+            call("updateNoteFields", note={"id": nid, "fields": note_fields(n)})
+            installed_note = next(row for row in installed if row["noteId"] == nid)
+            current_tags = installed_note.get("tags") or []
+            if "app_only" in n:
+                current_app_only = any(tag.casefold() == APP_ONLY_TAG.casefold() for tag in current_tags)
+                wanted_app_only = bool(n.get("app_only", False))
+                if current_app_only != wanted_app_only:
+                    action = "addTags" if wanted_app_only else "removeTags"
+                    call(action, notes=[nid], tags=APP_ONLY_TAG)
     added = []
     for concept, payload in add_payloads:
         nid = call("addNote", note=payload)
@@ -122,6 +153,10 @@ def main(argv=None):
     for n in final_notes:
         if len(json.loads(n["fields"]["Items"]["value"])) < 3:
             sys.exit(f"note {n['noteId']} has fewer than 3 items")
+        wanted = build_by_norm[norm(n["fields"]["Concept"]["value"])].get("app_only", False)
+        has_tag = any(tag.casefold() == APP_ONLY_TAG.casefold() for tag in (n.get("tags") or []))
+        if "app_only" in build_by_norm[norm(n["fields"]["Concept"]["value"])] and has_tag != wanted:
+            sys.exit(f"note {n['noteId']} app-only tag differs from build")
     after_ids = set(call("findCards", query="deck:*"))
     if not before_ids <= after_ids:
         sys.exit(f"cards disappeared: {before_ids - after_ids}")

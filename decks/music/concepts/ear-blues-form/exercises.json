@@ -1,0 +1,1496 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ebl_twelve_bar",
+    "ebl_quick_change",
+    "ebl_mixed_forms"
+  ],
+  "mistake": "Every chord change marks exactly one bar.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear the twelve-bar harmonic form. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A 12-bar blues plays, one chord per bar. In which bar does the first change of chord arrive?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Bar 2",
+        "Bar 5",
+        "Bar 9"
+      ],
+      "answer": 1,
+      "why": "Count four attacks on the same chord, then the colour shifts: that shift is IV, arriving at bar 5.",
+      "explanations": [
+        "Bar 2 is still the home chord; the first change comes in a quick-change blues, not in the standard form.",
+        "Bar 5. The home chord lasts four bars, then IV arrives.",
+        "Bar 9 is where V arrives, the second change, not the first."
+      ],
+      "id": "ear-blues-form-1"
+    },
+    {
+      "type": "mcq",
+      "q": "A 12-bar blues plays, one chord per bar. In which bar does the V chord first arrive?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Bar 9",
+        "Bar 5",
+        "Bar 10"
+      ],
+      "answer": 0,
+      "why": "V is the tensest chord of the form; it waits until bar 9, then falls to IV and home.",
+      "explanations": [
+        "Bar 9. After IV in bars 5 and 6 and home in bars 7 and 8, V arrives.",
+        "Bar 5 is IV, a fourth above home, which pulls less strongly than V.",
+        "Bar 10 is IV again: the chorus steps from V down to IV before returning home."
+      ],
+      "id": "ear-blues-form-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to this twelve-bar blues and count the bars. Which chord plays in bar 5?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "V",
+        "IV",
+        "The home chord again"
+      ],
+      "answer": 1,
+      "why": "Bar 5 moves up a fourth (5 semitones) to IV: a gentle departure, not yet the strong pull of V.",
+      "explanations": [
+        "V is 7 semitones above home and would sound tenser; it does not arrive until bar 9.",
+        "IV, 5 semitones above home. It sounds like a warm step away from home that does not pull back strongly.",
+        "The home chord again would make a fifth bar of the same colour; the ear hears a change at bar 5."
+      ],
+      "id": "ear-blues-form-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to this twelve-bar blues and count the bars. Which chord plays in bar 9?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "IV",
+        "The home chord",
+        "V"
+      ],
+      "answer": 2,
+      "why": "Home, then IV, then home, then V: each departure is stronger than the last until the form falls back.",
+      "explanations": [
+        "IV already had its turn in bars 5 and 6; bar 9 moves higher in tension.",
+        "Home again would give the ear no new departure after bar 8.",
+        "V, 7 semitones above home. It adds the strongest lean back toward home."
+      ],
+      "id": "ear-blues-form-4"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to this twelve-bar blues and count the bars. Which two chords play in bars 9 and 10?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "IV then V",
+        "V then IV",
+        "IV then IV"
+      ],
+      "answer": 1,
+      "why": "Bars 9 and 10 go V to IV: the chord that leans hardest comes first, then a step down toward home.",
+      "explanations": [
+        "IV then V has the order reversed; the form peaks on V first, then steps down.",
+        "V then IV: the form leaps up to V, then steps down to IV on its way home.",
+        "IV then IV never reaches V, the chord that gives bar 9 its lean."
+      ],
+      "id": "ear-blues-form-5"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to this twelve-bar blues. When the first IV section arrives, for how many bars does it last before home returns?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "1 bar",
+        "2 bars",
+        "4 bars"
+      ],
+      "answer": 1,
+      "why": "Count the repeated attacks on IV: two, then the colour snaps back to home.",
+      "explanations": [
+        "One bar would be the quick-change shape; here IV stays for two bars.",
+        "Two bars: bars 5 and 6 on IV, then home returns in bar 7.",
+        "Four bars is how long the home chord lasts at the start, not how long IV lasts."
+      ],
+      "id": "ear-blues-form-6"
+    },
+    {
+      "type": "mcq",
+      "q": "Four bars of a 12-bar blues play, one chord per bar. Which pattern do they make?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Home, home, home, home",
+        "Home, IV, home, home",
+        "Home, V, home, home"
+      ],
+      "answer": 1,
+      "why": "A single bar of a new chord in bar 2, then home again: the quick-change shape.",
+      "explanations": [
+        "Four bars of home would be the slow-change shape, with no change until bar 5.",
+        "Home, IV, home, home: a quick change, with a one-bar step to IV in bar 2.",
+        "V in bar 2 would sound tenser and lean harder; the move heard here is the gentler IV, a fourth up."
+      ],
+      "id": "ear-blues-form-7"
+    },
+    {
+      "type": "mcq",
+      "q": "Four bars of a 12-bar blues play, one chord per bar. Which pattern do they make?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Home, IV, home, home",
+        "Home, V, home, home",
+        "Home, home, home, home"
+      ],
+      "answer": 2,
+      "why": "Four equal attacks with no change of colour: the home chord stays until bar 5.",
+      "explanations": [
+        "IV in bar 2 would be a quick change; bar 2 here is still home.",
+        "The basic forms do not use V this early; bar 2 here is home.",
+        "Four bars of home: the standard slow-change opening."
+      ],
+      "id": "ear-blues-form-8"
+    },
+    {
+      "type": "mcq",
+      "q": "A 12-bar blues plays, one chord per bar. In which bar does IV first arrive?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Bar 5",
+        "Bar 2",
+        "Bar 3"
+      ],
+      "answer": 1,
+      "why": "The colour shifts at the second attack and shifts back at the third: IV arrives in bar 2, before the usual bar 5.",
+      "explanations": [
+        "Bar 5 is where IV arrives in a standard blues; this one has already used it earlier.",
+        "Bar 2: a quick-change blues steps to IV straight away, then returns home.",
+        "Bar 3 is where home comes back after the quick step to IV."
+      ],
+      "id": "ear-blues-form-9"
+    },
+    {
+      "type": "mcq",
+      "q": "A 12-bar blues plays, one chord per bar. In which bar does IV first arrive?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Bar 2",
+        "Bar 3",
+        "Bar 5"
+      ],
+      "answer": 2,
+      "why": "Four attacks on one chord means a slow change: IV waits until bar 5.",
+      "explanations": [
+        "Bar 2 would be a quick change; bar 2 here is still home.",
+        "Bar 3 is where home returns in a quick change; here bar 2 never left home.",
+        "Bar 5: four bars of home, then IV arrives."
+      ],
+      "id": "ear-blues-form-10"
+    },
+    {
+      "type": "mcq",
+      "q": "A 12-bar blues plays, one chord per bar. Which form is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Slow change: home for four bars",
+        "Quick change: IV in bar 2",
+        "Turnaround: V in bar 12"
+      ],
+      "answer": 1,
+      "why": "Listen to bar 2 first: a different colour there means a quick change.",
+      "explanations": [
+        "Slow change would keep the home chord for four full bars; here the second bar already moves.",
+        "Quick change: bar 2 moves to IV, then bar 3 returns home.",
+        "Turnaround is a different feature, at the end of the chorus; it says nothing about bar 2."
+      ],
+      "id": "ear-blues-form-11"
+    },
+    {
+      "type": "mcq",
+      "q": "A 12-bar blues plays, one chord per bar. Which form is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Quick change: IV in bar 2",
+        "Turnaround: V in bar 12",
+        "Slow change: home for four bars"
+      ],
+      "answer": 2,
+      "why": "Four bars of one colour: slow change.",
+      "explanations": [
+        "Bar 2 here is home, so there is no quick change.",
+        "Turnaround is about bar 12; this chorus ends on home, and it is the opening that identifies the form.",
+        "Slow change: home for four bars, then IV in bar 5."
+      ],
+      "id": "ear-blues-form-12"
+    },
+    {
+      "type": "mcq",
+      "q": "Bars 1 to 3 of a 12-bar blues play. What happens in bar 3?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "Home returns",
+        "IV stays another bar",
+        "V arrives"
+      ],
+      "answer": 0,
+      "why": "The step to IV lasts one bar, then the chord drops back to home.",
+      "explanations": [
+        "Home returns: bar 2 was only a one-bar step to IV.",
+        "IV for two bars is how bars 5 and 6 behave later; bar 2 lasts one bar only.",
+        "V does not arrive until bar 9 in any basic form."
+      ],
+      "id": "ear-blues-form-13"
+    },
+    {
+      "type": "mcq",
+      "q": "Bars 1 to 6 of a quick-change blues play. IV is heard in how many separate stretches (bars in a row count as one stretch)?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.08
+      },
+      "options": [
+        "One",
+        "Three",
+        "Two"
+      ],
+      "answer": 2,
+      "why": "Bar 2 is a quick step, bars 5 and 6 a longer stay: two separate visits to IV.",
+      "explanations": [
+        "One would miss either the single bar 2 or the pair at bars 5 and 6.",
+        "Three would count bars 5 and 6 as two stretches, but they are two bars in a row.",
+        "Two: bar 2 by itself, then bars 5 and 6 together."
+      ],
+      "id": "ear-blues-form-14"
+    },
+    {
+      "type": "mcq",
+      "q": "A 12-bar blues plays, one chord per bar. Which form is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.06
+      },
+      "options": [
+        "Slow change, ends on home",
+        "Slow change, turnaround on V",
+        "Quick change, ends on home",
+        "Quick change, turnaround on V"
+      ],
+      "answer": 2,
+      "why": "Check two bars: bar 2 (home or IV) and bar 12 (home or V).",
+      "explanations": [
+        "Bar 2 here is IV, so it is not a slow change.",
+        "Bar 2 here is IV, so it is not a slow change.",
+        "Quick change, ends on home: bar 2 is IV and bar 12 is home.",
+        "Quick change is right but bar 12 is home, not V."
+      ],
+      "id": "ear-blues-form-15"
+    },
+    {
+      "type": "mcq",
+      "q": "A 12-bar blues plays, one chord per bar. Which form is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.06
+      },
+      "options": [
+        "Slow change, ends on home",
+        "Slow change, turnaround on V",
+        "Quick change, ends on home",
+        "Quick change, turnaround on V"
+      ],
+      "answer": 1,
+      "why": "Check two bars: bar 2 (home or IV) and bar 12 (home or V).",
+      "explanations": [
+        "Bar 12 here is V, so it does not end on home.",
+        "Slow change, turnaround on V: bar 2 is home and bar 12 is V.",
+        "Bar 2 is home, not IV, and bar 12 is V, not home.",
+        "Bar 2 is home, not IV."
+      ],
+      "id": "ear-blues-form-16"
+    },
+    {
+      "type": "mcq",
+      "q": "A 12-bar blues plays, one chord per bar. Which form is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.06
+      },
+      "options": [
+        "Slow change, ends on home",
+        "Slow change, turnaround on V",
+        "Quick change, ends on home",
+        "Quick change, turnaround on V"
+      ],
+      "answer": 0,
+      "why": "Check two bars: bar 2 (home or IV) and bar 12 (home or V).",
+      "explanations": [
+        "Slow change, ends on home: bar 2 is home and bar 12 is home.",
+        "Slow change but bar 12 is home, not V.",
+        "Bar 2 is home, not IV, so not a quick change.",
+        "Bar 2 is home and bar 12 is home: neither feature is present."
+      ],
+      "id": "ear-blues-form-17"
+    },
+    {
+      "type": "mcq",
+      "q": "A 12-bar blues plays, one chord per bar. Which form is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ],
+          [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          [
+            -12,
+            4,
+            7,
+            10
+          ],
+          [
+            -17,
+            -1,
+            2,
+            5
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.06
+      },
+      "options": [
+        "Slow change, ends on home",
+        "Slow change, turnaround on V",
+        "Quick change, ends on home",
+        "Quick change, turnaround on V"
+      ],
+      "answer": 3,
+      "why": "Check two bars: bar 2 (home or IV) and bar 12 (home or V).",
+      "explanations": [
+        "Bar 2 here is IV, so it is not a slow change.",
+        "Bar 2 here is IV, so it is not a slow change.",
+        "Quick change is right but bar 12 is V, not home.",
+        "Quick change, turnaround on V: bar 2 is IV and bar 12 is V."
+      ],
+      "id": "ear-blues-form-18"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ot_aksak",
+    "ot_compas"
+  ],
+  "mistake": "Unequal beat groups require unequal underlying pulse speed.",
+  "animation_todo": "Animate seven silent equally spaced pulse markers. Switch 2+2+3 and 3+2+2 brackets while holding pulse spacing fixed; highlight boundary shifts.",
+  "exercises": [
+    {
+      "id": "style-additive-grouping-1",
+      "type": "mcq",
+      "q": "A seven-pulse cycle changes from 2+2+3 to 3+2+2 without changing pulse speed. What changes?",
+      "options": [
+        "The locations of group boundaries",
+        "The number of pulses",
+        "The duration of every short pulse"
+      ],
+      "answer": 0,
+      "why": "The total and underlying pulse remain fixed while grouping changes."
+    },
+    {
+      "id": "style-additive-grouping-2",
+      "type": "qa",
+      "q": "Why does a seven-pulse meter label not fully specify its feel?",
+      "a": "It does not by itself specify grouping, accent placement or repertoire-specific articulation.",
+      "why": "An additive grouping can use unequal beat groups built from equal underlying pulses."
+    },
+    {
+      "id": "style-additive-grouping-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "An additive grouping can use unequal beat groups built from equal underlying pulses.",
+        "The three-pulse group is longer because each of its pulses must be slower.",
+        "Some Balkan and Turkish aksak practices combine two-pulse and three-pulse groups with repertoire-specific articulation."
+      ],
+      "wrong": 1,
+      "why": "It can be longer simply because it contains three equal pulses instead of two."
+    }
+  ]
+}

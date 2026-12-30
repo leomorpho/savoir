@@ -1,0 +1,1952 @@
+{
+  "format": "text/1",
+  "sources": [
+    "eid_cp_compound_vs_simple",
+    "eid_cp_directions",
+    "eid_cp_ninth_pair",
+    "eid_cp_ninth_tenth",
+    "eid_cp_tenth_pair"
+  ],
+  "mistake": "A compound interval has the same full name as its simple counterpart.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear ninths and tenths. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Which interval do you hear, going up?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            13
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Minor 2nd",
+        "Major 2nd",
+        "Major 9th",
+        "Minor 9th"
+      ],
+      "answer": 3,
+      "why": "The minor 9th sounds wide, with the bite of a half step stretched across an octave; the major 9th sounds wide and floating, a whole step stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 2nd is 12 semitones narrower than the interval played. It would sound tight and tense, almost clashing. Same note names, one octave off: the simple interval hidden inside the compound one.",
+        "Major 2nd is 11 semitones narrower than the interval played. It would sound like a relaxed step of a scale, with room between the notes.",
+        "Major 9th is 1 semitone wider than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip.",
+        "Minor 9th, 13 semitones up. It sounds wide, with the bite of a half step stretched across an octave."
+      ],
+      "id": "ear-interval-compound-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, the second higher than the first. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            4
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "Minor 3rd",
+        "Major 3rd",
+        "Minor 10th",
+        "Major 10th"
+      ],
+      "answer": 1,
+      "why": "The major 3rd sounds bright and open; the minor 3rd sounds dark and soft. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 3rd is 1 semitone narrower than the interval played. It would sound dark and soft. The classic one-semitone slip.",
+        "Major 3rd, 4 semitones up. It sounds bright and open.",
+        "Minor 10th is 11 semitones wider than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave.",
+        "Major 10th is 12 semitones wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave. Same note names, one octave off: the simple interval hidden inside the compound one."
+      ],
+      "id": "ear-interval-compound-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval is heard from the lower note up to the higher one?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            16
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "Major 10th",
+        "Minor 3rd",
+        "Major 3rd",
+        "Minor 10th"
+      ],
+      "answer": 0,
+      "why": "The major 10th sounds wide and bright, a major 3rd stretched across an octave; the minor 10th sounds wide and dark, a minor 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Major 10th, 16 semitones up. It sounds wide and bright, a major 3rd stretched across an octave.",
+        "Minor 3rd is 13 semitones narrower than the interval played. It would sound dark and soft.",
+        "Major 3rd is 12 semitones narrower than the interval played. It would sound bright and open. Same note names, one octave off: the simple interval hidden inside the compound one.",
+        "Minor 10th is 1 semitone narrower than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the two notes in order. Which interval rises from the first to the second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.0,
+        "gap": 0.35
+      },
+      "options": [
+        "Major 2nd",
+        "Minor 9th",
+        "Minor 2nd",
+        "Major 9th"
+      ],
+      "answer": 2,
+      "why": "The minor 2nd sounds tight and tense, almost clashing; the major 2nd sounds like a relaxed step of a scale, with room between the notes. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Major 2nd is 1 semitone wider than the interval played. It would sound like a relaxed step of a scale, with room between the notes. The classic one-semitone slip.",
+        "Minor 9th is 12 semitones wider than the interval played. It would sound wide, with the bite of a half step stretched across an octave. Same note names, one octave off: the simple interval hidden inside the compound one.",
+        "Minor 2nd, 1 semitone up. It sounds tight and tense, almost clashing.",
+        "Major 9th is 13 semitones wider than the interval played. It would sound wide and floating, a whole step stretched across an octave."
+      ],
+      "id": "ear-interval-compound-4"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the size of this rising interval?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            14
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Minor 2nd",
+        "Major 2nd",
+        "Minor 9th",
+        "Major 9th"
+      ],
+      "answer": 3,
+      "why": "The major 9th sounds wide and floating, a whole step stretched across an octave; the minor 9th sounds wide, with the bite of a half step stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 2nd is 13 semitones narrower than the interval played. It would sound tight and tense, almost clashing.",
+        "Major 2nd is 12 semitones narrower than the interval played. It would sound like a relaxed step of a scale, with room between the notes. Same note names, one octave off: the simple interval hidden inside the compound one.",
+        "Minor 9th is 1 semitone narrower than the interval played. It would sound wide, with the bite of a half step stretched across an octave. The classic one-semitone slip.",
+        "Major 9th, 14 semitones up. It sounds wide and floating, a whole step stretched across an octave."
+      ],
+      "id": "ear-interval-compound-5"
+    },
+    {
+      "type": "mcq",
+      "q": "The melody leaps from one note to the next. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            3
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Minor 3rd",
+        "Major 3rd",
+        "Minor 10th",
+        "Major 10th"
+      ],
+      "answer": 0,
+      "why": "The minor 3rd sounds dark and soft; the major 3rd sounds bright and open. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 3rd, 3 semitones up. It sounds dark and soft.",
+        "Major 3rd is 1 semitone wider than the interval played. It would sound bright and open. The classic one-semitone slip.",
+        "Minor 10th is 12 semitones wider than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave. Same note names, one octave off: the simple interval hidden inside the compound one.",
+        "Major 10th is 13 semitones wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave."
+      ],
+      "id": "ear-interval-compound-6"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval do you hear, going up?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            15
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Minor 3rd",
+        "Minor 10th",
+        "Major 3rd",
+        "Major 10th"
+      ],
+      "answer": 1,
+      "why": "The minor 10th sounds wide and dark, a minor 3rd stretched across an octave; the major 10th sounds wide and bright, a major 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 3rd is 12 semitones narrower than the interval played. It would sound dark and soft. Same note names, one octave off: the simple interval hidden inside the compound one.",
+        "Minor 10th, 15 semitones up. It sounds wide and dark, a minor 3rd stretched across an octave.",
+        "Major 3rd is 11 semitones narrower than the interval played. It would sound bright and open.",
+        "Major 10th is 1 semitone wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-7"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, the second higher than the first. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "Minor 2nd",
+        "Minor 9th",
+        "Major 2nd",
+        "Major 9th"
+      ],
+      "answer": 2,
+      "why": "The major 2nd sounds like a relaxed step of a scale, with room between the notes; the minor 2nd sounds tight and tense, almost clashing. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 2nd is 1 semitone narrower than the interval played. It would sound tight and tense, almost clashing. The classic one-semitone slip.",
+        "Minor 9th is 11 semitones wider than the interval played. It would sound wide, with the bite of a half step stretched across an octave.",
+        "Major 2nd, 2 semitones up. It sounds like a relaxed step of a scale, with room between the notes.",
+        "Major 9th is 12 semitones wider than the interval played. It would sound wide and floating, a whole step stretched across an octave. Same note names, one octave off: the simple interval hidden inside the compound one."
+      ],
+      "id": "ear-interval-compound-8"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval is heard from the lower note up to the higher one?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            13
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "Minor 2nd",
+        "Major 2nd",
+        "Major 9th",
+        "Minor 9th"
+      ],
+      "answer": 3,
+      "why": "The minor 9th sounds wide, with the bite of a half step stretched across an octave; the major 9th sounds wide and floating, a whole step stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 2nd is 12 semitones narrower than the interval played. It would sound tight and tense, almost clashing. Same note names, one octave off: the simple interval hidden inside the compound one.",
+        "Major 2nd is 11 semitones narrower than the interval played. It would sound like a relaxed step of a scale, with room between the notes.",
+        "Major 9th is 1 semitone wider than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip.",
+        "Minor 9th, 13 semitones up. It sounds wide, with the bite of a half step stretched across an octave."
+      ],
+      "id": "ear-interval-compound-9"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the two notes in order. Which interval rises from the first to the second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            4
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.0,
+        "gap": 0.35
+      },
+      "options": [
+        "Minor 3rd",
+        "Major 3rd",
+        "Minor 10th",
+        "Major 10th"
+      ],
+      "answer": 1,
+      "why": "The major 3rd sounds bright and open; the minor 3rd sounds dark and soft. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 3rd is 1 semitone narrower than the interval played. It would sound dark and soft. The classic one-semitone slip.",
+        "Major 3rd, 4 semitones up. It sounds bright and open.",
+        "Minor 10th is 11 semitones wider than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave.",
+        "Major 10th is 12 semitones wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave. Same note names, one octave off: the simple interval hidden inside the compound one."
+      ],
+      "id": "ear-interval-compound-10"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the size of this rising interval?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            16
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Major 10th",
+        "Minor 3rd",
+        "Major 3rd",
+        "Minor 10th"
+      ],
+      "answer": 0,
+      "why": "The major 10th sounds wide and bright, a major 3rd stretched across an octave; the minor 10th sounds wide and dark, a minor 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Major 10th, 16 semitones up. It sounds wide and bright, a major 3rd stretched across an octave.",
+        "Minor 3rd is 13 semitones narrower than the interval played. It would sound dark and soft.",
+        "Major 3rd is 12 semitones narrower than the interval played. It would sound bright and open. Same note names, one octave off: the simple interval hidden inside the compound one.",
+        "Minor 10th is 1 semitone narrower than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-11"
+    },
+    {
+      "type": "mcq",
+      "q": "The melody leaps from one note to the next. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Minor 2nd",
+        "Minor 9th",
+        "Major 2nd",
+        "Major 9th"
+      ],
+      "answer": 2,
+      "why": "The major 2nd sounds like a relaxed step of a scale, with room between the notes; the minor 2nd sounds tight and tense, almost clashing. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 2nd is 1 semitone narrower than the interval played. It would sound tight and tense, almost clashing. The classic one-semitone slip.",
+        "Minor 9th is 11 semitones wider than the interval played. It would sound wide, with the bite of a half step stretched across an octave.",
+        "Major 2nd, 2 semitones up. It sounds like a relaxed step of a scale, with room between the notes.",
+        "Major 9th is 12 semitones wider than the interval played. It would sound wide and floating, a whole step stretched across an octave. Same note names, one octave off: the simple interval hidden inside the compound one."
+      ],
+      "id": "ear-interval-compound-12"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval is it? The two notes may play one after the other, going up or down, or together.",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            14
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Minor 9th",
+        "Minor 10th",
+        "Major 9th",
+        "Major 10th"
+      ],
+      "answer": 2,
+      "why": "The major 9th sounds wide and floating, a whole step stretched across an octave; the minor 10th sounds wide and dark, a minor 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 9th is 1 semitone narrower than the interval played. It would sound wide, with the bite of a half step stretched across an octave. The classic one-semitone slip.",
+        "Minor 10th is 1 semitone wider than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave. The classic one-semitone slip.",
+        "Major 9th, 14 semitones up. It sounds wide and floating, a whole step stretched across an octave.",
+        "Major 10th is 2 semitones wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave."
+      ],
+      "id": "ear-interval-compound-13"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, in any of three ways: rising, falling, or together. Which interval do they form?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -15
+          ]
+        ],
+        "root": {
+          "min": "C5",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "Minor 10th",
+        "Minor 9th",
+        "Major 9th",
+        "Major 10th"
+      ],
+      "answer": 0,
+      "why": "The minor 10th sounds wide and dark, a minor 3rd stretched across an octave; the major 10th sounds wide and bright, a major 3rd stretched across an octave. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Minor 10th, 15 semitones down. It sounds wide and dark, a minor 3rd stretched across an octave.",
+        "Minor 9th is 2 semitones narrower than the interval played. It would sound wide, with the bite of a half step stretched across an octave.",
+        "Major 9th is 1 semitone narrower than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip.",
+        "Major 10th is 1 semitone wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-14"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval lies between these two notes, however they are played?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            13
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.8
+      },
+      "options": [
+        "Major 9th",
+        "Minor 10th",
+        "Major 10th",
+        "Minor 9th"
+      ],
+      "answer": 3,
+      "why": "The minor 9th sounds a sharp rub with an octave of air between the notes; the major 9th sounds a bright shimmer with an octave of air between the notes. Listen past the pitch to the texture: the closer the notes, the rougher the blend.",
+      "explanations": [
+        "Major 9th is 1 semitone wider than the interval played. It would sound a bright shimmer with an octave of air between the notes. The classic one-semitone slip.",
+        "Minor 10th is 2 semitones wider than the interval played. It would sound a dark, sweet blend with an octave of air between the notes.",
+        "Major 10th is 3 semitones wider than the interval played. It would sound a bright, sweet blend with an octave of air between the notes.",
+        "Minor 9th, 13 semitones apart, sounded together. It sounds a sharp rub with an octave of air between the notes."
+      ],
+      "id": "ear-interval-compound-15"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval is it? The two notes may play one after the other, going up or down, or together.",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            16
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.0,
+        "gap": 0.35
+      },
+      "options": [
+        "Minor 9th",
+        "Major 10th",
+        "Major 9th",
+        "Minor 10th"
+      ],
+      "answer": 1,
+      "why": "The major 10th sounds wide and bright, a major 3rd stretched across an octave; the minor 10th sounds wide and dark, a minor 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 9th is 3 semitones narrower than the interval played. It would sound wide, with the bite of a half step stretched across an octave.",
+        "Major 10th, 16 semitones up. It sounds wide and bright, a major 3rd stretched across an octave.",
+        "Major 9th is 2 semitones narrower than the interval played. It would sound wide and floating, a whole step stretched across an octave.",
+        "Minor 10th is 1 semitone narrower than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-16"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, in any of three ways: rising, falling, or together. Which interval do they form?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -13
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Major 9th",
+        "Minor 10th",
+        "Major 10th",
+        "Minor 9th"
+      ],
+      "answer": 3,
+      "why": "The minor 9th sounds wide, with the bite of a half step stretched across an octave; the major 9th sounds wide and floating, a whole step stretched across an octave.",
+      "explanations": [
+        "Major 9th is 1 semitone wider than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip.",
+        "Minor 10th is 2 semitones wider than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave.",
+        "Major 10th is 3 semitones wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave.",
+        "Minor 9th, 13 semitones down. It sounds wide, with the bite of a half step stretched across an octave."
+      ],
+      "id": "ear-interval-compound-17"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval lies between these two notes, however they are played?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            14
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4
+      },
+      "options": [
+        "Minor 9th",
+        "Minor 10th",
+        "Major 9th",
+        "Major 10th"
+      ],
+      "answer": 2,
+      "why": "The major 9th sounds a bright shimmer with an octave of air between the notes; the minor 10th sounds a dark, sweet blend with an octave of air between the notes.",
+      "explanations": [
+        "Minor 9th is 1 semitone narrower than the interval played. It would sound a sharp rub with an octave of air between the notes. The classic one-semitone slip.",
+        "Minor 10th is 1 semitone wider than the interval played. It would sound a dark, sweet blend with an octave of air between the notes. The classic one-semitone slip.",
+        "Major 9th, 14 semitones apart, sounded together. It sounds a bright shimmer with an octave of air between the notes.",
+        "Major 10th is 2 semitones wider than the interval played. It would sound a bright, sweet blend with an octave of air between the notes."
+      ],
+      "id": "ear-interval-compound-18"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval is it? The two notes may play one after the other, going up or down, or together.",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            15
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Minor 10th",
+        "Minor 9th",
+        "Major 9th",
+        "Major 10th"
+      ],
+      "answer": 0,
+      "why": "The minor 10th sounds wide and dark, a minor 3rd stretched across an octave; the major 10th sounds wide and bright, a major 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 10th, 15 semitones up. It sounds wide and dark, a minor 3rd stretched across an octave.",
+        "Minor 9th is 2 semitones narrower than the interval played. It would sound wide, with the bite of a half step stretched across an octave.",
+        "Major 9th is 1 semitone narrower than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip.",
+        "Major 10th is 1 semitone wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-19"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, in any of three ways: rising, falling, or together. Which interval do they form?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            16
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4
+      },
+      "options": [
+        "Minor 9th",
+        "Major 10th",
+        "Major 9th",
+        "Minor 10th"
+      ],
+      "answer": 1,
+      "why": "The major 10th sounds a bright, sweet blend with an octave of air between the notes; the minor 10th sounds a dark, sweet blend with an octave of air between the notes.",
+      "explanations": [
+        "Minor 9th is 3 semitones narrower than the interval played. It would sound a sharp rub with an octave of air between the notes.",
+        "Major 10th, 16 semitones apart, sounded together. It sounds a bright, sweet blend with an octave of air between the notes.",
+        "Major 9th is 2 semitones narrower than the interval played. It would sound a bright shimmer with an octave of air between the notes.",
+        "Minor 10th is 1 semitone narrower than the interval played. It would sound a dark, sweet blend with an octave of air between the notes. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-20"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval lies between these two notes, however they are played?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -14
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "Minor 9th",
+        "Minor 10th",
+        "Major 10th",
+        "Major 9th"
+      ],
+      "answer": 3,
+      "why": "The major 9th sounds wide and floating, a whole step stretched across an octave; the minor 10th sounds wide and dark, a minor 3rd stretched across an octave. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Minor 9th is 1 semitone narrower than the interval played. It would sound wide, with the bite of a half step stretched across an octave. The classic one-semitone slip.",
+        "Minor 10th is 1 semitone wider than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave. The classic one-semitone slip.",
+        "Major 10th is 2 semitones wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave.",
+        "Major 9th, 14 semitones down. It sounds wide and floating, a whole step stretched across an octave."
+      ],
+      "id": "ear-interval-compound-21"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval is it? The two notes may play one after the other, going up or down, or together.",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            13
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.0,
+        "gap": 0.35
+      },
+      "options": [
+        "Major 9th",
+        "Minor 9th",
+        "Minor 10th",
+        "Major 10th"
+      ],
+      "answer": 1,
+      "why": "The minor 9th sounds wide, with the bite of a half step stretched across an octave; the major 9th sounds wide and floating, a whole step stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Major 9th is 1 semitone wider than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip.",
+        "Minor 9th, 13 semitones up. It sounds wide, with the bite of a half step stretched across an octave.",
+        "Minor 10th is 2 semitones wider than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave.",
+        "Major 10th is 3 semitones wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave."
+      ],
+      "id": "ear-interval-compound-22"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, in any of three ways: rising, falling, or together. Which interval do they form?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -16
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C6"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Minor 9th",
+        "Major 9th",
+        "Major 10th",
+        "Minor 10th"
+      ],
+      "answer": 2,
+      "why": "The major 10th sounds wide and bright, a major 3rd stretched across an octave; the minor 10th sounds wide and dark, a minor 3rd stretched across an octave. Hum the lower note, then climb to the upper one: the gap you sing is the interval.",
+      "explanations": [
+        "Minor 9th is 3 semitones narrower than the interval played. It would sound wide, with the bite of a half step stretched across an octave.",
+        "Major 9th is 2 semitones narrower than the interval played. It would sound wide and floating, a whole step stretched across an octave.",
+        "Major 10th, 16 semitones down. It sounds wide and bright, a major 3rd stretched across an octave.",
+        "Minor 10th is 1 semitone narrower than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-23"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval lies between these two notes, however they are played?",
+      "audio": {
+        "notes": [
+          [
+            0,
+            15
+          ]
+        ],
+        "root": {
+          "min": "C4",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.4
+      },
+      "options": [
+        "Minor 10th",
+        "Minor 9th",
+        "Major 9th",
+        "Major 10th"
+      ],
+      "answer": 0,
+      "why": "The minor 10th sounds a dark, sweet blend with an octave of air between the notes; the major 10th sounds a bright, sweet blend with an octave of air between the notes.",
+      "explanations": [
+        "Minor 10th, 15 semitones apart, sounded together. It sounds a dark, sweet blend with an octave of air between the notes.",
+        "Minor 9th is 2 semitones narrower than the interval played. It would sound a sharp rub with an octave of air between the notes.",
+        "Major 9th is 1 semitone narrower than the interval played. It would sound a bright shimmer with an octave of air between the notes. The classic one-semitone slip.",
+        "Major 10th is 1 semitone wider than the interval played. It would sound a bright, sweet blend with an octave of air between the notes. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-24"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval do you hear, going up?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            13
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Octave",
+        "Minor 9th",
+        "Major 9th"
+      ],
+      "answer": 1,
+      "why": "The minor 9th sounds wide, with the bite of a half step stretched across an octave; the major 9th sounds wide and floating, a whole step stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Octave is 1 semitone narrower than the interval played. It would sound like the same note again, blended into one. The classic one-semitone slip.",
+        "Minor 9th, 13 semitones up. It sounds wide, with the bite of a half step stretched across an octave.",
+        "Major 9th is 1 semitone wider than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-25"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, the second higher than the first. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            14
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "Major 9th",
+        "Octave",
+        "Minor 9th"
+      ],
+      "answer": 0,
+      "why": "The major 9th sounds wide and floating, a whole step stretched across an octave; the minor 9th sounds wide, with the bite of a half step stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Major 9th, 14 semitones up. It sounds wide and floating, a whole step stretched across an octave.",
+        "Octave is 2 semitones narrower than the interval played. It would sound like the same note again, blended into one.",
+        "Minor 9th is 1 semitone narrower than the interval played. It would sound wide, with the bite of a half step stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-26"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval is heard from the lower note up to the higher one?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            14
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "Octave",
+        "Minor 9th",
+        "Major 9th"
+      ],
+      "answer": 2,
+      "why": "The major 9th sounds wide and floating, a whole step stretched across an octave; the minor 9th sounds wide, with the bite of a half step stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Octave is 2 semitones narrower than the interval played. It would sound like the same note again, blended into one.",
+        "Minor 9th is 1 semitone narrower than the interval played. It would sound wide, with the bite of a half step stretched across an octave. The classic one-semitone slip.",
+        "Major 9th, 14 semitones up. It sounds wide and floating, a whole step stretched across an octave."
+      ],
+      "id": "ear-interval-compound-27"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the two notes in order. Which interval rises from the first to the second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            13
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.0,
+        "gap": 0.35
+      },
+      "options": [
+        "Minor 9th",
+        "Octave",
+        "Major 9th"
+      ],
+      "answer": 0,
+      "why": "The minor 9th sounds wide, with the bite of a half step stretched across an octave; the major 9th sounds wide and floating, a whole step stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 9th, 13 semitones up. It sounds wide, with the bite of a half step stretched across an octave.",
+        "Octave is 1 semitone narrower than the interval played. It would sound like the same note again, blended into one. The classic one-semitone slip.",
+        "Major 9th is 1 semitone wider than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-28"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the size of this rising interval?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            14
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Octave",
+        "Minor 9th",
+        "Major 9th"
+      ],
+      "answer": 2,
+      "why": "The major 9th sounds wide and floating, a whole step stretched across an octave; the minor 9th sounds wide, with the bite of a half step stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Octave is 2 semitones narrower than the interval played. It would sound like the same note again, blended into one.",
+        "Minor 9th is 1 semitone narrower than the interval played. It would sound wide, with the bite of a half step stretched across an octave. The classic one-semitone slip.",
+        "Major 9th, 14 semitones up. It sounds wide and floating, a whole step stretched across an octave."
+      ],
+      "id": "ear-interval-compound-29"
+    },
+    {
+      "type": "mcq",
+      "q": "The melody leaps from one note to the next. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            13
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Octave",
+        "Minor 9th",
+        "Major 9th"
+      ],
+      "answer": 1,
+      "why": "The minor 9th sounds wide, with the bite of a half step stretched across an octave; the major 9th sounds wide and floating, a whole step stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Octave is 1 semitone narrower than the interval played. It would sound like the same note again, blended into one. The classic one-semitone slip.",
+        "Minor 9th, 13 semitones up. It sounds wide, with the bite of a half step stretched across an octave.",
+        "Major 9th is 1 semitone wider than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-30"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval do you hear, going up?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            13
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Minor 9th",
+        "Octave",
+        "Major 9th"
+      ],
+      "answer": 0,
+      "why": "The minor 9th sounds wide, with the bite of a half step stretched across an octave; the major 9th sounds wide and floating, a whole step stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 9th, 13 semitones up. It sounds wide, with the bite of a half step stretched across an octave.",
+        "Octave is 1 semitone narrower than the interval played. It would sound like the same note again, blended into one. The classic one-semitone slip.",
+        "Major 9th is 1 semitone wider than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-31"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, the second higher than the first. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            14
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "Octave",
+        "Minor 9th",
+        "Major 9th"
+      ],
+      "answer": 2,
+      "why": "The major 9th sounds wide and floating, a whole step stretched across an octave; the minor 9th sounds wide, with the bite of a half step stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Octave is 2 semitones narrower than the interval played. It would sound like the same note again, blended into one.",
+        "Minor 9th is 1 semitone narrower than the interval played. It would sound wide, with the bite of a half step stretched across an octave. The classic one-semitone slip.",
+        "Major 9th, 14 semitones up. It sounds wide and floating, a whole step stretched across an octave."
+      ],
+      "id": "ear-interval-compound-32"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval is heard from the lower note up to the higher one?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            13
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "Octave",
+        "Minor 9th",
+        "Major 9th"
+      ],
+      "answer": 1,
+      "why": "The minor 9th sounds wide, with the bite of a half step stretched across an octave; the major 9th sounds wide and floating, a whole step stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Octave is 1 semitone narrower than the interval played. It would sound like the same note again, blended into one. The classic one-semitone slip.",
+        "Minor 9th, 13 semitones up. It sounds wide, with the bite of a half step stretched across an octave.",
+        "Major 9th is 1 semitone wider than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-33"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the two notes in order. Which interval rises from the first to the second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            14
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.0,
+        "gap": 0.35
+      },
+      "options": [
+        "Octave",
+        "Minor 9th",
+        "Major 9th"
+      ],
+      "answer": 2,
+      "why": "The major 9th sounds wide and floating, a whole step stretched across an octave; the minor 9th sounds wide, with the bite of a half step stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Octave is 2 semitones narrower than the interval played. It would sound like the same note again, blended into one.",
+        "Minor 9th is 1 semitone narrower than the interval played. It would sound wide, with the bite of a half step stretched across an octave. The classic one-semitone slip.",
+        "Major 9th, 14 semitones up. It sounds wide and floating, a whole step stretched across an octave."
+      ],
+      "id": "ear-interval-compound-34"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval do you hear, going up?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            16
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Major 9th",
+        "Major 10th",
+        "Minor 10th"
+      ],
+      "answer": 1,
+      "why": "The major 10th sounds wide and bright, a major 3rd stretched across an octave; the minor 10th sounds wide and dark, a minor 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Major 9th is 2 semitones narrower than the interval played. It would sound wide and floating, a whole step stretched across an octave.",
+        "Major 10th, 16 semitones up. It sounds wide and bright, a major 3rd stretched across an octave.",
+        "Minor 10th is 1 semitone narrower than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-35"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, the second higher than the first. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            13
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "Major 9th",
+        "Minor 9th",
+        "Minor 10th",
+        "Major 10th"
+      ],
+      "answer": 1,
+      "why": "The minor 9th sounds wide, with the bite of a half step stretched across an octave; the major 9th sounds wide and floating, a whole step stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Major 9th is 1 semitone wider than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip.",
+        "Minor 9th, 13 semitones up. It sounds wide, with the bite of a half step stretched across an octave.",
+        "Minor 10th is 2 semitones wider than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave.",
+        "Major 10th is 3 semitones wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave."
+      ],
+      "id": "ear-interval-compound-36"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval is heard from the lower note up to the higher one?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            14
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "Major 9th",
+        "Minor 9th",
+        "Minor 10th"
+      ],
+      "answer": 0,
+      "why": "The major 9th sounds wide and floating, a whole step stretched across an octave; the minor 10th sounds wide and dark, a minor 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Major 9th, 14 semitones up. It sounds wide and floating, a whole step stretched across an octave.",
+        "Minor 9th is 1 semitone narrower than the interval played. It would sound wide, with the bite of a half step stretched across an octave. The classic one-semitone slip.",
+        "Minor 10th is 1 semitone wider than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-37"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the two notes in order. Which interval rises from the first to the second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            15
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.0,
+        "gap": 0.35
+      },
+      "options": [
+        "Minor 10th",
+        "Minor 9th",
+        "Major 9th",
+        "Major 10th"
+      ],
+      "answer": 0,
+      "why": "The minor 10th sounds wide and dark, a minor 3rd stretched across an octave; the major 10th sounds wide and bright, a major 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 10th, 15 semitones up. It sounds wide and dark, a minor 3rd stretched across an octave.",
+        "Minor 9th is 2 semitones narrower than the interval played. It would sound wide, with the bite of a half step stretched across an octave.",
+        "Major 9th is 1 semitone narrower than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip.",
+        "Major 10th is 1 semitone wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-38"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the size of this rising interval?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            14
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Minor 9th",
+        "Minor 10th",
+        "Major 9th"
+      ],
+      "answer": 2,
+      "why": "The major 9th sounds wide and floating, a whole step stretched across an octave; the minor 10th sounds wide and dark, a minor 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 9th is 1 semitone narrower than the interval played. It would sound wide, with the bite of a half step stretched across an octave. The classic one-semitone slip.",
+        "Minor 10th is 1 semitone wider than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave. The classic one-semitone slip.",
+        "Major 9th, 14 semitones up. It sounds wide and floating, a whole step stretched across an octave."
+      ],
+      "id": "ear-interval-compound-39"
+    },
+    {
+      "type": "mcq",
+      "q": "The melody leaps from one note to the next. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            15
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Minor 9th",
+        "Major 9th",
+        "Major 10th",
+        "Minor 10th"
+      ],
+      "answer": 3,
+      "why": "The minor 10th sounds wide and dark, a minor 3rd stretched across an octave; the major 10th sounds wide and bright, a major 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 9th is 2 semitones narrower than the interval played. It would sound wide, with the bite of a half step stretched across an octave.",
+        "Major 9th is 1 semitone narrower than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip.",
+        "Major 10th is 1 semitone wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave. The classic one-semitone slip.",
+        "Minor 10th, 15 semitones up. It sounds wide and dark, a minor 3rd stretched across an octave."
+      ],
+      "id": "ear-interval-compound-40"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval do you hear, going up?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            13
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Major 9th",
+        "Minor 9th",
+        "Minor 10th"
+      ],
+      "answer": 1,
+      "why": "The minor 9th sounds wide, with the bite of a half step stretched across an octave; the major 9th sounds wide and floating, a whole step stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Major 9th is 1 semitone wider than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip.",
+        "Minor 9th, 13 semitones up. It sounds wide, with the bite of a half step stretched across an octave.",
+        "Minor 10th is 2 semitones wider than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave."
+      ],
+      "id": "ear-interval-compound-41"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, the second higher than the first. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            16
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "Minor 9th",
+        "Major 10th",
+        "Major 9th",
+        "Minor 10th"
+      ],
+      "answer": 1,
+      "why": "The major 10th sounds wide and bright, a major 3rd stretched across an octave; the minor 10th sounds wide and dark, a minor 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 9th is 3 semitones narrower than the interval played. It would sound wide, with the bite of a half step stretched across an octave.",
+        "Major 10th, 16 semitones up. It sounds wide and bright, a major 3rd stretched across an octave.",
+        "Major 9th is 2 semitones narrower than the interval played. It would sound wide and floating, a whole step stretched across an octave.",
+        "Minor 10th is 1 semitone narrower than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-42"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval is heard from the lower note up to the higher one?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            15
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "Minor 10th",
+        "Major 9th",
+        "Major 10th"
+      ],
+      "answer": 0,
+      "why": "The minor 10th sounds wide and dark, a minor 3rd stretched across an octave; the major 10th sounds wide and bright, a major 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 10th, 15 semitones up. It sounds wide and dark, a minor 3rd stretched across an octave.",
+        "Major 9th is 1 semitone narrower than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip.",
+        "Major 10th is 1 semitone wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-43"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the two notes in order. Which interval rises from the first to the second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            14
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.0,
+        "gap": 0.35
+      },
+      "options": [
+        "Minor 9th",
+        "Minor 10th",
+        "Major 10th",
+        "Major 9th"
+      ],
+      "answer": 3,
+      "why": "The major 9th sounds wide and floating, a whole step stretched across an octave; the minor 10th sounds wide and dark, a minor 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 9th is 1 semitone narrower than the interval played. It would sound wide, with the bite of a half step stretched across an octave. The classic one-semitone slip.",
+        "Minor 10th is 1 semitone wider than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave. The classic one-semitone slip.",
+        "Major 10th is 2 semitones wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave.",
+        "Major 9th, 14 semitones up. It sounds wide and floating, a whole step stretched across an octave."
+      ],
+      "id": "ear-interval-compound-44"
+    },
+    {
+      "type": "mcq",
+      "q": "What is the size of this rising interval?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            16
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.2
+      },
+      "options": [
+        "Major 9th",
+        "Major 10th",
+        "Minor 10th"
+      ],
+      "answer": 1,
+      "why": "The major 10th sounds wide and bright, a major 3rd stretched across an octave; the minor 10th sounds wide and dark, a minor 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Major 9th is 2 semitones narrower than the interval played. It would sound wide and floating, a whole step stretched across an octave.",
+        "Major 10th, 16 semitones up. It sounds wide and bright, a major 3rd stretched across an octave.",
+        "Minor 10th is 1 semitone narrower than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-45"
+    },
+    {
+      "type": "mcq",
+      "q": "The melody leaps from one note to the next. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            13
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Major 9th",
+        "Minor 10th",
+        "Minor 9th",
+        "Major 10th"
+      ],
+      "answer": 2,
+      "why": "The minor 9th sounds wide, with the bite of a half step stretched across an octave; the major 9th sounds wide and floating, a whole step stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Major 9th is 1 semitone wider than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip.",
+        "Minor 10th is 2 semitones wider than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave.",
+        "Minor 9th, 13 semitones up. It sounds wide, with the bite of a half step stretched across an octave.",
+        "Major 10th is 3 semitones wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave."
+      ],
+      "id": "ear-interval-compound-46"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval do you hear, going up?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            15
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Major 9th",
+        "Major 10th",
+        "Minor 10th"
+      ],
+      "answer": 2,
+      "why": "The minor 10th sounds wide and dark, a minor 3rd stretched across an octave; the major 10th sounds wide and bright, a major 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Major 9th is 1 semitone narrower than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip.",
+        "Major 10th is 1 semitone wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave. The classic one-semitone slip.",
+        "Minor 10th, 15 semitones up. It sounds wide and dark, a minor 3rd stretched across an octave."
+      ],
+      "id": "ear-interval-compound-47"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, the second higher than the first. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            16
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "Major 10th",
+        "Major 9th",
+        "Minor 10th"
+      ],
+      "answer": 0,
+      "why": "The major 10th sounds wide and bright, a major 3rd stretched across an octave; the minor 10th sounds wide and dark, a minor 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Major 10th, 16 semitones up. It sounds wide and bright, a major 3rd stretched across an octave.",
+        "Major 9th is 2 semitones narrower than the interval played. It would sound wide and floating, a whole step stretched across an octave.",
+        "Minor 10th is 1 semitone narrower than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-48"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval is heard from the lower note up to the higher one?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            16
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "Major 9th",
+        "Major 10th",
+        "Minor 10th"
+      ],
+      "answer": 1,
+      "why": "The major 10th sounds wide and bright, a major 3rd stretched across an octave; the minor 10th sounds wide and dark, a minor 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Major 9th is 2 semitones narrower than the interval played. It would sound wide and floating, a whole step stretched across an octave.",
+        "Major 10th, 16 semitones up. It sounds wide and bright, a major 3rd stretched across an octave.",
+        "Minor 10th is 1 semitone narrower than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-49"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the two notes in order. Which interval rises from the first to the second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            15
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.0,
+        "gap": 0.35
+      },
+      "options": [
+        "Major 9th",
+        "Major 10th",
+        "Minor 10th"
+      ],
+      "answer": 2,
+      "why": "The minor 10th sounds wide and dark, a minor 3rd stretched across an octave; the major 10th sounds wide and bright, a major 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Major 9th is 1 semitone narrower than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip.",
+        "Major 10th is 1 semitone wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave. The classic one-semitone slip.",
+        "Minor 10th, 15 semitones up. It sounds wide and dark, a minor 3rd stretched across an octave."
+      ],
+      "id": "ear-interval-compound-50"
+    },
+    {
+      "type": "mcq",
+      "q": "The melody leaps from one note to the next. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            15
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Minor 10th",
+        "Major 9th",
+        "Major 10th"
+      ],
+      "answer": 0,
+      "why": "The minor 10th sounds wide and dark, a minor 3rd stretched across an octave; the major 10th sounds wide and bright, a major 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Minor 10th, 15 semitones up. It sounds wide and dark, a minor 3rd stretched across an octave.",
+        "Major 9th is 1 semitone narrower than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip.",
+        "Major 10th is 1 semitone wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-52"
+    },
+    {
+      "type": "mcq",
+      "q": "Which interval do you hear, going up?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            15
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "Major 9th",
+        "Minor 10th",
+        "Major 10th"
+      ],
+      "answer": 1,
+      "why": "The minor 10th sounds wide and dark, a minor 3rd stretched across an octave; the major 10th sounds wide and bright, a major 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Major 9th is 1 semitone narrower than the interval played. It would sound wide and floating, a whole step stretched across an octave. The classic one-semitone slip.",
+        "Minor 10th, 15 semitones up. It sounds wide and dark, a minor 3rd stretched across an octave.",
+        "Major 10th is 1 semitone wider than the interval played. It would sound wide and bright, a major 3rd stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-53"
+    },
+    {
+      "type": "mcq",
+      "q": "Two notes play, the second higher than the first. Which interval is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            16
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "Major 9th",
+        "Minor 10th",
+        "Major 10th"
+      ],
+      "answer": 2,
+      "why": "The major 10th sounds wide and bright, a major 3rd stretched across an octave; the minor 10th sounds wide and dark, a minor 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Major 9th is 2 semitones narrower than the interval played. It would sound wide and floating, a whole step stretched across an octave.",
+        "Minor 10th is 1 semitone narrower than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave. The classic one-semitone slip.",
+        "Major 10th, 16 semitones up. It sounds wide and bright, a major 3rd stretched across an octave."
+      ],
+      "id": "ear-interval-compound-54"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the two notes in order. Which interval rises from the first to the second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            16
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 1.0,
+        "gap": 0.35
+      },
+      "options": [
+        "Major 9th",
+        "Major 10th",
+        "Minor 10th"
+      ],
+      "answer": 1,
+      "why": "The major 10th sounds wide and bright, a major 3rd stretched across an octave; the minor 10th sounds wide and dark, a minor 3rd stretched across an octave. Judge the gap between the notes, not how high either one is.",
+      "explanations": [
+        "Major 9th is 2 semitones narrower than the interval played. It would sound wide and floating, a whole step stretched across an octave.",
+        "Major 10th, 16 semitones up. It sounds wide and bright, a major 3rd stretched across an octave.",
+        "Minor 10th is 1 semitone narrower than the interval played. It would sound wide and dark, a minor 3rd stretched across an octave. The classic one-semitone slip."
+      ],
+      "id": "ear-interval-compound-56"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "format": "text/1",
+  "sources": [
+    "chr_pivot"
+  ],
+  "mistake": "A pivot chord must contain a new accidental.",
+  "animation_todo": "Keep Am notes fixed and switch the surrounding key labels; show vi becoming ii before destination-key confirmation.",
+  "exercises": [
+    {
+      "id": "harmony-pivot-modulation-1",
+      "type": "qa",
+      "q": "What two roles can Am have in C major and G major?",
+      "a": "vi in C major and ii in G major.",
+      "why": "The same A-minor notes belong to both keys but receive different degrees."
+    },
+    {
+      "id": "harmony-pivot-modulation-2",
+      "type": "qa",
+      "q": "Does a shared Am chord alone prove a move from C to G?",
+      "a": "No. Subsequent context must establish G as the new centre.",
+      "why": "A shared chord offers a bridge; it does not decide which tonic governs what follows."
+    },
+    {
+      "id": "harmony-pivot-modulation-3",
+      "type": "qa",
+      "q": "Em belongs to G major and D major. What are its two numeral roles?",
+      "a": "vi in G major and ii in D major.",
+      "why": "Its notes stay E G B; the reference tonic changes the root degree from six to two."
+    }
+  ]
+}

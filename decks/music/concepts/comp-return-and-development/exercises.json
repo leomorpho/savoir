@@ -1,0 +1,62 @@
+{
+  "format": "text/1",
+  "mistake": "The return of a theme always means the original tonal conflict is resolved.",
+  "animation_todo": "Switch ABA and ABACA section maps. In a separate tonal map, return the secondary theme in the old key or the home key.",
+  "sources": [
+    "fm2_binary",
+    "fm2_ternary",
+    "fm2_rondo",
+    "fm2_sonata",
+    "fm2_variations"
+  ],
+  "exercises": [
+    {
+      "id": "comp-return-and-development-1",
+      "type": "mcq",
+      "q": "A map is A–B–A–C–A. Which element is the recurring refrain?",
+      "why": "A returns between contrasting episodes, supplying the recurring reference in this rondo map.",
+      "options": [
+        "B.",
+        "A.",
+        "C."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "comp-return-and-development-2",
+      "type": "qa",
+      "q": "A brief resolves a secondary theme into the home key. The melody returns in its old contrasting key. What remains unmet?",
+      "a": "The specified tonal resolution into the home key.",
+      "why": "The theme has returned melodically, but the requested change of key area has not occurred."
+    },
+    {
+      "id": "comp-return-and-development-3",
+      "type": "qa",
+      "q": "What distinguishes complete ABA return from merely quoting A inside B?",
+      "a": "ABA restores A as a section; a quotation can be only a fragment within another section.",
+      "why": "Section-level return restores a substantial formal unit; a quotation can recall only a small portion of it."
+    }
+  ],
+  "source_exercises": [
+    "bin-audio",
+    "bin-key",
+    "bin-rounded",
+    "bin-effect",
+    "ter-audio",
+    "ter-vs-rounded",
+    "ter-odd",
+    "ter-effect",
+    "ron-audio",
+    "ron-order",
+    "ron-vs-ter",
+    "ron-effect",
+    "son-audio",
+    "son-key",
+    "son-why",
+    "son-effect",
+    "son-dev",
+    "var-audio",
+    "var-multi",
+    "var-stays"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rtg_tab_note",
+    "rtg_tab_stack",
+    "rtg_grid_read",
+    "rtg_tab_symbols"
+  ],
+  "mistake": "A fret number names a position on a particular string, not a pitch independent of the string.",
+  "animation_todo": "Move one fret number between strings and contrast the resulting pitch with a vertically stacked chord.",
+  "exercises": [
+    {
+      "id": "read-tab-grids-1",
+      "type": "mcq",
+      "q": "On a guitar in standard tuning, three of these positions play the note name A (in any octave). Which one does not?",
+      "why": "Add the fret number to the open string's note, counting semitones, for each position.",
+      "options": [
+        "Low E string, fret 5",
+        "D string, fret 7",
+        "G string, fret 2",
+        "A string, fret 5"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "read-tab-grids-2",
+      "type": "multi_select",
+      "q": "On a guitar in standard tuning, which of these positions play the note name E (in any octave)?",
+      "options": [
+        "Low E string, open",
+        "A string, fret 7",
+        "D string, fret 2",
+        "G string, fret 4",
+        "B string, fret 3",
+        "High E string, fret 12"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "why": "Fret 12 gives the open string's name again, and every other position is found by counting semitones up from its open string."
+    },
+    {
+      "id": "read-tab-grids-3",
+      "type": "qa",
+      "q": "What does a 0 on a guitar tab line mean?",
+      "a": "Play that string open, with no finger on any fret.",
+      "why": "The number is a distance in frets from the open string, and 0 is no distance."
+    },
+    {
+      "id": "read-tab-grids-4",
+      "type": "qa",
+      "q": "On a guitar tab, what does it mean when several fret numbers are stacked in one column?",
+      "a": "Those strings sound together: one strummed chord.",
+      "why": "Columns run in time from left to right, so notes sharing a column share a moment."
+    }
+  ]
+}

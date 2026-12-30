@@ -1,0 +1,403 @@
+{
+  "format": "text/1",
+  "sources": [
+    "emr_tempo_bands",
+    "emr_pulse_rate"
+  ],
+  "mistake": "Faster surface notes always mean a faster beat.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear pulse and subdivision. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A steady beat plays. About how fast is it?",
+      "audio": "_music_e03_tb_01.mp3",
+      "options": [
+        "Slow (under 70)",
+        "Easy (70 to 100)",
+        "Medium (100 to 130)"
+      ],
+      "answer": 0,
+      "why": "Tap along for a few seconds: about one tap per second is 60 BPM, two per second is 120.",
+      "explanations": [
+        "At 56 BPM the beat arrives about 0.9 times a second, inside slow (under 70).",
+        "Easy means 70 to 100 BPM; this beat is 56 BPM, slower than that.",
+        "Medium means 100 to 130 BPM; this beat is 56 BPM, slower than that."
+      ],
+      "id": "ear-rhythm-pulse-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Estimate the tempo of this beat.",
+      "audio": "_music_e03_tb_02.mp3",
+      "options": [
+        "Slow (under 70)",
+        "Easy (70 to 100)",
+        "Medium (100 to 130)"
+      ],
+      "answer": 1,
+      "why": "Tap along for a few seconds: about one tap per second is 60 BPM, two per second is 120.",
+      "explanations": [
+        "Slow means under 70 BPM; this beat is 88 BPM, faster than that.",
+        "At 88 BPM the beat arrives about 1.5 times a second, inside easy (70 to 100).",
+        "Medium means 100 to 130 BPM; this beat is 88 BPM, slower than that."
+      ],
+      "id": "ear-rhythm-pulse-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Which tempo band does this beat fall in?",
+      "audio": "_music_e03_tb_03.mp3",
+      "options": [
+        "Easy (70 to 100)",
+        "Fast (130 to 170)",
+        "Medium (100 to 130)"
+      ],
+      "answer": 2,
+      "why": "Tap along for a few seconds: about one tap per second is 60 BPM, two per second is 120.",
+      "explanations": [
+        "Easy means 70 to 100 BPM; this beat is 118 BPM, faster than that.",
+        "Fast means 130 to 170 BPM; this beat is 118 BPM, slower than that.",
+        "At 118 BPM the beat arrives about 2.0 times a second, inside medium (100 to 130)."
+      ],
+      "id": "ear-rhythm-pulse-3"
+    },
+    {
+      "type": "mcq",
+      "q": "A steady beat plays. About how fast is it?",
+      "audio": "_music_e03_tb_04.mp3",
+      "options": [
+        "Fast (130 to 170)",
+        "Medium (100 to 130)",
+        "Very fast (over 170)"
+      ],
+      "answer": 0,
+      "why": "Tap along for a few seconds: about one tap per second is 60 BPM, two per second is 120.",
+      "explanations": [
+        "At 150 BPM the beat arrives about 2.5 times a second, inside fast (130 to 170).",
+        "Medium means 100 to 130 BPM; this beat is 150 BPM, faster than that.",
+        "Very fast means over 170 BPM; this beat is 150 BPM, slower than that."
+      ],
+      "id": "ear-rhythm-pulse-4"
+    },
+    {
+      "type": "mcq",
+      "q": "Estimate the tempo of this beat.",
+      "audio": "_music_e03_tb_05.mp3",
+      "options": [
+        "Medium (100 to 130)",
+        "Very fast (over 170)",
+        "Fast (130 to 170)"
+      ],
+      "answer": 1,
+      "why": "Tap along for a few seconds: about one tap per second is 60 BPM, two per second is 120.",
+      "explanations": [
+        "Medium means 100 to 130 BPM; this beat is 186 BPM, faster than that.",
+        "At 186 BPM the beat arrives about 3.1 times a second, inside very fast (over 170).",
+        "Fast means 130 to 170 BPM; this beat is 186 BPM, faster than that."
+      ],
+      "id": "ear-rhythm-pulse-5"
+    },
+    {
+      "type": "mcq",
+      "q": "Which tempo band does this beat fall in?",
+      "audio": "_music_e03_tb_06.mp3",
+      "options": [
+        "Easy (70 to 100)",
+        "Slow (under 70)",
+        "Medium (100 to 130)",
+        "Fast (130 to 170)"
+      ],
+      "answer": 1,
+      "why": "Tap along for a few seconds: about one tap per second is 60 BPM, two per second is 120.",
+      "explanations": [
+        "Easy means 70 to 100 BPM; this beat is 62 BPM, slower than that.",
+        "At 62 BPM the beat arrives about 1.0 times a second, inside slow (under 70).",
+        "Medium means 100 to 130 BPM; this beat is 62 BPM, slower than that.",
+        "Fast means 130 to 170 BPM; this beat is 62 BPM, slower than that."
+      ],
+      "id": "ear-rhythm-pulse-6"
+    },
+    {
+      "type": "mcq",
+      "q": "A steady beat plays. About how fast is it?",
+      "audio": "_music_e03_tb_07.mp3",
+      "options": [
+        "Slow (under 70)",
+        "Medium (100 to 130)",
+        "Easy (70 to 100)",
+        "Fast (130 to 170)"
+      ],
+      "answer": 2,
+      "why": "Tap along for a few seconds: about one tap per second is 60 BPM, two per second is 120.",
+      "explanations": [
+        "Slow means under 70 BPM; this beat is 80 BPM, faster than that.",
+        "Medium means 100 to 130 BPM; this beat is 80 BPM, slower than that.",
+        "At 80 BPM the beat arrives about 1.3 times a second, inside easy (70 to 100).",
+        "Fast means 130 to 170 BPM; this beat is 80 BPM, slower than that."
+      ],
+      "id": "ear-rhythm-pulse-7"
+    },
+    {
+      "type": "mcq",
+      "q": "Estimate the tempo of this beat.",
+      "audio": "_music_e03_tb_08.mp3",
+      "options": [
+        "Easy (70 to 100)",
+        "Fast (130 to 170)",
+        "Very fast (over 170)",
+        "Medium (100 to 130)"
+      ],
+      "answer": 3,
+      "why": "Tap along for a few seconds: about one tap per second is 60 BPM, two per second is 120.",
+      "explanations": [
+        "Easy means 70 to 100 BPM; this beat is 124 BPM, faster than that.",
+        "Fast means 130 to 170 BPM; this beat is 124 BPM, slower than that.",
+        "Very fast means over 170 BPM; this beat is 124 BPM, slower than that.",
+        "At 124 BPM the beat arrives about 2.1 times a second, inside medium (100 to 130)."
+      ],
+      "id": "ear-rhythm-pulse-8"
+    },
+    {
+      "type": "mcq",
+      "q": "Which tempo band does this beat fall in?",
+      "audio": "_music_e03_tb_09.mp3",
+      "options": [
+        "Fast (130 to 170)",
+        "Easy (70 to 100)",
+        "Medium (100 to 130)",
+        "Very fast (over 170)"
+      ],
+      "answer": 0,
+      "why": "Tap along for a few seconds: about one tap per second is 60 BPM, two per second is 120.",
+      "explanations": [
+        "At 140 BPM the beat arrives about 2.3 times a second, inside fast (130 to 170).",
+        "Easy means 70 to 100 BPM; this beat is 140 BPM, faster than that.",
+        "Medium means 100 to 130 BPM; this beat is 140 BPM, faster than that.",
+        "Very fast means over 170 BPM; this beat is 140 BPM, slower than that."
+      ],
+      "id": "ear-rhythm-pulse-9"
+    },
+    {
+      "type": "mcq",
+      "q": "A steady beat plays. About how fast is it?",
+      "audio": "_music_e03_tb_10.mp3",
+      "options": [
+        "Slow (under 70)",
+        "Easy (70 to 100)",
+        "Medium (100 to 130)",
+        "Fast (130 to 170)",
+        "Very fast (over 170)"
+      ],
+      "answer": 4,
+      "why": "Tap along for a few seconds: about one tap per second is 60 BPM, two per second is 120.",
+      "explanations": [
+        "Slow means under 70 BPM; this beat is 176 BPM, faster than that.",
+        "Easy means 70 to 100 BPM; this beat is 176 BPM, faster than that.",
+        "Medium means 100 to 130 BPM; this beat is 176 BPM, faster than that.",
+        "Fast means 130 to 170 BPM; this beat is 176 BPM, faster than that.",
+        "At 176 BPM the beat arrives about 2.9 times a second, inside very fast (over 170)."
+      ],
+      "id": "ear-rhythm-pulse-10"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum marks every beat. How many melody notes fall inside each beat?",
+      "audio": "_music_e03_pr_01.mp3",
+      "options": [
+        "2 notes per beat",
+        "1 note per beat",
+        "3 notes per beat",
+        "4 notes per beat"
+      ],
+      "answer": 0,
+      "why": "Fix the drum as the beat, then count how many melody notes land before the following drum hit.",
+      "explanations": [
+        "2 melody notes sit between neighbouring drum hits, so the beat divides in 2.",
+        "One note per beat counts only the drum hits; the melody puts 2 notes in each beat.",
+        "3 per beat would crowd 3 notes in; the melody has 2.",
+        "4 per beat would crowd 4 notes in; the melody has 2."
+      ],
+      "id": "ear-rhythm-pulse-11"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum plays on the beat with a melody over it. How many melody notes sound for each drum hit?",
+      "audio": "_music_e03_pr_02.mp3",
+      "options": [
+        "1 note per beat",
+        "4 notes per beat",
+        "2 notes per beat",
+        "3 notes per beat"
+      ],
+      "answer": 1,
+      "why": "Fix the drum as the beat, then count how many melody notes land before the following drum hit.",
+      "explanations": [
+        "One note per beat counts only the drum hits; the melody puts 4 notes in each beat.",
+        "4 melody notes sit between neighbouring drum hits, so the beat divides in 4.",
+        "2 per beat would leave gaps; the melody puts 4 evenly spaced notes in each beat.",
+        "3 per beat would leave gaps; the melody puts 4 evenly spaced notes in each beat."
+      ],
+      "id": "ear-rhythm-pulse-12"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the drum and the melody. How many melody notes fit between one drum hit and the following one?",
+      "audio": "_music_e03_pr_03.mp3",
+      "options": [
+        "1 note per beat",
+        "2 notes per beat",
+        "3 notes per beat",
+        "4 notes per beat"
+      ],
+      "answer": 2,
+      "why": "Fix the drum as the beat, then count how many melody notes land before the following drum hit.",
+      "explanations": [
+        "One note per beat counts only the drum hits; the melody puts 3 notes in each beat.",
+        "2 per beat would leave gaps; the melody puts 3 evenly spaced notes in each beat.",
+        "3 melody notes sit between neighbouring drum hits, so the beat divides in 3.",
+        "4 per beat would crowd 4 notes in; the melody has 3."
+      ],
+      "id": "ear-rhythm-pulse-13"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum marks every beat. How many melody notes fall inside each beat?",
+      "audio": "_music_e03_pr_04.mp3",
+      "options": [
+        "2 notes per beat",
+        "3 notes per beat",
+        "4 notes per beat",
+        "1 note per beat"
+      ],
+      "answer": 3,
+      "why": "Fix the drum as the beat, then count how many melody notes land before the following drum hit.",
+      "explanations": [
+        "2 per beat would crowd 2 notes in; the melody has 1.",
+        "3 per beat would crowd 3 notes in; the melody has 1.",
+        "4 per beat would crowd 4 notes in; the melody has 1.",
+        "1 melody note sits between neighbouring drum hits, so each beat holds just 1 note."
+      ],
+      "id": "ear-rhythm-pulse-14"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum plays on the beat with a melody over it. How many melody notes sound for each drum hit?",
+      "audio": "_music_e03_pr_05.mp3",
+      "options": [
+        "2 notes per beat",
+        "1 note per beat",
+        "3 notes per beat",
+        "4 notes per beat"
+      ],
+      "answer": 0,
+      "why": "Fix the drum as the beat, then count how many melody notes land before the following drum hit.",
+      "explanations": [
+        "2 melody notes sit between neighbouring drum hits, so the beat divides in 2.",
+        "One note per beat counts only the drum hits; the melody puts 2 notes in each beat.",
+        "3 per beat would crowd 3 notes in; the melody has 2.",
+        "4 per beat would crowd 4 notes in; the melody has 2."
+      ],
+      "id": "ear-rhythm-pulse-15"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the drum and the melody. How many melody notes fit between one drum hit and the following one?",
+      "audio": "_music_e03_pr_06.mp3",
+      "options": [
+        "1 note per beat",
+        "3 notes per beat",
+        "2 notes per beat",
+        "4 notes per beat"
+      ],
+      "answer": 1,
+      "why": "Fix the drum as the beat, then count how many melody notes land before the following drum hit.",
+      "explanations": [
+        "One note per beat counts only the drum hits; the melody puts 3 notes in each beat.",
+        "3 melody notes sit between neighbouring drum hits, so the beat divides in 3.",
+        "2 per beat would leave gaps; the melody puts 3 evenly spaced notes in each beat.",
+        "4 per beat would crowd 4 notes in; the melody has 3."
+      ],
+      "id": "ear-rhythm-pulse-16"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum marks every beat. How many melody notes fall inside each beat?",
+      "audio": "_music_e03_pr_07.mp3",
+      "options": [
+        "1 note per beat",
+        "2 notes per beat",
+        "4 notes per beat",
+        "3 notes per beat"
+      ],
+      "answer": 2,
+      "why": "Fix the drum as the beat, then count how many melody notes land before the following drum hit.",
+      "explanations": [
+        "One note per beat counts only the drum hits; the melody puts 4 notes in each beat.",
+        "2 per beat would leave gaps; the melody puts 4 evenly spaced notes in each beat.",
+        "4 melody notes sit between neighbouring drum hits, so the beat divides in 4.",
+        "3 per beat would leave gaps; the melody puts 4 evenly spaced notes in each beat."
+      ],
+      "id": "ear-rhythm-pulse-17"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum plays on the beat with a melody over it. How many melody notes sound for each drum hit?",
+      "audio": "_music_e03_pr_08.mp3",
+      "options": [
+        "1 note per beat",
+        "3 notes per beat",
+        "4 notes per beat",
+        "2 notes per beat"
+      ],
+      "answer": 3,
+      "why": "Fix the drum as the beat, then count how many melody notes land before the following drum hit.",
+      "explanations": [
+        "One note per beat counts only the drum hits; the melody puts 2 notes in each beat.",
+        "3 per beat would crowd 3 notes in; the melody has 2.",
+        "4 per beat would crowd 4 notes in; the melody has 2.",
+        "2 melody notes sit between neighbouring drum hits, so the beat divides in 2."
+      ],
+      "id": "ear-rhythm-pulse-18"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to the drum and the melody. How many melody notes fit between one drum hit and the following one?",
+      "audio": "_music_e03_pr_09.mp3",
+      "options": [
+        "1 note per beat",
+        "2 notes per beat",
+        "3 notes per beat",
+        "4 notes per beat"
+      ],
+      "answer": 0,
+      "why": "Fix the drum as the beat, then count how many melody notes land before the following drum hit.",
+      "explanations": [
+        "1 melody note sits between neighbouring drum hits, so each beat holds just 1 note.",
+        "2 per beat would crowd 2 notes in; the melody has 1.",
+        "3 per beat would crowd 3 notes in; the melody has 1.",
+        "4 per beat would crowd 4 notes in; the melody has 1."
+      ],
+      "id": "ear-rhythm-pulse-19"
+    },
+    {
+      "type": "mcq",
+      "q": "A drum marks every beat. How many melody notes fall inside each beat?",
+      "audio": "_music_e03_pr_10.mp3",
+      "options": [
+        "1 note per beat",
+        "4 notes per beat",
+        "2 notes per beat",
+        "3 notes per beat"
+      ],
+      "answer": 1,
+      "why": "Fix the drum as the beat, then count how many melody notes land before the following drum hit.",
+      "explanations": [
+        "One note per beat counts only the drum hits; the melody puts 4 notes in each beat.",
+        "4 melody notes sit between neighbouring drum hits, so the beat divides in 4.",
+        "2 per beat would leave gaps; the melody puts 4 evenly spaced notes in each beat.",
+        "3 per beat would leave gaps; the melody puts 4 evenly spaced notes in each beat."
+      ],
+      "id": "ear-rhythm-pulse-20"
+    }
+  ]
+}

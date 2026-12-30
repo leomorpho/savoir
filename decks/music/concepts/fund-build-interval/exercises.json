@@ -1,0 +1,43 @@
+{
+  "format": "text/1",
+  "sources": [
+    "iv_building"
+  ],
+  "mistake": "Choose the required letter span before adjusting the accidental; a matching key alone is not enough.",
+  "animation_todo": "Choose a third above D, first lock the letter F, then adjust its accidental to reach the target size.",
+  "exercises": [
+    {
+      "id": "fund-build-interval-1",
+      "type": "mcq",
+      "q": "What note is a major third above A♭?",
+      "options": [
+        "C",
+        "C♯",
+        "C♭",
+        "D♭"
+      ],
+      "answer": 0,
+      "why": "The letter is C and A♭ up to C is 4 semitones, so no accidental is needed."
+    },
+    {
+      "id": "fund-build-interval-2",
+      "type": "mcq",
+      "q": "In a violin duet, the upper part plays D♭. The lower part matches the F♯ key on a piano, and the score calls for a perfect fifth below D♭. How should the lower note be spelled?",
+      "options": [
+        "A♭",
+        "F♯",
+        "G",
+        "G♭"
+      ],
+      "answer": 3,
+      "why": "Count D, C, B, A, G to find the lower letter. G♭ is seven semitones below D♭ and keeps the intended pitch."
+    },
+    {
+      "id": "fund-build-interval-3",
+      "type": "qa",
+      "q": "Build a major third above D. Should the upper note be F♯ or G♭?",
+      "a": "F♯. D–E–F supplies the third letter; F♯ supplies four semitones.",
+      "why": "G♭ sounds the same on an equal-tempered keyboard but spells a fourth."
+    }
+  ]
+}

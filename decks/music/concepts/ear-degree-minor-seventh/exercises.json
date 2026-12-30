@@ -1,0 +1,527 @@
+{
+  "format": "text/1",
+  "sources": [
+    "esd_natural_harmonic"
+  ],
+  "mistake": "A raised seventh makes the key major.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear natural versus harmonic minor. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A scale plays going up. Which scale is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            10
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.5,
+        "gap": 0.05
+      },
+      "options": [
+        "Harmonic minor",
+        "Natural minor",
+        "Major"
+      ],
+      "answer": 1,
+      "why": "The step into home is a whole step: 7 sits 10 semitones above home and drifts up with no sharp pull.",
+      "explanations": [
+        "Harmonic minor would put degree 7 at 11 semitones above home (here it is 10, a semitone lower).",
+        "Natural minor: the 3rd, 6th and 7th sit at 3, 8 and 10 semitones above home: darker, with a whole step under the top.",
+        "Major would put degree 3 at 4 semitones above home (here it is 3, a semitone lower) and degree 6 at 9 semitones above home (here it is 8, a semitone lower) and degree 7 at 11 semitones above home (here it is 10, a semitone lower)."
+      ],
+      "id": "ear-degree-minor-seventh-1"
+    },
+    {
+      "type": "mcq",
+      "q": "A scale plays going up. Which scale is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            11
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.5,
+        "gap": 0.05
+      },
+      "options": [
+        "Natural minor",
+        "Major",
+        "Harmonic minor"
+      ],
+      "answer": 2,
+      "why": "The 7th is raised to 11 semitones above home, a half step under it, with an exotic 3-semitone gap from the 6th; it pulls up into home.",
+      "explanations": [
+        "Natural minor would put degree 7 at 10 semitones above home (here it is 11, a semitone higher).",
+        "Major would put degree 3 at 4 semitones above home (here it is 3, a semitone lower) and degree 6 at 9 semitones above home (here it is 8, a semitone lower).",
+        "Harmonic minor: a minor scale whose 7th is raised to 11 semitones above home, leaving a 3-semitone gap from the 6th."
+      ],
+      "id": "ear-degree-minor-seventh-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Only the top few notes of a scale going up play, ending on its home note. Which scale do these notes come from?",
+      "audio": {
+        "notes": [
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            10
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.5,
+        "gap": 0.05
+      },
+      "options": [
+        "Natural minor",
+        "Harmonic minor",
+        "Major"
+      ],
+      "answer": 0,
+      "why": "It finishes with whole steps into home: nothing raised, no wide gap.",
+      "explanations": [
+        "Natural minor: the 3rd, 6th and 7th sit at 3, 8 and 10 semitones above home: darker, with a whole step under the top.",
+        "Harmonic minor would put degree 7 at 11 semitones above home (here it is 10, a semitone lower).",
+        "Major would put degree 6 at 9 semitones above home (here it is 8, a semitone lower) and degree 7 at 11 semitones above home (here it is 10, a semitone lower)."
+      ],
+      "id": "ear-degree-minor-seventh-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Only the top few notes of a scale going up play, ending on its home note. Which scale do these notes come from?",
+      "audio": {
+        "notes": [
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            11
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.5,
+        "gap": 0.05
+      },
+      "options": [
+        "Natural minor",
+        "Harmonic minor",
+        "Major"
+      ],
+      "answer": 1,
+      "why": "It has a wide 3-semitone gap just before the final half step into home.",
+      "explanations": [
+        "Natural minor would put degree 7 at 10 semitones above home (here it is 11, a semitone higher).",
+        "Harmonic minor: a minor scale whose 7th is raised to 11 semitones above home, leaving a 3-semitone gap from the 6th.",
+        "Major would put degree 6 at 9 semitones above home (here it is 8, a semitone lower)."
+      ],
+      "id": "ear-degree-minor-seventh-4"
+    },
+    {
+      "type": "mcq",
+      "q": "A scale plays going down to its home note. Which scale is it?",
+      "audio": {
+        "notes": [
+          [
+            12
+          ],
+          [
+            11
+          ],
+          [
+            8
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.5,
+        "gap": 0.05
+      },
+      "options": [
+        "Natural minor",
+        "Major",
+        "Harmonic minor"
+      ],
+      "answer": 2,
+      "why": "Coming down, a half step leaves home and then a wide 3-semitone gap follows.",
+      "explanations": [
+        "Natural minor would put degree 7 at 10 semitones above home (here it is 11, a semitone higher).",
+        "Major would put degree 3 at 4 semitones above home (here it is 3, a semitone lower) and degree 6 at 9 semitones above home (here it is 8, a semitone lower).",
+        "Harmonic minor: a minor scale whose 7th is raised to 11 semitones above home, leaving a 3-semitone gap from the 6th."
+      ],
+      "id": "ear-degree-minor-seventh-5"
+    },
+    {
+      "type": "mcq",
+      "q": "A scale plays going up. Which scale is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            10
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.5,
+        "gap": 0.05
+      },
+      "options": [
+        "Natural minor",
+        "Harmonic minor",
+        "Major"
+      ],
+      "answer": 0,
+      "why": "The step into home is a whole step: 7 sits 10 semitones above home and drifts up with no sharp pull.",
+      "explanations": [
+        "Natural minor: the 3rd, 6th and 7th sit at 3, 8 and 10 semitones above home: darker, with a whole step under the top.",
+        "Harmonic minor would put degree 7 at 11 semitones above home (here it is 10, a semitone lower).",
+        "Major would put degree 3 at 4 semitones above home (here it is 3, a semitone lower) and degree 6 at 9 semitones above home (here it is 8, a semitone lower) and degree 7 at 11 semitones above home (here it is 10, a semitone lower)."
+      ],
+      "id": "ear-degree-minor-seventh-6"
+    },
+    {
+      "type": "mcq",
+      "q": "A scale plays going up. Which scale is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            11
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.5,
+        "gap": 0.05
+      },
+      "options": [
+        "Natural minor",
+        "Harmonic minor",
+        "Major"
+      ],
+      "answer": 1,
+      "why": "The 7th is raised to 11 semitones above home, a half step under it, with an exotic 3-semitone gap from the 6th; it pulls up into home.",
+      "explanations": [
+        "Natural minor would put degree 7 at 10 semitones above home (here it is 11, a semitone higher).",
+        "Harmonic minor: a minor scale whose 7th is raised to 11 semitones above home, leaving a 3-semitone gap from the 6th.",
+        "Major would put degree 3 at 4 semitones above home (here it is 3, a semitone lower) and degree 6 at 9 semitones above home (here it is 8, a semitone lower)."
+      ],
+      "id": "ear-degree-minor-seventh-7"
+    },
+    {
+      "type": "mcq",
+      "q": "Only the top few notes of a scale going up play, ending on its home note. Which scale do these notes come from?",
+      "audio": {
+        "notes": [
+          [
+            8
+          ],
+          [
+            10
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.5,
+        "gap": 0.05
+      },
+      "options": [
+        "Harmonic minor",
+        "Major",
+        "Natural minor"
+      ],
+      "answer": 2,
+      "why": "It finishes with whole steps into home: nothing raised, no wide gap.",
+      "explanations": [
+        "Harmonic minor would put degree 7 at 11 semitones above home (here it is 10, a semitone lower).",
+        "Major would put degree 6 at 9 semitones above home (here it is 8, a semitone lower) and degree 7 at 11 semitones above home (here it is 10, a semitone lower).",
+        "Natural minor: the 3rd, 6th and 7th sit at 3, 8 and 10 semitones above home: darker, with a whole step under the top."
+      ],
+      "id": "ear-degree-minor-seventh-8"
+    },
+    {
+      "type": "mcq",
+      "q": "Only the top few notes of a scale going up play, ending on its home note. Which scale do these notes come from?",
+      "audio": {
+        "notes": [
+          [
+            8
+          ],
+          [
+            11
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.5,
+        "gap": 0.05
+      },
+      "options": [
+        "Harmonic minor",
+        "Natural minor",
+        "Major"
+      ],
+      "answer": 0,
+      "why": "It has a wide 3-semitone gap just before the final half step into home.",
+      "explanations": [
+        "Harmonic minor: a minor scale whose 7th is raised to 11 semitones above home, leaving a 3-semitone gap from the 6th.",
+        "Natural minor would put degree 7 at 10 semitones above home (here it is 11, a semitone higher).",
+        "Major would put degree 6 at 9 semitones above home (here it is 8, a semitone lower)."
+      ],
+      "id": "ear-degree-minor-seventh-9"
+    },
+    {
+      "type": "mcq",
+      "q": "A scale plays going down to its home note. Which scale is it?",
+      "audio": {
+        "notes": [
+          [
+            12
+          ],
+          [
+            10
+          ],
+          [
+            8
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.5,
+        "gap": 0.05
+      },
+      "options": [
+        "Harmonic minor",
+        "Natural minor",
+        "Major"
+      ],
+      "answer": 1,
+      "why": "Coming down, the first step from home is a whole step: the 7th sits 2 semitones under home.",
+      "explanations": [
+        "Harmonic minor would put degree 7 at 11 semitones above home (here it is 10, a semitone lower).",
+        "Natural minor: the 3rd, 6th and 7th sit at 3, 8 and 10 semitones above home: darker, with a whole step under the top.",
+        "Major would put degree 3 at 4 semitones above home (here it is 3, a semitone lower) and degree 6 at 9 semitones above home (here it is 8, a semitone lower) and degree 7 at 11 semitones above home (here it is 10, a semitone lower)."
+      ],
+      "id": "ear-degree-minor-seventh-10"
+    },
+    {
+      "type": "mcq",
+      "q": "Only the top few notes of a scale going up play, ending on its home note. Which scale do these notes come from?",
+      "audio": {
+        "notes": [
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            11
+          ],
+          [
+            12
+          ]
+        ],
+        "root": {
+          "min": "C3",
+          "max": "C5"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.5,
+        "gap": 0.05
+      },
+      "options": [
+        "Natural minor",
+        "Major",
+        "Harmonic minor"
+      ],
+      "answer": 2,
+      "why": "It has a wide 3-semitone gap just before the final half step into home.",
+      "explanations": [
+        "Natural minor would put degree 7 at 10 semitones above home (here it is 11, a semitone higher).",
+        "Major would put degree 6 at 9 semitones above home (here it is 8, a semitone lower).",
+        "Harmonic minor: a minor scale whose 7th is raised to 11 semitones above home, leaving a 3-semitone gap from the 6th."
+      ],
+      "id": "ear-degree-minor-seventh-11"
+    }
+  ]
+}

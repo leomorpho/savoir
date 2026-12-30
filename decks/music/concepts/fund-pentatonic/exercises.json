@@ -1,0 +1,73 @@
+{
+  "format": "text/1",
+  "sources": [
+    "sk2_major_pent",
+    "sk2_minor_pent",
+    "sk2_pent_rotations"
+  ],
+  "mistake": "Five notes alone do not identify the tonic: C major and A minor pentatonic use the same pitch classes.",
+  "animation_todo": "Remove degrees 4 and 7 from C major, then compare the same five pitches organized around A.",
+  "exercises": [
+    {
+      "id": "fund-pentatonic-1",
+      "type": "mcq",
+      "q": "A soloist wants five notes of the major scale with no semitone steps between them. Which two scale notes are dropped?",
+      "options": [
+        "The 4th and 7th",
+        "The 2nd and 6th",
+        "The 3rd and 7th",
+        "The 4th and 6th"
+      ],
+      "answer": 0,
+      "why": "In the major scale the semitone steps lie between 3 and 4 and between 7 and 8, so 4 and 7 go."
+    },
+    {
+      "id": "fund-pentatonic-2",
+      "type": "multi_select",
+      "q": "Which notes make up the G major pentatonic scale?",
+      "options": [
+        "G",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F♯"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "why": "G major pentatonic is 1 2 3 5 6 of G: G A B D E; C (the 4th) and F♯ (the 7th) are left out."
+    },
+    {
+      "id": "fund-pentatonic-3",
+      "type": "mcq",
+      "q": "Three of these notes belong to the C major pentatonic scale. Which does not?",
+      "why": "C major pentatonic is C D E G A: the 4th (F) and 7th (B) are dropped.",
+      "options": [
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "fund-pentatonic-4",
+      "type": "mcq",
+      "q": "Which major pentatonic scale uses only the five black keys of a piano? (G♭ names the same keys as F♯.)",
+      "options": [
+        "F♯ major pentatonic",
+        "C major pentatonic",
+        "G major pentatonic",
+        "B♭ major pentatonic"
+      ],
+      "answer": 0,
+      "why": "Black keys sit two or three semitones apart with no semitone steps, the shape of a major pentatonic."
+    }
+  ]
+}

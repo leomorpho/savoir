@@ -1,0 +1,48 @@
+{
+  "format": "text/1",
+  "mistake": "Quantizing timing automatically fixes or preserves groove dynamics.",
+  "animation_todo": "Adjust snare offset, quantization grid and ghost-note level independently. Show timing displacement separately from accent height.",
+  "sources": [
+    "gr_microtiming",
+    "gr_quantize",
+    "gr_funk_16ths"
+  ],
+  "exercises": [
+    {
+      "id": "comp-timing-dynamics-1",
+      "type": "qa",
+      "q": "A snare is moved onto the grid but all velocities stay fixed. Which dimension changed?",
+      "a": "Timing, not the programmed dynamics.",
+      "why": "Grid position describes onset time; velocity or loudness describes emphasis. One can change without the other."
+    },
+    {
+      "id": "comp-timing-dynamics-2",
+      "type": "qa",
+      "q": "A brief keeps ghost notes softer than backbeats. All hits are set equally loud. What fails?",
+      "a": "The accent hierarchy.",
+      "why": "Ghost notes are subordinate to the main accents. Equal levels remove that relative contrast."
+    },
+    {
+      "id": "comp-timing-dynamics-3",
+      "type": "qa",
+      "q": "Why can a coarse eighth-note quantization damage a sixteenth-note figure?",
+      "a": "Distinct sixteenth positions can collapse onto the coarser grid.",
+      "why": "A coarser grid offers fewer available positions, so notes that were separated by a sixteenth can be snapped together."
+    }
+  ],
+  "source_exercises": [
+    "mt-audio",
+    "mt-audio2",
+    "mt-calc",
+    "mt-cat",
+    "qz-audio",
+    "qz-audio2",
+    "qz-coarse",
+    "qz-removes",
+    "qz-effect",
+    "fk-audio",
+    "fk-calc",
+    "fk-ghost",
+    "fk-effect"
+  ]
+}

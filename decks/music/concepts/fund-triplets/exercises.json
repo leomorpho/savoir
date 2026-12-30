@@ -1,0 +1,62 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rm_triplets",
+    "rm2_sextuplets"
+  ],
+  "mistake": "Three triplet eighths fill one quarter-note span; three ordinary eighths do not.",
+  "animation_todo": "Fit either two straight eighths or three triplet eighths into the same quarter-note span.",
+  "exercises": [
+    {
+      "id": "fund-triplets-1",
+      "type": "qa",
+      "q": "With a quarter note as one beat, how many beats does one note of an eighth-note triplet last?",
+      "why": "1 beat ÷ 3 ≈ 0.33 beats.",
+      "a": "0.33 beats"
+    },
+    {
+      "id": "fund-triplets-2",
+      "type": "mcq",
+      "q": "Three quarter-note triplets fill the same time as which single note?",
+      "options": [
+        "A half note",
+        "A quarter note",
+        "A whole note",
+        "A dotted half note"
+      ],
+      "answer": 0,
+      "why": "A triplet fits three notes into the time of two of the same value."
+    },
+    {
+      "id": "fund-triplets-3",
+      "type": "multi_select",
+      "q": "Which statements are true of a sextuplet of sixteenth notes in 4/4?",
+      "options": [
+        "It holds six even notes in one beat",
+        "It can be felt as 3 + 3",
+        "It can be felt as 2 + 2 + 2",
+        "It fills a beat and a half",
+        "It holds five notes in the time of four"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "why": "Six notes share one beat and the accents choose 3 + 3 or 2 + 2 + 2; a beat and a half is six untupled sixteenths."
+    },
+    {
+      "id": "fund-triplets-4",
+      "type": "mcq",
+      "q": "A drum fill should feel like two triplets rolling back to back. Which accent pattern on six even notes per beat does that?",
+      "options": [
+        "Every second note (2 + 2 + 2)",
+        "Every third note (3 + 3)",
+        "Every fourth note",
+        "Only the first note"
+      ],
+      "answer": 1,
+      "why": "Triplet feel needs groups of three."
+    }
+  ]
+}

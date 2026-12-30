@@ -1,0 +1,46 @@
+{
+  "format": "text/1",
+  "mistake": "A response must copy the call exactly.",
+  "animation_todo": "Place a voice call and an instrumental or drum answer on separate rows. Extend the answer into the next vocal entry to expose a turn-taking violation.",
+  "sources": [
+    "ml_call_response",
+    "vl_riff_vocal"
+  ],
+  "exercises": [
+    {
+      "id": "comp-call-response-1",
+      "type": "mcq",
+      "q": "A singer calls and a drum answers with a contrasting rhythm. Can this be call and response?",
+      "why": "The exchange can cross timbres and use contrasting material. Matching pitch is not required for an answer.",
+      "options": [
+        "No; only a pitched instrument can answer.",
+        "Yes. The exchange does not require a pitched or exact copy.",
+        "No; a response must exactly repeat the call."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "comp-call-response-2",
+      "type": "qa",
+      "q": "A brief requires answers only during vocal rests. The answer overlaps the next vocal phrase. What fails?",
+      "a": "The specified turn-taking boundary.",
+      "why": "The answer must fit inside the allocated rest to preserve the requested alternation of sources."
+    },
+    {
+      "id": "comp-call-response-3",
+      "type": "qa",
+      "q": "How does this exchange differ from an independent countermelody that runs throughout?",
+      "a": "The sources take turns rather than maintaining continuous simultaneous lines.",
+      "why": "Call and response emphasizes alternating entries; ongoing counterpoint emphasizes lines heard together."
+    }
+  ],
+  "source_exercises": [
+    "cr-hear",
+    "cr-match",
+    "cr-vs-qa",
+    "rv-audio",
+    "rv-effect",
+    "rv-why",
+    "rv-blues"
+  ]
+}

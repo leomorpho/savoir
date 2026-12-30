@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "jz_minor_ii_v_i",
+    "dh2_minor_harmony"
+  ],
+  "mistake": "Minor ii–V–i uses only natural-minor notes throughout.",
+  "animation_todo": "Toggle natural-minor v7 and leading-tone V7 under a minor tonic; keep half-diminished ii visible and show the changed third of V.",
+  "exercises": [
+    {
+      "id": "harmony-minor-two-five-one-1",
+      "type": "qa",
+      "q": "Which pitch in G7 lies outside C natural minor?",
+      "a": "B natural.",
+      "why": "C natural minor has B♭; the major dominant raises it to B."
+    },
+    {
+      "id": "harmony-minor-two-five-one-2",
+      "type": "qa",
+      "q": "What is iiø7 in A minor?",
+      "a": "B D F A.",
+      "why": "Alternate A-natural-minor notes from B give a diminished triad and minor seventh."
+    },
+    {
+      "id": "harmony-minor-two-five-one-3",
+      "type": "qa",
+      "q": "What is V7 in G minor when a leading-tone dominant is required?",
+      "a": "D7: D F♯ A C.",
+      "why": "F♯ supplies the raised leading tone to G; natural minor alone would give F natural."
+    }
+  ]
+}

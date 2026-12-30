@@ -1,0 +1,54 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ch_major_triad",
+    "ch_minor_triad",
+    "iv_third_chords"
+  ],
+  "mistake": "Changing the third changes major to minor; the root and perfect fifth can stay fixed.",
+  "animation_todo": "Hold C and G fixed while toggling E and E♭; show the third changing chord quality.",
+  "exercises": [
+    {
+      "id": "fund-major-minor-triad-1",
+      "type": "mcq",
+      "q": "A chord should turn from bright to dark while keeping its root and fifth. What changes?",
+      "options": [
+        "Lower the middle note by one semitone",
+        "Raise the top note by one semitone",
+        "Lower the bottom note by one semitone",
+        "Add the octave above the root"
+      ],
+      "answer": 0,
+      "why": "The third decides major or minor; lowering it one semitone darkens the chord."
+    },
+    {
+      "id": "fund-major-minor-triad-2",
+      "type": "qa",
+      "q": "A triad on C has a 4-semitone third and then a 3-semitone third on top. How many semitones from C to the top note?",
+      "why": "4 + 3 = 7: the outer fifth of a major triad is a perfect fifth, the same as in a minor triad (3 + 4).",
+      "a": "7 semitones"
+    },
+    {
+      "id": "fund-major-minor-triad-3",
+      "type": "mcq",
+      "q": "Which notes make C major? ",
+      "options": [
+        "C–E–G",
+        "C–E-flat–G"
+      ],
+      "answer": 0,
+      "why": "C major is C–E–G."
+    },
+    {
+      "id": "fund-major-minor-triad-4",
+      "type": "mcq",
+      "q": "What changes when C–E-flat–G becomes C–E–G?",
+      "options": [
+        "E-flat moves up to E",
+        "G moves down"
+      ],
+      "answer": 0,
+      "why": "Only the middle note changes."
+    }
+  ]
+}

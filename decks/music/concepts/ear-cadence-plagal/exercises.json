@@ -1,0 +1,688 @@
+{
+  "format": "text/1",
+  "sources": [
+    "epc_cad_plagal_auth"
+  ],
+  "mistake": "Every cadence arriving on tonic is authentic.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear plagal versus authentic cadences. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "A short phrase plays in a major key. How does it end?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -15,
+            4,
+            9,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
+      },
+      "options": [
+        "Half cadence (ends on V)",
+        "Plagal cadence (IV–I)",
+        "Authentic cadence (V–I)"
+      ],
+      "answer": 1,
+      "why": "IV–I has no leading tone, so home is reached by a gentle step in the upper voices and the bass falls a fourth instead of a fifth: soft, not firm.",
+      "explanations": [
+        "Half cadence (ends on V) would sound like this. The phrase stops on V, the chord that points home, so it sounds open, like a comma. This phrase ends IV–I instead.",
+        "Plagal cadence (IV–I). IV then I. The bass moves a fourth down (or a fifth up) to home with no leading tone: a soft closing 'amen'. The phrase here ends IV–I.",
+        "Authentic cadence (V–I) would sound like this. V then I. The bass moves a fifth down (or a fourth up) and the leading tone rises into home: a firm stop. This phrase ends IV–I instead."
+      ],
+      "id": "ear-cadence-plagal-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to how this phrase finishes. Which cadence is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.1
+      },
+      "options": [
+        "Deceptive cadence (V–vi)",
+        "Authentic cadence (V–I)",
+        "Plagal cadence (IV–I)"
+      ],
+      "answer": 1,
+      "why": "A V–I ending lands: the leading tone rises a half step into home and the bass makes the fifth-or-fourth move, so the phrase sounds finished.",
+      "explanations": [
+        "Deceptive cadence (V–vi) would sound like this. V then vi. V promises home but the minor chord vi arrives, sharing two notes with I: the phrase seems to end and carries on. This phrase ends V–I instead.",
+        "Authentic cadence (V–I). V then I. The bass moves a fifth down (or a fourth up) and the leading tone rises into home: a firm stop. The phrase here ends V–I.",
+        "Plagal cadence (IV–I) would sound like this. IV then I. The bass moves a fourth down (or a fifth up) to home with no leading tone: a soft closing 'amen'. This phrase ends V–I instead."
+      ],
+      "id": "ear-cadence-plagal-2"
+    },
+    {
+      "type": "mcq",
+      "q": "A short phrase plays in a major key. How does it end?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -10,
+            5,
+            9,
+            14
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.15
+      },
+      "options": [
+        "Plagal cadence (IV–I)",
+        "Authentic cadence (V–I)",
+        "Deceptive cadence (V–vi)"
+      ],
+      "answer": 0,
+      "why": "IV–I has no leading tone, so home is reached by a gentle step in the upper voices and the bass falls a fourth instead of a fifth: soft, not firm.",
+      "explanations": [
+        "Plagal cadence (IV–I). IV then I. The bass moves a fourth down (or a fifth up) to home with no leading tone: a soft closing 'amen'. The phrase here ends IV–I.",
+        "Authentic cadence (V–I) would sound like this. V then I. The bass moves a fifth down (or a fourth up) and the leading tone rises into home: a firm stop. This phrase ends IV–I instead.",
+        "Deceptive cadence (V–vi) would sound like this. V then vi. V promises home but the minor chord vi arrives, sharing two notes with I: the phrase seems to end and carries on. This phrase ends IV–I instead."
+      ],
+      "id": "ear-cadence-plagal-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to how this phrase finishes. Which cadence is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -10,
+            2,
+            5,
+            9
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.75,
+        "gap": 0.1
+      },
+      "options": [
+        "Authentic cadence (V–I)",
+        "Plagal cadence (IV–I)",
+        "Half cadence (ends on V)"
+      ],
+      "answer": 0,
+      "why": "A V–I ending lands: the leading tone rises a half step into home and the bass makes the fifth-or-fourth move, so the phrase sounds finished.",
+      "explanations": [
+        "Authentic cadence (V–I). V then I. The bass moves a fifth down (or a fourth up) and the leading tone rises into home: a firm stop. The phrase here ends V–I.",
+        "Plagal cadence (IV–I) would sound like this. IV then I. The bass moves a fourth down (or a fifth up) to home with no leading tone: a soft closing 'amen'. This phrase ends V–I instead.",
+        "Half cadence (ends on V) would sound like this. The phrase stops on V, the chord that points home, so it sounds open, like a comma. This phrase ends V–I instead."
+      ],
+      "id": "ear-cadence-plagal-4"
+    },
+    {
+      "type": "mcq",
+      "q": "A short phrase plays in a major key. How does it end?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -8,
+            4,
+            7,
+            11
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.12
+      },
+      "options": [
+        "Plagal cadence (IV–I)",
+        "Authentic cadence (V–I)",
+        "Half cadence (ends on V)"
+      ],
+      "answer": 0,
+      "why": "IV–I has no leading tone, so home is reached by a gentle step in the upper voices and the bass falls a fourth instead of a fifth: soft, not firm.",
+      "explanations": [
+        "Plagal cadence (IV–I). IV then I. The bass moves a fourth down (or a fifth up) to home with no leading tone: a soft closing 'amen'. The phrase here ends IV–I.",
+        "Authentic cadence (V–I) would sound like this. V then I. The bass moves a fifth down (or a fourth up) and the leading tone rises into home: a firm stop. This phrase ends IV–I instead.",
+        "Half cadence (ends on V) would sound like this. The phrase stops on V, the chord that points home, so it sounds open, like a comma. This phrase ends IV–I instead."
+      ],
+      "id": "ear-cadence-plagal-5"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to how this phrase finishes. Which cadence is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -15,
+            0,
+            4,
+            9
+          ],
+          [
+            -10,
+            2,
+            5,
+            9
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.85,
+        "gap": 0.14
+      },
+      "options": [
+        "Plagal cadence (IV–I)",
+        "Authentic cadence (V–I)",
+        "Deceptive cadence (V–vi)"
+      ],
+      "answer": 1,
+      "why": "A V–I ending lands: the leading tone rises a half step into home and the bass makes the fifth-or-fourth move, so the phrase sounds finished.",
+      "explanations": [
+        "Plagal cadence (IV–I) would sound like this. IV then I. The bass moves a fourth down (or a fifth up) to home with no leading tone: a soft closing 'amen'. This phrase ends V–I instead.",
+        "Authentic cadence (V–I). V then I. The bass moves a fifth down (or a fourth up) and the leading tone rises into home: a firm stop. The phrase here ends V–I.",
+        "Deceptive cadence (V–vi) would sound like this. V then vi. V promises home but the minor chord vi arrives, sharing two notes with I: the phrase seems to end and carries on. This phrase ends V–I instead."
+      ],
+      "id": "ear-cadence-plagal-6"
+    },
+    {
+      "type": "mcq",
+      "q": "A short phrase plays in a major key. How does it end?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -15,
+            4,
+            9,
+            12
+          ],
+          [
+            -10,
+            5,
+            9,
+            14
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.12
+      },
+      "options": [
+        "Authentic cadence (V–I)",
+        "Deceptive cadence (V–vi)",
+        "Plagal cadence (IV–I)"
+      ],
+      "answer": 2,
+      "why": "IV–I has no leading tone, so home is reached by a gentle step in the upper voices and the bass falls a fourth instead of a fifth: soft, not firm.",
+      "explanations": [
+        "Authentic cadence (V–I) would sound like this. V then I. The bass moves a fifth down (or a fourth up) and the leading tone rises into home: a firm stop. This phrase ends IV–I instead.",
+        "Deceptive cadence (V–vi) would sound like this. V then vi. V promises home but the minor chord vi arrives, sharing two notes with I: the phrase seems to end and carries on. This phrase ends IV–I instead.",
+        "Plagal cadence (IV–I). IV then I. The bass moves a fourth down (or a fifth up) to home with no leading tone: a soft closing 'amen'. The phrase here ends IV–I."
+      ],
+      "id": "ear-cadence-plagal-7"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to how this phrase finishes. Which cadence is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -15,
+            0,
+            4,
+            9
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.1
+      },
+      "options": [
+        "Half cadence (ends on V)",
+        "Authentic cadence (V–I)",
+        "Plagal cadence (IV–I)"
+      ],
+      "answer": 1,
+      "why": "A V–I ending lands: the leading tone rises a half step into home and the bass makes the fifth-or-fourth move, so the phrase sounds finished.",
+      "explanations": [
+        "Half cadence (ends on V) would sound like this. The phrase stops on V, the chord that points home, so it sounds open, like a comma. This phrase ends V–I instead.",
+        "Authentic cadence (V–I). V then I. The bass moves a fifth down (or a fourth up) and the leading tone rises into home: a firm stop. The phrase here ends V–I.",
+        "Plagal cadence (IV–I) would sound like this. IV then I. The bass moves a fourth down (or a fifth up) to home with no leading tone: a soft closing 'amen'. This phrase ends V–I instead."
+      ],
+      "id": "ear-cadence-plagal-8"
+    },
+    {
+      "type": "mcq",
+      "q": "A short phrase plays in a major key. How does it end?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -8,
+            4,
+            7,
+            11
+          ],
+          [
+            -3,
+            4,
+            9,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.15
+      },
+      "options": [
+        "Plagal cadence (IV–I)",
+        "Authentic cadence (V–I)",
+        "Half cadence (ends on V)"
+      ],
+      "answer": 0,
+      "why": "IV–I has no leading tone, so home is reached by a gentle step in the upper voices and the bass falls a fourth instead of a fifth: soft, not firm.",
+      "explanations": [
+        "Plagal cadence (IV–I). IV then I. The bass moves a fourth down (or a fifth up) to home with no leading tone: a soft closing 'amen'. The phrase here ends IV–I.",
+        "Authentic cadence (V–I) would sound like this. V then I. The bass moves a fifth down (or a fourth up) and the leading tone rises into home: a firm stop. This phrase ends IV–I instead.",
+        "Half cadence (ends on V) would sound like this. The phrase stops on V, the chord that points home, so it sounds open, like a comma. This phrase ends IV–I instead."
+      ],
+      "id": "ear-cadence-plagal-9"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to how this phrase finishes. Which cadence is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            0,
+            4,
+            7
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -10,
+            2,
+            5,
+            9
+          ],
+          [
+            -17,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.75,
+        "gap": 0.1
+      },
+      "options": [
+        "Deceptive cadence (V–vi)",
+        "Authentic cadence (V–I)",
+        "Plagal cadence (IV–I)"
+      ],
+      "answer": 1,
+      "why": "A V–I ending lands: the leading tone rises a half step into home and the bass makes the fifth-or-fourth move, so the phrase sounds finished.",
+      "explanations": [
+        "Deceptive cadence (V–vi) would sound like this. V then vi. V promises home but the minor chord vi arrives, sharing two notes with I: the phrase seems to end and carries on. This phrase ends V–I instead.",
+        "Authentic cadence (V–I). V then I. The bass moves a fifth down (or a fourth up) and the leading tone rises into home: a firm stop. The phrase here ends V–I.",
+        "Plagal cadence (IV–I) would sound like this. IV then I. The bass moves a fourth down (or a fifth up) to home with no leading tone: a soft closing 'amen'. This phrase ends V–I instead."
+      ],
+      "id": "ear-cadence-plagal-10"
+    },
+    {
+      "type": "mcq",
+      "q": "A short phrase plays in a major key. How does it end?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -10,
+            5,
+            9,
+            14
+          ],
+          [
+            -3,
+            4,
+            9,
+            12
+          ],
+          [
+            -7,
+            5,
+            9,
+            12
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.65,
+        "gap": 0.12
+      },
+      "options": [
+        "Deceptive cadence (V–vi)",
+        "Plagal cadence (IV–I)",
+        "Authentic cadence (V–I)"
+      ],
+      "answer": 1,
+      "why": "IV–I has no leading tone, so home is reached by a gentle step in the upper voices and the bass falls a fourth instead of a fifth: soft, not firm.",
+      "explanations": [
+        "Deceptive cadence (V–vi) would sound like this. V then vi. V promises home but the minor chord vi arrives, sharing two notes with I: the phrase seems to end and carries on. This phrase ends IV–I instead.",
+        "Plagal cadence (IV–I). IV then I. The bass moves a fourth down (or a fifth up) to home with no leading tone: a soft closing 'amen'. The phrase here ends IV–I.",
+        "Authentic cadence (V–I) would sound like this. V then I. The bass moves a fifth down (or a fourth up) and the leading tone rises into home: a firm stop. This phrase ends IV–I instead."
+      ],
+      "id": "ear-cadence-plagal-11"
+    },
+    {
+      "type": "mcq",
+      "q": "Listen to how this phrase finishes. Which cadence is it?",
+      "audio": {
+        "notes": [
+          [
+            -12,
+            4,
+            7,
+            12
+          ],
+          [
+            -8,
+            4,
+            7,
+            11
+          ],
+          [
+            -7,
+            0,
+            5,
+            9
+          ],
+          [
+            -5,
+            2,
+            7,
+            11
+          ],
+          [
+            -12,
+            4,
+            7,
+            12
+          ]
+        ],
+        "root": {
+          "min": "F3",
+          "max": "E4"
+        },
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.85,
+        "gap": 0.14
+      },
+      "options": [
+        "Half cadence (ends on V)",
+        "Plagal cadence (IV–I)",
+        "Authentic cadence (V–I)"
+      ],
+      "answer": 2,
+      "why": "A V–I ending lands: the leading tone rises a half step into home and the bass makes the fifth-or-fourth move, so the phrase sounds finished.",
+      "explanations": [
+        "Half cadence (ends on V) would sound like this. The phrase stops on V, the chord that points home, so it sounds open, like a comma. This phrase ends V–I instead.",
+        "Plagal cadence (IV–I) would sound like this. IV then I. The bass moves a fourth down (or a fifth up) to home with no leading tone: a soft closing 'amen'. This phrase ends V–I instead.",
+        "Authentic cadence (V–I). V then I. The bass moves a fifth down (or a fourth up) and the leading tone rises into home: a firm stop. The phrase here ends V–I."
+      ],
+      "id": "ear-cadence-plagal-12"
+    }
+  ]
+}

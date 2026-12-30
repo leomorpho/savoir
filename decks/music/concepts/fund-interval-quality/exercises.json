@@ -1,0 +1,63 @@
+{
+  "format": "text/1",
+  "sources": [
+    "iv_quality",
+    "iv_semitones"
+  ],
+  "mistake": "A letter count gives the interval number, but not its complete quality.",
+  "animation_todo": "Keep C–E letter spelling fixed and switch E between flat, natural and sharp; show changing semitone width.",
+  "exercises": [
+    {
+      "id": "fund-interval-quality-1",
+      "type": "mcq",
+      "q": "A perfect fourth is made one semitone narrower, keeping its letter names. What quality does it become?",
+      "options": [
+        "Minor",
+        "Augmented",
+        "Major",
+        "Diminished"
+      ],
+      "answer": 3,
+      "why": "Perfect shrinks to diminished and grows to augmented; major and minor do not apply to a fourth."
+    },
+    {
+      "id": "fund-interval-quality-2",
+      "type": "match",
+      "q": "Match each semitone count to the simple interval it makes.",
+      "pairs": [
+        [
+          "3 semitones",
+          "Minor third"
+        ],
+        [
+          "5 semitones",
+          "Perfect fourth"
+        ],
+        [
+          "8 semitones",
+          "Minor sixth"
+        ],
+        [
+          "10 semitones",
+          "Minor seventh"
+        ],
+        [
+          "11 semitones",
+          "Major seventh"
+        ]
+      ],
+      "extra": [
+        "Major third",
+        "Perfect fifth"
+      ],
+      "why": "The sizes run 1 to 12 in order; 3 is minor third, 5 fourth, 8 minor sixth, 10 minor seventh, 11 major seventh."
+    },
+    {
+      "id": "fund-interval-quality-3",
+      "type": "qa",
+      "q": "How many semitones are in a major sixth?",
+      "why": "A major sixth is 9 semitones, one more than a minor sixth (8).",
+      "a": "9 semitones"
+    }
+  ]
+}

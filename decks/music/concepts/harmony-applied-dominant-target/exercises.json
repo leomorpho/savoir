@@ -1,0 +1,32 @@
+{
+  "format": "text/1",
+  "sources": [
+    "chr_secondary_dom",
+    "jz_secondary_ii_v"
+  ],
+  "mistake": "V/ii means put scale degree two in the bass of V.",
+  "animation_todo": "Choose ii, V or vi as target; display the target root before deriving its applied dominant and distinguish analysis slash from bass slash.",
+  "exercises": [
+    {
+      "id": "harmony-applied-dominant-target-1",
+      "type": "qa",
+      "q": "What does V/vi target in C major?",
+      "a": "A minor, the vi chord.",
+      "why": "The denominator vi identifies A minor, not a bass position."
+    },
+    {
+      "id": "harmony-applied-dominant-target-2",
+      "type": "qa",
+      "q": "What major triad is V/vi in C major?",
+      "a": "E major.",
+      "why": "E lies a fifth above A and its G♯ points toward A."
+    },
+    {
+      "id": "harmony-applied-dominant-target-3",
+      "type": "qa",
+      "q": "In D major, what is V/V and which chord does it target?",
+      "a": "E major, targeting A major.",
+      "why": "V is A; E is the dominant of that local target, with G♯ leading to A."
+    }
+  ]
+}

@@ -1,0 +1,1058 @@
+{
+  "format": "text/1",
+  "sources": [
+    "eit_count_blended",
+    "eit_count_distinct",
+    "eit_homo_poly",
+    "eit_mono_homo",
+    "eit_texture_three"
+  ],
+  "mistake": "Two instruments automatically mean two independent melodic lines.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear layers and independent lines. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "How many separate lines do you hear?",
+      "audio": "_music_e19_x_cb_01.mp3",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": 1,
+      "why": "Listen for a second tune in the lower register that holds while the top one moves, and moves while it holds.",
+      "explanations": [
+        "One: a second line is present in the lower register and moves on its own.",
+        "Two: two separate lines play.",
+        "Three: only two lines sound; there is no third tune."
+      ],
+      "id": "ear-timbre-texture-1"
+    },
+    {
+      "type": "mcq",
+      "q": "How many independent parts play here, all on one instrument?",
+      "audio": "_music_e19_x_cb_02.mp3",
+      "options": [
+        "Three",
+        "One",
+        "Two"
+      ],
+      "answer": 1,
+      "why": "Listen below the tune: if nothing under it moves on its own, there is one line.",
+      "explanations": [
+        "Three: there are not three tunes; only one line plays.",
+        "One: a single line plays.",
+        "Two: a second line would have its own tune; here the high part is the only tune."
+      ],
+      "id": "ear-timbre-texture-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Count the lines in this passage.",
+      "audio": "_music_e19_x_cb_03.mp3",
+      "options": [
+        "Two",
+        "Three",
+        "One"
+      ],
+      "answer": 1,
+      "why": "Add the bass: it is a third line when it has its own rhythm under the other two.",
+      "explanations": [
+        "Two: the third line is the low part, which has its own rhythm under the others.",
+        "Three: three separate lines play.",
+        "One: more than one line is present; the low parts move on their own."
+      ],
+      "id": "ear-timbre-texture-3"
+    },
+    {
+      "type": "mcq",
+      "q": "How many separate lines do you hear?",
+      "audio": "_music_e19_x_cb_04.mp3",
+      "options": [
+        "Two",
+        "Three",
+        "One"
+      ],
+      "answer": 0,
+      "why": "Listen for a second tune in the lower register that holds while the top one moves, and moves while it holds.",
+      "explanations": [
+        "Two: two separate lines play.",
+        "Three: only two lines sound; there is no third tune.",
+        "One: a second line is present in the lower register and moves on its own."
+      ],
+      "id": "ear-timbre-texture-4"
+    },
+    {
+      "type": "mcq",
+      "q": "How many independent parts play here, all on one instrument?",
+      "audio": "_music_e19_x_cb_05.mp3",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": 0,
+      "why": "Listen below the tune: if nothing under it moves on its own, there is one line.",
+      "explanations": [
+        "One: a single line plays.",
+        "Two: a second line would have its own tune; here the high part is the only tune.",
+        "Three: there are not three tunes; only one line plays."
+      ],
+      "id": "ear-timbre-texture-5"
+    },
+    {
+      "type": "mcq",
+      "q": "Count the lines in this passage.",
+      "audio": "_music_e19_x_cb_06.mp3",
+      "options": [
+        "Three",
+        "One",
+        "Two"
+      ],
+      "answer": 2,
+      "why": "Listen for a second tune in the lower register that holds while the top one moves, and moves while it holds.",
+      "explanations": [
+        "Three: only two lines sound; there is no third tune.",
+        "One: a second line is present in the lower register and moves on its own.",
+        "Two: two separate lines play."
+      ],
+      "id": "ear-timbre-texture-6"
+    },
+    {
+      "type": "mcq",
+      "q": "How many separate lines do you hear?",
+      "audio": "_music_e19_x_cb_07.mp3",
+      "options": [
+        "Three",
+        "One",
+        "Two"
+      ],
+      "answer": 0,
+      "why": "Add the bass: it is a third line when it has its own rhythm under the other two.",
+      "explanations": [
+        "Three: three separate lines play.",
+        "One: more than one line is present; the low parts move on their own.",
+        "Two: the third line is the low part, which has its own rhythm under the others."
+      ],
+      "id": "ear-timbre-texture-7"
+    },
+    {
+      "type": "mcq",
+      "q": "How many independent parts play here, all on one instrument?",
+      "audio": "_music_e19_x_cb_08.mp3",
+      "options": [
+        "Two",
+        "Three",
+        "One"
+      ],
+      "answer": 0,
+      "why": "Listen for a second tune in the lower register that holds while the top one moves, and moves while it holds.",
+      "explanations": [
+        "Two: two separate lines play.",
+        "Three: only two lines sound; there is no third tune.",
+        "One: a second line is present in the lower register and moves on its own."
+      ],
+      "id": "ear-timbre-texture-8"
+    },
+    {
+      "type": "mcq",
+      "q": "Count the lines in this passage.",
+      "audio": "_music_e19_x_cb_09.mp3",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": 0,
+      "why": "Listen below the tune: if nothing under it moves on its own, there is one line.",
+      "explanations": [
+        "One: a single line plays.",
+        "Two: a second line would have its own tune; here the high part is the only tune.",
+        "Three: there are not three tunes; only one line plays."
+      ],
+      "id": "ear-timbre-texture-9"
+    },
+    {
+      "type": "mcq",
+      "q": "How many separate lines do you hear?",
+      "audio": "_music_e19_x_cb_10.mp3",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": 2,
+      "why": "Add the bass: it is a third line when it has its own rhythm under the other two.",
+      "explanations": [
+        "One: more than one line is present; the low parts move on their own.",
+        "Two: the third line is the low part, which has its own rhythm under the others.",
+        "Three: three separate lines play."
+      ],
+      "id": "ear-timbre-texture-10"
+    },
+    {
+      "type": "mcq",
+      "q": "How many separate lines do you hear?",
+      "audio": "_music_e19_x_cd_01.mp3",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": 0,
+      "why": "Listen below the tune: if nothing under it moves on its own, there is one line.",
+      "explanations": [
+        "One: a single line plays.",
+        "Two: a second line would have its own tune; here the high part is the only tune.",
+        "Three: there are not three tunes; only one line plays."
+      ],
+      "id": "ear-timbre-texture-11"
+    },
+    {
+      "type": "mcq",
+      "q": "How many independent melodic parts play here?",
+      "audio": "_music_e19_x_cd_02.mp3",
+      "options": [
+        "Three",
+        "One",
+        "Two"
+      ],
+      "answer": 2,
+      "why": "Listen for a second tune in the lower register that holds while the top one moves, and moves while it holds.",
+      "explanations": [
+        "Three: only two lines sound; there is no third tune.",
+        "One: a second line is present in the lower register and moves on its own.",
+        "Two: two separate lines play."
+      ],
+      "id": "ear-timbre-texture-12"
+    },
+    {
+      "type": "mcq",
+      "q": "Count the lines in this passage.",
+      "audio": "_music_e19_x_cd_03.mp3",
+      "options": [
+        "Two",
+        "Three",
+        "One"
+      ],
+      "answer": 1,
+      "why": "Add the bass: it is a third line when it has its own rhythm under the other two.",
+      "explanations": [
+        "Two: the third line is the low part, which has its own rhythm under the others.",
+        "Three: three separate lines play.",
+        "One: more than one line is present; the low parts move on their own."
+      ],
+      "id": "ear-timbre-texture-13"
+    },
+    {
+      "type": "mcq",
+      "q": "How many separate lines do you hear?",
+      "audio": "_music_e19_x_cd_04.mp3",
+      "options": [
+        "Two",
+        "Three",
+        "One"
+      ],
+      "answer": 2,
+      "why": "Listen below the tune: if nothing under it moves on its own, there is one line.",
+      "explanations": [
+        "Two: a second line would have its own tune; here the high part is the only tune.",
+        "Three: there are not three tunes; only one line plays.",
+        "One: a single line plays."
+      ],
+      "id": "ear-timbre-texture-14"
+    },
+    {
+      "type": "mcq",
+      "q": "How many independent melodic parts play here?",
+      "audio": "_music_e19_x_cd_05.mp3",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": 1,
+      "why": "Listen for a second tune in the lower register that holds while the top one moves, and moves while it holds.",
+      "explanations": [
+        "One: a second line is present in the lower register and moves on its own.",
+        "Two: two separate lines play.",
+        "Three: only two lines sound; there is no third tune."
+      ],
+      "id": "ear-timbre-texture-15"
+    },
+    {
+      "type": "mcq",
+      "q": "Count the lines in this passage.",
+      "audio": "_music_e19_x_cd_06.mp3",
+      "options": [
+        "Three",
+        "One",
+        "Two"
+      ],
+      "answer": 0,
+      "why": "Add the bass: it is a third line when it has its own rhythm under the other two.",
+      "explanations": [
+        "Three: three separate lines play.",
+        "One: more than one line is present; the low parts move on their own.",
+        "Two: the third line is the low part, which has its own rhythm under the others."
+      ],
+      "id": "ear-timbre-texture-16"
+    },
+    {
+      "type": "mcq",
+      "q": "How many separate lines do you hear?",
+      "audio": "_music_e19_x_cd_07.mp3",
+      "options": [
+        "Three",
+        "One",
+        "Two"
+      ],
+      "answer": 2,
+      "why": "Listen for a second tune in the lower register that holds while the top one moves, and moves while it holds.",
+      "explanations": [
+        "Three: only two lines sound; there is no third tune.",
+        "One: a second line is present in the lower register and moves on its own.",
+        "Two: two separate lines play."
+      ],
+      "id": "ear-timbre-texture-17"
+    },
+    {
+      "type": "mcq",
+      "q": "How many independent melodic parts play here?",
+      "audio": "_music_e19_x_cd_08.mp3",
+      "options": [
+        "Two",
+        "Three",
+        "One"
+      ],
+      "answer": 2,
+      "why": "Listen below the tune: if nothing under it moves on its own, there is one line.",
+      "explanations": [
+        "Two: a second line would have its own tune; here the high part is the only tune.",
+        "Three: there are not three tunes; only one line plays.",
+        "One: a single line plays."
+      ],
+      "id": "ear-timbre-texture-18"
+    },
+    {
+      "type": "mcq",
+      "q": "Count the lines in this passage.",
+      "audio": "_music_e19_x_cd_09.mp3",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": 2,
+      "why": "Add the bass: it is a third line when it has its own rhythm under the other two.",
+      "explanations": [
+        "One: more than one line is present; the low parts move on their own.",
+        "Two: the third line is the low part, which has its own rhythm under the others.",
+        "Three: three separate lines play."
+      ],
+      "id": "ear-timbre-texture-19"
+    },
+    {
+      "type": "mcq",
+      "q": "How many separate lines do you hear?",
+      "audio": "_music_e19_x_cd_10.mp3",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": 1,
+      "why": "Listen for a second tune in the lower register that holds while the top one moves, and moves while it holds.",
+      "explanations": [
+        "One: a second line is present in the lower register and moves on its own.",
+        "Two: two separate lines play.",
+        "Three: only two lines sound; there is no third tune."
+      ],
+      "id": "ear-timbre-texture-20"
+    },
+    {
+      "type": "mcq",
+      "q": "A short passage plays. Which texture is it?",
+      "audio": "_music_e19_x_hp_01.mp3",
+      "options": [
+        "Homophony",
+        "Polyphony",
+        "Monophony"
+      ],
+      "answer": 1,
+      "why": "Follow the lower part by itself: it makes a tune with its own rhythm, not just chords under the top line.",
+      "explanations": [
+        "Homophony has one tune with supporting chords; here the other parts are tunes with their own rhythm that do not just follow the top line.",
+        "Polyphony: two or more lines sound together, each with its own rhythm and shape.",
+        "Monophony is a single line; here two or more tunes sound together."
+      ],
+      "id": "ear-timbre-texture-21"
+    },
+    {
+      "type": "mcq",
+      "q": "How are the parts of this music arranged?",
+      "audio": "_music_e19_x_hp_02.mp3",
+      "options": [
+        "Monophony",
+        "Homophony",
+        "Polyphony"
+      ],
+      "answer": 1,
+      "why": "Ask whether the lower parts have tunes of their own. Here they only support, so one line leads and the rest are chords.",
+      "explanations": [
+        "Monophony is one line alone; here chords sit under the tune.",
+        "Homophony: one tune leads and the lower parts support it as chords.",
+        "Polyphony needs the lower parts to be tunes in their own right; here they only back the tune, moving with it or repeating a chord."
+      ],
+      "id": "ear-timbre-texture-22"
+    },
+    {
+      "type": "mcq",
+      "q": "Which texture does this passage have?",
+      "audio": "_music_e19_x_hp_03.mp3",
+      "options": [
+        "Polyphony",
+        "Monophony",
+        "Homophony"
+      ],
+      "answer": 2,
+      "why": "Ask whether the lower parts have tunes of their own. Here they only support, so one line leads and the rest are chords.",
+      "explanations": [
+        "Polyphony needs the lower parts to be tunes in their own right; here they only back the tune, moving with it or repeating a chord.",
+        "Monophony is one line alone; here chords sit under the tune.",
+        "Homophony: one tune leads and the lower parts support it as chords."
+      ],
+      "id": "ear-timbre-texture-23"
+    },
+    {
+      "type": "mcq",
+      "q": "A short passage plays. Which texture is it?",
+      "audio": "_music_e19_x_hp_04.mp3",
+      "options": [
+        "Polyphony",
+        "Monophony",
+        "Homophony"
+      ],
+      "answer": 0,
+      "why": "Follow the lower part by itself: it makes a tune with its own rhythm, not just chords under the top line.",
+      "explanations": [
+        "Polyphony: two or more lines sound together, each with its own rhythm and shape.",
+        "Monophony is a single line; here two or more tunes sound together.",
+        "Homophony has one tune with supporting chords; here the other parts are tunes with their own rhythm that do not just follow the top line."
+      ],
+      "id": "ear-timbre-texture-24"
+    },
+    {
+      "type": "mcq",
+      "q": "How are the parts of this music arranged?",
+      "audio": "_music_e19_x_hp_05.mp3",
+      "options": [
+        "Homophony",
+        "Polyphony",
+        "Monophony"
+      ],
+      "answer": 1,
+      "why": "Follow the lower part by itself: it makes a tune with its own rhythm, not just chords under the top line.",
+      "explanations": [
+        "Homophony has one tune with supporting chords; here the other parts are tunes with their own rhythm that do not just follow the top line.",
+        "Polyphony: two or more lines sound together, each with its own rhythm and shape.",
+        "Monophony is a single line; here two or more tunes sound together."
+      ],
+      "id": "ear-timbre-texture-25"
+    },
+    {
+      "type": "mcq",
+      "q": "Which texture does this passage have?",
+      "audio": "_music_e19_x_hp_06.mp3",
+      "options": [
+        "Monophony",
+        "Homophony",
+        "Polyphony"
+      ],
+      "answer": 1,
+      "why": "Ask whether the lower parts have tunes of their own. Here they only support, so one line leads and the rest are chords.",
+      "explanations": [
+        "Monophony is one line alone; here chords sit under the tune.",
+        "Homophony: one tune leads and the lower parts support it as chords.",
+        "Polyphony needs the lower parts to be tunes in their own right; here they only back the tune, moving with it or repeating a chord."
+      ],
+      "id": "ear-timbre-texture-26"
+    },
+    {
+      "type": "mcq",
+      "q": "A short passage plays. Which texture is it?",
+      "audio": "_music_e19_x_hp_07.mp3",
+      "options": [
+        "Monophony",
+        "Homophony",
+        "Polyphony"
+      ],
+      "answer": 2,
+      "why": "Follow the lower part by itself: it makes a tune with its own rhythm, not just chords under the top line.",
+      "explanations": [
+        "Monophony is a single line; here two or more tunes sound together.",
+        "Homophony has one tune with supporting chords; here the other parts are tunes with their own rhythm that do not just follow the top line.",
+        "Polyphony: two or more lines sound together, each with its own rhythm and shape."
+      ],
+      "id": "ear-timbre-texture-27"
+    },
+    {
+      "type": "mcq",
+      "q": "How are the parts of this music arranged?",
+      "audio": "_music_e19_x_hp_08.mp3",
+      "options": [
+        "Polyphony",
+        "Monophony",
+        "Homophony"
+      ],
+      "answer": 2,
+      "why": "Ask whether the lower parts have tunes of their own. Here they only support, so one line leads and the rest are chords.",
+      "explanations": [
+        "Polyphony needs the lower parts to be tunes in their own right; here they only back the tune, moving with it or repeating a chord.",
+        "Monophony is one line alone; here chords sit under the tune.",
+        "Homophony: one tune leads and the lower parts support it as chords."
+      ],
+      "id": "ear-timbre-texture-28"
+    },
+    {
+      "type": "mcq",
+      "q": "Which texture does this passage have?",
+      "audio": "_music_e19_x_hp_09.mp3",
+      "options": [
+        "Homophony",
+        "Polyphony",
+        "Monophony"
+      ],
+      "answer": 0,
+      "why": "Ask whether the lower parts have tunes of their own. Here they only support, so one line leads and the rest are chords.",
+      "explanations": [
+        "Homophony: one tune leads and the lower parts support it as chords.",
+        "Polyphony needs the lower parts to be tunes in their own right; here they only back the tune, moving with it or repeating a chord.",
+        "Monophony is one line alone; here chords sit under the tune."
+      ],
+      "id": "ear-timbre-texture-29"
+    },
+    {
+      "type": "mcq",
+      "q": "A short passage plays. Which texture is it?",
+      "audio": "_music_e19_x_hp_10.mp3",
+      "options": [
+        "Homophony",
+        "Polyphony",
+        "Monophony"
+      ],
+      "answer": 1,
+      "why": "Follow the lower part by itself: it makes a tune with its own rhythm, not just chords under the top line.",
+      "explanations": [
+        "Homophony has one tune with supporting chords; here the other parts are tunes with their own rhythm that do not just follow the top line.",
+        "Polyphony: two or more lines sound together, each with its own rhythm and shape.",
+        "Monophony is a single line; here two or more tunes sound together."
+      ],
+      "id": "ear-timbre-texture-30"
+    },
+    {
+      "type": "mcq",
+      "q": "How are the parts of this music arranged?",
+      "audio": "_music_e19_x_hp_11.mp3",
+      "options": [
+        "Monophony",
+        "Homophony",
+        "Polyphony"
+      ],
+      "answer": 2,
+      "why": "Follow the lower part by itself: it makes a tune with its own rhythm, not just chords under the top line.",
+      "explanations": [
+        "Monophony is a single line; here two or more tunes sound together.",
+        "Homophony has one tune with supporting chords; here the other parts are tunes with their own rhythm that do not just follow the top line.",
+        "Polyphony: two or more lines sound together, each with its own rhythm and shape."
+      ],
+      "id": "ear-timbre-texture-31"
+    },
+    {
+      "type": "mcq",
+      "q": "Which texture does this passage have?",
+      "audio": "_music_e19_x_hp_12.mp3",
+      "options": [
+        "Polyphony",
+        "Monophony",
+        "Homophony"
+      ],
+      "answer": 2,
+      "why": "Ask whether the lower parts have tunes of their own. Here they only support, so one line leads and the rest are chords.",
+      "explanations": [
+        "Polyphony needs the lower parts to be tunes in their own right; here they only back the tune, moving with it or repeating a chord.",
+        "Monophony is one line alone; here chords sit under the tune.",
+        "Homophony: one tune leads and the lower parts support it as chords."
+      ],
+      "id": "ear-timbre-texture-32"
+    },
+    {
+      "type": "mcq",
+      "q": "A short passage plays. Which texture is it?",
+      "audio": "_music_e19_x_mh_01.mp3",
+      "options": [
+        "Monophony",
+        "Homophony",
+        "Polyphony"
+      ],
+      "answer": 0,
+      "why": "Ask whether anything sounds with the line. Here it stands alone, so there is no chord support to hear.",
+      "explanations": [
+        "Monophony: a single line, with nothing else sounding.",
+        "Homophony adds chords or an accompaniment under the tune; here nothing else sounds.",
+        "Polyphony needs a second line; here only one line sounds, even if more than one instrument plays it."
+      ],
+      "id": "ear-timbre-texture-33"
+    },
+    {
+      "type": "mcq",
+      "q": "How are the parts of this music arranged?",
+      "audio": "_music_e19_x_mh_02.mp3",
+      "options": [
+        "Polyphony",
+        "Monophony",
+        "Homophony"
+      ],
+      "answer": 2,
+      "why": "Listen under the tune for chords; they tell you the tune is not alone.",
+      "explanations": [
+        "Polyphony needs the lower parts to be tunes in their own right; here they only back the tune, moving with it or repeating a chord.",
+        "Monophony is one line alone; here chords sit under the tune.",
+        "Homophony: one tune leads and the lower parts support it as chords."
+      ],
+      "id": "ear-timbre-texture-34"
+    },
+    {
+      "type": "mcq",
+      "q": "Which texture does this passage have?",
+      "audio": "_music_e19_x_mh_03.mp3",
+      "options": [
+        "Homophony",
+        "Polyphony",
+        "Monophony"
+      ],
+      "answer": 0,
+      "why": "Listen under the tune for chords; they tell you the tune is not alone.",
+      "explanations": [
+        "Homophony: one tune leads and the lower parts support it as chords.",
+        "Polyphony needs the lower parts to be tunes in their own right; here they only back the tune, moving with it or repeating a chord.",
+        "Monophony is one line alone; here chords sit under the tune."
+      ],
+      "id": "ear-timbre-texture-35"
+    },
+    {
+      "type": "mcq",
+      "q": "A short passage plays. Which texture is it?",
+      "audio": "_music_e19_x_mh_04.mp3",
+      "options": [
+        "Homophony",
+        "Polyphony",
+        "Monophony"
+      ],
+      "answer": 2,
+      "why": "Ask whether anything sounds with the line. Here it stands alone, so there is no chord support to hear.",
+      "explanations": [
+        "Homophony adds chords or an accompaniment under the tune; here nothing else sounds.",
+        "Polyphony needs a second line; here only one line sounds, even if more than one instrument plays it.",
+        "Monophony: a single line, with nothing else sounding."
+      ],
+      "id": "ear-timbre-texture-36"
+    },
+    {
+      "type": "mcq",
+      "q": "How are the parts of this music arranged?",
+      "audio": "_music_e19_x_mh_05.mp3",
+      "options": [
+        "Monophony",
+        "Homophony",
+        "Polyphony"
+      ],
+      "answer": 0,
+      "why": "Ask whether anything sounds with the line. Here it stands alone, so there is no chord support to hear.",
+      "explanations": [
+        "Monophony: a single line, with nothing else sounding.",
+        "Homophony adds chords or an accompaniment under the tune; here nothing else sounds.",
+        "Polyphony needs a second line; here only one line sounds, even if more than one instrument plays it."
+      ],
+      "id": "ear-timbre-texture-37"
+    },
+    {
+      "type": "mcq",
+      "q": "Which texture does this passage have?",
+      "audio": "_music_e19_x_mh_06.mp3",
+      "options": [
+        "Polyphony",
+        "Monophony",
+        "Homophony"
+      ],
+      "answer": 2,
+      "why": "Listen under the tune for chords; they tell you the tune is not alone.",
+      "explanations": [
+        "Polyphony needs the lower parts to be tunes in their own right; here they only back the tune, moving with it or repeating a chord.",
+        "Monophony is one line alone; here chords sit under the tune.",
+        "Homophony: one tune leads and the lower parts support it as chords."
+      ],
+      "id": "ear-timbre-texture-38"
+    },
+    {
+      "type": "mcq",
+      "q": "A short passage plays. Which texture is it?",
+      "audio": "_music_e19_x_mh_07.mp3",
+      "options": [
+        "Polyphony",
+        "Monophony",
+        "Homophony"
+      ],
+      "answer": 1,
+      "why": "Ask whether anything sounds with the line. Here it stands alone, so there is no chord support to hear.",
+      "explanations": [
+        "Polyphony needs a second line; here only one line sounds, even if more than one instrument plays it.",
+        "Monophony: a single line, with nothing else sounding.",
+        "Homophony adds chords or an accompaniment under the tune; here nothing else sounds."
+      ],
+      "id": "ear-timbre-texture-39"
+    },
+    {
+      "type": "mcq",
+      "q": "How are the parts of this music arranged?",
+      "audio": "_music_e19_x_mh_08.mp3",
+      "options": [
+        "Homophony",
+        "Polyphony",
+        "Monophony"
+      ],
+      "answer": 0,
+      "why": "Listen under the tune for chords; they tell you the tune is not alone.",
+      "explanations": [
+        "Homophony: one tune leads and the lower parts support it as chords.",
+        "Polyphony needs the lower parts to be tunes in their own right; here they only back the tune, moving with it or repeating a chord.",
+        "Monophony is one line alone; here chords sit under the tune."
+      ],
+      "id": "ear-timbre-texture-40"
+    },
+    {
+      "type": "mcq",
+      "q": "Which texture does this passage have?",
+      "audio": "_music_e19_x_mh_09.mp3",
+      "options": [
+        "Monophony",
+        "Homophony",
+        "Polyphony"
+      ],
+      "answer": 0,
+      "why": "Ask whether anything sounds with the line. Here it stands alone, so there is no chord support to hear.",
+      "explanations": [
+        "Monophony: a single line, with nothing else sounding.",
+        "Homophony adds chords or an accompaniment under the tune; here nothing else sounds.",
+        "Polyphony needs a second line; here only one line sounds, even if more than one instrument plays it."
+      ],
+      "id": "ear-timbre-texture-41"
+    },
+    {
+      "type": "mcq",
+      "q": "A short passage plays. Which texture is it?",
+      "audio": "_music_e19_x_mh_10.mp3",
+      "options": [
+        "Monophony",
+        "Homophony",
+        "Polyphony"
+      ],
+      "answer": 1,
+      "why": "Listen under the tune for chords; they tell you the tune is not alone.",
+      "explanations": [
+        "Monophony is one line alone; here chords sit under the tune.",
+        "Homophony: one tune leads and the lower parts support it as chords.",
+        "Polyphony needs the lower parts to be tunes in their own right; here they only back the tune, moving with it or repeating a chord."
+      ],
+      "id": "ear-timbre-texture-42"
+    },
+    {
+      "type": "mcq",
+      "q": "How are the parts of this music arranged?",
+      "audio": "_music_e19_x_mh_11.mp3",
+      "options": [
+        "Polyphony",
+        "Monophony",
+        "Homophony"
+      ],
+      "answer": 2,
+      "why": "Listen under the tune for chords; they tell you the tune is not alone.",
+      "explanations": [
+        "Polyphony needs the lower parts to be tunes in their own right; here they only back the tune, moving with it or repeating a chord.",
+        "Monophony is one line alone; here chords sit under the tune.",
+        "Homophony: one tune leads and the lower parts support it as chords."
+      ],
+      "id": "ear-timbre-texture-43"
+    },
+    {
+      "type": "mcq",
+      "q": "Which texture does this passage have?",
+      "audio": "_music_e19_x_mh_12.mp3",
+      "options": [
+        "Homophony",
+        "Polyphony",
+        "Monophony"
+      ],
+      "answer": 2,
+      "why": "Ask whether anything sounds with the line. Here it stands alone, so there is no chord support to hear.",
+      "explanations": [
+        "Homophony adds chords or an accompaniment under the tune; here nothing else sounds.",
+        "Polyphony needs a second line; here only one line sounds, even if more than one instrument plays it.",
+        "Monophony: a single line, with nothing else sounding."
+      ],
+      "id": "ear-timbre-texture-44"
+    },
+    {
+      "type": "mcq",
+      "q": "A short passage plays. Which texture is it?",
+      "audio": "_music_e19_x_t3_01.mp3",
+      "options": [
+        "Monophony",
+        "Homophony",
+        "Polyphony"
+      ],
+      "answer": 1,
+      "why": "Ask whether the lower parts have tunes of their own. Here they only support, so one line leads and the rest are chords.",
+      "explanations": [
+        "Monophony is one line alone; here chords sit under the tune.",
+        "Homophony: one tune leads and the lower parts support it as chords.",
+        "Polyphony needs the lower parts to be tunes in their own right; here they only back the tune, moving with it or repeating a chord."
+      ],
+      "id": "ear-timbre-texture-45"
+    },
+    {
+      "type": "mcq",
+      "q": "How are the parts of this music arranged?",
+      "audio": "_music_e19_x_t3_02.mp3",
+      "options": [
+        "Polyphony",
+        "Monophony",
+        "Homophony"
+      ],
+      "answer": 0,
+      "why": "Follow the lower part by itself: it makes a tune with its own rhythm, not just chords under the top line.",
+      "explanations": [
+        "Polyphony: two or more lines sound together, each with its own rhythm and shape.",
+        "Monophony is a single line; here two or more tunes sound together.",
+        "Homophony has one tune with supporting chords; here the other parts are tunes with their own rhythm that do not just follow the top line."
+      ],
+      "id": "ear-timbre-texture-46"
+    },
+    {
+      "type": "mcq",
+      "q": "Which texture does this passage have?",
+      "audio": "_music_e19_x_t3_03.mp3",
+      "options": [
+        "Homophony",
+        "Polyphony",
+        "Monophony"
+      ],
+      "answer": 2,
+      "why": "Ask whether anything sounds with the line. Here it stands alone, so there is no chord support to hear.",
+      "explanations": [
+        "Homophony adds chords or an accompaniment under the tune; here nothing else sounds.",
+        "Polyphony needs a second line; here only one line sounds, even if more than one instrument plays it.",
+        "Monophony: a single line, with nothing else sounding."
+      ],
+      "id": "ear-timbre-texture-47"
+    },
+    {
+      "type": "mcq",
+      "q": "A short passage plays. Which texture is it?",
+      "audio": "_music_e19_x_t3_04.mp3",
+      "options": [
+        "Homophony",
+        "Polyphony",
+        "Monophony"
+      ],
+      "answer": 0,
+      "why": "Ask whether the lower parts have tunes of their own. Here they only support, so one line leads and the rest are chords.",
+      "explanations": [
+        "Homophony: one tune leads and the lower parts support it as chords.",
+        "Polyphony needs the lower parts to be tunes in their own right; here they only back the tune, moving with it or repeating a chord.",
+        "Monophony is one line alone; here chords sit under the tune."
+      ],
+      "id": "ear-timbre-texture-48"
+    },
+    {
+      "type": "mcq",
+      "q": "How are the parts of this music arranged?",
+      "audio": "_music_e19_x_t3_05.mp3",
+      "options": [
+        "Monophony",
+        "Homophony",
+        "Polyphony"
+      ],
+      "answer": 2,
+      "why": "Follow the lower part by itself: it makes a tune with its own rhythm, not just chords under the top line.",
+      "explanations": [
+        "Monophony is a single line; here two or more tunes sound together.",
+        "Homophony has one tune with supporting chords; here the other parts are tunes with their own rhythm that do not just follow the top line.",
+        "Polyphony: two or more lines sound together, each with its own rhythm and shape."
+      ],
+      "id": "ear-timbre-texture-49"
+    },
+    {
+      "type": "mcq",
+      "q": "Which texture does this passage have?",
+      "audio": "_music_e19_x_t3_06.mp3",
+      "options": [
+        "Polyphony",
+        "Monophony",
+        "Homophony"
+      ],
+      "answer": 1,
+      "why": "Ask whether anything sounds with the line. Here it stands alone, so there is no chord support to hear.",
+      "explanations": [
+        "Polyphony needs a second line; here only one line sounds, even if more than one instrument plays it.",
+        "Monophony: a single line, with nothing else sounding.",
+        "Homophony adds chords or an accompaniment under the tune; here nothing else sounds."
+      ],
+      "id": "ear-timbre-texture-50"
+    },
+    {
+      "type": "mcq",
+      "q": "A short passage plays. Which texture is it?",
+      "audio": "_music_e19_x_t3_07.mp3",
+      "options": [
+        "Polyphony",
+        "Monophony",
+        "Homophony"
+      ],
+      "answer": 2,
+      "why": "Ask whether the lower parts have tunes of their own. Here they only support, so one line leads and the rest are chords.",
+      "explanations": [
+        "Polyphony needs the lower parts to be tunes in their own right; here they only back the tune, moving with it or repeating a chord.",
+        "Monophony is one line alone; here chords sit under the tune.",
+        "Homophony: one tune leads and the lower parts support it as chords."
+      ],
+      "id": "ear-timbre-texture-51"
+    },
+    {
+      "type": "mcq",
+      "q": "How are the parts of this music arranged?",
+      "audio": "_music_e19_x_t3_08.mp3",
+      "options": [
+        "Homophony",
+        "Polyphony",
+        "Monophony"
+      ],
+      "answer": 1,
+      "why": "Follow the lower part by itself: it makes a tune with its own rhythm, not just chords under the top line.",
+      "explanations": [
+        "Homophony has one tune with supporting chords; here the other parts are tunes with their own rhythm that do not just follow the top line.",
+        "Polyphony: two or more lines sound together, each with its own rhythm and shape.",
+        "Monophony is a single line; here two or more tunes sound together."
+      ],
+      "id": "ear-timbre-texture-52"
+    },
+    {
+      "type": "mcq",
+      "q": "Which texture does this passage have?",
+      "audio": "_music_e19_x_t3_09.mp3",
+      "options": [
+        "Monophony",
+        "Homophony",
+        "Polyphony"
+      ],
+      "answer": 0,
+      "why": "Ask whether anything sounds with the line. Here it stands alone, so there is no chord support to hear.",
+      "explanations": [
+        "Monophony: a single line, with nothing else sounding.",
+        "Homophony adds chords or an accompaniment under the tune; here nothing else sounds.",
+        "Polyphony needs a second line; here only one line sounds, even if more than one instrument plays it."
+      ],
+      "id": "ear-timbre-texture-53"
+    },
+    {
+      "type": "mcq",
+      "q": "A short passage plays. Which texture is it?",
+      "audio": "_music_e19_x_t3_10.mp3",
+      "options": [
+        "Monophony",
+        "Homophony",
+        "Polyphony"
+      ],
+      "answer": 1,
+      "why": "Ask whether the lower parts have tunes of their own. Here they only support, so one line leads and the rest are chords.",
+      "explanations": [
+        "Monophony is one line alone; here chords sit under the tune.",
+        "Homophony: one tune leads and the lower parts support it as chords.",
+        "Polyphony needs the lower parts to be tunes in their own right; here they only back the tune, moving with it or repeating a chord."
+      ],
+      "id": "ear-timbre-texture-54"
+    },
+    {
+      "type": "mcq",
+      "q": "How are the parts of this music arranged?",
+      "audio": "_music_e19_x_t3_11.mp3",
+      "options": [
+        "Polyphony",
+        "Monophony",
+        "Homophony"
+      ],
+      "answer": 0,
+      "why": "Follow the lower part by itself: it makes a tune with its own rhythm, not just chords under the top line.",
+      "explanations": [
+        "Polyphony: two or more lines sound together, each with its own rhythm and shape.",
+        "Monophony is a single line; here two or more tunes sound together.",
+        "Homophony has one tune with supporting chords; here the other parts are tunes with their own rhythm that do not just follow the top line."
+      ],
+      "id": "ear-timbre-texture-55"
+    },
+    {
+      "type": "mcq",
+      "q": "Which texture does this passage have?",
+      "audio": "_music_e19_x_t3_12.mp3",
+      "options": [
+        "Homophony",
+        "Polyphony",
+        "Monophony"
+      ],
+      "answer": 2,
+      "why": "Ask whether anything sounds with the line. Here it stands alone, so there is no chord support to hear.",
+      "explanations": [
+        "Homophony adds chords or an accompaniment under the tune; here nothing else sounds.",
+        "Polyphony needs a second line; here only one line sounds, even if more than one instrument plays it.",
+        "Monophony: a single line, with nothing else sounding."
+      ],
+      "id": "ear-timbre-texture-56"
+    },
+    {
+      "type": "mcq",
+      "q": "A short passage plays. Which texture is it?",
+      "audio": "_music_e19_x_t3_13.mp3",
+      "options": [
+        "Homophony",
+        "Polyphony",
+        "Monophony"
+      ],
+      "answer": 0,
+      "why": "Ask whether the lower parts have tunes of their own. Here they only support, so one line leads and the rest are chords.",
+      "explanations": [
+        "Homophony: one tune leads and the lower parts support it as chords.",
+        "Polyphony needs the lower parts to be tunes in their own right; here they only back the tune, moving with it or repeating a chord.",
+        "Monophony is one line alone; here chords sit under the tune."
+      ],
+      "id": "ear-timbre-texture-57"
+    },
+    {
+      "type": "mcq",
+      "q": "How are the parts of this music arranged?",
+      "audio": "_music_e19_x_t3_14.mp3",
+      "options": [
+        "Monophony",
+        "Homophony",
+        "Polyphony"
+      ],
+      "answer": 2,
+      "why": "Follow the lower part by itself: it makes a tune with its own rhythm, not just chords under the top line.",
+      "explanations": [
+        "Monophony is a single line; here two or more tunes sound together.",
+        "Homophony has one tune with supporting chords; here the other parts are tunes with their own rhythm that do not just follow the top line.",
+        "Polyphony: two or more lines sound together, each with its own rhythm and shape."
+      ],
+      "id": "ear-timbre-texture-58"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "format": "text/1",
+  "sources": [
+    "ac_freq_amp_loudness",
+    "ac_pressure_waves"
+  ],
+  "mistake": "A louder wave must have a higher pitch.",
+  "animation_todo": "Show a silent pressure-wave diagram. Change frequency and amplitude independently; keep wave speed fixed and show particle motion separately from pattern travel.",
+  "exercises": [
+    {
+      "id": "sound-frequency-1",
+      "type": "mcq",
+      "q": "A tone becomes higher while the pressure swing stays fixed. Which change explains this?",
+      "options": [
+        "Faster vibration",
+        "Larger amplitude",
+        "A longer wavelength in the same air"
+      ],
+      "answer": 0,
+      "why": "Frequency sets the repetition rate. Amplitude is a separate dimension."
+    },
+    {
+      "id": "sound-frequency-2",
+      "type": "qa",
+      "q": "A speaker gain control makes a steady tone louder. Must its wavelength change?",
+      "a": "No. With frequency and sound speed unchanged, its wavelength stays the same.",
+      "why": "Frequency changes pitch; amplitude changes the size of the pressure swing."
+    },
+    {
+      "id": "sound-frequency-3",
+      "type": "find_error",
+      "q": "Which claim is incorrect?",
+      "steps": [
+        "Frequency changes pitch; amplitude changes the size of the pressure swing.",
+        "Sound reaches the listener because the same air particles travel all the way from the speaker.",
+        "In the same air, a higher-frequency wave has a shorter wavelength."
+      ],
+      "wrong": 1,
+      "why": "The pressure disturbance travels; individual air particles oscillate locally."
+    }
+  ]
+}

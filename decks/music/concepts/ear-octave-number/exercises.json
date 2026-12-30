@@ -1,0 +1,418 @@
+{
+  "format": "text/1",
+  "sources": [
+    "epr_octave_number"
+  ],
+  "mistake": "A loud or bright note belongs to a higher octave.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating locate the register. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "The first note is C4. The second note has the same letter name. Which note is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            12
+          ]
+        ],
+        "root": "C4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "C6",
+        "C5",
+        "C4",
+        "C3"
+      ],
+      "answer": 1,
+      "why": "Same letter name, so only the octave number changes: it goes up by one for each octave above, down by one for each octave below.",
+      "explanations": [
+        "C6 is one octave above the note played.",
+        "C5: one octave above the first note, with the same letter name and the number moved by 1.",
+        "C4 is the first note itself; the second note is an octave away.",
+        "C3 is two octaves below the note played."
+      ],
+      "id": "ear-octave-number-1"
+    },
+    {
+      "type": "mcq",
+      "q": "The first note is G4. The second note has the same letter name. Which note is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -12
+          ]
+        ],
+        "root": "G4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "G5",
+        "G3",
+        "G2",
+        "G4"
+      ],
+      "answer": 1,
+      "why": "Same letter name, so only the octave number changes: it goes up by one for each octave above, down by one for each octave below.",
+      "explanations": [
+        "G5 is two octaves above the note played.",
+        "G3: one octave below the first note, with the same letter name and the number moved by 1.",
+        "G2 is one octave below the note played.",
+        "G4 is the first note itself; the second note is an octave away."
+      ],
+      "id": "ear-octave-number-2"
+    },
+    {
+      "type": "mcq",
+      "q": "The first note is E♭4. The second note has the same letter name. Which note is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            24
+          ]
+        ],
+        "root": "Eb4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "E♭5",
+        "E♭3",
+        "E♭4",
+        "E♭6"
+      ],
+      "answer": 3,
+      "why": "Same letter name, so only the octave number changes: it goes up by one for each octave above, down by one for each octave below.",
+      "explanations": [
+        "E♭5 is one octave below the note played.",
+        "E♭3 is three octaves below the note played.",
+        "E♭4 is the first note itself; the second note is two octaves away.",
+        "E♭6: two octaves above the first note, with the same letter name and the number moved by 2."
+      ],
+      "id": "ear-octave-number-3"
+    },
+    {
+      "type": "mcq",
+      "q": "The first note is A4. The second note has the same letter name. Which note is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -24
+          ]
+        ],
+        "root": "A4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "A2",
+        "A5",
+        "A4",
+        "A3"
+      ],
+      "answer": 0,
+      "why": "Same letter name, so only the octave number changes: it goes up by one for each octave above, down by one for each octave below.",
+      "explanations": [
+        "A2: two octaves below the first note, with the same letter name and the number moved by 2.",
+        "A5 is three octaves above the note played.",
+        "A4 is the first note itself; the second note is two octaves away.",
+        "A3 is one octave above the note played."
+      ],
+      "id": "ear-octave-number-4"
+    },
+    {
+      "type": "mcq",
+      "q": "The first note is F♯4. The second note has the same letter name. Which note is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            12
+          ]
+        ],
+        "root": "F#4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "F♯6",
+        "F♯5",
+        "F♯4",
+        "F♯3"
+      ],
+      "answer": 1,
+      "why": "Same letter name, so only the octave number changes: it goes up by one for each octave above, down by one for each octave below.",
+      "explanations": [
+        "F♯6 is one octave above the note played.",
+        "F♯5: one octave above the first note, with the same letter name and the number moved by 1.",
+        "F♯4 is the first note itself; the second note is an octave away.",
+        "F♯3 is two octaves below the note played."
+      ],
+      "id": "ear-octave-number-5"
+    },
+    {
+      "type": "mcq",
+      "q": "The first note is D4. The second note has the same letter name. Which note is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -12
+          ]
+        ],
+        "root": "D4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "D5",
+        "D3",
+        "D2",
+        "D4"
+      ],
+      "answer": 1,
+      "why": "Same letter name, so only the octave number changes: it goes up by one for each octave above, down by one for each octave below.",
+      "explanations": [
+        "D5 is two octaves above the note played.",
+        "D3: one octave below the first note, with the same letter name and the number moved by 1.",
+        "D2 is one octave below the note played.",
+        "D4 is the first note itself; the second note is an octave away."
+      ],
+      "id": "ear-octave-number-6"
+    },
+    {
+      "type": "mcq",
+      "q": "The first note is B♭4. The second note has the same letter name. Which note is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            24
+          ]
+        ],
+        "root": "Bb4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "B♭5",
+        "B♭6",
+        "B♭4",
+        "B♭3"
+      ],
+      "answer": 1,
+      "why": "Same letter name, so only the octave number changes: it goes up by one for each octave above, down by one for each octave below.",
+      "explanations": [
+        "B♭5 is one octave below the note played.",
+        "B♭6: two octaves above the first note, with the same letter name and the number moved by 2.",
+        "B♭4 is the first note itself; the second note is two octaves away.",
+        "B♭3 is three octaves below the note played."
+      ],
+      "id": "ear-octave-number-7"
+    },
+    {
+      "type": "mcq",
+      "q": "The first note is F4. The second note has the same letter name. Which note is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -24
+          ]
+        ],
+        "root": "F4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "F3",
+        "F4",
+        "F2",
+        "F5"
+      ],
+      "answer": 2,
+      "why": "Same letter name, so only the octave number changes: it goes up by one for each octave above, down by one for each octave below.",
+      "explanations": [
+        "F3 is one octave above the note played.",
+        "F4 is the first note itself; the second note is two octaves away.",
+        "F2: two octaves below the first note, with the same letter name and the number moved by 2.",
+        "F5 is three octaves above the note played."
+      ],
+      "id": "ear-octave-number-8"
+    },
+    {
+      "type": "mcq",
+      "q": "The first note is E4. The second note has the same letter name. Which note is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            12
+          ]
+        ],
+        "root": "E4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "E5",
+        "E6",
+        "E3",
+        "E4"
+      ],
+      "answer": 0,
+      "why": "Same letter name, so only the octave number changes: it goes up by one for each octave above, down by one for each octave below.",
+      "explanations": [
+        "E5: one octave above the first note, with the same letter name and the number moved by 1.",
+        "E6 is one octave above the note played.",
+        "E3 is two octaves below the note played.",
+        "E4 is the first note itself; the second note is an octave away."
+      ],
+      "id": "ear-octave-number-9"
+    },
+    {
+      "type": "mcq",
+      "q": "The first note is A♭4. The second note has the same letter name. Which note is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -12
+          ]
+        ],
+        "root": "Ab4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.9,
+        "gap": 0.3
+      },
+      "options": [
+        "A♭2",
+        "A♭3",
+        "A♭4",
+        "A♭5"
+      ],
+      "answer": 1,
+      "why": "Same letter name, so only the octave number changes: it goes up by one for each octave above, down by one for each octave below.",
+      "explanations": [
+        "A♭2 is one octave below the note played.",
+        "A♭3: one octave below the first note, with the same letter name and the number moved by 1.",
+        "A♭4 is the first note itself; the second note is an octave away.",
+        "A♭5 is two octaves above the note played."
+      ],
+      "id": "ear-octave-number-10"
+    },
+    {
+      "type": "mcq",
+      "q": "The first note is B4. The second note has the same letter name. Which note is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            24
+          ]
+        ],
+        "root": "B4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.2
+      },
+      "options": [
+        "B3",
+        "B6",
+        "B5",
+        "B4"
+      ],
+      "answer": 1,
+      "why": "Same letter name, so only the octave number changes: it goes up by one for each octave above, down by one for each octave below.",
+      "explanations": [
+        "B3 is three octaves below the note played.",
+        "B6: two octaves above the first note, with the same letter name and the number moved by 2.",
+        "B5 is one octave below the note played.",
+        "B4 is the first note itself; the second note is two octaves away."
+      ],
+      "id": "ear-octave-number-11"
+    },
+    {
+      "type": "mcq",
+      "q": "The first note is D4. The second note has the same letter name. Which note is it?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            -12
+          ]
+        ],
+        "root": "D4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.25
+      },
+      "options": [
+        "D3",
+        "D4",
+        "D5",
+        "D2"
+      ],
+      "answer": 0,
+      "why": "Same letter name, so only the octave number changes: it goes up by one for each octave above, down by one for each octave below.",
+      "explanations": [
+        "D3: one octave below the first note, with the same letter name and the number moved by 1.",
+        "D4 is the first note itself; the second note is an octave away.",
+        "D5 is two octaves above the note played.",
+        "D2 is one octave below the note played."
+      ],
+      "id": "ear-octave-number-12"
+    }
+  ]
+}

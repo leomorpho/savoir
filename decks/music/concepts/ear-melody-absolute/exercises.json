@@ -1,0 +1,346 @@
+{
+  "format": "text/1",
+  "sources": [
+    "eme_spot_wrong_note"
+  ],
+  "mistake": "Matching the overall shape is enough for exact dictation.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating transcribe a four-note relative pattern. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "id": "ear-melody-absolute-1",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            4
+          ]
+        ],
+        "root": "C4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.15
+      },
+      "q": "Listen to the four-note melody. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, +4, +5, +4",
+      "why": "Use the first heard pitch as the reference. Each number is measured from that pitch, not from the previous note."
+    },
+    {
+      "id": "ear-melody-absolute-2",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            7
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            2
+          ]
+        ],
+        "root": "G4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.1
+      },
+      "q": "Listen to the four-note melody. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, -3, -2, -5",
+      "why": "Use the first heard pitch as the reference. Each number is measured from that pitch, not from the previous note."
+    },
+    {
+      "id": "ear-melody-absolute-3",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ],
+        "root": "D4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.2
+      },
+      "q": "Listen to the four-note melody. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, +2, +4, +5",
+      "why": "Use the first heard pitch as the reference. Each number is measured from that pitch, not from the previous note."
+    },
+    {
+      "id": "ear-melody-absolute-4",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "root": "F4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.15
+      },
+      "q": "Listen to the four-note melody. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, 0, -4, -2",
+      "why": "Use the first heard pitch as the reference. Each number is measured from that pitch, not from the previous note."
+    },
+    {
+      "id": "ear-melody-absolute-5",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ],
+        "root": "Eb4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.1
+      },
+      "q": "Listen to the four-note melody. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, 0, 0, 0",
+      "why": "Use the first heard pitch as the reference. Each number is measured from that pitch, not from the previous note."
+    },
+    {
+      "id": "ear-melody-absolute-6",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            5
+          ],
+          [
+            4
+          ],
+          [
+            7
+          ]
+        ],
+        "root": "C4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.2
+      },
+      "q": "Listen to the four-note melody. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, +5, +4, +7",
+      "why": "Use the first heard pitch as the reference. Each number is measured from that pitch, not from the previous note."
+    },
+    {
+      "id": "ear-melody-absolute-7",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            12
+          ],
+          [
+            11
+          ],
+          [
+            7
+          ],
+          [
+            4
+          ]
+        ],
+        "root": "G4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.15
+      },
+      "q": "Listen to the four-note melody. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, -1, -5, -8",
+      "why": "Use the first heard pitch as the reference. Each number is measured from that pitch, not from the previous note."
+    },
+    {
+      "id": "ear-melody-absolute-8",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            2
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            4
+          ]
+        ],
+        "root": "D4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.1
+      },
+      "q": "Listen to the four-note melody. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, +3, +5, +2",
+      "why": "Use the first heard pitch as the reference. Each number is measured from that pitch, not from the previous note."
+    },
+    {
+      "id": "ear-melody-absolute-9",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            4
+          ],
+          [
+            7
+          ],
+          [
+            3
+          ]
+        ],
+        "root": "C4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.2
+      },
+      "q": "Listen to the four-note melody. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, +4, +7, +3",
+      "why": "Use the first heard pitch as the reference. Each number is measured from that pitch, not from the previous note."
+    },
+    {
+      "id": "ear-melody-absolute-10",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            7
+          ],
+          [
+            9
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ]
+        ],
+        "root": "D4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.7,
+        "gap": 0.15
+      },
+      "q": "Listen to the four-note melody. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, +2, 0, -2",
+      "why": "Use the first heard pitch as the reference. Each number is measured from that pitch, not from the previous note."
+    },
+    {
+      "id": "ear-melody-absolute-11",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            8
+          ]
+        ],
+        "root": "G4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.6,
+        "gap": 0.1
+      },
+      "q": "Listen to the four-note melody. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, +2, +3, +8",
+      "why": "Use the first heard pitch as the reference. Each number is measured from that pitch, not from the previous note."
+    },
+    {
+      "id": "ear-melody-absolute-12",
+      "type": "qa",
+      "audio": {
+        "notes": [
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "root": "A4",
+        "timbre": "random",
+        "instrument": "random",
+        "dur": 0.8,
+        "gap": 0.2
+      },
+      "q": "Listen to the four-note melody. Taking the first pitch as 0, write each pitch’s semitone offset from that first pitch, in order.",
+      "a": "0, -1, -3, -1",
+      "why": "Use the first heard pitch as the reference. Each number is measured from that pitch, not from the previous note."
+    }
+  ]
+}

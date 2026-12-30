@@ -1,0 +1,113 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rnn_grand_staff",
+    "rp_grand"
+  ],
+  "mistake": "Middle C written near either staff is one pitch, not two notes an octave apart.",
+  "animation_todo": "Move C4 between the treble and bass representations; show the same pitch between the two staves.",
+  "exercises": [
+    {
+      "id": "read-grand-staff-1",
+      "type": "mcq",
+      "q": "How do these two whole notes on the grand staff sound?",
+      "options": [
+        "The same pitch",
+        "An octave apart",
+        "A semitone apart",
+        "A third apart"
+      ],
+      "answer": 0,
+      "staff": {
+        "staves": [
+          {
+            "clef": "treble",
+            "measures": [
+              [
+                "C4/w"
+              ]
+            ]
+          },
+          {
+            "clef": "bass",
+            "measures": [
+              [
+                "C4/w"
+              ]
+            ]
+          }
+        ]
+      },
+      "why": "Both heads are the same position on the one ladder: middle C, once written from each staff."
+    },
+    {
+      "id": "read-grand-staff-2",
+      "type": "qa",
+      "q": "Why is piano music written on a grand staff instead of one very tall staff?",
+      "a": "Two staves cover the keyboard's wide range with few ledger lines, and middle C joins them.",
+      "why": "One staff holds nine positions; two staves with a shared middle C reach from the deepest to the highest notes."
+    },
+    {
+      "id": "read-grand-staff-3",
+      "type": "mcq",
+      "q": "The same pitch is written once in each clef. Which note is it?",
+      "staff": {
+        "staves": [
+          {
+            "clef": "treble",
+            "measures": [
+              [
+                "C4/w"
+              ]
+            ]
+          },
+          {
+            "clef": "bass",
+            "measures": [
+              [
+                "C4/w"
+              ]
+            ]
+          }
+        ]
+      },
+      "options": [
+        "C4",
+        "C3",
+        "B3",
+        "E4"
+      ],
+      "answer": 0,
+      "why": "A note on the first ledger line below the treble staff and a note on the first ledger line above the bass staff are the same pitch: middle C."
+    },
+    {
+      "id": "read-grand-staff-4",
+      "type": "mcq",
+      "q": "Which note, with its octave number, is drawn on the bass staff?",
+      "staff": {
+        "clef": "bass",
+        "measures": [
+          [
+            "C4/w"
+          ]
+        ]
+      },
+      "options": [
+        "C3",
+        "C4",
+        "B3",
+        "A3"
+      ],
+      "answer": 1,
+      "why": "The first ledger line above the bass staff is middle C (C4), the same pitch as the first ledger line below the treble staff."
+    },
+    {
+      "id": "read-grand-staff-5",
+      "type": "qa",
+      "q": "C4 is written on the first ledger line below treble clef and then above bass clef. Does the second spelling require an octave jump?",
+      "a": "No. Both positions represent middle C, C4.",
+      "why": "The two staves overlap in pitch near middle C."
+    }
+  ],
+  "app_only": true
+}

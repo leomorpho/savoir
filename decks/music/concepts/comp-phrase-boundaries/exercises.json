@@ -1,0 +1,44 @@
+{
+  "format": "text/1",
+  "mistake": "All phrases must be four bars long.",
+  "animation_todo": "Drag closure from bar 4 to bar 5. Add a bar before or after it and compare delayed closure with material appended after closure.",
+  "sources": [
+    "ml_phrase",
+    "fm_phrase_length",
+    "fm_hypermeter"
+  ],
+  "exercises": [
+    {
+      "id": "comp-phrase-boundaries-1",
+      "type": "qa",
+      "q": "A melody continues through bar 4 and clearly closes after bar 5. Where is its phrase boundary?",
+      "a": "After bar 5.",
+      "why": "The melodic and harmonic stopping point determines this phrase boundary more directly than the expected four-bar span."
+    },
+    {
+      "id": "comp-phrase-boundaries-2",
+      "type": "qa",
+      "q": "A brief asks for a one-bar extension before closure. The draft adds a bar after the final stop. Does it delay that closure?",
+      "a": "No. The addition must occur before the closing event.",
+      "why": "Material after an established ending extends what follows; it does not postpone the ending already heard."
+    },
+    {
+      "id": "comp-phrase-boundaries-3",
+      "type": "qa",
+      "q": "Why can a fill before a new phrase help grouping?",
+      "a": "It marks the approach to a boundary while the new entry marks the next group.",
+      "why": "A preparatory fill and a fresh entry give complementary signals about the end of one group and the start of another."
+    }
+  ],
+  "source_exercises": [
+    "ph-hear",
+    "ph-markers",
+    "ph-four",
+    "pl-calc",
+    "pl-audio",
+    "pl-qa",
+    "hy-audio",
+    "hy-strong",
+    "hy-qa"
+  ]
+}

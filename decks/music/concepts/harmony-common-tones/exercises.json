@@ -1,0 +1,49 @@
+{
+  "format": "interactive/1",
+  "sources": [
+    "vl_common_tones",
+    "dh_substitution"
+  ],
+  "mistake": "A shared pitch class must have stayed in the same voice.",
+  "exercises": [
+    {
+      "id": "harmony-common-tones-keys-one",
+      "type": "qa",
+      "task": "one",
+      "q": "Which chord shares exactly one note with C major, G major or A minor? Count note names.",
+      "a": "G major shares G.",
+      "why": "G stays on the same key.",
+      "see": "Two aligned keyboards show C and a choice of G DGB, Am ACE, Dm DFA. Change the lower example and compare its highlighted keys with the upper one. Purple keys sound at exactly the same pitch in both."
+    },
+    {
+      "id": "harmony-common-tones-keys-two",
+      "type": "qa",
+      "task": "two",
+      "q": "Which chord shares exactly two notes with C major, G major or A minor? Count note names.",
+      "a": "A minor shares C and E.",
+      "why": "C and E stay on the same keys.",
+      "see": "Two aligned keyboards show C and a choice of F CFA, Am ACE, G DGB. Change the lower example and compare its highlighted keys with the upper one. Purple keys sound at exactly the same pitch in both."
+    },
+    {
+      "id": "harmony-common-tones-1",
+      "type": "qa",
+      "q": "Which tones do C major and F major share?",
+      "a": "C only.",
+      "why": "C–E–G and F–A–C overlap only on C."
+    },
+    {
+      "id": "harmony-common-tones-2",
+      "type": "qa",
+      "q": "One voice moves C to E while another moves G to C. Was C held in the same voice?",
+      "a": "No. C occurs in both chords, but it changed voices.",
+      "why": "The pitch class reappears, but neither voice stays on C."
+    },
+    {
+      "id": "harmony-common-tones-3",
+      "type": "qa",
+      "q": "Which tones do G major and E minor share?",
+      "a": "G and B.",
+      "why": "G–B–D and E–G–B overlap on those two notes; D and E differ."
+    }
+  ]
+}

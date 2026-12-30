@@ -1,0 +1,79 @@
+{
+  "format": "interactive/1",
+  "sources": [
+    "sk_major_scale",
+    "sk_spelling",
+    "sk2_spell_scale"
+  ],
+  "mistake": "Starting on a new tonic requires preserving the step pattern, not simply playing its white keys.",
+  "exercises": [
+    {
+      "id": "fund-major-scale-keys-half",
+      "type": "qa",
+      "task": "half",
+      "q": "In G major, move from degree 7 up to the tonic. Which key follows F♯?",
+      "a": "G",
+      "why": "F♯ to G is one half step. G♭ would sound at the same pitch as F♯.",
+      "see": "Two aligned keyboards show F♯ and a choice of G♭, G, G♯. Change the lower example and compare its highlighted keys with the upper one. Purple keys sound at exactly the same pitch in both."
+    },
+    {
+      "id": "fund-major-scale-keys-whole",
+      "type": "qa",
+      "task": "whole",
+      "q": "In D major, move from degree 2 up to degree 3. Which key follows E?",
+      "a": "F♯",
+      "why": "E to F is only a half step. The next half step reaches F♯.",
+      "see": "Two aligned keyboards show E and a choice of F, F♯, G. Change the lower example and compare its highlighted keys with the upper one. Purple keys sound at exactly the same pitch in both."
+    },
+    {
+      "id": "fund-major-scale-1",
+      "type": "mcq",
+      "q": "G major ends E F♯ G. Why use F♯ (F raised one half step) instead of F?",
+      "options": [
+        "F♯ to G gives the required final half step",
+        "Every major scale needs one black key"
+      ],
+      "answer": 0,
+      "why": "F to G is a whole step; F♯ to G is a half step, the distance to the next keyboard key."
+    },
+    {
+      "id": "fund-major-scale-2",
+      "type": "mcq",
+      "q": "D major starts with two whole steps (two keyboard steps each). D→E is the first. Which note comes next?",
+      "options": [
+        "F♯",
+        "F"
+      ],
+      "answer": 0,
+      "why": "D E F♯ begins the whole, whole pattern of major. A sharp sign (♯) raises a note by one half step."
+    },
+    {
+      "id": "fund-major-scale-3",
+      "type": "multi_select",
+      "q": "A major scale numbers its notes 1–7 from its start. Which pairs are a half step apart (one keyboard step)?",
+      "options": [
+        "1 to 2",
+        "3 to 4",
+        "7 to the upper 1"
+      ],
+      "answers": [
+        1,
+        2
+      ],
+      "why": "The pattern whole, whole, half, whole, whole, whole, half places the half steps at 3–4 and 7–1."
+    },
+    {
+      "id": "fund-major-scale-4",
+      "type": "mcq",
+      "q": "In E♭ major, the 4th degree is played on the same key as G♯. What is its correct name in that scale?",
+      "options": [
+        "G♯",
+        "A",
+        "G",
+        "A♭"
+      ],
+      "answer": 3,
+      "why": "Each degree gets its own letter: degree 4 of E♭ major is an A, lowered to fit the pattern."
+    }
+  ]
+}

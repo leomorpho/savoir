@@ -1,0 +1,214 @@
+{
+  "format": "text/1",
+  "sources": [
+    "esd_one_three_five"
+  ],
+  "mistake": "Every note in the home chord is the tonic.",
+  "animation_todo": "After the answer, align the existing audio with a labelled time strip illustrating hear degrees 1, 3 and 5. Let the learner replay and highlight individual events; keep all revealing labels hidden before answering.",
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Hum the first note, C. Which note comes second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "root": "C4",
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            4
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3,
+        "pause_after": 2
+      },
+      "options": [
+        "C (degree 1)",
+        "E (degree 3)"
+      ],
+      "answer": 0,
+      "why": "Play the answer and hum along. Compare C–C with C–E.",
+      "explanations": [
+        "C repeats the home note.",
+        "E is four piano keys above C, counting black keys."
+      ],
+      "id": "ear-degree-tonic-triad-1"
+    },
+    {
+      "type": "mcq",
+      "q": "Hum the first note, C. Which note comes second?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            4
+          ]
+        ],
+        "root": "C4",
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            4
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3,
+        "pause_after": 2
+      },
+      "options": [
+        "C (degree 1)",
+        "E (degree 3)"
+      ],
+      "answer": 1,
+      "why": "Play the answer and hum along. Compare C–C with C–E.",
+      "explanations": [
+        "C repeats the home note.",
+        "E is four piano keys above C, counting black keys."
+      ],
+      "id": "ear-degree-tonic-triad-2"
+    },
+    {
+      "type": "mcq",
+      "q": "Hum the first note, C. Does the piano move up to E or up to G?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            4
+          ]
+        ],
+        "root": "C4",
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            4
+          ],
+          [
+            0
+          ],
+          [
+            7
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3,
+        "pause_after": 2
+      },
+      "options": [
+        "E (degree 3)",
+        "G (degree 5)"
+      ],
+      "answer": 0,
+      "why": "Play the answer and hum along. Compare C–E with C–G.",
+      "explanations": [
+        "E is four piano keys above C, counting black keys.",
+        "G is seven piano keys above C, counting black keys."
+      ],
+      "id": "ear-degree-tonic-triad-3"
+    },
+    {
+      "type": "mcq",
+      "q": "Hum the first note, C. Does the piano move up to E or up to G?",
+      "audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            7
+          ]
+        ],
+        "root": "C4",
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3
+      },
+      "answer_audio": {
+        "notes": [
+          [
+            0
+          ],
+          [
+            4
+          ],
+          [
+            0
+          ],
+          [
+            7
+          ]
+        ],
+        "timbre": "piano",
+        "instrument": "piano",
+        "dur": 0.7,
+        "gap": 0.3,
+        "pause_after": 2
+      },
+      "options": [
+        "E (degree 3)",
+        "G (degree 5)"
+      ],
+      "answer": 1,
+      "why": "Play the answer and hum along. Compare C–E with C–G.",
+      "explanations": [
+        "E is four piano keys above C, counting black keys.",
+        "G is seven piano keys above C, counting black keys."
+      ],
+      "id": "ear-degree-tonic-triad-4"
+    }
+  ]
+}

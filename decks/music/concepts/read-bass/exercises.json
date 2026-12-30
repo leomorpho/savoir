@@ -1,0 +1,103 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rnn_bass_staff",
+    "rp_bass"
+  ],
+  "mistake": "Reading bass positions with treble names gives the wrong pitches; anchor the fourth line at F3.",
+  "animation_todo": "Move a note around the F3 fourth-line landmark and switch to treble at the same position.",
+  "exercises": [
+    {
+      "id": "read-bass-1",
+      "type": "mcq",
+      "q": "Which note is drawn on the staff?",
+      "staff": {
+        "clef": "bass",
+        "measures": [
+          [
+            "F3/w"
+          ]
+        ]
+      },
+      "options": [
+        "D",
+        "G",
+        "F",
+        "E"
+      ],
+      "answer": 2,
+      "why": "The clef's two dots surround the fourth line from the bottom: F3. A treble clef would call that line D."
+    },
+    {
+      "id": "read-bass-2",
+      "type": "mcq",
+      "q": "Which note is drawn on the staff?",
+      "staff": {
+        "clef": "bass",
+        "measures": [
+          [
+            "G2/w"
+          ]
+        ]
+      },
+      "options": [
+        "G",
+        "E",
+        "B",
+        "A"
+      ],
+      "answer": 0,
+      "why": "The bottom line of the bass staff is G2; the line above is B2."
+    },
+    {
+      "id": "read-bass-3",
+      "type": "mcq",
+      "q": "Which note is drawn on the staff?",
+      "staff": {
+        "clef": "bass",
+        "measures": [
+          [
+            "A3/w"
+          ]
+        ]
+      },
+      "options": [
+        "F",
+        "A",
+        "G",
+        "B"
+      ],
+      "answer": 1,
+      "why": "The top line is A3: count up from F3 (fourth line), G3 in the space, A3 on the top line."
+    },
+    {
+      "id": "read-bass-4",
+      "type": "mcq",
+      "q": "Which note is drawn on the staff?",
+      "staff": {
+        "clef": "bass",
+        "measures": [
+          [
+            "C3/w"
+          ]
+        ]
+      },
+      "options": [
+        "A",
+        "E",
+        "B",
+        "C"
+      ],
+      "answer": 3,
+      "why": "The second space sits between B2 and D3, so it is C3."
+    },
+    {
+      "id": "read-bass-5",
+      "type": "qa",
+      "q": "A player reads the fourth line of a bass staff as D. What should it be?",
+      "a": "F3. D is the treble-clef name for that position.",
+      "why": "The bass-clef dots identify its fourth line as F3."
+    }
+  ],
+  "app_only": true
+}

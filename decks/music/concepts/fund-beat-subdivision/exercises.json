@@ -1,0 +1,39 @@
+{
+  "format": "text/1",
+  "sources": [
+    "rm_subdivision",
+    "rm_note_values"
+  ],
+  "mistake": "More notes inside a beat do not necessarily mean a faster main pulse.",
+  "animation_todo": "Keep the main pulse fixed and switch each beat between two and four equal subdivisions.",
+  "exercises": [
+    {
+      "id": "fund-beat-subdivision-1",
+      "type": "qa",
+      "q": "At 90 BPM in 4/4, how many sixteenth notes are there in one bar?",
+      "why": "4 beats × 4 sixteenths = 16, whatever the BPM.",
+      "a": "16 sixteenth notes"
+    },
+    {
+      "id": "fund-beat-subdivision-2",
+      "type": "qa",
+      "q": "Why count subdivisions in your head under a slow beat?",
+      "a": "To place notes between beats accurately and keep the beat steady.",
+      "why": "The small parts give a finer grid than the beat alone."
+    },
+    {
+      "id": "fund-beat-subdivision-3",
+      "type": "qa",
+      "q": "In 4/4 with a quarter note as one beat, how many sixteenth notes fill the time of one half note?",
+      "why": "Two beats × four sixteenths per beat = 8.",
+      "a": "8 sixteenth notes"
+    },
+    {
+      "id": "fund-beat-subdivision-4",
+      "type": "qa",
+      "q": "Why is a quarter note called a quarter note?",
+      "a": "It lasts a quarter of a whole note.",
+      "why": "The names are fractions of a whole note, not of a beat."
+    }
+  ]
+}

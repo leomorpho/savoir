@@ -1,0 +1,31 @@
+{
+  "format": "text/1",
+  "sources": [
+    "vl_cadential_64"
+  ],
+  "mistake": "Every tonic triad shape has stable tonic function.",
+  "animation_todo": "Hold bass G while upper C and E resolve to B and D; show chord spelling and cadential function on separate tracks.",
+  "exercises": [
+    {
+      "id": "harmony-cadential-six-four-1",
+      "type": "qa",
+      "q": "In C major, which bass supports a cadential I6/4?",
+      "a": "G, the dominant bass.",
+      "why": "The dominant bass stays under the tonic-shaped upper notes."
+    },
+    {
+      "id": "harmony-cadential-six-four-2",
+      "type": "qa",
+      "q": "Why can a cadential I6/4 be analysed as part of dominant preparation?",
+      "a": "Its upper notes resolve into the dominant over a sustained dominant bass.",
+      "why": "The upper sixth and fourth resolve into tones of the dominant over the same bass."
+    },
+    {
+      "id": "harmony-cadential-six-four-3",
+      "type": "qa",
+      "q": "In G major, which bass supports a cadential I6/4?",
+      "a": "D.",
+      "why": "D is the dominant; the G-tonic shape appears above that bass as cadential dominant decoration."
+    }
+  ]
+}
