@@ -1,40 +1,70 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Every desirable quality can be the top priority.",
- "animation_todo": "Change the workload or quality threshold and see which of two designs still meets the agreed limits.",
  "exercises": [
   {
-   "type": "mcq",
-   "q": "A team promises minimum latency, minimum cost and immediate worldwide consistency. No workload or budget is stated. What should happen before choosing a database?",
-   "options": [
-    "Pick the newest database",
-    "Agree concrete priorities and minimum acceptable limits",
-    "Give each requirement equal weight forever",
-    "Start with storage and infer the requirements"
-   ],
-   "answer": 1,
-   "why": "Without an explicit tradeoff, a technology choice cannot be judged against the actual need.",
-   "id": "design-driver-1"
-  },
-  {
+   "id": "design-driver-fix",
    "type": "qa",
-   "q": "An architecture diagram forbids the billing core from importing web handlers. Reviews keep missing violations. What makes the rule durable?",
-   "a": "Add an automated dependency check that fails when this import appears.",
-   "why": "A cheap objective check catches repeated erosion. Reviews still judge whether the rule and exceptions make sense.",
-   "id": "design-driver-2"
+   "task": "fix",
+   "q": "Should data live in one database or in copies near the users that update later?",
+   "a": "It depends on the feature. Something that must be exact now, like the last seat, fits one place. Something that may lag, like a like count, can use nearby copies.",
+   "why": "Speed for far users and exactness at once pull against each other, so choose by what must be protected.",
+   "see": "The round says what the data is for. Change Data lives in between one place and two copies, then watch both requests and what each person gets back."
   },
   {
+   "id": "design-driver-break",
+   "type": "qa",
+   "task": "break",
+   "q": "What goes wrong with each choice: one database, or two copies that update later?",
+   "a": "One database makes far users wait. Copies can each sell the same last seat before they hear of each other's sale.",
+   "why": "Every design gains something by giving something else up.",
+   "see": "A near and a far person send requests. Change Data lives in and watch how long the far person waits and whether two people can get the same seat."
+  },
+  {
+   "id": "design-driver-1",
+   "type": "mcq",
+   "q": "A team promises minimum latency, minimum cost and instant worldwide consistency, with no workload or budget given. What should happen before choosing a database?",
+   "options": [
+    "Pick the database that scores best on public speed tests",
+    "Give each of the three goals equal weight in the design",
+    "Agree on priorities and the least acceptable limits",
+    "Choose the storage first and derive the needs from it"
+   ],
+   "answer": 2,
+   "why": "Without stated priorities and limits, no technology choice can be judged against the real need."
+  },
+  {
+   "id": "design-driver-2",
+   "type": "qa",
+   "q": "A rule says the billing core must not import web handlers. Reviews keep missing violations. What makes the rule last?",
+   "a": "An automated dependency check that fails when such an import appears.",
+   "why": "A cheap objective check catches repeated erosion. Reviews still judge whether the rule and its exceptions make sense."
+  },
+  {
+   "id": "design-driver-3",
    "type": "find_error",
-   "q": "A designer chooses storage for an event service. Which step is unsound?",
+   "q": "A designer picks storage for an event service. One step is wrong. Which?",
    "steps": [
-    "Choose storage before estimating volume because all stores scale the same way.",
-    "List the reads and writes the service must support.",
-    "State which answers may lag and which enforce a rule immediately.",
-    "Test the largest uncertainty using realistic data."
+    "She picks a store first, since all stores grow in the same way.",
+    "She lists the reads and writes the service must support.",
+    "She states which answers may lag and which rules must hold at once.",
+    "She tests the biggest doubt with realistic data."
    ],
    "wrong": 0,
-   "why": "Access patterns, growth and consistency requirements determine whether a storage choice fits.",
-   "id": "design-driver-3"
+   "why": "Reads, writes, growth and consistency needs decide whether a store fits."
+  },
+  {
+   "id": "design-driver-limit",
+   "type": "mcq",
+   "q": "A team writes \"the shop must be fast\" as a requirement. Which rewrite can actually be tested?",
+   "options": [
+    "Search feels quick to a typical user on a typical phone",
+    "Search answers within 300 ms for 95% of requests at peak load",
+    "Search is faster than in any competing shop we know of",
+    "Search uses the fastest database engine that we can afford"
+   ],
+   "answer": 1,
+   "why": "It names the operation, the load and the accepted delay, so a test can say yes or no."
   }
  ]
 }

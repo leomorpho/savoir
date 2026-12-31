@@ -1,17 +1,18 @@
 # Clients need a stable contract
 
-**An API promises behaviour that clients can depend on, including failures and repeated requests.** Internal convenience is not a complete contract.
+**An API promises behaviour that clients depend on, including its errors and repeated requests.** Whatever a client reads, it may rely on.
 
-## Define the observable result
+## Errors a client can use
 
-An idempotent operation has the same intended effect when repeated; it need not return the same status every time. Deleting an already absent resource can return a different response without creating another deletion. Operations that create new work need an explicit duplicate-handling rule.
+An **API** is the set of operations a program offers to other programs. Here the server is busy, and its team has changed only the wording of an error. Watch the line the client tests.
 
-Prevent stale replacement by making an update conditional on the version the client read. On conflict, the client must fetch and reconsider rather than overwrite blindly.
+![The code of a client next to a server reply before and after its error message was reworded. Change what the client reads and see which branch runs.](lab:desk)
 
-An implementation replacing another must accept at least the inputs the contract allowed and deliver at least its promised results. Stronger requirements on callers break substitution.
+So give errors stable codes that machines read. Words are for people and can change or be translated. Tell a throttled client when to retry, and say whether its own limit or a general overload stopped it.
 
-## Make failure usable
+## The rest of the contract
 
-Expose stable machine-readable error codes; human descriptions can change or be translated. Tell throttled clients when to try again, while distinguishing a client quota from total overload.
-
-Accept a defined input grammar. Silently accepting malformed quirks turns accidental behaviour into a compatibility obligation. Reject unsupported filters explicitly. Every query option adds load, authorization and long-term support obligations; arbitrary field selection also creates response combinations that must be secured, tested and cached correctly.
+- An **idempotent** operation has the same intended effect when repeated, though the reply may differ. Operations that create things need a rule for duplicates.
+- Make an update conditional on the version the client read, so a stale write is refused.
+- A replacement must accept at least what was allowed before and deliver at least what was promised.
+- Reject malformed input and unknown filters. Every quirk or query option you accept must be supported for a long time.

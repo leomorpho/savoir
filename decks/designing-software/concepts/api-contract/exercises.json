@@ -1,40 +1,70 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "An API is just a convenient view of internal fields.",
- "animation_todo": "Change a retry, stale version or malformed input and see the contractually promised effect and error response.",
  "exercises": [
   {
-   "type": "mcq",
-   "q": "Deleting an existing resource returns success; an identical retry reports that it is absent. Does the different response prove the operation is not idempotent?",
-   "options": [
-    "No, the intended effect can still be the same",
-    "Yes, absence must recreate it",
-    "Only if the resource had a numeric ID",
-    "Yes, every byte must match"
-   ],
-   "answer": 0,
-   "why": "Idempotence concerns the repeated effect, not identical response text or status.",
-   "id": "api-contract-1"
-  },
-  {
+   "id": "api-contract-fix",
    "type": "qa",
-   "q": "Two clients edit version 8. One saves first. What should the other send, and what should happen when it is stale?",
-   "a": "Make its write conditional on version 8. Reject the stale update so the client can reread and resolve the conflict.",
-   "why": "A version condition prevents a stale replacement from silently erasing the first change.",
-   "id": "api-contract-2"
+   "task": "fix",
+   "q": "A server rewords its error message. What should a client have read from the refusal so that it still waits and delivers when the server is busy?",
+   "a": "A documented, stable error code, not the words of the message.",
+   "why": "Codes are promised to machines. Sentences are written for people and change.",
+   "see": "A server reply is shown before and after a change, next to the client's code. Choose what the client tests and watch which branch runs."
   },
   {
+   "id": "api-contract-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a server team make a client lose a request while changing no error code and no request field?",
+   "a": "By changing the wording or language of an error message that the client compares.",
+   "why": "The client made the sentence part of the contract.",
+   "see": "Choose what a client reads from a refusal and what the server team changes. Watch whether a client that worked well before the change now gives up."
+  },
+  {
+   "id": "api-contract-1",
+   "type": "mcq",
+   "q": "Deleting a file returns success. An identical retry returns \"not found\". Is the delete operation idempotent?",
+   "options": [
+    "No, because the second reply differs from the first one",
+    "Yes, because the file is equally gone after one call or two",
+    "No, because the second call found nothing it could act on",
+    "Yes, but only if the server remembers the first reply"
+   ],
+   "answer": 1,
+   "why": "Idempotent describes the intended effect on the server. The status or text of the reply may differ."
+  },
+  {
+   "id": "api-contract-2",
+   "type": "qa",
+   "q": "Two clients read version 8 of a record. One saves first. What should the other send with its save, and what should happen?",
+   "a": "It should make its write conditional on version 8. The server refuses it as stale, and the client reads again and reconsiders.",
+   "why": "Without the condition, the second save silently erases the first change."
+  },
+  {
+   "id": "api-contract-3",
    "type": "find_error",
-   "q": "A client handles failures. Which design creates an unstable dependency?",
+   "q": "A team describes how its app handles failed calls. Which rule creates a fragile dependency?",
    "steps": [
-    "Branch on a documented machine-readable error code.",
-    "Parse the exact English description to decide whether to retry.",
-    "Show a human description for diagnosis.",
-    "Respect a server’s retry timing guidance."
+    "Show the server's description to the user.",
+    "Retry if the description contains \"try again\".",
+    "Branch on the documented error code.",
+    "Wait as long as the retry header asks."
    ],
    "wrong": 1,
-   "why": "Human wording is not a stable protocol field and may change without changing the error meaning.",
-   "id": "api-contract-3"
+   "why": "A description is for people. A new wording or language silently changes what the app does."
+  },
+  {
+   "id": "api-contract-4",
+   "type": "mcq",
+   "q": "A new version of a search endpoint silently ignores a filter it no longer supports. Old clients still send it. What is the main risk?",
+   "options": [
+    "Clients get an error and stop working until they are fixed",
+    "The server does more work to parse the unused filter",
+    "Clients get unfiltered results and treat them as filtered",
+    "The version number of the endpoint has to be raised"
+   ],
+   "answer": 2,
+   "why": "A silent change of meaning is worse than a clear refusal: the client acts on results it wrongly believes were filtered."
   }
  ]
 }

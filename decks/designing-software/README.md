@@ -1,8 +1,8 @@
 # Designing Software
 
-The Software subdeck for architecture, code boundaries, APIs, migrations, design building blocks, delivery and correctness. Each concept teaches a common mistake through a short lesson and three varied reviews.
+The Software subdeck for architecture, code boundaries, APIs, migrations, design building blocks, delivery and correctness. Each concept teaches a common mistake through a short lesson and six reviews.
 
-**Status:** 25 concepts in `text/1`; all exercises work without a model. Animation ideas are recorded for later work. Product-specific syntax and specialist recipes are deliberately outside these concept lessons.
+Follow the branches of a model checker, compare a server reply with its client code, or change the order of a write and a delete. Every concept includes two hands-on exercises and four text questions.
 
 ## Boundaries
 
@@ -64,4 +64,4 @@ The Software subdeck for architecture, code boundaries, APIs, migrations, design
 | [A checker sees only the steps you model](concepts/model-interleaving/lesson.md) | A model can expose only the interleavings allowed by its action boundaries. | Exhaustive exploration can find a race even if the model makes it atomic. |
 | [Passing can mean the case never happened](concepts/meaningful-model/lesson.md) | A check is meaningful only when the relevant situations are reachable and the model matches the system. | A passing model check proves the intended system and implementation are correct. |
 
-Builds on Distributed Systems for retries, leases, ordering and failure recovery, and Databases for transactions, indexes and caches. Learn boundaries and contracts before migration and correctness reviews. No model is required for this deck.
+Builds on Distributed Systems for retries, leases, ordering and failure recovery, and Databases for transactions, indexes and caches. Learn boundaries and contracts before migration and correctness reviews.

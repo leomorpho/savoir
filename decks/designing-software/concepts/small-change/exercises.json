@@ -1,19 +1,36 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Rare large releases are safer because production changes less often.",
- "animation_todo": "Vary branch lifetime and batch size, showing accumulated overlapping edits, review wait and rollback scope.",
  "exercises": [
   {
+   "id": "small-change-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Three independent changes ship in two packages. One change is risky. How can a rollback of that change leave both others live?",
+   "a": "Ship the risky change alone and the other two together.",
+   "why": "A rollback removes a whole package. Keeping the risky change separate protects the other two.",
+   "see": "Three pages ride on two trays. Pick which change ships alone. One page turns red, and the tray carrying it returns with every page on it."
+  },
+  {
+   "id": "small-change-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Search fails. Tax must stay live, but the rollback must also remove Mail. Which change should ship alone in a two-package release?",
+   "a": "Tax ships alone. Search and Mail ship together.",
+   "why": "The rollback removes the entire failed package, including its working neighbour.",
+   "see": "Each tray is a package. Choose the single change that gets its own tray. Watch which pages return together when one change fails and which stay live."
+  },
+  {
    "type": "mcq",
-   "q": "A change updates source for two services in one repository commit. What is still required before production rollout?",
+   "q": "One commit updates two services. What protects requests during a gradual rollout?",
    "options": [
-    "Compatibility while old and new deployed versions coexist",
-    "Separate programming languages",
-    "A larger branch",
-    "Nothing; the commit deploys both atomically"
+    "Build both services from exactly the same commit",
+    "Keep old and new service versions compatible",
+    "Deploy both services in the same release window",
+    "Revert both services if either fails its health check"
    ],
-   "answer": 0,
-   "why": "Repository atomicity concerns source history; deployment and data compatibility are separate.",
+   "answer": 1,
+   "why": "Different versions can serve at once even when their source changed together. A rollback comes too late for requests already made.",
    "id": "small-change-1"
   },
   {
@@ -27,14 +44,27 @@
    "type": "find_error",
    "q": "An application depends on two libraries. Which step ignores a dependency conflict?",
    "steps": [
-    "Discover the versions each library requires.",
-    "Select either incompatible version and assume both libraries will work.",
-    "Check whether the requirements overlap.",
-    "Upgrade or adapt a library when necessary."
+    "The renderer requires version 2 of a library.",
+    "Pin version 3 for both because the exporter needs it and a pin resolves the conflict.",
+    "Check whether a newer renderer supports version 3.",
+    "Test the renderer and exporter together before release."
    ],
    "wrong": 1,
    "why": "A dependency graph can demand mutually incompatible behaviour. A lock file cannot make that behaviour compatible.",
    "id": "small-change-3"
+  },
+  {
+   "type": "mcq",
+   "q": "A team wants faster reviews of a pricing change mixed with a large rename. What helps a reviewer spot a change in behaviour?",
+   "options": [
+    "Ask two reviewers to divide the mixed patch by file",
+    "Post all the files after the pricing tests pass",
+    "Review the rename separately before the pricing edit",
+    "Wait for the next pricing change and review both"
+   ],
+   "answer": 2,
+   "why": "A separate rename leaves a small pricing change whose effect is easier to see.",
+   "id": "small-change-case"
   }
  ]
 }

@@ -1,17 +1,21 @@
 # Test where the mistake can occur
 
-**Choose a test boundary that includes the behaviour at risk.** A test cannot reveal a mismatch in a component it replaces with an assumption.
+**Choose a test boundary that includes the part at risk.** A test cannot find a mismatch with something it replaced by a guess.
 
-## Cover the connection
+## Stand-ins only repeat your guess
 
-Pure calculations are cheap to test in isolation. A service that mostly translates requests into database operations needs tests of that translation with a real compatible database. Integration tests catch mismatched schemas, transaction behaviour and serialization that isolated tests can miss.
+A **stub** is a stand-in that returns prepared answers. The database has renamed a column, and the code did not follow. Watch what the test sees.
 
-A stub supplies canned responses. A fake supplies a simplified working implementation. A mock verifies interactions. Each is useful for a different question. A fake's behaviour can drift from the real dependency, so verify the important contract against the real boundary too.
+![A test runs code with an old column name. Change whether it uses a stub or a real database.](lab:stubbed)
+
+The stub never looks at the query, so a hundred such tests stay green while the program fails. A test against a real compatible database catches names, constraints, transaction behaviour and data formats.
+
+Pure calculations need none of that. Test them in isolation, where a run takes a second.
+
+## Other stand-ins
+
+A **fake** is a simple working version. A **mock** checks which calls were made. Each answers a different question, and a fake can drift from the real thing, so check important behaviour against the real one.
 
 ## Assert the promise
 
-Tests tied to private calls often fail after a harmless refactor while missing a wrong final result. Assert observable behaviour unless the interaction itself is the promise, such as not charging after rejection.
-
-A characterization test records existing behaviour before a change, including quirks; it does not declare that behaviour desirable.
-
-End-to-end tests cover a broad path but are slower and harder to diagnose. Keep a deliberate mix based on likely failures; a pyramid or trophy is a guide, not a target count. Contract tests help providers preserve consumer expectations but do not prove every production interaction.
+Check the result that was promised, not private helper calls, unless the call itself is the promise. A characterization test records what old code does now, quirks included. End-to-end tests are broad but slow and hard to diagnose. Keep a mix that follows the likely mistakes.

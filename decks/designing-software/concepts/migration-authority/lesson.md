@@ -1,15 +1,21 @@
 # Rollback needs current data too
 
-**Keep one clear source of truth, and make rollback preserve every accepted write.** A routing flag cannot recover data that never reached the old store.
+**Rollback is safe only if the old store has every accepted write.** Flipping a read flag back cannot recover data that never reached it.
+
+## The return path
+
+Reads and writes have moved to a new store. A bug appears, so the app goes back to the old one. Watch the orders written after the move.
+
+![Change Copy back between Off and On, then see which orders the app finds after switching back to the old store.](lab:back)
+
+Without a return path, the old store is stale. The new orders still exist, but the app no longer sees them.
+
+A return path can be reverse copying, or a log of writes that can be replayed. Before switching, stop new writes and let the last ones arrive. A short pause is safer than a silent gap.
 
 ## Expand, move, contract
 
-First expand the system so old and new code can coexist. Copy and synchronize the data, migrate readers and writers in compatible stages, then contract by removing old paths only after verification. The exact sequence depends on the contracts and where writes are authoritative.
+First **expand** so old and new code can both work. Then copy the data and move readers and writers in stages. **Contract**, by removing old paths, only after checking.
 
-At cutover, establish a barrier or ownership rule so two stores do not independently accept conflicting authoritative writes. Drain or account for in-flight operations and record the handover position. A short pause may be safer than pretending there is no boundary.
+At each switch, one store must be the **authority**: the place whose writes count. Two stores must never accept conflicting writes on their own.
 
-## Plan the return path
-
-After new-only writes begin, the old store is stale. A safe return needs reverse replication, a replayable authoritative log or another verified reconciliation process before reads move back. Compatibility includes data meaning: a new representation may not fit the old code.
-
-Set the rollback window and decision criteria before cutover. Once old compatibility or data synchronization ends, recovery may require a forward fix rather than an instant reversal.
+Old code must also understand the new data. Decide how long rollback stays possible. After that window, a fix moves forward instead of back.

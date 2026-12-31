@@ -1,40 +1,70 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Rerunning until green is a harmless way to handle flaky tests.",
- "animation_todo": "Add independently flaky tests to a suite and compare noise, then replace fixed sleeps with controlled conditions.",
  "exercises": [
   {
+   "id": "trustworthy-test-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A known flaky test keeps turning the merge gate red. What should the team do with red results, and when may it quarantine the test?",
+   "a": "Read each failure instead of rerunning until green. Quarantine the flaky test only when losing its coverage is acceptable for a while, with an owner and a deadline.",
+   "why": "Reruns hide real races. Quarantine removes noise, and also removes a guard.",
+   "see": "Two changes wait at a test gate, one good and one with a hidden race. Choose to rerun or read a red test, and whether the flaky test blocks or is quarantined. Watch what reaches users."
+  },
+  {
+   "id": "trustworthy-test-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can rerunning tests until they pass put a real defect in front of users?",
+   "a": "A defect that depends on timing fails only sometimes. A rerun often passes, and the gate lets the defect through.",
+   "why": "One green run does not undo a red one.",
+   "see": "A good change and a change with a race wait at a test gate. Change how red results are handled and whether the flaky test blocks. See whether the race reaches users or the good change waits."
+  },
+  {
    "type": "mcq",
-   "q": "A test passes by itself but fails only after another test in the same process. What should be checked first?",
+   "q": "A test passes when run alone but fails when it runs after another test in the same process. What should be checked first?",
    "options": [
-    "Whether earlier work leaves shared state behind",
-    "Whether the assertion should be deleted",
-    "Whether retries should be unlimited",
-    "Whether more wall-clock sleep always fixes it"
+    "Whether the earlier test leaves shared state behind",
+    "Whether this test needs a longer fixed sleep",
+    "Whether the machine was too busy during the run",
+    "Whether the test should be retried three times"
    ],
    "answer": 0,
-   "why": "Order dependence is evidence of leaked or shared state, not proof that the product is correct.",
+   "why": "A failure that depends on order points to something left over, such as a changed global, a file or a database row.",
    "id": "trustworthy-test-1"
   },
   {
    "type": "qa",
-   "q": "A known flaky test blocks all merges. How can the team restore a useful gate without pretending the coverage still exists?",
-   "a": "Quarantine it visibly with an owner and repair deadline, retain diagnostic results, and investigate the underlying nondeterminism.",
+   "q": "A known flaky test blocks all merges. How can the team get a useful gate back without pretending the coverage still exists?",
+   "a": "Quarantine it in the open, with an owner and a repair deadline, keep recording its results, and look for the cause.",
    "why": "Removing a false alarm from the gate is a temporary tradeoff that must be explicit and repaired.",
    "id": "trustworthy-test-2"
   },
   {
    "type": "find_error",
-   "q": "A test waits for asynchronous work. Which repair is weakest?",
+   "q": "A test starts a background job and then checks its result. The team tries four repairs. Which one is weakest?",
    "steps": [
-    "Increase a fixed sleep and declare the race impossible.",
-    "Wait on the actual completion condition with a timeout.",
-    "Control time where the test depends on a clock.",
-    "Capture the seed for randomized failure reproduction."
+    "Raise the fixed sleep from two seconds to ten before checking the result.",
+    "Wait until the job reports that it is done, and give up after a time limit.",
+    "Replace the real clock with one that the test moves forward itself.",
+    "Print the random seed on failure so that the run can be repeated."
    ],
    "wrong": 0,
-   "why": "A longer guessed delay can still fail under load and slows every run without establishing completion.",
+   "why": "A longer guess can still be too short on a busy machine, and it slows every run.",
    "id": "trustworthy-test-3"
+  },
+  {
+   "id": "trustworthy-test-4",
+   "type": "mcq",
+   "q": "A suite has 500 tests, each of which fails by chance once in 1000 runs. What does the team see?",
+   "options": [
+    "A red run about once in 1000, since each test is that reliable",
+    "A red run quite often, since any one failure fails the run",
+    "No red runs, since so small a chance averages out",
+    "A red run only when two tests fail in the same run"
+   ],
+   "answer": 1,
+   "why": "The small chances add up across 500 tests. Roughly four runs in ten are red."
   }
  ]
 }

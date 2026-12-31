@@ -1,17 +1,19 @@
 # Passing can mean the case never happened
 
-**A check is meaningful only when the relevant situations are reachable and the model matches the system.** A green result can come from excluding the problem.
+**A green check means something only if the case it is about can happen and the model matches the system.**
 
 ## Test the test
 
-“If a node is promoted, it is the only leader” passes when promotion never occurs. This is a vacuous pass. Add reachability or coverage checks for the triggering situation. Over-tight constraints can also discard the failures you meant to examine; distinguish assumptions about the environment from conclusions the system must establish.
+The rule is “never two leaders”. Node A leads, and nothing makes it step down. Watch whether node B can ever be promoted.
 
-For an inductive invariant, check that it holds initially and that every permitted step preserves it from any state satisfying it.
+![Choose whether the model allows node B to be promoted, and watch the checker's light.](lab:rule)
 
-Check more than the happy path: failures, recovery, empty states and simultaneous operations should be possible when they are possible in reality.
+A blocked promotion gives a green light without testing anything. This is a **vacuous pass**. Check that the triggering cases are reachable: promotion, failure, recovery, empty states and simultaneous operations. Keep assumptions about the outside world apart from what the system must guarantee.
+
+An **inductive invariant** is a rule that holds at the start and that every permitted step preserves, from any state that satisfies it.
 
 ## Connect model and code
 
-A refinement mapping explains detailed states in terms of abstract states. The detailed behaviour must remain allowed by the abstract specification; internal steps can leave the abstract state unchanged. Hiding visible wrong behaviour is not refinement.
+A **refinement mapping** says which abstract state each detailed state stands for. Every detailed step must be allowed by the abstract model, though an internal step may leave the abstract state unchanged.
 
-Trace validation maps observed implementation events back to model steps and checks whether that run follows the specification. It helps expose mismatches, but covers only the runs and information recorded. A model, its mapping and the implementation can each contain errors.
+**Trace validation** maps events recorded from the running code to model steps and checks whether that run is allowed. It covers only the runs and facts recorded. The model, the mapping and the code can each be wrong.

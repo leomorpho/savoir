@@ -1,15 +1,21 @@
 # Group what must stay true together
 
-**Put data in one consistency boundary when a rule must hold across it at every committed change.** A relationship alone is not enough.
+**Put data under one version check when a rule must hold across it after every save.** Being related is not enough.
 
 ## Find the invariant
 
-An invariant is a condition every valid state must satisfy. If an order's line totals must never exceed its approved amount, changes to that total need coordinated validation. An aggregate is a group of domain objects changed through one root to preserve such rules.
+An **invariant** is a rule that must always be true. Here, an order may hold at most 4 coins. A save is refused if the data its check covers has changed since it was read.
 
-Expose operations that preserve the rule, rather than independent setters that let every caller bypass it. Keep the boundary as small as the real invariant permits. One version on a huge aggregate makes unrelated edits conflict and increases contention.
+Watch whose saves pass when the check covers a line, an order or all orders.
+
+![Three people each add a coin. Change what one version check covers: each line, one order or all orders.](lab:shop)
+
+Too small, and two saves both pass while the total breaks the rule. Too large, and edits that have nothing to do with each other fail.
+
+An **aggregate** is such a group: objects changed only through one main object, which keeps the rule. Offer operations that keep it, not separate setters that any caller can use to go around it.
 
 ## Rules that can catch up
 
-If a rule may converge later, separate aggregates can exchange events and update in separate transactions. Publishing must survive a crash after commit, for example through a durable outbox; consumers must handle repeats. Name the temporary inconsistency and recovery behaviour.
+If a rule may become true a little later, use separate transactions linked by events. Record the event together with the change (a **durable outbox**), so a crash cannot lose it, and make handling it twice safe.
 
-Do not use eventual consistency for a rule that must hold immediately. Conversely, do not lock a whole company record merely because every task belongs to that company.
+A company owns many tasks. That alone is no reason to lock the company for each task edit.

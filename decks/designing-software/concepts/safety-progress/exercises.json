@@ -1,19 +1,36 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A system is correct if it never reaches a bad state.",
- "animation_todo": "Change scheduling fairness and recurring failures, comparing safety preservation with completion and permanent recovery.",
  "exercises": [
   {
+   "id": "safety-progress-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A single desk serves two lines that never empty. People join at the back. How can the desk serve one person at a time and eventually serve everyone?",
+   "a": "Alternate between the lines, taking the front person each time.",
+   "why": "Each line advances every second turn. No later arrival can pass someone already in that line.",
+   "see": "Two lines lead to one desk. Pick the rule for the next turn and follow the people at the front. The clock turns while one or both lines advance."
+  },
+  {
+   "id": "safety-progress-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How could one line wait forever at a desk that keeps serving one person at a time, with both lines always busy?",
+   "a": "Give the other line strict priority whenever both lines have someone waiting.",
+   "why": "The desk stays busy without ever having two people at once. The same line wins every turn.",
+   "see": "A person at the front waits while people in the other line move to the desk. Pick which line goes first whenever both are waiting and watch the rule repeat."
+  },
+  {
    "type": "mcq",
-   "q": "A queue never delivers a job twice because it never delivers any job. Which conclusion is correct?",
+   "q": "A queue accepts jobs but never delivers any. Which promise still holds?",
    "options": [
-    "Liveness and safety mean the same thing",
-    "No property can be checked",
-    "It satisfies every correctness requirement",
-    "A safety claim may hold while progress fails"
+    "Every job waiting continuously gets a turn",
+    "Every job eventually leaves the queue",
+    "Every accepted job reaches one worker",
+    "No job reaches two different workers"
    ],
    "answer": 3,
-   "why": "Avoiding duplicate delivery does not imply eventual delivery.",
+   "why": "Never delivering anything rules out duplicate delivery. It also rules out progress.",
    "id": "safety-progress-1"
   },
   {
@@ -27,14 +44,27 @@
    "type": "find_error",
    "q": "A service repeatedly recovers and then fails again. Which statement is unjustified?",
    "steps": [
-    "It becomes healthy again and again.",
-    "Its healthy periods may all be temporary.",
-    "Recurring health proves that eventually it stays healthy forever.",
-    "A stronger promise could require permanent health after some point."
+    "A server restarts after each crash and serves traffic for a minute.",
+    "The same crash may still happen after every restart.",
+    "So after some restart the server must stay healthy forever.",
+    "A promise of permanent recovery would rule out endless crashes."
    ],
    "wrong": 2,
    "why": "Repeated recurrence does not imply eventual stability.",
    "id": "safety-progress-3"
+  },
+  {
+   "type": "mcq",
+   "q": "A job is ready every other turn, but another job runs on every turn. Which assumption rules out this schedule?",
+   "options": [
+    "Every job that stays ready without interruption eventually runs",
+    "Every job that becomes ready infinitely often eventually runs",
+    "At least one ready job runs on each turn",
+    "Each running job eventually finishes its turn"
+   ],
+   "answer": 1,
+   "why": "The waiting job repeatedly loses eligibility, so weak fairness alone does not cover it. Strong fairness covers repeated opportunities.",
+   "id": "safety-progress-case"
   }
  ]
 }

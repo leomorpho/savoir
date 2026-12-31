@@ -1,15 +1,17 @@
 # The same word can mean different things
 
-**Share a model only where its meaning and rules agree.** The same name can describe different things in different parts of a business.
+**Share a model only where its meaning and rules agree.** The same word, such as customer, can name different things in different parts of a business.
 
-## Draw the meaning boundary
+## Draw the meaning border
 
-A support customer may be a person with conversations. A billing customer may be the legal party responsible for invoices. Forcing both into one object creates optional fields and rules that apply only sometimes.
+For Support, a customer is a person with conversations. For Billing, it is the legal party that pays. Watch what a new Billing rule does.
 
-A bounded context is the area where one model and vocabulary have a clear meaning. Translate at its boundary. A legacy system's codes and inconsistent fields should be converted into your own concepts by an adapter, rather than becoming assumptions throughout your core.
+![Billing adds a required tax number. Change whether the teams share one customer record or each have their own.](lab:customer)
+
+One record for both spreads rules that fit only one team. A **bounded context** is the area where one model and its words have a clear meaning. At its border an adapter translates, for example the odd status codes of an old system, so they do not spread into your own code.
 
 ## Sharing has a price
 
-A shared kernel is a deliberately small piece of jointly owned model code. Its changes need coordination; sharing it does not make that cost vanish. Copying a representation is sometimes cheaper than sharing a policy that the teams need to evolve differently.
+A **shared kernel** is a small model that two teams own together. Every change needs coordination. A copy avoids that, but copies can drift when the rule really must be the same.
 
-Within a context, identity is a modelling choice. An entity remains the same thing as its attributes change. A value is defined by its contents and can be replaced by another equal value. An address can be a value in checkout and a tracked entity in a property registry.
+Within one context you choose identity. An **entity** stays the same thing as its attributes change. A **value** is just its contents. An address is a value in checkout and an entity in a property register.

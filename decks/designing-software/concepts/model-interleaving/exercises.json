@@ -1,19 +1,36 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Exhaustive exploration can find a race even if the model makes it atomic.",
- "animation_todo": "Split one atomic increment into separate read and write actions, then explore schedules to reveal a lost update.",
  "exercises": [
   {
+   "id": "model-interleaving-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "How should a model represent an increment when workers share a lock around the read and save? What if there is no such protection?",
+   "a": "One action can represent the protected increment for this race. Allow a gap between the read and save if another worker can enter there.",
+   "why": "The checker explores the orders that the model permits. Adding or hiding a gap changes which failures it can find.",
+   "see": "A tree shows every order two workers can take to add one each. Pick whether another worker can fork in between a read and its save, and check the branch ends."
+  },
+  {
+   "id": "model-interleaving-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Two workers read a count, add one and save the new value. How could the first worker’s addition be lost?",
+   "a": "Both read the same old value. The first worker saves, then the second saves a value based on its stale copy.",
+   "why": "The second save replaces the whole value without including the first addition.",
+   "see": "A tree shows the orders of reads and saves. Pick the action boundary and who saves first, then see which addition is crossed out at the end of that branch."
+  },
+  {
    "type": "mcq",
-   "q": "A checker explores every state of a counter model and finds no lost update. Its increment reads and writes in one atomic action. What should be questioned first?",
+   "q": "A checker explores every state of a counter model. The code sometimes loses an update, but the model never does. What should you compare first?",
    "options": [
-    "Whether more comments change the result",
-    "Whether the model hides an implementation interleaving",
-    "Whether exhaustive checks are always useless",
-    "Whether the counter begins at zero"
+    "The order of the events in the search report",
+    "The points where another worker can run",
+    "The maximum number of states kept in memory",
+    "The order in which workers get their names"
    ],
    "answer": 1,
-   "why": "The race requires a gap between read and write; an atomic action removes that gap from the model.",
+   "why": "If the model treats read and save as one action, even a complete search cannot put a second read between them.",
    "id": "model-interleaving-1"
   },
   {
@@ -27,14 +44,27 @@
    "type": "find_error",
    "q": "A model checker returns a short data-loss trace. Which response misuses the result?",
    "steps": [
-    "Read the precise ordering of writes and crashes.",
-    "Check whether the implementation permits that ordering.",
-    "Create a regression test from the trace where possible.",
-    "Dismiss the trace because ordinary tests have not produced it."
+    "The trace shows a crash between writing a record and saving its index.",
+    "The code also writes the record and index in separate steps.",
+    "The team adds a test that crashes after the first write.",
+    "A hundred ordinary runs passed, so the team dismisses the trace."
    ],
    "wrong": 3,
    "why": "A permitted counterexample matters even if its schedule is rare in ordinary testing.",
    "id": "model-interleaving-3"
+  },
+  {
+   "type": "mcq",
+   "q": "A model lets a second writer enter halfway through an update. Both real writers hold the same lock throughout. What does the model’s failure show?",
+   "options": [
+    "The trace may rely on an order the lock excludes",
+    "The lock protects the read but cannot protect the write",
+    "The failing order must be rare in the implementation",
+    "The model needs more writers to confirm the same order"
+   ],
+   "answer": 0,
+   "why": "A failure in an overly permissive model can be impossible in the actual code. Compare its steps with the lock boundaries.",
+   "id": "model-interleaving-case"
   }
  ]
 }

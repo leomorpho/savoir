@@ -1,40 +1,70 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Middleware order changes organization but not behaviour.",
- "animation_todo": "Reorder cache, authorization and retry wrappers, then trace a hit and a failed attempt to see which steps run.",
  "exercises": [
   {
+   "id": "wrapper-order-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A protected page has a cache wrapper and an access check wrapper. Which should be outside, and why keep the other?",
+   "a": "The access check outside, so it runs on every request. The cache inside still saves database work.",
+   "why": "An outer wrapper can answer without calling the inner one.",
+   "see": "A member and a stranger ask for a protected page. Choose whether the cache or the access check is outside, or whether there is no cache, and watch who receives the page."
+  },
+  {
+   "id": "wrapper-order-break",
+   "type": "qa",
+   "task": "break",
+   "q": "What order of wrappers and visitors lets a stranger receive a protected page?",
+   "a": "The cache is outside the access check, and a member has already asked for the page.",
+   "why": "Only a cache hit skips the check.",
+   "see": "A stranger and a member ask for a protected page. Change which wrapper is outside and who comes first, and watch whether the stranger receives the page."
+  },
+  {
+   "id": "wrapper-order-1",
    "type": "mcq",
-   "q": "A shared response cache wraps an authorization function. An unauthorized caller hits an existing entry. What can happen?",
+   "q": "A shared response cache is wrapped around the authorization check. Tests with an empty cache pass. What can happen in production?",
    "options": [
-    "Only the cache’s expiry changes",
-    "The cached response can bypass authorization",
-    "Every cache automatically rechecks permissions",
-    "Authorization runs twice"
+    "A member is refused because the cache entry is older",
+    "A stranger gets the page that was stored for a member",
+    "The check runs twice and doubles the database load",
+    "A stranger's refusal is stored and then shown to members"
    ],
    "answer": 1,
-   "why": "An outer cache can return before invoking the inner access check.",
-   "id": "wrapper-order-1"
+   "why": "A hit returns before the inner check runs. A refusal comes out of the inner check, and the story gives no sign that it is stored."
   },
   {
+   "id": "wrapper-order-2",
    "type": "qa",
-   "q": "A retry wrapper encloses an audit write and a remote update. The update times out. What must the designer examine before enabling retries?",
-   "a": "Whether both effects may already have occurred, which repeat, and how duplicate attempts are recognized or safely handled.",
-   "why": "Retrying reruns everything inside the wrapper; a timeout does not prove the first attempt had no effect.",
-   "id": "wrapper-order-2"
+   "q": "A retry wrapper encloses an audit write and a remote update. The update times out. What must be examined before retries are switched on?",
+   "a": "Whether either effect may already have happened, which one would repeat, and how a duplicate is recognised or made harmless.",
+   "why": "A retry runs everything inside again, and a timeout does not prove the first try did nothing."
   },
   {
+   "id": "wrapper-order-3",
    "type": "find_error",
-   "q": "A developer reasons about a timeout wrapper. Which step is wrong?",
+   "q": "A payment call is wrapped in a two-second timeout. A developer reasons about a timeout that fired. Which step is wrong?",
    "steps": [
-    "The caller stops waiting at its deadline.",
-    "The inner operation may have started already.",
-    "The inner operation may finish after the caller times out.",
-    "The timeout proves every inner effect was cancelled."
+    "The caller stopped waiting after two seconds.",
+    "The request may have reached the provider already.",
+    "The provider may still finish the payment later.",
+    "No money moved, so it is safe to charge again."
    ],
    "wrong": 3,
-   "why": "A timeout limits waiting unless the underlying operation also provides and honours cancellation.",
-   "id": "wrapper-order-3"
+   "why": "A timeout ends the waiting, not the work, unless the work can be cancelled and confirms it."
+  },
+  {
+   "id": "wrapper-order-4",
+   "type": "mcq",
+   "q": "A handler charges a card and then updates an order. The update sometimes fails for a moment. The charge has no idempotency key. Where should the retry wrapper go?",
+   "options": [
+    "Around both calls, so that they always succeed together",
+    "Around the charge only, since money matters the most",
+    "Around the order update only, so the charge runs once",
+    "Outside a timeout that covers both, so no call hangs"
+   ],
+   "answer": 2,
+   "why": "Everything inside a retry can run again. Repeating the order update is what is needed. Repeating the charge would take money twice."
   }
  ]
 }

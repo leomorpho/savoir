@@ -1,40 +1,70 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Rollback means flipping the read flag back.",
- "animation_todo": "Switch write authority between two stores and attempt rollback with and without propagation of post-cutover writes.",
  "exercises": [
   {
+   "id": "migration-authority-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Writes moved to a new store, and a bug means reads must go back to the old one. What is needed so that no accepted order disappears?",
+   "a": "The old store must receive every new write, for example by copying back, and writes must pause until the last copy has arrived before reads switch.",
+   "why": "Copying without a pause can leave the newest write behind. A pause without copying sends nothing.",
+   "see": "Orders written after the move sit in the new store. Change Copy back and Switch back, which is At once or Drain first. Watch which orders the old store holds when the app returns to it."
+  },
+  {
+   "id": "migration-authority-break",
+   "type": "qa",
+   "task": "break",
+   "q": "An app copies new writes back to its old store in the background. How can switching reads back still hide an accepted order?",
+   "a": "By switching before the last copy has arrived. The newest write is still on its way, so the old store does not have it yet.",
+   "why": "A background copy runs behind. It protects a rollback only once it has caught up.",
+   "see": "The app wrote new orders to the new store and now switches back. Change Copy back and Switch back to make one order, or all new orders, disappear from the old store."
+  },
+  {
    "type": "mcq",
-   "q": "Reads and writes moved to a new store yesterday. No writes have returned to the old store. What happens if reads flip back now?",
+   "q": "Reads and writes moved to a new store yesterday, and nothing is copied back. What happens if reads flip back to the old store now?",
    "options": [
-    "The old store becomes newer by being selected",
-    "Only latency changes",
-    "All accepted writes remain visible automatically",
-    "Yesterday’s new writes may disappear from view"
+    "Yesterday’s writes are missing from what users see",
+    "Users see all data, because the flag restores the old state",
+    "The old store fetches the missing writes when first read",
+    "Yesterday’s writes are deleted from both of the stores"
    ],
-   "answer": 3,
-   "why": "The old store cannot serve writes it never received.",
+   "answer": 0,
+   "why": "The old store never received them. They still exist in the new store, but reads no longer go there.",
    "id": "migration-authority-1"
   },
   {
    "type": "qa",
-   "q": "What must be established when write authority moves between stores so that both do not accept conflicting independent writes?",
-   "a": "An explicit handover barrier or ownership rule, including how in-flight writes are drained or accounted for.",
+   "q": "Write authority is moving from one store to another. What must be in place so that the two do not accept conflicting writes on their own?",
+   "a": "A clear handover rule: at any moment one store is the authority, and writes in progress are finished or accounted for before the switch.",
    "why": "A single source of truth is a rule about accepted writes, not a name given to one database.",
    "id": "migration-authority-2"
   },
   {
    "type": "find_error",
-   "q": "A migration advertises immediate rollback. Which step contradicts that promise?",
+   "q": "A team promises that it can roll back at once. Which step of the plan breaks that promise?",
    "steps": [
-    "Keep a verified replay path for accepted writes.",
-    "Check that old code understands the new data.",
-    "Stop all synchronization to the old store while continuing new-only writes.",
-    "Define a rollback decision window."
+    "Every new order is also written to a log that the old store can replay.",
+    "The old code was tested on rows that the new code has written.",
+    "On day two, copying to the old store is switched off to save money, while new orders keep arriving.",
+    "The team decides that the old path stays available for one week."
    ],
    "wrong": 2,
-   "why": "Without a return path for new writes, the old system becomes stale and cannot be selected safely.",
+   "why": "From that moment the old store falls behind, so going back would hide every order written since.",
    "id": "migration-authority-3"
+  },
+  {
+   "id": "migration-authority-4",
+   "type": "mcq",
+   "q": "Copies to the old store run a few seconds behind. You must move reads back to it without losing anything. What do you do?",
+   "options": [
+    "Flip reads at once, then let the copies catch up afterwards",
+    "Pause writes, wait for the copies to arrive, then flip reads",
+    "Stop the copying first, then flip reads to the old store",
+    "Let both stores accept writes while the flag is flipped"
+   ],
+   "answer": 1,
+   "why": "Pausing closes the gap. Flipping first hides recent writes for a while, and two writers can conflict."
   }
  ]
 }

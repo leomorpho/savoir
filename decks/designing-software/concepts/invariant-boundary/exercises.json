@@ -1,40 +1,70 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Objects belong in one transaction because they are related.",
- "animation_todo": "Move objects into or out of a versioned aggregate and compare rule violations with unrelated-edit conflicts.",
  "exercises": [
   {
+   "id": "invariant-boundary-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Two people add lines to one order, which has a total limit, while a third person edits another order. What should one version check cover?",
+   "a": "One order with its lines. That keeps the limit and leaves other orders alone.",
+   "why": "The rule reads one whole order. A smaller check cannot see the total, and a larger one refuses unrelated edits.",
+   "see": "Three people each add a coin, two to the same order, which holds at most 4. Choose whether one check covers each line, one order or all orders, and watch whose saves pass."
+  },
+  {
+   "id": "invariant-boundary-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Version checks can cover too little or too much. How can each mistake show itself when three people save at once?",
+   "a": "Too little: two saves pass and the order goes over its limit. Too much: a save to another order is refused.",
+   "why": "A check only notices changes to what it covers.",
+   "see": "Three people save, two to one order and one to another. Each round asks for one kind of failure. Change what one check covers and watch which saves are refused."
+  },
+  {
+   "id": "invariant-boundary-1",
    "type": "mcq",
-   "q": "Two people edit different tasks, but all thousand tasks share one version check. One save fails. What does this suggest?",
+   "q": "A project has a thousand tasks and one version number for all of them. Two people edit different tasks, and the second save is refused. No rule links the two tasks. What is the best change?",
    "options": [
-    "The tasks are not stored on disk",
-    "The consistency boundary may be broader than the invariant needs",
-    "Version checks should always be removed",
-    "Every task edit must use a separate database"
+    "Retry the refused save without reading the project again",
+    "Give each task its own version number",
+    "Lock the whole project while anyone is editing a task",
+    "Drop the version check so that the last save wins"
    ],
    "answer": 1,
-   "why": "A broad version serializes unrelated work. Split only after identifying which rules truly need atomic protection.",
-   "id": "invariant-boundary-1"
+   "why": "The shared version is wider than any rule needs. Per-task versions still catch two edits of one task. Blind retries or no check lose changes."
   },
   {
+   "id": "invariant-boundary-2",
    "type": "qa",
-   "q": "An order must never commit lines whose total exceeds approval. Why is a service that checks the total before calling public field setters insufficient on its own?",
-   "a": "Other callers can bypass the service or change the lines between checks. Enforce the invariant through the domain operation and its transactional protection.",
-   "why": "A rule enforced only by caller convention is easy to violate.",
-   "id": "invariant-boundary-2"
+   "q": "An order must never be saved with a total above its approved amount. A service checks the total and then calls public setters on the lines. Why is that not enough?",
+   "a": "Other callers can use the setters without the check, and the lines can change between check and save. The order operation itself must enforce the rule, protected by a transaction or version check.",
+   "why": "A rule that depends on every caller behaving is easy to break."
   },
   {
+   "id": "invariant-boundary-3",
    "type": "find_error",
-   "q": "A shipping preference may catch up after an account changes. Which plan is unsound?",
+   "q": "An address change may reach the shipping preferences a few seconds later. A team explains its plan. Which step is wrong?",
    "steps": [
-    "Assume two separate commits become atomic because an event connects them.",
-    "Commit the account change and a durable event together.",
-    "Deliver the event to the preference owner.",
-    "Make handling a repeated event safe."
+    "The event makes the address and the preferences one transaction.",
+    "The new address and an event are saved in one transaction.",
+    "The preferences service receives the event, perhaps twice.",
+    "Handling the same event a second time changes nothing."
    ],
    "wrong": 0,
-   "why": "Events coordinate separate transactions over time; they do not turn them into one transaction.",
-   "id": "invariant-boundary-3"
+   "why": "An event links two separate transactions over time. Between them the two can disagree."
+  },
+  {
+   "id": "invariant-boundary-4",
+   "type": "mcq",
+   "q": "Each seat of a show is saved with its own version number. A rule says one show sells at most 100 tickets. Two buyers take seats at the same moment when 99 are sold. What can happen?",
+   "options": [
+    "The second save is refused, since both buyers read a total of 99",
+    "Both saves wait for each other, so neither ticket is sold",
+    "Both saves pass, and the show ends up with 101 tickets sold",
+    "The second buyer's save overwrites the first buyer's seat"
+   ],
+   "answer": 2,
+   "why": "They change different seats, so no version check sees a conflict. The total needs something both saves must change or lock, such as a counter for the show."
   }
  ]
 }

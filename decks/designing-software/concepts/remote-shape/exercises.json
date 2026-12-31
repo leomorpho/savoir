@@ -1,40 +1,70 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Fewer client requests automatically mean less server work.",
- "animation_todo": "Change list size and nested depth to compare visible request count with database calls and downstream work.",
  "exercises": [
   {
-   "type": "mcq",
-   "q": "A client is limited to one query per second, but that query can request every account and all nested orders. What protection is missing?",
-   "options": [
-    "A second global counter only",
-    "A smaller JSON indentation",
-    "A longer endpoint name",
-    "A bound on the work and result size of each query"
-   ],
-   "answer": 3,
-   "why": "Request rate alone does not bound the amount of work hidden within a request.",
-   "id": "remote-shape-1"
-  },
-  {
+   "id": "remote-shape-fix",
    "type": "qa",
-   "q": "An export takes ten minutes. What should the initial response promise, and how can the client learn the final outcome?",
-   "a": "Promise that the job was accepted, return a stable operation identifier and status location, and expose completion or failure separately.",
-   "why": "Acceptance is not completion. A durable status resource avoids holding one connection for the entire job.",
-   "id": "remote-shape-2"
+   "task": "fix",
+   "q": "One request asks for a list of orders with their customers. How should the server fetch the customers to keep database work low?",
+   "a": "Collect the customer keys and fetch them all in one bounded query.",
+   "why": "Parallel single queries save waiting but not work.",
+   "see": "A screen sends one request for a list of orders. Choose whether the server fetches customers one by one, all at once or in one batch, and watch the queries reach the database."
   },
   {
+   "id": "remote-shape-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can one client request turn into many database queries?",
+   "a": "The server fetches related data with one query per item of a long list.",
+   "why": "The work then grows with the list while the request count stays at one.",
+   "see": "Change how the server fetches customers and how many orders the screen shows. Watch how many queries one single request causes at the database in each case."
+  },
+  {
+   "id": "remote-shape-1",
+   "type": "mcq",
+   "q": "A public API allows one query per second per client. A query may ask for every account with all its orders. Which limit is still missing?",
+   "options": [
+    "A lower number of queries allowed per client each second",
+    "A limit on the work and result size of a single query",
+    "A limit on how many fields each response may name",
+    "A single counter of queries shared by all the clients"
+   ],
+   "answer": 1,
+   "why": "One allowed query can still do unlimited work. Fewer fields save bytes but not the number of accounts and orders read."
+  },
+  {
+   "id": "remote-shape-2",
+   "type": "qa",
+   "q": "An export takes ten minutes. What should the first response promise, and how can the client learn the outcome?",
+   "a": "Only that the job was accepted. Return an operation ID and a status address that later shows success or failure.",
+   "why": "Acceptance is not completion, and nobody should hold a connection open for ten minutes."
+  },
+  {
+   "id": "remote-shape-3",
    "type": "find_error",
-   "q": "A screen displays fifty orders. Which claim about batching is wrong?",
+   "q": "A screen shows fifty orders. A developer explains a plan for loading their customers. Which step is wrong?",
    "steps": [
-    "One customer lookup per order can create many remote trips.",
-    "Collecting customer keys can let one request fetch them together.",
-    "Sending all fifty lookups concurrently eliminates their downstream work.",
-    "The batch still needs size limits and error semantics."
+    "One lookup per order makes fifty trips to the database.",
+    "Collecting the keys allows one query for all of them.",
+    "Sending fifty lookups at once removes their database load.",
+    "The batch still needs a size limit and a way to report errors."
    ],
    "wrong": 2,
-   "why": "Concurrency can overlap waiting; it does not remove calls or the load they create.",
-   "id": "remote-shape-3"
+   "why": "Calls that overlap wait less, but each one still does its work."
+  },
+  {
+   "id": "remote-shape-4",
+   "type": "mcq",
+   "q": "A mobile screen needs data from five services, and the phone's network is slow. The web app needs far less of it. What fits best?",
+   "options": [
+    "One shared endpoint that returns everything any client uses",
+    "Five calls from the phone, sent one after the other",
+    "A backend for the mobile app that gathers what its screen needs",
+    "A proxy that compresses each of the five replies separately"
+   ],
+   "answer": 2,
+   "why": "The gathering then happens on the fast network, shaped for this client. A shared payload burdens the others, and the rest keep five round trips."
   }
  ]
 }

@@ -1,19 +1,36 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A clean rewrite is safer because the old system is messy.",
- "animation_todo": "Route stable user groups to a replacement, compare shadow outputs, and expose duplicated effects when both paths are allowed to act.",
  "exercises": [
   {
+   "id": "migration-path-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Two billing engines receive the same input so their calculations can be compared. How can the original remain responsible for real charges without charging twice?",
+   "a": "Allow only the original engine to charge. Let the trial calculate with its external effects disabled.",
+   "why": "A shadow run compares results while the original still owns real effects. Calculation permission and payment permission are separate.",
+   "see": "The original engine may be on either side. Both receive the same bill and print results. Choose which engines may charge, then watch real coins move into the payment tray. The safe comparison leaves only the original making a payment."
+  },
+  {
+   "id": "migration-path-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Both billing engines calculate the same bill correctly. How can running the replacement beside the original still charge the customer twice?",
+   "a": "Let both engines make real charges while comparing their results.",
+   "why": "Matching calculations do not suppress external effects. Each engine can send its own charge for the same bill.",
+   "see": "The original and trial engines each calculate one bill. Choose which engines may send real payments. Allowing both sends two coins to the payment tray even though the printed calculations match."
+  },
+  {
    "type": "mcq",
-   "q": "A new billing engine runs beside the old one to compare calculations. How should real card charging work during the comparison?",
+   "q": "A replacement billing engine runs beside the original to compare calculations before taking over. What should happen to real card charges?",
    "options": [
-    "Both engines should charge and compare receipts",
-    "Only the authoritative path should charge",
-    "Neither engine may compute a total",
-    "Randomly discard half the charges"
+    "Each engine charges; compare the two receipts afterward",
+    "Only the original charges; compare the calculated outputs",
+    "Only the replacement charges; compare its output afterward",
+    "Alternate which engine charges; compare their daily totals"
    ],
    "answer": 1,
-   "why": "Shadow comparison must not duplicate external effects.",
+   "why": "During shadow comparison, the original remains responsible for real effects. The trial can calculate without charging; matching results would not undo a duplicate payment.",
    "id": "migration-path-1"
   },
   {
@@ -25,16 +42,29 @@
   },
   {
    "type": "find_error",
-   "q": "A workflow spans several requests during a migration. Which rollout choice can make one user switch back and forth between incompatible implementations?",
+   "q": "A checkout uses incompatible session formats in the old and new implementations. A team proposes this rollout. Which step breaks workflow consistency?",
    "steps": [
-    "Choose the old or new path independently for every request.",
-    "Assign a stable tenant cohort.",
-    "Track failures separately for the migrated group.",
-    "Keep a defined stopping threshold."
+    "Choose a random implementation again on each checkout request.",
+    "Record failures separately for the requests sent to the replacement.",
+    "Stop expansion if checkout failures cross the agreed threshold.",
+    "Retain the old implementation while the trial group is assessed."
    ],
    "wrong": 0,
-   "why": "Per-request randomness can split one workflow across versions. Stable cohorts preserve its chosen path.",
+   "why": "Fresh random routing can send one checkout through both session formats. A stable user or tenant group keeps that workflow on its chosen path.",
    "id": "migration-path-3"
+  },
+  {
+   "id": "migration-path-retire",
+   "type": "mcq",
+   "q": "A replacement handles a small trial group with acceptable errors. What provides the clearest evidence that this migration is advancing?",
+   "options": [
+    "Both implementations gain the same new features",
+    "The replacement receives a larger share of copied requests",
+    "Old ownership and traffic shrink as validated groups move",
+    "The team creates a longer branch for the remaining rewrite"
+   ],
+   "answer": 2,
+   "why": "A migration progressively displaces the old implementation. More shadow traffic or two evolving systems can leave the original permanently in place."
   }
  ]
 }

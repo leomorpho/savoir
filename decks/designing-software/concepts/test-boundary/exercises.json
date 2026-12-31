@@ -1,40 +1,69 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A large number of isolated unit tests proves the integrated system works.",
- "animation_todo": "Replace a real dependency with a stub and introduce a schema mismatch to show which test boundaries can detect it.",
  "exercises": [
   {
-   "type": "mcq",
-   "q": "A service has little algorithmic logic but translates requests into SQL. Its unit tests stub all database calls. What important confidence is missing?",
-   "options": [
-    "Whether every class has a mock",
-    "Whether a helper function can be renamed",
-    "Whether the actual queries and database behaviour work together",
-    "Whether test files contain enough assertions"
-   ],
-   "answer": 2,
-   "why": "The tests replace the boundary where the likely integration mistake occurs.",
-   "id": "test-boundary-1"
-  },
-  {
+   "id": "test-boundary-fix",
    "type": "qa",
-   "q": "A refactor preserves output and side effects but changes the sequence of private helper calls. Hundreds of tests break. What may those tests be over-specifying?",
-   "a": "Internal implementation rather than the observable contract. Keep call assertions where the interaction itself is a requirement.",
-   "why": "A test should distinguish wrong behaviour from harmless internal change.",
-   "id": "test-boundary-2"
+   "task": "fix",
+   "q": "Should a test for a mistake use a stub or a real database?",
+   "a": "Use the real database when the mistake is in the query or the schema. A stub is enough, and much faster, for a mistake in the program's own logic.",
+   "why": "A stand-in can only answer what you told it, so it cannot find a mismatch with the real thing.",
+   "see": "The round says where the code is wrong: in its query or in its sum. Change Test uses between a stub and a real database and watch whether the test goes red and how long it takes."
   },
   {
-   "type": "find_error",
-   "q": "A fake database is used in tests. Which inference is unsafe?",
-   "steps": [
-    "It can make local tests quick and deterministic.",
-    "It may implement only a subset of real behaviour.",
-    "Critical assumptions should also be checked against the real database.",
-    "Passing against the fake proves identical transaction semantics in production."
+   "id": "test-boundary-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a test stay green while the program is broken, and when is a real database wasted effort?",
+   "a": "It stays green when a stub replaces the part that is wrong. A real database is wasted on a mistake that pure logic can reveal.",
+   "why": "A test can only fail on what it really runs.",
+   "see": "A person's code is tested with a stub or a real database. Change Mistake in between the query and the sum, and Test uses, then watch whether the test fails and how long it runs."
+  },
+  {
+   "id": "test-boundary-1",
+   "type": "mcq",
+   "q": "A service turns requests into SQL and has little logic of its own. Its unit tests stub every database call. What confidence is missing?",
+   "options": [
+    "That every class in the service has its own mock",
+    "That the helper functions can be safely renamed",
+    "That each test file has enough assertions in it",
+    "That the queries really work with the database"
    ],
-   "wrong": 3,
-   "why": "A simplified implementation can differ precisely where isolation, constraints or failure semantics matter.",
-   "id": "test-boundary-3"
+   "answer": 3,
+   "why": "The stubs replace exactly the boundary where this service is likely to be wrong."
+  },
+  {
+   "id": "test-boundary-2",
+   "type": "qa",
+   "q": "A refactor keeps output and side effects but changes the order of private helper calls, and hundreds of tests fail. What may those tests over-specify?",
+   "a": "The internal implementation instead of the observable contract. Keep call checks where the call itself is required.",
+   "why": "A test should tell wrong behaviour from a harmless internal change."
+  },
+  {
+   "id": "test-boundary-3",
+   "type": "find_error",
+   "q": "A shop tests checkout against an in-memory fake database. One step is wrong. Which?",
+   "steps": [
+    "The fake makes local tests quick and repeatable.",
+    "The fake does not enforce every rule that the real database has.",
+    "All tests pass, so two buyers cannot both get the last item in production."
+   ],
+   "wrong": 2,
+   "why": "Behaviour such as locking and constraints can differ in the fake. Check it on the real database."
+  },
+  {
+   "id": "test-boundary-contract",
+   "type": "mcq",
+   "q": "Team A calls Team B's service and tests against its own stub of it. B renames a field and A's tests stay green. What helps most?",
+   "options": [
+    "A check run against B's real code for the fields A relies on",
+    "More unit tests in A that exercise the same stub of B",
+    "A mock in A that records how often B's service is called",
+    "A rule that B announces each change in a shared channel"
+   ],
+   "answer": 0,
+   "why": "Only a check that involves B can notice that B no longer keeps the promise A's stub assumes."
   }
  ]
 }

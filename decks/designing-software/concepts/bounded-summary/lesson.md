@@ -1,15 +1,17 @@
 # Small summaries answer narrower questions
 
-**A bounded summary saves memory by giving up some information.** Decide which question and error are acceptable before choosing it.
+**A small summary saves memory by throwing information away.** Decide which questions it must answer, and how wrong it may be, before choosing it.
+
+## What stays behind
+
+Four people visit a page, and one of them comes back. Watch what the page still knows afterwards.
+
+![Change what the page keeps: every ID, a sketch of six lamps or a tally. Then see which questions it can answer.](lab:kept)
+
+A **sketch** is a small fixed-size summary that gives an estimate. Here each person always lights the same lamp, so repeats add nothing. Two people can share a lamp, and the estimate allows for that. Real sketches use many more marks. No amount of later work turns lamps back into names.
 
 ## Match the summary to the question
 
-A distinct-count sketch estimates how many different items appeared; it cannot list them. A frequent-item summary tracks candidates for common items and may need error bounds or verification. Score buckets can estimate rank by counting higher buckets, but lose exact ordering within one bucket.
+A distinct-count sketch says how many different items appeared. A frequent-item summary keeps candidates for the common ones. Score buckets give a rough rank, but not the order inside one bucket.
 
-These are different questions. A unique-view count does not tell you which item is most popular, and an approximate rank is not evidence for resolving an exact tie.
-
-## Distribution changes cost
-
-For a viral item, incrementing one database row on every view makes that row a coordination hotspot. Shard or buffer counters and combine them later when delayed totals are acceptable. The displayed count may lag while exact settlement follows a different path.
-
-Keep exact accounting for decisions that cannot tolerate approximation. State the error and freshness promise to callers. More memory or occasional exact validation can improve accuracy, but cannot restore information the summary never retained.
+A very popular item can also make one stored counter a traffic jam. Splitting the counter helps, and the public total may then lag. Keep exact records for decisions that cannot accept an estimate, such as payments or a tie for a prize.

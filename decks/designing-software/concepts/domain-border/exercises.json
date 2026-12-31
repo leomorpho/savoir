@@ -1,40 +1,70 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Every team should share one universal business entity.",
- "animation_todo": "Change what billing and support mean by customer and observe whether one shared model accumulates incompatible rules.",
  "exercises": [
   {
+   "id": "domain-border-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Should two teams share one model of something?",
+   "a": "Share it when the meaning and rules are the same for both and must stay equal. Keep separate models with a translation when the meaning or rules differ.",
+   "why": "One record spreads one team's rules to the other. Copies of one common rule can drift apart.",
+   "see": "Support and Billing share a record or keep their own. The round says what Billing changes. Change Model between one shared and one per team, and watch what happens to Support."
+  },
+  {
+   "id": "domain-border-break",
+   "type": "qa",
+   "task": "break",
+   "q": "What can go wrong with one shared model, and what can go wrong with two copies?",
+   "a": "A shared record can force one team's rule on the other. Two copies of a rule that must match can drift apart.",
+   "why": "Sharing and copying each have a cost.",
+   "see": "Billing changes something while Support goes on working. Change Model between one shared and one per team, and watch who is turned away or quotes the wrong price."
+  },
+  {
+   "id": "domain-border-1",
    "type": "mcq",
    "q": "Billing and support disagree about which fields make a customer valid. What is the best first conclusion?",
    "options": [
-    "Create a global singleton customer",
-    "One team must accept the other model everywhere",
-    "The meanings may belong to separate contexts with translation",
-    "Add every field to a single required record"
+    "One team must accept the other team's model everywhere",
+    "The record should hold every field and require them all",
+    "A single global customer object should settle the matter",
+    "They may mean different things and need their own models"
    ],
-   "answer": 2,
-   "why": "Different invariants suggest distinct meanings, even when the word is the same.",
-   "id": "domain-border-1"
+   "answer": 3,
+   "why": "Different rules suggest different meanings behind the same word."
   },
   {
+   "id": "domain-border-2",
    "type": "qa",
-   "q": "A legacy partner sends status codes with inconsistent meanings. How can a new service avoid spreading those meanings through its domain code?",
-   "a": "Translate and validate the partner representation at an adapter boundary, exposing the new service’s own model inward.",
-   "why": "The translation localizes the external quirks and makes their handling explicit.",
-   "id": "domain-border-2"
+   "q": "A legacy partner sends status codes with inconsistent meanings. How can a new service keep them out of its own code?",
+   "a": "Translate and check the partner's format in an adapter at the border, and use the service's own model inside.",
+   "why": "The translation keeps the quirks in one place and makes their handling explicit."
   },
   {
+   "id": "domain-border-3",
    "type": "find_error",
-   "q": "Two teams share a small pricing library. Which inference is wrong?",
+   "q": "Two teams share a small pricing library. One step is wrong. Which?",
    "steps": [
-    "Both rely on the library’s meanings.",
-    "A change to a shared rule may affect both teams.",
-    "Compatible changes still need verification with both uses.",
-    "Putting the rule in shared code removes the need to coordinate changes."
+    "Both teams rely on the meanings in the library.",
+    "A change to a shared rule can affect both teams.",
+    "A compatible change still has to be checked with both uses.",
+    "The rule is in shared code, so the teams need not coordinate changes."
    ],
    "wrong": 3,
-   "why": "Shared policy creates shared obligations. Code reuse does not provide independent ownership.",
-   "id": "domain-border-3"
+   "why": "Shared code means shared obligations. It does not give independent ownership."
+  },
+  {
+   "id": "domain-border-value",
+   "type": "mcq",
+   "q": "A checkout only ever needs the text of a delivery address, and two equal ones are interchangeable. How should it be modelled?",
+   "options": [
+    "As a value, replaced whole when any part of it changes",
+    "As an entity, given an identity that lasts through changes",
+    "As a shared kernel that every team in the company edits",
+    "As an adapter that translates it for each new order"
+   ],
+   "answer": 0,
+   "why": "A value is defined by its contents. A property register that tracks one address over time would need an entity."
   }
  ]
 }

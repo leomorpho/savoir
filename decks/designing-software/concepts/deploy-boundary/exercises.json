@@ -1,40 +1,69 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Splitting code into services automatically creates independence.",
- "animation_todo": "Toggle a shared table and required remote call, then change one service and watch which others must release or remain available.",
  "exercises": [
   {
-   "type": "mcq",
-   "q": "Three services deploy separately, but each writes the same table and assumes its columns. A column must be renamed. What most limits independent deployment?",
-   "options": [
-    "The shared schema is an unversioned contract",
-    "There are too few service names",
-    "Their repositories need separate owners",
-    "The processes use different languages"
-   ],
-   "answer": 0,
-   "why": "Deployment packaging does not remove data-contract coupling.",
-   "id": "deploy-boundary-1"
-  },
-  {
+   "id": "deploy-boundary-fix",
    "type": "qa",
-   "q": "A small team is still discovering its domain and has no need to scale parts separately. Why can enforced modules in one deployment be a better start than many services?",
-   "a": "They preserve clear boundaries while keeping local calls, easier transactions and fewer operating responsibilities.",
-   "why": "Distribution has a cost. Uncertain boundaries are cheaper to change before every boundary becomes a network contract.",
-   "id": "deploy-boundary-2"
+   "task": "fix",
+   "q": "Orders and Billing are separate services. How should they talk: a shared table, a direct call or a queue?",
+   "a": "If an answer is needed at once, a call through an interface. If Orders must go on while Billing is down and later work is fine, a queue. A shared table ties their data layouts together.",
+   "why": "Each choice decides what one service must know about the other and whether both must be up.",
+   "see": "The round says what Orders needs. Change Between them to a shared table, a direct call or a queue, then watch what happens to Billing and to the buyer."
   },
   {
+   "id": "deploy-boundary-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Orders and Billing are deployed separately. How can they still break each other?",
+   "a": "A shared table lets a change in Orders break Billing. A required direct call lets a Billing outage stop Orders.",
+   "why": "Shared data and required calls are shared fate, however the code is deployed.",
+   "see": "Two services, with a buyer. Change how they are joined and which event happens, a renamed column or Billing going down, and see who is harmed."
+  },
+  {
+   "id": "deploy-boundary-1",
+   "type": "mcq",
+   "q": "Three services deploy separately but all write one table and assume its columns. A column must be renamed. What most limits independent deployment?",
+   "options": [
+    "The services are too few to divide the work well",
+    "The three code repositories have different owners",
+    "The services are written in different languages",
+    "The shared schema is a contract with no versions"
+   ],
+   "answer": 3,
+   "why": "Packaging them apart does not remove the coupling through the data."
+  },
+  {
+   "id": "deploy-boundary-2",
+   "type": "qa",
+   "q": "A small team is still learning its domain and needs no separate scaling. Why can enforced modules in one deployment be a better start than many services?",
+   "a": "They keep clear boundaries while keeping local calls, easy transactions and little operating work.",
+   "why": "Distribution has a cost, and uncertain boundaries are cheaper to move before each is a network contract."
+  },
+  {
+   "id": "deploy-boundary-3",
    "type": "find_error",
-   "q": "A team evaluates an asynchronous boundary. Which claim fails?",
+   "q": "A team switches an order flow from direct calls to events. One step is wrong. Which?",
    "steps": [
-    "A consumer can process work after the producer has finished.",
-    "Using events makes end-to-end failure handling disappear.",
-    "The producer need not wait for the consumer on every request.",
-    "Workflow completion and recovery still need explicit ownership."
+    "The billing service can handle an order after the order service finishes.",
+    "If billing fails on an order, the events will take care of it, so nobody has to.",
+    "The order service no longer waits for billing on each request."
    ],
    "wrong": 1,
-   "why": "Events move coordination across time; they do not remove business steps or failures.",
-   "id": "deploy-boundary-3"
+   "why": "Events move work to a later time. Someone must still own failed steps and recovery."
+  },
+  {
+   "id": "deploy-boundary-chain",
+   "type": "mcq",
+   "q": "One request passes through five services, each calling the next and waiting. What happens as the chain gets longer?",
+   "options": [
+    "More waiting adds up and there are more places to fail",
+    "Each service becomes independent of the other four",
+    "A failure in one service stays hidden from the request",
+    "The waiting time stays that of the slowest single call"
+   ],
+   "answer": 0,
+   "why": "Waits add along the chain, and a required service that is down fails the whole request."
   }
  ]
 }

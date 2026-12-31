@@ -1,40 +1,70 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "An index bucket is the same thing as the exact result.",
- "animation_todo": "Move a query across a cell boundary and vary index update delay, observing candidates, verified matches and temporarily absent records.",
  "exercises": [
   {
+   "id": "search-candidates-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A café search uses map cells. The user stands near a cell edge. How do you get every café within reach, and no farther ones?",
+   "a": "Search every cell the search circle touches, then measure the real distance to each candidate and drop those that are too far.",
+   "why": "Cells are only a way to find candidates. Near places can be in another cell, and a cell contains far places.",
+   "see": "You stand near the line between two cells, with a circle of reach around you. Choose whether to search your cell or both, and whether to measure each candidate. Watch which cafés end up listed."
+  },
+  {
+   "id": "search-candidates-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A cell-based search can fail in two ways. What makes it miss a close place, and what makes it return a far one?",
+   "a": "It misses a close place when a neighbouring cell is not searched, and returns a far one when candidates are not checked for distance.",
+   "why": "A cell is neither the circle the user asked for nor a subset of it.",
+   "see": "You stand near the line between two map cells. Change which cells are searched and whether candidates are measured, to make the search miss a near café or list a far one."
+  },
+  {
    "type": "mcq",
-   "q": "A café is metres from a user but has a different location-cell prefix. What prevents it from being missed?",
+   "q": "A café is a few metres from a user but lies in the next location cell. What makes the search find it without returning far places?",
    "options": [
-    "Search overlapping neighbouring cells and verify actual distance",
-    "Treat all prefixes as equally distant",
-    "Round the café away from the boundary",
-    "Search only the user’s exact prefix"
+    "Search neighbouring cells the circle touches, then measure distance",
+    "Search only the user’s own cell, then measure distance",
+    "Search neighbouring cells the circle touches, and return all of them",
+    "Make the cells much larger, and return everything in the user’s cell"
    ],
    "answer": 0,
-   "why": "Cell membership is a candidate grouping, not an exact distance test.",
+   "why": "Both steps are needed. Bigger cells only move the edge somewhere else and return more far places.",
    "id": "search-candidates-1"
   },
   {
    "type": "qa",
-   "q": "A record was committed successfully but is absent from full-text search for a moment. Why might both observations be correct?",
-   "a": "The search index is a derived copy whose ingestion or refresh has not yet included the committed record.",
+   "q": "A record was saved successfully but full-text search does not find it for a moment. How can both be correct?",
+   "a": "The search index is a separate copy of the data, and its update or refresh has not yet included the new record.",
    "why": "Commit durability and search visibility can have separate timing guarantees.",
    "id": "search-candidates-2"
   },
   {
    "type": "find_error",
-   "q": "A multi-word search is implemented. Which step misunderstands the index?",
+   "q": "A user searches for red AND bicycle. One step of this design is wrong. Which?",
    "steps": [
-    "Get the document lists for the requested terms.",
-    "Assume a document matching any one term must satisfy the AND query.",
-    "Intersect the lists for an AND query.",
-    "Apply the final ranking rules to candidates."
+    "Look up the list of documents for red and the list for bicycle.",
+    "Keep every document that appears on at least one of the two lists.",
+    "Sort the documents that remain by a relevance score.",
+    "Return the best ten of them to the user."
    ],
    "wrong": 1,
-   "why": "Candidate membership must preserve the actual predicate: AND requires every requested term.",
+   "why": "AND needs both words, so only documents on both lists may remain.",
    "id": "search-candidates-3"
+  },
+  {
+   "id": "search-candidates-4",
+   "type": "mcq",
+   "q": "Results near cell edges are sometimes missing. All tests use points in the middle of a cell. What should be added?",
+   "options": [
+    "Tests with many more points in the middle of each cell",
+    "Tests where the query and the match lie in different cells",
+    "Tests where the index is rebuilt before every single query",
+    "Tests where all the places are stored in one single cell"
+   ],
+   "answer": 1,
+   "why": "The fault is at the boundary, so a test has to put a true match on the other side of it."
   }
  ]
 }

@@ -1,40 +1,70 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A decision must call live dependencies to be realistic.",
- "animation_todo": "Change input facts and run a decision without external services, then introduce an effect failure in the surrounding shell.",
  "exercises": [
   {
-   "type": "mcq",
-   "q": "A tax rule receives an amount but reads the current time and customer database internally. What change best isolates its decision?",
-   "options": [
-    "Pass the relevant time and customer facts as values",
-    "Pass a database callback instead of a session",
-    "Put the same calls in a global helper",
-    "Mock every private function forever"
-   ],
-   "answer": 0,
-   "why": "Explicit facts expose the decision’s inputs and allow deterministic tests without hidden effects.",
-   "id": "pure-decision-1"
-  },
-  {
+   "id": "pure-decision-fix",
    "type": "qa",
-   "q": "A pure rule correctly decides to charge a customer. Does this make retrying the surrounding payment operation safe? Why?",
-   "a": "No. The shell still performs a side effect and must handle ambiguous outcomes and duplicate attempts safely.",
-   "why": "Purity describes the decision, not the payment provider’s execution or the durability of its result.",
-   "id": "pure-decision-2"
+   "task": "fix",
+   "q": "A discount depends on the day an order was placed. How should the rule get that day so that a later check gives the same price?",
+   "a": "The caller passes in the day of the order as a value. The rule reads no clock.",
+   "why": "Today is a different fact from the day of the order, whether the rule reads it or the caller passes it.",
+   "see": "A discount rule runs at checkout and again later for the same order. Choose whether it reads the clock, gets today, or gets the order day, and compare the two prices."
   },
   {
+   "id": "pure-decision-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A rule takes today's date to price an order. Under what conditions do two runs for that order disagree?",
+   "a": "When the second run happens on a day with a different discount. On the same day the fault stays hidden.",
+   "why": "The answer depends on a fact that changes, not on the order.",
+   "see": "A discount rule runs twice for one order. Change where it gets its day and whether the second run is the same day or days later. Compare the two prices."
+  },
+  {
+   "id": "pure-decision-1",
+   "type": "mcq",
+   "q": "A tax rule receives an amount, but reads the current date and the customer's country from a database inside itself. What change best separates the decision?",
+   "options": [
+    "Pass the rule a function that loads the country when asked",
+    "Pass the date and the country to the rule as values",
+    "Move the database call into a global helper the rule calls",
+    "Keep the calls and replace the database with a mock in tests"
+   ],
+   "answer": 1,
+   "why": "With values as inputs, the rule has no hidden facts. A function or helper still fetches inside it, and a mock only hides that in tests."
+  },
+  {
+   "id": "pure-decision-2",
+   "type": "qa",
+   "q": "A pure rule correctly decides to charge a customer. The call to the payment provider times out. Is it safe to run the whole operation again? Why?",
+   "a": "Not by itself. The charge may have happened already. The code around the rule must recognise a repeat, for example with an idempotency key.",
+   "why": "Purity covers the decision, not the effect that follows it."
+  },
+  {
+   "id": "pure-decision-3",
    "type": "find_error",
-   "q": "A deletion API promises to ensure a name is absent. Which implementation violates that promise?",
+   "q": "A call promises that after it succeeds, no file with the given name exists. Which part of the plan breaks the promise?",
    "steps": [
-    "Return success if the name is already absent.",
-    "Catch every storage error and report success regardless of the resulting state.",
-    "Remove the name if it exists.",
-    "Preserve failures that leave the name present."
+    "If the file is already gone, report success.",
+    "If the disk refuses the delete, report success too.",
+    "If the file exists, delete it and check the result.",
+    "If the name cannot be checked, report a failure."
    ],
    "wrong": 1,
-   "why": "Defining an absent case as success is valid only when the promised state holds. Hiding an actual failed deletion is different.",
-   "id": "pure-decision-3"
+   "why": "A refused delete can leave the file there, so success would be false. An absent file already meets the promise."
+  },
+  {
+   "id": "pure-decision-4",
+   "type": "mcq",
+   "q": "A pure rule approves a refund from a balance that the surrounding code loaded a moment earlier. Another request spends the balance before the refund is saved. What fixes this?",
+   "options": [
+    "Let the rule read the balance from the database itself",
+    "Run the rule twice and compare the two decisions",
+    "Save only if the balance has not changed since it was loaded",
+    "Cache the loaded balance so that both requests see it"
+   ],
+   "answer": 2,
+   "why": "The facts went stale between decision and effect, so the save must check them. Reading inside the rule leaves the same gap."
   }
  ]
 }

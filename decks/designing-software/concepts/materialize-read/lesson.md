@@ -1,15 +1,21 @@
 # Precompute where the work is worth it
 
-**Precomputation moves work from reading to writing and creates another result to keep current.** Choose it from the read and write pattern, not just the desired read latency.
+**Precomputing moves work from reading to writing.** It pays off only if the prepared result is read often enough, and it must be kept current.
 
 ## Count the fan-out
 
-A feed can copy a new post into each follower's prepared list. That makes reads cheap but makes one popular author’s write enormous. Building a feed at read time avoids that fan-out while increasing reader work. A hybrid precomputes ordinary authors and merges very popular authors on demand.
+A feed can copy each new post into every follower's ready list, or build a follower's feed when they open the app. **Fan-out** is how many places one write goes to. Here four followers get a post, and only one opens the app, once.
 
-Typeahead suggestions and reporting views make a similar trade: prepare common answers, store them and update them as source data changes. Readers need a stated freshness expectation.
+![Change Feed to compare copying a post to four lists with building a feed for the one follower who opens.](lab:quiet)
 
-## Separate independent work
+Copies made for people who never come are wasted. Now all four open the app three times a day.
 
-Different notification channels can use separate queues and workers so a stalled email provider does not block urgent push delivery. Each channel still needs its own delivery and duplicate-handling rules.
+![Change Feed to compare copying the post once per follower with building a feed on every visit.](lab:keen)
 
-Precomputation can shift a bottleneck to updates, memory or backlog. Measure total work, skewed producers and recovery after a burst. A low average follower count hides the author with millions of followers.
+Now one copy serves every visit. An author with millions of followers makes one post enormous work, even when the average author has few. A **hybrid** copies for ordinary authors and merges very popular ones when a reader asks.
+
+## The prepared copy
+
+Search suggestions and report views make the same trade. Readers need to know how old the answer may be, and you need a way to rebuild it after missed updates.
+
+Separate queues for email and push can stop one slow channel from blocking the other. They do not guarantee that a message arrives, and each channel still has to handle repeats.

@@ -1,17 +1,19 @@
 # Hide the decision that will change
 
-**A useful module hides a changeable decision behind a small, stable interface.** Splitting code into many files does little if every caller still knows the hidden details.
+**A useful module hides a decision that may change behind a small, stable interface.** More files do little if every caller still knows the hidden details.
 
 ## Follow the knowledge
 
-If input, processing and output code all know the record layout, changing the layout changes all three. Put knowledge of that layout behind one interface instead. Keep things together when they serve the same purpose or change for the same reason; a miscellaneous helpers module has no such boundary.
+Screen, invoice and export code all read records. Each has its own small wrapper, but the wrapper hands the layout straight through. Watch what a new layout costs.
 
-A deep module provides substantial behaviour through few concepts. A wrapper that exposes every driver option and exception hides little. Translate infrastructure failures into meaningful errors the caller can act on, while retaining the original cause for diagnosis.
+![The record layout changes. Change between thin wrappers around it and one module that knows it.](lab:layout)
 
-## Control dependencies
+Wrappers added files and hid nothing: the knowledge stayed in three places. One module that owns the layout changes alone. A deep module does a lot behind few concepts.
 
-Widely used policy should not depend directly on volatile details. Let the core define the interface it needs; an adapter implements it for a particular storage system. Execution can call outward while source-code dependencies point inward.
+The opposite mistake also happens. When a shared formatter gains flags because callers now follow different rules, a change for one reaches all. Separate them again, then extract only what is truly common.
 
-Subclassing can expose dependence on superclass internals; composition through a stable interface can hide more of those details.
+## Point dependencies inward
 
-Shared magic numbers and required call sequences also spread knowledge. Use named meanings, or an API that makes invalid call order impossible. Keep unavoidable tight coordination local. When one abstraction grows unrelated flags, separate its callers again before finding a better common idea.
+Core policy should not import a changing detail such as a database driver. The core defines the interface it needs, and an adapter implements it. Turn low-level failures into errors the caller can act on, keeping the cause.
+
+Shared magic numbers and required call orders spread knowledge too. Name the meaning, or make the wrong order impossible.

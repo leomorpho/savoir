@@ -1,15 +1,19 @@
 # A flaky alarm loses its meaning
 
-**A test gate is useful only when its failures deserve attention.** Frequent false alarms train people to ignore real defects.
+**A test gate is useful only when its failures deserve attention.** A **flaky** test passes and fails without a code change, and teaches people to ignore red.
 
-## Find the nondeterminism
+## Rerun until green
 
-A test that passes alone but fails after another often inherits leaked state. Other common causes are real clocks, fixed sleeps, uncontrolled randomness and shared resources. Reset state, control time and seeds, and wait for a meaningful condition with a bound rather than guessing a delay.
+Change 1 is good, but a flaky test fails on it. Change 2 has a real **race**: a bug that depends on timing, so its test fails only sometimes.
 
-Adding many independently flaky tests makes the whole suite more likely to fail spuriously: any one failure can turn the run red. A low per-test failure rate is not enough when the suite is large.
+![Change what happens on a red test, rerun or read it, and watch which changes reach users.](lab:gate)
+
+A rerun can help to study a failure. Accepting the first green result hides the evidence. A flaky failure may also be a real race.
 
 ## Repair the gate
 
-Record the failure and investigate it. Quarantine a known flaky test from the blocking gate with a named owner and a deadline while preserving visibility of its result. Quarantine is temporary loss of coverage, not a fix.
+Record each failure. **Quarantine** a known flaky test: it still runs and reports, but no longer blocks. Give it an owner and a deadline. Its protection is gone meanwhile.
 
-Reruns can help diagnose intermittency, but silently accepting the first green result hides evidence. A flaky failure can also reveal a real race. Keep enough logs and reproduction inputs to tell the difference.
+The usual causes are state left over from an earlier test, real clocks, fixed sleeps, random values and shared resources. Reset state, control time and seeds, and wait for a real condition with a time limit.
+
+In a large suite, many small failure chances add up, because one failure turns the whole run red.

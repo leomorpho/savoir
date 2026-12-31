@@ -1,15 +1,19 @@
 # Find candidates, then verify the answer
 
-**An index narrows the candidates; the application must still enforce the actual query meaning.** Boundaries and derived copies are common sources of missing or wrong results.
+**An index only narrows down the candidates.** Search every place a match can be, then check each candidate against the real condition.
 
-## Spatial and text candidates
+## Cells on a map
 
-A location prefix groups nearby coordinates into cells, but nearby points can lie on opposite cell boundaries. Search neighbouring cells that overlap the requested area, then compute the actual distance. An adaptive tree uses smaller regions in dense areas and larger ones in sparse areas to avoid an uneven fixed-grid workload.
+A location index cuts the map into cells and finds everything in a cell fast. You want cafés within a short walk, and you stand near the edge of your cell.
 
-A text index maps terms to lists of matching documents. An AND query intersects those lists rather than scanning every document. Ranking then applies scoring rules; local shard statistics can make independently computed scores hard to compare.
+![Change Search between your own cell and both cells, and see whether the café across the line is found.](lab:map)
+
+Two places can be metres apart and still lie in different cells. So search every cell that the circle touches, then measure the real distance. Dense areas can use smaller cells, so that no cell holds too much.
+
+## Text search
+
+A text index keeps, for each word, a list of documents that contain it. For a query with two words joined by AND, keep only documents on both lists. Ranking comes after that. Scores computed on separate parts of an index can be hard to compare.
 
 ## The index is a copy
 
-Newly committed source data may not be searchable until an index refresh or ingestion step. Define whether search may lag and how a user finds a just-created record when freshness matters.
-
-An efficient index is only correct relative to its coverage, update process and final predicate. Test cell edges, missing updates and skew rather than only points comfortably inside a region.
+A record can be saved and still not be searchable for a moment, until the index takes it in. Decide whether that delay is acceptable, and how users find something they just created. Test cell edges, missed updates and crowded cells.

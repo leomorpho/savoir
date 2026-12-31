@@ -16,7 +16,6 @@ Keep this current: update it in the same change as the work. Finished things mov
 
 | Deck | Cards without a model |
 |---|---|
-| Designing Software | 25 |
 | Machine Learning | 22 |
 | Security | 20 |
 | Language Internals | 16 |
@@ -29,6 +28,8 @@ Keep this current: update it in the same change as the work. Finished things mov
 - [ ] Check whether sharing these drawings would keep each explanation clear before moving any to `cards/parts.js`: the stack of discs (`cache-age`, `cache-hits`, `cache-race`, `fallback`, `read-overlap`), flags (`fixed-or-agent`, `replay`, `cache-only-copy`), clocks (`all-not-alone`, `old-versions`, `bulk`, `lease`, `skew`).
 
 ## Done
+
+- 2026-12-31: all 25 Designing Software lessons have interactive diagrams. Each has two hands-on exercises and four text questions.
 
 - 2026-12-31: [the animation guide](STYLE.md#design-the-picture-for-the-idea) starts from the learner’s prediction. Choose the drawing and movement that explain the result before looking for reusable parts.
 

@@ -1,15 +1,17 @@
 # Separate processes can still move together
 
-**A service is independent only when it can change and operate without forcing its neighbours to change with it.** A separate process alone does not create that freedom.
+**A service is independent only when it can change and run without forcing its neighbours to change or wait.** A separate process alone does not give that.
 
 ## Look for shared fate
 
-Services that directly read and write the same tables share a hidden contract. Renaming a column or changing its meaning can require coordinated releases. Separate schemas help ownership, but APIs and shared libraries can still couple changes.
+Orders and Billing are deployed apart, but both use one table. Orders renames a column in it. Watch Billing.
 
-A required synchronous call also links availability: a healthy caller cannot finish when its required dependency fails. Long call chains add waiting and failure opportunities. Queues can remove the need for simultaneous availability, while adding delayed results and harder workflow recovery.
+![Orders renames a column. Change whether the two services share a table, call each other or use a queue.](lab:shared)
 
-## Buy distribution deliberately
+A shared table is a hidden contract, so both must be released together. An interface or a message keeps the columns private, though shared libraries and a changed interface can still tie the two.
 
-A modular monolith keeps boundaries inside one deployment, with local calls and transactions. A few coarse services can be a useful intermediate choice. More services buy independent scaling or ownership only when their boundaries support it; they also buy network and operating costs.
+A required call also links availability: if Billing is down, Orders cannot finish. A queue removes the need for both to be up at once, at the price of later answers and recovery work that someone must own.
 
-Teams need the ability to own a complete capability. Splitting teams by technical layer can recreate cross-team coordination on every feature. A self-service platform can reduce repeated operational work without taking domain ownership away.
+## Buy distribution on purpose
+
+A modular monolith keeps strict boundaries inside one deployment, with local calls and transactions. That suits a small team still finding its domain. A few coarse services can come next. More services cost network and operating work and pay off only when teams need to scale or own parts separately. Split teams by complete capability, not by technical layer.

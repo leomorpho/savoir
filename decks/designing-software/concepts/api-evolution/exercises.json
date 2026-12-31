@@ -1,19 +1,36 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Publishing a replacement makes the old contract safe to remove.",
- "animation_todo": "Roll reader and writer versions independently and observe failures when a field is removed before its last consumer migrates.",
  "exercises": [
   {
+   "id": "api-evolution-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A Web app and a scheduled job use an old API. A replacement is open. Who must migrate before the old API is removed without breaking either caller?",
+   "a": "Both callers must migrate and stop depending on the old API.",
+   "why": "A replacement provides a route; it does not move existing callers. Notices and version labels do not prove migration.",
+   "see": "Two callers start on the old route. Choose which callers migrate before the old doorway closes. Their parcels follow their routes: migrated callers pass through the replacement, while a caller left on the old route hits the closed door."
+  },
+  {
+   "id": "api-evolution-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Two callers share an old API. How can removing it break one caller while the other keeps working through its replacement?",
+   "a": "Migrate only the caller that must keep working, then remove the old API.",
+   "why": "Each caller has its own dependency. Moving one does not move the other.",
+   "see": "Each round names the caller that must keep working and the one that must fail. Choose which caller migrates, then watch the old doorway close. One parcel can pass through the new API while the other hits the retired entrance."
+  },
+  {
    "type": "mcq",
-   "q": "A field is deprecated and the replacement has shipped. A monthly client still reads the old field. What blocks removal?",
+   "q": "A replacement response field has shipped and the old field is deprecated. A monthly client still reads the old field. What makes removal safe?",
    "options": [
-    "The field name is too short",
-    "Nothing, deprecation ends compatibility",
-    "The remaining caller still depends on the old contract",
-    "Only the server version number"
+    "Keep the old name until the next major release",
+    "Require clients to acknowledge the deprecation notice",
+    "Move that client and verify it no longer needs the field",
+    "Wait until the replacement handles most daily traffic"
    ],
    "answer": 2,
-   "why": "A published replacement does not move existing consumers.",
+   "why": "The remaining caller must stop depending on the old field. A version label, notice or busy replacement does not show that it has moved.",
    "id": "api-evolution-1"
   },
   {
@@ -25,16 +42,29 @@
   },
   {
    "type": "find_error",
-   "q": "A team evaluates a new enum value. Which statement is unsafe?",
+   "q": "A response gains a new status called paused. A client accepts only ready and busy. Which step is unsafe?",
    "steps": [
-    "Some clients reject values they do not recognize.",
-    "Consumer tests can expose assumptions about the old set.",
-    "The rollout must account for old clients.",
-    "Adding a value is always compatible because no old value was deleted."
+    "The server keeps returning ready and busy with their old meanings.",
+    "The schema adds paused to the list of response values.",
+    "The team skips consumer tests because no old value was removed.",
+    "The rollout sends paused to that client."
    ],
-   "wrong": 3,
-   "why": "Clients can exhaustively match or strictly validate the old set; additive syntax does not guarantee compatible behaviour.",
+   "wrong": 2,
+   "why": "An extra enum value can break a client that rejects unknown values. The rollout needs evidence about the values each consumer accepts.",
    "id": "api-evolution-3"
+  },
+  {
+   "id": "api-evolution-quiet",
+   "type": "mcq",
+   "q": "The old endpoint had no requests yesterday. A billing job may call it once a month. What is the strongest next check before retirement?",
+   "options": [
+    "Compare yesterday\u2019s old and new request totals",
+    "Verify the job\u2019s migration across its scheduled run",
+    "Confirm the new endpoint has a newer version label",
+    "Send a fresh notice to the endpoint\u2019s known owners"
+   ],
+   "answer": 1,
+   "why": "A quiet day can miss a scheduled caller. Verify the job no longer depends on the old contract, using a period or test that covers its actual use."
   }
  ]
 }

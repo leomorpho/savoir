@@ -1,40 +1,70 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A live connection tells you which events a client received.",
- "animation_todo": "Drop a device connection, route it to another gateway, and resume from an acknowledged sequence with duplicates and expired history.",
  "exercises": [
   {
+   "id": "resumable-stream-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A phone may crash while handling a message, and the server resends what was not confirmed. Each message adds money to a balance. When should the phone confirm, and what else is needed?",
+   "a": "Confirm only after the effect is saved, and recognise repeated messages by their number so that they are not applied twice.",
+   "why": "Confirming early can lose a message. Confirming late can repeat one.",
+   "see": "The server holds messages 1 to 3 with a flag at the last confirmed one. The phone crashes on message 2. Change the order of saving and confirming, and what it does with a repeat."
+  },
+  {
+   "id": "resumable-stream-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A receiver crashes between saving a message and confirming it. What happens on reconnect, and what would have happened if it had confirmed first?",
+   "a": "The message is sent again, so it may count twice. Had it confirmed first and crashed before saving, the message would be lost.",
+   "why": "The server only knows what was confirmed.",
+   "see": "The phone crashes while handling message 2. Change whether it confirms or saves first, and whether it skips repeats, to make message 2 vanish or count twice."
+  },
+  {
    "type": "mcq",
-   "q": "A device reconnects to a different gateway after missing messages. Which information most directly identifies where replay should start?",
+   "q": "A device reconnects to a different gateway after missing messages. From which position should the replay start?",
    "options": [
-    "The device’s current wall-clock time alone",
-    "The number of gateway processes",
-    "The old socket’s port number",
-    "The last durably applied sequence in that conversation"
+    "From the last message the old gateway wrote to the socket",
+    "From the last message the device has saved and confirmed",
+    "From the time on the device when the connection dropped",
+    "From the newest message that the new gateway now holds"
    ],
-   "answer": 3,
-   "why": "A durable ordered cursor survives connections and expresses the receiver’s actual progress.",
+   "answer": 1,
+   "why": "Writing to a socket does not prove arrival, clocks can disagree, and the newest message would skip the gap.",
    "id": "resumable-stream-1"
   },
   {
    "type": "qa",
-   "q": "A client acknowledges a message before saving its effect, then crashes. What can go wrong on resume?",
-   "a": "The server may resume after that message even though its effect was lost. Acknowledge at the durability point promised by the protocol.",
+   "q": "A client confirms a message before saving its effect, then crashes. What can go wrong when it resumes?",
+   "a": "The server resumes after that message although its effect was never saved, so the message is lost. Confirm after saving.",
    "why": "Transport arrival and durable application are different milestones.",
    "id": "resumable-stream-2"
   },
   {
    "type": "find_error",
-   "q": "A stream retains only seven days of history. Which promise is invalid?",
+   "q": "A chat keeps seven days of history. One promise in its design cannot be kept. Which?",
    "steps": [
-    "Clients can resume from a retained position.",
-    "Repeated delivery needs safe duplicate handling.",
-    "Every disconnected client can replay from any past position forever.",
-    "Older clients may need a fresh snapshot."
+    "A phone offline for two days resumes from its last confirmed number.",
+    "A message sent twice after a crash is recognised by its number and skipped.",
+    "A tablet switched off for a month gets every missed message replayed from history.",
+    "A new phone first loads the current conversations, then follows new messages."
    ],
    "wrong": 2,
-   "why": "A cursor does not recreate history that retention has already removed.",
+   "why": "Messages older than seven days are gone. A device that far behind needs a snapshot.",
    "id": "resumable-stream-3"
+  },
+  {
+   "id": "resumable-stream-4",
+   "type": "mcq",
+   "q": "The server has written ten messages to an open socket. No confirmation has come yet. What does it know about the device?",
+   "options": [
+    "All ten have arrived, since the socket is still open",
+    "All ten are saved, since the network would report a loss",
+    "Nothing certain about which of the ten were saved",
+    "The first nine are saved, and only the last may be lost"
+   ],
+   "answer": 2,
+   "why": "Writing to a socket only hands data to the network. Only the receiver can say what it saved."
   }
  ]
 }

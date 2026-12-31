@@ -1,40 +1,70 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A passing model check proves the intended system and implementation are correct.",
- "animation_todo": "Disable the trigger of a conditional property to show a vacuous pass, then enable it and validate an implementation trace.",
  "exercises": [
   {
+   "id": "meaningful-model-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A check of “never two leaders” is green, but the model never promotes a second node. How do you make the result mean something?",
+   "a": "Let the promotion happen in the model, under the same conditions as in the design, and check that the case is reached.",
+   "why": "A rule is tested only in the states the model can reach.",
+   "see": "Node A leads and node B may be promoted. Choose whether the model allows the promotion and whether A steps down, then read the checker’s light."
+  },
+  {
+   "id": "meaningful-model-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a model check pass although the design lets two nodes lead at once?",
+   "a": "The model can block the promotion, for example with a condition that is too strict. The bad state is then never reached.",
+   "why": "Constraints that are too tight throw away the failures you wanted to examine.",
+   "see": "A barrier can stop node B from being promoted. Set the barrier and node A to turn the checker’s light green or red, and watch how many crowns there are."
+  },
+  {
+   "id": "meaningful-model-1",
    "type": "mcq",
-   "q": "The property says every approved transfer has sufficient funds. The model accidentally forbids approval entirely. Why is a pass weak evidence?",
+   "q": "The rule says every approved transfer has enough funds. The check passes, but the model never approves any transfer. What does the pass show?",
    "options": [
-    "Funds must therefore be unlimited",
-    "The triggering case never occurs, making the property vacuous",
-    "Approval is mathematically impossible in all systems",
-    "The property needs a longer name"
+    "The rule holds, since no approval broke it",
+    "Nothing about approvals, since none happened",
+    "The code rejects transfers that lack funds",
+    "The rule holds for small numbers of transfers"
    ],
    "answer": 1,
-   "why": "The model must be able to exercise the situation whose correctness it claims.",
-   "id": "meaningful-model-1"
+   "why": "A rule about approvals is only tested when approvals happen."
   },
   {
+   "id": "meaningful-model-2",
    "type": "qa",
-   "q": "A verified model uses one atomic commit, but the implementation writes two files separately. What must be established before applying the model’s guarantee to the code?",
-   "a": "A valid correspondence between implementation steps and model behaviour, including the intermediate states and crash points.",
-   "why": "The implementation is not justified merely by resembling the model’s final happy-path state.",
-   "id": "meaningful-model-2"
+   "q": "A verified model commits in one step, but the code writes two files one after the other. What must be shown before the model’s guarantee applies to the code?",
+   "a": "That every behaviour of the two writes, including a crash between them, corresponds to behaviour the model allows.",
+   "why": "The same final result is not enough. The state between the two writes can break the rule."
   },
   {
+   "id": "meaningful-model-3",
    "type": "find_error",
-   "q": "A production log is checked against a specification. Which conclusion goes too far?",
+   "q": "A team checks one day of production logs against its specification. Which statement goes too far?",
    "steps": [
-    "One accepted trace proves all future code executions satisfy the specification.",
-    "The mapping must capture the relevant implementation state changes.",
-    "A rejected trace can reveal a code or mapping defect.",
-    "An accepted trace is evidence about that observed run."
+    "The log was accepted, so later releases also follow the specification.",
+    "Each logged write was mapped to one step of the model before checking.",
+    "A rejected event may come from a fault in the code or in the mapping.",
+    "Reads were not logged, so the check says little about what readers saw."
    ],
    "wrong": 0,
-   "why": "Trace validation covers observed behaviour; it does not exhaust every execution or compensate for missing observations.",
-   "id": "meaningful-model-3"
+   "why": "An accepted log is evidence about the recorded run only. It says nothing about later code."
+  },
+  {
+   "id": "meaningful-model-case",
+   "type": "mcq",
+   "q": "A model assumes messages always arrive, and its check passes. The real network drops some. What follows?",
+   "options": [
+    "The result covers only runs without lost messages",
+    "The result still holds if lost messages are rare",
+    "The result holds once the code retries each send",
+    "The result covers loss, since all orders were tried"
+   ],
+   "answer": 0,
+   "why": "A checker explores what the model permits. Lost messages were assumed away."
   }
  ]
 }

@@ -1,15 +1,19 @@
 # Separate deciding from doing
 
-**Make decisions from explicit values, then perform their effects at the edge.** This makes the rule easier to test and the sources of change easier to see.
+**Make a decision from values passed in, then do its effects outside it.** A rule that fetches its own facts can change its answer between runs.
 
 ## A small core
 
-A discount rule can accept an order, a pricing policy and the relevant time, then return the discount. It need not fetch the customer, read a clock or save the invoice itself. Immutable inputs prevent a caller from changing the facts halfway through the decision.
+A discount rule takes the order, the price list and the day that counts, and returns the price. It does not read a clock, load the customer or save the invoice. Code with no such effects is called **pure**.
 
-The shell loads facts, invokes the core and applies its result. It still needs tests for failed reads, stale facts, persistence and retries. A pure decision does not make the whole operation atomic or automatically safe to repeat.
+Watch the price of one order when the rule runs again on another day.
 
-## Boundaries must hide effects
+![A discount rule runs twice for one order. Change where the rule gets its day: the clock, today passed in, or the order day.](lab:shop)
 
-Passing a database session or a callback that performs network work into the core brings effects back under another name. Pass the facts or return a description of the requested action instead.
+Passing a value is not enough on its own: it must be the fact the rule is about. A database session or a callback that calls the network is not such a value. It brings the effect back inside.
 
-Some errors can be removed by a better contract: an operation that safely ensures an item is absent need not fail merely because it was absent already. This is a semantic choice; silently swallowing a failed deletion would conceal a different result.
+## The shell
+
+The code around the core, the **shell**, loads the facts, calls the rule and applies the result. It still has to handle failed reads, stale facts and retries. A pure decision does not make a payment safe to repeat.
+
+A better promise can remove an error. "Make sure this name is absent" may succeed when it was already absent. It must still fail when the name could not be removed.

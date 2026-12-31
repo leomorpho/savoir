@@ -1,40 +1,70 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "More small wrappers always mean better modularity.",
- "animation_todo": "Change an internal data format and compare how many callers break with an exposed layout versus a hidden one.",
  "exercises": [
   {
-   "type": "mcq",
-   "q": "A storage wrapper exposes its driver configuration and driver exception types to every caller. What is the main weakness?",
-   "options": [
-    "It has too few source files",
-    "It should return no errors",
-    "It hides too much functionality",
-    "Its interface preserves dependence on the driver"
-   ],
-   "answer": 3,
-   "why": "Callers still need driver-specific knowledge, so replacing the driver becomes a contract change.",
-   "id": "hide-decision-1"
-  },
-  {
+   "id": "hide-decision-fix",
    "type": "qa",
-   "q": "A shared formatter has acquired many flags because invoices and chat messages now follow different rules. What is a reasonable first repair?",
-   "a": "Separate the callers, inline the relevant behaviour into each, remove unused cases, then extract only a real stable commonality.",
-   "why": "A forced abstraction can hide unrelated policies. Temporary duplication can expose where the behaviours actually differ.",
-   "id": "hide-decision-2"
+   "task": "fix",
+   "q": "When should a piece of knowledge live in one shared module, and when in each caller's own code?",
+   "a": "Put it in one module when everyone shares it and it may change. Keep it with the caller when only that caller's rule changes.",
+   "why": "A module pays off when it hides something that callers share. A rule for one caller, forced into it, reaches everyone.",
+   "see": "Screen, invoice and export use records. The round says what changes. Change Code between one module and code in each caller, such as thin wrappers, then count which pieces light up."
   },
   {
+   "id": "hide-decision-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can splitting code into small wrappers still leave every caller exposed to a change?",
+   "a": "If each wrapper passes the underlying layout through, every caller still knows it and must change with it.",
+   "why": "Modularity depends on what is hidden, not on how many files there are.",
+   "see": "Three pieces of code use records. The round says what changes. Change Code between one module and code in each caller, such as thin wrappers, and watch how many pieces must be checked."
+  },
+  {
+   "id": "hide-decision-1",
+   "type": "mcq",
+   "q": "A storage wrapper hands driver settings and driver error types to every caller. What is its main weakness?",
+   "options": [
+    "The wrapper has too few source files to be a module",
+    "The wrapper should turn every error into success",
+    "Callers still depend on the driver through the interface",
+    "The wrapper hides too much behaviour from its callers"
+   ],
+   "answer": 2,
+   "why": "Callers need driver knowledge, so replacing the driver changes the contract."
+  },
+  {
+   "id": "hide-decision-2",
+   "type": "qa",
+   "q": "A shared formatter has grown many flags because invoices and chat messages now follow different rules. What is a good first repair?",
+   "a": "Give each caller its own copy of the behaviour it uses, remove unused cases, then extract only what is truly common.",
+   "why": "A forced abstraction mixes unrelated policies. A little duplication shows where they really differ."
+  },
+  {
+   "id": "hide-decision-3",
    "type": "find_error",
-   "q": "A team isolates domain policy from storage. Which step breaks the boundary?",
+   "q": "A team keeps business rules apart from storage. One step is wrong. Which?",
    "steps": [
     "The core defines the small storage interface it needs.",
     "A database adapter implements that interface.",
-    "The core imports the concrete database driver to inspect its exceptions.",
-    "Construction code connects the adapter to the core."
+    "The core imports the database driver to inspect its error codes.",
+    "Start-up code connects the adapter to the core."
    ],
    "wrong": 2,
-   "why": "The concrete driver has leaked inward. Translate the failure at the adapter boundary.",
-   "id": "hide-decision-3"
+   "why": "The driver leaks inward. The adapter should turn its errors into ones the core understands."
+  },
+  {
+   "id": "hide-decision-order",
+   "type": "mcq",
+   "q": "Callers must call open, then lock, then write, and they often forget a step. What hides this decision best?",
+   "options": [
+    "A comment on write that lists the steps in order",
+    "One operation that does all three steps in the right order",
+    "A separate small wrapper around each of the three calls",
+    "A code review rule that checks the order of the calls"
+   ],
+   "answer": 1,
+   "why": "Callers can no longer get the order wrong, because they no longer know it."
   }
  ]
 }

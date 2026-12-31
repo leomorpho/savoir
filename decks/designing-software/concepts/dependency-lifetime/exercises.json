@@ -1,40 +1,70 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A short-lived dependency stays short-lived when a singleton stores it.",
- "animation_todo": "Change the lifetime of a handler and its session, then run overlapping requests to reveal accidental sharing.",
  "exercises": [
   {
-   "type": "mcq",
-   "q": "A singleton keeps the first request’s user object in a field. Later requests reuse the singleton. What is the risk?",
-   "options": [
-    "All users must become immutable",
-    "Only startup gets slower",
-    "The user object is automatically reconstructed for every call",
-    "Later requests may inherit the first caller’s identity"
-   ],
-   "answer": 3,
-   "why": "The singleton retains the request-specific object across calls.",
-   "id": "dependency-lifetime-1"
-  },
-  {
+   "id": "dependency-lifetime-fix",
    "type": "qa",
-   "q": "A long-lived service needs a new database session per operation. What ownership arrangement avoids capturing one session forever?",
-   "a": "Acquire a session per operation through a factory or explicit argument, and close it when that operation’s work finishes.",
-   "why": "The short-lived object must be created and released at the scope that actually uses it.",
-   "id": "dependency-lifetime-2"
+   "task": "fix",
+   "q": "A handler created at startup needs a database session for each request. Where should the session come from?",
+   "a": "From a factory called inside each request, with the session closed when that request ends.",
+   "why": "A factory called once keeps one session as long as the handler, which is for ever.",
+   "see": "One handler serves three people in turn. Choose whether its session is made at startup, by a factory called once, or by a factory per request, and watch whose data each person gets."
   },
   {
+   "id": "dependency-lifetime-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Under which combination of handler and session storage does one caller receive another caller's data?",
+   "a": "One handler serves all requests and keeps the session in a field.",
+   "why": "The field lives as long as the handler. A per-request handler, or passing the session as an argument, ends the sharing.",
+   "see": "Three people are served in turn. Change whether one handler serves them all and whether the session is kept in a field or passed as an argument. Watch whose data each receives."
+  },
+  {
+   "id": "dependency-lifetime-1",
+   "type": "mcq",
+   "q": "A service object is created once. On its first call it stores the current user in a field, if the field is empty, and uses the field from then on. What does the second caller get?",
+   "options": [
+    "An error, because the first user's object has expired",
+    "A new user object, because each call builds its own",
+    "The first caller's identity, along with its permissions",
+    "No identity, because the field is cleared after each call"
+   ],
+   "answer": 2,
+   "why": "The field keeps the first user alive for as long as the service. Nothing expires or clears it by itself."
+  },
+  {
+   "id": "dependency-lifetime-2",
+   "type": "qa",
+   "q": "A long-lived service needs a new database session for every operation. How should ownership be arranged?",
+   "a": "Each operation gets its own session, from a factory or as an argument, and whoever creates it closes it when that work is finished, also on failure.",
+   "why": "The short-lived object must be made and closed at the scope that uses it."
+  },
+  {
+   "id": "dependency-lifetime-3",
    "type": "find_error",
-   "q": "A service receives a session factory. Which step recreates the lifetime bug?",
+   "q": "A service is given a session factory. Which step brings the lifetime bug back?",
    "steps": [
-    "Call the factory at the start of each operation.",
-    "Close that operation’s session after its work.",
-    "Call the factory once at startup and keep its result for all requests.",
-    "Handle failure without leaking the session."
+    "Each operation calls the factory when it begins.",
+    "Each operation closes its own session when done.",
+    "The constructor calls the factory and saves the session.",
+    "A failed operation also closes its session."
    ],
    "wrong": 2,
-   "why": "A factory is not a lifetime guarantee. Retaining its result creates the same sharing as direct injection.",
-   "id": "dependency-lifetime-3"
+   "why": "The factory runs once, so the service shares one session, just as if the session had been passed in."
+  },
+  {
+   "id": "dependency-lifetime-4",
+   "type": "mcq",
+   "q": "A handler starts a background task that uses its request's session, then returns. The request's cleanup closes the session. What is the best fix?",
+   "options": [
+    "Leave the session open for ever so the task can use it",
+    "Store the session in the handler so it is not collected",
+    "Close the session later with a fixed delay after the request",
+    "Give the task a session of its own, which it closes itself"
+   ],
+   "answer": 3,
+   "why": "The task outlives the request, so it needs a resource with its own lifetime. A delay only guesses, and never closing leaks."
   }
  ]
 }

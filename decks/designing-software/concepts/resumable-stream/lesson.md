@@ -1,15 +1,19 @@
 # Reconnect from a durable position
 
-**A connection is temporary; a recoverable stream needs an ordered history and a client position.** Reconnecting alone cannot identify what was missed.
+**A connection is temporary, so it cannot tell what arrived.** Recovery needs an ordered history and a position that says how far the receiver really got.
 
-## Route and order
+## Where to resume
 
-A gateway holds a device's active connection. Delivery needs a directory or routing mechanism that finds that gateway, and a plan for stale routing when it disappears. The socket is not durable storage.
+A server keeps messages in order. The phone confirms each one, and after a reconnect the server resends what follows the last confirmation. The phone crashes while it handles message 2.
 
-Use a sequence within the scope that needs ordering, such as a conversation. Wall-clock timestamps can tie or disagree and are not proof of causal order. The receiver tracks the last durably applied sequence and requests later items on reconnect. Delivery can repeat, so applying an event must tolerate duplicates.
+![Change whether the phone confirms first or saves first, then see what is left after the crash and reconnect.](lab:drop)
+
+Confirm only after the effect is saved. Then a crash can cause a repeat, never a gap. So the phone must handle repeats, here by skipping numbers it has seen.
 
 ## Bound the promise
 
-Define how long history is retained. A client older than the retained position needs a snapshot or resynchronization, rather than an impossible replay. Separate transport receipt from durable application when acknowledging progress.
+Number messages within the scope that needs order, such as one conversation. Clock times can tie or disagree. A reconnect may reach another gateway, so the position must not live in the old socket.
 
-One-way server streams and two-way sockets suit different interactions, but neither automatically supplies durable replay, ordering or exactly-once effects. Those are application-level promises.
+History is not kept forever. A client older than the oldest kept message needs a fresh **snapshot**, a full copy of the current state.
+
+A one-way event stream or a two-way socket does not give replay, order or exactly-once effects. Your application has to provide them.

@@ -1,40 +1,70 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "An approximate summary is a smaller exact database.",
- "animation_todo": "Change memory and input skew and compare approximate count or rank with exact values and the information no longer recoverable.",
  "exercises": [
   {
+   "id": "bounded-summary-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A page can keep every visitor ID, a small distinct-count sketch, or a running tally of visits. How do you choose?",
+   "a": "By the question: a sketch for roughly how many different people, a full list to know who came, and a tally to count visits.",
+   "why": "Each keeps different information. What was not kept cannot be answered later.",
+   "see": "Four people visit, and one returns. Change what the page keeps: every ID, a sketch of six lamps or a tally. Watch what stays behind and whether it answers the question asked."
+  },
+  {
+   "id": "bounded-summary-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A page wants the number of different visitors. How can a plain tally mislead, and what does a full list cost instead?",
+   "a": "A tally counts a returning person again, so it reports too many. A full list is exact but grows with every new person.",
+   "why": "A tally measures visits. A list pays memory for exactness.",
+   "see": "Four people visit. Change what the page keeps and whether the first visitor returns. Watch the number that the page reports and how much it stores."
+  },
+  {
    "type": "mcq",
-   "q": "A compact sketch estimates distinct visitors. Can it supply the list of visitor IDs for a privacy deletion request?",
+   "q": "A compact sketch estimates how many distinct visitors a page had. A visitor asks to be deleted from the records. What can the sketch do?",
    "options": [
-    "Yes, estimates always contain the raw IDs",
-    "No, the sketch does not retain that list",
-    "Only if the estimate is rounded",
-    "Yes, by sorting the estimate"
+    "It can list the stored IDs, then remove the one asked for",
+    "It cannot say whether that visitor is in it, or name anybody",
+    "It can lower its estimate by one to remove that visitor",
+    "It can rebuild the visitor list from its marks and the estimate"
    ],
    "answer": 1,
-   "why": "A distinct-count summary answers a count question and intentionally discards identity information.",
+   "why": "It never kept the IDs. Marks are shared between visitors, so removing one could damage others.",
    "id": "bounded-summary-1"
   },
   {
    "type": "qa",
-   "q": "A leaderboard stores counts per score bucket. Why is its rank within a bucket approximate?",
-   "a": "It knows how many players occupy higher buckets but lacks the exact order among players in the same bucket.",
+   "q": "A leaderboard keeps only how many players fall in each score range. Why is a player’s rank only approximate?",
+   "a": "It knows how many players are in higher ranges, but not the order of the players inside the player’s own range.",
    "why": "Grouping saves space by discarding detail that exact rank would require.",
    "id": "bounded-summary-2"
   },
   {
    "type": "find_error",
-   "q": "A viral counter is split across workers. Which conclusion is unjustified?",
+   "q": "A view counter for a viral video is split across many servers. One step of the plan is wrong. Which?",
    "steps": [
-    "Sharding the counter automatically preserves an exact up-to-the-instant count without coordination.",
-    "Workers can reduce contention on one hot row.",
-    "A combined public count may lag.",
-    "The design needs a rule for combining increments and handling repeats."
+    "Each server adds views to its own part, so they stop queueing on one database row.",
+    "A job adds the parts together every few seconds for the number shown on the page.",
+    "Since each server counts exactly, the shown total is exact at every instant.",
+    "A retried batch carries an ID, so that it is not added a second time."
    ],
-   "wrong": 0,
-   "why": "Distribution changes contention, freshness and correctness obligations; it does not remove them.",
+   "wrong": 2,
+   "why": "Views that have not been combined yet are missing from the shown total, however exact each part is.",
    "id": "bounded-summary-3"
+  },
+  {
+   "id": "bounded-summary-4",
+   "type": "mcq",
+   "q": "A shop uses a distinct-count sketch with 1% typical error. Where is it a poor choice?",
+   "options": [
+    "Showing about how many people viewed a product",
+    "Comparing roughly how many visitors two pages had",
+    "Deciding whether one given customer already used a coupon",
+    "Plotting the number of daily visitors over a year"
+   ],
+   "answer": 2,
+   "why": "That needs an exact answer about one person. The other three ask for a rough count, which the sketch gives."
   }
  ]
 }

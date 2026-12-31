@@ -1,40 +1,70 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Precomputing a result is always faster overall.",
- "animation_todo": "Change reader frequency and follower skew to compare prepared feeds with read-time merging and hybrid delivery.",
  "exercises": [
   {
+   "id": "materialize-read-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Some followers of an author open the app many times a day, others hardly ever. How should a feed be prepared to do the least work?",
+   "a": "Copy each post ahead into the lists of those who open often, and build the feed on request for those who hardly ever come.",
+   "why": "One copy serves many visits. A copy for someone who stays away is wasted work.",
+   "see": "Four followers, some of whom open the app three times today. Choose Copy on post or Build on open for the frequent openers and for the others. Every copy or build drops one coin of work."
+  },
+  {
+   "id": "materialize-read-break",
+   "type": "qa",
+   "task": "break",
+   "q": "When can preparing feeds at post time cost more work than building them on request?",
+   "a": "When many followers get a copy but few open the app, or open it rarely. Most copies are then made and never read.",
+   "why": "Precomputing pays per follower at write time, whether or not anybody reads.",
+   "see": "Four followers get a post. Change Feed and Who opens, which is one follower once or all four three times. Compare the coins of work for copying ahead and building on open."
+  },
+  {
    "type": "mcq",
-   "q": "A feed copies each post into every follower’s list. A few authors have millions of followers. Which pressure grows most directly?",
+   "q": "A feed copies each post into every follower’s list. A few authors have millions of followers. What grows most because of them?",
    "options": [
-    "The need to eliminate all stored feeds",
-    "Work done when those authors post",
-    "The number of characters in a user ID",
-    "Only the reader’s screen size"
+    "The work done each time they post",
+    "The work done each time they read",
+    "The work done each time a follower reads",
+    "The work done each time somebody follows them"
    ],
-   "answer": 1,
-   "why": "Write-time fan-out depends on follower count; extreme producers dominate even if the average is modest.",
+   "answer": 0,
+   "why": "One post by such an author means millions of copies. Reading a ready list stays cheap.",
    "id": "materialize-read-1"
   },
   {
    "type": "qa",
-   "q": "A materialized report is very quick to read. What correctness question remains besides speed?",
-   "a": "How its updates are propagated, how stale it may be, and how it is rebuilt or repaired after missed work.",
+   "q": "A prepared report is very quick to read. Apart from speed, what has to be decided before it can be trusted?",
+   "a": "How changes reach it, how old it may be, and how it is rebuilt or repaired after a missed update.",
    "why": "A prepared answer is another derived copy with a maintenance and recovery obligation.",
    "id": "materialize-read-2"
   },
   {
    "type": "find_error",
-   "q": "A notification system is redesigned. Which claim is wrong?",
+   "q": "A team gives email and push notifications separate queues. One step of its reasoning is wrong. Which?",
    "steps": [
-    "Separate channels can have independent queues.",
-    "Email failure need not block push workers.",
-    "Retries still need duplicate handling for each channel.",
-    "Separate queues guarantee every notification reaches its recipient."
+    "The email provider stops answering for an hour, and email jobs pile up in their own queue.",
+    "The push workers read another queue, so urgent push messages still go out.",
+    "An email job that is retried may send the same email twice, so it needs a duplicate check.",
+    "Because each channel has its own queue, every notification now reaches its recipient."
    ],
    "wrong": 3,
-   "why": "Isolation prevents one channel from monopolizing another; it does not guarantee external delivery.",
+   "why": "Separate queues stop one channel from blocking another. Delivery to the outside world can still fail.",
    "id": "materialize-read-3"
+  },
+  {
+   "id": "materialize-read-4",
+   "type": "mcq",
+   "q": "A sales dashboard total is opened twice a month, while orders arrive thousands of times an hour. It may take a few seconds to load. What fits best?",
+   "options": [
+    "Update a stored total on every order, so reading is instant",
+    "Compute the total when somebody opens the dashboard",
+    "Update a stored total on every order, using a separate queue",
+    "Keep a stored total for each viewer and update all of them"
+   ],
+   "answer": 1,
+   "why": "Almost nobody reads it, so preparing it thousands of times an hour is wasted. A queue moves that work but does not remove it."
   }
  ]
 }

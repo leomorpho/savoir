@@ -2,6 +2,12 @@
 
 **Correctness needs both safety and progress.** Preventing a bad outcome does not prove that useful work ever finishes.
 
+Two lines share one desk. They always have someone waiting. Watch the people at the front of each line.
+
+![Change who goes next. One person at a time reaches the desk, but a line can wait forever if the other always goes first.](lab:desk)
+
+Three turns alone cannot prove an endless wait. The rule can. As long as both lines stay full, a fixed priority makes the same choice every time.
+
 ## Separate the promises
 
 Safety says something bad never happens, such as two owners holding the same exclusive resource. A finite execution reaching that state is a counterexample. Liveness says something good eventually happens, such as every accepted request completing. Any finite wait might still end later, so a finite recording alone cannot prove an unbounded liveness failure.

@@ -2,6 +2,12 @@
 
 **Small, compatible changes are easier to review, integrate and recover than a long accumulation of work.** Frequency helps when it comes from controlling batch size and risk.
 
+Three independent changes ship. Search fails. Watch which changes come back when its whole package rolls back.
+
+![Compare one package with three. The red page shows the failed search change. See which working pages stay live.](lab:ship)
+
+Smaller packages let you undo less. They cost more deployments, and each version still has to work with its neighbours.
+
 ## Keep divergence short
 
 On a long-lived branch, both your work and other people's work keep changing. Their interactions accumulate, so integration grows harder than merely applying one old patch. Integrate working slices often, using an inactive path or feature switch when unfinished behaviour must stay hidden.

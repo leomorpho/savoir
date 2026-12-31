@@ -1,15 +1,21 @@
 # A status is a set of allowed moves
 
-**Model a lifecycle through allowed transitions and their rules.** A status label alone does not prevent an impossible history.
+**Change a status only through allowed moves, checked against the stored value as it is written.** A status field alone prevents nothing.
 
 ## Name the moves
 
-An order may be open, paid or cancelled. Cancelling a paid order may require a refund rather than setting a field. Expose operations such as cancel or confirm payment that validate the current state and perform the required change together.
+An order is open, paid or cancelled. Cancelling a paid order needs a refund, not just a new word in a field. So offer operations such as cancel or confirm payment, which test the current state and do the required work.
 
-An enum and a transition table are often enough. State objects become useful when many operations behave differently in each state. They move repeated branching into state-specific behaviour, but add more objects and navigation. Use them when they simplify actual behaviour, not just because several states exist.
+## Two callers at once
 
-## Do not forget concurrency
+Two callers can both read open and choose different moves. Watch where the order and the money end up.
 
-Two callers can both see open and choose conflicting moves. Protect the transition with a version check, conditional write or transaction that validates the current state at commit. Retrying a failed transition must re-evaluate the state.
+![One person pays an open order while another cancels it. Change how the status is written.](lab:order)
 
-An externally visible operation can expose a meaningful action or sub-resource. It need not pretend that cancellation is an arbitrary field edit.
+Testing the value you read earlier is not enough. The test and the write must be one step: a conditional write, a version check or a transaction. A caller who was refused reads again and decides again.
+
+## How to build it
+
+An **enum** (a fixed list of values) with a table of allowed moves is often enough. **State objects** help when many operations behave differently in each state, at the price of more classes to follow.
+
+An API can offer the move itself, such as a cancellation, instead of letting callers edit the status field.

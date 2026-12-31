@@ -1,40 +1,70 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Copying history and mirroring new writes will eventually sort themselves out.",
- "animation_todo": "Race a historical copy against a newer update and deletion, then enable version-aware writes and inspect the destination.",
  "exercises": [
   {
+   "id": "migration-copy-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A row is deleted while a copy of its old version is still on the way to the new store. How can the store refuse that late copy?",
+   "a": "Keep a delete mark with the delete's version, and refuse writes older than it.",
+   "why": "Without the mark there is nothing to compare the late copy with.",
+   "see": "A copier carries an old version of a row that is deleted meanwhile. Choose what the new store accepts and watch whether the late copy gets in."
+  },
+  {
+   "id": "migration-copy-break",
+   "type": "qa",
+   "task": "break",
+   "q": "The new store compares versions on every write. How can a deleted row still come back?",
+   "a": "The delete removes the row and keeps no version, so a late old copy looks like a new row.",
+   "why": "A version check needs a stored version to compare with.",
+   "see": "Choose what happens at the source and what the new store accepts. Make the slow copy bring a deleted row back although versions are compared."
+  },
+  {
+   "id": "migration-copy-1",
    "type": "mcq",
    "q": "A backfill reads version 4. A live stream writes version 5 to the destination first. What prevents the delayed backfill from undoing that update?",
    "options": [
-    "Rejecting destination writes older than the stored version",
-    "Running the backfill faster on average",
-    "Comparing only total row counts",
-    "Copying the row twice"
+    "Refusing writes that are older than the stored version",
+    "Writing each copied row twice, in the order it was read",
+    "Running the history copy faster than the live changes",
+    "Stamping each row with the time the destination got it"
    ],
    "answer": 0,
-   "why": "The destination must preserve source ordering even when delivery order differs.",
-   "id": "migration-copy-1"
+   "why": "The source's order must win even when delivery order differs. Speed only makes the race rarer, and arrival time makes the late copy look newest."
   },
   {
+   "id": "migration-copy-2",
    "type": "qa",
    "q": "Why should durable capture of ongoing changes start before the history backfill, with an explicit position boundary?",
    "a": "It closes the gap where a write could be absent from both copied history and captured changes.",
-   "why": "A safe migration accounts for every change exactly once logically, even if delivery repeats.",
-   "id": "migration-copy-2"
+   "why": "A safe migration accounts for every change exactly once logically, even if delivery repeats."
   },
   {
+   "id": "migration-copy-3",
    "type": "find_error",
-   "q": "A team verifies a copied data set. Which conclusion is unsupported?",
+   "q": "A team has copied its customer table and is about to switch reads. Which step is wrong?",
    "steps": [
-    "Check progress and replication lag.",
-    "Equal row counts prove every row is correct.",
-    "Compare keys and values at an agreed boundary.",
-    "Investigate deleted rows that reappear."
+    "They wait until the delay of the change feed is small and measured.",
+    "They see equal row counts and conclude that every row is correct.",
+    "They compare keys and values as of the same log position.",
+    "They look for deleted customers that have appeared again."
    ],
    "wrong": 1,
-   "why": "Different records or values can produce the same count. Verification needs more than cardinality.",
-   "id": "migration-copy-3"
+   "why": "Different records or values can produce the same count. Verification needs more than counting."
+  },
+  {
+   "id": "migration-copy-boundary",
+   "type": "mcq",
+   "q": "The team takes a snapshot of the history first and starts capturing changes an hour later. What goes wrong?",
+   "options": [
+    "The history copy overwrites writes made after the capture",
+    "Writes from that hour can be missing from the new store",
+    "Writes from that hour arrive twice and are counted twice",
+    "The source must refuse writes until the copy has finished"
+   ],
+   "answer": 1,
+   "why": "Those writes are in neither the snapshot nor the captured changes. Capture must start at or before the snapshot's log position."
   }
  ]
 }

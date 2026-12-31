@@ -1,17 +1,21 @@
 # A reference extends a lifetime
 
-**An object retained by a long-lived owner lives as long as that reference does.** A lifetime label cannot stop a reference from being reused.
+**An object lives at least as long as anything that keeps a reference to it.** Calling it per-request does not stop it from being reused.
 
 ## The captured request
 
-A handler created once at startup receives a database session intended for one request. Keeping that session in a field makes later requests share it. They may observe each other's transaction state, use a closed session or race on mutable data.
+A **handler** is the object that serves requests. A **session** holds one request's database work, and remembers what it has read. A **factory** is a function that makes a new session.
 
-Match ownership to use. Create the handler within the request, pass the session to the operation, or provide a factory that creates and closes a session for each use. A factory helps only if the result is not stored and reused.
+This handler is created once, at startup. Watch whose data each person gets.
 
-## Cleanup follows ownership
+![One handler serves three people. Change where its session comes from: made at startup, a factory called once, or a factory per request.](lab:desk)
 
-The component that owns the lifetime must close resources even when work fails. Do not close a resource while unfinished work can still use it. Thread safety is a separate question: a long-lived immutable configuration can be shared safely, while a request identity or mutable session generally cannot.
+The factory helps only if its result is not stored and reused. Otherwise later requests see each other's transaction state, use a closed session, or change the same data at once.
 
-A service locator hides dependencies until code requests them. Explicit construction makes missing dependencies easier to see, but lifetime still depends on retained references.
+## Match owner and lifetime
 
-Review the actual object graph and references, rather than trusting construction annotations.
+Create the session inside the request and pass it to the work, or create the whole handler per request. Whoever creates it closes it, also when the work fails, and not while unfinished work still uses it.
+
+Long life is fine for some things. Settings that never change can be shared safely. A user's identity or a session that changes cannot.
+
+A **service locator** (code asks a registry for what it needs) hides what a class depends on. Review which object holds which reference.

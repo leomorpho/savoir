@@ -2,6 +2,14 @@
 
 **A replacement is complete only when the old callers have moved.** Version labels and deprecation notices do not provide that evidence.
 
+## Move every caller
+
+Choose <kbd>Migrate first</kbd> and watch which parcel hits the retired entrance.
+
+![The Web app and Payroll use an old API. Change which callers migrate before its doorway closes; remaining old callers fail while migrated callers use the replacement.](lab:doors)
+
+The replacement helps only callers that have actually moved to it.
+
 ## Change in compatible stages
 
 For a new field, deploy readers that tolerate it before writers rely on it. When removing a field, stop readers depending on it before writers stop providing it. “Additive” changes still need checking: strict decoders, exhaustive enum handling and changed meanings can break clients.
