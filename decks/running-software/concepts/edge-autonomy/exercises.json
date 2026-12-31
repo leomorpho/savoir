@@ -1,38 +1,69 @@
 {
-  "format": "text/1",
-  "mistake": "A device may safely perform any previously authorized action while disconnected.",
-  "animation_todo": "Disconnect a device collecting samples and executing commands. Change permission expiry, alarm reserve and overflow policy; show stale actions refused and critical events preserved or lost.",
-  "exercises": [
-    {
-      "id": "edge-autonomy-choose",
-      "type": "mcq",
-      "q": "A disconnected device has a cached grant with no expiry. May it assume permission is still current forever?",
-      "options": [
-        "No; revocation and shared state need a defined bounded offline policy",
-        "Yes; signatures prevent all later revocation",
-        "Yes if it uploads an audit log later"
-      ],
-      "answer": 0,
-      "why": "Past authorization does not establish present permission."
-    },
-    {
-      "id": "edge-autonomy-explain",
-      "type": "qa",
-      "q": "A device buffer has a size limit. What else must be defined for a long outage?",
-      "a": "Retention, durability and overflow behavior, including how important events are protected when routine data fills storage.",
-      "why": "Define which decisions remain valid without fresh shared state."
-    },
-    {
-      "id": "edge-autonomy-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Require raw camera frames to stay on site.",
-        "Send them to a remote model through encryption.",
-        "Claim encryption satisfies the on-site placement rule."
-      ],
-      "wrong": 2,
-      "why": "Encryption protects transport confidentiality, not the geographic location of processing."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A device may safely perform any previously authorized action while disconnected.",
+ "exercises": [
+  {
+   "id": "edge-autonomy-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A door lock loses its link to the office. How long should it trust its saved access list?",
+   "a": "It depends on what a wrong yes can cost. A short time limit can serve staff; for something very harmful, trust nothing offline.",
+   "why": "The door cannot hear about new cancellations, so old permission grows riskier with time.",
+   "see": "A door has lost its link, and someone arrives later. The round says who and when. Change Saved list counts and watch whether the door opens."
+  },
+  {
+   "id": "edge-autonomy-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A door works offline from a saved list. How can a sensible rule choice still go wrong either way?",
+   "a": "Trusting the list without limit lets in someone whose access was cancelled. Trusting nothing keeps out staff who have every right.",
+   "why": "Offline, the door trades safety against being usable.",
+   "see": "A door has lost its link to the office. Change Saved list counts to For ever, For 1 hour or Never, and watch who gets through."
+  },
+  {
+   "id": "edge-autonomy-choose",
+   "type": "mcq",
+   "q": "A disconnected device holds a permission with no end date. May it assume the permission is still valid?",
+   "options": [
+    "Yes, a signed permission cannot be changed by anyone",
+    "Yes, as long as it uploads a log when it reconnects",
+    "No, so it must stop every function until it reconnects",
+    "No, it needs a limit on how long it counts offline"
+   ],
+   "answer": 3,
+   "why": "A signature shows who granted it, not that it still holds. Some local actions, such as an emergency stop, can go on."
+  },
+  {
+   "id": "edge-autonomy-explain",
+   "type": "qa",
+   "q": "A device buffers records during a long outage, up to a size limit. What else must be decided beforehand?",
+   "a": "How long records are kept, whether they survive a restart, what happens when the buffer is full, and how important events are protected.",
+   "why": "Without a rule, routine data can push out the events that matter."
+  },
+  {
+   "id": "edge-autonomy-repair",
+   "type": "find_error",
+   "q": "A rule says camera images must stay on site. One step is wrong. Which?",
+   "steps": [
+    "The team encrypts each image before sending it.",
+    "A model in a distant data centre decrypts and reads it.",
+    "The team reports that the on-site rule is met."
+   ],
+   "wrong": 2,
+   "why": "Encryption protects the images on the way. It does not keep them on site."
+  },
+  {
+   "id": "edge-autonomy-balance",
+   "type": "mcq",
+   "q": "Two shop tills share one gift card balance and lose their link. Which offline plan can never overspend the card?",
+   "options": [
+    "Each till may spend only its own reserved part of the balance",
+    "Each till may spend up to the last balance that it saw",
+    "Both tills record sales and compare them when reconnected",
+    "Each till asks the customer what balance is left on the card"
+   ],
+   "answer": 0,
+   "why": "A share set aside before the outage bounds the total. The last seen balance can be spent twice."
+  }
+ ]
 }

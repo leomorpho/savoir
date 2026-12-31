@@ -1,38 +1,69 @@
 {
-  "format": "text/1",
-  "mistake": "A documented restore command is runnable during the outage it addresses.",
-  "animation_todo": "Draw pipeline, identity and secret prerequisites. Remove one independent bootstrap path and schedule parallel tasks; show a deadlocked cycle or the longest chain setting recovery time.",
-  "exercises": [
-    {
-      "id": "recovery-chain-choose",
-      "type": "mcq",
-      "q": "A restore pipeline needs a secret service that only that pipeline can rebuild. What is the central flaw?",
-      "options": [
-        "A recovery dependency cycle",
-        "Too many independent tools",
-        "An overly short data-retention period"
-      ],
-      "answer": 0,
-      "why": "No task in the cycle can begin without an independent bootstrap route."
-    },
-    {
-      "id": "recovery-chain-explain",
-      "type": "qa",
-      "q": "Why is emergency access stored only behind ordinary single sign-on inadequate for a sign-in outage?",
-      "a": "It depends on the failed authority. Recovery access needs an independently available, controlled path.",
-      "why": "Break recovery dependency cycles before an incident."
-    },
-    {
-      "id": "recovery-chain-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Draw parallel recovery tasks and prerequisites.",
-        "Add every task duration as if all were sequential.",
-        "Call that sum the minimum possible elapsed time."
-      ],
-      "wrong": 1,
-      "why": "Parallel tasks overlap; the prerequisite chain determines the earliest possible completion."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A documented restore command is runnable during the outage it addresses.",
+ "exercises": [
+  {
+   "id": "recovery-chain-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A secrets vault must be rebuilt with a spare key while something else is also down. Where may that key be kept?",
+   "a": "Somewhere that does not depend on the vault or on anything else that is down in this incident.",
+   "why": "A recovery step can only use things that survived.",
+   "see": "A person rebuilds a secrets vault with a spare key. Each round also takes down the login or the storage. Choose where the key is kept."
+  },
+  {
+   "id": "recovery-chain-break",
+   "type": "qa",
+   "task": "break",
+   "q": "The spare key for a lost vault is kept outside it. Which second failure can still stop the recovery?",
+   "a": "The failure of the place that keeps the key. Other failures leave it reachable.",
+   "why": "Outside the vault is not the same as independent of the incident.",
+   "see": "The vault is lost and the spare key is behind the login or in storage. Choose what else is down so that the recovery gets stuck."
+  },
+  {
+   "id": "recovery-chain-choose",
+   "type": "mcq",
+   "q": "The restore pipeline reads its passwords from a secrets service. The only way to restore that service is the pipeline. Both are down. What was missing?",
+   "options": [
+    "A second copy of the pipeline's definition",
+    "A way to restore secrets without the pipeline",
+    "A faster machine to run the restore pipeline",
+    "A newer backup of the secrets service's data"
+   ],
+   "answer": 1,
+   "why": "Each waits for the other. Only a path that needs neither can start the recovery."
+  },
+  {
+   "id": "recovery-chain-explain",
+   "type": "qa",
+   "q": "The emergency password is stored in a vault that you open with ordinary single sign-on. Why does that not help in a sign-in outage?",
+   "a": "It depends on the failed sign-in. Emergency access needs its own path that works without it, tightly limited and tested.",
+   "why": "A spare that hangs on the broken part is not a spare."
+  },
+  {
+   "id": "recovery-chain-repair",
+   "type": "find_error",
+   "q": "One step in this reasoning is wrong. Which?",
+   "steps": [
+    "Restoring the database takes 40 minutes and rebuilding the servers takes 30.",
+    "Neither has to wait for the other, and each has its own resources.",
+    "So the recovery cannot finish in under 70 minutes."
+   ],
+   "wrong": 2,
+   "why": "Independent tasks run at the same time, so the longer one, 40 minutes, sets the earliest finish."
+  },
+  {
+   "id": "recovery-chain-bytes",
+   "type": "mcq",
+   "q": "A restore command is typed in seconds, but the backup is very large and lives in another region. What mostly decides how soon the data is back?",
+   "options": [
+    "How quickly the person on call can run the command",
+    "How many copies of the backup are kept over there",
+    "How recently the backup was taken before the failure",
+    "How fast that much data can be moved and read"
+   ],
+   "answer": 3,
+   "why": "The bytes still have to cross the link and be read. That sets a floor no command can beat."
+  }
+ ]
 }

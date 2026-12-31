@@ -1,38 +1,69 @@
 {
-  "format": "text/1",
-  "mistake": "A completed write or direct I/O guarantees safely stored data.",
-  "animation_todo": "Write into a dirty-page buffer and storage. Change writeback capacity, direct I/O and synchronization results; show blocking at the dirty limit and acceptance without guaranteed durability.",
-  "exercises": [
-    {
-      "id": "performance-io-choose",
-      "type": "mcq",
-      "q": "A direct I/O write completes. What can you infer about crash durability?",
-      "options": [
-        "Only what the actual synchronization and device contract guarantees",
-        "It is always durable because caching was bypassed",
-        "Every previous write is durable too"
-      ],
-      "answer": 0,
-      "why": "Cache bypass and stable-storage persistence are distinct."
-    },
-    {
-      "id": "performance-io-explain",
-      "type": "qa",
-      "q": "Why can buffered writes suddenly block after running quickly?",
-      "a": "Dirty data has accumulated until writeback limits make writers wait for storage to catch up.",
-      "why": "Separate accepting a write, completing an I/O and making data durable."
-    },
-    {
-      "id": "performance-io-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Observe a failed file synchronization.",
-        "Retry and receive success.",
-        "Assume this proves every previously failed byte was safely rewritten."
-      ],
-      "wrong": 2,
-      "why": "A successful retry does not necessarily repair data lost during a previous synchronization failure."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A completed write or direct I/O guarantees safely stored data.",
+ "exercises": [
+  {
+   "id": "performance-io-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A drive has a cache that loses its contents without power. When is a plain write enough, and when must the program also sync?",
+   "a": "A plain write is enough when losing the data costs little, as it can be made again. Data that must survive a power cut needs a sync before the OK.",
+   "why": "A sync costs time, so use it where the promise matters.",
+   "see": "A sheet travels from a program through memory and a drive cache to disk, then the power is cut. Choose a plain write, a direct write or write and sync."
+  },
+  {
+   "id": "performance-io-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A program was told OK for a plain or a direct write. What can still lose the data: a crash of the program, or a power cut?",
+   "a": "A power cut. The data may still be in memory or in the drive's cache. A crash of the program alone does not take it back.",
+   "why": "The data has left the program but has not reached stable storage.",
+   "see": "A program got OK. Choose what happens next, nothing, a crash of the program or a power cut, and see whether the data reaches the disk."
+  },
+  {
+   "id": "performance-io-choose",
+   "type": "mcq",
+   "q": "A direct write has completed, without a sync. What can you say about a power cut now?",
+   "options": [
+    "It is safe, because it did not stay in memory",
+    "It is safe, because completion means stored",
+    "It may be lost if the drive still caches it",
+    "It is lost, since only buffered writes can last"
+   ],
+   "answer": 2,
+   "why": "Bypassing the page cache says where the data did not stop, not that it reached stable storage."
+  },
+  {
+   "id": "performance-io-explain",
+   "type": "qa",
+   "q": "A program writes fast for a while, and then its writes suddenly start to block. Why can this happen with no code change?",
+   "a": "Writes only filled memory. Once too much unwritten data piles up, writers have to wait while the storage catches up.",
+   "why": "Buffered writes hide the speed of the storage only until the limit."
+  },
+  {
+   "id": "performance-io-repair",
+   "type": "find_error",
+   "q": "One step in this reasoning is wrong. Which?",
+   "steps": [
+    "A sync of the order file returned an error.",
+    "The program called sync again and it returned success.",
+    "So every order written before the first call is now on disk."
+   ],
+   "wrong": 2,
+   "why": "The failed data may already have been dropped from memory, so the second success can cover nothing."
+  },
+  {
+   "id": "performance-io-busy",
+   "type": "mcq",
+   "q": "A modern drive shows 100% busy time. Latency is steady and low, and completed operations still rise with load. What follows?",
+   "options": [
+    "It may have room left, as it works on many at once",
+    "It is full, so new requests must now be queuing",
+    "It is failing, since healthy drives stay below 100%",
+    "Its cache is off, which makes it look busier"
+   ],
+   "answer": 0,
+   "why": "Busy time only says at least one operation was in progress. A drive that works in parallel can take more."
+  }
+ ]
 }

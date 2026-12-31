@@ -1,15 +1,21 @@
 # Resource figures need semantics
 
-**Interpret each operating-system measure by what it counts and what it can reclaim.** A large value is evidence, not a diagnosis.
+**Know what a figure counts and what the system can take back.** A large number is a clue, not a diagnosis.
 
-## How it works
+## Load is not CPU use
 
-Load can include tasks waiting uninterruptibly for I/O as well as runnable tasks. A high load is therefore not proof of CPU shortage. Relative CPU shares distribute contention; a low-share group may use otherwise idle CPU. Hard quotas behave differently.
+**Load** counts tasks that run or wait for a core. On many servers it also counts tasks in an uninterruptible wait, usually for a disk. Watch the load figure and the cores.
 
-Memory totals may include reclaimable file cache. Working-set estimates discount some reclaimable pages but are estimates, not guarantees of future demand. A soft memory boundary can trigger reclaim and throttling before a hard limit causes termination. Allocation success also need not guarantee physical memory will exist when pages are later touched.
+![Six tasks on a two core machine. Change whether they wait for the CPU, the network or the disk, and watch the load figure.](lab:load)
 
-## What to check
+The same load can mean a busy CPU or a slow disk. CPU **shares** divide contended time, so a small share may use idle cores, while a hard **quota** throttles even then.
 
-Memory pressure measures time work stalls for reclaim, exposing pain that a free-memory snapshot can hide. Hardware matters too: threads writing different variables can contend when the variables share a cache line. Moving work across processor sockets can turn nearby memory into slower remote memory. Validate these causes with targeted evidence.
+## Memory
 
-Hard CPU limits can throttle work; hard memory limits can terminate it. Exempting one process from memory termination transfers risk to other processes rather than creating memory.
+Totals may include file cache that can be reclaimed. A **working set** estimate subtracts some of it, but does not promise future needs. A soft limit makes the system reclaim and slow the task. A hard limit kills. An allocation can succeed although physical pages run short when first used. Protecting one process from being killed moves the risk to others.
+
+**Memory pressure** measures time that work is stalled for memory, which a free memory figure can hide.
+
+## Hardware
+
+Threads writing different variables slow each other if both sit on one **cache line**. A thread moved to another processor socket may find its memory farther away. Measure before you decide.

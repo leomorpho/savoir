@@ -1,17 +1,17 @@
-# Safety depends on feedback and margins
+# Correct parts can still be unsafe together
 
-**Safety depends on interactions, feedback and operating margins as well as component correctness.** A controller can issue a locally valid action at the wrong time because its view of the process is stale or incomplete.
+**Safety depends on interactions, feedback and safety margins, not only on each part being correct.** A controller can act correctly on a reading that is already old.
 
-## How it works
+## Acting on old news
 
-Control-oriented analysis asks which actions become unsafe, under what conditions, and which feedback or constraints prevent them. Automation surprises often reveal a mismatch between the operator's mental model and the automation's actual mode or goals. Make mode, authority and limits observable.
+A person fills a tank and stops when the gauge shows the line. The sensor, the person and the tap all do their job. Watch the tank when the gauge is one pour behind.
 
-Complex operations routinely contain degraded components and compensating human work. Repeated success despite a defect can make the defect feel normal without any explicit acceptance decision. Cost and workload pressures can gradually move practice toward a safety boundary. Defenses can also erode together rather than remain independent fixed layers.
+![A person fills a tank from a gauge in big pours. Change whether the gauge is up to date or one pour old.](lab:lag)
 
-## What to check
+With the old reading the person pours after the line is already reached, and the tank overflows. Smaller steps, a fresher reading or more spare room would each absorb the delay. So ask which actions are unsafe, under which conditions, and which feedback or limits prevent them.
 
-Robustness handles expected disturbances within a prepared envelope. Extensibility concerns adapting when that envelope is exceeded. Preserve response capacity, escalation paths and the ability to revise assumptions. Blameless reviews seek the conditions that made an action reasonable and the changes that improve the next decision.
+## Margins wear away
 
-Before injecting faults, define normal behavior and a falsifiable resilience hypothesis. A game day also practices coordination, authority and communication. In incidents, separate coordination from hands-on repair and updates; repeated manual work that grows with service size is a candidate for automation. Keep expertise available when automation hands control back.
+Work often goes on around a known fault, with people quietly making up for it. Success then makes the fault feel normal, though nobody decided to accept it. Cost and time pressure push practice towards the edge.
 
-Emergency decision authority should follow relevant expertise rather than rank alone.
+So keep spare capacity, clear ways to call for help, and a way to change your assumptions. In a review after an incident, ask why the action made sense at the time, not whom to blame. Before injecting faults on purpose, write down what normal looks like and what you expect to happen.

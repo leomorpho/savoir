@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "Pre-aggregated dashboards can answer every future incident question.",
-  "animation_todo": "Generate successful, failed and unfinished requests with contextual events. Toggle discarded dimensions, completion-only logging and high-cardinality labels; show lost diagnostic distinctions and growing series count.",
-  "exercises": [
-    {
-      "id": "diagnostic-evidence-choose",
-      "type": "mcq",
-      "q": "A latency dashboard worsens only for a subset whose identity was discarded. What would help future investigations?",
-      "options": [
-        "Bounded structured events carrying relevant context",
-        "More copies of the same aggregate",
-        "Removing failure records"
-      ],
-      "answer": 0,
-      "why": "Aggregation cannot recover dimensions it discarded."
-    },
-    {
-      "id": "diagnostic-evidence-explain",
-      "type": "qa",
-      "q": "Why can adding a customer identifier as a metric label be expensive?",
-      "a": "Each distinct label combination can create a separate series, multiplying storage and processing even when the number of metric names stays small.",
-      "why": "Retain enough contextual evidence to connect symptoms to causes."
-    },
-    {
-      "id": "diagnostic-evidence-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Collect events only after successful completion.",
-        "Investigate requests that never completed.",
-        "Assume the event set includes every attempted request."
-      ],
-      "wrong": 2,
-      "why": "Completion-only events omit attempted work that never completed."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Pre-aggregated dashboards can answer every future incident question.",
+ "exercises": [
+  {
+   "id": "diagnostic-evidence-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Some requests never finish, and you only find out later. What must have been recorded to learn which app version they came from?",
+   "a": "A record for every attempt, written when it starts, that carries context such as the app version. Attempts with no end are the stuck ones.",
+   "why": "Totals drop the detail, and success logs drop the failures.",
+   "see": "Six requests from an old and a new app reach a server, and some hang. Choose what is kept about them, then watch what the records can tell you."
+  },
+  {
+   "id": "diagnostic-evidence-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can records make hanging requests invisible, and how can they show a problem without showing where it is?",
+   "a": "Records written only on success never mention work that hangs. Totals of started and finished show a gap but not which app it came from.",
+   "why": "You can only ask about what was kept.",
+   "see": "Each round asks for one blind spot. Change what is kept about the requests and watch the records that remain after some of them hang."
+  },
+  {
+   "id": "diagnostic-evidence-choose",
+   "type": "mcq",
+   "q": "A latency dashboard worsens only for a subset of users whose identity was not kept. What would help the next investigation?",
+   "options": [
+    "Bounded structured events that carry the relevant context",
+    "The same total, collected ten times more often than now",
+    "An alert that fires sooner when the total gets worse",
+    "Events that are written only for requests that succeed"
+   ],
+   "answer": 0,
+   "why": "Adding up cannot give back details it discarded, however often or early the total is read."
+  },
+  {
+   "id": "diagnostic-evidence-explain",
+   "type": "qa",
+   "q": "Why can adding a customer identifier as a metric label be expensive?",
+   "a": "Each distinct label combination can create a separate series, multiplying storage and processing even when the number of metric names stays small.",
+   "why": "A series is kept for every value, so cost grows with the number of customers."
+  },
+  {
+   "id": "diagnostic-evidence-repair",
+   "type": "find_error",
+   "q": "A team looks into failing checkouts. Which step is wrong?",
+   "steps": [
+    "Write an event when a checkout completes",
+    "Collect those events for the last hour",
+    "Treat them as every checkout that was tried",
+    "Compare their timings by app version"
+   ],
+   "wrong": 2,
+   "why": "Events written on completion leave out the checkouts that never finished."
+  },
+  {
+   "id": "diagnostic-evidence-trace",
+   "type": "mcq",
+   "q": "Traces are kept only after their outcome is known, so failures are not lost. What must the system also handle?",
+   "options": [
+    "Traces that name the same service more than once",
+    "Traces that never end and are still waiting in memory",
+    "Requests that finish faster than the average request",
+    "Metrics whose counters restart after a deployment"
+   ],
+   "answer": 1,
+   "why": "Waiting for the outcome needs a bounded buffer and a rule for traces that stay unfinished."
+  }
+ ]
 }

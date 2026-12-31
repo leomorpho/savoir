@@ -1,13 +1,18 @@
 # Choose an operational contract
 
-**Choose compute by its execution and ownership contract.** More management shifts infrastructure work to a provider while imposing limits on runtime, placement, startup and control.
+**Every kind of compute has a contract: who runs it, and what may stop it.** Managed or cheap does not mean without limits.
 
 ## How it works
 
-Machines give broad control but leave patching, scheduling and fleet operation with the team. Containers package processes; an orchestrator adds scheduling and lifecycle management. Functions fit bounded, event-driven work particularly well, but persistent activity or specialized requirements may fit another model better.
+A long job saves no progress. A **function** stops each run at a time limit. A **spot** machine is cheap, and the provider may take it back. Watch where the job ends up.
 
-Concurrency grows with both arrival rate and time spent per execution. Slow downstream work can therefore consume execution slots without using much CPU. Rare startup delays often appear in the latency tail while the median stays unchanged. Smaller packages shorten startup; keeping initialized capacity ready moves startup out of the immediate request path at a continuing cost.
+![Change Run on between a function, a spot machine and your own machine. A job of six pieces can be stopped on the way and has to start again.](lab:contract)
+
+Saving progress lets a new run carry on. Without it, stopped work is done again, or never finishes.
 
 ## What to check
 
-Interruptible capacity is suitable when work can resume, restart or be retried safely. Checkpoint useful progress and spread capacity sources to reduce correlated eviction. The advertised price discount excludes lost work and recovery overhead.
+- **Machines** give control and leave patching and scheduling to you. **Containers** package processes, and an orchestrator schedules them. **Functions** suit short jobs started by events.
+- Slow downstream calls make each request hold its slot longer, so more run at once even at the same arrival rate.
+- Rare slow starts show in the slowest requests, not the typical one. Smaller packages start faster. Keeping capacity ready costs money all the time.
+- Count lost work and recovery in the price of interruptible capacity.

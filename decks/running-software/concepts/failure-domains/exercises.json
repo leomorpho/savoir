@@ -1,38 +1,69 @@
 {
-  "format": "text/1",
-  "mistake": "More replicas automatically multiply reliability.",
-  "animation_todo": "Place replicas across zones and cells with a shared dependency. Fail a zone or common service and change survivor headroom; show local containment versus correlated total failure.",
-  "exercises": [
-    {
-      "id": "failure-domains-choose",
-      "type": "mcq",
-      "q": "Two replicas share one failing identity dependency. What does adding a third replica solve?",
-      "options": [
-        "Not that shared failure",
-        "Every identity outage",
-        "The need for spare capacity"
-      ],
-      "answer": 0,
-      "why": "All replicas still require the same unavailable component."
-    },
-    {
-      "id": "failure-domains-explain",
-      "type": "qa",
-      "q": "Why may two-zone service placement still fail when one zone is lost?",
-      "a": "The surviving zone may lack spare capacity or depend on supporting services and outbound paths located only in the lost zone.",
-      "why": "Redundancy protects only against failures that do not remove all alternatives."
-    },
-    {
-      "id": "failure-domains-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Place customers in independent cells.",
-        "Deploy the same broken configuration to every cell at once.",
-        "Claim cell count alone limits this failure to one cell."
-      ],
-      "wrong": 2,
-      "why": "A simultaneous common change crosses the cell boundary."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "More replicas automatically multiply reliability.",
+ "exercises": [
+  {
+   "id": "failure-domains-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Two copies of a service run in one zone and use one login service. What must be added to survive a zone failure, and what to survive a login failure?",
+   "a": "For the zone, copies in another zone. For the login, a second login service that does not fail with the first.",
+   "why": "A spare helps only if it does not depend on the thing that failed.",
+   "see": "Two copies in zone A use one login service. Each round names the failure. Choose what to add: more copies in zone A, copies in zone B or a second login."
+  },
+  {
+   "id": "failure-domains-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A service runs in two zones with one login. Another has two logins but runs in one zone. What single failure stops each?",
+   "a": "The first stops when the login fails. The second stops when its zone fails.",
+   "why": "Each design has one part that everything still shares.",
+   "see": "Copies of a service serve two users. Each round gives the design. Choose the failure, one copy, zone A or the login, that leaves the users unserved."
+  },
+  {
+   "id": "failure-domains-choose",
+   "type": "mcq",
+   "q": "Three copies of a service all read their settings from one store. The store goes down and the copies cannot start requests. Which change addresses this?",
+   "options": [
+    "Add three more copies behind the same balancer",
+    "Move one of the three copies to another zone",
+    "Let each copy keep a last good set of settings",
+    "Restart failed copies faster after each crash"
+   ],
+   "answer": 2,
+   "why": "The shared store is the problem. A local last good copy lets the service run without it for a while."
+  },
+  {
+   "id": "failure-domains-explain",
+   "type": "qa",
+   "q": "A service is spread over two zones. Why may it still fail when one zone is lost?",
+   "a": "The other zone may not have the spare capacity to take all the load, or it may depend on something that only ran in the lost zone.",
+   "why": "Surviving copies must be both independent and large enough."
+  },
+  {
+   "id": "failure-domains-repair",
+   "type": "find_error",
+   "q": "One step in this reasoning is wrong. Which?",
+   "steps": [
+    "Our customers are split over ten cells that run separately.",
+    "A new setting is sent to all ten cells in the same minute.",
+    "If the setting is broken, only one tenth of customers will notice."
+   ],
+   "wrong": 2,
+   "why": "A change sent everywhere at once is shared by every cell. Roll it out cell by cell to keep the limit."
+  },
+  {
+   "id": "failure-domains-capacity",
+   "type": "mcq",
+   "q": "Two zones each run at 80% of what they can handle. One zone fails and all traffic goes to the other. What is most likely?",
+   "options": [
+    "The survivor is asked for far more than it can handle",
+    "The survivor serves everything, a little more slowly",
+    "Traffic halves, so the survivor stays at 80%",
+    "Requests queue at the failed zone until it returns"
+   ],
+   "answer": 0,
+   "why": "The survivor would need 160% of its capacity. Overload can then take it down too."
+  }
+ ]
 }

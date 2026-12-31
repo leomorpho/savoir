@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "A successful deploy command proves a release is safe.",
-  "animation_todo": "Roll out two versions across a small cohort. Change health gates and shared-field compatibility; show a rollout pause on missing reports and old-version failures after early field removal.",
-  "exercises": [
-    {
-      "id": "release-safety-choose",
-      "type": "mcq",
-      "q": "A canary has no reported failures because half its devices stopped reporting. Should it expand?",
-      "options": [
-        "Yes: no failures were reported",
-        "No: missing outcomes are adverse evidence to investigate",
-        "Yes if the deploy command succeeded"
-      ],
-      "answer": 1,
-      "why": "Loss of observation may hide failed devices."
-    },
-    {
-      "id": "release-safety-explain",
-      "type": "qa",
-      "q": "Why is renaming a shared data field in one step dangerous during a rolling release?",
-      "a": "Old and new binaries coexist. One version may require the old field while the other expects the new one; use a compatibility period before removal.",
-      "why": "Limit exposure and require evidence before expanding a release."
-    },
-    {
-      "id": "release-safety-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Keep the previous application image.",
-        "Perform an irreversible incompatible data change.",
-        "Promise immediate rollback because the image remains available."
-      ],
-      "wrong": 2,
-      "why": "Old executables cannot necessarily use incompatible persistent state."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A successful deploy command proves a release is safe.",
+ "exercises": [
+  {
+   "id": "release-safety-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A release goes to a few devices first. What should have to be true before everybody else gets it?",
+   "a": "Enough of the expected healthy reports arrived. Silence counts against the release, and one device that is normally away does not block it.",
+   "why": "No reported errors can also mean that devices are unable to report.",
+   "see": "Three canary devices get a release before the others. Choose what opens the gate: no errors, most reporting OK, or all reporting OK. Watch what the others receive."
+  },
+  {
+   "id": "release-safety-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a bad release pass a gate that only checks for errors? How can a strict gate stop a good one?",
+   "a": "A crash leaves devices unable to report any error. A gate that needs every report is stopped by one device that is switched off.",
+   "why": "Both rules misread silence.",
+   "see": "Three canary devices report to a gate whose rule is given. Choose whether the release is fine, shows errors or crashes devices, and watch whether the gate opens."
+  },
+  {
+   "id": "release-safety-choose",
+   "type": "mcq",
+   "q": "A canary shows no reported failures, but half of its devices stopped reporting. What should happen next?",
+   "options": [
+    "Expand it, since no device reported a failure",
+    "Expand it, since the deploy command succeeded on each",
+    "Pause it and find out why those devices went silent",
+    "Remove the silent devices from the count and continue"
+   ],
+   "answer": 2,
+   "why": "Missing reports can hide failed devices. Taking them out of the count hides exactly the worst outcome."
+  },
+  {
+   "id": "release-safety-explain",
+   "type": "qa",
+   "q": "Why is renaming a shared data field in one step dangerous during a rolling release?",
+   "a": "Old and new versions run side by side. One needs the old field while the other expects the new one, so keep both for a while before removing the old.",
+   "why": "Both versions must cope with the data the other writes."
+  },
+  {
+   "id": "release-safety-repair",
+   "type": "find_error",
+   "q": "A team prepares to go back to the old version if needed. One step is wrong. Which?",
+   "steps": [
+    "It keeps the previous program image ready to start.",
+    "The new version rewrites stored records into a form the old one cannot read.",
+    "It promises an immediate rollback, since the old image is still there.",
+    "It writes down which signals would trigger that rollback."
+   ],
+   "wrong": 2,
+   "why": "The old program cannot use data it cannot read. Keep the data compatible until going back is no longer needed."
+  },
+  {
+   "id": "release-safety-empty",
+   "type": "mcq",
+   "q": "A tool deletes every machine that is missing from its desired list. A bug once makes the list come out empty. What protects best?",
+   "options": [
+    "Running the tool more often, so mistakes heal sooner",
+    "Refusing a change that would delete an unusual share",
+    "Restarting the tool whenever it reports an error",
+    "Releasing the tool itself to all regions at once"
+   ],
+   "answer": 1,
+   "why": "An empty list looks like a valid wish to delete everything. A limit on how much one run may remove stops it."
+  }
+ ]
 }

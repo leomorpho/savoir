@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "More managed compute is always cheaper and removes workload constraints.",
-  "animation_todo": "Compare event workers on warm, cold and interruptible capacity. Change startup readiness and checkpoint intervals; show tail delay or repeated lost work after eviction.",
-  "exercises": [
-    {
-      "id": "compute-fit-choose",
-      "type": "mcq",
-      "q": "An event worker is cheap when running but loses hours of progress on eviction. What is missing?",
-      "options": [
-        "More interruption tolerance through checkpoints or restartable work",
-        "A longer network timeout only",
-        "A claim that discounted capacity cannot fail"
-      ],
-      "answer": 0,
-      "why": "Savings depend on the cost of interrupted progress as well as the hourly rate."
-    },
-    {
-      "id": "compute-fit-explain",
-      "type": "qa",
-      "q": "A service keeps the same request rate but downstream calls get slower. Why might it need more execution slots?",
-      "a": "Each request holds its slot longer, so more requests overlap even without an arrival increase.",
-      "why": "Choose compute by its execution and ownership contract."
-    },
-    {
-      "id": "compute-fit-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Reduce package size to shorten startup.",
-        "Observe fewer startup delays.",
-        "Claim this guarantees every request avoids startup."
-      ],
-      "wrong": 2,
-      "why": "Shorter startup reduces a delay but does not remove startup from every request path."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "More managed compute is always cheaper and removes workload constraints.",
+ "exercises": [
+  {
+   "id": "compute-fit-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A job must run on capacity with a time limit, on cheap capacity that can be taken back, or on your own machine. How do you choose?",
+   "a": "A long job fits cheap interruptible capacity if it saves its progress. A short job that runs rarely fits a function, which costs nothing between runs.",
+   "why": "The contract has to match how long and how often the work runs.",
+   "see": "A job walks from start to done. Choose a function, a spot machine, or a spot machine that saves progress, and watch where the job is stopped."
+  },
+  {
+   "id": "compute-fit-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A long job saves no progress. Where would it never finish, and where would it finish only after repeating work?",
+   "a": "On a function it never gets past the time limit. On a spot machine it starts again after being taken back.",
+   "why": "A stop without saved progress throws the work away.",
+   "see": "A long job saves no progress. Choose whether it runs on a function, a spot machine or your own machine, and watch how far it gets."
+  },
+  {
+   "id": "compute-fit-choose",
+   "type": "mcq",
+   "q": "A batch worker on cheap interruptible capacity loses hours of progress each time it is evicted. What change helps most?",
+   "options": [
+    "Save progress often, so a new worker carries on from there",
+    "Raise its time limit, so eviction comes much later",
+    "Give it more memory, so each hour of work goes faster",
+    "Keep one warm copy of the program ready to start"
+   ],
+   "answer": 0,
+   "why": "Eviction is part of the contract and no limit setting removes it. Saved progress bounds what is lost."
+  },
+  {
+   "id": "compute-fit-explain",
+   "type": "qa",
+   "q": "A service gets the same number of requests, but its downstream calls get slower. Why might it need more execution slots?",
+   "a": "Each request holds its slot longer, so more requests are running at once although arrivals did not grow.",
+   "why": "Concurrency grows with time spent, not only with arrivals."
+  },
+  {
+   "id": "compute-fit-repair",
+   "type": "find_error",
+   "q": "A team works on slow first requests to its functions. One step is wrong. Which?",
+   "steps": [
+    "It makes the deployed package much smaller.",
+    "It sees fewer and shorter slow starts in the logs.",
+    "So no request will have to wait for a start again.",
+    "It still watches the slowest requests after the release."
+   ],
+   "wrong": 2,
+   "why": "A shorter start reduces a delay. New instances still have to start when load rises."
+  },
+  {
+   "id": "compute-fit-managed",
+   "type": "mcq",
+   "q": "A team moves a steady, busy service from its own machines to functions. What should it expect?",
+   "options": [
+    "A lower bill, because functions never charge for idle time",
+    "No capacity limits, because the provider runs the machines",
+    "A possibly higher bill, and new limits on time and concurrency",
+    "The same limits as before, with patching still its own job"
+   ],
+   "answer": 2,
+   "why": "Steady busy work has little idle time to save. Managed compute hands over machine care and adds its own limits."
+  }
+ ]
 }

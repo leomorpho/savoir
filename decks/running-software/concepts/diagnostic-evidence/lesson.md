@@ -1,15 +1,17 @@
 # Keep evidence for questions not yet known
 
-**Retain enough contextual evidence to connect symptoms to causes.** Aggregates summarize known questions; structured events preserve dimensions needed for questions discovered later.
+**Retain enough contextual evidence to connect symptoms to causes.** Totals answer known questions. Event records keep details for questions found later.
 
-## How it works
+## The requests that vanish
 
-A wide event can attach request identity, operation, deployment, dependency outcomes and timing to one observation. That lets an investigator compare failed and healthy paths without guessing beforehand every useful grouping. Be deliberate about sensitive fields, volume and retention.
+Requests from two app versions reach a server, and some never finish. Watch what each way of recording can tell you afterwards.
 
-Metrics are economical for repeated numerical questions, but aggregation discards detail. A monotonically increasing event counter is usually read through changes or rates, accounting for resets. A per-customer label may create a separate series for each customer and sharply raise storage and query cost.
+![Change Keep between Count, On finish and Each try. Requests reach a server and what is kept about them piles up below.](lab:keep)
 
-## What to check
+A record written only on success leaves out the failed work. A wide event, one record with request, version, timing and outcome, lets you compare stuck and healthy requests without guessing the grouping in advance. Mind sensitive fields, volume and how long you keep them.
 
-Use correlation to join evidence across components while checking clocks, sampling and missing data. Logs from only successful completions can erase the failed work. Instrumentation changes the observed system too, so choose bounded collection and preserve the evidence that distinguishes competing explanations.
+## The cost of detail
 
-A trace connects the timed segments of one request across services. Keeping traces after their outcome is known can retain failures deliberately, but needs bounded buffering and a policy for incomplete traces.
+Metrics are cheap for repeated numerical questions, but adding up discards detail. A label per customer may create a separate series for each one and raise cost sharply. A counter that only grows is read as a change over time.
+
+A trace connects the timed steps of one request across services.

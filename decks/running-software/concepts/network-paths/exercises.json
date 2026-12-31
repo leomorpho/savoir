@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "A public address or an inbound rule alone makes a service reachable.",
-  "animation_todo": "Send a request and reply across routes and stateless rules. Toggle each direction and outbound translation; show replies blocked by a missing return rule and unsolicited inbound traffic rejected.",
-  "exercises": [
-    {
-      "id": "network-paths-choose",
-      "type": "mcq",
-      "q": "A stateless filter admits a request but blocks the response port. What happens?",
-      "options": [
-        "The request always succeeds because inbound was allowed",
-        "The response is blocked",
-        "Translation bypasses the filter"
-      ],
-      "answer": 1,
-      "why": "Each direction is independently checked by a stateless filter."
-    },
-    {
-      "id": "network-paths-explain",
-      "type": "qa",
-      "q": "A private worker can download updates through outbound translation. Can an unrelated internet client initiate a connection to it?",
-      "a": "Not merely because translation exists. Inbound service access needs an explicit supported path and rules.",
-      "why": "Reachability requires routing, addressing and permission in both directions."
-    },
-    {
-      "id": "network-paths-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Observe spare bandwidth.",
-        "Rule out translation exhaustion because bandwidth is spare.",
-        "Inspect connection and source-port pressure."
-      ],
-      "wrong": 1,
-      "why": "Translation can exhaust connection mappings without exhausting bandwidth."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A public address or an inbound rule alone makes a service reachable.",
+ "exercises": [
+  {
+   "id": "network-paths-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A server lets requests in on port 443, yet callers receive no reply. What has to be true for the reply to reach them?",
+   "a": "The reply needs permission to leave and a route back. A stateful filter lets replies out by itself. A stateless filter needs an outbound rule for the caller's temporary port.",
+   "why": "Each direction needs both permission and a path.",
+   "see": "A request goes to a server and the reply cannot get back. The filter is stateful or stateless. Choose what to add: an outbound rule or a route back, and watch the reply."
+  },
+  {
+   "id": "network-paths-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a request reach a server while the caller still gets no answer?",
+   "a": "The reply can lack a route back, or a stateless filter can stop it because no outbound rule allows the caller's temporary port.",
+   "why": "A request that arrives proves one direction only.",
+   "see": "A request and its reply both get through a stateful or stateless filter. Choose one thing to remove, and watch whether the request arrives and the reply is stopped."
+  },
+  {
+   "id": "network-paths-choose",
+   "type": "mcq",
+   "q": "A stateless filter allows port 443 in both directions. A caller's request arrives from port 51000. What happens to the reply?",
+   "options": [
+    "It passes, because port 443 is allowed outbound too",
+    "It passes, because the request was allowed just before",
+    "It is blocked, because it goes to port 51000",
+    "It is blocked, because a reply cannot use port 443"
+   ],
+   "answer": 2,
+   "why": "The reply leaves from port 443 but its destination is the caller's port 51000. A stateless filter remembers nothing, so it needs a rule for that destination."
+  },
+  {
+   "id": "network-paths-explain",
+   "type": "qa",
+   "q": "A private worker can download updates through outbound translation. Can an unrelated internet client open a connection to it?",
+   "a": "Not just because translation exists. It lets replies return to connections the worker opened. Inbound access needs its own path and rules.",
+   "why": "Translation is not a general listener for new connections."
+  },
+  {
+   "id": "network-paths-repair",
+   "type": "find_error",
+   "q": "Calls from private workers to one partner fail at busy times. One step is wrong. Which?",
+   "steps": [
+    "The workers reach the partner through one outbound translator.",
+    "The translator's link is using only a tenth of its bandwidth.",
+    "So the translator cannot be what limits these calls.",
+    "The team therefore only looks for a fault at the partner."
+   ],
+   "wrong": 2,
+   "why": "A translator can run out of source ports for one destination while its bandwidth is low. Check connection errors and port use."
+  },
+  {
+   "id": "network-paths-public",
+   "type": "mcq",
+   "q": "A new machine is given a public address, yet the internet cannot reach its web server. What is the best conclusion?",
+   "options": [
+    "The address alone gives no route or permission to the server",
+    "The address needs longer to spread before traffic is admitted",
+    "The server must start a connection outward to open the path",
+    "The machine needs a second public address for the replies"
+   ],
+   "answer": 0,
+   "why": "Check for a route to and from the internet and for rules that allow the traffic. An address only names the destination."
+  }
+ ]
 }

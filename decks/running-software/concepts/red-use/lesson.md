@@ -1,13 +1,20 @@
 # RED and USE answer different questions
 
-**Use RED to see request outcomes and USE to investigate resource limits.** These views complement one another rather than compete.
+**Use RED to see how requests fare and USE to find the resource they wait for.** A calm CPU chart does not show that users are fine.
 
 ## How it works
 
-RED means rate, errors and duration. It treats a service as a boundary: how much work arrives, how often it fails and how long it takes. Inspect distributions and affected groups when aggregate values hide a slow minority.
+**RED** means rate, errors and duration: how many requests arrive, how many fail and how long they take. It watches the service from outside, as a user would.
 
-USE means utilization, saturation and errors for each resource. Utilization asks how busy it is. Saturation asks whether work is waiting beyond immediate capacity. Errors ask whether the resource fails operations. Apply the checklist to CPU, memory, storage, connections and other constrained resources, choosing signals that match their behavior.
+Five requests arrive at once. Each needs a moment of CPU and then a long read. Watch where they stand.
+
+![Change Requests from 2 to 5. Each request uses the CPU briefly, then one of two disk lanes. With 5, three wait for the disk while the CPU is idle.](lab:rush)
+
+The CPU was idle and users were still slow. **USE** would have found it: check each resource for utilization (how busy), saturation (work waiting) and errors.
 
 ## What to check
 
-High utilization is not automatically a problem, and low utilization does not exclude waiting elsewhere. A device can process concurrent work, so busy time alone may not show its remaining capacity. Start with the user symptom, identify the constrained path, and connect resource evidence to that symptom before changing capacity.
+- Start from what users see, then follow the path of a slow request.
+- Ask USE of CPU, memory, disk, network and connection pools.
+- A busy resource is no fault by itself. A device that serves many requests at once can be busy and still have room.
+- Averages hide a slow minority, so look at the spread of durations.

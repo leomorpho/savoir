@@ -1,13 +1,20 @@
 # Address space is capacity
 
-**Plan addresses as both unique names and a finite resource.** Two isolated networks can reuse addresses until a connection makes one destination ambiguous. A workload also needs an available address even when CPU and memory are plentiful.
+**A workload needs a free address, not only free CPU and memory.** Plan addresses as unique names and as a limited supply.
 
 ## How it works
 
-Choose non-overlapping ranges for networks that may later communicate. Record allocations centrally and leave growth space. Different prefix lengths do not prove that ranges are disjoint: a smaller range may sit entirely inside a larger one.
+Six tasks want to start. Two machines have room for eight, and the subnet has four addresses. Watch what stops the others, then try adding something.
 
-Some container networks give every workload a routable address. Nodes, spare reservations and rolling replacements can consume addresses too. Plan peak deployment capacity, not only today's running count. Adding machines cannot fix a subnet with no usable addresses.
+![Change Add to give the cluster a third machine or more addresses. Six tasks need a seat and an address each. Only more addresses let them all start.](lab:full)
 
-## What to check
+A scheduler places a task only where everything it needs is free. In many container networks every task gets its own routable address.
 
-When overlap already exists, exposing one service through an endpoint or translating addresses may avoid joining whole networks. These are narrower solutions with their own routing and operations costs.
+## Plan for the peak
+
+- Nodes, reserved spares and rolling updates use addresses too. An update that starts new tasks before stopping old ones needs both sets for a while.
+- Leave room to grow. Record which ranges are taken.
+
+## Keep ranges apart
+
+Networks that may later connect need ranges that do not overlap, or one address means two places. A different prefix length does not prove this: a small range can sit inside a large one. When ranges already overlap, expose a single service through an endpoint, or translate addresses. Both add their own cost.

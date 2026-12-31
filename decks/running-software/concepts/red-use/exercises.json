@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "One set of host metrics is enough to explain user-visible service health.",
-  "animation_todo": "Send requests through CPU and storage queues. Change request rate and storage concurrency; display RED boundary outcomes beside USE resource evidence and expose low-CPU storage saturation.",
-  "exercises": [
-    {
-      "id": "red-use-choose",
-      "type": "mcq",
-      "q": "Request duration rises while CPU stays low. Which investigation follows USE?",
-      "options": [
-        "Check waiting and errors in storage and connection resources",
-        "Conclude the service is healthy",
-        "Count only incoming requests again"
-      ],
-      "answer": 0,
-      "why": "Low CPU leaves other resources and queues unresolved."
-    },
-    {
-      "id": "red-use-explain",
-      "type": "qa",
-      "q": "How do RED and USE differ when diagnosing a slow service?",
-      "a": "RED establishes request rate, failures and duration at the boundary. USE checks resource utilization, saturation and errors to locate a limiting resource.",
-      "why": "Use RED to see request outcomes and USE to investigate resource limits."
-    },
-    {
-      "id": "red-use-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Observe a resource is busy all the time.",
-        "Conclude busy time alone proves its maximum throughput is reached.",
-        "Inspect queueing, latency and completed work."
-      ],
-      "wrong": 1,
-      "why": "Busy time alone does not measure queueing or remaining parallel capacity."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "One set of host metrics is enough to explain user-visible service health.",
+ "exercises": [
+  {
+   "id": "red-use-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Requests are slow when several arrive together. The service has a CPU and a disk. How do you decide what to add?",
+   "a": "Find where work is waiting and enlarge that resource. Adding to another one, or waiting longer, changes nothing.",
+   "why": "A line shows saturation. A resource with no line has nothing to shorten.",
+   "see": "Five requests arrive at once, each using the CPU and then the disk. Choose to add a longer timeout, CPU cores or disk lanes, and watch where requests stand in line."
+  },
+  {
+   "id": "red-use-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Can users be slow while the CPU is mostly idle? Can the CPU be fully busy while no request waits?",
+   "a": "Both can happen. Requests can line up for a disk while the CPU idles. Two long sums on two cores keep the CPU full with nothing waiting.",
+   "why": "How busy a resource is does not say whether anything is waiting for it.",
+   "see": "Requests use a CPU with two cores and a disk with two lanes. Choose either what work they do or how many arrive, and watch the cores and the line."
+  },
+  {
+   "id": "red-use-choose",
+   "type": "mcq",
+   "q": "Request duration has doubled while CPU use stays at 20 percent. What is the best next step?",
+   "options": [
+    "Look for work waiting at disks, locks and connection pools",
+    "Add CPU cores, since spare room absorbs any slow request",
+    "Wait until CPU use rises, since the service still has room",
+    "Count the incoming requests again at a finer interval"
+   ],
+   "answer": 0,
+   "why": "Requests can wait for something other than the CPU. Extra cores do not shorten a line at a disk or a pool, and counting requests does not show where they wait."
+  },
+  {
+   "id": "red-use-explain",
+   "type": "qa",
+   "q": "How do RED and USE differ when you diagnose a slow service?",
+   "a": "RED watches requests at the edge of the service: rate, errors and duration. USE watches each resource inside: utilization, saturation and errors, to find the limit.",
+   "why": "RED shows that users are hurt. USE shows which resource is holding them up."
+  },
+  {
+   "id": "red-use-repair",
+   "type": "find_error",
+   "q": "A team looks into a slow export service. One step is wrong. Which?",
+   "steps": [
+    "Users report that exports now take far longer than last week.",
+    "The export disk shows busy 100 percent of the time.",
+    "So the disk has reached its greatest throughput, whatever its queue looks like.",
+    "The team next compares queue length, read delay and completed reads."
+   ],
+   "wrong": 2,
+   "why": "A disk can serve many reads at once. Busy time says it always had something to do, not that it could do no more."
+  },
+  {
+   "id": "red-use-average",
+   "type": "mcq",
+   "q": "Average request duration looks normal, yet some customers report very slow pages. What explains this best?",
+   "options": [
+    "The reports are mistaken, since the average covers every request",
+    "Many fast requests can hide a small group of very slow ones",
+    "The CPU is saturated, which the average cannot measure at all",
+    "Errors are counted as slow requests and then left out"
+   ],
+   "answer": 1,
+   "why": "An average mixes everyone together. Look at the spread, such as the slowest 1 percent, and at the affected groups."
+  }
+ ]
 }

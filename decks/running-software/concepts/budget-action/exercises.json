@@ -1,38 +1,69 @@
 {
-  "format": "text/1",
-  "mistake": "An error budget is just a report and short-window threshold alerts are enough.",
-  "animation_todo": "Run a traffic timeline through an error budget. Change peak traffic, incident duration and short/long alert windows; show fast consumption and noisy versus sustained pages.",
-  "exercises": [
-    {
-      "id": "budget-action-choose",
-      "type": "mcq",
-      "q": "A short peak-hour failure spends much of a request-based monthly budget. Why?",
-      "options": [
-        "It affected a large share of requests",
-        "Every failure always costs the same number of minutes",
-        "Budgets only count quiet hours"
-      ],
-      "answer": 0,
-      "why": "A request-based denominator weights traffic, so busy outages can dominate."
-    },
-    {
-      "id": "budget-action-explain",
-      "type": "qa",
-      "q": "What should happen when an agreed error-budget policy is exhausted?",
-      "a": "Apply the pre-agreed reliability actions and constrain optional risk; a chart alone does not change the system.",
-      "why": "Use the error budget to govern risk, and alert on actionable consumption."
-    },
-    {
-      "id": "budget-action-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Page for every noisy short-window crossing.",
-        "Discover most pages require no immediate action.",
-        "Keep the same policy because all diagnostic signals need a pager."
-      ],
-      "wrong": 2,
-      "why": "A pager needs a timely action; nonurgent diagnosis belongs elsewhere."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "An error budget is just a report and short-window threshold alerts are enough.",
+ "exercises": [
+  {
+   "id": "budget-action-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "An alert should ignore a short blip, page during a lasting outage and stay quiet after the fix. What should it require?",
+   "a": "Both a bad short window and a bad long window. The long one filters out blips, and the short one stops the pages once the trouble is over.",
+   "why": "A page should mean that the trouble has lasted and is still happening.",
+   "see": "Failed requests arrive over time: a blip, an outage and a fix. Choose Page when: short window, long window, both, or either one. Flags show each page."
+  },
+  {
+   "id": "budget-action-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a short window alone, and a long window alone, each send a page that nobody needs?",
+   "a": "The short window pages for a blip that is already over. The long window keeps paging after a fix, because it still holds the old failures.",
+   "why": "One forgets too fast to judge, the other forgets too slowly.",
+   "see": "A blip and then an outage that gets fixed. Each round asks for one unwanted page. Choose Page when: short window, long window or both."
+  },
+  {
+   "id": "budget-action-choose",
+   "type": "mcq",
+   "q": "A ten minute failure at the busiest hour used half of a monthly budget counted in requests. A ten minute failure at night used very little. Why?",
+   "options": [
+    "Night failures are left out of the objective's period",
+    "The busy hour held far more of the month's requests",
+    "Errors at busy hours are given a higher penalty",
+    "The budget refills overnight while traffic is low"
+   ],
+   "answer": 1,
+   "why": "The budget counts failed requests, not minutes. The same minutes hold many more requests at the peak."
+  },
+  {
+   "id": "budget-action-explain",
+   "type": "qa",
+   "q": "A team has used up its error budget, with a policy agreed beforehand. What should happen now?",
+   "a": "The agreed actions start: reliability repairs come first and optional risky releases wait. A chart of the budget alone changes nothing.",
+   "why": "A budget is useful only when it changes a decision."
+  },
+  {
+   "id": "budget-action-repair",
+   "type": "find_error",
+   "q": "One step in this reasoning is wrong. Which?",
+   "steps": [
+    "Last week the pager rang 40 times for spikes under a minute.",
+    "In 38 cases the person looked and there was nothing left to do.",
+    "Each spike is still useful for diagnosis, so each should keep paging."
+   ],
+   "wrong": 2,
+   "why": "Useful for diagnosis is not the same as urgent. Keep the signal on a dashboard and page only when action is needed now."
+  },
+  {
+   "id": "budget-action-burn",
+   "type": "mcq",
+   "q": "A 30 day error budget is burning at twice the allowed pace, and stays there. What happens?",
+   "options": [
+    "The objective is missed at once, on the first day",
+    "Nothing changes, since twice a small rate stays small",
+    "The budget is used up after about 15 days",
+    "The budget is used up after about 60 days"
+   ],
+   "answer": 2,
+   "why": "Burn rate compares the real pace with the pace that lasts exactly the period. Twice as fast lasts half as long."
+  }
+ ]
 }

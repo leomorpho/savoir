@@ -1,38 +1,69 @@
 {
-  "format": "text/1",
-  "mistake": "Spare bandwidth means a networked process has no networking limit.",
-  "animation_todo": "Feed connection arrivals into an accept queue. Change accept rate, reuse and connection lifetime; show queue overflow or local port pressure with low bandwidth.",
-  "exercises": [
-    {
-      "id": "performance-network-choose",
-      "type": "mcq",
-      "q": "A server has spare bandwidth but established clients wait before the application accepts them. What should you inspect?",
-      "options": [
-        "The established-connection accept queue and application accept rate",
-        "Only the disk capacity",
-        "Only the address-record lifetime"
-      ],
-      "answer": 0,
-      "why": "Connection admission can bottleneck independently of link throughput."
-    },
-    {
-      "id": "performance-network-explain",
-      "type": "qa",
-      "q": "Why may pooling connections help a client that repeatedly runs out of local port combinations?",
-      "a": "It avoids creating and actively closing so many short-lived connections, reducing state held during the safe-reuse waiting period.",
-      "why": "Network capacity includes connection state and application queues, not just bytes per second."
-    },
-    {
-      "id": "performance-network-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Use readiness notification for idle sockets.",
-        "Open an ordinary disk file.",
-        "Assume all disk reads are now nonblocking."
-      ],
-      "wrong": 2,
-      "why": "Socket readiness does not provide asynchronous ordinary-file reads."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Spare bandwidth means a networked process has no networking limit.",
+ "exercises": [
+  {
+   "id": "performance-network-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Clients are turned away because the accept queue is full. When does a longer queue fix it, and when must the program accept faster?",
+   "a": "A longer queue fixes a short burst. A steady stream that is faster than the program accepts needs faster accepting, since any queue fills.",
+   "why": "A queue stores a passing surplus. It cannot remove a lasting one.",
+   "see": "Clients cross a link into a queue of three. Each round brings a burst or a steady stream. Choose what to add: a wider link, faster accepting or a longer queue."
+  },
+  {
+   "id": "performance-network-break",
+   "type": "qa",
+   "task": "break",
+   "q": "What kind of traffic gets clients turned away on an almost empty link, and what kind fills the link without turning anyone away?",
+   "a": "Many new connections at once overflow the accept queue. One large download fills the link while using a single connection.",
+   "why": "Connections and bytes are separate limits.",
+   "see": "Clients cross a link into a queue of three. Choose the traffic, two clients, one big download or many at once, to cause the effect asked for."
+  },
+  {
+   "id": "performance-network-choose",
+   "type": "mcq",
+   "q": "A service uses 5% of its bandwidth. New clients often time out while connecting, although the server answers quickly once connected. What do you check first?",
+   "options": [
+    "Whether the link drops to a lower speed at night",
+    "How full the accept queue gets and how fast it drains",
+    "How long clients keep the server's address cached",
+    "Whether larger replies are being compressed on the way"
+   ],
+   "answer": 1,
+   "why": "Slow connecting with quick replies points at the stage before the program takes the connection."
+  },
+  {
+   "id": "performance-network-explain",
+   "type": "qa",
+   "q": "A client opens a new connection for every request and sometimes cannot open more. Why does a connection pool help?",
+   "a": "It reuses connections, so far fewer are opened and closed. Fewer address and port pairs are left reserved while waiting to be safely reused.",
+   "why": "A closed connection still occupies its pair for a while."
+  },
+  {
+   "id": "performance-network-repair",
+   "type": "find_error",
+   "q": "One step in this reasoning is wrong. Which?",
+   "steps": [
+    "The server waits on 10,000 sockets with readiness notices.",
+    "When a request arrives it reads a file from disk in the same thread.",
+    "Readiness notices make that file read nonblocking too."
+   ],
+   "wrong": 2,
+   "why": "Readiness notices help with sockets. An ordinary file read can still block the thread."
+  },
+  {
+   "id": "performance-network-loss",
+   "type": "mcq",
+   "q": "Many requests share one ordered connection. One packet of one reply is lost. What happens to the other replies?",
+   "options": [
+    "Only the reply with the lost packet has to wait",
+    "They fail and the client must send them all again",
+    "They move to a second connection that opens at once",
+    "Data behind the gap waits until the packet is resent"
+   ],
+   "answer": 3,
+   "why": "One ordered stream delivers bytes in order, so a gap holds up everything after it."
+  }
+ ]
 }

@@ -1,13 +1,19 @@
-# Offline behavior is a contract
+# Offline behaviour is a contract
 
-**Define which decisions remain valid without fresh shared state.** Disconnection removes information and authority, not merely a communication channel.
+**Decide which actions stay allowed without fresh news from the centre.** A device that loses its link also loses newer decisions, such as a permission that was cancelled.
 
-## How it works
+## Old permission is not present permission
 
-Local sensing and a deterministic emergency shutdown may continue using local state. Spending a shared balance, accepting a revocable grant or coordinating a global quota needs a bounded offline policy. A previously valid permission can become stale. Reconnection cannot undo a physical action already taken.
+A door lock keeps a saved list of who may enter. The link to the office breaks, and then the office cancels one card. Watch what the door does.
 
-Specify expiry, limits and reconciliation behavior before the outage. A local telemetry queue needs durable storage if data must survive restart, a retention horizon, a maximum size and a rule for overflow. Preserve critical events separately or reserve space; silently assuming the link returns in time is not a policy.
+![A door has lost its link and a fired worker arrives. Change how long the saved list counts.](lab:cached)
 
-## What to check
+A list with no time limit says yes for ever. A limit narrows the harm, but inside the limit the fired worker still gets in. Refusing everything offline is safe for this door, but staff are locked out. Choose the limit before the outage, by how much harm a wrong yes does. Reconnecting cannot undo a door that already opened.
 
-Move computation near the source when response delay, privacy or offline operation justify local hardware and management costs. A nearby gateway can be a middle ground when a device lacks capacity and raw data must remain on site. Local inference trades immediate autonomy against model size, updates and fleet consistency.
+An emergency stop that only needs local sensors can keep working. Spending a shared balance cannot.
+
+## Data while offline
+
+A queue of records must say what survives a restart, how long it keeps data, how big it may get, and what it drops when full. Keep space for important events.
+
+Run work near the source when delay, privacy or offline use justify the hardware. A nearby gateway is a middle way when raw data must stay on site.

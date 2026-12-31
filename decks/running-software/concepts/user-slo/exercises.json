@@ -1,38 +1,69 @@
 {
-  "format": "text/1",
-  "mistake": "Healthy infrastructure or successful status codes prove a correct user experience.",
-  "animation_todo": "Send user requests through a proxy and backend. Change wrong answers, dropped responses and denominator choice; show a healthy backend dashboard disagreeing with user outcomes.",
-  "exercises": [
-    {
-      "id": "user-slo-choose",
-      "type": "mcq",
-      "q": "An API returns successful status codes with incorrect totals. Which indicator is missing?",
-      "options": [
-        "A correctness measure for user outcomes",
-        "A CPU average only",
-        "A longer reporting interval"
-      ],
-      "answer": 0,
-      "why": "Transport success does not establish that the answer is right."
-    },
-    {
-      "id": "user-slo-explain",
-      "type": "qa",
-      "q": "Why can a backend-only availability measure miss user-visible failures?",
-      "a": "Failures can occur before or after the backend, including routing, proxies and response delivery. Observe at a boundary representing the user path.",
-      "why": "Measure the outcome users need at the boundary where they experience it."
-    },
-    {
-      "id": "user-slo-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Set a target for customer-visible successful requests.",
-        "Use CPU utilization as the only success indicator.",
-        "Conclude spare CPU proves the target is met."
-      ],
-      "wrong": 1,
-      "why": "CPU utilization is a resource signal, not an outcome measure."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Healthy infrastructure or successful status codes prove a correct user experience.",
+ "exercises": [
+  {
+   "id": "user-slo-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Orders pass from a server through a proxy to the user. What should a dashboard count as good to see wrong totals, and what to see replies lost in the proxy?",
+   "a": "For wrong totals it has to check the answer itself. For lost replies it has to measure where the user is, after the proxy.",
+   "why": "An indicator sees only what happens before the place where it looks, and only what it checks.",
+   "see": "Three replies go from the server through a proxy to the user. Each round has one fault. Choose what counts as good: CPU is low, reply arrives, or right total at the server."
+  },
+  {
+   "id": "user-slo-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Which failure stays hidden from a right-total check at the server, and which from a count of replies that reach the user?",
+   "a": "The server check misses a reply lost after it. The count of replies misses a reply that arrives with a wrong total.",
+   "why": "One looks too early. The other does not look at the content.",
+   "see": "The round fixes what the dashboard counts. Choose the fault: nothing, wrong total or lost reply, so that the user is not served while the flag stays green."
+  },
+  {
+   "id": "user-slo-choose",
+   "type": "mcq",
+   "q": "An online shop's order page returns success codes, but some totals are too high. Which indicator would show it?",
+   "options": [
+    "The share of orders that get a success code at the load balancer",
+    "The share of orders whose total matches the items bought",
+    "The share of orders answered in under one second at the user",
+    "The share of minutes in which every server passes its health check"
+   ],
+   "answer": 1,
+   "why": "A success code, a fast reply and a healthy server can all come with a wrong total."
+  },
+  {
+   "id": "user-slo-explain",
+   "type": "qa",
+   "q": "Why can an availability figure taken at the backend be high while users see many failures?",
+   "a": "Requests can fail before or after the backend, in routing, in a proxy or on the way back. The figure has to be taken where the user's path ends.",
+   "why": "A measure cannot see failures beyond the point where it is taken."
+  },
+  {
+   "id": "user-slo-repair",
+   "type": "find_error",
+   "q": "One step in this reasoning is wrong. Which?",
+   "steps": [
+    "Our target is that 99.9% of payments are confirmed to the buyer.",
+    "The payment server logs a success for 99.95% of payments it handles.",
+    "So the target is met."
+   ],
+   "wrong": 2,
+   "why": "The server's log cannot show confirmations lost on the way, or payments that never reached it."
+  },
+  {
+   "id": "user-slo-window",
+   "type": "mcq",
+   "q": "A service is down for one minute at its busiest hour. Which way of counting over a month makes this look worst?",
+   "options": [
+    "The share of minutes in which most requests succeeded",
+    "The share of days on which there was no outage longer than an hour",
+    "The share of all requests in the month that succeeded",
+    "The share of health checks that the servers passed"
+   ],
+   "answer": 2,
+   "why": "A busy minute holds far more requests than an average one, so a count of requests gives it more weight."
+  }
+ ]
 }

@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "Connecting networks automatically provides every desired route without new risks.",
-  "animation_todo": "Draw three networks with peering links. Switch to a transit hub or one-service endpoint; show which destinations become reachable and which shared dependency or per-byte charge appears.",
-  "exercises": [
-    {
-      "id": "network-boundaries-choose",
-      "type": "mcq",
-      "q": "A can reach B through peering; B can reach C through peering. What can A assume?",
-      "options": [
-        "It can automatically reach C",
-        "It needs a supported forwarding design to reach C",
-        "C becomes publicly reachable"
-      ],
-      "answer": 1,
-      "why": "Pairwise reachability does not establish transit forwarding."
-    },
-    {
-      "id": "network-boundaries-explain",
-      "type": "qa",
-      "q": "A vendor needs to expose one API to customers whose private ranges overlap. Why consider service endpoints?",
-      "a": "They expose the required service without demanding broad, unambiguous routing among all customer networks.",
-      "why": "Choose the smallest connectivity boundary that serves the need."
-    },
-    {
-      "id": "network-boundaries-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Use a dedicated circuit.",
-        "Treat its private path as proof of encryption.",
-        "Check confidentiality requirements separately."
-      ],
-      "wrong": 1,
-      "why": "Private transport does not by itself provide encryption."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Connecting networks automatically provides every desired route without new risks.",
+ "exercises": [
+  {
+   "id": "network-boundaries-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Network A needs something from network C. How do you choose between direct peering, a hub and a service endpoint?",
+   "a": "Use an endpoint when only one service is needed, even if addresses overlap. Peer directly when whole networks must talk with nothing in between. Use a hub when many networks need routes managed in one place.",
+   "why": "Each connection opens a different amount and brings different dependencies.",
+   "see": "Three networks and a courier from A. Each round states what A needs. Choose one of three connections and watch what the courier can reach."
+  },
+  {
+   "id": "network-boundaries-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A and C are both healthy. What two different things can still keep A from reaching C?",
+   "a": "A shared hub on the path can fail. Or A and C are each only peered with B, which does not forward between them.",
+   "why": "A path is only as good as what sits in the middle.",
+   "see": "Three networks, with A on one side and C on the other. Choose either how they are connected or which part is broken, and watch where the courier stops."
+  },
+  {
+   "id": "network-boundaries-choose",
+   "type": "mcq",
+   "q": "A is peered with B, and B is peered with C. Nothing else connects them. What can A expect about C?",
+   "options": [
+    "A reaches C, since B holds routes to both sides",
+    "A reaches C only after A adds a route for C towards B",
+    "A needs a supported forwarding design to reach C",
+    "A reaches C, but only for replies that C starts"
+   ],
+   "answer": 2,
+   "why": "Peering does not pass traffic on. Adding a route in A does not make B forward it. Use a direct link, a hub or an endpoint."
+  },
+  {
+   "id": "network-boundaries-explain",
+   "type": "qa",
+   "q": "A vendor needs to offer one API to customers whose private address ranges overlap. Why consider service endpoints?",
+   "a": "They expose just that service, without needing broad and unambiguous routing between all the customer networks.",
+   "why": "Choose the smallest connection that serves the need."
+  },
+  {
+   "id": "network-boundaries-repair",
+   "type": "find_error",
+   "q": "A bank plans a link for card data. One step is wrong. Which?",
+   "steps": [
+    "It orders a dedicated circuit between its office and its cloud network.",
+    "The circuit does not cross the public internet.",
+    "So the card data on it is encrypted and needs no further protection.",
+    "It then adds a second path in case the circuit fails."
+   ],
+   "wrong": 2,
+   "why": "A private path does not encrypt anything by itself. Check the confidentiality need separately."
+  },
+  {
+   "id": "network-boundaries-hub",
+   "type": "mcq",
+   "q": "Twenty networks are moved from pairwise peering to one transit hub. Which new risk comes with that?",
+   "options": [
+    "Each pair now needs two links where one was enough before",
+    "A fault or bad rule in the hub can cut many paths at once",
+    "Networks lose their own address ranges to the hub",
+    "Traffic between networks can no longer be encrypted"
+   ],
+   "answer": 1,
+   "why": "The hub is a shared dependency and a central place for rules. It also usually charges for the data it processes."
+  }
+ ]
 }

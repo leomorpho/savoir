@@ -1,13 +1,19 @@
 # Completion is not durability
 
-**Separate accepting a write, completing an I/O and making data durable.** Each boundary promises something different.
+**A write that says OK is not yet safely stored.** Accepting data, finishing the input or output and making it durable are three separate promises.
 
-## How it works
+## Where the data is
 
-Buffered writes can return after copying data into memory. When dirty pages accumulate beyond the system's limits, writers may block while storage catches up. Sudden application stalls can therefore originate in delayed writeback rather than a new code path.
+A plain write is **buffered**: it returns once the data is copied into memory. A **direct** write skips that page cache. **Sync** asks for the data to reach stable storage.
 
-Direct I/O can bypass a page cache but does not itself guarantee stable storage. Durability requires the appropriate synchronization and storage contract. A failed synchronization is serious: retrying on the same file does not generally prove that previously failed dirty data will be written correctly. Preserve evidence and follow the storage system's documented recovery behavior.
+This drive has a cache that needs power, and the power is about to fail. Watch where the data sits when the program hears OK.
 
-## What to check
+![A sheet goes from a program towards the disk and then the power is cut. Change between a plain write, a direct write and a write with sync.](lab:cut)
 
-A modern storage device can handle multiple operations at once. A busy-time percentage at its maximum is not by itself proof of saturation; inspect latency, queueing and completed work. Readiness-based socket mechanisms also do not magically make ordinary disk-file access nonblocking. Choose a suitable asynchronous I/O mechanism or isolate blocking work.
+Only the synced data survives. Skipping the page cache does not by itself reach stable storage. What sync promises also depends on the file system and the drive being honest.
+
+## When it gets slow or fails
+
+Unwritten data piles up in memory. Past a limit, writers are made to wait, so a program can stall suddenly. If a sync fails, retrying on the same file does not prove the lost data gets written. Follow the storage system's documented recovery.
+
+A drive serves many operations at once, so 100% busy time alone does not prove it is full. Look at latency, queues and completed work. Readiness notices for sockets do not make ordinary file access nonblocking.

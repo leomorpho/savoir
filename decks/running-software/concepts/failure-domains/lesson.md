@@ -1,13 +1,19 @@
 # Redundancy needs independence
 
-**Redundancy protects only against failures that do not remove all alternatives.** Count shared dependencies before counting replicas.
+**Extra copies help only against failures that do not take them all out.** Count what the copies share before you count the copies.
 
-## How it works
+## Shared parts
 
-Every required component adds another way for a request path to fail. Parallel replicas can help when one succeeds while another fails, but a shared zone, identity service, deployment or database can defeat both. Independent-probability calculations become optimistic when failures correlate.
+Two copies of a service run in zone A, a zone being a group of machines with its own power and network. Both ask one login service, and that service is about to fail. Watch what each addition does for the users.
 
-Spread all essential tiers and supporting paths across the intended failure domains. Two zones do not cover a region-wide failure. Surviving placement also needs spare capacity: an overloaded survivor may fail immediately after failover.
+![Two copies share one login service, which fails. Change what was added: more copies, copies in zone B, or a second login service.](lab:shared)
 
-## What to check
+Copies that share a part fail together when it fails. This shared part can be a zone, a login, a database or one bad release sent everywhere at once. Sums that treat failures as unrelated are then far too hopeful.
 
-Cells partition customers into independently operated slices. Smaller cells limit the fraction affected by a cell-local fault, provided control and data dependencies are also isolated. Assigning customers different small worker subsets can reduce shared exposure to a disruptive customer. It does not prevent a universal bad release or a common control-plane outage. More replicas cannot reduce the floor imposed by a common cause.
+## Cover the right failure
+
+Spread every needed part across the failures you want to survive, including the parts beside the request path. Two zones do not cover the loss of a whole region. The survivors also need spare capacity, or they are overloaded as soon as they take over.
+
+## Cells
+
+**Cells** split customers into slices that run separately. A fault inside one cell then reaches only its customers, as long as the cells do not share the control service or data. A release sent to all cells at once still breaks all of them.

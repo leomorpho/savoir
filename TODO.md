@@ -16,7 +16,6 @@ Keep this current: update it in the same change as the work. Finished things mov
 
 | Deck | Cards without a model |
 |---|---|
-| Running Software | 28 |
 | Designing Software | 25 |
 | Machine Learning | 22 |
 | Security | 20 |
@@ -30,6 +29,8 @@ Keep this current: update it in the same change as the work. Finished things mov
 - [ ] Move props that several cards still draw themselves into `cards/parts.js`: the stack of discs (`cache-age`, `cache-hits`, `cache-race`, `fallback`, `read-overlap`), flags (`fixed-or-agent`, `replay`, `cache-only-copy`), clocks (`all-not-alone`, `old-versions`, `bulk`, `lease`, `skew`).
 
 ## Done
+
+- 2026-12-30: all 28 Running Software lessons have a diagram with one setting. Each card includes two hands-on exercises and four text exercises.
 
 - 2026-12-30: all 7 Data Platforms cards have a picture. Keep new pictures simple: one idea, at most three kinds of things, 3 or 4 steps.
 

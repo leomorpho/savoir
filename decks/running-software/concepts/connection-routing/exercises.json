@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "Equal numbers of connections or requests mean equal backend load.",
-  "animation_todo": "Keep old client connections attached to backends while adding a new backend. Switch from connection to request routing and vary request costs; show skewed queues despite equal counts.",
-  "exercises": [
-    {
-      "id": "connection-routing-choose",
-      "type": "mcq",
-      "q": "New backends receive little work while old clients keep multiplexed connections open. Why?",
-      "options": [
-        "Old connections remain assigned to old backends",
-        "The new backends must be out of addresses",
-        "Round robin always balances work"
-      ],
-      "answer": 0,
-      "why": "Connection assignment can outlive many requests."
-    },
-    {
-      "id": "connection-routing-explain",
-      "type": "qa",
-      "q": "Two backends receive equal request counts, but one queues badly. What should you investigate before adding another balancer?",
-      "a": "Compare request cost, active work and backend capacity. Equal counts do not show equal load.",
-      "why": "A balancing unit is useful only when it tracks the work that consumes capacity."
-    },
-    {
-      "id": "connection-routing-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Check a shared database from every backend health probe.",
-        "Remove every backend when that database stalls.",
-        "Conclude the remaining pool will serve unaffected requests normally."
-      ],
-      "wrong": 2,
-      "why": "An empty pool cannot serve even requests that do not need the failed shared dependency."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Equal numbers of connections or requests mean equal backend load.",
+ "exercises": [
+  {
+   "id": "connection-routing-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A new backend was added behind a balancer, but the old ones stay slow. What kind of balancing uses the new one without overloading any?",
+   "a": "Choose a backend for each request, not for each connection, and follow the work: send it where the least work is waiting.",
+   "why": "Old connections stay put, and equal request counts can still hide unequal work.",
+   "see": "Two clients send six requests to three backends, one newly added. Choose one change, such as taking turns or adding a server, and watch the work queue up at each."
+  },
+  {
+   "id": "connection-routing-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can every backend get the same number of requests while one is still overloaded?",
+   "a": "When requests differ in cost and are handed out in turns, one backend can receive the expensive ones.",
+   "why": "A count says nothing about the work inside each request.",
+   "see": "Six requests go to three backends, one newly added. Choose either how they are balanced or whether some are big, and watch which backend gets the work."
+  },
+  {
+   "id": "connection-routing-choose",
+   "type": "mcq",
+   "q": "New backends receive little work while old clients keep connections open that carry many requests each. Why?",
+   "options": [
+    "The old connections stay assigned to the old backends",
+    "The new backends have failed their health checks",
+    "The balancer only uses new backends at peak load",
+    "The clients still hold the old name lookup result"
+   ],
+   "answer": 0,
+   "why": "A balancer that picks per connection leaves open connections where they are. Close them after a while, or balance each request."
+  },
+  {
+   "id": "connection-routing-explain",
+   "type": "qa",
+   "q": "Two backends receive equal request counts, but one queues badly. What should you investigate before adding another balancer?",
+   "a": "Compare the cost of the requests, the work in progress and each backend's capacity. Equal counts do not show equal load.",
+   "why": "The unit being balanced must follow the work that uses capacity."
+  },
+  {
+   "id": "connection-routing-repair",
+   "type": "find_error",
+   "q": "A team sets up health checks. One step is wrong. Which?",
+   "steps": [
+    "Every backend's health check queries the one shared database.",
+    "When that database stalls, all backends fail the check together.",
+    "The balancer then removes all of them from the pool.",
+    "Pages that need no database keep working, since the pool absorbs the loss."
+   ],
+   "wrong": 3,
+   "why": "An empty pool serves nothing, not even pages that never touch the database. The check should test what the instance itself can do."
+  },
+  {
+   "id": "connection-routing-two",
+   "type": "mcq",
+   "q": "Many balancers each see slightly old load figures. Why pick two backends at random and use the less loaded one?",
+   "options": [
+    "It gives every backend exactly the same number of requests",
+    "It avoids all of them rushing to the same quiet backend",
+    "It keeps each client tied to one backend for its session",
+    "It needs no load figures from any of the backends"
+   ],
+   "answer": 1,
+   "why": "If every balancer chose the single least loaded backend from old figures, they would all flood it. Two random candidates spread choices and still avoid busy ones."
+  }
+ ]
 }

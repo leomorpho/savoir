@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "Changing a name or edge setting instantly changes every client path.",
-  "animation_todo": "Change a name record while clients retain cached answers and open connections. Adjust record lifetime, connection duration and cache-key tracking values; show delayed migration and reduced cache reuse.",
-  "exercises": [
-    {
-      "id": "name-and-edge-choose",
-      "type": "mcq",
-      "q": "A name record changes after failover, yet old clients still call the previous server. Which explanation fits?",
-      "options": [
-        "Existing connections and application caches outlive the change",
-        "The new record cannot be valid",
-        "A short lifetime closes all sockets"
-      ],
-      "answer": 0,
-      "why": "Name refresh and connection lifetime are separate."
-    },
-    {
-      "id": "name-and-edge-explain",
-      "type": "qa",
-      "q": "A tracking identifier enters a cache key and origin traffic rises. Explain the link.",
-      "a": "Previously identical requests now occupy separate cache entries, so fewer requests reuse each stored response.",
-      "why": "A routing change takes effect only where cached state and existing connections let it."
-    },
-    {
-      "id": "name-and-edge-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Lower the name-record lifetime.",
-        "Expect more frequent lookups.",
-        "Conclude resolver capacity is now less important."
-      ],
-      "wrong": 2,
-      "why": "More frequent refresh makes resolver availability and capacity more important."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Changing a name or edge setting instantly changes every client path.",
+ "exercises": [
+  {
+   "id": "name-and-edge-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A name has moved to a new server while one client is still connected to the old one. What must happen before the old server goes off?",
+   "a": "Wait until kept answers have run out, then close the long connections. If the answers already ran out, closing is enough.",
+   "why": "A client moves only when it asks for the name again.",
+   "see": "A name moves from an old server to a new one. Choose what happens before the old server goes off: wait a day, close connections, or both. Watch two clients."
+  },
+  {
+   "id": "name-and-edge-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a client stay on the old server although the lifetime is short, or although its connection was closed?",
+   "a": "An open connection never asks for the name again. And a closed client can reconnect with an answer it still keeps.",
+   "why": "Name refresh and connection lifetime are separate.",
+   "see": "A name moved an hour ago. Choose either whether the old server closes connections or how long answers may be kept, and watch which clients still use it."
+  },
+  {
+   "id": "name-and-edge-choose",
+   "type": "mcq",
+   "q": "A name record changed after a failover, yet some clients still call the previous server an hour later. The record lifetime is 1 minute. Which explanation fits best?",
+   "options": [
+    "The clients keep connections or cached answers of their own",
+    "The new record only applies to clients that have no account",
+    "A one minute lifetime delays every client by up to an hour",
+    "The resolver must be restarted before it serves the change"
+   ],
+   "answer": 0,
+   "why": "Open connections never look the name up again, and applications may cache longer than the lifetime allows."
+  },
+  {
+   "id": "name-and-edge-explain",
+   "type": "qa",
+   "q": "A tracking identifier is added to the cache key, and traffic to the origin rises. Explain the link.",
+   "a": "Requests that used to be identical now have separate cache entries, so fewer of them reuse a stored response.",
+   "why": "Reuse depends on requests sharing one key."
+  },
+  {
+   "id": "name-and-edge-repair",
+   "type": "find_error",
+   "q": "A team lowers a name record lifetime from 1 hour to 30 seconds. One step of its plan is wrong. Which?",
+   "steps": [
+    "It lowers the lifetime well before the planned move.",
+    "It expects clients to look the name up far more often.",
+    "So it can now shrink the resolver, which matters less.",
+    "It still watches traffic to the old server during the move."
+   ],
+   "wrong": 2,
+   "why": "More frequent lookups make the resolver's capacity and availability more important."
+  },
+  {
+   "id": "name-and-edge-anycast",
+   "type": "mcq",
+   "q": "Traffic must be able to leave a failed location without waiting for name caches to run out. Which design does that?",
+   "options": [
+    "A lifetime of zero on every name record",
+    "Weighted name answers split across the locations",
+    "One address announced from several locations",
+    "A longer connection timeout on every client"
+   ],
+   "answer": 2,
+   "why": "With anycast the address stays the same and network routing sends packets elsewhere. Name-based changes still wait for caches."
+  }
+ ]
 }

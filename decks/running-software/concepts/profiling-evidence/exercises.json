@@ -1,38 +1,69 @@
 {
-  "format": "text/1",
-  "mistake": "A flame graph or safe tracing hook explains all elapsed time.",
-  "animation_todo": "Run periodic CPU work followed by blocking waits. Change sampling interval and choose CPU versus off-CPU views; show missing phases and wall-clock delay absent from CPU width.",
-  "exercises": [
-    {
-      "id": "profiling-evidence-choose",
-      "type": "mcq",
-      "q": "A request is slow but its CPU samples show little activity. What is a useful next measurement?",
-      "options": [
-        "Blocked-time and wait-path analysis",
-        "Only a higher CPU quota",
-        "Assume the request was fast"
-      ],
-      "answer": 0,
-      "why": "Elapsed time can be spent waiting rather than executing."
-    },
-    {
-      "id": "profiling-evidence-explain",
-      "type": "qa",
-      "q": "What does a wide box in a CPU flame graph mean?",
-      "a": "Many sampled execution stacks include that frame, weighted by the collection method. It does not show the duration of a single invocation.",
-      "why": "Match the measurement to the time you want to explain."
-    },
-    {
-      "id": "profiling-evidence-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Sample a periodic task at exactly its own period.",
-        "Always observe the same phase.",
-        "Conclude unobserved phases consume no resources."
-      ],
-      "wrong": 2,
-      "why": "Periodic sampling can systematically miss phases of a periodic workload."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A flame graph or safe tracing hook explains all elapsed time.",
+ "exercises": [
+  {
+   "id": "profiling-evidence-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A request is slow. Should you record CPU samples or waits to see where its time goes?",
+   "a": "It depends on the request. If it mostly waits, record the waits. If it mostly runs, take CPU samples.",
+   "why": "Each measurement covers one kind of time only. The right one is the one that covers most of this request.",
+   "see": "A request moves through five time slots, running or waiting for a lock. Change Record and watch which slots end up in the profile. The round says where the time goes."
+  },
+  {
+   "id": "profiling-evidence-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a correct profile miss most of the time of a slow request?",
+   "a": "By recording the other kind of time: CPU samples of a request that mostly waits, or waits of a request that mostly runs.",
+   "why": "A profile is silent about everything it does not record, even when every sample in it is correct.",
+   "see": "A request moves through five time slots, running or waiting for a lock. Change Record to choose a profile that leaves most of the slots empty."
+  },
+  {
+   "id": "profiling-evidence-choose",
+   "type": "mcq",
+   "q": "A request takes 2 seconds, but its CPU samples show very little work. What should you measure next?",
+   "options": [
+    "The same CPU samples, taken at a higher rate",
+    "Which function has the widest box in the CPU graph",
+    "Where the request is blocked and what it waits for",
+    "The CPU use of the whole machine over the day"
+   ],
+   "answer": 2,
+   "why": "The missing time is probably spent waiting. More or different CPU data still records only running code."
+  },
+  {
+   "id": "profiling-evidence-explain",
+   "type": "qa",
+   "q": "What does a wide box in a CPU flame graph mean, and what does it not tell you?",
+   "a": "That function appears in a large share of the sampled stacks. It does not say how long one call takes.",
+   "why": "Width adds up samples, so a fast function called very often can be wide."
+  },
+  {
+   "id": "profiling-evidence-repair",
+   "type": "find_error",
+   "q": "A job does a short cleanup once every second. An engineer profiles it. One step is wrong. Which?",
+   "steps": [
+    "The profiler takes exactly one sample each second.",
+    "Every sample happens to fall between two cleanups.",
+    "So the engineer concludes that the cleanup costs no CPU time."
+   ],
+   "wrong": 2,
+   "why": "Sampling in step with a repeating job can miss the same part every time."
+  },
+  {
+   "id": "profiling-evidence-width",
+   "type": "mcq",
+   "q": "In a CPU flame graph, parsing is much wider than saving. Users say saving feels slow. What fits best?",
+   "options": [
+    "Parsing runs longer on each call, so fix parsing first",
+    "Saving may spend its time waiting, which the graph omits",
+    "The graph is wrong, since slow work must look wide",
+    "Saving was sampled at a lower rate than parsing was"
+   ],
+   "answer": 1,
+   "why": "A CPU graph shows running time only. Waiting on a disk or a lock does not widen any box."
+  }
+ ]
 }

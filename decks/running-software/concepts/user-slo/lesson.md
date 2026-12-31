@@ -1,15 +1,23 @@
 # Reliability begins at the user boundary
 
-**Measure the outcome users need at the boundary where they experience it.** A service-level indicator describes that outcome; a service-level objective sets its target over a defined period.
+**Measure what users need, at the place where they get it.** A healthy server or a success code does not prove that the user was served.
 
-## How it works
+## Indicator and objective
 
-CPU utilization explains resource behavior but is not an API success measure. A backend can report success while a proxy drops the response. Measure at a suitable outer boundary and include correctness and response time when users depend on them. A wrong answer with a successful transport status is still a failed outcome.
+A **service-level indicator** measures the outcome, such as the share of orders answered correctly. A **service-level objective** sets its target over a period.
 
-Choose the denominator deliberately. Request-based indicators weight busy periods more heavily. Time-window indicators give each window equal weight and need an explicit definition of a good window. Neither is inherently the same measure as the other.
+The server is making mistakes in its totals. Watch which measure turns the dashboard red.
+
+![A server answers three orders through a proxy to a user. Change what the dashboard counts as good: low CPU, a reply that arrives, or the right total.](lab:seen)
+
+Only a check of the answer sees a wrong total. It would miss a reply lost after the check. So measure far out, and include correctness and response time when users depend on them.
+
+## Count with care
+
+Say which requests count. Traffic that is left out can make health look better than it is.
+
+A share of requests gives busy periods more weight. A share of good minutes gives every minute the same weight, and needs a definition of a good minute.
 
 ## What to check
 
-An internal objective should leave room before contractual promises are breached. Perfect availability is rarely achievable or worth its marginal cost. Availability asks whether service works now; durability asks whether stored data survives. Neither alone certifies the other.
-
-A good-event ratio needs an explicit valid-event denominator so excluded traffic does not silently inflate health.
+Set the internal objective stricter than what you promise customers, so there is room to act. A target of 100% is rarely possible or worth its cost. **Availability** asks whether the service works now. **Durability** asks whether stored data survives. One does not prove the other.

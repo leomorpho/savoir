@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "A running process should receive traffic until it exits.",
-  "animation_todo": "Move instances through starting, ready and draining states. Toggle readiness and shutdown deadline; show early traffic failing and unfinished requests killed when the deadline expires.",
-  "exercises": [
-    {
-      "id": "lifecycle-probes-choose",
-      "type": "mcq",
-      "q": "A process is alive but still loading its serving data. Which decision fits?",
-      "options": [
-        "Keep it out of traffic without restarting merely for startup",
-        "Send production traffic because the process exists",
-        "Kill it on every readiness failure"
-      ],
-      "answer": 0,
-      "why": "Readiness is the contract for serving, not simply process existence."
-    },
-    {
-      "id": "lifecycle-probes-explain",
-      "type": "qa",
-      "q": "What should a worker do first when graceful termination begins?",
-      "a": "Stop accepting new work and arrange endpoint withdrawal, then finish or safely release in-flight work within the remaining deadline.",
-      "why": "Readiness controls traffic; liveness controls restart; draining controls departure."
-    },
-    {
-      "id": "lifecycle-probes-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Start a replacement instance.",
-        "Count it as serving before its readiness check passes.",
-        "Remove an old serving instance."
-      ],
-      "wrong": 1,
-      "why": "An instance is serving capacity only when it can actually serve."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A running process should receive traffic until it exits.",
+ "exercises": [
+  {
+   "id": "lifecycle-probes-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A new copy of a service needs a minute to load, then replaces the old copy. Which rule for sending traffic avoids failed requests?",
+   "a": "Send traffic only to copies that are ready and not stopping. Do not restart a copy merely because it is still loading.",
+   "why": "Running does not mean able to serve, and a stopping copy should only finish its work.",
+   "see": "A new copy loads its data while customers arrive, then the old copy is told to stop. Choose the rule for traffic and restarts, and watch who fails."
+  },
+  {
+   "id": "lifecycle-probes-break",
+   "type": "qa",
+   "task": "break",
+   "q": "While one copy replaces another, how can customers fail, and how can the new copy stay unready for ever?",
+   "a": "Sending traffic to any running process hits copies that are loading or stopping. Restarting a copy that is not ready yet throws its loading away each time.",
+   "why": "Traffic and restarts need different questions: can it serve, and is it stuck.",
+   "see": "Each round asks for one failure. Change the rule for traffic and restarts, then watch the customers and the boxes the new copy is loading."
+  },
+  {
+   "id": "lifecycle-probes-choose",
+   "type": "mcq",
+   "q": "A process is alive but still loading its serving data. Which decision fits?",
+   "options": [
+    "Keep it out of traffic and leave it to finish loading",
+    "Keep it out of traffic and restart it until it is ready",
+    "Send it a little traffic, since its process is running",
+    "Count it as serving and let callers retry any failures"
+   ],
+   "answer": 0,
+   "why": "Readiness decides whether it gets traffic. Still loading is no reason to restart it."
+  },
+  {
+   "id": "lifecycle-probes-explain",
+   "type": "qa",
+   "q": "What should a worker do first when graceful termination begins?",
+   "a": "Stop accepting new work and arrange withdrawal from discovery, then finish or safely release the work in flight before the deadline.",
+   "why": "Readiness controls traffic; liveness controls restart; draining controls departure."
+  },
+  {
+   "id": "lifecycle-probes-repair",
+   "type": "find_error",
+   "q": "A team replaces one of two copies. Which step is wrong?",
+   "steps": [
+    "Start a new copy beside the two old ones",
+    "Remove an old copy as soon as the new process is running",
+    "Stop sending new requests to the old copy that leaves",
+    "Let it finish its current requests before it exits"
+   ],
+   "wrong": 1,
+   "why": "A running process may still be loading. Wait until the new copy passes its readiness check."
+  },
+  {
+   "id": "lifecycle-probes-deadline",
+   "type": "mcq",
+   "q": "A stopping copy gets 30 seconds. Some requests take a minute. What must be true?",
+   "options": [
+    "The copy stays up until every request has finished",
+    "Callers stop sending work the moment stopping begins",
+    "A request cut off halfway can be run again safely",
+    "A liveness check restarts the copy to finish them"
+   ],
+   "answer": 2,
+   "why": "Work beyond the deadline can be killed, and callers may take a while to notice the copy is leaving."
+  }
+ ]
 }

@@ -12,14 +12,14 @@ They still work like Anki. The first time you see a card, it shows a one-page le
 | [Python](decks/python-concurrency), an optional subdeck of Distributed Systems | what surprises people when a Python service does many things at once | 7 hands-on cards |
 | [Databases](decks/databases) | how databases and caches keep, change and find data, and where they surprise you | 24 hands-on cards |
 | [AI Agents](decks/ai-agents) | how programs built on language models work, fail and get attacked | 19 hands-on cards |
-| [Data Platforms](decks/data-platforms) | how sales become reports and how results reach a support team | 7 text cards |
-| [Running Software](decks/running-software) | how to plan capacity, control costs, find failures and recover | 28 text cards |
+| [Data Platforms](decks/data-platforms) | how sales become reports and how results reach a support team | 7 hands-on cards |
+| [Running Software](decks/running-software) | how to plan capacity, control costs, find failures and recover | 28 hands-on cards |
 | [Designing Software](decks/designing-software) | how to choose boundaries, change interfaces and test migrations | 25 text cards |
 | [Security](decks/security) | how to limit access, protect data and respond to incidents | 20 text cards |
 | [Python and Go Internals](decks/language-internals) | how scheduling, memory and runtime rules affect services | 16 text cards |
 | [Machine Learning](decks/machine-learning) | how to train, evaluate and serve models | 22 text cards |
 
-All 230 software cards work as text. The first four decks also include interactive models on all 112 cards.
+All 230 software cards work as text. Of those, 147 also have interactive models.
 
 | World deck | What you learn | State |
 |---|---|---|

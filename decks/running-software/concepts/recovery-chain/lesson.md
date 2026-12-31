@@ -1,15 +1,19 @@
 # Bootstrap recovery without its failed dependencies
 
-**Break recovery dependency cycles before an incident.** A plan cannot rebuild its prerequisites using only the service those prerequisites require.
+**Break recovery dependency cycles before an incident.** A step cannot rebuild what it needs in order to run.
 
-## How it works
+## A plan that cannot start
 
-Draw the recovery tasks and their prerequisites. If the pipeline needs credentials from a secrets service that only the pipeline can restore, something external must start the process. Keep a small tested bootstrap path with independently reachable tools, artifacts and credentials.
+A recovery pipeline gets its passwords from a secrets service, and only that pipeline can restore the service. Neither can start: a **dependency cycle**. Something outside has to begin.
 
-Emergency access hidden behind the same unavailable sign-in system does not provide independence. Bound its permissions, protect it and test access under the intended failure scenario. The goal is controlled recovery, not routine bypass.
+Here the vault and the company login are both down. Watch whether the spare key can be reached.
 
-## What to check
+![A person must rebuild a lost secrets vault with a spare key. Change whether the key is kept in the vault, behind the login or in storage.](lab:keep)
 
-Tasks that can run together do not all add to elapsed time. The longest dependency chain determines the earliest completion, with resource contention and retries adding delay. Moving a large backup has a lower bound set by bytes and usable transfer capacity. Include constrained links, cold data reads, provisioning and validation rather than estimating recovery from command execution alone.
+Keep a small **bootstrap path**: tools, files and credentials that are reachable without the failed systems. Emergency access behind the same broken sign-in gives no independence. Limit what it can do, protect it, and test it with those systems switched off.
 
-Prepare failover paths that use already-running serving mechanisms rather than requiring a complex control plane to create resources during the outage. Rebuilding a definition may produce a new provider identity that must regain access.
+## How long it takes
+
+Draw the tasks and what each waits for. Tasks that run together do not add up. The longest chain of waiting tasks sets the earliest finish, and shared resources and retries add to it. Moving a large backup takes at least its size divided by the usable transfer speed.
+
+Prefer failover that uses things already running over creating new ones during the outage. A resource rebuilt from its definition may get a new identity that must be given access again.

@@ -1,38 +1,69 @@
 {
-  "format": "text/1",
-  "mistake": "A requested device change or authenticated device response proves healthy execution.",
-  "animation_todo": "Request an update while reports lag. Change report freshness, trial health and boot confirmation; show unconfirmed intent, autonomous rollback and key authentication without software-integrity proof.",
-  "exercises": [
-    {
-      "id": "fleet-state-choose",
-      "type": "mcq",
-      "q": "The last device report shows the old version after an upgrade request. What can you conclude?",
-      "options": [
-        "The upgrade is unconfirmed until a fresh report arrives",
-        "The update definitely failed",
-        "The device definitely rolled back"
-      ],
-      "answer": 0,
-      "why": "The last report may precede the requested change."
-    },
-    {
-      "id": "fleet-state-explain",
-      "type": "qa",
-      "q": "How can a device recover from a broken update when it cannot reach its operator?",
-      "a": "A bootloader can use a bounded trial and return to a preserved known-good image unless essential local checks confirm the candidate.",
-      "why": "Keep requested state separate from fresh evidence of achieved state."
-    },
-    {
-      "id": "fleet-state-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Verify a fresh signed challenge response from a device key.",
-        "Conclude the application code is uncompromised.",
-        "Consider separate software-integrity evidence."
-      ],
-      "wrong": 1,
-      "why": "Key use does not establish which application code is running."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A requested device change or authenticated device response proves healthy execution.",
+ "exercises": [
+  {
+   "id": "fleet-state-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "You ask a remote machine for version 2. What kind of answer lets you say the update worked?",
+   "a": "A fresh report, sent after the request, that says version 2 is running and its health checks pass.",
+   "why": "An older report says nothing about the request, and a signed answer only shows that a key was used.",
+   "see": "You send an update at 10:00 and something comes back, as the round says. Change Your verdict between Updated, Failed and Not known and compare it with the evidence."
+  },
+  {
+   "id": "fleet-state-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a dashboard show something false about a remote machine although every report on it was true?",
+   "a": "The last report is old. The machine changed or broke after it, and the newer report never arrived.",
+   "why": "A report describes one moment only.",
+   "see": "A dashboard shows the last report from a remote machine. Change what the machine does and whether the next report arrives, and compare the screen with the machine."
+  },
+  {
+   "id": "fleet-state-choose",
+   "type": "mcq",
+   "q": "After an upgrade request, the last device report still shows the old version. What can you conclude?",
+   "options": [
+    "The upgrade failed and the device kept the old version",
+    "The device tried the new version and then rolled back",
+    "The upgrade is not confirmed until a newer report arrives",
+    "The request never reached the device over the network"
+   ],
+   "answer": 2,
+   "why": "The report may be older than the request. Failure, rollback and a lost request are all still possible."
+  },
+  {
+   "id": "fleet-state-explain",
+   "type": "qa",
+   "q": "How can a device recover from a broken update when it cannot reach its operator?",
+   "a": "A small boot program tries the new image once and goes back to the preserved good image unless local health checks confirm it.",
+   "why": "Recovery must not depend on the link that the update may break."
+  },
+  {
+   "id": "fleet-state-repair",
+   "type": "find_error",
+   "q": "A server checks a field sensor. One step is wrong. Which?",
+   "steps": [
+    "The sensor signs a fresh random number with its hardware key.",
+    "The server checks the signature and concludes the sensor's program is untampered.",
+    "The server separately asks for a measurement of the software."
+   ],
+   "wrong": 1,
+   "why": "The signature shows the key was used. Changed software on the same device could also use it."
+  },
+  {
+   "id": "fleet-state-match",
+   "type": "mcq",
+   "q": "A device reported healthy version 2 on Monday and has been silent since. What is its state on Friday?",
+   "options": [
+    "Healthy, because nothing has reported a problem since",
+    "Unknown, because nothing newer than Monday has arrived",
+    "Failed, because a silent device has certainly stopped",
+    "Rolled back, because it would otherwise keep reporting"
+   ],
+   "answer": 1,
+   "why": "Silence gives no information either way. Treat an overdue check-in as something to investigate."
+  }
+ ]
 }

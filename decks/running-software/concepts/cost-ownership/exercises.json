@@ -1,38 +1,69 @@
 {
-  "format": "text/1",
-  "mistake": "A monthly bill and a tagging report are sufficient cost control.",
-  "animation_todo": "Show teams creating resources and a runaway job accumulating cost. Toggle creation-time ownership requirements, shared allocation and detection interval; show prevented unowned spend and delayed budget response.",
-  "exercises": [
-    {
-      "id": "cost-ownership-choose",
-      "type": "mcq",
-      "q": "A runaway job can spend the monthly budget in hours. Which control is most directly timely?",
-      "options": [
-        "A monthly report alone",
-        "Short-interval anomaly signals and execution limits",
-        "A yearly savings review"
-      ],
-      "answer": 1,
-      "why": "A control must react on the timescale of the damage."
-    },
-    {
-      "id": "cost-ownership-explain",
-      "type": "qa",
-      "q": "How should a shared network bill be assigned when no packet-level ownership tags exist?",
-      "a": "Use an explicit allocation rule, document its limitations and give teams a consistent view of their share.",
-      "why": "Give each cost an owner, a useful unit and a timely feedback loop."
-    },
-    {
-      "id": "cost-ownership-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Require ownership tags only in a monthly report.",
-        "Find untagged resources after spending occurs.",
-        "Claim this prevents untagged resource creation."
-      ],
-      "wrong": 2,
-      "why": "After-the-fact detection does not prevent creation."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A monthly bill and a tagging report are sufficient cost control.",
+ "exercises": [
+  {
+   "id": "cost-ownership-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A job is stuck in a loop and pays for every try. What kind of guard saves the budget without taking the website down?",
+   "a": "A limit on the job itself, such as a time or retry limit. A monthly report is too late, and a limit on all spending stops the website too.",
+   "why": "A guard has to act as fast as the damage and only on the thing that is broken.",
+   "see": "A stuck job takes coins from the budget while a website runs next to it. Choose the Guard: a monthly report, a limit on everything, or a limit on the job."
+  },
+  {
+   "id": "cost-ownership-break",
+   "type": "qa",
+   "task": "break",
+   "q": "With a job stuck in a loop, how can the guard itself fail: one way loses the money, another takes the website down?",
+   "a": "A monthly report stops nothing, so the money is lost. A limit on all spending saves money but stops the website as well.",
+   "why": "Too slow and too wide are two different failures.",
+   "see": "A stuck job takes coins from the budget. Each round asks for one failure. Choose the Guard that causes it: a monthly report, a limit on everything, or a limit on the job."
+  },
+  {
+   "id": "cost-ownership-choose",
+   "type": "mcq",
+   "q": "A test job can spend the whole monthly budget in one night. Every resource is tagged with its owner. What is still missing?",
+   "options": [
+    "A weekly tag report that lists what each owner spent",
+    "A limit or early alert that acts within the hour",
+    "A budget alarm that compares totals at month end",
+    "A shared dashboard that finance reviews every week"
+   ],
+   "answer": 1,
+   "why": "Tags say whose cost it is. They do not stop it. The control has to be as fast as the damage."
+  },
+  {
+   "id": "cost-ownership-explain",
+   "type": "qa",
+   "q": "How should a shared network bill be split when no tags say which team sent which traffic?",
+   "a": "By a written allocation rule, with its limits stated, so that every team sees its share the same way.",
+   "why": "A clear rule is better than hiding shared costs or pretending they are measured."
+  },
+  {
+   "id": "cost-ownership-repair",
+   "type": "find_error",
+   "q": "One step in this reasoning is wrong. Which?",
+   "steps": [
+    "Every Monday, a script lists the servers that have no owner tag.",
+    "Someone asks around and adds the missing tags.",
+    "So no server can be created without an owner any more."
+   ],
+   "wrong": 2,
+   "why": "The script finds the server after it exists. Only a check at creation time prevents it."
+  },
+  {
+   "id": "cost-ownership-unit",
+   "type": "mcq",
+   "q": "A team's monthly bill rose by a third. Which figure best tells whether the service became less efficient?",
+   "options": [
+    "The total bill compared with last month's total",
+    "The number of servers compared with last month",
+    "The cost of each completed order, month by month",
+    "The share of the company's bill this team has"
+   ],
+   "answer": 2,
+   "why": "A bill can rise because more useful work was done. Cost per useful result separates growth from waste."
+  }
+ ]
 }

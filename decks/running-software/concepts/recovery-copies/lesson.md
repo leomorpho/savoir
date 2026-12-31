@@ -1,17 +1,17 @@
 # A copy is not a recovery guarantee
 
-**A recovery copy must survive the failure, remain internally consistent and be usable with available keys.** Replication and backup solve different problems.
+**A recovery copy must survive the failure, be consistent and be readable.** A replica and a backup solve different problems.
 
-## How it works
+## Replica or backup
 
-A synchronous replica faithfully repeats an accidental delete. Recovering from that event requires an earlier protected version or log position. Separate administrative control and immutability can keep production compromise from destroying backups too.
+A **replica** receives each change as it happens. A **backup** keeps the data as it was at an earlier time. An operator is about to delete the orders. Watch what each copy can give back.
 
-Data files and their write-ahead log form one recovery state. Independently timed volume snapshots can capture an impossible combination. Use a supported application-consistent or coordinated procedure and prove it by restoring. Successful snapshot creation is not that proof.
+![A database holds old orders and one from today. An operator deletes them. Change the other copy between a live replica and a nightly backup.](lab:deleted)
 
-## What to check
+Even a **synchronous** replica, which confirms each write before the database answers, repeats a delete faithfully. Going back needs an earlier protected version, or a base backup plus the change log replayed up to just before the mistake. Separate admin rights and copies that cannot be altered protect backups from a break-in too.
 
-Encrypted copies are recoverable only while the required keys and key access survive. After intrusion, restore validated data onto trusted fresh hosts rather than assuming old whole-machine images are clean. Finally, health is not performance: lazily loaded snapshot blocks may make first reads slow. Include warming and representative checks in the recovery plan.
+## Consistent and readable
 
-Point-in-time recovery combines a base copy with archived transaction logs up to the desired point. Persisting a newly created or renamed file name can also require synchronizing its containing directory.
+Data files and their write-ahead log form one state. Snapshots of two volumes taken at different moments can combine into a state that never existed. Use a coordinated procedure. A snapshot that reports success proves nothing until you restore it.
 
-An uncoordinated snapshot may provide only crash-consistent state: what an abrupt power loss would leave, requiring the application’s recovery procedure.
+Encrypted copies need their keys to survive. After a break-in, restore checked data onto fresh machines. Restored disks may load blocks slowly at first, so warm them up and test.

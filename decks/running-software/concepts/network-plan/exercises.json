@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "Spare compute guarantees that another workload can start.",
-  "animation_todo": "Show tasks awaiting CPU and addresses. Change subnet capacity and CPU independently; spare CPU leaves tasks waiting until addresses become available. Toggle overlapping ranges before joining networks to expose ambiguous destinations.",
-  "exercises": [
-    {
-      "id": "network-plan-choose",
-      "type": "mcq",
-      "q": "A cluster has spare CPU but cannot assign addresses to new tasks. What addresses the limit?",
-      "options": [
-        "Larger machines",
-        "More address capacity in the workload network",
-        "Longer request timeouts"
-      ],
-      "answer": 1,
-      "why": "Every task needs an address independently of its compute needs."
-    },
-    {
-      "id": "network-plan-explain",
-      "type": "qa",
-      "q": "Two disconnected networks use the same address range. Why is this a future integration risk?",
-      "a": "Routing between them cannot distinguish two destinations with the same address. Allocate disjoint ranges or use a deliberately narrower connectivity design.",
-      "why": "Plan addresses as both unique names and a finite resource."
-    },
-    {
-      "id": "network-plan-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Check CPU capacity.",
-        "Conclude spare CPU proves tasks can start.",
-        "Check available workload addresses."
-      ],
-      "wrong": 1,
-      "why": "Spare CPU does not supply a missing workload address."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Spare compute guarantees that another workload can start.",
+ "exercises": [
+  {
+   "id": "network-plan-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "An update replaces four tasks on a subnet with only six usable addresses. The machines have spare room. How can the update finish?",
+   "a": "If all four old tasks must keep serving, the subnet needs eight addresses, so give it a larger range. If three serving tasks are enough for a while, stop an old task before starting each new one.",
+   "why": "Old and new tasks each hold an address. Spare seats add no address.",
+   "see": "Four old tasks hold four of six addresses. Choose to stop old tasks first, to use a larger subnet or to add a machine, and watch new tasks take addresses or wait."
+  },
+  {
+   "id": "network-plan-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Tasks are waiting for an address while seats are free. Which addition would not help, and why?",
+   "a": "Another machine. It adds CPU and memory, but no address to the subnet.",
+   "why": "A task needs a seat and an address, and the scarcer one decides.",
+   "see": "Six tasks want to start on two machines, with too few addresses. Choose to add nothing, a machine or addresses, and watch which tasks find one."
+  },
+  {
+   "id": "network-plan-choose",
+   "type": "mcq",
+   "q": "New tasks stay pending because the subnet has no usable address, while machines are half idle. What removes the limit?",
+   "options": [
+    "Larger machines, so each one can hold more of the pending tasks",
+    "More address capacity in the network the workloads use",
+    "A longer start timeout, so tasks can wait for an address",
+    "More machines in the same subnet, spreading the tasks out"
+   ],
+   "answer": 1,
+   "why": "Every task needs its own address. Larger or extra machines add CPU and memory, and extra machines in the same subnet may even use more addresses."
+  },
+  {
+   "id": "network-plan-explain",
+   "type": "qa",
+   "q": "Two networks that are not connected use the same address range. Why is this a risk for later?",
+   "a": "If they are ever connected, routing cannot tell apart two destinations with the same address. Use ranges that do not overlap, or connect only a single service.",
+   "why": "An address has to name one place."
+  },
+  {
+   "id": "network-plan-repair",
+   "type": "find_error",
+   "q": "A team joins two networks. One step in its reasoning is wrong. Which?",
+   "steps": [
+    "Network A uses 10.0.0.0/16 and network B uses 10.0.4.0/24.",
+    "The two prefix lengths differ, so the ranges cannot overlap.",
+    "So peering A with B will give every address one clear destination.",
+    "The team then adds routes for the peer range on both sides."
+   ],
+   "wrong": 1,
+   "why": "10.0.4.0/24 lies inside 10.0.0.0/16. A different prefix length says nothing about overlap."
+  },
+  {
+   "id": "network-plan-peak",
+   "type": "mcq",
+   "q": "A service runs 40 tasks and its updates start a full new set before stopping the old one. How many task addresses must the plan allow for, at least?",
+   "options": [
+    "40, because only 40 tasks serve traffic at any moment",
+    "41, because one spare address lets the update proceed",
+    "80, because both sets exist during the update",
+    "120, because stopped tasks keep their address for good"
+   ],
+   "answer": 2,
+   "why": "Both sets hold addresses until the old one stops. Nodes and reserved spares may need more on top."
+  }
+ ]
 }

@@ -1,15 +1,19 @@
 # Caches delay routing changes
 
-**A routing change takes effect only where cached state and existing connections let it.** A name update is intent, not proof that every client has switched.
+**A routing change takes effect only where kept answers and open connections let it.** Updating a name does not switch every client.
 
 ## How it works
 
-A shorter name-record lifetime permits earlier refresh but creates more lookup traffic and more dependence on the resolver. Applications may cache beyond that lifetime or retain connections after resolution. Even a service using fixed destination addresses may need name resolution for identity, secrets or other dependencies.
+A name points to a server, and each answer has a **lifetime**: how long a client may keep it. One client has that answer, another has a connection open. Watch whether they move.
 
-Weighted name answers can approximate a canary split, but caching and unequal client volumes prevent an exact per-request percentage. Anycast instead advertises one address from multiple locations; network route changes can redirect traffic without waiting for name caches.
+![Change Lifetime between 1 day and 1 minute. A name moves to a new server while one client keeps the old answer and one stays connected.](lab:move)
+
+A shorter lifetime helps only those who ask again, and adds lookups. Applications may also keep answers longer than allowed.
 
 ## What to check
 
-Edge caching depends on the cache key. Adding a per-user value fragments reusable objects. A shared upstream cache can collapse simultaneous edge misses before they reach the origin. Moving encrypted-connection termination inward preserves encryption farther along the path, but can remove edge caching and application inspection capabilities.
-
-Versioned asset names prevent old and new content from sharing one cache identity; a purge request may propagate slowly.
+- Weighted name answers give only a rough split between versions. **Anycast** announces one address from several places, so traffic can move without waiting for name caches.
+- An edge cache reuses a copy by its **cache key**. A per-user value in the key splits reuse.
+- A shared cache behind the edge can merge misses before they reach the origin.
+- Ending encryption further inward keeps it longer, but loses edge caching and inspection.
+- Give changed files new names. A purge can spread slowly.

@@ -1,38 +1,69 @@
 {
-  "format": "text/1",
-  "mistake": "A headline CPU or memory number directly identifies the bottleneck.",
-  "animation_todo": "Move threads across cores and sockets while changing memory limits and cache-line placement. Show remote-access delay, shared-line contention and reclaim stalls despite misleading totals.",
-  "exercises": [
-    {
-      "id": "performance-cpu-memory-choose",
-      "type": "mcq",
-      "q": "Load is high but CPU is mostly idle and tasks wait for storage. What follows?",
-      "options": [
-        "More CPU is not yet justified by load alone",
-        "Load counts only executing instructions",
-        "The machine must have a broken CPU meter"
-      ],
-      "answer": 0,
-      "why": "Some load measures include tasks blocked in uninterruptible I/O waits."
-    },
-    {
-      "id": "performance-cpu-memory-explain",
-      "type": "qa",
-      "q": "Why can two threads updating separate variables slow each other down?",
-      "a": "If the variables share a cache line, each write can force ownership transfers between cores. Separate logical variables do not guarantee independent cache traffic.",
-      "why": "Interpret each operating-system measure by what it counts and what it can reclaim."
-    },
-    {
-      "id": "performance-cpu-memory-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Observe a successful virtual-memory allocation.",
-        "Assume all later physical memory needs are guaranteed.",
-        "Touch the allocated pages under memory pressure."
-      ],
-      "wrong": 1,
-      "why": "Virtual allocation does not reserve every future physical page under all policies."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A headline CPU or memory number directly identifies the bottleneck.",
+ "exercises": [
+  {
+   "id": "performance-cpu-memory-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A two core machine shows a high load. How does where the tasks wait decide whether more cores or a faster disk will help?",
+   "a": "Tasks queued for a core are helped by more cores. Tasks waiting for the disk are helped by a faster disk, and more cores sit idle.",
+   "why": "Load counts both kinds of waiting, so the figure alone cannot say which.",
+   "see": "Tasks queue either at two CPU cores or at a disk. Choose what to add, more cores or a faster disk, and watch how long the work takes."
+  },
+  {
+   "id": "performance-cpu-memory-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a machine show a high load while its CPU cores are idle?",
+   "a": "Many tasks are stuck in uninterruptible waits, usually for a disk. Many systems count them in the load although they use no CPU.",
+   "why": "Load is a count of tasks, not a measure of CPU use.",
+   "see": "Tasks on a two core machine wait for the CPU, the network or the disk. Choose what they wait for so that the load is high and the cores are idle."
+  },
+  {
+   "id": "performance-cpu-memory-choose",
+   "type": "mcq",
+   "q": "A service's memory reading is close to its limit. Much of it is file cache for files it read once. What can you say?",
+   "options": [
+    "It will be killed soon, since the reading is near the limit",
+    "It leaks memory, since old files are still being counted",
+    "It is safe, since file cache is never counted against limits",
+    "Much may be reclaimable, so check for stalls before acting"
+   ],
+   "answer": 3,
+   "why": "Cache counts in the total but can often be taken back. Memory pressure shows whether taking it back hurts."
+  },
+  {
+   "id": "performance-cpu-memory-explain",
+   "type": "qa",
+   "q": "Why can two threads that update two separate variables slow each other down?",
+   "a": "If the variables sit on the same cache line, each write takes the line away from the other core, although the threads share no data.",
+   "why": "The hardware moves whole cache lines, not single variables."
+  },
+  {
+   "id": "performance-cpu-memory-repair",
+   "type": "find_error",
+   "q": "One step in this reasoning is wrong. Which?",
+   "steps": [
+    "A process asks for 2 GB of memory and the call succeeds.",
+    "So 2 GB of physical memory is now set aside for it.",
+    "Later it writes to the pages while the machine is short of memory."
+   ],
+   "wrong": 1,
+   "why": "On many systems a successful call only reserves addresses. Physical pages are given out when first touched."
+  },
+  {
+   "id": "performance-cpu-memory-quota",
+   "type": "mcq",
+   "q": "A service has a hard CPU quota. The machine's other cores are idle, yet its requests slow down at busy moments. Why?",
+   "options": [
+    "It used its quota for the period and is paused",
+    "Idle cores are reserved for the operating system",
+    "A low share stops it from using the idle cores",
+    "Load is too low for the scheduler to start it"
+   ],
+   "answer": 0,
+   "why": "A hard quota caps CPU time per period even when cores are free. Shares only matter under contention."
+  }
+ ]
 }

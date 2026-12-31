@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "A discount is savings even when the purchased capacity goes unused.",
-  "animation_todo": "Plot steady demand and bursts against purchased commitments. Change committed baseline and machine memory; show unused paid capacity or memory failures after CPU-only downsizing.",
-  "exercises": [
-    {
-      "id": "commitments-choose",
-      "type": "mcq",
-      "q": "A team commits to more hourly usage than it normally needs. Why can its bill rise despite the discount?",
-      "options": [
-        "It pays for unused committed demand",
-        "Discounts prevent idle resources",
-        "Usage automatically expands to match the commitment"
-      ],
-      "answer": 0,
-      "why": "A lower rate does not cancel a payment obligation for unused capacity."
-    },
-    {
-      "id": "commitments-explain",
-      "type": "qa",
-      "q": "CPU is usually low but memory is close to its limit. Why is CPU alone an unsafe right-sizing guide?",
-      "a": "A smaller instance may have too little memory, causing reclaim, latency or termination even though its CPU would suffice.",
-      "why": "Commit only to demand you can keep using."
-    },
-    {
-      "id": "commitments-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Buy a large commitment.",
-        "Discover idle resources and remove them.",
-        "Assume all removed usage still produces the expected commitment savings."
-      ],
-      "wrong": 2,
-      "why": "Unused committed usage remains an obligation after the resources disappear."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A discount is savings even when the purchased capacity goes unused.",
+ "exercises": [
+  {
+   "id": "commitments-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Committed machines cost half as much but are paid every hour. How many should you commit to?",
+   "a": "As many as you expect to keep busy all the time. Rent the peaks, and commit to nothing that will soon go away.",
+   "why": "Unused committed capacity is still paid.",
+   "see": "Rows show night, noon and evening. Choose to commit no machine, one or five, and watch which committed places stand empty and how the coins pile up."
+  },
+  {
+   "id": "commitments-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can taking a discount make the bill higher than paying the full price?",
+   "a": "Commit to more than you keep using. The idle committed capacity costs more than the discount saves.",
+   "why": "A lower rate does not cancel the promise to pay.",
+   "see": "Rows show night, noon and evening, and coins show the bill. Choose either the number of committed machines or how busy the day is, and compare with renting everything."
+  },
+  {
+   "id": "commitments-choose",
+   "type": "mcq",
+   "q": "A team commits to more hourly usage than it normally needs. Why can its bill rise despite the discount?",
+   "options": [
+    "It pays for the committed hours that it leaves unused",
+    "The discount only starts once usage passes the commitment",
+    "Unused hours are billed again at the full on-demand price",
+    "The discount is lost on every hour after the first peak"
+   ],
+   "answer": 0,
+   "why": "The commitment is owed whether used or not. Unused hours earn nothing back."
+  },
+  {
+   "id": "commitments-explain",
+   "type": "qa",
+   "q": "CPU is usually low but memory is close to its limit. Why is CPU alone an unsafe guide for right-sizing?",
+   "a": "A smaller machine may have too little memory, causing reclaim work, delay or killed processes although its CPU would do.",
+   "why": "Size for every resource the work needs."
+  },
+  {
+   "id": "commitments-repair",
+   "type": "find_error",
+   "q": "A team wants to cut a large bill. One step is wrong. Which?",
+   "steps": [
+    "It buys a three year commitment sized to last month's usage.",
+    "It then finds many idle machines and removes them.",
+    "It expects to save the discount and also the cost of those machines.",
+    "It checks how much of the commitment is used each month."
+   ],
+   "wrong": 2,
+   "why": "The commitment still has to be paid after the machines are gone. Remove waste before committing."
+  },
+  {
+   "id": "commitments-measure",
+   "type": "mcq",
+   "q": "A commitment is used completely every hour, yet most of the usage is still billed at full price. What does this show?",
+   "options": [
+    "Low utilization and high coverage, so commit less",
+    "Low utilization and low coverage, so change machines",
+    "High utilization and high coverage, so nothing to gain",
+    "High utilization and low coverage, so more may pay off"
+   ],
+   "answer": 3,
+   "why": "Utilization says the promise is used. Coverage says how much usage has a promise. Commit more only if that usage is steady."
+  }
+ ]
 }

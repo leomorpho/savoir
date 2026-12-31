@@ -1,6 +1,6 @@
 # Running Software
 
-Twenty-eight concepts about operating software: networks, capacity, delivery, cost, observability, recovery, performance and fleets. Each text-only card has a short lesson and three rotating exercises. Questions test lasting ideas rather than product settings.
+Twenty-eight concepts about operating software: networks, capacity, delivery, cost, observability, recovery, performance and fleets. Each card has a short lesson with a diagram you can step through, two hands-on exercises and four text exercises.
 
 | Concept | Common mistake |
 |---|---|
@@ -32,5 +32,3 @@ Twenty-eight concepts about operating software: networks, capacity, delivery, co
 | [Safety depends on feedback and margins](concepts/adaptive-safety/lesson.md) | If each component meets its specification, the overall operation must be safe. |
 | [Offline behavior is a contract](concepts/edge-autonomy/lesson.md) | A device may safely perform any previously authorized action while disconnected. |
 | [Intent needs fresh confirmation](concepts/fleet-state/lesson.md) | A requested device change or authenticated device response proves healthy execution. |
-
-Models can be added later without changing concept or exercise identities.

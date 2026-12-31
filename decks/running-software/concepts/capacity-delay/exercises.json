@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "Autoscaling immediately supplies capacity and CPU is always its best signal.",
-  "animation_todo": "Raise arrivals into a worker queue. Change provisioning delay, worker count and downstream connection cap; show backlog age rise before capacity arrives or the downstream pool exhausts.",
-  "exercises": [
-    {
-      "id": "capacity-delay-choose",
-      "type": "mcq",
-      "q": "Queue age grows while workers spend most of their time awaiting storage. What does low CPU prove?",
-      "options": [
-        "There is no capacity problem",
-        "Only that CPU is not busy; another limit may dominate",
-        "All jobs should be dropped"
-      ],
-      "answer": 1,
-      "why": "Waiting work consumes concurrency without necessarily consuming CPU."
-    },
-    {
-      "id": "capacity-delay-explain",
-      "type": "qa",
-      "q": "Why can a fast autoscaler still fail during a sudden burst?",
-      "a": "Observing the burst, making a decision, starting instances and reaching readiness all delay useful capacity. Headroom and admission limits cover that gap.",
-      "why": "Scale from the resource that limits completed work, allowing for the full delay before capacity becomes useful."
-    },
-    {
-      "id": "capacity-delay-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Increase frontend replicas.",
-        "Each opens its own database pool.",
-        "Assume database connection demand is unchanged."
-      ],
-      "wrong": 2,
-      "why": "Each new pool increases the potential total number of downstream connections."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Autoscaling immediately supplies capacity and CPU is always its best signal.",
+ "exercises": [
+  {
+   "id": "capacity-delay-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A sudden rush hits a service whose new instances take minutes to get ready. What can you do, and what does each option cost?",
+   "a": "Keep spare capacity, which serves the rush but is paid while idle, or limit what is let in, which refuses some work but keeps waits short.",
+   "why": "Capacity that is started during the burst arrives too late for part of it.",
+   "see": "Six customers rush a counter and a new worker needs time to get ready. The question says what the owner accepts. Choose the plan and watch the line."
+  },
+  {
+   "id": "capacity-delay-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a service that does add capacity still lose customers, and what does keeping capacity ready cost?",
+   "a": "A worker started when the line appears is ready only after some customers have left. A spare worker avoids that but is paid when nothing happens.",
+   "why": "There is a delay between noticing load and being able to serve it.",
+   "see": "Six customers rush a counter. Change whether a worker is started when the line grows, is always there, or nobody is added and the door is limited."
+  },
+  {
+   "id": "capacity-delay-choose",
+   "type": "mcq",
+   "q": "Queue age grows while workers spend most of their time awaiting storage. What does low CPU prove?",
+   "options": [
+    "There is spare capacity, so the queue will soon clear",
+    "Only that CPU is not busy; another limit may dominate",
+    "The workers are sized too large for the jobs they get",
+    "Adding copies will not help, whatever the limit may be"
+   ],
+   "answer": 1,
+   "why": "Waiting work takes up concurrency without using CPU. Whether more copies help depends on what the limit is."
+  },
+  {
+   "id": "capacity-delay-explain",
+   "type": "qa",
+   "q": "Why can a fast autoscaler still fail during a sudden burst?",
+   "a": "Observing the burst, making a decision, starting instances and reaching readiness all delay useful capacity. Headroom and admission limits cover that gap.",
+   "why": "Scale from the resource that limits completed work, allowing for the full delay before capacity becomes useful."
+  },
+  {
+   "id": "capacity-delay-repair",
+   "type": "find_error",
+   "q": "A slow web tier is scaled out. Which step is wrong?",
+   "steps": [
+    "Raise the number of frontend copies",
+    "Each new copy opens its own database pool",
+    "The database sees as many connections as before",
+    "Check the database limit before raising the maximum"
+   ],
+   "wrong": 2,
+   "why": "Each new pool adds to the total number of connections the database must hold."
+  },
+  {
+   "id": "capacity-delay-signal",
+   "type": "mcq",
+   "q": "Jobs in a queue differ a lot in size. Which signal best shows that workers are falling behind?",
+   "options": [
+    "The number of jobs that are waiting in the queue",
+    "The average CPU use across all of the workers",
+    "The number of jobs that arrived in the last minute",
+    "The age of the oldest job that is still waiting"
+   ],
+   "answer": 3,
+   "why": "A short queue of large jobs can be far behind. Age shows how long work really waits."
+  }
+ ]
 }

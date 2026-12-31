@@ -1,38 +1,69 @@
 {
-  "format": "text/1",
-  "mistake": "A synchronous replica or a successful snapshot proves recoverability.",
-  "animation_todo": "Create a backup while data and log volumes change. Toggle coordinated capture, protected history and key availability; show valid restores, copied deletes and unreadable encrypted copies.",
-  "exercises": [
-    {
-      "id": "recovery-copies-choose",
-      "type": "mcq",
-      "q": "An operator deletes data and the synchronous replica immediately matches. What protection was absent?",
-      "options": [
-        "An earlier protected recovery point",
-        "A faster replication link",
-        "A larger connection pool"
-      ],
-      "answer": 0,
-      "why": "Replication preserves current state, including destructive mistakes."
-    },
-    {
-      "id": "recovery-copies-explain",
-      "type": "qa",
-      "q": "All backups use one encryption key that is destroyed. What does the number of backup copies change?",
-      "a": "It does not restore decryptability. Key availability and independent recovery access limit every encrypted copy.",
-      "why": "A recovery copy must survive the failure, remain internally consistent and be usable with available keys."
-    },
-    {
-      "id": "recovery-copies-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Snapshot data and log volumes independently while writes continue.",
-        "Observe both snapshots completed.",
-        "Conclude their combined database state must be recoverable."
-      ],
-      "wrong": 2,
-      "why": "Independent snapshots can capture data and log states that never formed a valid recovery point."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A synchronous replica or a successful snapshot proves recoverability.",
+ "exercises": [
+  {
+   "id": "recovery-copies-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Which protects against an operator deleting the orders, and which against losing the database machine without losing today's orders: a live replica or a nightly backup?",
+   "a": "The backup protects against the delete, because it holds an earlier state. The live replica protects against the lost machine, because it has every order up to the failure.",
+   "why": "A replica follows the present. A backup remembers the past.",
+   "see": "A database with old orders and one from today. Each round names an accident. Choose the other copy, a live replica or a nightly backup, and watch what comes back."
+  },
+  {
+   "id": "recovery-copies-break",
+   "type": "qa",
+   "task": "break",
+   "q": "What single accident leaves a live replica useless, and what leaves a locked nightly backup useless?",
+   "a": "A bad delete, which the replica copies. Losing the key, without which the backup cannot be read.",
+   "why": "Each copy depends on something: the replica on correct changes, the backup on its key.",
+   "see": "A database has one other copy. Choose the event, machine dies, bad delete or dies with the key lost, that makes the old orders impossible to recover."
+  },
+  {
+   "id": "recovery-copies-choose",
+   "type": "mcq",
+   "q": "A script wrongly overwrote prices at 14:05. The database has a synchronous replica, last night's backup and an archive of the change log. How do you lose the least?",
+   "options": [
+    "Switch to the replica, which confirmed every write",
+    "Restore last night's backup and reopen the shop",
+    "Restore the backup and replay the log to 14:04",
+    "Restore the backup and replay the whole log"
+   ],
+   "answer": 2,
+   "why": "The replica has the bad prices, the backup alone loses the morning, and the whole log repeats the mistake."
+  },
+  {
+   "id": "recovery-copies-explain",
+   "type": "qa",
+   "q": "Every backup is encrypted with one key, and that key is destroyed. There are five copies of the backups. What can be recovered?",
+   "a": "Nothing from them. More copies of unreadable data do not help. The key needs its own independent way to survive.",
+   "why": "A recovery copy is only as available as the key that opens it."
+  },
+  {
+   "id": "recovery-copies-repair",
+   "type": "find_error",
+   "q": "One step in this reasoning is wrong. Which?",
+   "steps": [
+    "The data volume is snapshotted at 02:00 while orders are written.",
+    "The log volume is snapshotted separately at 02:07, and both report success.",
+    "So the two together are sure to restore to a working database."
+   ],
+   "wrong": 2,
+   "why": "Two moments can give a pair of files that never existed together. Only a coordinated capture and a test restore show it works."
+  },
+  {
+   "id": "recovery-copies-proof",
+   "type": "mcq",
+   "q": "Which gives the best evidence that the backups can bring the service back?",
+   "options": [
+    "Every backup job has reported success for a year",
+    "A restore onto a fresh machine that then served a test",
+    "The backup files have the same size as the database",
+    "A checksum of each file matches after it is stored"
+   ],
+   "answer": 1,
+   "why": "Only a restore exercises keys, consistency, the procedure and the service together."
+  }
+ ]
 }

@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "Low utilization or a lower unit price guarantees a lower total bill.",
-  "animation_todo": "Compare resource timelines and billing meters. Change allocated hours, cold-object count and transfer path; show charges continuing while idle and transition costs offsetting storage savings.",
-  "exercises": [
-    {
-      "id": "cost-units-choose",
-      "type": "mcq",
-      "q": "A development machine is idle overnight but remains allocated. What most directly cuts its allocated-time charge?",
-      "options": [
-        "Stop it during unused periods where safe",
-        "Reduce its request count to zero while it keeps running",
-        "Add more monitoring labels"
-      ],
-      "answer": 0,
-      "why": "Allocated-time billing continues while an idle resource remains allocated."
-    },
-    {
-      "id": "cost-units-explain",
-      "type": "qa",
-      "q": "Why might moving millions of tiny objects to cold storage increase cost?",
-      "a": "Transition requests, per-object overhead, minimum retention and later retrieval charges may outweigh the saved capacity charge.",
-      "why": "Trace the quantity charged before changing the resource."
-    },
-    {
-      "id": "cost-units-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Observe a lower price per stored byte.",
-        "Ignore transition and retrieval charges.",
-        "Estimate the total storage bill."
-      ],
-      "wrong": 1,
-      "why": "The total bill includes transition operations and retrieval, not just capacity."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Low utilization or a lower unit price guarantees a lower total bill.",
+ "exercises": [
+  {
+   "id": "cost-units-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Cold storage has lower rent but charges per file moved and per read. When do you move files there, and how?",
+   "a": "Move a few big files that are rarely read as they are. Pack many tiny ones together first. Leave files that are read often where they are.",
+   "why": "Fees follow the number of files and reads, not the bytes.",
+   "see": "Files sit on a hot shelf. Choose to leave them, move each one, or pack them first. Each round names the files and how often they are read. Watch coins pile up on the new bill."
+  },
+  {
+   "id": "cost-units-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can moving data to a shelf with a third of the rent raise the bill?",
+   "a": "Each moved file and each read back adds a fee. Many tiny files, or frequent reads, can cost more than the rent saved.",
+   "why": "A lower unit price covers only one of the units charged.",
+   "see": "Files are moved to cold storage. Choose either how many files hold the data or how often they are read back. Compare the new bill with the old one."
+  },
+  {
+   "id": "cost-units-choose",
+   "type": "mcq",
+   "q": "A development machine does nothing overnight but stays allocated. What most directly cuts its allocated-time charge?",
+   "options": [
+    "Stop it outside working hours, where that is safe",
+    "Send it no requests overnight while it stays on",
+    "Move its programs to a faster processor type",
+    "Lower the priority of its programs overnight"
+   ],
+   "answer": 0,
+   "why": "Allocated time is billed whether or not the machine does work. Only giving it back stops that charge."
+  },
+  {
+   "id": "cost-units-explain",
+   "type": "qa",
+   "q": "Why might moving millions of tiny objects to cold storage increase cost?",
+   "a": "Move requests, extra space per object, a minimum time kept and later reading fees can outweigh the saved rent.",
+   "why": "Count what is charged before changing the resource."
+  },
+  {
+   "id": "cost-units-repair",
+   "type": "find_error",
+   "q": "A team estimates the saving from colder storage. One step is wrong. Which?",
+   "steps": [
+    "It notes the lower price per stored byte.",
+    "It multiplies both prices by the number of bytes it holds.",
+    "It takes the difference as the monthly saving to expect.",
+    "It plans to check the first invoice after the move."
+   ],
+   "wrong": 2,
+   "why": "The difference leaves out move requests, extra space per object, minimum time kept and reading fees."
+  },
+  {
+   "id": "cost-units-unit",
+   "type": "mcq",
+   "q": "A service's monthly bill rose by half while its requests doubled. What is the soundest reading?",
+   "options": [
+    "It became less efficient, since the total bill went up",
+    "It became more efficient, since each request costs less",
+    "Nothing can be said until the bill stops changing",
+    "The price of every unit must have risen by half"
+   ],
+   "answer": 1,
+   "why": "Cost per request fell by a quarter. Compare cost per finished piece of work, not only the total."
+  }
+ ]
 }

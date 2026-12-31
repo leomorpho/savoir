@@ -1,15 +1,19 @@
 # A bill follows its charging units
 
-**Trace the quantity charged before changing the resource.** A bill follows allocated time, executions, bytes, operations or commitments; useful work is a separate measurement.
+**Find the quantity that is charged before you change a resource.** A lower price per byte can still mean a higher total.
 
 ## How it works
 
-An idle allocated machine can still incur its full compute charge. Scheduling a development resource off during unused hours may save more than tuning code. Function charges often combine invocation count and allocated memory-time, so a faster run can offset a larger memory allocation. Verify rounding and other charges when estimating actual bills.
+Cold storage has a low rent, but charges for each file moved into it. The same data can be two big files or eight tiny ones. Watch the two bills.
 
-Storage charges include retained bytes, requests and retrieval, not merely capacity. Cold tiers can add minimum retention, object overhead and transition charges. Moving many small objects may cost more than leaving them hot. Network routing can incur transfer and processing charges across zones, regions and internet paths.
+![Change the files between two big ones and eight tiny ones. Both are moved to cold storage, and each move adds a coin to the new bill.](lab:fees)
+
+Cold storage can also charge for reading back, for a minimum time kept and for extra space per file.
 
 ## What to check
 
-At steady high volume, reserved throughput or an always-on worker can spread fixed cost over more work. Compare full cost per successful business unit, including failures, storage, telemetry and transfer. A rising total bill can coexist with falling cost per request.
-
-Provisioned storage capacity and performance can be charged even when unused. Retained historical object versions continue consuming billable storage until explicitly expired.
+- An idle machine that stays allocated still bills its full time. Stopping it when unused may save more than faster code.
+- Functions usually charge per call and for memory multiplied by time, so more memory with a shorter run can cost the same.
+- Traffic between zones, regions and the internet can be charged.
+- Unused disk size, unused speed and old file versions are billed until removed.
+- Compare the whole cost per finished piece of work. A total bill can rise while the cost per request falls.

@@ -1,38 +1,69 @@
 {
-  "format": "text/1",
-  "mistake": "If each component meets its specification, the overall operation must be safe.",
-  "animation_todo": "Show a controller acting from delayed feedback while workers compensate for a weakened defense. Change feedback delay, safety margin and authority; show locally valid actions causing an unsafe interaction.",
-  "exercises": [
-    {
-      "id": "adaptive-safety-choose",
-      "type": "mcq",
-      "q": "Every component followed its specification, but a controller used stale feedback and caused harm. What deserves analysis?",
-      "options": [
-        "The control model and interaction constraints",
-        "Only which person to punish",
-        "Only component replacement intervals"
-      ],
-      "answer": 0,
-      "why": "Correct local behavior can combine into an unsafe system action."
-    },
-    {
-      "id": "adaptive-safety-explain",
-      "type": "qa",
-      "q": "How can a known defect become accepted without an explicit decision?",
-      "a": "Repeated uneventful operation makes the deviation seem normal, while compensating work and shrinking margins become less visible.",
-      "why": "Safety depends on interactions, feedback and operating margins as well as component correctness."
-    },
-    {
-      "id": "adaptive-safety-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Notice workers repeatedly compensate for a weak defense.",
-        "Treat continued success as proof the defense is adequate.",
-        "Reduce the remaining safety margin."
-      ],
-      "wrong": 1,
-      "why": "Compensating work can hide a degraded defense while margins erode."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "If each component meets its specification, the overall operation must be safe.",
+ "exercises": [
+  {
+   "id": "adaptive-safety-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A person fills a tank until the gauge shows the line. How big should each pour be?",
+   "a": "It depends on how old the reading is. With a late gauge, pour small amounts. With a fresh gauge, large pours are safe and faster.",
+   "why": "A late reading causes one extra pour. Its size decides whether it fits in the spare room.",
+   "see": "A person fills a tank from a gauge that is fresh or one pour old, as the round says. Change Each pour and watch the tank against the stop line and the rim."
+  },
+  {
+   "id": "adaptive-safety-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A sensor, an operator and a valve each follow their rule exactly. How can the tank still overflow?",
+   "a": "The reading is old and each pour is large, so the operator keeps pouring after the line is already reached.",
+   "why": "The harm comes from how the parts work together: delay plus step size, with no broken part.",
+   "see": "A person fills a tank from a gauge. Change Gauge between up to date and one pour old, and Each pour between 1 and 2 cups, to find the overflow."
+  },
+  {
+   "id": "adaptive-safety-choose",
+   "type": "mcq",
+   "q": "Each component met its specification, but a controller acted on stale feedback and caused harm. What should the analysis examine?",
+   "options": [
+    "Which component should be given a stricter specification",
+    "Which operator should have noticed the problem sooner",
+    "What the controller knew and what it was allowed to do",
+    "How often each component is replaced before it wears out"
+   ],
+   "answer": 2,
+   "why": "No component failed. The problem is in the control loop: what the controller knew and what it was allowed to do."
+  },
+  {
+   "id": "adaptive-safety-explain",
+   "type": "qa",
+   "q": "How can a known defect become accepted without anyone deciding to accept it?",
+   "a": "Work goes on without incident while people make up for the defect, so the workaround starts to feel normal and the shrinking margin goes unnoticed.",
+   "why": "Each quiet day looks like proof that the defect is harmless."
+  },
+  {
+   "id": "adaptive-safety-repair",
+   "type": "find_error",
+   "q": "A pump's safety switch is broken, so staff check the tank by hand. One step is wrong. Which?",
+   "steps": [
+    "The team sees that staff now watch the tank level every hour.",
+    "After months without a spill, the team decides the broken switch does not matter.",
+    "The team then plans one less person on each shift."
+   ],
+   "wrong": 1,
+   "why": "The months were quiet because people did the switch's job. Success hid the missing defence."
+  },
+  {
+   "id": "adaptive-safety-mode",
+   "type": "mcq",
+   "q": "An autopilot silently switches to another mode, and the pilot acts as if the old mode were on. What reduces this kind of surprise most?",
+   "options": [
+    "Make each mode follow its specification more precisely",
+    "Show the current mode and its limits clearly to the pilot",
+    "Add a second copy of the autopilot that runs the same code",
+    "Ask pilots to report every surprise after the flight"
+   ],
+   "answer": 1,
+   "why": "The automation worked as specified. The pilot's picture of it was wrong, so make its state visible."
+  }
+ ]
 }

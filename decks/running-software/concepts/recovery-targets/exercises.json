@@ -1,38 +1,69 @@
 {
-  "format": "text/1",
-  "mistake": "A recovery label or replica count determines recovery time and data loss.",
-  "animation_todo": "Choose backup restore, minimal standby or warm standby. Change dependency recovery time and replication lag; show the complete service crossing time and data-loss targets.",
-  "exercises": [
-    {
-      "id": "recovery-targets-choose",
-      "type": "mcq",
-      "q": "A service must recover within an hour, but a required dependency takes two hours. Is its target credible?",
-      "options": [
-        "No, unless the dependency is bypassed or recovers sooner",
-        "Yes if its own binary starts quickly",
-        "Yes because both have backups"
-      ],
-      "answer": 0,
-      "why": "The full dependency path limits service recovery."
-    },
-    {
-      "id": "recovery-targets-explain",
-      "type": "qa",
-      "q": "Why does active-active cost more engineering effort than merely maintaining two stacks?",
-      "a": "Concurrent writes and failover require explicit data consistency, conflict resolution and authority rules across sites.",
-      "why": "Set recovery targets for the whole user path and verify the work needed to meet them."
-    },
-    {
-      "id": "recovery-targets-repair",
-      "type": "find_error",
-      "q": "One step in this reasoning is wrong. Which?",
-      "steps": [
-        "Fail over to a recovery site.",
-        "Let its data diverge from the original.",
-        "Send writes back to the original immediately without reconciliation."
-      ],
-      "wrong": 2,
-      "why": "Writes require an authoritative state and controlled reconciliation before failback."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A recovery label or replica count determines recovery time and data loss.",
+ "exercises": [
+  {
+   "id": "recovery-targets-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Login, database and app must be recovered one after another within an hour. One of them takes an hour from cold. Which one is worth keeping as a warm standby?",
+   "a": "The slow one. A standby for a quick part leaves the hour-long restore on the path, so the target is still missed.",
+   "why": "The recovery time is the sum of the whole chain, and the slow part dominates it.",
+   "see": "Login, database and app return in order, shown as tiles of ten minutes with a 60 minute flag. Choose the one part to keep warm."
+  },
+  {
+   "id": "recovery-targets-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Two of three dependent parts are kept warm. Can recovery still miss an hour's target?",
+   "a": "Yes. If the part left cold takes an hour by itself, the target is missed however ready the other two are.",
+   "why": "Counting warm parts says nothing about the time of the cold one.",
+   "see": "Login, database and app return in order. Two are warm and one takes an hour when cold. Choose which part to leave cold and watch the time."
+  },
+  {
+   "id": "recovery-targets-choose",
+   "type": "mcq",
+   "q": "A service must be back within one hour. It cannot start without a key service that takes two hours to restore. What is true?",
+   "options": [
+    "The target holds if the service itself starts in minutes",
+    "The target holds if both have recent, tested backups",
+    "The target fails unless the key service returns sooner",
+    "The target holds if the two restores start together"
+   ],
+   "answer": 2,
+   "why": "The service waits for its dependency. Starting both together still leaves it waiting two hours."
+  },
+  {
+   "id": "recovery-targets-explain",
+   "type": "qa",
+   "q": "Why does active-active take more engineering than simply running two copies of the service?",
+   "a": "Both sites accept writes, so there must be rules for keeping data consistent, settling conflicts and deciding which site has authority during a failure.",
+   "why": "Two running stacks are easy compared with two sets of data that both change."
+  },
+  {
+   "id": "recovery-targets-repair",
+   "type": "find_error",
+   "q": "One step in this reasoning is wrong. Which?",
+   "steps": [
+    "The first site failed and the recovery site has taken orders for a day.",
+    "The first site is repaired and its servers pass their health checks.",
+    "So traffic can go straight back to it."
+   ],
+   "wrong": 2,
+   "why": "The first site does not have the new orders. Copy them back and check before moving the writes."
+  },
+  {
+   "id": "recovery-targets-point",
+   "type": "mcq",
+   "q": "A warm standby can take over in two minutes. Its database is filled from a copy taken every night. The main site is destroyed at 5 pm. What is lost?",
+   "options": [
+    "Two minutes of orders, the time taken to switch",
+    "Nothing, because the standby was already warm",
+    "All orders, because a nightly copy cannot be used",
+    "Every order taken since the last nightly copy"
+   ],
+   "answer": 3,
+   "why": "Readiness of the standby sets the downtime. How recent its data is sets the loss."
+  }
+ ]
 }
