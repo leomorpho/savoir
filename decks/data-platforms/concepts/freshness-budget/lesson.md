@@ -4,10 +4,18 @@
 
 ## One deadline, one batch
 
-A batch processes a bounded set together. For a statement due each morning, take the previous day’s sales, reconcile corrections and publish once. A failed batch can run again against the same inputs. Another design keeps one stream calculation and replays retained events through it to rebuild a result.
+A batch processes a bounded set together. A manager picks the staff at dawn from yesterday's orders. Watch what each extra run changes for that choice.
+
+![Change Runs between Nightly, Hourly and Live. A job puts its result on a desk, each run costs a coin, and a manager comes for it at dawn.](lab:staff)
+
+One checked run before dawn is enough. More runs cost more, and a failed batch can simply run again on the same inputs.
 
 ## A continuous decision
 
-A warning that must reach a driver before the next turn needs a stream, which processes events as they arrive. It must keep track of partial results and recover after interruptions.
+Now a road is blocked and a driver is close to the last turn off. Watch when the warning can reach the driver.
 
-Some teams run both a quick estimate and a later rebuild. If each path implements its own refund rules, yesterday’s estimate can disagree with the final total even on identical inputs. Share the rule and compare both paths on recorded events.
+![Change Runs between Nightly, Hourly and Live. A driver reaches the desk for a warning after only minutes.](lab:driver)
+
+This needs a stream, which processes events as they arrive. It must keep partial results and recover after interruptions.
+
+Some teams run a quick estimate and a later rebuild. If each path has its own refund rules, the two can disagree on identical inputs. Share the rule and compare both paths on recorded events.

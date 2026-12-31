@@ -1,33 +1,64 @@
 {
-  "format": "text/1",
-  "mistake": "A value in a warehouse is available wherever someone makes a decision.",
-  "animation_todo": "Send two versions of a score to a support tool, repeat one delivery and reverse their order.",
-  "exercises": [
-    {
-      "type": "mcq",
-      "q": "Two customers share a name. How should the score job pick the right ticket account?",
-      "options": [
-        "Update the account most recently opened",
-        "Use a verified customer identifier shared by both systems",
-        "Copy the score to both accounts"
-      ],
-      "answer": 1,
-      "why": "Activity and display names do not establish identity.",
-      "id": "return-results-1"
-    },
-    {
-      "type": "qa",
-      "q": "A delayed Monday score arrives after Tuesday’s. Which should be shown?",
-      "a": "Keep Tuesday’s score. Compare calculation versions before writing rather than trusting arrival order.",
-      "id": "return-results-2",
-      "why": "Network delays can change delivery order without changing the age of a prediction."
-    },
-    {
-      "type": "qa",
-      "q": "A job retries after losing its connection during an update. How can it avoid duplicate notes?",
-      "a": "Update a dedicated score field by customer and version instead of appending a note on every attempt.",
-      "id": "return-results-3",
-      "why": "Writing the same value to the same field twice leaves the same state."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A value in a warehouse is available wherever someone makes a decision.",
+ "exercises": [
+  {
+   "id": "return-results-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A warehouse scores a customer twice, and the older copy is delayed. How should a job get the right score to the support agent?",
+   "a": "Copy the score into the tool the agent uses, and write it only if it was calculated later than the one already there.",
+   "why": "The agent does not work in the warehouse, and copies can arrive out of order.",
+   "see": "Monday's and Tuesday's scores wait in a warehouse, and Monday's copy is slow. Choose what the job does with them, then watch which score the support agent sees."
+  },
+  {
+   "id": "return-results-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a support agent end up with an old score, or with none, although the warehouse has the newest one?",
+   "a": "A job that writes every copy lets a late old one replace the newer score. If nothing copies the score out, the agent has none.",
+   "why": "Arrival order is not calculation order, and a stored result is not a delivered one.",
+   "see": "Each round asks for one failure. Change what the job does with Monday's and Tuesday's scores and watch what the support agent sees on the desk when a customer calls."
+  },
+  {
+   "id": "return-results-1",
+   "type": "mcq",
+   "q": "Two customers share a name. How should the score job pick the right ticket account?",
+   "options": [
+    "Pick the account with that name that was opened most recently",
+    "Use a verified customer identifier that both systems share",
+    "Copy the score to every account that carries that name",
+    "Pick the account whose name and city both match the record"
+   ],
+   "answer": 1,
+   "why": "Activity, names and cities can match the wrong person. Only a shared identifier establishes who is who."
+  },
+  {
+   "id": "return-results-2",
+   "type": "qa",
+   "q": "A delayed Monday score arrives after Tuesday’s. Which should be shown?",
+   "a": "Keep Tuesday’s score. Compare calculation times before writing rather than trusting arrival order.",
+   "why": "Network delays can change delivery order without changing the age of a prediction."
+  },
+  {
+   "id": "return-results-3",
+   "type": "qa",
+   "q": "A job retries after losing its connection during an update. How can it avoid duplicate notes?",
+   "a": "Update a dedicated score field by customer and version instead of appending a note on every attempt.",
+   "why": "Writing the same value to the same field twice leaves the same state."
+  },
+  {
+   "id": "return-results-4",
+   "type": "mcq",
+   "q": "A nightly job copies scores into the ticket tool. What should an agent be able to see besides the score?",
+   "options": [
+    "The time at which the agent's ticket screen was last reloaded",
+    "The time at which the job last tried to connect to the tool",
+    "The number of scores the job copied during its last run",
+    "The time at which this customer's score was calculated"
+   ],
+   "answer": 3,
+   "why": "A score can be days old even after a successful run. The calculation time tells the agent its age."
+  }
+ ]
 }

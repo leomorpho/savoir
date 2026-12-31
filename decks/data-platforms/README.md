@@ -1,6 +1,6 @@
 # Data Platforms
 
-Seven cards follow a sale from checkout to a report and back into a support tool. Each has a lesson and three text exercises.
+Seven cards follow a sale from checkout to a report and back into a support tool. Each has a lesson with a picture to step through, two hands-on exercises and four ordinary ones.
 
 | Lesson | Common mistake |
 |---|---|

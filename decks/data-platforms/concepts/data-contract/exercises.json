@@ -1,33 +1,64 @@
 {
-  "format": "text/1",
-  "mistake": "A change is safe if the producer can still write its own records.",
-  "animation_todo": "Change a field name or unit and compare a producer-only check with a consumer contract check.",
-  "exercises": [
-    {
-      "type": "mcq",
-      "q": "A field stays numeric but switches from dollars to cents. Which check exposes the change?",
-      "options": [
-        "Compare a known sale with its expected value in dollars",
-        "Confirm the field is numeric",
-        "Count the number of records"
-      ],
-      "answer": 0,
-      "why": "Both versions pass a numeric check and have the same record count.",
-      "id": "data-contract-1"
-    },
-    {
-      "type": "qa",
-      "q": "What makes a rename risky even if the service that writes the records works?",
-      "a": "A downstream reader may still ask for the old field and fail or quietly substitute a default.",
-      "id": "data-contract-2",
-      "why": "The producer and consumer can be released at different times."
-    },
-    {
-      "type": "qa",
-      "q": "When can the old field be removed during a migration?",
-      "a": "After readers have switched, the replacement has been checked and usage confirms the old field is no longer needed.",
-      "id": "data-contract-3",
-      "why": "A working new field does not show that old readers have migrated."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A change is safe if the producer can still write its own records.",
+ "exercises": [
+  {
+   "id": "data-contract-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Checkout wants to change a field that a report reads. How can it ship the change without giving the report a wrong total?",
+   "a": "Add the new field beside the old one, so readers keep working, and check the new field on a sale with a known result before readers move to it.",
+   "why": "Keeping the old field protects readers, and a known example proves what the new value means.",
+   "see": "A record goes from checkout through a gate to a report. Choose the plan: replace the field after checkout's own test or a known sale, or add it beside. Watch the report's total."
+  },
+  {
+   "id": "data-contract-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a release pass its check and still give a report a wrong total, and how can a good check still leave checkout unable to ship?",
+   "a": "A test of checkout alone never looks at the report. Replacing a field behind a good check gets stopped, so the change never ships.",
+   "why": "Readers need both a check that looks at their data and time to switch.",
+   "see": "Checkout changes a field that a report reads. Choose the plan for the release, then watch what the check does and what reaches the report and its total."
+  },
+  {
+   "id": "data-contract-1",
+   "type": "mcq",
+   "q": "A field stays numeric but switches from dollars to cents. Which check exposes the change?",
+   "options": [
+    "Compare a known sale with its expected value in dollars",
+    "Confirm that the field is present and holds a number",
+    "Count the records before and after and compare them",
+    "Confirm that the producer can save and reload a record"
+   ],
+   "answer": 0,
+   "why": "Both versions have a numeric field, the same record count and records that reload fine."
+  },
+  {
+   "id": "data-contract-2",
+   "type": "qa",
+   "q": "What makes a rename risky even if the service that writes the records works?",
+   "a": "A downstream reader may still ask for the old field and fail or quietly substitute a default.",
+   "why": "The producer and consumer can be released at different times."
+  },
+  {
+   "id": "data-contract-3",
+   "type": "qa",
+   "q": "When can the old field be removed during a migration?",
+   "a": "After readers have switched, the replacement has been checked and usage confirms the old field is no longer needed.",
+   "why": "A working new field does not show that old readers have migrated."
+  },
+  {
+   "id": "data-contract-4",
+   "type": "find_error",
+   "q": "A team replaces a price field. Which step is wrong?",
+   "steps": [
+    "Add price_cents beside price, with the unit in its description",
+    "Compare both fields on sales whose prices are known",
+    "Remove price once the new field is filled in for every record",
+    "Ask the owners of each report to move to price_cents"
+   ],
+   "wrong": 2,
+   "why": "A filled new field says nothing about readers. Remove the old one only when none of them still use it."
+  }
+ ]
 }

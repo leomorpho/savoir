@@ -1,33 +1,64 @@
 {
-  "format": "text/1",
-  "mistake": "Finishing each file separately makes a whole update appear at once.",
-  "animation_todo": "Pause a writer between files and switch a reader from listing files to following a committed snapshot.",
-  "exercises": [
-    {
-      "type": "mcq",
-      "q": "A writer fails after creating new files but before publishing their list. What should a reader following the committed list see?",
-      "options": [
-        "A mixture of whichever files are newest",
-        "The previous complete version",
-        "An empty table"
-      ],
-      "answer": 1,
-      "why": "The reference still selects the previous list.",
-      "id": "table-snapshot-1"
-    },
-    {
-      "type": "qa",
-      "q": "Why might yesterday’s saved file list fail to reproduce a report?",
-      "a": "Cleanup may have removed files it references. Keep both the list and its data for the promised retention period.",
-      "id": "table-snapshot-2",
-      "why": "A snapshot describes data but does not by itself preserve the bytes."
-    },
-    {
-      "type": "qa",
-      "q": "A deleted field name returns with a different meaning. What distinguishes it from a rename?",
-      "a": "Give the new field a new identity. A rename preserves the existing identity.",
-      "id": "table-snapshot-3",
-      "why": "Readers need an identity that survives a rename without conflating unrelated fields."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Finishing each file separately makes a whole update appear at once.",
+ "exercises": [
+  {
+   "id": "table-snapshot-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A job replaces two files of a table while a report reads them. How can the report always see one version?",
+   "a": "Publish a list that names both new files in one step, have readers follow the list, and keep the old files until readers are done with them.",
+   "why": "The list switches all at once, and a reader that started on the old list still needs its files.",
+   "see": "A job writes two new files one after the other while a report reads. Choose whether the report reads the folder or the published list, and whether old files are kept. Watch which files it gets."
+  },
+  {
+   "id": "table-snapshot-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a report mix two versions of a table, and how can a report that follows the published list still fail?",
+   "a": "Reading the folder halfway through an update mixes old and new files. Deleting old files at once removes a file that a reader of the old list still needs.",
+   "why": "Complete files are not one complete table, and a list does not preserve the bytes it names.",
+   "see": "Each round asks for one failure. Change whether the reader uses the folder or the list and whether old files are kept, and watch the two files the report holds."
+  },
+  {
+   "id": "table-snapshot-1",
+   "type": "mcq",
+   "q": "A writer fails after creating new files but before publishing their list. What should a reader following the published list see?",
+   "options": [
+    "A mixture of the old files and whichever new ones are complete",
+    "The previous version of the table, complete and unchanged",
+    "An empty table until the writer has run again and published",
+    "The new version, built from all the new files that exist"
+   ],
+   "answer": 1,
+   "why": "The published reference still selects the previous list. The unlisted files are invisible to the reader."
+  },
+  {
+   "id": "table-snapshot-2",
+   "type": "qa",
+   "q": "Why might yesterday’s saved file list fail to reproduce a report?",
+   "a": "Cleanup may have removed files it names. Keep both the list and its data for the promised retention period.",
+   "why": "A snapshot describes data but does not by itself preserve the bytes."
+  },
+  {
+   "id": "table-snapshot-3",
+   "type": "qa",
+   "q": "A deleted field name returns with a different meaning. What distinguishes it from a rename?",
+   "a": "A rename keeps the field's identity. The returning name is a new field and should get a new identity.",
+   "why": "Readers need an identity that survives a rename without joining unrelated fields."
+  },
+  {
+   "id": "table-snapshot-4",
+   "type": "mcq",
+   "q": "A report takes an hour. The table gets a new published list every ten minutes. What must hold for the report to finish correctly?",
+   "options": [
+    "The writer must pause publishing until the report has finished",
+    "The report must switch to each new list as soon as it appears",
+    "The report must reread the folder before opening each file",
+    "The files its starting list names must stay until it is done"
+   ],
+   "answer": 3,
+   "why": "The report stays on the list it started with, so writers can carry on. Only removing those files would hurt it."
+  }
+ ]
 }

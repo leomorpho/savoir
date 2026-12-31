@@ -1,33 +1,64 @@
 {
-  "format": "text/1",
-  "mistake": "Read-only queries cannot interfere with sales.",
-  "animation_todo": "Route reports to the checkout server or a delayed copy. Watch the checkout queue and the age of the report.",
-  "exercises": [
-    {
-      "type": "mcq",
-      "q": "Checkouts slow every time a read-only annual report starts. What should you check first?",
-      "options": [
-        "Whether the report has permission to edit orders",
-        "Whether scans use the storage capacity that checkouts need",
-        "Whether the report displays too many decimal places"
-      ],
-      "answer": 1,
-      "why": "Even a read can keep the storage device busy while checkout waits.",
-      "id": "report-isolation-1"
-    },
-    {
-      "type": "qa",
-      "q": "A reporting copy trails sales by ten minutes. Can it safely decide whether to charge an order again?",
-      "a": "No. An earlier charge may be missing. Check the current payment record and protect the charge against duplicates.",
-      "id": "report-isolation-2",
-      "why": "A reporting copy can lag even when its data is otherwise correct."
-    },
-    {
-      "type": "qa",
-      "q": "What distinguishes a sales dashboard that fetches a saved total from the job that computes it?",
-      "a": "The dashboard may read one record. Computing that total may scan millions. Classify the actual work each request does.",
-      "id": "report-isolation-3",
-      "why": "A small result can require a large scan to produce."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Read-only queries cannot interfere with sales.",
+ "exercises": [
+  {
+   "id": "report-isolation-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A large report and a busy checkout share one sales database. A copy trails it by ten minutes. Where should the report read, and where should the till check whether something just happened?",
+   "a": "Run the report on the copy, so its long scan uses other resources. Keep the till's check on the current sales records, because the copy does not show the latest changes.",
+   "why": "A heavy read needs its own resources, and a decision about a sale needs the latest state.",
+   "see": "There are current sales records and a ten-minute-old copy. Choose a plan for where the report reads and the till checks. Watch the analyst, the queue and the coins at the till."
+  },
+  {
+   "id": "report-isolation-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A report only reads, and a till asks about something that happened two minutes ago. How can the report delay customers, and how can a ten-minute-old copy cause a double charge?",
+   "a": "A report on the sales database uses the resources checkout needs, so customers wait. A till that asks the old copy misses the recent payment and charges again.",
+   "why": "Reading is work, and an old copy gives an old answer.",
+   "see": "Each round asks for one kind of harm. Change the plan for where the report reads and the till checks, and watch the customer queue and the coins at the till."
+  },
+  {
+   "id": "report-isolation-1",
+   "type": "mcq",
+   "q": "Checkouts slow every time a read-only annual report starts. What should you check first?",
+   "options": [
+    "Whether the report has been given permission to edit any orders",
+    "Whether its scans use the storage capacity that checkouts need",
+    "Whether it holds write locks on the orders that checkouts read",
+    "Whether checkout sends more queries while the report is running"
+   ],
+   "answer": 1,
+   "why": "Even a read can keep storage busy while checkout waits. A report that only reads takes no write locks."
+  },
+  {
+   "id": "report-isolation-2",
+   "type": "qa",
+   "q": "A reporting copy trails sales by ten minutes. Can it safely decide whether to charge an order again?",
+   "a": "No. An earlier charge may be missing from it. Check the current payment record and protect the charge against duplicates.",
+   "why": "A reporting copy can lag even when its data is otherwise correct."
+  },
+  {
+   "id": "report-isolation-3",
+   "type": "qa",
+   "q": "What distinguishes a sales dashboard that fetches a saved total from the job that computes it?",
+   "a": "The dashboard may read one record. Computing that total may scan millions. Classify the actual work each request does.",
+   "why": "A small result can require a large scan to produce."
+  },
+  {
+   "id": "report-isolation-4",
+   "type": "mcq",
+   "q": "A team moves its heavy report to a copy that updates every hour. What should the report show so that nobody is misled?",
+   "options": [
+    "The number of orders that the report had to scan to get there",
+    "The time when the reader opened the report on their screen",
+    "The time of the last complete update that reached the copy",
+    "The time that the report took to run against the copy"
+   ],
+   "answer": 2,
+   "why": "Readers judge a number by how old its data is. The opening time and the running time say nothing about that."
+  }
+ ]
 }

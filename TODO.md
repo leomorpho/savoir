@@ -21,7 +21,6 @@ Keep this current: update it in the same change as the work. Finished things mov
 | Machine Learning | 22 |
 | Security | 20 |
 | Language Internals | 16 |
-| Data Platforms | 7 |
 | Economics | 97 |
 | Numbers | 69 |
 
@@ -31,6 +30,8 @@ Keep this current: update it in the same change as the work. Finished things mov
 - [ ] Move props that several cards still draw themselves into `cards/parts.js`: the stack of discs (`cache-age`, `cache-hits`, `cache-race`, `fallback`, `read-overlap`), flags (`fixed-or-agent`, `replay`, `cache-only-copy`), clocks (`all-not-alone`, `old-versions`, `bulk`, `lease`, `skew`).
 
 ## Done
+
+- 2026-12-30: all 7 Data Platforms cards have a picture. Keep new pictures simple: one idea, at most three kinds of things, 3 or 4 steps.
 
 - 2026-12-30: `stamp` has a new scene. The visitors themselves run past the empty shelf to a database with room for three, or wait, or take the old copy.
 

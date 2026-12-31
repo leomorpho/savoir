@@ -4,10 +4,12 @@
 
 ## A stable view
 
-A job replaces two regional files. A reader listing the folder halfway through could mix the new east with the old west. Instead, write new files under fresh names, then atomically change the reference to the list that names both. A reader keeps using the list it started with.
+A job replaces two regional files. A report reads both halfway through. Watch which files it ends up with.
 
-An old list can reproduce yesterday’s report only while its files remain available.
+![Change Rule between Folder, List delete and List keep. A job adds new files while a report takes one file for each region.](lab:mix)
+
+Each file was complete, yet the folder gave a mix. So write new files under fresh names, then atomically (all at once) switch the published list to them. A reader keeps the list it started with, so keep old files until it is done. An old list can reproduce yesterday's report only while its files remain.
 
 ## Names can change
 
-A table format can also assign each field a stable number. Renaming a field keeps its number. Deleting it and adding an unrelated field with the old name should give the new field a fresh number. Otherwise a reader could silently combine two meanings.
+A table format can give each field a stable number. Renaming a field keeps its number. A new field that reuses a deleted name should get a fresh number, or a reader could merge two meanings.

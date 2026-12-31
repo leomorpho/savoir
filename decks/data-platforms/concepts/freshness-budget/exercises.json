@@ -1,33 +1,64 @@
 {
-  "format": "text/1",
-  "mistake": "Every report gets better if it runs continuously.",
-  "animation_todo": "Change the reporting deadline and replay a corrected sale through one calculation or separate live and nightly paths.",
-  "exercises": [
-    {
-      "type": "mcq",
-      "q": "A warehouse makes one staffing decision at dawn using yesterday’s complete orders. What is the simplest adequate approach?",
-      "options": [
-        "Recalculate staffing for every order",
-        "Keep two independent live estimates",
-        "Finish a checked nightly batch before dawn"
-      ],
-      "answer": 2,
-      "why": "No decision uses an earlier result. Leave enough time to rerun a failed batch.",
-      "id": "freshness-budget-1"
-    },
-    {
-      "type": "qa",
-      "q": "The live and nightly totals disagree even after all events arrive. What would you compare?",
-      "a": "Replay identical inputs and compare the rules, especially corrections, duplicates and time boundaries.",
-      "id": "freshness-budget-2",
-      "why": "A second code path gives business rules a second place to drift."
-    },
-    {
-      "type": "qa",
-      "q": "A warning about a stopped train arrives in tomorrow’s report. Why does a correct total fail here?",
-      "a": "The chance to reroute passengers has passed. Process disruptions as they arrive and set a delivery deadline.",
-      "id": "freshness-budget-3",
-      "why": "The deadline comes from the action a result should change."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Every report gets better if it runs continuously.",
+ "exercises": [
+  {
+   "id": "freshness-budget-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "How do you decide whether a job should run nightly, hourly or continuously?",
+   "a": "By the deadline of the action it informs. A choice made at dawn needs one nightly run, an hourly refill needs an hourly run, and a warning needed in minutes needs a stream.",
+   "why": "Runs that nobody acts on cost work and change nothing, and a late result is useless.",
+   "see": "One person acts on the result: a manager at dawn, a shop each hour, or a driver now. Choose how often the job runs, then watch the desk, the clock and the coins."
+  },
+  {
+   "id": "freshness-budget-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a job that runs several times a day still be too slow, and how can one that is always on time still be wasteful?",
+   "a": "An hourly job is too slow for a warning needed within minutes. A live job is wasteful for a choice that is made once at dawn.",
+   "why": "Speed is only worth something when somebody acts on the result sooner.",
+   "see": "Each round names a person who acts and one kind of bad schedule. Choose how often the job runs, and watch the desk when that person arrives, and the coins."
+  },
+  {
+   "id": "freshness-budget-1",
+   "type": "mcq",
+   "q": "A warehouse makes one staffing decision at dawn using yesterday’s complete orders. What is the simplest adequate approach?",
+   "options": [
+    "Recalculate the staffing numbers each time an order arrives",
+    "Keep a live estimate and also rebuild it from scratch at night",
+    "Finish a checked batch overnight, with time to rerun it",
+    "Run the batch every hour so that the numbers are never stale"
+   ],
+   "answer": 2,
+   "why": "No decision uses an earlier result. Leave enough time to rerun a failed batch."
+  },
+  {
+   "id": "freshness-budget-2",
+   "type": "qa",
+   "q": "The live and nightly totals disagree even after all events arrive. What would you compare?",
+   "a": "Replay identical inputs through both and compare the rules, especially for corrections, duplicates and time boundaries.",
+   "why": "A second code path gives business rules a second place to drift."
+  },
+  {
+   "id": "freshness-budget-3",
+   "type": "qa",
+   "q": "A warning about a stopped train arrives in tomorrow’s report. Why does a correct total fail here?",
+   "a": "The chance to reroute passengers has passed. Process disruptions as they arrive and set a delivery deadline.",
+   "why": "The deadline comes from the action a result should change."
+  },
+  {
+   "id": "freshness-budget-4",
+   "type": "mcq",
+   "q": "A shop refills shelves once an hour from that hour’s sales. A team wants to move the count to a live stream. What is the best argument against it?",
+   "options": [
+    "A stream cannot add up sales, so the totals would be wrong",
+    "A stream loses events whenever it restarts after a failure",
+    "A stream only works when events arrive in the right order",
+    "A stream adds running work, and nobody acts on it sooner"
+   ],
+   "answer": 3,
+   "why": "A stream can count, recover and handle late events, but it must be kept running and recovered. The refill still happens once an hour."
+  }
+ ]
 }

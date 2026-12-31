@@ -1,33 +1,64 @@
 {
-  "format": "text/1",
-  "mistake": "The arrival clock tells us when a sale happened.",
-  "animation_todo": "Delay receipts from one shop, let a second shop go quiet, then adjust how long the hourly total waits.",
-  "exercises": [
-    {
-      "type": "mcq",
-      "q": "A receipt from 10:58 arrives at 11:04. Which bucket should a report of actual sales times update?",
-      "options": [
-        "The hour starting at 10:00",
-        "The hour starting at 11:00",
-        "Both hours"
-      ],
-      "answer": 0,
-      "why": "Only the event time describes when the purchase happened.",
-      "id": "late-events-1"
-    },
-    {
-      "type": "qa",
-      "q": "Why might one quiet input hold back every shop’s hourly result?",
-      "a": "The job may use the minimum progress reported by all inputs. Silence gives that input no new evidence of progress.",
-      "id": "late-events-2",
-      "why": "The slowest input limits progress when every input must advance."
-    },
-    {
-      "type": "qa",
-      "q": "What must the report handle after a shop marked idle reconnects?",
-      "a": "Old receipts may belong to published hours. Correct those totals or apply an explicit late-data policy.",
-      "id": "late-events-3",
-      "why": "Treating silence as idleness trades completeness now for faster publication."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "The arrival clock tells us when a sale happened.",
+ "exercises": [
+  {
+   "id": "late-events-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A shop's receipt arrives after its hour was already published. How should an hourly sales report count it?",
+   "a": "Group it by the time of the sale, not of arrival, and publish a new total for that hour that replaces the old one.",
+   "why": "The report describes when people bought. A second total that does not replace the first misleads its readers.",
+   "see": "A sale happens while a shop's line is down, and the receipt arrives after 11:00. Choose the rule: count by arrival, or by sale time and drop or replace. Watch both hourly totals."
+  },
+  {
+   "id": "late-events-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a late receipt add a sale to the wrong hour, and how can a report keep each hour's sales apart and still lose one?",
+   "a": "Counting by arrival files it under the later hour. Counting by sale time and dropping late receipts leaves the published hour one sale short.",
+   "why": "Arrival is not the time of sale, and a late record needs a rule.",
+   "see": "The receipt of one sale arrives after its hour was published. Change the rule for counting it and watch where the receipt goes and the totals of both hours."
+  },
+  {
+   "id": "late-events-1",
+   "type": "mcq",
+   "q": "A receipt stamped 10:58 arrives at 11:04, after the 10 o’clock total went out. A report of sales by hour of purchase should do what?",
+   "options": [
+    "Add it to 11 o’clock, since that hour is still open for changes",
+    "Publish a new 10 o’clock total that replaces the earlier one",
+    "Leave both hours alone, since published totals must not change",
+    "Publish an extra 10 o’clock row that holds only this receipt"
+   ],
+   "answer": 1,
+   "why": "The sale belongs to 10 o’clock. An extra row would be shown or added wrongly unless readers know how to combine it."
+  },
+  {
+   "id": "late-events-2",
+   "type": "qa",
+   "q": "Why might one quiet input hold back every shop’s hourly result?",
+   "a": "The job may use the minimum progress reported by all inputs. A silent input gives no new evidence of progress.",
+   "why": "The slowest input limits progress when every input must advance."
+  },
+  {
+   "id": "late-events-3",
+   "type": "qa",
+   "q": "What must the report handle after a shop marked idle reconnects?",
+   "a": "Old receipts may belong to published hours. Correct those totals or apply an explicit late-data policy.",
+   "why": "Treating silence as idleness trades completeness now for faster publication."
+  },
+  {
+   "id": "late-events-4",
+   "type": "mcq",
+   "q": "A job waits until ten minutes past the hour before it publishes each hourly total. What does that wait guarantee?",
+   "options": [
+    "That every receipt for the hour has reached the job by then",
+    "That a receipt arriving later is counted in the next hour",
+    "That receipts for the hour are processed in the order of sale",
+    "Nothing: a shop offline for longer can still send receipts"
+   ],
+   "answer": 3,
+   "why": "The wait catches short delays only. It is an estimate, so a rule for later receipts is still needed."
+  }
+ ]
 }

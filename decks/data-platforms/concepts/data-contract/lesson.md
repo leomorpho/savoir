@@ -4,8 +4,12 @@
 
 ## A valid number with the wrong meaning
 
-A checkout team changes an amount from dollars to cents. Both versions are numbers. A type check passes while the report shows a hundred times the revenue. Record units and test a known purchase as well as checking names and types.
+A checkout team changes an amount from dollars to cents. Watch what each plan lets through to the report that reads it.
+
+![Change Plan between Writer test, Known sale and Add beside. A record travels from checkout through a check to a report. A line shows what the check looks at.](lab:release)
+
+Both versions are numbers, and checkout writes both without trouble, so even a type check would pass. Only a known purchase with its expected result shows that the meaning changed.
 
 ## Give readers time to switch
 
-Publish a new field with an explicit unit beside the existing one. Compare the two on real examples, move readers to the new field and check that nobody still needs the old one before removing it. A rename can require the same transition.
+Stopping the change leaves checkout stuck. So publish a new field with an explicit unit beside the existing one. Compare the two on real examples, move readers over, and check that nobody needs the old field before removing it. A rename needs the same steps.

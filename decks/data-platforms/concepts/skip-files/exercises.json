@@ -1,33 +1,64 @@
 {
-  "format": "text/1",
-  "mistake": "Any way of splitting files makes a date filter cheaper.",
-  "animation_todo": "Compare random and date-grouped files for a one-day filter, then switch to a customer lookup.",
-  "exercises": [
-    {
-      "type": "mcq",
-      "q": "A day filter reads all files because each contains dates from the whole year. Which change helps?",
-      "options": [
-        "Split each file randomly into two",
-        "Sort the displayed results by day",
-        "Group nearby dates and record file date ranges"
-      ],
-      "answer": 2,
-      "why": "A file with a range outside the requested day can be skipped.",
-      "id": "skip-files-1"
-    },
-    {
-      "type": "qa",
-      "q": "Why might a lookup by customer still open every daily file?",
-      "a": "A customer can have orders on every date. The date ranges alone cannot exclude any day.",
-      "id": "skip-files-2",
-      "why": "A filter helps only when the file metadata excludes some candidates."
-    },
-    {
-      "type": "qa",
-      "q": "Why avoid a separate file for each customer each minute?",
-      "a": "Many files may contain almost nothing. Listing and opening them can cost more than reading the records.",
-      "id": "skip-files-3",
-      "why": "Each file has a fixed overhead even when its contents are tiny."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Any way of splitting files makes a date filter cheaper.",
+ "exercises": [
+  {
+   "id": "skip-files-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A report filters orders by one day. How should the files be laid out so that it opens as few as possible?",
+   "a": "Group the orders by date into reasonably sized files, and note each file's date range so the reader can skip files without opening them.",
+   "why": "Skipping needs both: files that hold few days, and a note that says which.",
+   "see": "Orders of three days are stored in six files that each note their date range. Choose how the orders are split, then watch which files a one-day report has to open."
+  },
+  {
+   "id": "skip-files-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can files be neatly grouped and still all be opened by a report for one day?",
+   "a": "Group them by something the report does not filter on, such as the customer. If each customer buys every day, every file spans all the days.",
+   "why": "A range helps only the filter it describes.",
+   "see": "Orders of three days are stored in six files with noted date ranges. Change how the orders are split and watch how many files the one-day report opens."
+  },
+  {
+   "id": "skip-files-1",
+   "type": "mcq",
+   "q": "A day filter reads all files because each contains dates from the whole year. Which change helps?",
+   "options": [
+    "Split each file at random into several smaller files",
+    "Sort the query results by day before they are shown",
+    "Group nearby dates and note each file's date range",
+    "Note the date range of each file as it is today"
+   ],
+   "answer": 2,
+   "why": "A file whose range lies outside the requested day can be skipped. Noting ranges that span the year skips nothing."
+  },
+  {
+   "id": "skip-files-2",
+   "type": "qa",
+   "q": "Why might a lookup by customer still open every daily file?",
+   "a": "A customer can have orders on every date. The date ranges alone cannot exclude any day.",
+   "why": "A filter helps only when the file metadata excludes some candidates."
+  },
+  {
+   "id": "skip-files-3",
+   "type": "qa",
+   "q": "Why avoid a separate file for each customer each minute?",
+   "a": "Many files would hold almost nothing. Listing and opening them can cost more than reading the records.",
+   "why": "Each file has a fixed overhead even when its contents are tiny."
+  },
+  {
+   "id": "skip-files-4",
+   "type": "mcq",
+   "q": "Most queries filter by day, a few by customer. Files are one per day. What should you do before changing the layout for the customer queries?",
+   "options": [
+    "Split the files by customer, since lookups currently read everything",
+    "Measure which files and bytes both kinds of query really read",
+    "Add a second filter on the date to each of the customer queries",
+    "Store one tiny file per customer and day, which suits both kinds"
+   ],
+   "answer": 1,
+   "why": "A layout for one filter can hurt the other. Real queries show what a change would cost and save."
+  }
+ ]
 }

@@ -4,10 +4,12 @@
 
 ## Two clocks
 
-A till sells a coat at 10:58 and reconnects at 11:04. Its event time is 10:58. Its processing time is when the service handles the receipt. Counting by arrival puts the coat in the wrong hour.
+A sale's event time is when it happened. Its processing time is when the service handles the receipt. A shop's line is down during a sale. Watch which hour gets it.
+
+![Change Rule between Arrival, Drop and Replace. A receipt waits in a shop, then reaches the report after its hour was published.](lab:clocks)
+
+Counting by arrival picks the wrong hour. Sale time picks the right one, but that total is already out, so publish a new total that replaces it. An extra row beside the old one would be read wrongly.
 
 ## When to publish
 
-A watermark estimates how far event time has progressed. A job that waits for the least advanced input can stall when one shop goes quiet. Marking that input idle lets the others advance, but the shop may return with older receipts.
-
-Choose what happens then. For a sales report, issue a correction and make sure the replacement total replaces the earlier one. An estimate of progress cannot prove every receipt has arrived.
+A watermark estimates how far event time has progressed. A job that waits for the slowest input stalls when one shop goes quiet. Marking it idle lets the others advance, but it may return with older receipts. An estimate cannot prove every receipt has arrived.
