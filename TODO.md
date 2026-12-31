@@ -26,9 +26,11 @@ Keep this current: update it in the same change as the work. Finished things mov
 ## Later
 
 - [ ] Fewer words on the board of `fence`. It is a one-off where things on the board are tapped.
-- [ ] Move props that several cards still draw themselves into `cards/parts.js`: the stack of discs (`cache-age`, `cache-hits`, `cache-race`, `fallback`, `read-overlap`), flags (`fixed-or-agent`, `replay`, `cache-only-copy`), clocks (`all-not-alone`, `old-versions`, `bulk`, `lease`, `skew`).
+- [ ] Check whether sharing these drawings would keep each explanation clear before moving any to `cards/parts.js`: the stack of discs (`cache-age`, `cache-hits`, `cache-race`, `fallback`, `read-overlap`), flags (`fixed-or-agent`, `replay`, `cache-only-copy`), clocks (`all-not-alone`, `old-versions`, `bulk`, `lease`, `skew`).
 
 ## Done
+
+- 2026-12-31: [the animation guide](STYLE.md#design-the-picture-for-the-idea) starts from the learner’s prediction. Choose the drawing and movement that explain the result before looking for reusable parts.
 
 - 2026-12-30: all 28 Running Software lessons have a diagram with one setting. Each card includes two hands-on exercises and four text exercises.
 

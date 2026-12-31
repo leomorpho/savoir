@@ -14,5 +14,6 @@ Read `STYLE.md` before writing anything, and `decks/distributed-systems/concepts
 - Do not add "Co-Authored-By" or other AI credit lines to commits.
 - Do not commit built decks, images or anything in `build/`.
 - `TODO.md` says where the work stands. Read it first, and update it in the same change as the work.
-- Colours, material, light and motion live in `cards/theme.js` only. `STYLE.md` lists the shared props and engines.
+- Start with the change the learner needs to see. Design the picture and motion for that idea. Add a new drawing, diagram or prop when it teaches better. Component reuse comes second.
+- Keep shared colours, materials, lighting and motion defaults in `cards/theme.js`. The scene and the movement that explains its subject belong in the model.
 - Keep it small: no new dependencies, settings or layers without a reason a reader can see.

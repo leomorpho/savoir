@@ -12,6 +12,16 @@ A concept is one idea. If it does not teach, leave it out.
 6. **About 30 seconds per exercise**, 60 at most.
 7. **Every tutor exercise works as plain text.** AI tutors read the text and never see the model. If the skill itself requires sound or a visual, mark the card app-only.
 
+## Design the picture for the idea
+
+Start from a learner's prediction. Sketch what would make them reconsider it. Choose a representation where the mistaken prediction and the real outcome look different. Only then look for useful parts.
+
+- Show the quantity or relationship directly. Draw two cost paths crossing, a gap in a stream of tokens, or the same population counted on either side of a moving threshold.
+- Make each transition explain something. If a loan changes hands, show whose payment changes. If a test misses a case, show the branch it never takes.
+- Build new shapes, diagrams and movement for the subject whenever that makes the explanation clearer. A simple control can drive a detailed picture.
+- Cover the caption for a moment. Can you see what changed and why? Compare neighbouring cards. If exchanging their labels would make them interchangeable, rethink the representation. Keep a familiar layout when comparing the same thing across cases is the point.
+- Check the simplest and most surprising cases in both themes. Use the caption to name the implication of what just happened.
+
 ## The common mistake
 
 Every concept is built around the thing people usually get wrong. Name that wrong belief before you write anything.
@@ -46,7 +56,7 @@ Nobody can judge the size of a card in advance. Make a good guess, then let the 
 
 ## On the board
 
-Use Line for shared diagrams. Keep the background plain and give objects a thin ink outline. Use depth where it clarifies position or movement. Keep controls visually distinct from labels in light and dark mode.
+Use Line for shared diagrams when it helps the reader follow the scene. Keep the background plain and give objects a thin ink outline. Use depth where it clarifies position or movement. Keep controls visually distinct from labels in light and dark mode.
 
 - Green worked. Red failed. White is waiting. Amber is too many. Blue is a setting you can change. Colours have no other meaning. When two people or items must be told apart, give each its own colour, such as purple and cyan.
 - New and reworked models use the timeline (below). In the older models, put settings below the board with an icon and a name. Show short choices side by side, with the current choice pressed. For longer lists, show the current value and one dot per choice. Moving one changes something on the board at once, before any run. Tap a thing on the board itself only when the thing *is* the setting; it then carries a small turning arrow. A label must never look like a button.
@@ -76,7 +86,7 @@ Copy `decks/distributed-systems/concepts/lease`.
 
 ## The parts to build from
 
-Look here before you draw something. What only one card needs stays in that card; when a second card wants it, move it here.
+These parts are optional. Keep a custom drawing in its concept while its meaning is specific to that lesson. Share it when other lessons benefit from the same visual behaviour.
 
 | File | What it gives |
 |---|---|
