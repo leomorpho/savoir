@@ -32,6 +32,8 @@ Keep this current: update it in the same change as the work. Finished things mov
 
 ## Done
 
+- 2026-12-30: `stamp` has a new scene. The visitors themselves run past the empty shelf to a database with room for three, or wait, or take the old copy.
+
 - 2026-12-30: the back of every question opens with a large "Correct" or "Incorrect". Hands-on questions say what went wrong with the learner's own setup, for every wrong setup. Valid setups that were marked wrong now count, or the question is clearer.
 
 - 2026-12-30: 3D pictures come back by themselves after a phone dropped their drawing memory in the background.

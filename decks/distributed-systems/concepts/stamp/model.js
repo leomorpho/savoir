@@ -41,57 +41,94 @@ export const figures={
 };
 export const button='Let the copy expire';
 import {steps,choices,shown,place} from '../../../../cards/steps.js';
-import {database,page} from '../../../../cards/parts.js';
+import {database,clock,padlock,cross,page} from '../../../../cards/parts.js';
 export const settings=s=>shown([
  choices('def','On expiry',{none:'All rebuild',one:'Wait for one',stale:'Serve old'}),
  choices('old','Page',{ok:'News',no:'Price'}),
  choices('page','Visitors',{popular:'8',quiet:'1'})
 ],s);
+
+// From front to back: the visitors, the shelf with the copy, the database with room for three.
 export function timeline(g,c){
- // A saved setup can still include fields from before the round fixed them.
- c={...c,...c.preset};
- const r=expire(c),n=r.n,PX=-1.2,Z=-2.6,DX=3.7,home=i=>[n===1?PX:-3.3+(i%4)*1.4,.35,2.3+Math.floor(i/4)*1.15];
- g.link([PX,Z],[DX,Z],C.steel);g.slab(PX,Z,2.6,1.2,C.mist);const db=database(g,DX,Z,C.sky);
- const paper=page(g,PX,1.05,Z,C.white,{w:1.5,h:1.6});
- g.label(c.old==='ok'?'News: old is fine':'Price: must be current',PX,0,-5.6);const load=g.label('Database',DX,0,Z+1.7);g.label(n===1?'Visitor':'Visitors',PX,0,4.8);
- const crowd=Array.from({length:n},(_,i)=>g.ball(...home(i),C.blue,.36)),ask=(i,a)=>place(g,crowd[i],DX-1.2+(i%4)*.78,.35+Math.floor(i/4)*.7,Z+2.9,a);
- const traffic=n===1?'One visitor comes as the copy expires.':'Eight visitors come as the copy expires.';
- const first=c.show.length===1&&c.show.includes('old')?traffic+' They get the old copy during the rebuild.':
-  c.show.includes('old')?traffic+' Can the visitor see an old price?':
-  (c.old==='ok'?'Old news is fine.':'The price must be current.')+' '+(c.show.includes('page')?'What can overload the database?':traffic);
+ c={...c,...c.preset};   // a saved setup can still have fields the round has fixed since
+ const r=expire(c),{n}=r,one=n===1,SHELF=1.1,DB=-3.2;
+ g.label('Database',-4.35,0,-5.6);
+ g.label('Cache',-4.35,0,SHELF);
+ g.label(c.old==='ok'?'News page':'Price page',4.25,0,SHELF);
+ const db=database(g,0,-5.6,C.sky,{r:1.4,step:.36});
+ const spots=[-1,0,1].map(k=>g.slab(k*2.2,DB,1.8,1.5,C.pale,.16));
+ g.slab(0,SHELF,4.6,1.5,C.pale,.4);
+ const watch=clock(g,1.5,SHELF,{r:.55});watch.position.y=.42;
+ const sheet=(x,y,z,col,size=1)=>page(g,x,y,z,col,{w:1.25*size,h:1.4*size,ink:C.dark});
+ const copy=sheet(-.3,1.12,SHELF,C.green);
+ const home=i=>one?[0,5.4]:[-3.6+i%4*2.4,i<4?4.2:6.9];
+ const people=Array.from({length:n},(_,i)=>g.person(...home(i),C.blue));
+ const go=(i,x,y,z,a)=>place(g,people[i],x,y,z,a);
+ // everybody gets a sheet from the shelf, where they stand
+ const handOut=(col,a)=>people.map((p,i)=>{
+  const [x,z]=home(i),s=sheet(-.3,1.12,SHELF,col,.62);
+  place(g,s,x+.62,.8,z+.45,a);
+  return s;
+ });
+ const crowd=[[-3.3,-1.5],[-1.1,-1.5],[1.1,-1.5],[3.3,-1.5],[4.3,-3.2]];   // no room for these at the database
+ const who=one?'The visitor':'All 8 visitors',stale=c.def==='stale',rush=c.def==='none';
+ let runner,lock;
+ const come=one?'One visitor comes as the copy expires.':'Eight visitors come as the copy expires.';
+ const first=(c.old==='ok'?'Old news is fine.':'The price must be current.')+' '+come;
  const ok=c.task?tasks[c.task].solved(c,c):!broken(c);
  return steps(r,ok,first,[
-  a=>{paper.m.color.set(C.off);if(a)g.shake(paper);return 'The copy expires. A new one takes a slow query.'},
   a=>{
-   const k=c.def==='none'?n:1;for(let i=0;i<k;i++)ask(i,a);
-   load.set('Database<i>'+k+(k>1?' queries':' query')+'</i>',k>ROOM?'bad':'');
-   return k>1?'All '+n+' visitors find no copy. Each one starts the same query.':'One request starts the query.';
+   if(a)watch.turn(700);
+   if(stale){copy.m.color.set(C.gold);if(a)g.shake(copy);return 'Time is up. The copy is old now, but it stays on the shelf.'}
+   g.remove(copy);
+   return 'Time is up. The old copy is thrown away and the shelf is empty.';
   },
   a=>{
-   if(r.down){db.m.color.set(C.red);if(a)g.shake(db);return 'The database can run '+ROOM+' of these at once. It is overloaded.'}
-   if(c.def==='stale'){
-    crowd.forEach((b,i)=>{place(g,b,...home(i),a);b.m.color.set(r.outdated?C.red:C.green)});
-    return n===1?'The visitor gets the old copy at once.':'All '+n+' visitors get the old copy at once.';
+   if(stale){
+    handOut(C.gold,a);
+    runner=g.ball(-.3,.9,SHELF,C.blue,.38);place(g,runner,0,.55,DB,a);spots[1].m.color.set(C.sky);
+    return who+(one?' gets':' get')+' the old copy at once. The cache sends one query for a new one.';
    }
-   if(n===1)return 'Nobody else is waiting for this page.';
-   for(let i=1;i<n;i++)crowd[i].m.color.set(C.gold);return 'The other '+(n-1)+' wait for that one result.';
+   if(rush)people.forEach((p,i)=>i<ROOM?go(i,one?0:(i-1)*2.2,.16,DB,a):go(i,crowd[i-ROOM][0],0,crowd[i-ROOM][1],a));
+   else{
+    go(0,0,.16,DB,a);
+    lock=padlock(g,-.3,.4,SHELF,C.gold);if(a)g.hop(lock);
+   }
+   spots.forEach((s,i)=>{if(rush&&!one||i===1)s.m.color.set(C.sky)});
+   return one?'The visitor finds no copy, so the database gets one query.'
+    :rush?'Nobody finds a copy, so all 8 run to the database with the same query.'
+    :'The first visitor locks the shelf and goes to the database. The other 7 wait.';
   },
   a=>{
-   if(!r.down){paper.m.color.set(C.white);if(a)g.hop(paper);load.set('Database');if(c.def!=='stale')crowd.forEach((b,i)=>{place(g,b,...home(i),a);b.m.color.set(C.green)})}
-   else crowd.forEach(b=>b.m.color.set(C.red));
-   return r.down?'No new copy arrives, so nobody gets the page.':'The new copy is saved.';
-  },
-  ()=>{
-   if(r.down)return n+' queries overloaded the database.';
-   if(r.outdated)return (n===1?'The visitor saw':'All '+n+' visitors saw')+' an old price. The database ran one query.';
-   if(c.task==='break'){
-    if(c.show.includes('page'))return 'The database ran one query and handled the load.';
-    return c.old==='no'?'The visitor got a current price.':'The visitor got news.';
+   if(r.down){
+    [db,...spots].forEach(o=>o.m.color.set(C.red));
+    people.slice(ROOM).forEach((p,i)=>{p.m.color.set(C.gold);if(a)g.shake(p)});
+    cross(g,0,1.35,-5.4,1.8,C.white);
+    if(a)g.shake(db);
+    return 'The database has room for '+ROOM+' queries. Eight at once are too many, and it stops.';
    }
-   if(r.waited)return 'One query served everyone. '+r.waited+' visitors had to wait for it.';
-   return c.def==='stale'?'The old copy went out at once. One query rebuilt it.':'One query served the visitor.';
-  }
- ],1150);
+   if(a)watch.turn(900,2);
+   if(!stale)people.slice(1).forEach(p=>p.m.color.set(C.gold));
+   db.m.color.set(C.blue);
+   return 'The database has room for '+ROOM+' and runs one slow query. '+(stale?'Nobody waits for it.':one?'The visitor waits.':'Seven visitors wait.');
+  },
+  a=>{
+   if(r.down){
+    people.forEach(p=>p.m.color.set(C.red));
+    return 'The shelf stays empty and nobody gets the page. 8 equal queries stopped the database.';
+   }
+   db.m.color.set(C.sky);spots[1].m.color.set(C.pale);
+   if(stale)g.remove(runner);
+   else{const [x,z]=home(0);if(lock)g.remove(lock);go(0,x,0,z,a)}
+   const fresh=sheet(0,1.1,DB,C.green);place(g,fresh,-.3,1.12,SHELF,a);
+   if(!stale)handOut(C.green,a);
+   people.forEach(p=>p.m.color.set(r.outdated?C.red:C.green));
+   if(r.outdated)return 'The new price is on the shelf, but '+(one?'the visitor':'all 8 visitors')+' already got the old one.';
+   if(stale)return who+' got old news without waiting. One query put a new copy on the shelf.';
+   return one?'One query made a new copy. The visitor waited for it and got a current page.'
+    :'One query made a copy for everyone, but 7 visitors had to wait for it.';
+  },
+ ],1500);
 }
 // What went wrong with one wrong setup, for the box on the back. Empty: the last sentence of the run says it.
 export const miss={
