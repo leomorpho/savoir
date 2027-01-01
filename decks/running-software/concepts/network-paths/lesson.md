@@ -6,7 +6,7 @@
 
 The server has a public address and lets requests in on port 443. No outbound rule is written. Watch whether the reply gets past the filter.
 
-![Change Filter between stateless and stateful. The request passes a gate to the server, and only a stateful filter lets the reply out without a rule.](lab:memory)
+![The request and the reply each carry the port they are going to. Change Filter and watch whether it remembers the ports or checks an outbound rule.](lab:memory)
 
 A **stateful** filter remembers an allowed connection and admits its replies. A **stateless** filter checks each direction alone, including the caller's temporary return port.
 
