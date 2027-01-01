@@ -1,19 +1,37 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A calibrated probability always implies a decision threshold of one half.",
- "animation_todo": "Keep a probability fixed while changing false-alarm and missed-event costs; show the preferred action flip without changing the forecast.",
  "exercises": [
+  {
+   "id": "probabilities-are-not-decisions-fix",
+   "type": "qa",
+   "q": "Each parcel has a 20% chance of being broken. Opening a sound one wastes 1 coin. A broken one that ships costs 2 or 9 coins. When is opening every parcel cheaper?",
+   "a": "When a shipped broken parcel costs 9 coins.",
+   "why": "Of ten parcels, shipping all then loses about 18 coins, against 8 wasted by opening all.",
+   "task": "fix",
+   "see": "Choose to open all or ship all. The losses of both choices pile up on the two sides of a balance, which tips toward the dearer one. The price of a broken parcel is fixed by the round."
+  },
+  {
+   "id": "probabilities-are-not-decisions-break",
+   "type": "qa",
+   "q": "Each parcel has a 20% chance of being broken. A shipped broken one costs 2 coins and opening a sound one wastes 1. Should the team open all or ship all?",
+   "a": "Ship all. Ten parcels lose about 4 coins in misses, against 8 wasted by opening.",
+   "why": "A likely share of broken parcels below one half does not settle it. Compare both losses.",
+   "task": "break",
+   "see": "Choose to open all or ship all. Coin blocks for each choice drop onto a balance, and the dearer side sinks. A broken parcel is cheap in this round."
+  },
   {
    "id": "probabilities-are-not-decisions-choose",
    "type": "mcq",
-   "q": "The probabilities remain calibrated, but missing an event becomes far more costly than raising a false alarm. Which change fits the new costs?",
+   "q": "The probabilities are calibrated. Missing an event becomes far more costly than a false alarm. What should happen to the flagging threshold?",
    "options": [
-    "Raise the flagging threshold",
-    "Lower the flagging threshold",
-    "Always keep a threshold of one half"
+    "Move it up, so only surer cases are flagged",
+    "Move it down, so more cases are flagged",
+    "Keep it at one half, as the forecast is unchanged",
+    "Move it to the new share of events seen"
    ],
    "answer": 1,
-   "why": "A lower threshold accepts more false alarms to prevent the now more expensive misses."
+   "why": "Flagging more accepts extra false alarms to avoid misses that now cost much more."
   },
   {
    "id": "probabilities-are-not-decisions-explain",
@@ -25,14 +43,21 @@
   {
    "id": "probabilities-are-not-decisions-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "A team screens parcels with a calibrated model. Which step is wrong?",
    "steps": [
-    "A calibrated probability always requires a decision threshold of one half.",
-    "Different error costs can justify different actions from the same probability.",
-    "Class resampling can change raw probability calibration."
+    "The model says 20%, and about 2 in 10 such parcels do turn out broken.",
+    "A broken parcel that ships costs far more than opening a sound one, so the team compares the costs.",
+    "The team ships the parcel unopened because 20% is below one half."
    ],
-   "wrong": 0,
-   "why": "Calibration describes forecast frequencies; unequal decision costs can require a different threshold."
+   "wrong": 2,
+   "why": "One half only fits when both mistakes cost the same."
+  },
+  {
+   "id": "probabilities-are-not-decisions-transfer",
+   "type": "qa",
+   "q": "Two clinics get the same calibrated 30% risk for a patient. Can they rightly act differently?",
+   "a": "Yes. If a missed case or a needless test costs them differently, the cheaper action can differ.",
+   "why": "The forecast says what may happen. The costs decide what to do."
   }
  ]
 }

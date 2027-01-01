@@ -1,18 +1,36 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Regularization only speeds training and leaves the learned rule unchanged.",
- "animation_todo": "Change penalty type and strength; show coefficients shrinking or disappearing, training fit worsening, and validation error first improving then worsening.",
  "exercises": [
+  {
+   "id": "regularization-pressure-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A line fitted to six flowers with no penalty is very steep and misses new flowers. A mild penalty flattens it somewhat, a strong one almost completely. Which do you try first, and how do you check it?",
+   "a": "The mild penalty, checked by its error on flowers left out of fitting.",
+   "why": "Some shrinking removes part of what was chance in six flowers, while keeping the real trend.",
+   "see": "Purple balls are six training flowers, and the line is the rule learned from them. Change Penalty: a spring pulls the line toward flat. Cyan diamonds are 14 flowers left out of fitting, with gold sticks showing each miss."
+  },
+  {
+   "id": "regularization-pressure-break",
+   "type": "qa",
+   "task": "break",
+   "q": "What happens to a fitted line when its slope penalty is made far too strong?",
+   "a": "It is pulled almost flat, so it barely responds to the input and misses both training and new cases badly.",
+   "why": "A large penalty makes any slope cost more than the fit it buys.",
+   "see": "Purple balls are six training flowers, and the line is the rule learned from them. Change Penalty: a spring pulls the line toward flat. Cyan diamonds are 14 flowers left out of fitting, with gold sticks showing each miss."
+  },
   {
    "id": "regularization-pressure-choose",
    "type": "mcq",
    "q": "A team wants some weak linear-model coefficients to become exactly zero. Which penalty is more suited to that aim?",
    "options": [
-    "L1",
-    "L2",
-    "No penalty, because it always removes weak inputs"
+    "A much stronger L2 penalty on every weight",
+    "Standardized inputs, fitted with no penalty",
+    "An L1 penalty on the absolute sizes of weights",
+    "An L2 penalty on the squared sizes of weights"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "L1 can set weights exactly to zero. L2 generally shrinks them continuously."
   },
   {
@@ -25,14 +43,27 @@
   {
    "id": "regularization-pressure-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "A team tunes a penalty. Which step is wrong?",
    "steps": [
-    "L1 can set some coefficients to zero.",
-    "L2 typically shrinks rather than deletes coefficients.",
-    "Increasing regularization always improves validation performance."
+    "With an L1 penalty, several weights become exactly zero.",
+    "With an L2 penalty instead, weights shrink but stay away from zero.",
+    "They keep raising the penalty, sure that validation error will keep falling."
    ],
    "wrong": 2,
    "why": "Excessive regularization suppresses real patterns and causes underfitting."
+  },
+  {
+   "id": "regularization-pressure-read",
+   "type": "mcq",
+   "q": "As a penalty grows from zero, training error rises a little and validation error falls. What should the team conclude?",
+   "options": [
+    "It is helping here, so compare nearby strengths on validation data",
+    "It is hurting here, so return to the lowest training error",
+    "It will keep helping, so take the largest strength the solver accepts",
+    "The validation data is faulty, since both errors should move together"
+   ],
+   "answer": 0,
+   "why": "Training error is expected to rise. Validation error judges the trade, and it turns upward once the penalty is too strong."
   }
  ]
 }

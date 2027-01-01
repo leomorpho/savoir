@@ -1,16 +1,34 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Unchanged input distributions prove production accuracy has not changed.",
- "animation_todo": "Change input distributions and input-to-label relationships independently; hide labels initially, then reveal which signals warned and which accuracy changes stayed invisible.",
  "exercises": [
+  {
+   "id": "ml-drift-is-a-signal-break",
+   "type": "qa",
+   "task": "hidden",
+   "q": "How can a fraud model start making mistakes while incoming payments look exactly like last month?",
+   "a": "The true relationship changes: payments of the same size are now fraud or not by a different rule.",
+   "why": "Input monitoring cannot see a change in what the inputs mean.",
+   "see": "Payments stacked by size fill rings left by last month, and the model flags those right of its line. Choose what changes. Moving inputs leaves the rings; moving the true rule leaves the payments in place and turns some wrong."
+  },
+  {
+   "id": "ml-drift-is-a-signal-fix",
+   "type": "qa",
+   "task": "harmless",
+   "q": "When can a fraud model's input monitor warn although the model is still right?",
+   "a": "When the mix of payments changes, for example more large ones, while the rule for fraud stays the same.",
+   "why": "A changed input distribution is a reason to look, not proof of lower accuracy.",
+   "see": "Payments stacked by size fill rings left by last month, and the model flags those right of its line. Choose what changes. Moving inputs leaves the rings; moving the true rule leaves the payments in place and turns some wrong."
+  },
   {
    "id": "ml-drift-is-a-signal-choose",
    "type": "mcq",
    "q": "Labels arrive next month, but the share of missing inputs doubles today. What can the team conclude?",
    "options": [
-    "Accuracy has certainly halved",
-    "There is a change worth investigating, not yet a measured accuracy loss",
-    "No useful monitoring is possible without labels"
+    "The model has certainly become much less accurate",
+    "Something changed and needs a look; accuracy is unmeasured",
+    "The model is safe, since its output scores still look normal",
+    "Nothing can be learned or done until the labels arrive"
    ],
    "answer": 1,
    "why": "Missingness is available without outcomes. It is an early signal, while correctness still needs labels."
@@ -25,14 +43,27 @@
   {
    "id": "ml-drift-is-a-signal-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "A fraud team waits a month for labels and writes three notes. Which note is wrong?",
    "steps": [
-    "Missing-value changes can warn before labels arrive.",
-    "Stable unlabeled distributions prove accuracy is unchanged.",
-    "Concept drift can change the relationship between inputs and labels."
+    "Twice as many missing fields today is worth a look before labels arrive.",
+    "The input charts have not moved, so last week's accuracy still holds.",
+    "Fraudsters may now use amounts that looked harmless last month."
    ],
    "wrong": 1,
    "why": "Unlabeled stability cannot rule out a changed relationship to the target."
+  },
+  {
+   "id": "ml-drift-is-a-signal-skew",
+   "type": "mcq",
+   "q": "A model scored well in training but poorly in production from the first day. Training filled a missing age with the average; production fills it with zero. What is this?",
+   "options": [
+    "Concept drift: the link from age to outcome has changed",
+    "Training-serving skew: the same input is prepared two ways",
+    "A seasonal shift: younger people arrive at this time of year",
+    "Label delay: the outcomes have simply not arrived yet"
+   ],
+   "answer": 1,
+   "why": "The model receives values in production that were prepared differently from the ones it learned from."
   }
  ]
 }

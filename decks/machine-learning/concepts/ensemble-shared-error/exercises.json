@@ -1,19 +1,37 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Enough models make prediction error disappear.",
- "animation_todo": "Change the share of shared versus independent errors; show independent deviations cancel while all models miss the same subgroup.",
  "exercises": [
+  {
+   "id": "ensemble-shared-error-fix",
+   "type": "qa",
+   "q": "Nine models vote. All of them were trained on data that lacks one kind of case, and their other mistakes are scattered. What removes the remaining error in the vote?",
+   "a": "Training on data or features that cover the missing kind of case.",
+   "why": "More of the same models repeat the shared mistake.",
+   "task": "fix",
+   "see": "A grid shows one row of right and wrong answers per model, and a majority vote underneath. Choose a small ensemble, a larger one or new training data, then watch the vote row."
+  },
+  {
+   "id": "ensemble-shared-error-break",
+   "type": "qa",
+   "q": "Models make mistakes on different cases. A larger vote hides them. When does the vote still get a case wrong?",
+   "a": "When most of the models are wrong on that same case.",
+   "why": "Voting removes only mistakes that a majority does not share.",
+   "task": "break",
+   "see": "A grid shows one row of right and wrong answers for each of nine models and a vote underneath. Choose whether they share one blind spot, and watch which columns stay red."
+  },
   {
    "id": "ensemble-shared-error-choose",
    "type": "mcq",
-   "q": "An ensemble grows from many nearly identical models to many more. Why might its error barely change?",
+   "q": "An ensemble grows from 5 nearly identical models to 50. Why might its error barely change?",
    "options": [
-    "Averaging always increases error",
-    "The models share the same mistakes",
-    "New models cannot be evaluated on the same cases"
+    "Averaging adds noise once there are many voters",
+    "Each new model sees fewer of the test cases",
+    "Majority voting only works with an even count",
+    "The new models make the same mistakes as the old"
    ],
-   "answer": 1,
-   "why": "Additional copies of a shared error do not cancel it."
+   "answer": 3,
+   "why": "Copies of a shared mistake do not cancel each other."
   },
   {
    "id": "ensemble-shared-error-explain",
@@ -25,14 +43,21 @@
   {
    "id": "ensemble-shared-error-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "A team reviews its ensemble. Which step is wrong?",
    "steps": [
-    "Averaging can reduce independent fluctuations.",
-    "More copies of a shared bias eventually cancel that bias.",
-    "Model agreement alone does not establish truth."
+    "They average five models whose mistakes fall on different cases.",
+    "All five miss night photos, so they add five more copies of the same models.",
+    "They check the vote separately on night photos."
    ],
    "wrong": 1,
-   "why": "Averaging does not remove an error common to every member."
+   "why": "Copies share the blind spot. They need data or features that cover night photos."
+  },
+  {
+   "id": "ensemble-shared-error-transfer",
+   "type": "qa",
+   "q": "On daytime photos, three models make different mistakes. On night photos, all three fail together. Where should the team collect new training examples first?",
+   "a": "Collect night photos that cover the shared failure, then check the revised ensemble on fresh night cases.",
+   "why": "Strong average results can hide a slice where every model shares the same blind spot."
   }
  ]
 }

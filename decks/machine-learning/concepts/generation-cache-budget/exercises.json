@@ -1,18 +1,36 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Once the weights fit in memory, context length cannot limit concurrency.",
- "animation_todo": "Increase sequence lengths under a fixed memory ceiling; show request slots disappearing, then replace maximum reservations with on-demand blocks.",
  "exercises": [
+  {
+   "id": "generation-cache-budget-arrange",
+   "type": "qa",
+   "task": "arrange",
+   "q": "How could a second chat wait while all model weights are already loaded?",
+   "a": "The first history may leave too little space for the second chat’s cache.",
+   "why": "The weights are shared but the two histories are different.",
+   "see": "A memory module has four empty cache slots beside the shared weights. Lengthen two separate histories. The first occupies its slots, then the second either fits or waits outside."
+  },
+  {
+   "id": "generation-cache-budget-predict",
+   "type": "qa",
+   "task": "predict",
+   "q": "Four blocks remain after weights load. What happens if two chats each need two blocks and the first then grows by a block?",
+   "a": "Both can start. Further growth needs space to be freed or more memory.",
+   "why": "Admission at the current length does not reserve room for growth.",
+   "see": "A memory module has four empty cache slots beside the shared weights. Lengthen two separate histories. The first occupies its slots, then the second either fits or waits outside."
+  },
   {
    "id": "generation-cache-budget-choose",
    "type": "mcq",
    "q": "Weights and memory stay fixed while every conversation becomes much longer. What can happen?",
    "options": [
-    "More requests fit because weights are shared",
-    "Fewer concurrent requests fit because caches grow",
-    "Cache memory is independent of token count"
+    "The batch grows as more requests share the weights",
+    "Token generation slows but the same chats always fit",
+    "The batch shrinks as each history occupies more space",
+    "The batch size depends only on the number of layers"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Each request stores more per-token keys and values even though the weights remain shared."
   },
   {
@@ -25,7 +43,7 @@
   {
    "id": "generation-cache-budget-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "An inference team switches to on-demand cache pages. Which prediction about longer chats is wrong?",
    "steps": [
     "Each sequence has its own cache.",
     "Paging removes the need to store vectors for actual tokens.",
@@ -33,6 +51,13 @@
    ],
    "wrong": 1,
    "why": "Paging reduces unused allocation; it does not remove the cached vectors required by real tokens."
+  },
+  {
+   "id": "generation-cache-budget-transfer",
+   "type": "qa",
+   "q": "Can paging alone fit two full histories whose actual cache data already exceed memory?",
+   "a": "No. It can reduce unused reservations, but those histories still need storage.",
+   "why": "A page allocator changes where data fit, not how many actual vectors are needed."
   }
  ]
 }

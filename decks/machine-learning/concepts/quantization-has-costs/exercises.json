@@ -1,16 +1,34 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Quarter-sized weights guarantee four times the inference speed.",
- "animation_todo": "Change precision, outlier size and whether execution is bandwidth- or compute-limited; show rounded values merging and time remaining in other stages.",
  "exercises": [
+  {
+   "id": "quantization-has-costs-fix",
+   "type": "qa",
+   "task": "keep",
+   "q": "One value is huge and the number of levels stays the same. How can the small values stay different?",
+   "a": "Handle the huge value on its own scale, so the shared levels stay close together around the small values.",
+   "why": "The space between levels depends on the largest value the scale has to reach.",
+   "see": "Five small values snap to the nearest level on a scale that ends at the largest value. A huge largest value spreads the levels apart and values merge. More levels, or a separate scale for the huge value, keep them apart."
+  },
+  {
+   "id": "quantization-has-costs-break",
+   "type": "qa",
+   "task": "merge",
+   "q": "When can two different small values become the same number after quantization?",
+   "a": "When the levels are few and one huge value stretches the shared scale, so both round to the same level.",
+   "why": "Wide gaps between levels cannot tell close values apart.",
+   "see": "Five small values snap to the nearest level on a scale that ends at the largest value. A huge largest value spreads the levels apart and values merge. More levels, or a separate scale for the huge value, keep them apart."
+  },
   {
    "id": "quantization-has-costs-choose",
    "type": "mcq",
    "q": "Only weights are quantized. Which claim follows without another change?",
    "options": [
-    "The attention cache also shrinks proportionally",
-    "Stored weight bytes decrease",
-    "Every matrix multiplication becomes four times faster"
+    "The stored attention cache shrinks by the same share",
+    "The model's stored weights take fewer bytes",
+    "Every matrix multiplication runs four times faster",
+    "The activations are now computed with fewer bits"
    ],
    "answer": 1,
    "why": "Weight-only quantization changes weight representation; other tensors and arithmetic may remain at higher precision."
@@ -25,14 +43,27 @@
   {
    "id": "quantization-has-costs-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "A team stores its model's weights at a quarter of the size and writes three notes. Which note is wrong?",
    "steps": [
-    "Weight-only quantization need not shrink the cache.",
-    "A shared outlier scale can collapse nearby small values.",
-    "A fourfold reduction in weight bytes guarantees fourfold end-to-end speedup."
+    "Our attention cache may still be as large as it was.",
+    "One huge activation on a shared scale could blur the small ones.",
+    "Weights are a quarter now, so replies will arrive four times sooner."
    ],
    "wrong": 2,
    "why": "Only part of the execution cost changed, so other costs limit end-to-end speedup."
+  },
+  {
+   "id": "quantization-has-costs-speed",
+   "type": "mcq",
+   "q": "Weights shrink to a quarter, but the math takes most of each reply. What happens to the time of one reply?",
+   "options": [
+    "It drops to about a quarter of what it was",
+    "It drops a little, since only the reading got shorter",
+    "It halves, since reading and math share the gain",
+    "It grows, since small weights cannot be multiplied"
+   ],
+   "answer": 1,
+   "why": "Smaller weights shorten the reading. The math that takes most of the time is unchanged."
   }
  ]
 }

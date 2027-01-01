@@ -6,6 +6,14 @@
 
 Gradient descent adjusts weights against the loss's slope. A step that is too large can overshoot a minimum and diverge, especially where curvature is steep. A smaller learning rate can restore stable progress.
 
+## Right direction, wrong distance
+
+The curve is the loss for one weight. The slope always points towards the bottom. The step size only sets how far the ball jumps.
+
+![A ball on a curved loss surface takes three steps downhill. Choose the step size.](lab:demo)
+
+A tiny step barely moves. A step that is too long lands higher up the far side, although it set off the right way.
+
 ## What to check
 
 **Backpropagation** applies the chain rule backward through the model. It reuses gradients at each layer instead of separately recomputing every weight's effect. Signals along multiple paths add; along a single path their factors multiply.

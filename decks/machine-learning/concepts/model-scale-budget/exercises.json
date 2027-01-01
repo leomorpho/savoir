@@ -1,18 +1,36 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The largest affordable model is always the most economical choice.",
- "animation_todo": "Allocate a fixed training budget between model size and data, then increase expected serving demand to show a smaller, longer-trained model becoming cheaper overall.",
  "exercises": [
+  {
+   "id": "model-scale-budget-arrange",
+   "type": "qa",
+   "task": "arrange",
+   "q": "At the same quality, how could a larger model with a higher cost per request win a short trial?",
+   "a": "It can cost less to train. A short trial may end before serving savings cover the gap.",
+   "why": "Training is paid once. Serving savings accumulate with use.",
+   "see": "Trace the two bills as more batches arrive. Purple starts lower but rises twice as fast. Move the workload marker between one, two and four batches to see the lines cross."
+  },
+  {
+   "id": "model-scale-budget-predict",
+   "type": "qa",
+   "task": "predict",
+   "q": "A smaller model costs two extra dollars to train and saves one per batch. How does the cheaper choice change from one batch to four?",
+   "a": "The larger model wins at first. They tie at two batches and the smaller wins at four.",
+   "why": "The training gap stays fixed as serving savings grow.",
+   "see": "Trace the two bills as more batches arrive. Purple starts lower but rises twice as fast. Move the workload marker between one, two and four batches to see the lines cross."
+  },
   {
    "id": "model-scale-budget-choose",
    "type": "mcq",
    "q": "Two models meet the same quality target. The smaller cost more to train but costs less per request. When can it be cheaper overall?",
    "options": [
-    "When enough future requests repay the extra training",
-    "Never, training cost decides everything",
-    "Only when it uses no inference compute"
+    "When the smaller model uses fewer parameters",
+    "When the larger model first reaches the target",
+    "When enough requests repay the training gap",
+    "When both runs use the same training hardware"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "Training is paid up front, whereas per-request savings accumulate over serving demand."
   },
   {
@@ -25,7 +43,7 @@
   {
    "id": "model-scale-budget-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "A team applies a published scaling curve to a new language and a different traffic mix. Which claim fails?",
    "steps": [
     "Training and inference both contribute to lifetime cost.",
     "A scaling trend measured in one range determines every deployment’s optimum.",
@@ -33,6 +51,13 @@
    ],
    "wrong": 1,
    "why": "Empirical loss trends do not fix the optimum for all datasets or account for repeated serving cost."
+  },
+  {
+   "id": "model-scale-budget-transfer",
+   "type": "qa",
+   "q": "A model retrains every night. Which requests can repay the extra training cost of each version?",
+   "a": "Count the traffic served before that version is replaced.",
+   "why": "The extra training cost returns every time the model is rebuilt."
   }
  ]
 }

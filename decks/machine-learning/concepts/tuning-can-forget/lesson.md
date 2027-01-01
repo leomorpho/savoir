@@ -8,6 +8,12 @@ Training on a narrow dataset moves shared weights toward that dataset's loss. No
 
 Mixing representative old tasks into training, using smaller updates and limiting trainable parameters can reduce the risk. None guarantees preservation: evaluate both the target task and important retained abilities.
 
+Imagine just one shared weight. Each skill works over a range of values. Watch which range the weight leaves as the training mix changes.
+
+![A single pointer moves across two test ranges. Code passes on the left, invoices on the right. Switch the training mix and see whether the pointer lands inside one range or both.](lab:compare)
+
+These are example results. Mixing in old tasks can help, but only a fresh test tells you what survived.
+
 ## What to check
 
 A **low-rank adapter** freezes a large weight matrix and adds an update represented by two thin factors. It trains far fewer numbers when the rank is small, but constrains the possible update. Raising rank increases flexibility and parameter cost.

@@ -1,19 +1,37 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A low false-positive rate means almost every alert is correct.",
- "animation_todo": "Change how common the event is while keeping detection rates fixed; show the true and false alerts entering the same review queue.",
  "exercises": [
+  {
+   "id": "rare-positive-alerts-fix",
+   "type": "qa",
+   "q": "A detector catches every fault and wrongly flags one in a hundred sound parts. With 300 sound parts, how many faults make most alerts real?",
+   "a": "More than three, because three false alarms arrive with them.",
+   "why": "The real alerts must outnumber the sound parts that were wrongly flagged.",
+   "task": "fix",
+   "see": "The inspector sees every fault plus one false alarm per hundred sound parts. Vary the fault count while keeping the number of sound parts fixed. Compare the two groups in the queue."
+  },
+  {
+   "id": "rare-positive-alerts-break",
+   "type": "qa",
+   "q": "A detector catches every fault and wrongly flags one in a hundred sound parts. When are most of its alerts false?",
+   "a": "When there is less than one fault for every hundred sound parts.",
+   "why": "The false alarms then outnumber the faults, even though the false-positive rate is small.",
+   "task": "break",
+   "see": "Change the number of faults. All of them go to the inspector's desk, along with one flagged part for each grey stack of a hundred sound parts. Compare the two groups on the desk."
+  },
   {
    "id": "rare-positive-alerts-choose",
    "type": "mcq",
-   "q": "A detector has unchanged recall and false-positive rate, but the event becomes much rarer. What normally happens to precision?",
+   "q": "Recall stays high and the false-positive rate stays small but above zero. The event gets rarer. What happens?",
    "options": [
-    "It improves automatically",
-    "It falls",
-    "It must stay fixed"
+    "A larger share of alerts is wrong",
+    "A larger share of events is missed",
+    "A smaller share of negatives is flagged",
+    "A smaller share of alerts is wrong"
    ],
-   "answer": 1,
-   "why": "Fewer true positives compete with false alarms from a larger negative population."
+   "answer": 0,
+   "why": "With fewer events relative to ordinary cases, false alarms make up more of the queue. Recall and the false-positive rate stay fixed."
   },
   {
    "id": "rare-positive-alerts-explain",
@@ -25,14 +43,21 @@
   {
    "id": "rare-positive-alerts-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "A factory tests a fault detector. Which step misleads the team?",
    "steps": [
-    "Recall counts caught events among actual positives.",
-    "Precision measures true events among alerts.",
-    "Precision on an artificially enriched positive set transfers unchanged to production."
+    "Add faulty parts to the test to measure recall more precisely.",
+    "Count the share of test alerts that are real faults.",
+    "Use that share unchanged to plan the normal shift."
    ],
    "wrong": 2,
-   "why": "Artificially common positives inflate the share of alerts that are true positives."
+   "why": "Adding faults made the test alerts look more reliable. Ordinary shifts have fewer real faults competing with false alarms."
+  },
+  {
+   "id": "rare-positive-alerts-transfer",
+   "type": "qa",
+   "q": "A system catches every event. Could most alerts still be false?",
+   "a": "Yes. Enough non-events can generate more false alarms than there are events.",
+   "why": "Perfect recall says nothing about how many ordinary cases also triggered a review."
   }
  ]
 }

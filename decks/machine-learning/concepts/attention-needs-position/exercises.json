@@ -1,18 +1,36 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Attention automatically knows word order because it reads the whole sentence.",
- "animation_todo": "Swap the order of the same tokens and switch position information on or off; show attention routing and the triangular causal mask.",
  "exercises": [
+  {
+   "id": "attention-needs-position-fix",
+   "type": "qa",
+   "q": "In a sentence, the word dog gets the same attention result whether it comes first or last. What would let the model tell the two orders apart?",
+   "a": "Position information added to each word.",
+   "why": "Without it, attention sees only which words are present.",
+   "task": "fix",
+   "see": "Links run from the word dog to the other words, and a bar shows the mix it takes. Choose a change and compare the bars for two sentences with the words in opposite order."
+  },
+  {
+   "id": "attention-needs-position-break",
+   "type": "qa",
+   "q": "Dot-product self-attention has no position signal and no mask. You swap the order of the words. What happens to one word's output?",
+   "a": "It stays the same, only moved to the word's new place.",
+   "why": "Each word compares itself with the same set of words either way.",
+   "task": "break",
+   "see": "Two sentences use the same words in opposite order. Switch position tags on or off and compare the mix that one word takes in each."
+  },
   {
    "id": "attention-needs-position-choose",
    "type": "mcq",
-   "q": "A model has content-only self-attention with no position signal. What is missing for distinguishing reversed word order?",
+   "q": "A model has content-only self-attention with no position signal. What is missing for telling reversed word order apart?",
    "options": [
-    "More copies of identical content vectors",
-    "Information about positions",
-    "A guarantee that every high-weight token is true"
+    "A second copy of each word's vector",
+    "A larger softmax over the same scores",
+    "Information about where each word sits",
+    "A check that the high-weight words are true"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Content similarity alone does not encode order."
   },
   {
@@ -25,14 +43,21 @@
   {
    "id": "attention-needs-position-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "A review describes a language model. Which step is wrong?",
    "steps": [
-    "A high attention weight proves the attended statement is true.",
-    "Queries are compared with keys to weight values.",
-    "Position information and causal masking serve different purposes."
+    "Each word compares its query with other words' keys.",
+    "The model adds position information so order can matter.",
+    "A high attention weight shows that the attended sentence is true."
    ],
-   "wrong": 0,
-   "why": "Attention routes information inside the model; it is not a fact-checking guarantee."
+   "wrong": 2,
+   "why": "Attention routes information. It is not a fact check."
+  },
+  {
+   "id": "attention-needs-position-transfer",
+   "type": "qa",
+   "q": "A word gets the same attention mix after the sentence is reversed, though its output moves with it. With no mask, does making its query and key vectors larger add order information?",
+   "a": "No. Larger vectors can change which words get most weight, but they still compare the same set of words without any position signal.",
+   "why": "Sharper content weights do not identify where each word sits."
   }
  ]
 }

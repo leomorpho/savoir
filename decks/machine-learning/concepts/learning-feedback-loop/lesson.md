@@ -6,6 +6,12 @@
 
 A lender sees repayment only for approved applicants. A recommender sees clicks mainly for displayed items. Missing outcomes for rejected or unseen alternatives are not negative labels; they are unobserved.
 
+Change <kbd>Approvals</kbd> and watch which outcomes reach the lower row.
+
+![Applicants stand in score order. Choose loans for low scores, high scores or a sample from both. Only approved applicants step forward and get a result, which moves into the new training data. The other places stay empty.](lab:selection)
+
+The new data keep the old policy's gaps. Sampling both ranges improves coverage but does not reveal every missing outcome.
+
 ## What to check
 
 Logging the policy's probability of each chosen action, its **propensity**, can help evaluate a different policy. Outcomes are reweighted by how often the new policy would choose the action compared with how often the logging policy did.

@@ -8,6 +8,14 @@ A score estimates performance from a finite sample, so it is noisy. Among many c
 
 Cross-validation rotates held-out folds, training a separate model on the remaining folds. It uses limited data well, but each fit sees less than the full dataset. More folds cost more training and do not guarantee a more stable estimate because the training sets overlap.
 
+## Which score goes in the report?
+
+Three models do equally well in the long run. Watch which set supplies the winner's score.
+
+![Rows of right and wrong answers for three models. Choose which set of cases is counted in the report for the winner.](lab:demo)
+
+Here the winner got five right on the first set and three on the second. A fresh score can also be higher. What matters is keeping it out of the choice.
+
 ## What to check
 
 Keep final evaluation cases outside every tuning decision, including feature selection and preprocessing choices. If a result causes another change, that set has become development data.

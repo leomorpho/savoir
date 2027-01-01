@@ -1,18 +1,36 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Extra input columns can only help because the model can ignore them.",
- "animation_todo": "Change a feature unit or add irrelevant dimensions; show nearest neighbors move while an order-based tree split stays put.",
  "exercises": [
+  {
+   "id": "feature-space-distance-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A random sticker number was added as a column, and a nearest-neighbor model now guesses wrongly. Scaling it did not help. What should you do?",
+   "a": "Leave the column out.",
+   "why": "Scaling fixes unit differences. It cannot give a meaningless column any meaning.",
+   "see": "Purple and cyan balls are flowers of two known species, placed by petal width; the gold one is new. Change Sticker number: a random column is left out, added as written, or scaled. A circle then grows to the nearest flower."
+  },
+  {
+   "id": "feature-space-distance-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How could a column that means nothing end up choosing the nearest neighbor almost by itself?",
+   "a": "By having much larger numbers than the other columns, with no scaling.",
+   "why": "Its differences then make up nearly all of each distance.",
+   "see": "Purple and cyan balls are flowers of two known species, placed by petal width; the gold one is new. Change Sticker number: a random column is left out, added as written, or scaled. A circle then grows to the nearest flower."
+  },
   {
    "id": "feature-space-distance-choose",
    "type": "mcq",
    "q": "A nearest-neighbor predictor changes after dollars become cents in one unscaled column. What happened?",
    "options": [
-    "The labels became invalid",
-    "That column now dominates the distance more strongly",
-    "Nearest-neighbor models are invariant to every unit change"
+    "The labels of the known examples stopped being valid",
+    "The other columns now count for more in each distance",
+    "The model needs more neighbors to find the same examples",
+    "That column now counts for far more in each distance"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Distance depends on relative numerical scales. A unit change can change which examples count as nearest."
   },
   {
@@ -25,14 +43,27 @@
   {
    "id": "feature-space-distance-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "A team reports on its models. Which step is wrong?",
    "steps": [
-    "Feature units can change Euclidean nearest neighbors.",
-    "A kernel avoids explicitly listing lifted-space coordinates.",
-    "An implicit feature space makes training cost independent of sample count."
+    "They switch one column from metres to centimetres, and nearest neighbours change.",
+    "Their kernel model never lists the coordinates of the lifted space.",
+    "So they expect a hundred times more rows to take about the same training time."
    ],
    "wrong": 2,
    "why": "Implicit features save one kind of work, but pairwise matrices can still grow quadratically in the number of examples."
+  },
+  {
+   "id": "feature-space-distance-unit",
+   "type": "mcq",
+   "q": "One column of a table is changed from dollars to cents and each model is refit with the same settings. Which predictions should stay the same?",
+   "options": [
+    "Nearest neighbor using distance on the raw columns",
+    "A decision tree that splits one column at a time",
+    "A linear model with the same penalty on its weights",
+    "A kernel model comparing raw inner products"
+   ],
+   "answer": 1,
+   "why": "The change keeps the order of the values, so a tree can make the same splits. Distances, penalized weights and inner products all depend on the size of the numbers."
   }
  ]
 }

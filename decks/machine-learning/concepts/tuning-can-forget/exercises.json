@@ -1,18 +1,36 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Fine-tuning adds a skill without affecting existing behavior.",
- "animation_todo": "Tune a narrow task while watching both new-task and retained-task results; change replay data, update size and adapter rank.",
  "exercises": [
+  {
+   "id": "tuning-can-forget-arrange",
+   "type": "qa",
+   "task": "arrange",
+   "q": "How could a model improve at invoices and lose a code skill in one update?",
+   "a": "Tune shared weights on invoices alone. Code behavior can change even though the update never tests it.",
+   "why": "The new objective can reward a change that hurts an old task.",
+   "see": "A single pointer moves across two test ranges. Code passes on the left, invoices on the right. Switch the training mix and see whether the pointer lands inside one range or both."
+  },
+  {
+   "id": "tuning-can-forget-predict",
+   "type": "qa",
+   "task": "predict",
+   "q": "If mixed practice protects code in one run, what does that predict about the next run?",
+   "a": "It suggests a useful strategy. Test both tasks again before relying on it.",
+   "why": "Different examples or update sizes can change which abilities survive.",
+   "see": "A single pointer moves across two test ranges. Code passes on the left, invoices on the right. Switch the training mix and see whether the pointer lands inside one range or both."
+  },
   {
    "id": "tuning-can-forget-choose",
    "type": "mcq",
    "q": "A summary model is fine-tuned only on contract examples and becomes worse at code. What best explains this?",
    "options": [
-    "Shared behavior moved toward the narrow training objective",
-    "Its context limit necessarily shrank",
-    "Its old abilities were guaranteed to be stored separately"
+    "The code test now measures invoice accuracy",
+    "The model needs a longer prompt for every task",
+    "A shared update helped invoices at the expense of code",
+    "The code examples disappeared from the original dataset"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "A narrow loss supplies no automatic protection for unrelated abilities in shared weights."
   },
   {
@@ -25,7 +43,7 @@
   {
    "id": "tuning-can-forget-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "A team freezes its base model and trains an adapter on invoices. Which review comment is mistaken?",
    "steps": [
     "A frozen base model still occupies memory.",
     "A low-rank adapter limits the allowed update.",
@@ -33,6 +51,13 @@
    ],
    "wrong": 2,
    "why": "An adapter changes the effective computation and can alter earlier behavior even though the base values remain frozen."
+  },
+  {
+   "id": "tuning-can-forget-transfer",
+   "type": "qa",
+   "q": "A rollback disables the adapter and code accuracy recovers. What should the next evaluation compare?",
+   "a": "Run the same held-out code and invoice tests with the adapter enabled and disabled.",
+   "why": "The adapter changes behavior even though the underlying weights stay fixed."
   }
  ]
 }

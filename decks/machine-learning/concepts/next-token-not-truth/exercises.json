@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The most likely continuation must be the most correct answer.",
- "animation_todo": "Choose greedy or sampled continuations on a branching token tree; show a locally likely branch losing to another complete sequence and a fluent factual error.",
  "exercises": [
+  {
+   "id": "next-token-not-truth-fix",
+   "type": "qa",
+   "q": "In a made-up corpus, a false claim about a capital appears in more sentences than the true one. Why would greedy decoding repeat the false one?",
+   "a": "The more frequent continuation gets the higher probability.",
+   "why": "Probability comes from counts in text, not from checking facts.",
+   "task": "fix",
+   "see": "Sentences flow into two branches that widen with their number. Choose how to pick an answer, or how to check it, and see whether the city the ball reaches can be trusted."
+  },
+  {
+   "id": "next-token-not-truth-break",
+   "type": "qa",
+   "q": "Which training text makes a greedy decoder state a false fact with no sign of doubt?",
+   "a": "One where the false claim appears more often than the true one.",
+   "why": "The decoder follows frequency. It has no separate check for truth.",
+   "task": "break",
+   "see": "Sentences flow into two branches that widen with their number, and a ball takes the widest. Choose which city the sentences name more often and compare where the ball lands."
+  },
   {
    "id": "next-token-not-truth-choose",
    "type": "mcq",
@@ -10,10 +27,11 @@
    "options": [
     "The most truthful whole answer",
     "The most probable whole sequence",
-    "Only a locally most likely choice at each step"
+    "Only the likeliest token at each step",
+    "The answer most people would prefer"
    ],
    "answer": 2,
-   "why": "Later conditional probabilities can make another complete sequence more likely; probability also differs from truth."
+   "why": "Later probabilities can make another whole sequence likelier, and likely is not the same as true."
   },
   {
    "id": "next-token-not-truth-explain",
@@ -25,14 +43,21 @@
   {
    "id": "next-token-not-truth-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "A team checks an answer that a model states confidently about a rare fact. Which step is wrong?",
    "steps": [
-    "A greedy choice is locally most likely.",
-    "A fluent rare-fact answer requires no evidence check.",
-    "In-context examples can change behavior without weight updates."
+    "They read the model's probability for the answer.",
+    "They accept the answer because the probability is high and it reads well.",
+    "They compare the claim with a reliable source."
    ],
    "wrong": 1,
-   "why": "Fluency and confidence can persist when factual evidence is weak."
+   "why": "Fluency and confidence stay high even when evidence is weak."
+  },
+  {
+   "id": "next-token-not-truth-transfer",
+   "type": "qa",
+   "q": "A team lowers the temperature to stop a model stating a wrong fact. Why might the wrong fact now appear even more often?",
+   "a": "Low temperature concentrates probability on the likeliest tokens. If the wrong fact is the likeliest, it is picked more often.",
+   "why": "Temperature changes how sharply a choice follows the scores, not what the model learned."
   }
  ]
 }

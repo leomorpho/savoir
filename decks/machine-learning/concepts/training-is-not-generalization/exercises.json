@@ -1,16 +1,34 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A model that fits training perfectly must perform best on new data.",
- "animation_todo": "Change sample size and model flexibility; compare training and untouched validation curves, including a possible second decline beyond exact training fit.",
  "exercises": [
+  {
+   "id": "training-is-not-generalization-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A full tree makes no training errors and a two-level tree makes one. On held-out flowers the full tree makes three errors and the two-level tree one. Which would you pick, and why?",
+   "a": "The two-level tree, because errors on flowers left out of fitting show how each rule handles new cases.",
+   "why": "The held-out cases test behavior outside training. Using them to select a tree makes them validation data.",
+   "see": "Round points are 16 training flowers. Change Tree to fit decision regions using only those points. Then 24 held-out diamonds appear. Red crosses mark mistakes, and the two counts expose the gap between fitting known cases and predicting new ones."
+  },
+  {
+   "id": "training-is-not-generalization-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a tree fit all training flowers and still lose to a simpler tree on new flowers?",
+   "a": "Extra splits can isolate accidental training exceptions and misclassify held-out points.",
+   "why": "A perfect training fit does not determine the rule between known cases.",
+   "see": "Round points are 16 training flowers. Change Tree to fit decision regions using only those points. Then 24 held-out diamonds appear. Red crosses mark mistakes, and the two counts expose the gap between fitting known cases and predicting new ones."
+  },
   {
    "id": "training-is-not-generalization-choose",
    "type": "mcq",
    "q": "Training and validation errors are both high and barely improve as more similar examples arrive. What is the best next investigation?",
    "options": [
-    "Collect unlimited copies of similar data",
-    "Check whether the representation or model can express the pattern",
-    "Pick the model with the lowest training error regardless of validation"
+    "Collect many more examples from the same narrow source",
+    "Check the features, model capacity and optimization",
+    "Choose the model with the lowest training error alone",
+    "Increase the penalty until the fitted weights nearly vanish"
    ],
    "answer": 1,
    "why": "A shared high plateau points toward underfitting, optimization trouble or noise, rather than a shortage of otherwise useful examples alone."
@@ -25,14 +43,27 @@
   {
    "id": "training-is-not-generalization-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "A deep tree matches all training labels. Which step in the team\u2019s reasoning fails?",
    "steps": [
-    "A perfect training fit guarantees equally good performance on new cases.",
-    "A training-validation gap can suggest overfitting.",
-    "Noise can remain even when model bias and variance are reduced."
+    "Every training flower falls inside a region with its own label.",
+    "Therefore new flowers will be classified equally well.",
+    "We can reveal held-out flowers after fixing the rule."
    ],
    "wrong": 0,
-   "why": "Double descent is a counterexample to a universal increase after exact fit; actual validation behavior must decide."
+   "why": "Matching known points leaves many possible rules between them. Held-out cases can expose errors that training fit hides."
+  },
+  {
+   "id": "training-is-not-generalization-select",
+   "type": "mcq",
+   "q": "A team repeatedly compares three tree depths on the same held-out flowers, then selects one. What role do those flowers now have?",
+   "options": [
+    "Training data, because their labels built every split",
+    "A final test, because they were absent during fitting",
+    "Unusable data, because comparing models changes their labels",
+    "Validation data, because their results guided selection"
+   ],
+   "answer": 3,
+   "why": "Model selection uses information from validation. Keep a separate untouched test for the final estimate."
   }
  ]
 }

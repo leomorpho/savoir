@@ -1,19 +1,37 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The winning validation score is an unbiased report of the selected model.",
- "animation_todo": "Try more candidate models on a noisy validation sample; show the winning validation score rising while an untouched estimate stays level.",
  "exercises": [
+  {
+   "id": "evaluation-selection-fix",
+   "type": "qa",
+   "q": "A team picked a model using the spring sample. Which cases should supply the final report?",
+   "a": "Use a comparable sample kept out of all choices.",
+   "why": "Even a model that never trained on spring cases can have been picked for fitting them unusually well.",
+   "task": "fix",
+   "see": "Each model has a row of squares, one per case, green when right. Pick which set supplies the report. The winner's squares from that set drop down into the report and are counted."
+  },
+  {
+   "id": "evaluation-selection-break",
+   "type": "qa",
+   "q": "How could a team give a flattering report without changing any answers or training weights?",
+   "a": "Report the best score on the cases used to select the winner.",
+   "why": "Selecting by score can favor lucky guesses on those particular cases.",
+   "task": "break",
+   "see": "Three rows of squares show right and wrong answers. One row wins on the first set tested. Choose whether the report counts those same squares or squares from the other set."
+  },
   {
    "id": "evaluation-selection-choose",
    "type": "mcq",
-   "q": "A team tries hundreds of prompts and reports the best validation score as expected real-world performance. What is the main problem?",
+   "q": "You tried 60 prompts on one set of examples. Why might the top score overstate what to expect?",
    "options": [
-    "The winner can have benefited from validation noise",
-    "Validation is useless for choosing models",
-    "Trying more candidates always makes the actual model worse"
+    "The winner may suit quirks of those examples",
+    "The winner was trained on fewer examples",
+    "The average score must rise with each trial",
+    "The scoring rule became stricter with use"
    ],
    "answer": 0,
-   "why": "Selection favors fortunate estimates as well as better models; a separate final test measures the selected system."
+   "why": "Picking the highest score also picks some good luck. The trials need not change training size, the rule or the average."
   },
   {
    "id": "evaluation-selection-explain",
@@ -25,14 +43,21 @@
   {
    "id": "evaluation-selection-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "A team tests a search model. Which step spoils the final estimate?",
    "steps": [
-    "Tuning repeatedly on a final test leaves it untouched for reporting.",
-    "Validation selection can favor fortunate noise.",
-    "Item-by-item differences help compare models evaluated on the same cases."
+    "Pick a model using validation queries.",
+    "Try the chosen model on a separate set of queries.",
+    "Use those new misses to tune it, then report its revised score on that set."
    ],
-   "wrong": 0,
-   "why": "Inspecting failures to choose changes turns the test into development data; another untouched evaluation is then needed."
+   "wrong": 2,
+   "why": "The revised model was chosen using those queries. It needs another independent test."
+  },
+  {
+   "id": "evaluation-selection-transfer",
+   "type": "qa",
+   "q": "A second team finds a higher score on fresh cases. Does that prove the first evaluation was unbiased?",
+   "a": "No. Either sample can give a high or low score by chance.",
+   "why": "Independence depends on how the cases were used, not which score is larger."
   }
  ]
 }

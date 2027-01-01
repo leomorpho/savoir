@@ -1,19 +1,37 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A correct downhill direction guarantees a useful weight update.",
- "animation_todo": "Change the learning rate and the factors along a gradient path; show overshooting and a shrinking signal, then switch training and inference modes.",
  "exercises": [
+  {
+   "id": "gradient-paths-fix",
+   "type": "qa",
+   "q": "A ball descends a gentle loss curve and barely moves after several steps, or jumps far past the bottom. Which step size reaches the bottom quickly on a gentle curve?",
+   "a": "A medium one.",
+   "why": "A tiny step creeps. A large one overshoots and lands higher.",
+   "task": "fix",
+   "see": "A ball sits on a curve showing loss for one weight. Choose a small, medium or large step, then watch three jumps down the slope. The curve is gentle or steep depending on the round."
+  },
+  {
+   "id": "gradient-paths-break",
+   "type": "qa",
+   "q": "Every step points downhill, yet the loss rises. What would cause that on a smooth curve?",
+   "a": "Each step is so long that it lands higher on the other side.",
+   "why": "The gradient gives a direction at one point, not how far it stays downhill.",
+   "task": "break",
+   "see": "A ball sits on a curve showing loss for one weight. Choose a step size and watch where three downhill jumps land, and whether each landing is lower or higher than the last."
+  },
   {
    "id": "gradient-paths-choose",
    "type": "mcq",
-   "q": "Gradient descent repeatedly jumps across a narrow minimum and the loss grows. What should be checked first?",
+   "q": "Gradient descent keeps jumping across a narrow minimum and the loss grows. What is the most likely fix?",
    "options": [
-    "Whether the step size is too large for the curvature",
-    "Whether all gradients must be exactly zero",
-    "Whether a larger step always helps escape"
+    "Flip the sign of the gradient",
+    "Take longer steps to get past the dip",
+    "Take shorter steps, since the valley is steep",
+    "Train longer with the same settings"
    ],
-   "answer": 0,
-   "why": "The direction can be correct locally while the finite step overshoots into a worse region."
+   "answer": 2,
+   "why": "The direction is already downhill. The step is too long for how sharply the loss curves."
   },
   {
    "id": "gradient-paths-explain",
@@ -25,14 +43,21 @@
   {
    "id": "gradient-paths-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "A network with dropout behaves differently each time it is served. Which step is wrong?",
    "steps": [
-    "A gradient gives a local direction.",
-    "Serving a dropout network requires leaving random dropout enabled.",
-    "A large step can overshoot even with a correct gradient."
+    "The team trains with dropout on, to make the network rely less on single units.",
+    "The team copies the trained weights to the server.",
+    "The server runs the network in training mode, so dropout stays on."
    ],
-   "wrong": 1,
-   "why": "Serving usually disables dropout and uses stored normalization statistics. Weights alone do not set the operating mode."
+   "wrong": 2,
+   "why": "Serving should use inference mode, which turns dropout off."
+  },
+  {
+   "id": "gradient-paths-transfer",
+   "type": "qa",
+   "q": "A served model's answer for one photo changes with the other photos in the same batch. What is the likely cause?",
+   "a": "Batch normalization was left in training mode, so it uses the current batch's statistics instead of the stored ones.",
+   "why": "The same input giving different outputs points to a layer still behaving as it did in training."
   }
  ]
 }

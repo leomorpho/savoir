@@ -4,12 +4,16 @@
 
 ## How it works
 
-Quantization maps many real values to a smaller set of levels. Weight-only quantization reduces stored weight bytes, which can help a bandwidth-limited decoder. It does not automatically shrink activations or the key-value cache.
+Quantization allows only a few **levels**. Each real value snaps to the nearest one. Change <kbd>Largest value</kbd> and watch what happens to the five small values.
+
+![Five small values snap to the nearest of eight levels on one scale. Choose an ordinary or a huge largest value and see whether small values merge.](lab:outlier)
+
+One extreme value stretches the shared scale, so different small values can collapse into one. Finer scales or special handling of outliers reduce this, at a cost.
 
 ## What to check
 
-The weights may be unpacked into a higher precision before multiplication. When arithmetic, cache traffic or unpacking dominates, reducing weight storage gives much less speedup than its size ratio suggests. Compute-bound prompt processing may gain little from this weight-only scheme.
+**Weight-only** quantization shrinks the stored weights. It does not by itself shrink activations (values computed on the way) or the key-value cache (saved attention data).
 
-Accuracy can change too. If one extreme activation sets the scale for a whole tensor, nearby small values may collapse to the same quantized level. Per-channel scales or special handling of outliers can reduce that problem, with their own costs.
+Smaller weights can help a model that waits to read them from memory. Weights may be unpacked to higher precision before multiplication. When math, cache traffic or unpacking takes most of the time, the speedup is far below the size ratio.
 
-Measure the exact precision scheme on representative tasks and workloads. A smaller checkpoint, lower memory use and faster generation are related possibilities, not interchangeable measurements.
+Measure the exact scheme on representative tasks and workloads. Smaller files, lower memory use and faster replies are not interchangeable measurements.

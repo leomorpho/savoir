@@ -4,14 +4,20 @@
 
 ## How it works
 
-Many sets of weights fit the examples. A penalty makes large or complicated weights costly, so training chooses a compromise between fitting labels and satisfying the preference.
+A penalty makes large weights costly, so training compromises between fitting labels and keeping weights small. Watch the line's slope, then its misses on new flowers.
 
-An **L2** penalty uses squared weight sizes. It usually shrinks weights without setting them exactly to zero. An **L1** penalty uses absolute sizes and can remove weak weights entirely. In a probabilistic interpretation, these correspond to Gaussian and Laplace preferences, or priors, on the weights.
+![A line predicting petal width from petal length. A spring-like penalty pulls its slope toward flat, then new flowers show how far the line misses them.](lab:demo)
+
+Here a mild penalty misses new flowers less than none, while a strong one misses them most. This small sample was picked to show the effect; a penalty does not always help.
+
+An **L2** penalty uses squared weight sizes, as the model does. It usually shrinks weights without setting them exactly to zero. An **L1** penalty uses absolute sizes and can remove weak weights entirely. Read as probabilities, these are Gaussian and Laplace preferences, or priors, on the weights.
 
 ## What to check
 
-Penalty strength is chosen on validation data, not by how little training error remains. A stronger penalty can reduce overfitting but eventually causes underfitting.
+Choose penalty strength on validation data, not by training error.
 
-Units matter: a coefficient for kilometers must be larger than one for meters to express the same effect. Without comparable feature scales, the penalty treats equivalent effects differently.
+Units matter: a coefficient for kilometers must be larger than one for meters to express the same effect. Without comparable feature scales, the penalty treats equal effects differently.
 
-Even an apparently easy classification problem can need a constraint. With perfectly separated classes, unpenalized logistic regression can keep increasing weight magnitudes to drive log loss toward zero, without a finite best set of weights.
+With perfectly separated classes, unpenalized logistic regression can keep increasing weights to drive log loss toward zero, with no finite best set.
+
+Data: [Iris, R. A. Fisher, UCI](https://archive.ics.uci.edu/dataset/53/iris), CC BY 4.0, scikit-learn copy.

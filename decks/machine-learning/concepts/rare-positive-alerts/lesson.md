@@ -6,6 +6,14 @@
 
 A detector catches positives and raises false alarms on negatives. **Recall** is the fraction of actual positives caught. **Precision** is the fraction of alerts that really are positive. They answer different questions.
 
+## One review queue
+
+The detector catches every fault here. It also flags one in every hundred sound parts. Watch what reaches the inspector.
+
+![Vary the number of faults among 300 sound parts. True and false alarms travel to the same review desk.](lab:demo)
+
+With one fault, three of the four alerts waste a review. With five faults, most alerts are useful. The detector has not changed.
+
 ## What to check
 
 A low false-positive rate divides false alarms by all actual negatives. That denominator can be enormous. A detector can have high recall and a low false-positive rate while still wasting most reviewers' time.

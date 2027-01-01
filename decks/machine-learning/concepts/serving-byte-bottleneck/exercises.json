@@ -1,18 +1,36 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Fewer arithmetic operations always means faster inference.",
- "animation_todo": "Change batch size and memory bandwidth independently of arithmetic speed; show which resource determines the step and where the bottleneck changes.",
  "exercises": [
+  {
+   "id": "serving-byte-bottleneck-arrange",
+   "type": "qa",
+   "task": "arrange",
+   "q": "What upgrade can leave step time unchanged when reading weights takes longer than the overlapping arithmetic?",
+   "a": "A faster arithmetic unit on its own. The transfer still takes as long.",
+   "why": "The slower stream determines the pace of the pipeline.",
+   "see": "Watch a memory bus deliver four chunks to a processor while six arithmetic operations run on earlier data. Widen the bus or add arithmetic units and see which side finishes last."
+  },
+  {
+   "id": "serving-byte-bottleneck-predict",
+   "type": "qa",
+   "task": "predict",
+   "q": "Overlapping weight reads fall from four ticks to two. Arithmetic stays at three. What sets the new pace?",
+   "a": "Arithmetic now finishes last, so a step still takes three ticks.",
+   "why": "The limit can move when only one part speeds up.",
+   "see": "Watch a memory bus deliver four chunks to a processor while six arithmetic operations run on earlier data. Widen the bus or add arithmetic units and see which side finishes last."
+  },
   {
    "id": "serving-byte-bottleneck-choose",
    "type": "mcq",
    "q": "Small-batch decoding is limited by reading weights. Arithmetic becomes twice as fast, but bandwidth stays fixed. What should be expected?",
    "options": [
-    "Nearly twice the token rate automatically",
-    "Little gain if weight traffic remains the bottleneck",
-    "The weights need no memory reads"
+    "Token rate rises with the new arithmetic peak",
+    "Weight reads shrink with the shorter math step",
+    "More requests must now fit in memory",
+    "Token rate changes little while reads dominate"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Faster arithmetic cannot remove a wait for the same bytes."
   },
   {
@@ -25,7 +43,7 @@
   {
    "id": "serving-byte-bottleneck-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "A team buys faster processors for a decoder that waits on weight reads. Which assumption should it challenge?",
    "steps": [
     "Peak arithmetic alone determines a bandwidth-bound decoder’s speed.",
     "Batching can reuse loaded weights across requests.",
@@ -33,6 +51,13 @@
    ],
    "wrong": 0,
    "why": "Low arithmetic intensity can make bandwidth the limit instead of compute."
+  },
+  {
+   "id": "serving-byte-bottleneck-transfer",
+   "type": "qa",
+   "q": "One loaded weight block serves four requests instead of one. Which measurement might improve while individual waits grow?",
+   "a": "Total tokens per second may improve while a request waits for its batch.",
+   "why": "Reuse raises throughput, but waiting to form a batch can add latency."
   }
  ]
 }

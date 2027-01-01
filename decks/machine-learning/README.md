@@ -2,7 +2,7 @@
 
 The Software subdeck for learning from data, language-model mechanisms, serving and production feedback. These 22 concepts teach enduring decisions rather than formula recall or product settings.
 
-**Status:** all 22 concepts are text/1, with three exercises each. Each records an animation idea for a later interactive version.
+Every concept includes a diagram with one setting, two hands-on exercises and four text questions. Follow two cost curves to their crossing point, or watch a model update move a shared weight out of range for a skill it used to handle.
 
 ## 1 Learning from data
 

@@ -6,6 +6,14 @@
 
 Models fitted to different samples can fluctuate around a useful rule. Averaging their predictions can cancel some of those fluctuations and reduce variance.
 
+## One row per model
+
+Each square is one model on one test case. Red is a wrong answer. The bottom row is the majority vote.
+
+![Rows of right and wrong answers from several models, with their majority vote. Choose how many models vote.](lab:demo)
+
+Scattered mistakes are outvoted. The column where every model is wrong stays wrong, however many rows are added.
+
 ## What to check
 
 But if all predictors miss the same feature or learn the same misleading pattern, adding more of them repeats the mistake. For equally variable predictions with a fixed positive pairwise correlation, average variance approaches a nonzero floor determined by that shared correlation.

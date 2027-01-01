@@ -1,18 +1,36 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The loss is just a convenient way to count mistakes.",
- "animation_todo": "Change the error sizes and the loss; show which examples pull the fitted prediction and where a flat mistake count gives no learning signal.",
  "exercises": [
+  {
+   "id": "loss-is-a-choice-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Five flower lengths contain four short flowers and one much longer one. Which loss keeps a constant fit at the middle length?",
+   "a": "Absolute error.",
+   "why": "Absolute loss fits the median; squared loss fits the mean, which the distant measurement pulls upward.",
+   "see": "Five Iris petal lengths appear as points, with one much longer than the other four. Change Loss and watch the fitted constant line. Lines from points to the prediction show residuals. The measurements stay fixed; only the cost of errors changes."
+  },
+  {
+   "id": "loss-is-a-choice-break",
+   "type": "qa",
+   "task": "break",
+   "q": "With the same flower lengths, which loss pulls the constant prediction above all four short flowers?",
+   "a": "Squared error.",
+   "why": "The large residual has a stronger pull under squared loss. The mean moves away from the short cluster.",
+   "see": "Five Iris petal lengths appear as points, with one much longer than the other four. Change Loss and watch the fitted constant line. Lines from points to the prediction show residuals. The measurements stay fixed; only the cost of errors changes."
+  },
   {
    "id": "loss-is-a-choice-choose",
    "type": "mcq",
    "q": "Two numerical predictors make similar small errors, but one makes a huge error on an outlier. Which objective gives that outlier more influence?",
    "options": [
-    "Squared error",
     "Absolute error",
+    "Squared error",
+    "Median absolute error",
     "A count of correct class labels"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Squaring makes a very large residual disproportionately costly. Absolute error grows only in proportion to its size."
   },
   {
@@ -25,14 +43,27 @@
   {
    "id": "loss-is-a-choice-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "A team fits one constant to many ordinary prices and one extreme price. Which step is wrong?",
    "steps": [
-    "A training loss can give a slope before the predicted class changes.",
-    "Squared and absolute error give extreme residuals equal influence.",
-    "Evaluation should reflect the real task as well as training convenience."
+    "The extreme price has a large residual, the gap from the prediction.",
+    "Squared and absolute error give that extreme residual equal influence.",
+    "The loss choice can move the fitted prediction."
    ],
    "wrong": 1,
    "why": "Different losses give different influence to extreme errors and can favor different fitted predictions."
+  },
+  {
+   "id": "loss-is-a-choice-flat",
+   "type": "mcq",
+   "q": "A small weight update improves the true class probability, but leaves the predicted label unchanged. Which training signal can detect this progress?",
+   "options": [
+    "A right/wrong count only",
+    "The number of training rows",
+    "The probability log loss",
+    "The number of predicted classes"
+   ],
+   "answer": 2,
+   "why": "Log loss changes with the assigned probability, even before the winning label changes. A right/wrong count stays flat."
   }
  ]
 }

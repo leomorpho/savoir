@@ -1,19 +1,37 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A language model sees the same words and letters that a human sees.",
- "animation_todo": "Change a word, spelling or language and show its token pieces; compare counting tokens, characters and visible words.",
  "exercises": [
+  {
+   "id": "tokens-are-pieces-fix",
+   "type": "qa",
+   "q": "A made-up tokenizer keeps a lowercase word as few pieces, but splits spaced-out letters one by one. How could you give a model every letter as a separate item?",
+   "a": "Write the letters with spaces between them.",
+   "why": "Each letter then arrives as its own token.",
+   "task": "fix",
+   "see": "Letter tiles of a word are cut at token boundaries and turned into numbered blocks for the model. Choose lowercase, capitals or spaced letters, and watch how many blocks arrive."
+  },
+  {
+   "id": "tokens-are-pieces-break",
+   "type": "qa",
+   "q": "A made-up tokenizer cuts a lowercase word into two pieces and the same word in capitals into four. Do two spellings of one word cost the same?",
+   "a": "No. The capitals take four tokens and the lowercase two.",
+   "why": "Token counts follow the pieces, not the word or its visible length.",
+   "task": "break",
+   "see": "Letter tiles of one word are cut into pieces and become numbered blocks. Choose how the word is written and count the blocks that reach the model."
+  },
   {
    "id": "tokens-are-pieces-choose",
    "type": "mcq",
-   "q": "Two texts have the same number of visible words. Must they occupy the same number of model tokens?",
+   "q": "Two texts have the same number of visible words. Must they take the same number of model tokens?",
    "options": [
-    "Yes, every word is one token",
+    "Yes, a tokenizer gives each word one token",
     "No, words can split into different numbers of pieces",
-    "Yes, unless punctuation appears"
+    "Yes, unless one text has punctuation",
+    "No, but only when the texts are in different languages"
    ],
    "answer": 1,
-   "why": "Token boundaries depend on the tokenizer and text, not just spaces."
+   "why": "Token boundaries depend on the tokenizer and the text, not just on spaces."
   },
   {
    "id": "tokens-are-pieces-explain",
@@ -25,14 +43,21 @@
   {
    "id": "tokens-are-pieces-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "A team builds a letter counter. Which step is wrong?",
    "steps": [
-    "Tokenizer pieces may include several characters.",
-    "Visible word count need not equal token count.",
-    "Embedding lookup turns each token into a separately represented list of letters."
+    "They send the word to the model and trust its letter count.",
+    "They check the count with code that reads each character.",
+    "They measure the prompt length with the model's own tokenizer."
    ],
-   "wrong": 2,
-   "why": "Embedding lookup preserves the tokenizer units; it does not turn each token into separately presented characters."
+   "wrong": 0,
+   "why": "The model gets token IDs, not letters. Count characters in code."
+  },
+  {
+   "id": "tokens-are-pieces-transfer",
+   "type": "qa",
+   "q": "Why can a familiar word use fewer tokens than an equally long rare name?",
+   "a": "The tokenizer may store the familiar word as one piece, while splitting the rare name into smaller pieces.",
+   "why": "Token counts depend on the vocabulary and boundaries, not just character count."
   }
  ]
 }

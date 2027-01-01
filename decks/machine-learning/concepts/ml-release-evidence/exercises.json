@@ -1,16 +1,34 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A better offline score is enough to release a model everywhere.",
- "animation_todo": "Choose offline replay, shadow or canary; show which observations become available and a subgroup regression hidden by the overall score.",
  "exercises": [
+  {
+   "id": "ml-release-evidence-fix",
+   "type": "qa",
+   "task": "find",
+   "q": "How can a team learn how users react to a new model while limiting who it can hurt?",
+   "a": "Give it to a small share of live users, watch each important group, and be ready to roll back.",
+   "why": "Reactions need exposure, and a small monitored share limits the damage.",
+   "see": "A new model pleases most users and hurts a small group. Choose a shadow run, a few live users or everyone, and an average or by-group report. Only answers that reach users change faces, and an average hides the harmed group."
+  },
+  {
+   "id": "ml-release-evidence-break",
+   "type": "qa",
+   "task": "miss",
+   "q": "How can a live release hurt a group of users while the report still looks good?",
+   "a": "Report only one average. Gains among most users cover the harm to a small group.",
+   "why": "An average mixes groups, so a minority's failures can vanish in it.",
+   "see": "A new model pleases most users and hurts a small group. Choose a shadow run, a few live users or everyone, and an average or by-group report. Only answers that reach users change faces, and an average hides the harmed group."
+  },
   {
    "id": "ml-release-evidence-choose",
    "type": "mcq",
    "q": "A shadow model runs on live requests but users never see its recommendations. What cannot this establish?",
    "options": [
-    "Its runtime on live-shaped inputs",
+    "How long it takes to answer real requests",
     "How users respond to its recommendations",
-    "How its outputs differ from the current model"
+    "How often its answers differ from the current model",
+    "How often it fails on unusual real requests"
    ],
    "answer": 1,
    "why": "User response requires exposing outputs; shadow execution deliberately avoids that effect."
@@ -25,14 +43,27 @@
   {
    "id": "ml-release-evidence-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "A team's new ranking model beats the old one and they write three notes. Which note is wrong?",
    "steps": [
-    "Improving the producer model’s ranking makes downstream score contracts irrelevant.",
-    "Shadow outputs cannot measure user response when they are never shown.",
-    "Averages can hide important subgroup regressions."
+    "The ranking is better, so the fraud team's cut-off on our score needs no check.",
+    "Our shadow run cannot tell us whether people will click the new results.",
+    "The average rose, but we still have to look at new users on their own."
    ],
    "wrong": 0,
    "why": "An undeclared or ignored consumer can break when the score meaning shifts, even if the producer improves its own metric."
+  },
+  {
+   "id": "ml-release-evidence-offline",
+   "type": "mcq",
+   "q": "A model wins clearly on recorded cases, but those cases were collected while the old model chose what users saw. What follows?",
+   "options": [
+    "It will win live too, since recorded cases are real user data",
+    "The result is useful evidence, but live behavior is still untested",
+    "The result is worthless, so it should be thrown away entirely",
+    "It will lose live, since the old model shaped the recorded cases"
+   ],
+   "answer": 1,
+   "why": "Recorded cases are real but limited to what happened before. New outputs can lead users to behave differently."
   }
  ]
 }

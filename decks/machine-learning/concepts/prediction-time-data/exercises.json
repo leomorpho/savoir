@@ -1,19 +1,37 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A random train/test split prevents every kind of leakage.",
- "animation_todo": "Move the prediction date and split boundary; reveal features from the future and repeated entities crossing from training to evaluation.",
  "exercises": [
+  {
+   "id": "prediction-time-data-fix",
+   "type": "qa",
+   "q": "A shop predicts delays at noon. Order, dispatch and arrival records appear at 9, 11 and 13. Which is the freshest usable record?",
+   "a": "The 11 o’clock dispatch record.",
+   "why": "The arrival is still unknown, and the order is older than dispatch.",
+   "task": "fix",
+   "see": "Pick the source record for an offline replay. Each page marks a posting time. A clock marks the forecast, and the live view shows whether it can supply that page."
+  },
+  {
+   "id": "prediction-time-data-break",
+   "type": "qa",
+   "q": "How could a held-out order leak the future into a forecast?",
+   "a": "Include a record posted after the forecast, such as the first scan after that time.",
+   "why": "Holding out an order separates rows, but cannot make later information available earlier.",
+   "task": "break",
+   "see": "Choose a record for the replay. Compare its arrival with the prediction clock. A page posted after that clock cannot enter the live system at prediction time."
+  },
   {
    "id": "prediction-time-data-choose",
    "type": "mcq",
-   "q": "A predictor will diagnose patients never seen during training. Each patient has many scans. Which split best tests that use?",
+   "q": "A predictor must work for new customers. Each has several orders. How should a test split the data?",
    "options": [
-    "Randomly assign scans independently",
-    "Keep every patient entirely in one split",
-    "Put later scans from each patient in training"
+    "Randomly assign individual orders",
+    "Group all orders by customer",
+    "Hold out the last order per customer",
+    "Group all orders by purchase hour"
    ],
    "answer": 1,
-   "why": "A patient-level split prevents recognizing the same person across training and test."
+   "why": "Grouping by customer keeps familiar customers out of the test. Time and row splits can still mix their orders."
   },
   {
    "id": "prediction-time-data-explain",
@@ -25,14 +43,21 @@
   {
    "id": "prediction-time-data-repair",
    "type": "find_error",
-   "q": "A design review contains three claims. Which is wrong?",
+   "q": "A team prepares a test for a text model. Which claim fails?",
    "steps": [
-    "Group splits can keep a patient out of both training and test.",
-    "Exact text deduplication rules out every form of benchmark contamination.",
-    "A feature must exist when the prediction is made."
+    "We removed exact copies of training questions.",
+    "That rules out any prior exposure to these tasks.",
+    "Our tests include questions translated from another language."
    ],
    "wrong": 1,
-   "why": "A paraphrase or translation can expose the same task without sharing exact word sequences."
+   "why": "A translation or paraphrase can carry over the same task without matching the words."
+  },
+  {
+   "id": "prediction-time-data-transfer",
+   "type": "qa",
+   "q": "A scan was taken at 8 but its result was posted at 11. Could a 9 o’clock forecast have used the result?",
+   "a": "No. Use the posting time to decide when the result became available.",
+   "why": "The date of the underlying event alone cannot establish availability."
   }
  ]
 }
