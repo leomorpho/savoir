@@ -1,15 +1,15 @@
 # Do tax cuts pay
 
-**A revenue peak exists somewhere, but that alone says nothing about which side today's rate is on.**
+**A revenue peak exists somewhere, but that alone does not say which side of it a tax is on.**
 
-## Mechanism
+## Two ends of the curve
 
-A cut pays for itself only if the response recovers the whole loss. Where income can be relabelled or moved, the peak is lower, so law design shapes it.
+At a zero rate nothing is raised. At a full rate almost nothing is, because few would report or earn taxable income. A rate between raises the most. A cut raises revenue only if today's rate is above that peak.
 
-## Worked example
+## Growth is not the whole bill
 
-A cut boosts growth and recovers part of the lost revenue, but the budget still loses.
+A tax cut lifts some activity and brings back some revenue. The budget still loses unless the extra equals everything given up.
 
-## Where it stops
+## Escape routes move the peak
 
-Evidence is specific to each tax and place.
+If high earners can relabel salary as lower-taxed income, a higher rate collects less. Closing routes can raise the peak, although people may still work or invest less. Judge each tax and place with its own evidence.

@@ -9,7 +9,7 @@
    "q": "Two savers get identical returns in opposite order. When will they end with the same amount, and why?",
    "a": "When no money is added or removed. The same growth factors multiply to the same result in either order.",
    "why": "A withdrawal between returns changes the amount that later returns apply to. Without it, only the set of returns matters.",
-   "see": "Two rows of money receive the same four returns, with the loss first on one side and last on the other. Change how much is spent each year. With nothing spent the rows finish level, and spending pulls the early-loss row below."
+   "see": "Two paths trace the same four returns, with the loss first in blue and last in purple. Change yearly spending. Slopes show market returns; red drops show money taken out before the next return. With no spending both finish together; withdrawals leave the early-loss path lower."
   },
   {
    "id": "economics_sequence_risk_survive",
@@ -18,7 +18,7 @@
    "q": "A retiree faces a large loss in the first year of spending. Which changes to the plan reduce the harm, and what can a cash reserve not do?",
    "a": "Selling less after the loss helps, either by spending less or by drawing on a cash reserve. A reserve is finite and cannot make up a lasting shortfall.",
    "why": "Selling less at low prices keeps more money invested for the rebound. A reserve is finite, and money set aside misses any gains the invested money makes.",
-   "see": "A saver loses in the first year and then gains. Change whether a year of spending is kept in cash and whether spending is halved after a loss. The rows compare your plan with plain spending."
+   "see": "Two paths compare your plan in blue with plain spending in grey after a first-year loss. Change the cash reserve and whether spending is halved after a loss. Red drops show withdrawals; a green mark shows cash set aside. Compare money left and total spending, since protecting one can reduce the other."
   },
   {
    "id": "economics_sequence_risk_saver",
@@ -38,13 +38,32 @@
    "type": "mcq",
    "q": "A retirement plan is judged only by its average expected return. What is it missing?",
    "options": [
-    "Nothing, the average already includes bad years",
-    "Whether losses could arrive while spending has just begun",
-    "The exact date of each gain",
-    "Whether returns are measured monthly or yearly"
+    "Little, because a good average already allows for the bad years",
+    "Whether large losses could arrive while spending has just begun",
+    "The exact year of each gain, which decides the final average",
+    "Whether the average was measured from monthly or yearly data"
    ],
    "answer": 1,
    "why": "A plan can have a good average and still fail if the first years are bad and money keeps leaving."
+  },
+  {
+   "id": "economics_sequence_risk_order",
+   "type": "find_error",
+   "q": "A retiree withdraws the same money each year from two paths with identical returns in opposite order. One step is wrong. Which?",
+   "steps": [
+    "An early loss leaves a smaller balance for later recovery.",
+    "Withdrawals remove money that could have earned later returns.",
+    "Since the average return is the same, both paths must end equal."
+   ],
+   "wrong": 2,
+   "why": "Cash taken out between returns makes their order matter."
+  },
+  {
+   "id": "economics_sequence_risk_bad-first-year",
+   "type": "qa",
+   "q": "A retiree can reduce spending after a bad first year. Why can that help, and what can it not guarantee?",
+   "a": "It leaves more money invested to recover. It cannot guarantee that savings last through a long slump or lifetime, especially if essential spending cannot fall.",
+   "why": "Flexibility reduces pressure on assets but cannot remove uncertainty."
   }
  ]
 }

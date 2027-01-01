@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The average tells you what a typical member of the group has or experiences.",
- "animation_todo": "Drag one household in a row of ten ever higher and watch the mean marker slide while the median stays put.",
  "exercises": [
+  {
+   "id": "numbers_mean_median-split",
+   "type": "qa",
+   "task": "split",
+   "q": "Ten equal incomes share a total raise. How could the mean rise while the median stays put?",
+   "a": "Give the whole raise to one household. Both middle incomes stay unchanged.",
+   "why": "The mean includes the top income. The median depends on the fifth and sixth values.",
+   "see": "Ten dots are incomes in order. Distribute a fixed raise among one, six or all ten households. The cyan mean stays at the same final value while the two purple middle incomes move."
+  },
+  {
+   "id": "numbers_mean_median-middle",
+   "type": "qa",
+   "task": "middle",
+   "q": "Six of ten equally paid workers get the same raise. Where does the new median sit relative to the mean?",
+   "a": "Above it. Both middle workers received the full raise, while four workers received nothing.",
+   "why": "Including the four unchanged wages pulls the mean below the middle pair.",
+   "see": "Ten dots are incomes in order. Distribute a fixed raise among one, six or all ten households. The cyan mean stays at the same final value while the two purple middle incomes move."
+  },
   {
    "id": "numbers_mean_median_village",
    "type": "qa",
@@ -13,16 +30,34 @@
   {
    "id": "numbers_mean_median_births",
    "type": "qa",
-   "q": "Across all countries taken together, births per woman average a little over two. Why does that not mean the typical person lives in a country near two?",
-   "a": "The average blends many countries well below two with fewer far above it.",
-   "why": "A middle value can come from two groups on either side of it."
+   "q": "Suppose births per woman average a little over two across all countries taken together. Why might the typical person still not live in a country near two?",
+   "a": "Many countries could be well below two while fewer are far above it. The average lands between them, where few countries need be.",
+   "why": "A middle value can come from two separate groups on either side of it."
   },
   {
    "id": "numbers_mean_median_budget",
-   "type": "qa",
-   "q": "A health insurer must set next year's total budget, and a few claims are enormous. Should they plan from the typical (median) claim? Explain.",
-   "a": "No. A total is the mean cost per member times the number of members, so the rare huge claims must be in it. The median describes a typical member and would badly understate the total.",
-   "why": "The median is better for a typical case. A total needs the mean."
+   "type": "mcq",
+   "q": "A health insurer must set next year's total budget. A few members have enormous claims. Which starting figure fits best?",
+   "options": [
+    "The median claim per member, times the number of members",
+    "The most common claim, times the number of members",
+    "The mean claim per member, times the number of members",
+    "The mean claim with the enormous claims removed"
+   ],
+   "answer": 2,
+   "why": "A total has to contain the rare huge claims. Only the full mean, multiplied by the member count, rebuilds the total."
+  },
+  {
+   "id": "numbers_mean_median_error",
+   "type": "find_error",
+   "q": "A team adds one very highly paid manager to nine workers on similar wages. One step is wrong. Which?",
+   "steps": [
+    "The mean wage rises, because the total rises by far more than one share.",
+    "The median wage may barely move, because the middle of the line barely shifts.",
+    "So the typical worker is now paid much more."
+   ],
+   "wrong": 2,
+   "why": "The higher mean comes from the new manager. No existing worker's pay changed."
   }
  ]
 }

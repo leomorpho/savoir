@@ -9,7 +9,7 @@
    "q": "In a growing economy, what decides how much of current production old scrap can supply?",
    "a": "How much was built when today's scrap was made, set by growth and product life, and how much of it is recovered.",
    "why": "Longer lives reach further back to smaller output. Losses in recovery cut what returns.",
-   "see": "Bars show what earlier periods built. You choose how long products last and how much is recovered. Scrap, losses and new ore flow toward what is needed now."
+   "see": "Older buildings hold steel beams until they come down. Recovered beams move into a new frame, lost material goes to a bin and new ore fills the gap. You choose product life and recovery; beams in younger buildings stay in use."
   },
   {
    "id": "numbers_recycling_limits-ore",
@@ -18,7 +18,7 @@
    "q": "A country recovers all of its steel scrap but is still building new towns. Why does it still need ore?",
    "a": "Today's scrap was made when output was smaller than now. Growth adds more to the stock than the old products give back.",
    "why": "Full recovery closes the gap only when the stock stops growing and early products retire.",
-   "see": "Bars show what earlier periods built. You change whether production grows or stays steady, and how much scrap is recovered. New ore fills whatever the returning scrap cannot."
+   "see": "Older buildings hold steel beams until they come down. Recovered beams move into a new frame, while lost material goes to a bin. New ore fills the remaining spaces. You change whether production grows or stays steady, and how much scrap is recovered."
   },
   {
    "id": "numbers_recycling_limits-regions",
@@ -58,6 +58,25 @@
    ],
    "answer": 0,
    "why": "Longer lives still save material overall, but they delay scrap from the growing stock."
+  },
+  {
+   "id": "numbers_recycling_limits-fe",
+   "type": "find_error",
+   "q": "A mayor says full recycling will end the town's need for new metal. Which step is wrong?",
+   "steps": [
+    "The town recovers all the metal in buildings it takes down.",
+    "So that metal is enough for this period's construction.",
+    "The town is building much more now than when those buildings went up."
+   ],
+   "wrong": 1,
+   "why": "Old buildings hold less metal than a larger building programme needs. New ore fills the gap."
+  },
+  {
+   "id": "numbers_recycling_limits-why_both",
+   "type": "qa",
+   "q": "A town wants to buy less new steel. Why is better sorting alone not enough while it keeps expanding?",
+   "a": "Sorting returns more of the old steel, but the expanding town needs more than its old products contain.",
+   "why": "Recovery reduces losses. It cannot create scrap from steel still in use."
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "A change in this year's inflow is a change of similar size in the total.",
- "animation_todo": "A tank with an inflow tap and an outflow drain. Set both and watch the level lag behind the taps.",
+ "animation_todo": "A water tank with a tap and an open drain. One setting turns the tap down, showing the level still rise until inflow drops below the drain.",
  "exercises": [
   {
    "id": "numbers_migrant_stock_closed",
@@ -13,8 +13,8 @@
   {
    "id": "numbers_migrant_stock_arsenal",
    "type": "qa",
-   "q": "The total number of nuclear warheads in the world fell last year, yet analysts say more are ready for use. How can both be true?",
-   "a": "Retired warheads were dismantled faster than new ones were added to the usable stock.",
+   "q": "The total number of nuclear warheads falls in one year, yet analysts say more are ready for use. How can both be true?",
+   "a": "Retired warheads can be dismantled faster than the total is replenished, while other warheads move into or are added to the usable stock.",
    "why": "A total can mix parts that move in opposite directions."
   },
   {
@@ -26,10 +26,28 @@
   },
   {
    "id": "numbers_migrant_stock_inflow_falls",
-   "type": "qa",
-   "q": "New arrivals in a country fall by a third, yet more foreign-born people live there than the year before. Explain how, and what would have to happen for the number to fall.",
-   "a": "Arrivals, though lower, still exceed departures and deaths among foreign-born residents, so the stock keeps rising. It falls only when those outflows exceed arrivals.",
-   "why": "The level changes by the difference between what comes in and what leaves."
+   "type": "mcq",
+   "q": "New arrivals in a country fall by a third. What must happen to the number of foreign-born residents?",
+   "options": [
+    "It falls, because fewer people are arriving than before",
+    "It depends on whether arrivals still exceed exits from the group",
+    "It falls by about a third over the same period",
+    "It stays level, because lower arrivals cancel earlier growth"
+   ],
+   "answer": 1,
+   "why": "A stock responds to inflow minus outflow. A smaller inflow can still exceed returns and deaths."
+  },
+  {
+   "id": "numbers_migrant_stock_error",
+   "type": "find_error",
+   "q": "A library tracks its members. One step is wrong. Which?",
+   "steps": [
+    "Fewer people joining this year means membership must be falling.",
+    "The library should compare the people joining with the people leaving.",
+    "It should count members at the start and end of the year."
+   ],
+   "wrong": 0,
+   "why": "A smaller inflow can still exceed the outflow, so membership can keep growing."
   }
  ]
 }

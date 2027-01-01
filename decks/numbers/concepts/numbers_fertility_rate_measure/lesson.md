@@ -1,11 +1,17 @@
 # Delayed births distort the rate
 
-**The yearly fertility rate adds up one year's birth rates at each age, so it describes a woman who does not exist.** When parents postpone births, it dips below what families eventually have.
+**The yearly fertility rate adds one year's birth rates at every age.** It describes a model lifetime, not the completed family size of a real group. Delaying births can make it dip.
 
-## How it works
+## One year is not one life
 
-The **total fertility rate** says how many children a woman would have if she passed through this year's rates at every age. **Completed fertility** is what a real generation had by the end of its childbearing years. Postponing moves births into later years, so each year looks short. When postponing stops, the yearly rate rises with no change in family size. Replacement, the level that keeps generations the same size, without migration is a little above two: slightly more boys are born than girls, and not all girls survive to have children.
+The **total fertility rate** says how many children a woman would have if she lived through one year's age-specific birth rates. **Completed fertility** counts what a real generation had by the end of childbearing.
 
-## A case
+Suppose women start having children later. Some births leave this year and appear in later years. The yearly rate can fall even if lifetime family size changes much less. When delay stops, the rate can rise without anyone planning more children.
 
-A country where the age of first motherhood climbs steadily records a very low rate. Women of the same generation, followed to age 45, turn out to have noticeably more. If a rate of 0.75 births per woman stayed constant, with no migration, each generation would be roughly a third the size of the one before.
+## The next generation
+
+Without migration, holding generation size needs slightly more than two births per woman. Slightly more boys than girls are born, and some girls die before adulthood.
+
+A rate of 0.75 births per woman, held for generations with no migration, would leave each generation about a third the size of the previous one. A single year's figure does not prove it will stay there.
+
+To judge a fertility change, check whether birth timing shifted and follow completed family size once possible.

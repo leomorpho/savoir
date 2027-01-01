@@ -1,11 +1,15 @@
 # Overlapping risks
 
-**A figure for deaths due to one risk asks what would happen if that risk vanished, so figures overlap and cannot be added.** They are estimates, not certificates.
+**A death attributed to a risk is an estimate of what might not happen if that risk vanished.** Separate risk totals can overlap, so do not add them into a count of different people.
 
-## How it works
+## Two causes can protect one person
 
-**Risk factors** are changeable exposures behind diseases, such as high blood pressure, air pollution and tobacco. No certificate says "air pollution". Researchers study how much an exposure raises the chance of certain diseases, then estimate how many of those deaths would not have happened without it. A death with two causes can be prevented either way, so it counts under both. Counting years of life rather than deaths can reorder the list.
+Suppose a smoker with high blood pressure dies of a heart attack. Removing either exposure might have prevented that death. It can appear in both the tobacco and high blood pressure estimates, although only one person died.
 
-## A case
+## The certificate does not name the risk
 
-A smoker with high blood pressure dies of a heart attack. Removing either might have prevented it, so this death appears in both figures. Adding the two would count it twice.
+**Risk factors** are changeable exposures, such as high blood pressure, tobacco and air pollution. Studies estimate how an exposure changes disease risk and apply that relationship to deaths. No certificate needs to say "air pollution" for researchers to estimate its effect.
+
+Counting lost healthy years can change which risk ranks higher. Air pollution also harms newborns and children, whose early illness or death can involve many years.
+
+When choosing prevention, compare what each action could avoid and whether it helps the same people. A sum of separate attributable deaths is not the number both actions would save together.

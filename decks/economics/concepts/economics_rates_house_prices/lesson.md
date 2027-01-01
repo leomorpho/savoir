@@ -1,15 +1,15 @@
 # Rates and house prices
 
-**Lower rates raise the value of future rents and let buyers borrow more**, pushing prices up.
+**Lower interest rates raise the value of future rent and let buyers borrow more, pushing house prices up.**
 
-## Mechanism
+## Same house, higher price
 
-The effect is larger where supply is blocked. Rate rises need not bring equal falls, since many owners need not sell.
+Suppose a house earns the same rent before and after rates fall. That future rent is worth more today when savings earn less. Cheaper borrowing also lets buyers bid higher. The price can rise although the house is no better.
 
-## Worked example
+## Building changes the result
 
-A house and its rent stay unchanged while rates fall, and its price rises.
+Where homes can be built quickly, extra demand can bring more homes. Where building is blocked, it mostly raises the price of existing ones. Cheap credit and building rules work together.
 
-## Where it stops
+## Rises and falls differ
 
-Forced sales from job loss make falls larger. Fixed cheap loans hold owners in place.
+Higher rates need not reverse the earlier rise. Owners with cheap fixed loans or secure jobs can wait instead of selling low. Job losses can force sales and make falls larger. Before predicting a price drop, ask whether enough owners actually have to sell.

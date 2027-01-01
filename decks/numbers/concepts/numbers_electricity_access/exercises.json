@@ -1,35 +1,53 @@
 {
  "format": "text/1",
  "mistake": "Extending coverage or connections solves the problem for everyone it reaches.",
- "animation_todo": "Houses with wires, a supply meter and a cooking fire. Add a connection, then reliability, then clean cooking.",
+ "animation_todo": "A village evening with a wire to every house. One control sets supply hours, and bulbs, a shop fridge and a cooking fire show what the wire does and does not deliver.",
  "exercises": [
   {
    "id": "numbers_electricity_access_same_number",
    "type": "qa",
-   "q": "Many homes were connected in a region, yet the number without power barely changed. Why?",
-   "a": "The population grew about as fast as connections did. New hook-ups reached more homes while the group without power stayed about the same size.",
-   "why": "Totals depend on both new links and new people."
+   "q": "Many new homes gain a connection, but the number without power barely changes. How can that happen?",
+   "a": "The population can grow about as fast as connections do.",
+   "why": "The total depends on new people and new links."
   },
   {
    "id": "numbers_electricity_access_cooking",
    "type": "qa",
-   "q": "Every house on a street has electric light, yet smoke still harms health. What may the lights leave untouched?",
-   "a": "Cooking. Many households with electric light still cook over wood, charcoal or kerosene, and the indoor smoke causes serious disease.",
-   "why": "Clean cooking is a separate access problem."
+   "q": "Every house has electric light. Why can indoor smoke still be a problem?",
+   "a": "People may still cook with wood, charcoal or kerosene.",
+   "why": "Light and clean cooking are separate services."
   },
   {
    "id": "numbers_electricity_access_signal",
-   "type": "qa",
-   "q": "A scheme covers remote areas with signal to bring billions online. Why would most offline people be unaffected?",
-   "a": "They already live within range and face cost and skill barriers.",
-   "why": "Coverage is only one hurdle."
+   "type": "mcq",
+   "q": "A scheme extends mobile signal in an area where many offline people already have coverage. What barrier may still remain?",
+   "options": [
+    "Too few masts for the signal to reach their homes",
+    "A missing place in the official count of covered people",
+    "Lack of a suitable phone, data money or the skill to use it",
+    "A signal too weak to carry calls in the valley"
+   ],
+   "answer": 2,
+   "why": "A signal is only one requirement for using the internet."
   },
   {
    "id": "numbers_electricity_access_report",
    "type": "qa",
-   "q": "A report says a village has full access, yet homes are dim most evenings. Why might it still be accurate?",
-   "a": "The count records a source of power, not how much or how reliably.",
-   "why": "Definition decides what \"access\" means."
+   "q": "Why can a full-electricity-access report coexist with homes that are dim most evenings?",
+   "a": "The count may record that a source exists, not how much power arrives or how reliably.",
+   "why": "The definition controls what the report can claim."
+  },
+  {
+   "id": "numbers_electricity_access_shop",
+   "type": "find_error",
+   "q": "A visitor checks a village reported as fully connected. Which step is wrong?",
+   "steps": [
+    "A wire to a shop proves that its machines can run whenever needed.",
+    "Frequent power cuts stop the shop's machines.",
+    "The shop keeps a diesel generator for those cuts."
+   ],
+   "wrong": 0,
+   "why": "A connection says nothing about how much power arrives or how reliably."
   }
  ]
 }

@@ -1,15 +1,13 @@
 # Dating a turning point
 
-**To explain why one region pulled ahead, first pin down when.** A cause must come before its effect.
+**To explain why one region pulled ahead, first establish when.** A cause has to come before its effect.
 
-## Mechanism
+## The date filters the causes
 
-A late gap points to things like handy coal and overseas land. An early one points to older differences in markets or wages. Candidate causes should predict different things, and comparing places that had one ingredient without the result tests them.
+One historian says Europe's lead over China opened around 1800. Another says it was clear before 1700. A late date points toward things like handy coal and overseas land. An early one points toward older differences in markets, wages or institutions. The evidence does not all agree, and comparing one rich region with a whole country can mislead.
 
-## Worked example
+## Test what each story predicts
 
-Wages were high in one economy, so machines seem attractive. But if workers there also produced more, each unit of output was not costlier in labour.
+Several advantages can all be present without mattering equally. High wages might encourage machines, but not if workers also produced enough more to make each unit of output no costlier in labour.
 
-## Where it stops
-
-Comparing a rich region with a whole country misleads. Historians still dispute dates and weights, including the role of wealth from slavery.
+To judge a cause, look for what it predicts that others do not, and study places that had it without the same result. Weights remain disputed, including the role of wealth from slavery, and causes may have needed each other.

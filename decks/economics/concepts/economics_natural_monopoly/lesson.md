@@ -2,14 +2,14 @@
 
 **Where one network is cheapest, regulate its owner and open the parts that can compete.**
 
-## Mechanism
+## One pipe, many promises
 
-A price cap rewards cutting waste and also upkeep. Guaranteed returns reward overspending. Public ownership faces political temptation to defer repair. Separating wires from retail keeps competition where it works.
+It would be wasteful to lay several water pipes to the same house. That leaves one owner with power. If a price cap lets it keep savings, it has a reason to cut waste. It also has a reason to skip upkeep whose damage appears years later.
 
-## Worked example
+## Ownership is not a cure
 
-A capped water firm saves money by neglecting pipes until spills appear.
+A public owner may delay repairs to keep bills low before an election. A guaranteed return can push a private owner towards too much spending. Good checks on quality and investment matter under either owner.
 
-## Where it stops
+## Wires and sellers
 
-Good regulation often matters more than ownership. Tight coordination limits separation.
+Electricity wires can remain one regulated network while several firms sell power through them. Separation is harder where close coordination matters, as with trains and track. When judging a reform, ask which part must be shared and who checks its upkeep.

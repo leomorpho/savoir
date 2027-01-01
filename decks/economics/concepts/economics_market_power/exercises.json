@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "A big market share proves abuse, or a free market share shows none.",
-  "animation_todo": "Let firms compete, buy rivals or restrict workers. The learner tracks prices, pay and entry.",
-  "exercises": [
-    {
-      "id": "economics_market_power-superstar",
-      "type": "qa",
-      "q": "A few firms have taken a much larger share of their industry. Why is that alone not proof that competition has failed?",
-      "a": "They may have won because they make things better or cheaper, and customers moved to them. You need to check whether rivals can still challenge them and how prices behave.",
-      "why": "Winning fairly and then using the position to block others can happen in sequence. So the same large share may be harmless in one decade and harmful later."
-    },
-    {
-      "id": "economics_market_power-buy-to-shelve",
-      "type": "qa",
-      "q": "A big drug company pays well for a small rival's promising treatment and then stops developing it. Why might a company spend money to do nothing with it?",
-      "a": "The treatment threatened sales of something it already sells. Removing the future competitor protects those profits, even though patients never get the new option.",
-      "why": "This is called a killer acquisition. It is hard to catch because the rival may be small and have no sales yet, so market shares barely change."
-    },
-    {
-      "id": "economics_market_power-cannot-leave",
-      "type": "qa",
-      "q": "A contract stops a sandwich shop worker from taking a job at a competing shop. Why could this hold down pay even if the worker never tries to leave?",
-      "a": "The employer knows rivals cannot bid for the worker, so it has less reason to raise wages to keep them.",
-      "why": "It is market power over workers. Studies of a ban for hourly workers in Oregon found their wages rose by a few percent."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "A big market share proves abuse, or a free market share shows none.",
+ "animation_todo": "A street of repair shops, with one large chain and a small rival holding a new tool. Step through a buyout and watch the tool leave the street.",
+ "exercises": [
+  {
+   "id": "economics_market_power-superstar",
+   "type": "find_error",
+   "q": "A firm’s market share grows sharply. One step is wrong. Which?",
+   "steps": [
+    "The larger share by itself proves that no rival can now challenge the firm.",
+    "Customers may choose it because it is cheaper or better.",
+    "Its conduct and the ability of rivals to enter need checking."
+   ],
+   "wrong": 0,
+   "why": "Success can raise a share without blocking rivals, though later conduct can still do so. Winning fairly and then using the position to block others can happen in sequence. So the same large share may be harmless in one decade and harmful later."
+  },
+  {
+   "id": "economics_market_power-buy-to-shelve",
+   "type": "mcq",
+   "q": "A large drug firm buys a tiny company with a promising rival treatment, then stops developing it. Which concern is most specific?",
+   "options": [
+    "It may have removed a future rival before that rival could win sales",
+    "It now has a large share gain because the rival had many current sales",
+    "It must have acted unlawfully simply because it bought another firm",
+    "It lowers costs by combining two treatments already sold at scale"
+   ],
+   "answer": 0,
+   "why": "The threat is to future competition, so current market share may barely move. This is called a killer acquisition. It is hard to catch because the rival may be small and have no sales yet, so market shares barely change."
+  },
+  {
+   "id": "economics_market_power-cannot-leave",
+   "type": "qa",
+   "q": "A contract stops a sandwich shop worker from taking a job at a competing shop. Why could this hold down pay even if the worker never tries to leave?",
+   "a": "The employer knows rivals cannot bid for the worker, so it has less reason to raise wages to keep them.",
+   "why": "It is market power over workers. Studies of a ban for hourly workers in Oregon found their wages rose by a few percent."
+  },
+  {
+   "id": "economics_market_power-test-challenge",
+   "type": "qa",
+   "q": "A popular search tool has a large share. What would help you judge whether it still faces real competition?",
+   "a": "Whether rivals can reach users and improve their offer, how hard it is to switch and whether quality or terms worsen. Check conduct that blocks entry.",
+   "why": "Share tells who is winning now. It does not by itself tell whether others can challenge."
+  }
+ ]
 }

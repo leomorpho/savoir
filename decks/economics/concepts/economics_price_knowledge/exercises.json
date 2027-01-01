@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "Capping a price protects the people who need a good.",
-  "animation_todo": "Cut supply and compare a free price with a capped one. The learner sees queues and unmet need under the cap, and new supply arriving under the free price.",
-  "exercises": [
-    {
-      "id": "economics_price_knowledge-unseen-mine",
-      "type": "qa",
-      "q": "A mine floods far away, and a plumber who has never heard of it starts using less copper. To get the same result by giving orders, what would a central planner have to know?",
-      "a": "What copper is worth to every user in every use, and who could most easily switch, kept up to date daily. That knowledge is scattered and mostly unwritten. A price gathers it without anyone collecting it.",
-      "why": "This is Friedrich Hayek's point about how prices coordinate strangers. The plumber needs to know nothing about the flood to respond in a useful way, because the higher price is enough."
-    },
-    {
-      "id": "economics_price_knowledge-storm-water",
-      "type": "qa",
-      "q": "After a hurricane, officials freeze the price of bottled water. It seems to protect the neediest. Why might they still go without?",
-      "a": "At the old price more water is wanted than exists, so it goes to whoever arrives first or knows the seller. Need does not move you up that line.",
-      "why": "The freeze also removes a reason for distant sellers to truck in more. A supporter may answer that soaring prices shut out the poor, which calls for some other way to get water to them."
-    },
-    {
-      "id": "economics_price_knowledge-unfair-but",
-      "type": "qa",
-      "q": "Most people say raising shovel prices after a blizzard is unfair. Why doesn't that settle whether banning the rise would help anyone?",
-      "a": "Fairness tells us what people value. Whether a ban helps depends on what it does to supply and to who ends up with a shovel. Those are separate questions.",
-      "why": "Someone can still prefer the ban, accepting fewer shovels to avoid profiting from distress. That is a value choice, best made knowing the trade."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "Capping a price protects the people who need a good.",
+ "animation_todo": "A line of buyers at a water stall after a storm. One setting: price capped or free to move. Watch the queue, the empty handed and the trucks arriving from away.",
+ "exercises": [
+  {
+   "id": "economics_price_knowledge-unseen-mine",
+   "type": "qa",
+   "q": "A mine floods far away, and a plumber who has never heard of it starts using less copper. To get the same result by giving orders, what would a central planner have to know?",
+   "a": "What copper is worth to every user in every use, and who could most easily switch, kept up to date daily. That knowledge is scattered and mostly unwritten. A price gathers it without anyone collecting it.",
+   "why": "This is Friedrich Hayek's point about how prices coordinate strangers. The plumber needs to know nothing about the flood to respond in a useful way, because the higher price is enough."
+  },
+  {
+   "id": "economics_price_knowledge-storm-water",
+   "type": "mcq",
+   "q": "After a storm, officials freeze bottled water at its old price. Supply is short. Which outcome should they expect?",
+   "options": [
+    "Water goes to those whose need for it is the greatest",
+    "Water goes to those who arrive first or know a seller",
+    "Sellers from far away send more water than they otherwise would",
+    "Everyone who wants water at the old price can now buy it"
+   ],
+   "answer": 1,
+   "why": "At the old price more is wanted than exists. A queue does not rank people by need, and the cap weakens the reason to send more."
+  },
+  {
+   "id": "economics_price_knowledge-unfair-but",
+   "type": "qa",
+   "q": "Most people say raising shovel prices after a blizzard is unfair. Why doesn't that settle whether banning the rise would help anyone?",
+   "a": "Fairness tells us what people value. Whether a ban helps depends on what it does to supply and to who ends up with a shovel. Those are separate questions.",
+   "why": "Someone can still prefer the ban, accepting fewer shovels to avoid profiting from distress. That is a value choice, best made knowing the trade."
+  },
+  {
+   "id": "economics_price_knowledge-copper-planner",
+   "type": "find_error",
+   "q": "Someone argues about a flooded copper mine. Which step goes wrong?",
+   "steps": [
+    "The flood leaves less copper, so its price rises.",
+    "Users who can switch easily have a reason to use less.",
+    "Those users must first learn about the flood before they can respond well."
+   ],
+   "wrong": 2,
+   "why": "The higher price is enough. The plumber can economise without knowing why copper became scarce."
+  }
+ ]
 }

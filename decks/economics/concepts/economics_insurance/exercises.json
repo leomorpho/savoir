@@ -1,28 +1,46 @@
 {
   "format": "text/1",
   "mistake": "A study showing no clear blood pressure change shows insurance does nothing.",
-  "animation_todo": "Let people join or leave as price tracks the average cost. The learner adds a mandate and sees the spiral stop.",
+  "animation_todo": "A pool of members arranged by expected care cost. One setting raises the premium, and the healthiest leave while the average cost line climbs.",
   "exercises": [
     {
       "id": "economics_insurance-spiral",
-      "type": "qa",
-      "q": "An employer's generous health plan gets a price rise, and soon the price rises again and again until nobody buys it. What could drive that spiral?",
-      "a": "Each rise pushes out the healthiest members, who gain least from staying. Those left cost more on average, so the price has to rise again.",
-      "why": "Requiring everyone to join, or spreading the cost across a whole workforce, stops the exit. The price is that some people pay for more cover than they would choose."
+      "type": "mcq",
+      "q": "A plan raises its price, then raises it again and again until nobody buys. What could drive this?",
+      "options": [
+        "Healthier members leave, so those left cost more on average",
+        "Sicker members leave first, so the insurer loses its best payers",
+        "Everyone uses less care, so the plan cannot cover its costs",
+        "A requirement to join brings in too many healthy members"
+      ],
+      "answer": 0,
+      "why": "Each rise pushes out those who gain least. Group pools or a requirement to join stop the exit."
     },
     {
       "id": "economics_insurance-no-change",
-      "type": "qa",
-      "q": "A study gives some people health insurance by lottery and, two years later, finds no clear change in their blood pressure. Why not conclude that insurance does nothing for health?",
-      "a": "A modest effect can be too small for that study to detect, and two years is short. The same study found less depression and far fewer crushing medical bills.",
-      "why": "Larger studies of American public insurance expansions found fewer deaths. How much the extra care is worth compared with its cost is still argued."
+      "type": "find_error",
+      "q": "A study of lottery-given insurance finds no clear blood pressure change after two years. One step is wrong. Which?",
+      "steps": [
+        "Blood pressure did not clearly change in the study.",
+        "A small effect can be too small for that study to detect.",
+        "So the study proves that insurance does nothing for health."
+      ],
+      "wrong": 2,
+      "why": "The same study found less depression and far fewer crushing bills. Larger studies of public insurance expansions found fewer deaths, though value for money is still argued."
     },
     {
       "id": "economics_insurance-free-care",
       "type": "qa",
-      "q": "When care is completely free, people use noticeably more of it. Why does that alone not tell us whether charging patients is a good idea?",
-      "a": "It depends on whether the extra care helps. In one large experiment average health differed little, but poorer and sicker people gained from free care.",
-      "why": "Charges can deter useful visits as well as needless ones, since patients cannot always tell which is which. Where to set them involves health, money and fairness."
+      "q": "A policy makes all visits free and use rises. What would you need to know before calling that a success or a waste?",
+      "a": "Whether the extra visits help, especially for poorer and sicker people, and what the added care costs.",
+      "why": "In one large experiment average health differed little, but poorer and sicker people gained from free care."
+    },
+    {
+      "id": "economics_insurance-keep-pool",
+      "type": "qa",
+      "q": "A small club offers optional insurance and healthy members keep leaving. Which design change would address the cause, and what is its price?",
+      "a": "Cover a whole workforce or require joining, so healthy members stay in the pool. Some people then pay for cover they would not choose.",
+      "why": "The spiral comes from who leaves, so the fix works on the pool."
     }
   ]
 }

@@ -1,11 +1,15 @@
 # A temporary window
 
-**When births fall, workers briefly outnumber dependants, giving a chance to grow faster.** The chance closes as that large generation retires, and it pays off only with jobs and schooling.
+**When births fall, working-age people can temporarily outnumber dependants more strongly.** This demographic dividend creates an opportunity, but jobs and schooling determine what people can do with it.
 
-## How it works
+## Fewer children, more support per worker
 
-Fewer children while large earlier generations are still working means each worker supports fewer people. Later the bulge retires with small generations behind it. A very young country has a heavy load now: the advantage comes later if births fall and the children grow up and find work. The age structure only says how many people are of working age, not whether they are skilled or employed. How large the effect is remains disputed.
+Suppose a household has several working adults and fewer young children than before. Each worker supports fewer dependants, leaving room to save or invest. Later those workers retire, followed by smaller groups, and the support burden rises again.
 
-## A case
+A country full of young children does not have this advantage yet. It carries a large care and schooling burden now. The later window opens only if births fall and children grow up with useful skills and work.
 
-Two countries have identical age pyramids. One creates many productive jobs and booms. The other has a large group of idle or poorly schooled young adults and gains little.
+## Age does not create jobs
+
+Two countries can have the same age shape. One creates productive jobs and benefits. The other has many young adults without good schooling or work and gains little.
+
+The size of the economic effect remains disputed. For a policy choice, do not stop at counting working-age people. Ask whether they can learn, find work and keep earning.

@@ -1,15 +1,19 @@
 # Places and mobility
 
-**Moving to a better area young can raise a child's adult earnings**, and unequal places may pass advantage on more.
+**Moving to a better area while young can raise a child’s adult earnings.**
 
-## Mechanism
+## Separating place from family
 
-A lottery separates the place from the families who choose it. Benefits build with each childhood year. Relative mobility is different from earning more than parents, and correlation between inequality and mobility is not proof of cause.
+Suppose two similar families apply for help to move, and a lottery picks one. Families who choose a good area may differ in many ways. A draw makes winners and losers alike on average, so a later gap between them can be traced to the move.
 
-## Worked example
+## Age changes the gain
 
-A young child moves and earns more later. A teenager gains little and loses friends.
+Benefits build with each childhood year in the better area. A young child gets many of those years. A teenager gets few and may lose friends and routine.
 
-## Where it stops
+## Staying is not always a choice
 
-Many families stay because moving is hard, not because they prefer it. Help with searching changes this.
+Finding and renting a home elsewhere can be hard. Help with searching, money and landlords can change who moves, though family nearby is a good reason to stay.
+
+## Two kinds of getting ahead
+
+Passing others and earning more than your parents are different. Likewise, unequal places where advantage is passed on more do not prove that inequality causes it. Before claiming cause, ask what else differs between the places.

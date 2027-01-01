@@ -1,11 +1,19 @@
 # One wide hump
 
-**World incomes form one broad hump, not a rich camp and a poor camp.** Read money on a scale where each step doubles, because a fixed extra sum matters far more to the poor.
+**Look at the whole spread before splitting the world into rich and poor.** World incomes form a broad hump with many people in the middle.
 
-## How it works
+## Equal steps can mean doubling
 
-On a **log scale**, one, two, four and eight are equally spaced. An extra dollar doubles a very poor person's income and barely registers for a richer one. Large poor countries grew faster than rich ones, filling the middle of the world's spread. A middling income in a rich country sits near the top of the world's. So "middle" depends on whose middle you mean.
+On a **log scale**, one, two, four and eight money units are equally spaced. Each step doubles income. One extra unit doubles a person's income at one, but adds only a little at eight.
 
-## A case
+That is why a fixed gain can change much more for a poorer household. The same scale helps show a wide spread without crushing most people into one corner.
 
-A nurse on an ordinary income in a rich country may feel in the middle. Among all of humanity, they are likely in the top tenth.
+## The middle has people in it
+
+Large poor countries grew faster than rich ones and moved many people into incomes between the extremes. A picture of two separate camps misses them.
+
+Now picture a nurse with a middling income for their rich country. Their pay may feel ordinary beside their neighbours' pay, yet sit near the top of incomes across all people, perhaps in the top tenth. Neither view is mistaken. They compare the nurse with different groups.
+
+## Ask "middle of what?"
+
+Suppose a shop calls a price affordable for the "middle". A household in the middle of one country's incomes may sit far from the middle of the world's incomes. Name the population before using the word.

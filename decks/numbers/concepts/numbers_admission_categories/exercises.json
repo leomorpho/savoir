@@ -1,14 +1,20 @@
 {
  "format": "text/1",
  "mistake": "Dividing two yearly totals gives the share of applicants who succeed.",
- "animation_todo": "A queue of applications entering and decisions leaving years later. Slide the delay and watch the naive ratio mislead.",
+ "animation_todo": "A queue of application tokens enters year columns and receives decisions later. One setting changes processing delay, showing same-year grants belonging to older applicants.",
  "exercises": [
   {
    "id": "numbers_admission_categories_ratio",
-   "type": "qa",
-   "q": "This year 100 people applied for asylum and 40 were granted it. Why can't you say 60% were refused?",
-   "a": "The grants mostly answer applications made in earlier years.",
-   "why": "Flows from different years do not share a population."
+   "type": "mcq",
+   "q": "A table lists 100 asylum applications and 40 grants in one year. What is needed to estimate this year's applicants' eventual grant share?",
+   "options": [
+    "Divide this year's grants by this year's refusals and appeals",
+    "Divide this year's grants by last year's total applications",
+    "Follow this year's applicants through later decisions and appeals",
+    "Count this year's first decisions on this year's applicants only"
+   ],
+   "answer": 2,
+   "why": "This year's grants may concern earlier applications. A grant share requires outcomes for the same group, including appeals."
   },
   {
    "id": "numbers_admission_categories_chain",
@@ -23,6 +29,18 @@
    "q": "Work visas look like a small share of arrivals. Why might work still explain many more?",
    "a": "Accompanying families and free-movement workers are filed elsewhere.",
    "why": "The label shows the legal route, not the motive."
+  },
+  {
+   "id": "numbers_admission_categories_error",
+   "type": "find_error",
+   "q": "An official reads visa figures. One step is wrong. Which?",
+   "steps": [
+    "A spouse recorded under the family route cannot be connected with work migration.",
+    "A worker is admitted on a work visa.",
+    "The worker's spouse arrives with them under a family route."
+   ],
+   "wrong": 0,
+   "why": "The legal label says family, but the spouse moved alongside a worker."
   }
  ]
 }

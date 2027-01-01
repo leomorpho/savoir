@@ -1,28 +1,46 @@
 {
  "format": "text/1",
  "mistake": "Famine happens when there is not enough food in the country.",
- "animation_todo": "Markets full of food, households with shrinking incomes and blocked roads. Unblock or restore income and see hunger change.",
+ "animation_todo": "A map with a full market town, a road and a hungry village. One control blocks or opens the road while the market stays full.",
  "exercises": [
   {
    "id": "numbers_famines_political_markets",
    "type": "qa",
-   "q": "During a famine there is food in other markets. How can people starve?",
-   "a": "They have lost the means to get it, or supply to them is blocked.",
-   "why": "Access depends on money, roads and authority."
+   "q": "Why can people starve when markets elsewhere have food?",
+   "a": "They may lack money to get it, or roads, fighting or official action may block supply.",
+   "why": "Food existing is different from people receiving it."
   },
   {
    "id": "numbers_famines_political_drought",
-   "type": "qa",
-   "q": "Droughts still occur but famine deaths are far lower than decades ago. What changed most?",
-   "a": "Food and relief can now usually reach stricken areas.",
-   "why": "Transport, trade, forecasting and relief broke the link."
+   "type": "mcq",
+   "q": "A drought hits one region, but roads are open and relief can reach people. What makes famine less likely than in a cut-off region?",
+   "options": [
+    "Droughts now end before stored food in the region runs out",
+    "A large national harvest puts food in every household",
+    "Food grown elsewhere can be brought in to where the harvest failed",
+    "Local wages stay the same when a harvest fails"
+   ],
+   "answer": 2,
+   "why": "Transport and relief can get food to a place even when its own harvest fails."
   },
   {
    "id": "numbers_famines_political_waste",
    "type": "qa",
-   "q": "If every home stopped wasting food, why would hunger not automatically end?",
-   "a": "Hungry people lack money or access, and saved food does not reach them.",
-   "why": "Hunger is mainly about access."
+   "q": "Why would ending household food waste not automatically end hunger?",
+   "a": "Food saved at home need not reach people who cannot pay or are cut off from supply.",
+   "why": "The problem may be access rather than total supply."
+  },
+  {
+   "id": "numbers_famines_political_market",
+   "type": "find_error",
+   "q": "A visitor explains hunger in a besieged town. Which step is wrong?",
+   "steps": [
+    "There is grain in markets outside a besieged town.",
+    "So the families inside can obtain it, whatever their wages or the roads.",
+    "Relief planners should check whether food can safely arrive."
+   ],
+   "wrong": 1,
+   "why": "Food that exists elsewhere may be out of reach."
   }
  ]
 }

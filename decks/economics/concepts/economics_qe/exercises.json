@@ -1,14 +1,20 @@
 {
   "format": "text/1",
   "mistake": "Creating reserves to buy bonds must cause runaway inflation.",
-  "animation_todo": "Swap bonds for reserves and move rates. The learner watches asset prices, spending and central bank profits.",
+  "animation_todo": "Balance sheets for a central bank and a pension fund. One setting is the size of the bond purchase: the fund swaps bonds for deposits without growing richer, while the long-rate curve bends down.",
   "exercises": [
     {
       "id": "economics_qe-no-boom",
-      "type": "qa",
-      "q": "A central bank creates trillions and buys government bonds with it. Why need this not send shop prices soaring?",
-      "a": "The sellers swap bonds for money of about the same value, so they are not much richer and households get nothing directly. The effect on spending works mainly through cheaper long-term credit.",
-      "why": "In the 2010s huge purchases came with inflation below target. The case of 2020 to 2022 is disputed, because large government payments to households arrived at the same time."
+      "type": "mcq",
+      "q": "A central bank creates a huge sum to buy government bonds. Why need this not send shop prices soaring?",
+      "options": [
+        "The new money is locked in a vault by law and can never be spent by anyone at all",
+        "Sellers swap bonds for money of similar value, and households get nothing directly",
+        "Buying bonds raises long-term rates, which slows borrowing and every other kind of spending",
+        "Banks are required to destroy the money as soon as the new reserves reach their accounts"
+      ],
+      "answer": 1,
+      "why": "Sellers are not much richer, so the effect works mainly through cheaper long-term credit. The case of 2020 to 2022 is disputed, since large payments to households arrived too."
     },
     {
       "id": "economics_qe-who-gains",
@@ -19,10 +25,22 @@
     },
     {
       "id": "economics_qe-qe-bill",
+      "type": "find_error",
+      "q": "A central bank expects its bond purchases to stay profitable forever. One step is wrong. Which?",
+      "steps": [
+        "Its old bonds pay a low fixed income.",
+        "It pays interest on the reserves banks hold, and that rate can rise.",
+        "Since the bond income is fixed, a rise in rates cannot make the bank pay out more than it earns."
+      ],
+      "wrong": 2,
+      "why": "Fixed income cannot keep up with rising reserve interest. The US Federal Reserve and the Bank of England booked large losses after 2022."
+    },
+    {
+      "id": "economics_qe-gain-check",
       "type": "qa",
-      "q": "A central bank buys bonds paying very little interest, using new reserves. Years later, interest rates jump. Why does it start losing money?",
-      "a": "Its income from the old bonds stays low and fixed. The interest it pays banks on their reserves rises with the new rates, and can exceed that income.",
-      "why": "The US Federal Reserve and the Bank of England both booked large losses after 2022. So quantitative easing (QE) leaves a central bank exposed to the same rate risk as any holder of long bonds."
+      "q": "A minister says bond buying helped everyone equally. What would you check before agreeing?",
+      "a": "Who owns shares and property, whose jobs depended on cheaper credit, and how large each effect was. Owners of assets can gain most directly.",
+      "why": "Higher asset prices benefit holders first, while wider effects are real but harder to size and remain debated."
     }
   ]
 }

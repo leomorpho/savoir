@@ -1,28 +1,46 @@
 {
  "format": "text/1",
  "mistake": "Fishing harder can keep raising the catch.",
- "animation_todo": "A fish population that regrows each season. Set the catch and watch the stock hold or collapse.",
+ "animation_todo": "A pond of fish that breed each season with a boat beside it. One control sets the catch, and the pond holds steady or empties over several seasons.",
  "exercises": [
   {
    "id": "numbers_fish_flat",
-   "type": "qa",
-   "q": "The world eats far more fish but the wild catch hardly changed. Where did the rest come from?",
-   "a": "From fish farming, since each wild stock replaces only so much.",
-   "why": "Wild harvest has a ceiling."
+   "type": "mcq",
+   "q": "A hypothetical fishing fleet doubles its effort after its stock is already being taken faster than it recovers. What is the likely consequence?",
+   "options": [
+    "The catch stays doubled because the fish breed faster when thinned",
+    "The catch holds level for good, since a wild stock always renews",
+    "The stock shrinks, so later catches can fall despite the extra boats",
+    "The stock shrinks, but the catch keeps rising as long as boats are added"
+   ],
+   "answer": 2,
+   "why": "Removing more than the stock replaces leaves fewer breeding and growing fish."
   },
   {
    "id": "numbers_fish_counts",
    "type": "qa",
-   "q": "One report: more stocks overfished. Another: most fish landed is sustainably caught. How can both be true?",
-   "a": "One counts stocks and the other counts tonnage.",
-   "why": "Unit of count changes the picture."
+   "q": "How can more fish stocks be overfished while most landed fish comes from sustainably managed stocks?",
+   "a": "One claim counts stocks and the other counts landed weight.",
+   "why": "Small and large stocks contribute differently to weight."
   },
   {
    "id": "numbers_fish_salmon",
    "type": "qa",
-   "q": "A diner picks farmed salmon to spare wild fish. Why does that only partly work?",
-   "a": "Its feed includes meal and oil made partly from wild fish.",
-   "why": "Farming can draw on the sea indirectly."
+   "q": "Why might choosing farmed salmon only partly spare wild fish?",
+   "a": "Its feed can include meal and oil made from wild fish.",
+   "why": "Farming can still draw on the sea."
+  },
+  {
+   "id": "numbers_fish_recover",
+   "type": "find_error",
+   "q": "A manager sets a catch for a fish stock. Which step is wrong?",
+   "steps": [
+    "The stock has been taking longer to rebuild than it is being caught.",
+    "More boats are sent to take even more fish from the same stock.",
+    "The extra effort guarantees a larger catch in every later season."
+   ],
+   "wrong": 2,
+   "why": "Over-removal can shrink the stock and reduce later catches."
   }
  ]
 }

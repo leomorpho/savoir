@@ -1,15 +1,13 @@
 # Cash and conditions
 
-**Cash can raise assets and business income, but how long gains last and what conditions add depends on the goal.**
+**Cash can raise assets and business income.** How long gains last, and what conditions add, depend on the goal.
 
-## Mechanism
+## A school payment with a condition
 
-Spending raises neighbours' incomes where firms have spare capacity, with little price rise. Some leads fade as others catch up. Conditions reward a behaviour and withdraw help when it fails. A label can change what families think money is for.
+A payment requires a girl to attend school. It may encourage attendance, but if she leaves, the family loses the money just when she may need protection. An unconditional payment keeps reaching her. Which design is better depends on whether schooling or protection matters most.
 
-## Worked example
+## Follow money through a town
 
-A payment requiring school attendance raises schooling more, but a girl who drops out loses it, while unconditional cash still protects her.
+If local firms have spare workers and capacity, spending can raise neighbours' sales and income with little price rise. Where they cannot produce more, prices are more likely to rise.
 
-## Where it stops
-
-Trials show short-run gains, not all lasting effects. Work may fall slightly, and whether that is a cost depends on what the time is worth.
+A grant may move someone ahead sooner even if others later catch up. Small drops in paid work can be a cost or a gain in free time. Choose conditions by naming the behaviour wanted and who loses help when it fails.

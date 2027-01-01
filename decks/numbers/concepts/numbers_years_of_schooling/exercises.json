@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "Adult schooling shows how schools are doing now, and a world average of equality means equality everywhere.",
- "animation_todo": "Cohorts of adults marching forward with different schooling. Improve only the youngest and watch the average.",
+ "animation_todo": "An age pyramid of adults shaded by years of school, with only new leavers better schooled. One year slider lets cohorts move up as the oldest leave, and the average-schooling marker creeps upward.",
  "exercises": [
   {
    "id": "numbers_years_of_schooling_still",
@@ -12,10 +12,16 @@
   },
   {
    "id": "numbers_years_of_schooling_reform",
-   "type": "qa",
-   "q": "A reform raises access but adult average schooling hardly moves. Why is that no proof it failed?",
-   "a": "Only the newest leavers carry the effect and they are few at first.",
-   "why": "The stock changes slowly."
+   "type": "mcq",
+   "q": "A new school reform raises access, but adult average schooling barely changes after two years. What follows?",
+   "options": [
+    "Only recent groups carry the effect, so measure them separately",
+    "The reform failed because the adult average stayed level",
+    "The old adults must have left school before the reform",
+    "The average has reached its highest possible value"
+   ],
+   "answer": 0,
+   "why": "Most adults finished school before the reform, so the overall average moves slowly."
   },
   {
    "id": "numbers_years_of_schooling_over",
@@ -30,6 +36,18 @@
    "q": "Girls and boys are enrolled about equally worldwide. Why is that not equal access everywhere?",
    "a": "The average can cancel places where girls are ahead against places behind.",
    "why": "Opposite gaps net out."
+  },
+  {
+   "id": "numbers_years_of_schooling_fe",
+   "type": "find_error",
+   "q": "An analyst reads a tertiary enrolment ratio above 100%. Which step is wrong?",
+   "steps": [
+    "Students of any age can appear in the top number.",
+    "The bottom number covers one specified age group.",
+    "So a ratio above 100% must be a counting error."
+   ],
+   "wrong": 2,
+   "why": "The two groups do not cover the same people, so the top can be larger."
   }
  ]
 }

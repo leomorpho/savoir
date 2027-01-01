@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "A long peace proves war has become less likely, and more conflicts mean deadlier war.",
- "animation_todo": "A random sequence of wars with rare giants. Run many times and see long quiet gaps by chance.",
+ "animation_todo": "A century timeline of battle deaths drawn as spikes from the same unchanging chance of huge war. One button deals a new century. Long flat stretches appear by luck with the risk unchanged.",
  "exercises": [
   {
    "id": "numbers_war_deaths_trend_peace",
@@ -12,10 +12,16 @@
   },
   {
    "id": "numbers_war_deaths_trend_count",
-   "type": "qa",
-   "q": "There are more conflicts than at any time in decades. Why does that not show war is deadlier than ever?",
-   "a": "A count says nothing about each conflict's size.",
-   "why": "Numbers and deaths differ."
+   "type": "mcq",
+   "q": "There are more active conflicts than at any time in decades. What can you conclude about battle deaths?",
+   "options": [
+    "They must also be at their highest level",
+    "They cannot be judged from the conflict count alone",
+    "They must be falling because many wars are small",
+    "They rise by the same share as the number of conflicts"
+   ],
+   "answer": 1,
+   "why": "A count does not say how large or deadly each conflict is."
   },
   {
    "id": "numbers_war_deaths_trend_surprise",
@@ -23,6 +29,18 @@
    "q": "Someone learned in 2005 that war was dying out and has not checked since. What would surprise them?",
    "a": "Battle deaths per person turned upward with large spikes.",
    "why": "Trends can reverse."
+  },
+  {
+   "id": "numbers_war_deaths_trend_fe",
+   "type": "find_error",
+   "q": "A historian hears about a long peace. Which step is wrong?",
+   "steps": [
+    "Huge wars are rare and can account for many deaths.",
+    "Decades without a great-power war prove that its chance has fallen.",
+    "A rare event can stay away for decades by luck alone."
+   ],
+   "wrong": 1,
+   "why": "A long gap can happen by chance when events are rare."
   }
  ]
 }

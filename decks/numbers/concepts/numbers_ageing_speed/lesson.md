@@ -1,11 +1,15 @@
 # Fast ageing is the hard case
 
-**Ageing strains a society most when it is fast, because pensions and care take decades to build.** Fast ageing mostly follows an abrupt earlier fall in births.
+**Fast ageing is harder to prepare for because pensions and care systems take decades to build.** A sharp earlier fall in births can make the old share rise quickly.
 
-## How it works
+## One large group reaches old age
 
-The share of old people rises when small generations of children follow large ones and when people live longer. If the fall in births was sudden, the large generation reaches old age suddenly too. One country took over a century for its share of people 65 and over to double from 7% to 14%. Another took under two decades. A country can grow old before it grows rich, with less money and less time.
+The old share rises as large generations age ahead of small ones, and as people live longer. If births fall suddenly, the last large group reaches old age with much smaller groups behind it.
 
-## A case
+One country took more than a century for its share aged 65 and over to double from 7% to 14%. Another took under two decades. The second had far less time to train carers, arrange finance and adjust pensions.
 
-A middle-income country whose birth rate halved within one generation must build care services within a single working life, while rich countries that aged slowly had generations.
+## Old before rich
+
+A middle-income country can face this faster change with less money to prepare than rich countries had. A long life alone does not explain the speed. The shape left by earlier births matters too.
+
+When planning, compare how soon the old share will grow with how long services take to build. Waiting until the care queue appears leaves fewer choices.

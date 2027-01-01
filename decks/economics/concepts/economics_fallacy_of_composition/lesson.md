@@ -1,15 +1,13 @@
 # The whole is not one household
 
-**What works for one household can fail when everyone does it**, because one person's spending is another's income.
+**What works for one household can fail when everyone does it.** One person's spending is another person's income.
 
-## Mechanism
+## A whole town tries to save
 
-A single family cutting back barely changes its own earnings. When all cut back together, sales and pay fall, so there is less to save. The same error suggests there is a fixed number of jobs to share out.
+One family cuts spending and saves more. Its own pay barely changes. Now every household in the town cuts back. Shops sell less and lay off staff, who then spend less too. With no new investment or outside buyers, the town can end up saving no more than before. This is the **paradox of thrift**.
 
-## Worked example
+## Jobs are not a fixed pile
 
-Every household in a town decides to spend less. Shops earn less and lay off staff, who then spend less. Without new investment or outside demand, the town saves no more in total.
+The same trap says that one person leaving a job frees it for someone else across the economy. But a worker's earnings become spending that supports other work.
 
-## Where it stops
-
-Saving can fund investment, and in a busy economy lower spending may free resources for other uses. The paradox bites hardest when resources are idle.
+The warning is strongest when workers and machines stand idle. Saving can fund investment, and in a busy economy lower spending can free resources for other things. Before copying a family's logic, ask whose income would fall.

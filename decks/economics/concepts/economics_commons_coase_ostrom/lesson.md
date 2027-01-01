@@ -1,15 +1,15 @@
 # Shared resources
 
-**Shared things are not doomed, but managing them needs boundaries, monitoring and enforceable rules.**
+**Shared things are not doomed, but managing them takes boundaries, monitoring and rules that can be enforced.**
 
-## Mechanism
+## A meadow with neighbours
 
-Each user may gain by taking more, while everyone loses the stock. Communities often agree limits and punish breaches. Tradable shares give owners a stake in the future.
+If each herder adds animals, one gets the benefit while everyone loses grass. Neighbours who know who may graze can set limits, watch and punish breaches. New outsiders can break the arrangement.
 
-## Worked example
+## A share of the catch
 
-Boats race to fish. A fixed share of a limited catch removes the race.
+Boats race when anyone can take the next fish. Give each a share of a limited catch and rivals cannot take it. Owners then have a stake in keeping fish plentiful. Someone must set the total, check landings and decide who gets shares at the start.
 
-## Where it stops
+## The hard case
 
-Huge boundaryless resources like air or open sea are far harder. Initial share allocation raises fairness questions.
+The atmosphere has billions of users, no local boundary and no single enforcer. Permits on large emitters can cover part of it, but emissions may move elsewhere unless others act.

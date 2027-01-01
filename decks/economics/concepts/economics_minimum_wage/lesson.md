@@ -1,15 +1,15 @@
 # Wage floors
 
-**A moderate wage floor need not cost many jobs when employers can set wages.**
+**A moderate wage floor can raise pay without costing many jobs when employers have the power to set wages.**
 
-## Mechanism
+## When leaving is hard
 
-If switching jobs is hard, pay can sit below what a worker adds, so a floor moves money to the worker. Look for job changes around the new floor, not only the disappearance of lower-paid jobs. A floor's height relative to local pay matters.
+Suppose a café is the only employer within easy reach. A worker brings in $15 an hour but earns $10, because they cannot readily leave. A floor of $12 takes part of that gap. Employing the worker still pays, so their pay rises and the job can stay.
 
-## Worked example
+## Why the height matters
 
-Jobs below the floor vanish, but jobs just above grow by about as much.
+A floor of $18 is more than the worker brings in, so the job is now at risk. The same number also cuts deeper where typical local pay is low than where it is high. Evidence of little job loss covers moderate floors. Very high floors are less studied, and researchers disagree about study design.
 
-## Where it stops
+## What to count
 
-Very high floors have thin evidence, and researchers disagree on design.
+After a rise, jobs paying below the new floor disappear. That alone proves nothing, since many simply got a raise. Before calling it job loss, check whether jobs at or just above the floor grew by a similar number.

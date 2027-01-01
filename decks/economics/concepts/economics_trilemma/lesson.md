@@ -1,15 +1,15 @@
 # Pick two
 
-**A country cannot have a fixed exchange rate, free capital movement and its own interest rate all at once.**
+**A country cannot have a fixed exchange rate, free movement of money and its own interest rate all at once.** One must give way.
 
-## Mechanism
+## The anchor raises rates
 
-If money can move freely, a different rate drains or floods the currency and breaks the peg. So something gives: the peg, capital freedom or independent rates.
+A small country ties its currency to a large one and lets money move freely. It is in a slump when the large country raises rates. If it stays low, money leaves for the higher return and strains the peg. It must follow, drop the peg or restrict money.
 
-## Worked example
+## A peg needs belief
 
-A pegged country in a slump must raise rates when the anchor country does, or drop the peg or restrict money.
+Higher rates can defend a currency only if markets think the government will keep them despite the pain to borrowers. If they doubt that, traders can bet on the peg breaking.
 
-## Where it stops
+## Floating helps, but not fully
 
-A floating currency may not fully shield against global finance. A peg holds only if markets believe the government will bear its cost.
+A floating currency lets a country set its own rate, yet global money can still rush in and out when conditions change abroad. Whether floating alone gives real independence is debated.

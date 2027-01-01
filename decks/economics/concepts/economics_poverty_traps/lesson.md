@@ -1,15 +1,13 @@
 # Poverty traps and small loans
 
-**A poverty trap needs a threshold below which households slide back.** Small credit is not the same as a push across it.
+**A poverty trap needs a threshold below which a household slides back.** A small loan is not automatically a push across it.
 
-## Mechanism
+## One animal or many small payments
 
-Above a threshold, earnings build on themselves. Where no threshold exists, size matters less. Small loans help some existing businesses, not everyone who borrows. Success stories show the winners, not the typical borrower.
+Suppose one large gift of livestock gives a family enough income to keep building. Monthly small sums are used up before reaching that point. The large gift can then change the long-run path. If there is no threshold, its size matters much less.
 
-## Worked example
+## Look beyond the winners
 
-One large gift of livestock may lift a household above a threshold that monthly small sums never cross.
+A lender can show real shops that thrived, while omitting borrowers who did not. Loans may help people already running a business more than those who prefer a wage. A mild average effect can also hide people seriously harmed by debt.
 
-## Where it stops
-
-Evidence for household thresholds is stronger in some studies than for whole countries. Average effects can hide both gains and harm from debt.
+Whole countries have mostly grown rather than stood still, though a household or village may still be trapped. Before lending more, ask what threshold exists and compare similar people who did and did not get a loan offer.

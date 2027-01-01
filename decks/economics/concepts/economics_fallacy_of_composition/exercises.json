@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "A country's budget, or its stock of jobs, behaves like a single household's.",
-  "animation_todo": "A ring of households passes money around. The learner raises everyone's saving rate, then only one household's, and compares total saving and income.",
-  "exercises": [
-    {
-      "id": "economics_fallacy_of_composition-all-save",
-      "type": "qa",
-      "q": "Times look grim, so every household decides to spend less and save more. Why might the country end up saving no extra at all?",
-      "a": "One family's spending is another's income. When all cut back, sales and pay fall, so there is less to save from. Unless firms invest more, the extra thrift mostly shrinks incomes.",
-      "why": "John Maynard Keynes called this the paradox of thrift. For a single family the same choice works, because its cutback barely touches its own income."
-    },
-    {
-      "id": "economics_fallacy_of_composition-retire-early",
-      "type": "qa",
-      "q": "A government pays older workers to retire early so that young people can have their jobs. Why might youth employment not budge?",
-      "a": "The number of jobs isn't fixed. Older workers' earnings become spending that supports other work, so removing them can remove demand as well as filling a desk.",
-      "why": "Comparisons across rich countries found no sign that early retirement helped the young. A particular job can still pass from old to young inside one firm."
-    },
-    {
-      "id": "economics_fallacy_of_composition-family-budget",
-      "type": "qa",
-      "q": "A politician says the government must tighten its belt just like any family would. Where can that comparison break down?",
-      "a": "Government spending is part of people's income, and that income is taxed. Cutting it can shrink what the government collects. A family's cuts don't reduce its own salary much.",
-      "why": "The difference narrows when a government owes foreigners or borrows in a foreign currency. Then it looks more like a household with outside creditors."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "A country's budget, or its stock of jobs, behaves like a single household's.",
+ "animation_todo": "Households around a circle passing coins to shops and back as pay. One setting: one household saves more, or all do. Follow the pile of coins that keeps moving.",
+ "exercises": [
+  {
+   "id": "economics_fallacy_of_composition-all-save",
+   "type": "qa",
+   "q": "Times look grim, so every household decides to spend less and save more. Why might the country end up saving no extra at all?",
+   "a": "One family's spending is another's income. When all cut back, sales and pay fall, so there is less to save from. Unless firms invest more, the extra thrift mostly shrinks incomes.",
+   "why": "John Maynard Keynes called this the paradox of thrift. For a single family the same choice works, because its cutback barely touches its own income."
+  },
+  {
+   "id": "economics_fallacy_of_composition-retire-early",
+   "type": "mcq",
+   "q": "A government pays many older workers to retire early so young people can take their jobs. Why might youth employment barely change?",
+   "options": [
+    "Less spending by retirees can remove demand for other work",
+    "Each job left empty is certain to be filled by a young person",
+    "The total number of jobs in an economy is fixed by law",
+    "Young workers can never do the work older people did"
+   ],
+   "answer": 0,
+   "why": "The number of jobs is not fixed. Earnings become spending that supports work elsewhere."
+  },
+  {
+   "id": "economics_fallacy_of_composition-family-budget",
+   "type": "qa",
+   "q": "A politician says the government must tighten its belt just like any family would. Where can that comparison break down?",
+   "a": "Government spending is part of people's income, and that income is taxed. Cutting it can shrink what the government collects. A family's cuts don't reduce its own salary much.",
+   "why": "The difference narrows when a government owes foreigners or borrows in a foreign currency. Then it looks more like a household with outside creditors."
+  },
+  {
+   "id": "economics_fallacy_of_composition-thrift-chain",
+   "type": "find_error",
+   "q": "Every household in a town decides to save more. Which step goes wrong?",
+   "steps": [
+    "One family that cuts spending can usually add to its savings.",
+    "If every family cuts spending, shop sales and pay fall.",
+    "So the town's total saving must rise by the sum of all the planned cuts."
+   ],
+   "wrong": 2,
+   "why": "Lower sales cut the incomes people save from. Without new investment or outside demand, the planned saving may not appear."
+  }
+ ]
 }

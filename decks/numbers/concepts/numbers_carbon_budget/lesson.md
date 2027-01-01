@@ -1,17 +1,23 @@
 # A temperature limit is a fixed amount
 
-Warming grows with all the CO2 ever emitted, not just this year's. **So a temperature limit is roughly a fixed amount of CO2, and every decade of emissions uses some of it.**
+**A temperature limit allows roughly a fixed total of CO2.** Warming grows with everything ever emitted, so each decade of emissions uses up part of what remains.
 
-## Falling is not stopping
+## Spending less still spends
 
-Imagine a bank balance that can only go down. Spending less still drains it. Guess whether halving emissions keeps the total within a fixed budget, then change the cut.
+Picture savings that nothing refills. Halving your monthly spending slows the drain but does not end it. Guess whether halving emissions keeps six decades within a budget, then change the cut.
 
 ![Six decades of emissions pile into one total against a budget line. Change how deeply emissions are cut.](lab:halving)
 
-Temperature stops climbing roughly when net emissions reach zero. Net zero means anything still emitted is matched by removals.
+Temperature stops climbing roughly when net emissions reach zero. **Net zero** means anything still emitted is matched by removals.
 
-## Waiting costs
+## The cost of waiting
+
+Two plans can end at zero and still leave different totals. Try starting the cut later.
 
 ![The same cut to zero can start now or two decades later. Change when it starts and watch the total.](lab:delay)
 
-Tonnes emitted while waiting are gone from the budget for good. Budget figures carry wide uncertainty about the exact slope, other gases and what happens afterwards, so treat them as ranges rather than precise lines.
+Gas emitted while waiting uses budget that later plans cannot spend.
+
+## Compare two plans
+
+Do not stop at the final yearly figure. Add up the whole path and ask whether it reaches net zero. Budget figures are ranges, since the warming per tonne, other gases and later effects are uncertain.

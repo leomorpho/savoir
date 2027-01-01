@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "A large percentage change means a large effect.",
- "animation_todo": "Two bars with a slider for the starting level. The same relative change shows as a tiny or a vast absolute step.",
+ "animation_todo": "A crowd of 100 figures with some marked as at risk. One setting changes how many are at risk before a doubling, showing how many figures the same headline adds.",
  "exercises": [
   {
    "id": "numbers_relative_absolute_doubled",
@@ -12,10 +12,16 @@
   },
   {
    "id": "numbers_relative_absolute_points",
-   "type": "qa",
-   "q": "Turnout rose from 40% to 50% of an unchanged electorate. Describe this rise in two correct ways and explain how they differ.",
-   "a": "It rose by 10 percentage points, the gap between the two shares. It is also a 25% increase in the number of voters, because 10 is a quarter of 40.",
-   "why": "Points are a difference between shares. A percentage change is measured against the start."
+   "type": "mcq",
+   "q": "Turnout rose from 40% to 50% of an unchanged electorate. Which statement is correct?",
+   "options": [
+    "Turnout rose 10 points, and there were 25% more voters",
+    "Turnout rose 10%, so there were 10% more voters",
+    "Turnout rose 25 points, and there were 10% more voters",
+    "Turnout rose 10 points, and there were 20% more voters"
+   ],
+   "answer": 0,
+   "why": "The gap between the shares is 10 points. That gap is a quarter of the starting 40, so voters grew by a quarter."
   },
   {
    "id": "numbers_relative_absolute_halved",
@@ -30,6 +36,18 @@
    "q": "A rich and a poor household both see income double. What happened to the gap between them?",
    "a": "The ratio is unchanged, but the gap in money doubled.",
    "why": "Equal relative growth keeps the ratio and widens the absolute gap. Which one you call inequality is a choice."
+  },
+  {
+   "id": "numbers_relative_absolute_error",
+   "type": "find_error",
+   "q": "A shopper follows a price that is cut and then raised. One step is wrong. Which?",
+   "steps": [
+    "After a cut of half, a rise of half will restore the old price.",
+    "An item costing 100 is cut to 50.",
+    "A rise of half from 50 is then applied."
+   ],
+   "wrong": 0,
+   "why": "The rise is measured from 50, so it reaches only 75. The price must double to return."
   }
  ]
 }

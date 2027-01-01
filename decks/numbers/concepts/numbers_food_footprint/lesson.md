@@ -1,11 +1,17 @@
 # What matters is not what you see
 
-**The visible part of a chain is often a small part of its impact.** For food, how and what is produced usually matters more than how far it travelled.
+**Follow food from farm to bin before judging its impact.** What is produced and how it is produced often matter more than its journey.
 
-## How it works
+## Meat from nearby, peas from afar
 
-Foods differ enormously in greenhouse gas emissions per kilogram, with beef far above plants. Shipping is usually a minor part. Co-products share the cost: beef from a dairy cow carries less, since much of the cow's impact is counted against milk. Producers of the same food vary widely. Food waste similarly happens mostly in homes and restaurants rather than shops, and household waste is similar in rich and middle-income countries. Totals include peel and bones.
+A shopper chooses local beef over peas shipped across an ocean to help the climate. The visible journey looks important, but beef production usually emits far more greenhouse gas than growing and shipping peas.
 
-## A case
+Co-products share a farm's impact. A dairy cow gives milk and later meat, so some feed use and methane are assigned to milk. Its beef can carry less than beef from an animal raised mainly for meat.
 
-Choosing local beef over peas shipped across an ocean for the climate usually gets it backwards: the beef's production emits far more than the peas' journey.
+Two farms growing the same food can also differ. Feed, cleared land, fertiliser and handling matter.
+
+## The waste you do not see
+
+A campaign looks only at supermarket bins. Much food waste happens in homes and restaurants. It can miss a large part of the loss.
+
+Check whether a waste total includes peels and bones. Those are different from food someone could have eaten. Choose an action after asking what the figure counts.

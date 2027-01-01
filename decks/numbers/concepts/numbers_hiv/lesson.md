@@ -1,11 +1,19 @@
 # Prevalence and incidence
 
-**The number living with a disease can rise while new infections fall, if treatment keeps people alive longer.** Judge progress by new cases and deaths, not the total alone.
+**Separate people living with a disease from new cases.** A rising total can accompany progress if fewer people are infected and treatment helps people live longer.
 
-## How it works
+## Two different counts
 
-**Prevalence** counts people living with a condition now. **Incidence** counts new cases in a period. Daily antiretroviral drugs keep people with HIV alive and, once the virus is suppressed below detection, stop sexual transmission. Because treatment holds the virus down only while taken, a break in supply brings back illness and spread quickly, unlike a past vaccination.
+**Prevalence** counts people living with a condition at one time. **Incidence** counts new cases during a period. Prevalence is like water in a bath. New cases flow in, while deaths take people out.
 
-## A case
+Imagine that fewer people acquire HIV each year, but treatment prevents many more deaths. The number living with HIV can still grow because people remain alive. The total alone does not tell you whether new infections are rising.
 
-More people live with HIV than ever, partly because they survive for decades. Deaths and new infections have fallen. The stock grew while the inflow shrank.
+## Why treatment changes both flows
+
+Daily antiretroviral treatment keeps people with HIV alive. When it suppresses the virus below detection, it also stops sexual transmission. One treatment can reduce deaths while helping prevent new infections.
+
+This control depends on continued treatment. A supply break can let the virus return, putting health and prevention at risk. A childhood vaccine drive differs: protection already gained does not vanish simply because the next drive stops.
+
+## A useful check
+
+When a headline says more people live with HIV than before, ask about new infections and deaths too. The same larger total could reflect longer survival, more infections or both.

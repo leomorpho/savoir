@@ -1,28 +1,46 @@
 {
  "format": "text/1",
  "mistake": "All technologies get cheaper with time at about the same pace.",
- "animation_todo": "Cost against cumulative production for a small module and a large plant, on doubling axes.",
+ "animation_todo": "Two price curves against units built: stacks of identical panels and a few large reactors. One control doubles production and only the panel curve reliably steps down.",
  "exercises": [
   {
    "id": "numbers_learning_curves_panel_reactor",
    "type": "qa",
-   "q": "Why would solar panels be expected to get cheaper with practice more readily than big reactors?",
-   "a": "Panels are small, identical and made in huge numbers.",
-   "why": "Repetition lets lessons carry over."
+   "q": "Why may practice lower the cost of panels more readily than the cost of large reactors?",
+   "a": "Panels are standard units made repeatedly, while reactors are fewer, larger and often changed on site.",
+   "why": "Repetition can carry lessons to later units."
   },
   {
    "id": "numbers_learning_curves_planner",
-   "type": "qa",
-   "q": "A planner uses today's battery price for the next twenty years. In which direction is the likely error?",
-   "a": "Batteries will probably look dearer than they turn out.",
-   "why": "Learning tends to lower price."
+   "type": "mcq",
+   "q": "A planner holds a young technology's price fixed although its standard units are being produced in much larger numbers. What is the main risk?",
+   "options": [
+    "It may understate later cost as factories grow larger",
+    "It is safe, since learning stops once production is large",
+    "It may overstate cost only if the product is redesigned on site",
+    "It may overstate later cost if learning continues"
+   ],
+   "answer": 3,
+   "why": "Today's price may be a poor assumption for a technology still learning, though future learning is not guaranteed."
   },
   {
    "id": "numbers_learning_curves_korea",
    "type": "qa",
-   "q": "Costs rose for one country's reactors. What would make you doubt that nuclear always gets dearer?",
-   "a": "Other countries built more cheaply or held costs flat, though with caveats.",
-   "why": "One record is not the rule."
+   "q": "One country's reactor costs rose. Why is that not enough to claim nuclear projects always become dearer?",
+   "a": "Other countries reported cheaper or flatter records, though comparisons have caveats.",
+   "why": "One record is not a rule."
+  },
+  {
+   "id": "numbers_learning_curves_forecast",
+   "type": "find_error",
+   "q": "A team forecasts costs for a new product. Which step is wrong?",
+   "steps": [
+    "The product is made as many identical units in repeating factories.",
+    "Past production brought its unit cost down.",
+    "So its cost must keep falling at exactly that rate forever."
+   ],
+   "wrong": 2,
+   "why": "A past learning pattern can inform a plan but cannot guarantee the future price."
   }
  ]
 }

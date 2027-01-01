@@ -16,11 +16,8 @@ Keep this current: update it in the same change as the work. Finished things mov
 
 | Deck | Cards without a model |
 |---|---|
-| Machine Learning | 22 |
-| Security | 20 |
-| Language Internals | 16 |
-| Economics | 97 |
-| Numbers | 69 |
+| Economics | 96 |
+| Numbers | 68 |
 
 ## Later
 
@@ -28,6 +25,14 @@ Keep this current: update it in the same change as the work. Finished things mov
 - [ ] Check whether sharing these drawings would keep each explanation clear before moving any to `cards/parts.js`: the stack of discs (`cache-age`, `cache-hits`, `cache-race`, `fallback`, `read-overlap`), flags (`fixed-or-agent`, `replay`, `cache-only-copy`), clocks (`all-not-alone`, `old-versions`, `bulk`, `lease`, `skew`).
 
 ## Done
+
+- 2026-12-31: every Economics and Numbers lesson and its exercises were rewritten, and their 16 models redrawn around what each one teaches. `economics_opportunity_cost` and `numbers_mean_median` have new models.
+
+- 2026-12-31: all 22 Machine Learning lessons have interactive diagrams. Each has two hands-on exercises and four text questions.
+
+- 2026-12-31: all 16 Python and Go Internals lessons have interactive diagrams. Each has two hands-on exercises and four text questions.
+
+- 2026-12-31: all 20 Security lessons have interactive diagrams. Each has two hands-on exercises and four text questions.
 
 - 2026-12-31: all 25 Designing Software lessons have interactive diagrams. Each has two hands-on exercises and four text questions.
 

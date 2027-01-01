@@ -1,11 +1,15 @@
 # Timing or more children?
 
-**A cash or childcare boost can move births earlier without adding many children to a lifetime.** Judge family policy by completed family size, and do not expect one lever to solve low birth rates.
+**A family benefit can move births earlier without adding many to a lifetime.** Judge an effect on family size by following the affected parents, not just next year's births.
 
-## How it works
+## A baby bonus moves the calendar
 
-Couples who already planned a child may have it sooner, giving a jump followed by a thinner run of years. Generous support in several countries has not held fertility near two, though some measures raise births a little. That suggests cost is not the whole story: partnership, preferences and how childcare is shared at home also matter. Where most women work and fathers do little of the home work, a child costs the mother far more.
+Suppose a couple planned to have a child in two years. A new payment leads them to have it now. This year records a birth, but the later year loses one. A jump followed by a thin period can leave completed family size nearly unchanged.
 
-## A case
+Some policies can add births. Generous support in several countries has not kept fertility near two, though some measures raised it a little.
 
-A baby bonus is announced and births rise the next year. A few years later they are unusually low. The average number of children per woman over a lifetime may have barely changed.
+## The mother may face a larger cost
+
+Where most women work and fathers do little home work, another child can cost a mother much more career time. Partnering, preferences and shared care can matter alongside money.
+
+So do not expect one payment to solve every cause of low birth rates. For an evaluation, compare completed families with a credible group that did not receive the change.

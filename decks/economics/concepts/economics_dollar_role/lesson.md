@@ -2,14 +2,14 @@
 
 **A dominant currency is hard to dislodge because users gather where others already are.**
 
-## Mechanism
+## The cheaper detour
 
-Deep safe assets, legal protection and many traders make converting through it cheap. That gives power to freeze assets, which also prompts others to seek alternatives.
+A firm wants to swap one small currency for another. Few people trade that pair. Many trade each currency against the dollar, so converting twice through the dollar can cost less. Each new user deepens the market and draws the next.
 
-## Worked example
+## What a rival needs
 
-Swapping two small currencies is often cheaper via the leading one, because both pairs are busy.
+A large exporter cannot make its money the world's by selling a lot. Foreigners also need safe assets they can buy and sell freely, trusted law and other users. Limits on moving money hold this back.
 
-## Where it stops
+## Power with a price
 
-Shares shift slowly and alternatives have limits. A big exporter still needs open markets and trusted law.
+A government can freeze dollar assets held by a foreign state. That can punish without force, but it also gives others a reason to hold gold or other money. The wish to leave is easier than the leaving, since alternatives have limits and shares shift slowly.

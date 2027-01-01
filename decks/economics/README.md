@@ -2,7 +2,7 @@
 
 Mechanisms that carry from one case to another: how choices are made at the margin, how an economy is measured, why some grow, how money, banks, governments and markets behave, and what that means for saving, borrowing and investing. Dates, names and figures appear only as settings for a case. Nothing here asks you to remember them or to calculate.
 
-105 concepts in one deck, grouped below into 13 topics for reading. Eight are hands-on and 97 are text cards with a plan for a later model. Every card has at least three application questions.
+105 concepts in one deck, grouped below into 13 topics for reading. Nine are hands-on and 96 are text cards with a plan for a later model. Every card has at least three application questions.
 
 ## Order
 

@@ -1,49 +1,67 @@
 {
-  "format": "text/1",
-  "mistake": "Give a poor economy the machines and schooling and it will be as productive as a rich one.",
-  "animation_todo": "Give two economies identical inputs and change management and reallocation between firms. The learner sees output differ while inputs stay equal.",
-  "exercises": [
-    {
-      "id": "economics_development_accounting-money-flows",
-      "type": "qa",
-      "q": "A poor country has very few machines per worker, yet foreign money is not pouring in to build more. Why is that a puzzle if a shortage of machines is its only problem?",
-      "a": "A scarce machine should earn a lot, so capital should flood in. When it doesn't, something else must be lowering the return, such as how firms are run or the rules they work under.",
-      "why": "This is known as the Lucas paradox. Investors also face risks of seizure, default and currency loss, which are part of that something else."
-    },
-    {
-      "id": "economics_development_accounting-no-new-invention",
-      "type": "qa",
-      "q": "Two countries have the same technology available, yet one gets far more out of each worker and machine. How can that happen without anyone in the richer one inventing anything new?",
-      "a": "The richer one may move workers and money to its better firms and run those firms better. Where weak firms keep hold of resources and strong ones cannot grow, the whole economy produces less.",
-      "why": "Studies of China and India estimate large manufacturing gains from shifting resources between existing firms. The sizes are debated, but the direction is widely accepted."
-    },
-    {
-      "id": "economics_development_accounting-free-advice",
-      "type": "qa",
-      "q": "Textile plants in India became much more productive after free advice on ordinary management, such as tracking faults and stock. If the practices paid so well, why had owners not adopted them already?",
-      "a": "Mostly they did not know about the practices or did not believe they would help. Good methods do not spread by themselves, even when they are profitable.",
-      "why": "This came from a trial that gave advice to some plants and compared them with others, so the gain is not just better firms choosing better habits. It covers one industry, so it should not be stretched too far."
-    },
-    {
-      "id": "economics_development_accounting-leftover",
-      "type": "qa",
-      "q": "An economist accounts for every new machine and extra year of school, and most of a century's growth is still unexplained. What might be hiding in the remainder?",
-      "a": "Better know-how and organisation, such as a smarter factory layout, plus anything measured badly. It is whatever raises output without showing up as more counted inputs.",
-      "why": "Calling it technology can sound like an explanation. It is closer to a measure of our ignorance, since good and bad measurement both end up there."
-    },
-    {
-      "id": "economics_development_accounting-gadgets-slow",
-      "type": "qa",
-      "q": "Smartphones and cloud computing spread, yet productivity growth in rich countries slowed. Why needn't that mean the technologies are useless?",
-      "a": "They may need years of reorganising firms and jobs before output rises. Some benefits, such as free services, may also be missed by the statistics.",
-      "why": "The sceptical view, argued by Robert Gordon, is that these inventions are simply smaller than electricity or clean water. Missed free goods also look too small to explain the whole slowdown."
-    },
-    {
-      "id": "economics_development_accounting-hours-off",
-      "type": "qa",
-      "q": "Output per person in France is well below America's, but output per hour is much closer. What does that change about the story?",
-      "a": "Much of the difference is that the French work fewer hours. That is partly a choice about free time, so the gap in income overstates any gap in efficiency.",
-      "why": "Hours can also be low because people cannot find work, so it is worth asking why they are shorter before calling it a preference."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "Give a poor economy the machines and schooling and it will be as productive as a rich one.",
+ "animation_todo": "Two weaving rooms with identical looms and workers. One setting: whether faults and stock are tracked. Broken looms and missing thread change the cloth pile.",
+ "exercises": [
+  {
+   "id": "economics_development_accounting-money-flows",
+   "type": "qa",
+   "q": "A poor country has very few machines per worker, yet foreign money is not pouring in to build more. Why is that a puzzle if a shortage of machines is its only problem?",
+   "a": "A scarce machine should earn a lot, so capital should flood in. When it doesn't, something else must be lowering the return, such as how firms are run or the rules they work under.",
+   "why": "This is known as the Lucas paradox. Investors also face risks of seizure, default and currency loss, which are part of that something else."
+  },
+  {
+   "id": "economics_development_accounting-no-new-invention",
+   "type": "qa",
+   "q": "Two countries have the same technology available, yet one gets far more out of each worker and machine. How can that happen without anyone in the richer one inventing anything new?",
+   "a": "The richer one may move workers and money to its better firms and run those firms better. Where weak firms keep hold of resources and strong ones cannot grow, the whole economy produces less.",
+   "why": "Studies of China and India estimate large manufacturing gains from shifting resources between existing firms. The sizes are debated, but the direction is widely accepted."
+  },
+  {
+   "id": "economics_development_accounting-free-advice",
+   "type": "qa",
+   "q": "Textile plants in India became much more productive after free advice on ordinary management, such as tracking faults and stock. If the practices paid so well, why had owners not adopted them already?",
+   "a": "Mostly they did not know about the practices or did not believe they would help. Good methods do not spread by themselves, even when they are profitable.",
+   "why": "This came from a trial that gave advice to some plants and compared them with others, so the gain is not just better firms choosing better habits. It covers one industry, so it should not be stretched too far."
+  },
+  {
+   "id": "economics_development_accounting-leftover",
+   "type": "mcq",
+   "q": "After counting new machines and extra schooling, much of a country's growth is still unexplained. What is the soundest reading of that remainder?",
+   "options": [
+    "The measured effect of new inventions and nothing else",
+    "Proof that machines and schooling did not matter at all",
+    "A mix of better know-how, organisation and measurement error",
+    "Output produced by hours that workers chose not to work"
+   ],
+   "answer": 2,
+   "why": "Anything that raises output without appearing in counted inputs lands there, including mistakes in the counting."
+  },
+  {
+   "id": "economics_development_accounting-gadgets-slow",
+   "type": "qa",
+   "q": "Smartphones and cloud computing spread, yet productivity growth in rich countries slowed. Why needn't that mean the technologies are useless?",
+   "a": "They may need years of reorganising firms and jobs before output rises. Some benefits, such as free services, may also be missed by the statistics.",
+   "why": "The sceptical view, argued by Robert Gordon, is that these inventions are simply smaller than electricity or clean water. Missed free goods also look too small to explain the whole slowdown."
+  },
+  {
+   "id": "economics_development_accounting-hours-off",
+   "type": "qa",
+   "q": "Output per person in France is well below America's, but output per hour is much closer. What does that change about the story?",
+   "a": "Much of the difference is that the French work fewer hours. That is partly a choice about free time, so the gap in income overstates any gap in efficiency.",
+   "why": "Hours can also be low because people cannot find work, so it is worth asking why they are shorter before calling it a preference."
+  },
+  {
+   "id": "economics_development_accounting-loom-story",
+   "type": "find_error",
+   "q": "Two factories have identical looms and equally schooled staff. Which step goes wrong?",
+   "steps": [
+    "One factory produces much more cloth per worker than the other.",
+    "Equal looms and schooling mean the gap must be a counting mistake.",
+    "Differences in tracking faults and stock could raise one factory's output."
+   ],
+   "wrong": 1,
+   "why": "Equal inputs can be used unequally well. Management can create a real gap, though measurement should also be checked."
+  }
+ ]
 }

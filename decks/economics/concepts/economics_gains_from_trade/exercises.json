@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "If trade benefits the country, it benefits everyone in it.",
-  "animation_todo": "Open trade for a small and a large country. The learner sees total gains, gains to shoppers and concentrated job losses.",
-  "exercises": [
-    {
-      "id": "economics_gains_from_trade-big-and-small",
-      "type": "qa",
-      "q": "Cutting off all trade would hurt Belgium far more than the United States. Why does size make such a difference?",
-      "a": "A very large economy makes most of what it uses at home. A small one relies on imports for much more, so it has more to lose.",
-      "why": "For the United States imports are a small slice of spending, and models put the total gain at a few percent of income. These are estimates that depend on how the models treat variety and cheaper parts."
-    },
-    {
-      "id": "economics_gains_from_trade-quiet-winners",
-      "type": "qa",
-      "q": "A country gains overall from imports. Why might the people who lose make far more noise than the people who win?",
-      "a": "The gains are spread as slightly lower prices for millions, while the losses are whole jobs in particular industries and towns.",
-      "why": "Each shopper hardly notices the benefit, but a closed factory is impossible to miss. A positive total does not show that the losers were made whole."
-    },
-    {
-      "id": "economics_gains_from_trade-shopping-basket",
-      "type": "qa",
-      "q": "Why might cheap imports matter more, in proportion, to a poor family than to a rich one?",
-      "a": "Poorer households spend more of their income on goods, which are widely traded, so lower prices stretch their budgets further.",
-      "why": "The counterargument is that rich and poor buy imports in similar proportions, which would make the benefit about even. Research disagrees on this, though it does not point to the gain being tilted toward the rich."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "If trade benefits the country, it benefits everyone in it.",
+ "animation_todo": "A map of one shirt factory town and many shopping homes. One setting: imported shirts allowed or barred. Small savings spread across homes while one factory closes.",
+ "exercises": [
+  {
+   "id": "economics_gains_from_trade-big-and-small",
+   "type": "find_error",
+   "q": "Someone compares ending trade in a large and a small economy. Which step goes wrong?",
+   "steps": [
+    "The small economy imports more of the goods it uses.",
+    "The large economy makes more of its own goods.",
+    "So ending trade must cost both exactly the same share of income."
+   ],
+   "wrong": 2,
+   "why": "Different reliance on imports gives reason to expect different proportional losses."
+  },
+  {
+   "id": "economics_gains_from_trade-quiet-winners",
+   "type": "mcq",
+   "q": "Imported shirts save millions a little but close one town's factory. What does a gain in total income leave open?",
+   "options": [
+    "Whether any buyers can get shirts at a lower price",
+    "Whether imports can ever affect a local employer",
+    "Whether the workers who lost jobs were compensated",
+    "Whether a small saving matters to even one household"
+   ],
+   "answer": 2,
+   "why": "A positive total can coexist with severe local losses that nobody repairs."
+  },
+  {
+   "id": "economics_gains_from_trade-shopping-basket",
+   "type": "qa",
+   "q": "Why might cheap imports matter more, in proportion, to a poor family than to a rich one?",
+   "a": "Poorer households spend more of their income on goods, which are widely traded, so lower prices stretch their budgets further.",
+   "why": "The counterargument is that rich and poor buy imports in similar proportions, which would make the benefit about even. Research disagrees on this, though it does not point to the gain being tilted toward the rich."
+  },
+  {
+   "id": "economics_gains_from_trade-help-losers",
+   "type": "qa",
+   "q": "A government says opening trade needs no other action because the country's total income will rise. What is it leaving out?",
+   "a": "The workers and towns that lose. A larger total means winners could pay them back, not that anyone actually does.",
+   "why": "Who gains and who is compensated is a separate question from the size of the total."
+  }
+ ]
 }

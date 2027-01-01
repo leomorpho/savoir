@@ -1,15 +1,15 @@
 # Buying bonds
 
-**Quantitative easing swaps newly created reserves for bonds**, lowering long rates. It is not money handed to households.
+**Quantitative easing swaps newly created central bank reserves for bonds, which lowers long-term rates.** It is not money handed to households.
 
-## Mechanism
+## A swap, not a gift
 
-Sellers get money about equal to what they sold, so they are not much richer. Cheaper long credit and higher asset prices carry the effect. If rates later rise, the central bank pays more on reserves than its old bonds earn.
+A central bank buys a bond from a pension fund with new reserves and deposits. The fund now holds money of about the same value instead of a bond, so it is not much richer. Its search for other assets raises their prices and makes long-term borrowing cheaper. Spending may rise through that cheaper credit.
 
-## Worked example
+## Who notices first
 
-A central bank buys trillions in bonds. Shop prices need not soar, while owners of assets gain.
+A household that owns shares and a home can gain from higher asset prices. A renter with no savings may only benefit if cheaper credit protects a job.
 
-## Where it stops
+## The bill that can arrive later
 
-Effects are disputed, especially when large fiscal payments arrive together.
+The bank earns a low fixed return on the old bonds but pays banks interest on reserves. If short rates jump, the payments can exceed the income. The effects of bond buying are disputed, especially when large government payments arrive at the same time.

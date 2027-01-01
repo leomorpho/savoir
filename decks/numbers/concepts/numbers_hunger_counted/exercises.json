@@ -1,35 +1,53 @@
 {
  "format": "text/1",
  "mistake": "Hunger is counted person by person, and all measures show the same thing.",
- "animation_todo": "One household checked by three measures. Change income, diet quality and season and see which flags turn on.",
+ "animation_todo": "One kitchen with three checks: a national food-supply scale, a mother's questionnaire and a child's height mark. One control changes the household's food in a bad season and shows which check notices.",
  "exercises": [
   {
    "id": "numbers_hunger_counted_model",
    "type": "qa",
-   "q": "A report says hundreds of millions of people were undernourished last year, although nobody weighed them one by one. How can such a number be produced, and what does it assume?",
-   "a": "It is modelled from a country's food supply, an assumption about how unequally that food is eaten and the energy people need. Each of these can be wrong, so it is an estimate.",
-   "why": "It is a model, not a headcount."
+   "q": "How can a report estimate undernourishment without weighing each person?",
+   "a": "It models food supply, how unequally that food may be shared and people's energy needs.",
+   "why": "Each assumption can affect the estimate."
   },
   {
    "id": "numbers_hunger_counted_mother",
-   "type": "qa",
-   "q": "A mother usually gets enough calories but often does not know whether she can buy food and sometimes skips meals. Why could one hunger measure catch this and another miss it?",
-   "a": "A food insecurity survey asks about worry and skipped meals directly. An undernourishment estimate looks at dietary energy over time, and may show her as fed.",
-   "why": "Each measure sees a different problem."
+   "type": "mcq",
+   "q": "A mother usually gets enough calories but sometimes skips meals and worries about buying food. Which measure is most likely to reveal that worry?",
+   "options": [
+    "An estimate of energy from the national food supply",
+    "A check of her child's weight this week",
+    "A count of the calories sold in local shops",
+    "A survey asking about worry and skipped meals"
+   ],
+   "answer": 3,
+   "why": "A direct survey asks about uncertainty and skipped meals that a supply estimate can miss."
   },
   {
    "id": "numbers_hunger_counted_height",
    "type": "qa",
-   "q": "Why does a child's height for age tell more than weight about long undernutrition?",
-   "a": "Height builds up slowly, while weight can fall and recover within weeks.",
-   "why": "A shortfall in height records what the child has been through."
+   "q": "Why can height for age tell more than weight about a child's long-term undernutrition?",
+   "a": "Height develops over time, while weight can change within weeks.",
+   "why": "A short child may carry the effects of long undernutrition and infection."
   },
   {
    "id": "numbers_hunger_counted_same_pot",
    "type": "qa",
-   "q": "A toddler is very short for her age and her mother has obesity. How can one diet do both?",
-   "a": "Cheap food can be rich in calories yet poor in protein, vitamins and minerals.",
-   "why": "Growth needs nutrients, not just energy."
+   "q": "How can one cheap diet leave a child stunted and a parent with obesity?",
+   "a": "It can offer many calories while lacking protein, vitamins or minerals.",
+   "why": "Energy alone does not meet growth needs."
+  },
+  {
+   "id": "numbers_hunger_counted_headcount",
+   "type": "find_error",
+   "q": "A reader interprets a modelled hunger figure. Which step is wrong?",
+   "steps": [
+    "An undernourishment figure comes from interviewing and weighing each hungry person.",
+    "It is reported as a number of people.",
+    "A reader should remember that the number rests on assumptions."
+   ],
+   "wrong": 0,
+   "why": "It is modelled from food supply, its likely distribution and energy needs."
   }
  ]
 }

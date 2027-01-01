@@ -1,15 +1,15 @@
 # Help people or places
 
-**People do not always move to opportunity, so aid to places can matter, but it may only shift jobs.**
+**Aid to a struggling place can help people who do not move, but it may only shift jobs around.**
 
-## Mechanism
+## Why people stay
 
-Housing costs, family and unsellable homes keep people. A zone subsidy may draw jobs from next door. Regions differ in their ability to use funds.
+Suppose a factory closes and a distant city is hiring. Higher rent, family ties and a home that is hard to sell can make moving a poor choice. Waiting for everyone to leave will not solve every local problem.
 
-## Worked example
+## Jobs over the boundary
 
-Jobs rise inside a tax-break zone while falling just outside it.
+Now imagine a tax break inside one district. A firm moves from the next street to claim it. Jobs rise inside the line and fall outside it, so the wider area gains nothing from that move. Some programmes create more than a shift, so the neighbours matter.
 
-## Where it stops
+## Money needs a way to work
 
-Judging needs neighbours and residents' outcomes. Places most in need may absorb aid least.
+Two regions can receive similar funds. One with stronger skills and institutions may turn them into useful projects. The places most in need may find that hardest. Before calling aid successful, check nearby areas and whether local residents got lasting work or income.

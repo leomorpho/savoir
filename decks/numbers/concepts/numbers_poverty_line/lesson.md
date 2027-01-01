@@ -1,19 +1,21 @@
 # Who decides who counts as poor
 
-A poverty count looks like a fact about people. **It is an estimate built from a chosen line, price comparisons and surveys, so ask which of these changed before reading a change in the number.**
+**Before reading a poverty change, check the line, prices and survey.** A count can change even when no household's life has changed.
 
-## Line and prices
+## A line makes a count
 
-Someone must pick the line, often from what poor places themselves call enough to get by. Price data then turns local earnings into comparable money. The model uses money units per person per day. Guess whether the count can move while no household's life changes.
+Someone chooses the income needed to get by. A very low world line can draw on standards used in poor places. Price data then turns local earnings into comparable money per person per day.
+
+Picture ten households as income bars. Some cross the line only when you move it or judge what their earnings can buy differently.
 
 ![Ten households drawn as income bars, with a poverty line. Change where the line is drawn and count who falls below it.](lab:line)
 
-Surveys supply the incomes, and they can be years apart. A new survey, price round or line can rewrite past years too.
+Surveys supply the incomes and may be years apart. A new survey, price round or line can change estimates for past years too.
 
-## Different lines, different stories
+## One line can improve while another worsens
 
-One year can bring gains near the bottom and losses a little higher up.
+One poor household gains and crosses a low line. Meanwhile, a few households just above a higher line slip below it. The first count falls while the second rises.
 
 ![The same households last year and this year. Change the line used for both years and compare how the count moves.](lab:trend)
 
-A low line can show fewer poor people while a higher one shows more. Compare years only with one line and one method, and say which.
+To compare years, use one line and one method, and say which. Then ask whether a different sensible line tells the same story. A single head count does not show everything that happened to people's incomes.

@@ -1,11 +1,17 @@
 # Follow the same people
 
-**Numbers from the same year often describe different people, so follow one group through before computing a rate.** A category label also hides who actually comes for work.
+**A success share must follow one defined group to its outcomes.** Applications and decisions counted in the same year can concern different people.
 
-## How it works
+## Decisions arrive later
 
-Decisions on asylum can take months or years, so this year's grants mostly answer older applications, and some refusals are overturned on appeal. Admission categories split arrivals: family is the largest route into many rich countries, and a worker's accompanying spouse and children are filed under family, while free movement is filed separately. Those admitted can later bring relatives, so one decision creates rights for later arrivals.
+Suppose 100 people apply for asylum this year and officials grant 40 cases. Many of those 40 may be for people who applied earlier. You cannot conclude that 60 of this year's applicants were refused.
 
-## A case
+Follow applicants from the same starting period, including appeals that overturn refusals. Keep cases still awaiting a decision separate.
 
-A headline divides this year's asylum grants by this year's applications and says most are refused. The two figures cover largely different people.
+## A visa label is not a motive
+
+Admission records sort people by legal route. Family is the largest route into many rich countries. A worker's spouse and children may be filed as family, and free movement may be listed separately. Work can affect more arrivals than the work visa line alone shows.
+
+Admissions can also create later rights to bring relatives. Ending one recruitment programme therefore need not end related arrivals at once.
+
+Before judging a policy from annual totals, ask who entered the queue, who got a decision and which routes include their relatives.

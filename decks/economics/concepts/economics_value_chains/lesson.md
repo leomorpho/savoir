@@ -1,15 +1,15 @@
 # Who really made it
 
-**Trade figures credit a product's whole value to the last country that handled it.**
+**A trade figure can credit a product's whole value to the last country that handled it.** It says where the goods shipped from, not where the work was done.
 
-## Mechanism
+## One phone, many makers
 
-Parts cross several borders. A country doing final assembly can get all the credit for a small share. Moving assembly elsewhere can leave the same parts suppliers in the chain.
+A phone gets its chip in one country, its screen in a second and its design in a third. A fourth country screws the parts together and ships it abroad. The trade record books the whole factory price as that last country's export, although assembly added only a slice. Counting the value each country added spreads the credit out.
 
-## Worked example
+## Moving the last step
 
-A phone assembled in one country counts as its export, though its parts and design came from many.
+A firm moves assembly to a new country to depend less on the old one. The new plant still buys its chips from the old supplier. A stoppage there still halts the phone, even though the import record now names someone else.
 
-## Where it stops
+## Find the part that can stop everything
 
-Value-added accounting helps but is still an estimate. A small part with few makers matters more than its price suggests.
+To judge exposure, trace each important part back to its makers. A cheap part with one or two makers can matter more than an expensive one with many. Value-added figures help, but they are estimates and do not show by themselves which part is hard to replace.

@@ -1,11 +1,15 @@
 # Small overall, big locally
 
-**A small share of a world total can be a huge load where it clusters.** Data centres are a few percent of world electricity yet can strain particular grids.
+**Check where demand lands before judging its size.** A modest share of world electricity can be a heavy load on one grid.
 
-## How it works
+## One town, many machines
 
-Their use is a low single-digit share and forecast to be a modest part of demand growth, behind wider growth in appliances, air conditioning, electric vehicles and industry. But they concentrate in a few places, so on a local grid they can be a large new load. Estimates differ because years and boundaries differ, and forecasts are uncertain.
+Imagine several data centres built beside the same town. They add a large, steady call for power to nearby substations and lines. The world total barely changes, but the local grid must supply the load where it appears.
 
-## A case
+Data centres are a low single-digit share of world electricity and are forecast to supply only a modest part of demand growth. Appliances, air conditioning, electric vehicles and industry account for wider growth. Those are forecasts, not certainties.
 
-A region scrambles to build power lines for a new cluster of data centres while world demand hardly notices.
+## Two figures can both be careful
+
+One estimate may cover only computer equipment and cooling. Another may draw a different boundary or cover another year. Their totals can differ without either making an error.
+
+For a local decision, ask how much capacity is available at that place and time. A global percentage cannot answer that question.

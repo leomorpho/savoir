@@ -1,21 +1,32 @@
 {
   "format": "text/1",
   "mistake": "The headline rate alone shows how tight policy is, and it works at once.",
-  "animation_todo": "Set policy rate, expected inflation and neutral rate. The learner watches delayed effects on spending and prices.",
+  "animation_todo": "One policy rate drawn as a line over two economies' neutral rates. One setting moves the neutral rate, and the same policy line turns from brake to accelerator on a spending curve.",
   "exercises": [
     {
       "id": "economics_central_bank_channels-speech-moves",
-      "type": "qa",
-      "q": "A central bank changes nothing today, but its head hints that rates will stay high for longer. Why can fixed mortgage rates rise that same afternoon?",
-      "a": "A long-term rate reflects where people expect the short rate to be over many years. New information about the future changes that price at once, before the central bank does anything.",
-      "why": "This is why central bankers choose words so carefully. The expected path of rates usually matters more than a single step."
+      "type": "mcq",
+      "q": "A central bank changes no rate today but hints that rates will stay high for longer. Why can fixed mortgage rates rise the same day?",
+      "options": [
+        "Banks must copy any statement by law into their price lists",
+        "The hint reduces the money banks hold in reserve that afternoon",
+        "Long rates reflect the expected path of short rates, which just changed",
+        "Mortgage lenders raise rates to fund the bank's future bond purchases"
+      ],
+      "answer": 2,
+      "why": "New information about future rates changes long rates at once, before the bank does anything. The expected path often matters more than a single step."
     },
     {
       "id": "economics_central_bank_channels-cheap-five",
-      "type": "qa",
-      "q": "Your loan costs 5 percent a year, and people expect prices and wages to rise 7 percent. Why might a central banker call that cheap money?",
-      "a": "After inflation, you repay less purchasing power than you borrowed. The real rate is about minus 2 percent, so borrowing and spending are still rewarded.",
-      "why": "The same 5 percent would be tight if expected inflation were 1 percent. A headline rate says little until you set it against expected inflation."
+      "type": "find_error",
+      "q": "A borrower judges whether a loan rate is restrictive. One step is wrong. Which?",
+      "steps": [
+        "The loan costs a set interest rate each year.",
+        "People expect prices and wages to rise faster than that rate.",
+        "Because the headline rate is well above zero, borrowing must be expensive in real terms."
+      ],
+      "wrong": 2,
+      "why": "If expected inflation exceeds the rate, the borrower repays less purchasing power than was borrowed. The real rate is negative, so spending is still rewarded."
     },
     {
       "id": "economics_central_bank_channels-late-stop",

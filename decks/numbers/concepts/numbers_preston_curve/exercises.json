@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "Lives lengthen mainly because a country gets richer.",
- "animation_todo": "Two curves of life expectancy against income, early and late. Move along one, or jump to the other.",
+ "animation_todo": "A scatter curve of life expectancy against income. One setting advances the year and lifts the curve at the same income levels, showing a move separate from getting richer.",
  "exercises": [
   {
    "id": "numbers_preston_curve_same_income",
@@ -12,10 +12,16 @@
   },
   {
    "id": "numbers_preston_curve_one_year",
-   "type": "qa",
-   "q": "In any single year richer countries live longer than poorer ones. Why does that not settle how much economic growth explains the gains in lifespan over time?",
-   "a": "One year shows the curve at a single moment. Over decades the curve itself has risen at every income, so lives can lengthen greatly without a country getting richer. How much growth contributes is still argued.",
-   "why": "A cross-section is not a history."
+   "type": "mcq",
+   "q": "One year's chart shows richer countries living longer. Which further comparison best addresses whether health improved at the same income over time?",
+   "options": [
+    "Compare only the richest and poorest countries in that same year",
+    "Draw the same year's chart with income in larger units",
+    "Compare countries at similar income levels in different periods",
+    "Assume the curve's slope measures every future income gain"
+   ],
+   "answer": 2,
+   "why": "One year cannot show how the relationship moved. Similar incomes at different times can reveal that shift, though not every cause."
   },
   {
    "id": "numbers_preston_curve_two_countries",
@@ -23,6 +29,18 @@
    "q": "Two countries have about the same income, yet one lives twenty years longer. What does this tell you?",
    "a": "Income sets a rough range, but what is done with it matters a lot.",
    "why": "Vaccination, water, clinics and schooling shape where a country lands."
+  },
+  {
+   "id": "numbers_preston_curve_error",
+   "type": "find_error",
+   "q": "A speaker explains longer lives. One step is wrong. Which?",
+   "steps": [
+    "In one year, higher income is linked with longer life expectancy.",
+    "Over time, life expectancy at many income levels has also risen.",
+    "So the one-year link proves income growth caused all later gains."
+   ],
+   "wrong": 2,
+   "why": "The curve itself moved. A link at one moment cannot give the whole causal history."
   }
  ]
 }

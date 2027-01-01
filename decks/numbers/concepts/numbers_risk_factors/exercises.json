@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "Deaths attributed to different risks can be added into a total.",
- "animation_todo": "Overlapping circles of deaths that two risks could prevent. Remove one and watch the other circle still include them.",
+ "animation_todo": "One field of people highlighted by two risk lenses. One setting switches between smoking and blood pressure, showing that some of the same people light up under both.",
  "exercises": [
   {
    "id": "numbers_risk_factors_sum",
@@ -12,10 +12,16 @@
   },
   {
    "id": "numbers_risk_factors_certificate",
-   "type": "qa",
-   "q": "No death certificate lists air pollution. How can anyone link it to millions of deaths?",
-   "a": "Studies estimate how much it raises disease risk, then apply that to deaths.",
-   "why": "It is a statistical estimate of preventable deaths."
+   "type": "mcq",
+   "q": "Death certificates rarely list air pollution. How can a study estimate deaths linked to it?",
+   "options": [
+    "Count deaths from lung disease in the most polluted places",
+    "Ask doctors to guess which past certificates involved pollution",
+    "Estimate how exposure raises disease risk, then apply that to deaths",
+    "Compare total deaths in one dirty city with one clean village"
+   ],
+   "answer": 2,
+   "why": "Attribution is an estimate from exposure and disease data, not a label copied from each certificate."
   },
   {
    "id": "numbers_risk_factors_years",
@@ -23,6 +29,18 @@
    "q": "High blood pressure is linked to more deaths than air pollution, yet pollution can come out ahead in lost healthy years. Why?",
    "a": "Pollution also harms newborns and children, who lose many more years.",
    "why": "Age at death changes the years lost."
+  },
+  {
+   "id": "numbers_risk_factors_error",
+   "type": "find_error",
+   "q": "A planner combines two risk reports. One step is wrong. Which?",
+   "steps": [
+    "Deaths attributed to two different risks must be different people.",
+    "Smoking is estimated to have contributed to a heart death.",
+    "High blood pressure is estimated to have contributed to the same death."
+   ],
+   "wrong": 0,
+   "why": "Removing either risk might have prevented that death, so both estimates can include it."
   }
  ]
 }

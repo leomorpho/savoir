@@ -1,35 +1,53 @@
 {
  "format": "text/1",
  "mistake": "When a source's share falls, the world is using less of it.",
- "animation_todo": "A growing pie of energy with a shrinking coal slice whose area keeps growing.",
+ "animation_todo": "Stacked heaps of wood, coal and newer fuels for a village. One control moves forward in time: the coal heap grows while its share of the total shrinks.",
  "exercises": [
   {
    "id": "numbers_slow_transitions_share",
    "type": "qa",
-   "q": "Coal's share of world energy is much lower than a century ago, yet burning is at a record. How?",
-   "a": "Total energy use grew, so a smaller slice is still a larger amount.",
-   "why": "Share and amount are different measures."
+   "q": "Why can a smaller share of coal still mean more coal burned?",
+   "a": "Total energy use can grow enough that the smaller share is a larger amount.",
+   "why": "A share and an amount answer different questions."
   },
   {
    "id": "numbers_slow_transitions_shock",
-   "type": "qa",
-   "q": "Oil demand falls after a shipping route is closed. Why is that weak proof demand has peaked?",
-   "a": "A sudden cut in supply can fall away when oil flows again.",
-   "why": "A peak is about the long-run trend in demand."
+   "type": "mcq",
+   "q": "Oil use drops because a shipping route is closed. What should you check before calling it peak demand?",
+   "options": [
+    "Whether oil's share fell along with the amount used",
+    "Whether use stays low once supply can flow again",
+    "Whether prices rose while the route was closed",
+    "Whether electric car sales grew in the same months"
+   ],
+   "answer": 1,
+   "why": "A temporary supply shock can lower use without showing a lasting change in demand."
   },
   {
    "id": "numbers_slow_transitions_evs",
    "type": "qa",
-   "q": "Many electric vehicles are on the road, yet oil demand set a record. Why?",
-   "a": "They displace only a small slice of use, and oil also goes into other things.",
-   "why": "Small shares of a fleet cannot yet turn a large total."
+   "q": "Many electric cars appear but oil use stays high. Why can both be true?",
+   "a": "Electric cars replace only part of oil use, while other uses can keep growing.",
+   "why": "A visible change may be a small part of a large total."
   },
   {
    "id": "numbers_slow_transitions_different",
    "type": "qa",
-   "q": "What is the strongest reason this energy shift might go faster than past ones?",
-   "a": "Governments push it and clean technologies have fallen in cost fast.",
-   "why": "The forces differ from earlier shifts."
+   "q": "Why could a present energy transition move faster than earlier ones?",
+   "a": "Public policy and rapidly cheaper clean technology can change what people choose.",
+   "why": "Past transitions warn about speed but do not fix it."
+  },
+  {
+   "id": "numbers_slow_transitions_pie",
+   "type": "find_error",
+   "q": "A reader sees a falling fuel share. Which step is wrong?",
+   "steps": [
+    "The fuel now supplies a smaller fraction of total energy.",
+    "Total energy use has increased during the same period.",
+    "So the amount of that fuel used must have fallen."
+   ],
+   "wrong": 2,
+   "why": "A smaller fraction of a much larger total can still be a larger amount."
   }
  ]
 }

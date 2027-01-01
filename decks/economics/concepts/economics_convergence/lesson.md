@@ -1,15 +1,13 @@
 # Catching up
 
-**Poorer economies can borrow technology, but catch-up needs the skills and conditions to use it.** A slow pace is not proof of a trap.
+**Poorer economies can borrow methods, but catching up depends on being able to use them.** Slow progress alone does not prove a trap.
 
-## Mechanism
+## The next step needs new strengths
 
-Borrowed methods need investment, skills and workable rules. A country that moves from cheap labour must build new strengths. Fast manufacturing productivity helps little if few work in manufacturing.
+Suppose a country grows by making goods with low-paid labour. Wages rise before its firms can match richer rivals in quality. The old advantage fades before the next one is ready, so growth slows. Skills, investment and workable rules help firms absorb known methods and later create new ones.
 
-## Worked example
+## A small gap in growth takes time
 
-Workers stop being cheap before firms can rival rich ones in quality. Growth stalls unless the economy learns to absorb and then invent.
+A poorer country that grows only a little faster than a rich one is closing the gap, though decades may pass before the change looks large. A few productive factories cannot lift the whole average if most workers remain elsewhere.
 
-## Where it stops
-
-An average rise in catch-up can reverse, and a small growth edge takes decades to close a large gap. Whether a special middle-income trap exists is disputed.
+Before blaming a trap or funding frontier laboratories, ask which existing methods firms still cannot use.

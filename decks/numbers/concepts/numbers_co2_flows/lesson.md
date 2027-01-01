@@ -1,17 +1,23 @@
 # The drain and the tap
 
-The sea and plants take back a good part of the CO2 people add to the air. **The level in the air still rises whenever more goes in than is taken out.** It is a stock, like water in a bath with an open drain.
+**The level of CO2 in the air rises whenever more goes in than is taken out.** It works like water in a bath with the drain open. The tap adds, the drain removes, and the difference changes the level.
 
-## Flat is not stopped
+## A steady tap still fills
 
-Suppose emissions stop growing but stay where they are. Predict what the air does when uptake is smaller than what goes in, then change the emissions.
+Suppose emissions stop growing but stay high. The sea and plants take up a good part, yet less than what goes in. The surplus adds to the air each period. Predict the level, then change the emissions.
 
-![Extra CO2 in the air is a bar. Emissions add to it each period and sinks take a share. Change the emissions.](lab:emit)
+![Molecules represent extra CO2 in the air. A chimney adds them while sea and plants take them away each period. Change emissions and watch the amount left.](lab:emit)
 
-Sinks depend on how far the air is from balance, so they do not simply take a fixed share of each year's output. Cutting emissions to what sinks take holds the level for a while.
+Cutting emissions to what sinks take now holds the level for a while.
 
-## The drain can change
+## A drain that weakens
 
-![Emissions equal what strong sinks take, so the level holds. Change the sinks to weak and watch the level.](lab:sinks)
+Sinks respond to how far the air is from balance, so they do not take a fixed share of each year's output. Try making them weaker while emissions stay the same.
 
-Sinks are not guaranteed, and over time they take less as the system adjusts. Slower growth, a falling total and zero are three different achievements.
+![A chimney adds CO2 molecules to the air while sea and plants remove them. Change sinks from strong to weak and watch the amount left.](lab:sinks)
+
+Sinks are not guaranteed. Over time they take less as the system adjusts.
+
+## Read a climate headline
+
+Slower growth, a falling yearly total and zero emissions are three different achievements. When emissions are reported flat, ask whether they are still larger than uptake.

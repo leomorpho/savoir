@@ -1,15 +1,13 @@
 # What the price assumes
 
-**A price already holds expectations, so a great business can disappoint and a weak one can reward.**
+**A price contains expectations. A strong business can disappoint and a struggling one can reward.**
 
-## Mechanism
+## News beats the story
 
-Returns depend on what happens compared with what was priced. Working back from price gives an implied growth only with an assumed required return. Growth also needs investment before cash reaches owners.
+Suppose a popular company reports record profit, but the price had assumed even more. Its shares can fall. A loss-making firm can rise if news is less bad than its price assumed, though it remains risky.
 
-## Worked example
+## Read a price backwards
 
-A simple perpetual model: a 200 price, a next payment of 10 and a required 8 percent imply 3 percent growth. Require 10 percent and it implies 5.
+In a simple model, a £200 share pays £10 next year and grows forever. If the required return is 8 percent, the implied growth is 3 percent. At 10 percent, it is 5 percent. A price does not tell you both inputs by itself.
 
-## Where it stops
-
-Implied figures depend on the model. They show what must be believed, not what will happen.
+Growth also needs investment. Money spent building factories cannot simultaneously be paid to owners. Before buying, ask what the price requires, whether the business can fund it and whether those assumptions fit its risk.

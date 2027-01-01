@@ -1,11 +1,21 @@
 # Average and typical
 
-**An average shares the total out equally. The median is the person in the middle.** When a few values are huge or tiny, the average can describe nobody.
+**A mean shares a total equally. A median marks the middle of an ordered group.** One huge value can pull the mean far from what most members have.
 
-## How it works
+## Ten households, one large income
 
-The **mean** adds everything and divides by the count, so one very large value drags it. The **median** is the value with half the cases below and half above. The mean answers "how much is there per head?". The median answers "what is it like in the middle?". An average can also blend two separate groups into a middle where few actually are.
+Nine households each earn 20 units. A tenth earns 820. Share the 1,000 units equally and the mean is 100, although nine households have only 20. Line the households up by income and the middle is still 20. That is the **median**.
 
-## A case
+Double the richest income and the mean jumps. The households in the middle gain nothing, so the median stays put.
 
-Nine households earn 20 units and a tenth earns 820. The mean is 100, five times what almost everyone has. The median is 20. If the rich household doubles its income, the mean leaps and the median does not move.
+Now start all ten at 20. The group gets 60 more in total. Watch the middle two incomes as you change who gets the money.
+
+![Ten dots are incomes in order. Distribute a fixed raise among one, six or all ten households. The cyan mean stays at the same final value while the two purple middle incomes move.](lab:spread)
+
+For ten households the median is the mean of the fifth and sixth incomes in order. The same total raise can leave that pair below, on or above the new mean.
+
+## Choose the number for the question
+
+To ask what it is like in the middle, use the median. To plan a total bill, keep the rare large costs and use the mean.
+
+A mean can also combine two separate groups and land where few members are. When you expect a split, look at how the values are spread.

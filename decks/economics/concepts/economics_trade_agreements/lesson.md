@@ -1,15 +1,15 @@
 # Why bargain over trade
 
-**Trade agreements help governments restrain each other and their own lobbies.** Barriers beyond tariffs can matter as much.
+**Trade agreements help governments restrain one another and resist their own lobbies.** Barriers beyond tariffs can matter as much as tariffs.
 
-## Mechanism
+## A promise that is costly to break
 
-A large buyer may be tempted to tax foreigners, and protected industries press for it. A treaty that brings retaliation makes restraint credible. Leaving a single market adds checks, forms and separate rules even at zero tariffs. A court that cannot hear appeals weakens the promise.
+A large country is tempted to tax imports, because foreign sellers may absorb some of the cost. Its steel lobby pushes too. After a treaty, raising the tariff would invite retaliation against the country's own exporters. Exporters now have a reason to fight the lobby, and refusing protection becomes believable. This works only if partners would really respond. A court that cannot hear appeals weakens the promise.
 
-## Worked example
+## Zero tariff, long queue
 
-Two economies keep zero tariffs, yet exporting gets harder because goods now face checks and paperwork.
+A firm sends cheese into a neighbouring market with no tariff. After its country leaves the shared market, each lorry needs forms, proof of origin and checks against separate product rules. The tax is still zero, but small firms feel the fixed effort most and some stop selling there.
 
-## Where it stops
+## Reading cost estimates
 
-Cost estimates agree more on direction than size, since no one can observe the world without the change. Uncertainty can deter investment before rules change.
+Nobody can observe the world where the change never happened. Estimates of the cost of leaving tend to agree more on direction than size. Doubt about future rules can delay investment even before any rule changes.

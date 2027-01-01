@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "Pay differences across countries mainly reflect differences in the workers.",
-  "animation_todo": "Move one worker between places with different tools and institutions. The learner sees pay change with the place and training respond to the chance to leave.",
-  "exercises": [
-    {
-      "id": "economics_place_premium-same-welder",
-      "type": "qa",
-      "q": "A welder moves from a poor country to the United States and soon earns several times more, with no new training. Where does the extra come from?",
-      "a": "Mostly from the surroundings. Better machines, management, courts that work and a large market let the same skills produce much more.",
-      "why": "Comparisons of people with the same age and schooling find a large gap, about four times in the typical country, even after allowing for prices. Allowing for the fact that migrants are not a random group leaves it about as large."
-    },
-    {
-      "id": "economics_place_premium-open-gates",
-      "type": "qa",
-      "q": "Some models say that letting workers move freely would raise world output enormously. Why might a careful economist accept today's wage gap and still doubt the size of that prize?",
-      "a": "The models assume rich places stay as productive with many more people. Very large flows might change their institutions, and nothing on that scale has been observed.",
-      "why": "Workers who compete with newcomers could also lose pay, even if the total rises. Others answer that a newcomer becomes about as productive as a similar local, so the gain is real. The dispute is how far the models can be pushed."
-    },
-    {
-      "id": "economics_place_premium-nurses-abroad",
-      "type": "qa",
-      "q": "Many Filipino nurses leave to work in the United States. How could that opening leave more people at home training as nurses?",
-      "a": "Much higher pay abroad makes nursing school a better bet, so more people enrol. Not all of them end up leaving.",
-      "why": "Nursing enrolment in the Philippines moved with the availability of US visas. This can offset part of brain drain, though it does not show that every country gains from emigration."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "Pay differences across countries mainly reflect differences in the workers.",
+ "animation_todo": "The same welder carries the same torch between two workshops. One setting: workplace. Better equipment and organisation change the number of finished parts and pay.",
+ "exercises": [
+  {
+   "id": "economics_place_premium-same-welder",
+   "type": "find_error",
+   "q": "A welder moves and earns much more. Which step goes wrong?",
+   "steps": [
+    "A welder who moves and earns much more must have suddenly gained new skill.",
+    "The welder uses the same training after the move.",
+    "Better tools and organisation can raise what that skill produces."
+   ],
+   "wrong": 0,
+   "why": "The place can multiply productivity without changing the person's training."
+  },
+  {
+   "id": "economics_place_premium-open-gates",
+   "type": "qa",
+   "q": "Some models say that letting workers move freely would raise world output enormously. Why might a careful economist accept today's wage gap and still doubt the size of that prize?",
+   "a": "The models assume rich places stay as productive with many more people. Very large flows might change their institutions, and nothing on that scale has been observed.",
+   "why": "Workers who compete with newcomers could also lose pay, even if the total rises. Others answer that a newcomer becomes about as productive as a similar local, so the gain is real. The dispute is how far the models can be pushed."
+  },
+  {
+   "id": "economics_place_premium-nurses-abroad",
+   "type": "mcq",
+   "q": "A country gains a new route for nurses to earn much more abroad. How can nursing numbers at home still rise?",
+   "options": [
+    "All newly trained nurses must remain in the home country",
+    "Nurses who leave continue working their old shifts at home",
+    "Higher foreign pay directly raises pay for every local nurse",
+    "More people train, and only some of them leave"
+   ],
+   "answer": 3,
+   "why": "The prospect abroad can increase training. It does not guarantee a net gain for every country."
+  },
+  {
+   "id": "economics_place_premium-world-prize",
+   "type": "qa",
+   "q": "A forecast multiplies today's wage gap by hundreds of millions of movers to get a gain in world output. Which assumption would you question first?",
+   "a": "That the places receiving them stay as productive at that scale. Nothing that large has been observed, so institutions and workplaces might change.",
+   "why": "A gap seen for some movers need not hold for a flow far larger than experience."
+  }
+ ]
 }

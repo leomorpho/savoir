@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "Adding lanes permanently solves congestion.",
-  "animation_todo": "Widen a road or charge entry and watch trip demand adapt.",
-  "exercises": [
-    {
-      "id": "economics_congestion_pricing-jam-returns",
-      "type": "qa",
-      "q": "A city widens its worst highway, and drivers enjoy a fast commute. Some years later it is jammed again. Why does the extra space not stay empty?",
-      "a": "Rush-hour road space is free, so the delay is what holds people back. A wider road cuts the delay, which draws new trips and new drivers until the queue is costly again.",
-      "why": "The traffic comes from residents driving more, businesses shipping more by road and people moving in. The delay had been holding those trips back."
-    },
-    {
-      "id": "economics_congestion_pricing-price-works",
-      "type": "qa",
-      "q": "A new lane and a rush-hour charge both aim to thin out traffic. Why can the charge succeed where the lane tends to fail?",
-      "a": "The lane lowers the cost of driving in time, which invites more trips. The charge adds a cost that does not go away as the road empties, so some drivers change their time, route or mode.",
-      "why": "Without a charge, road space goes to whoever will sit in the queue. With one, it goes to those who value the trip most. Stockholm and New York saw less traffic into their charged zones."
-    },
-    {
-      "id": "economics_congestion_pricing-vote-flip",
-      "type": "qa",
-      "q": "A city's residents mostly oppose a charge for driving into the centre. After a trial run, a vote there keeps it. What could make people change their minds?",
-      "a": "Before the trial, people can picture the fee clearly but not the faster streets. Living with it lets them weigh what they pay against what they actually get.",
-      "why": "This happened in Stockholm, where opinion moved toward support after the trial. The reason offered here is a likely one. One city's experience does not guarantee the same turn everywhere."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "Adding lanes permanently solves congestion.",
+ "animation_todo": "A road with cars entering from side streets. Raise the rush-hour charge and watch trips move to the bus or to another hour until the queue clears.",
+ "exercises": [
+  {
+   "id": "economics_congestion_pricing-jam-returns",
+   "type": "find_error",
+   "q": "A city widens its worst highway. One step is wrong. Which?",
+   "steps": [
+    "At first, shorter delays can make driving more attractive.",
+    "Those shorter delays can draw new trips onto the road.",
+    "The extra space therefore stays empty because the road now holds more cars."
+   ],
+   "wrong": 2,
+   "why": "New trips use the capacity until delay is again costly. The traffic comes from residents driving more, businesses shipping more by road and people moving in. The delay had been holding those trips back."
+  },
+  {
+   "id": "economics_congestion_pricing-price-works",
+   "type": "mcq",
+   "q": "A city wants less rush-hour traffic for years, not just months. Why might a charge do better than an extra lane?",
+   "options": [
+    "The charge adds road space without attracting any new drivers",
+    "The extra lane raises the price of driving more than a charge does",
+    "The charge ensures that every driver stops using a car at rush hour",
+    "The charge keeps a cost on each trip even after traffic thins"
+   ],
+   "answer": 3,
+   "why": "A wider lane lowers the time cost and invites trips. A charge remains as traffic clears, favouring trips people value more. Stockholm and New York saw less traffic into their charged zones."
+  },
+  {
+   "id": "economics_congestion_pricing-vote-flip",
+   "type": "qa",
+   "q": "A city's residents mostly oppose a charge for driving into the centre. After a trial run, a vote there keeps it. What could make people change their minds?",
+   "a": "Before the trial, people can picture the fee clearly but not the faster streets. Living with it lets them weigh what they pay against what they actually get.",
+   "why": "This happened in Stockholm, where opinion moved toward support after the trial. The reason offered here is a likely one. One city's experience does not guarantee the same turn everywhere."
+  },
+  {
+   "id": "economics_congestion_pricing-alternatives",
+   "type": "qa",
+   "q": "A charge would fall hardest on workers with no usable bus. What two things should the city check before introducing it?",
+   "a": "Whether affected people have a realistic alternative, and how to protect or support those who do not. It could also improve transit with the revenue.",
+   "why": "A price can thin traffic while still placing an unfair burden on some drivers."
+  }
+ ]
 }

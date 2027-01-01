@@ -1,15 +1,13 @@
 # Two ways to size an economy
 
-**Market exchange rates show what an economy can buy abroad, while purchasing power parity shows what money buys at home.**
+**Market exchange rates show what money buys abroad. Purchasing power parity shows what it buys at home.**
 
-## Mechanism
+## A currency halves
 
-Services such as haircuts cannot be traded, so where factories are less productive, wages and service prices are lower. Converting at market rates then understates what locals can buy. A currency fall changes the first measure far more than daily life.
+Suppose a country's currency loses half its market value. Local rent and food barely move at first, so daily life can look much the same. But imports and debts owed in dollars now cost far more local money.
 
-## Worked example
+## Why local services can be cheap
 
-A country's currency halves. Rents and food barely move, but dollar debts and imports become much dearer.
+A haircut cannot be shipped abroad. Where factories are less productive, wages tend to be lower across the country, so barbers charge less too. Converting incomes at market rates then understates what people can buy locally.
 
-## Where it stops
-
-Parity figures rest on price surveys and get revised. Use market rates for foreign debts and trade, parity for living standards.
+Pick the measure for the question. Use market rates for foreign debts and trade, and parity for comparing living standards. Parity rests on price surveys, which get revised, so treat small gaps with caution.

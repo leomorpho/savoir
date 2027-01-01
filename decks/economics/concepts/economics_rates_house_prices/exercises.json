@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "House prices reflect only the building and its rent, and rate rises must cut them equally.",
-  "animation_todo": "Set rates and supply and force some owners to sell. The learner watches prices and listings.",
-  "exercises": [
-    {
-      "id": "economics_rates_house_prices-same-house",
-      "type": "qa",
-      "q": "A house and the rent it could earn stay exactly the same, but interest rates fall a lot. Why might its price rise anyway?",
-      "a": "The future rent is worth more today when money earns little elsewhere. Cheaper loans also let buyers borrow more and outbid each other.",
-      "why": "This is the same logic that lifts the price of shares and other assets when rates fall. The price rises with no improvement in what the asset provides."
-    },
-    {
-      "id": "economics_rates_house_prices-supply-matters",
-      "type": "qa",
-      "q": "Credit gets cheap in two towns. In one, homes can be built easily, and in the other almost not at all. Where would you expect prices to rise more, and why?",
-      "a": "Where building is blocked. Extra buying power cannot bring new homes there, so it mostly bids up the existing ones.",
-      "why": "Where builders can respond, more of the demand turns into new houses. That is why cheap money and building rules are partners more than rival explanations."
-    },
-    {
-      "id": "economics_rates_house_prices-sit-tight",
-      "type": "qa",
-      "q": "Interest rates shoot up and new loans become much dearer. Why might house prices fall less than a buyer would hope?",
-      "a": "Many owners do not have to sell. Those with fixed cheap loans or secure jobs can wait, so few homes are offered at low prices.",
-      "why": "Falls tend to be larger when people are forced to sell, for example after losing jobs. Low unemployment helped limit them after 2022."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "House prices reflect only the building and its rent, and rate rises must cut them equally.",
+ "animation_todo": "A price curve against the interest rate for one unchanged house. Drag the rate down and watch the price climb along the curve.",
+ "exercises": [
+  {
+   "id": "economics_rates_house_prices-same-house",
+   "type": "qa",
+   "q": "A house and the rent it could earn stay exactly the same, but interest rates fall a lot. Why might its price rise anyway?",
+   "a": "The future rent is worth more today when money earns little elsewhere. Cheaper loans also let buyers borrow more and outbid each other.",
+   "why": "This is the same logic that lifts the price of shares and other assets when rates fall. The price rises with no improvement in what the asset provides."
+  },
+  {
+   "id": "economics_rates_house_prices-supply-matters",
+   "type": "mcq",
+   "q": "Credit gets cheap in two towns. One can add homes easily and the other almost cannot. Where are prices likely to rise more?",
+   "options": [
+    "In the town that builds easily, because new homes attract more lenders",
+    "The same in both, because they face the same borrowing rate",
+    "In the town that cannot add homes, because buyers bid up the existing ones",
+    "Neither, because cheap credit changes payments but not prices"
+   ],
+   "answer": 2,
+   "why": "Extra buying power becomes either homes or higher prices. Blocked supply leaves mainly price. Where builders can respond, more of the demand turns into new houses. That is why cheap money and building rules are partners more than rival explanations."
+  },
+  {
+   "id": "economics_rates_house_prices-sit-tight",
+   "type": "find_error",
+   "q": "Rates jump, making new loans dearer. One step is wrong. Which?",
+   "steps": [
+    "Buyers can usually borrow less or face higher payments.",
+    "So every current owner must sell at a lower price straight away.",
+    "Owners with cheap fixed loans and secure jobs may wait."
+   ],
+   "wrong": 1,
+   "why": "Many owners need not sell. Falls tend to be larger when sales are forced. Falls tend to be larger when people are forced to sell, for example after losing jobs. Low unemployment helped limit them after 2022."
+  },
+  {
+   "id": "economics_rates_house_prices-forced-sales",
+   "type": "qa",
+   "q": "Rates rise and jobs are lost in a town. Why might prices fall more than if rates rose while jobs stayed secure?",
+   "a": "Losing income can force owners to sell even if they hoped to wait. More forced sales push homes onto a weaker market.",
+   "why": "Higher rates cut buying power. Job loss also removes the choice to wait."
+  }
+ ]
 }

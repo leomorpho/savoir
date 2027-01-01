@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "More years of schooling automatically make a country richer.",
-  "animation_todo": "Raise school years, learning quality and job demand separately. The learner watches one person's pay and total output respond differently.",
-  "exercises": [
-    {
-      "id": "economics_schooling_growth-empty-seats",
-      "type": "qa",
-      "q": "A country doubles the years its children spend in school, yet its economy grows no faster than before. How could that happen without education being worthless?",
-      "a": "The children may have learned little in those years, or the economy may have had no demand for their skills, or rules may have steered educated people into unproductive work.",
-      "why": "Test scores track growth much more closely than enrolment does, which points to learning. Comparisons across countries are also noisy, so they cannot settle which reason weighs most where."
-    },
-    {
-      "id": "economics_schooling_growth-signal",
-      "type": "qa",
-      "q": "Each extra year of school reliably raises a person's pay. Why might giving everyone that extra year still fail to make the country much richer?",
-      "a": "Some of the pay may come from looking better than others to employers. If everyone gets the same credential, nobody stands out, and little has been added to what people can do.",
-      "why": "This is the signalling view. The rival view says school builds real skills, which would raise national output too. Probably both happen, and the split is argued."
-    },
-    {
-      "id": "economics_schooling_growth-talent",
-      "type": "qa",
-      "q": "People with more schooling earn more, but they may have been abler to begin with. What kind of comparison could show whether school itself raised their pay?",
-      "a": "Compare people who got more or less school for reasons unconnected to their ability, such as a leaving-age law that kept some in class longer. Twins with different schooling offer another such test.",
-      "why": "Without this, abler or better supported people staying on longer could explain the whole gap. Both kinds of study still find a solid return. The school-law design has been criticised as weak, so agreement across methods matters."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "More years of schooling automatically make a country richer.",
+ "animation_todo": "A classroom and a workplace ladder. One setting: what another school year teaches, skill or only a credential. See whether extra output rises when everyone has it.",
+ "exercises": [
+  {
+   "id": "economics_schooling_growth-empty-seats",
+   "type": "qa",
+   "q": "A country doubles the years its children spend in school, yet its economy grows no faster than before. How could that happen without education being worthless?",
+   "a": "The children may have learned little in those years, or the economy may have had no demand for their skills, or rules may have steered educated people into unproductive work.",
+   "why": "Test scores track growth much more closely than enrolment does, which points to learning. Comparisons across countries are also noisy, so they cannot settle which reason weighs most where."
+  },
+  {
+   "id": "economics_schooling_growth-signal",
+   "type": "qa",
+   "q": "Each extra year of school reliably raises a person's pay. Why might giving everyone that extra year still fail to make the country much richer?",
+   "a": "Some of the pay may come from looking better than others to employers. If everyone gets the same credential, nobody stands out, and little has been added to what people can do.",
+   "why": "This is the signalling view. The rival view says school builds real skills, which would raise national output too. Probably both happen, and the split is argued."
+  },
+  {
+   "id": "economics_schooling_growth-talent",
+   "type": "mcq",
+   "q": "People with more schooling earn more. Which comparison best tests whether the schooling itself raised pay?",
+   "options": [
+    "People who chose longer school because they enjoyed study",
+    "Top pupils who stayed on and others who left early",
+    "Groups made to stay longer by a leaving-age rule",
+    "Workers with high pay compared with workers with low pay"
+   ],
+   "answer": 2,
+   "why": "A rule that changes schooling for reasons apart from ability helps separate the effect of school."
+  },
+  {
+   "id": "economics_schooling_growth-school-growth",
+   "type": "find_error",
+   "q": "A country raises everyone's years in school. Which step goes wrong?",
+   "steps": [
+    "One person's extra school can raise that person's pay.",
+    "Part of the pay can come from standing out to employers.",
+    "So giving everyone that credential must raise national output by the same pay gain."
+   ],
+   "wrong": 2,
+   "why": "Standing out does not add output. Skills may raise output, but the private pay gain need not measure it."
+  }
+ ]
 }

@@ -1,14 +1,20 @@
 {
  "format": "text/1",
  "mistake": "A fall in the average means pupils learned less, and one event explains it.",
- "animation_todo": "A row of pupils with scores. Change who sits the test and watch the average.",
+ "animation_todo": "A line of pupils standing on a school gate's two sides, each with a test score above. One slider keeps more of the pupils who would have left inside the gate. The average line falls while existing scores do not change.",
  "exercises": [
   {
    "id": "numbers_pisa_decline_closures",
-   "type": "qa",
-   "q": "Scores fell sharply after pandemic closures. Why doubt that closures explain it all?",
-   "a": "Some scores were slipping before and fell again after reopening.",
-   "why": "A single temporary shock fits poorly."
+   "type": "mcq",
+   "q": "Scores fell sharply around school closures. Which clue most weakens closures as the whole explanation?",
+   "options": [
+    "Scores were measured with the same kind of test",
+    "Several countries had different languages in their schools",
+    "Some declines started before closures and continued after reopening",
+    "The pupils tested were all fifteen years old"
+   ],
+   "answer": 2,
+   "why": "A temporary shock cannot alone explain a slide that was already under way."
   },
   {
    "id": "numbers_pisa_decline_drop",
@@ -23,6 +29,18 @@
    "q": "Before blaming teaching for a lower average, what should you check?",
    "a": "Whether the mix of pupils who sat the test changed.",
    "why": "Composition can move an average."
+  },
+  {
+   "id": "numbers_pisa_decline_fe",
+   "type": "find_error",
+   "q": "A newspaper reads a falling average. Which step is wrong?",
+   "steps": [
+    "More pupils with lower scores now stay in school.",
+    "They join the group taking the test.",
+    "So the drop proves those pupils learned less by staying."
+   ],
+   "wrong": 2,
+   "why": "Changing who sits can lower the average even when the added pupils benefit from school."
   }
  ]
 }

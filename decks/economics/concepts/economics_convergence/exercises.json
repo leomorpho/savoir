@@ -1,49 +1,67 @@
 {
-  "format": "text/1",
-  "mistake": "Poor countries naturally grow faster and catch up, or else a fixed trap must hold them.",
-  "animation_todo": "Set technology gap, absorption capacity and sector shares. The learner runs decades and sees catch-up, stalling or slow progress.",
-  "exercises": [
-    {
-      "id": "economics_convergence-copying",
-      "type": "qa",
-      "q": "Poor countries can copy technology that others spent decades inventing. Why did that head start not make them all catch up in the decades after 1960?",
-      "a": "Using borrowed technology takes skills, investment and workable rules. Countries lacking these, or hit by crises, could not absorb it, so catch-up appeared mainly among countries already similar in those respects.",
-      "why": "This is called conditional convergence. It sounds modest, but it says a gap can persist for as long as those underlying differences do."
-    },
-    {
-      "id": "economics_convergence-factories-only",
-      "type": "qa",
-      "q": "In manufacturing, firms in poor countries have tended to close the productivity gap with the world's best, even under bad policies. Why hasn't that lifted their whole economies?",
-      "a": "Factories employ only a small share of workers in most poor countries. Fast progress in a small sector barely moves the average, while farming and informal services lag.",
-      "why": "So the question becomes how to move people into the activities that do catch up. That is why the fate of factory jobs matters so much to development."
-    },
-    {
-      "id": "economics_convergence-recent-turn",
-      "type": "qa",
-      "q": "Since the mid-1990s poorer countries have on average grown faster than rich ones. Why would it be rash to assume this will continue for any particular country?",
-      "a": "It is an average with huge variation, and it covers a fairly short period. Some of it may come from good conditions such as high commodity prices, which can reverse.",
-      "why": "Economists also point to better macroeconomic policy, which might last. The evidence cannot yet separate these, and the pace of catch-up is slow in any case."
-    },
-    {
-      "id": "economics_convergence-wages-rise",
-      "type": "qa",
-      "q": "A country grows rich enough that its workers are no longer cheap. Why can that success itself cause growth to stall?",
-      "a": "It loses its main advantage in low-cost work before it can match rich countries in technology and quality. The next stage needs different skills, firms and institutions.",
-      "why": "Moving farmers into factories gives a one-off boost that is relatively easy. Learning to adopt and then invent technology is slower, and many countries have not managed the switch."
-    },
-    {
-      "id": "economics_convergence-slow-or-stuck",
-      "type": "qa",
-      "q": "Middle-income countries are growing somewhat faster than rich ones, yet very few join the rich. Why might that not require any trap at all?",
-      "a": "A small growth edge takes a very long time to close a large gap. Countries can be catching up steadily and still look stuck at any one moment.",
-      "why": "A trap would mean something about being in the middle that pushes countries back. Telling that apart from plain slowness is the heart of the dispute."
-    },
-    {
-      "id": "economics_convergence-too-early",
-      "type": "qa",
-      "q": "A middle-income government skips ahead and pours its money into laboratories for cutting-edge inventions. Why might that be premature?",
-      "a": "If most firms cannot yet use existing methods well, there is little to carry new inventions into production. The money may do more spent on investment and on absorbing know-how that already exists abroad.",
-      "why": "This follows the World Bank's sequence of investing, then absorbing, then innovating. It is a guide drawn from paths such as South Korea's, and it is not clear that other countries can repeat them."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "Poor countries naturally grow faster and catch up, or else a fixed trap must hold them.",
+ "animation_todo": "Two income paths across decades, one starting far lower. One setting: the poorer economy's ability to use known methods. Its path closes the gap, stalls or falls further behind.",
+ "exercises": [
+  {
+   "id": "economics_convergence-copying",
+   "type": "qa",
+   "q": "Poor countries can copy technology that others spent decades inventing. Why did that head start not make them all catch up in the decades after 1960?",
+   "a": "Using borrowed technology takes skills, investment and workable rules. Countries lacking these, or hit by crises, could not absorb it, so catch-up appeared mainly among countries already similar in those respects.",
+   "why": "This is called conditional convergence. It sounds modest, but it says a gap can persist for as long as those underlying differences do."
+  },
+  {
+   "id": "economics_convergence-factories-only",
+   "type": "qa",
+   "q": "In manufacturing, firms in poor countries have tended to close the productivity gap with the world's best, even under bad policies. Why hasn't that lifted their whole economies?",
+   "a": "Factories employ only a small share of workers in most poor countries. Fast progress in a small sector barely moves the average, while farming and informal services lag.",
+   "why": "So the question becomes how to move people into the activities that do catch up. That is why the fate of factory jobs matters so much to development."
+  },
+  {
+   "id": "economics_convergence-recent-turn",
+   "type": "qa",
+   "q": "Since the mid-1990s poorer countries have on average grown faster than rich ones. Why would it be rash to assume this will continue for any particular country?",
+   "a": "It is an average with huge variation, and it covers a fairly short period. Some of it may come from good conditions such as high commodity prices, which can reverse.",
+   "why": "Economists also point to better macroeconomic policy, which might last. The evidence cannot yet separate these, and the pace of catch-up is slow in any case."
+  },
+  {
+   "id": "economics_convergence-wages-rise",
+   "type": "qa",
+   "q": "A country grows rich enough that its workers are no longer cheap. Why can that success itself cause growth to stall?",
+   "a": "It loses its main advantage in low-cost work before it can match rich countries in technology and quality. The next stage needs different skills, firms and institutions.",
+   "why": "Moving farmers into factories gives a one-off boost that is relatively easy. Learning to adopt and then invent technology is slower, and many countries have not managed the switch."
+  },
+  {
+   "id": "economics_convergence-slow-or-stuck",
+   "type": "qa",
+   "q": "Middle-income countries are growing somewhat faster than rich ones, yet very few join the rich. Why might that not require any trap at all?",
+   "a": "A small growth edge takes a very long time to close a large gap. Countries can be catching up steadily and still look stuck at any one moment.",
+   "why": "A trap would mean something about being in the middle that pushes countries back. Telling that apart from plain slowness is the heart of the dispute."
+  },
+  {
+   "id": "economics_convergence-too-early",
+   "type": "mcq",
+   "q": "Most firms in a middle-income country struggle to use proven methods. What is the most sensible early priority?",
+   "options": [
+    "Help firms invest and learn the methods already known",
+    "Put nearly all funds into wholly new scientific inventions",
+    "Wait for borrowed methods to spread with no changes",
+    "Keep wages low so that firms need no new skills"
+   ],
+   "answer": 0,
+   "why": "New inventions need firms able to use them. Absorbing known methods can be the nearer step."
+  },
+  {
+   "id": "economics_convergence-slow-catchup",
+   "type": "find_error",
+   "q": "A middle-income economy grows slightly faster than rich ones. Which step goes wrong?",
+   "steps": [
+    "It is closing some of the income gap.",
+    "The gap is still large, so it must be caught in a special trap.",
+    "Closing a large gap with a small growth edge can take decades."
+   ],
+   "wrong": 1,
+   "why": "A large remaining gap can reflect slow catch-up without any force pushing the country back."
+  }
+ ]
 }

@@ -1,11 +1,19 @@
 # Carbon in the chemistry
 
-**Some emissions come from the chemistry itself, so clean power alone cannot remove them.** Cement releases carbon from rock. Steel uses coke to strip oxygen from ore.
+**Clean power cannot remove emissions that come from the chemistry itself.** Some factories release carbon dioxide because of what happens to their ingredients, not only because of the fuel they burn.
 
-## How it works
+## Cement from rock
 
-Heating limestone for cement releases carbon dioxide from the rock. A blast furnace's coke does chemical work, not only heating. Making plastics and fertiliser also uses fossil gas or oil as ingredients. Alternatives include new processes such as hydrogen for iron, capturing carbon, using scrap and using less. Scrap is limited, because most steel is still in use.
+Picture a cement kiln switched from coal to wind power. It still heats limestone, and the rock gives off carbon dioxide as it changes. The fuel stream disappears while the rock stream stays. More than half of the emissions can remain.
 
-## A case
+## Iron from ore
 
-A company advertises green cement because its kiln runs on wind power. More than half of the emissions can remain.
+Iron ore is iron joined with oxygen. In a blast furnace, coke pulls that oxygen away and leaves as carbon dioxide. Another source of heat does not do this chemical job. Plastics and fertiliser also use fossil gas or oil as ingredients.
+
+## Other routes
+
+Options include using hydrogen to free iron, capturing the carbon, using scrap and simply using less. Scrap is limited because most steel is still in use.
+
+## Test a green claim
+
+Before accepting "made with clean energy", ask two questions. What gas does the material itself release? What is the product made from? A clean electricity supply answers neither one.

@@ -1,3 +1,4 @@
+import * as economics_opportunity_cost from './concepts/economics_opportunity_cost/model.js';
 import * as economics_geometric_returns from './concepts/economics_geometric_returns/model.js';
 import * as economics_sequence_risk from './concepts/economics_sequence_risk/model.js';
 import * as economics_leverage_ruin from './concepts/economics_leverage_ruin/model.js';
@@ -7,6 +8,7 @@ import * as economics_bond_prices from './concepts/economics_bond_prices/model.j
 import * as economics_rebalancing from './concepts/economics_rebalancing/model.js';
 import * as economics_mortgage_design from './concepts/economics_mortgage_design/model.js';
 export const models={
+ economics_opportunity_cost,
  economics_geometric_returns,
  economics_sequence_risk,
  economics_leverage_ruin,

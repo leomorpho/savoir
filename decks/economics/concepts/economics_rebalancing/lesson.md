@@ -1,17 +1,17 @@
 # Rebalancing
 
-You choose a mix for the risk it carries. **Unequal returns quietly change that mix. Rebalancing restores it, controlling risk without predicting the market or promising more return.**
+**Unequal returns change your chosen mix. Rebalancing restores its risk without predicting the market or promising more return.**
 
-## Drift
+## Winners take up more room
 
-The part that rose most now dominates, so the next move hits harder.
+A portfolio starts with 60 percent shares. Shares rise twice, so they become a larger part of it. A later fall now affects more money than the original mix would have.
 
-![A portfolio starts with 60 percent shares and rises twice. Change whether the third year is a crash or another boom.](lab:drift)
+![Two portfolio dials start at sixty percent shares. Blue slices show shares and gold shows bonds; dial area shows total money. Change whether the third year brings a crash or another boom. Watch the slice move away from the grey starting mark.](lab:drift)
 
-## Bringing it back
+## Reset the chosen mix
 
-![The same years, compared with a plan that is reset after each year. Change whether you rebalance.](lab:reset)
+Selling some of the larger part and buying the smaller part restores the mix.
 
-Rebalancing earns less if the winner keeps winning. Its case is keeping the plan you chose.
+![Two portfolio dials compare leaving the mix alone with your chosen plan. Change whether you rebalance each year. Watch market gains enlarge the share slice, then trading restore its starting proportion. Small dials below keep each year’s mix visible.](lab:reset)
 
-Selling can cost tax or fees. New savings sent to the smaller part can restore the mix without a sale, but only as far as they are large enough.
+If winners keep winning, rebalancing earns less. Its case is keeping the risk you chose. Selling can cost tax or fees. New savings sent to the smaller part can help without a sale, if they are large enough. Before trading, compare drift with those costs.

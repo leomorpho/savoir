@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "A country or person that is better at everything has nothing to gain from trading.",
-  "animation_todo": "Set each partner's output per hour for two goods. The learner shifts hours between them and sees total output rise when each specialises by lower opportunity cost, even if one is better at both.",
-  "exercises": [
-    {
-      "id": "economics_comparative_advantage-better-at-both",
-      "type": "qa",
-      "q": "One country can make both wine and cloth with fewer workers than its neighbour. Why might it still import cloth?",
-      "a": "Making cloth costs it more forgone wine than it costs the neighbour. Buying cloth with wine gets more of both.",
-      "why": "Absolute skill does not decide who should produce what. Relative sacrifice does."
-    },
-    {
-      "id": "economics_comparative_advantage-identical-costs",
-      "type": "qa",
-      "q": "Two producers give up exactly the same amount of one good to make another. What gain remains from specialising on comparative advantage?",
-      "a": "None from differences in cost. Other gains, such as scale or variety, would need their own argument.",
-      "why": "Comparative advantage rests on differing opportunity costs."
-    },
-    {
-      "id": "economics_comparative_advantage-two-services",
-      "type": "qa",
-      "q": "In a day, Ana can translate six pages or design six layouts. Ben can translate two pages or design four layouts. Ana is faster or equal at both, and both jobs can be split. Who should shift toward which work, and why?",
-      "a": "Ben toward layouts and Ana toward translation. A translated page costs Ben two layouts but costs Ana only one, so Ben gives up less translation for each layout.",
-      "why": "Specialisation follows the lower opportunity cost, even when one person is at least as fast at everything. Moving work this way can raise the output of both."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "A country or person that is better at everything has nothing to gain from trading.",
+ "animation_todo": "A lawyer and an assistant at two desks with a day's piles of cases and typing. One setting: who types. The finished piles grow or shrink.",
+ "exercises": [
+  {
+   "id": "economics_comparative_advantage-better-at-both",
+   "type": "mcq",
+   "q": "One country can make both wine and cloth with fewer workers than its neighbour. When could it still gain by importing cloth?",
+   "options": [
+    "When its neighbour can make cloth with fewer workers than it can",
+    "When its lead over the neighbour is the same size in wine and cloth",
+    "Never, since it makes cloth with fewer workers than the neighbour",
+    "When making cloth costs it more lost wine than it costs the neighbour"
+   ],
+   "answer": 3,
+   "why": "What each gives up decides, not who needs fewer workers. An equal lead in both would leave no difference to trade on."
+  },
+  {
+   "id": "economics_comparative_advantage-identical-costs",
+   "type": "qa",
+   "q": "Two producers give up exactly the same amount of one good to make another. What gain remains from specialising on comparative advantage?",
+   "a": "None from differences in cost. Other gains, such as scale or variety, would need their own argument.",
+   "why": "Comparative advantage rests on differing opportunity costs."
+  },
+  {
+   "id": "economics_comparative_advantage-two-services",
+   "type": "qa",
+   "q": "In a day, Ana can translate six pages or design six layouts. Ben can translate two pages or design four layouts. Ana is faster or equal at both, and both jobs can be split. Who should shift toward which work, and why?",
+   "a": "Ben toward layouts and Ana toward translation. A translated page costs Ben two layouts but costs Ana only one, so Ben gives up less translation for each layout.",
+   "why": "Specialisation follows the lower opportunity cost, even when one person is at least as fast at everything. Moving work this way can raise the output of both."
+  },
+  {
+   "id": "economics_comparative_advantage-typing-choice",
+   "type": "find_error",
+   "q": "A lawyer decides who should type. Which step goes wrong?",
+   "steps": [
+    "The lawyer types faster than the assistant.",
+    "So the lawyer gives up less than the assistant by doing the typing.",
+    "So the firm does best when the lawyer types their own documents."
+   ],
+   "wrong": 1,
+   "why": "Speed is not the sacrifice. An hour of typing costs the lawyer valuable legal work and costs the assistant much less."
+  }
+ ]
 }

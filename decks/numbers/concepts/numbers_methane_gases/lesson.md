@@ -1,11 +1,19 @@
 # Strong and short-lived
 
-**Methane traps far more heat than CO2 per tonne but breaks down in about a decade, so the time span changes its apparent weight.** Cutting it cools quickly.
+**Methane's weight against CO2 depends on the time span you choose.** It traps far more heat per tonne but breaks down in about a decade, while CO2 lasts for centuries.
 
-## How it works
+## One puff, two windows
 
-Its warming strength is quoted as about 80 times CO2 over 20 years and about 30 over 100. CO2 stays for centuries, so cutting it mostly stops further warming, while cutting methane lets its level fall. Methane comes from farming (especially livestock and rice), fossil fuel leaks and rotting waste. Farming is the largest.
+Imagine releasing a puff of each gas today. Methane hits hard early, then fades. CO2 keeps acting long after. Over 20 years methane is quoted as about 80 times as strong as CO2 per tonne. Over 100 years it is about 30. Both can be correct.
 
-## A case
+## Stop adding, see the fall
 
-Two reports give different multipliers and both are correct: they average over different spans.
+When methane releases fall, the amount in the air can drop within years to decades, which cools quickly. Cutting CO2 mostly stops more warming instead.
+
+## Where it comes from
+
+Farming is the largest human source, especially livestock and rice. Fossil fuel leaks and rotting waste also release methane. Sealing every leak would leave most of the rest.
+
+## Choosing a plan
+
+Ask which time span a comparison uses. For near-term warming, methane cuts matter a lot. They do not replace CO2 cuts, because carbon dioxide builds up.

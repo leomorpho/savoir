@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "This year's fertility rate is the number of children women are actually having over their lives.",
- "animation_todo": "A timeline of one group of women's births. Shift them later and watch the yearly bars dip while the lifetime total stays.",
+ "animation_todo": "One group of women's births drawn along an age timeline and grouped into calendar years. One setting shifts births later, lowering nearby years while keeping the lifetime total.",
  "exercises": [
   {
    "id": "numbers_fertility_rate_measure_postpone",
@@ -12,10 +12,16 @@
   },
   {
    "id": "numbers_fertility_rate_measure_rebound",
-   "type": "qa",
-   "q": "A government celebrates a rising fertility rate just as mothers' average age stops climbing. Why might nobody be having more children?",
-   "a": "Years no longer lose births to postponing, so the rate rises with family size unchanged.",
-   "why": "The end of delay removes an artificial dip."
+   "type": "mcq",
+   "q": "A yearly fertility rate rises just as the age of first motherhood stops climbing. What should you check before claiming families are larger?",
+   "options": [
+    "Whether births rose in the latest month as well",
+    "Whether the rate is now above that of a neighbouring country",
+    "Whether the first-birth age stays fixed for one more year",
+    "Whether completed family size rose for the affected generations"
+   ],
+   "answer": 3,
+   "why": "The end of postponement can lift the yearly rate by itself. Only completed histories show family size."
   },
   {
    "id": "numbers_fertility_rate_measure_replacement",
@@ -30,6 +36,18 @@
    "q": "A yearly fertility rate is very low. What figure would tell you how many children a particular generation of women really had, and why must you wait for it?",
    "a": "Their completed fertility, counted once childbearing has ended. The yearly rate mixes women at different stages and can be pushed down by delayed births.",
    "why": "Only a finished life history gives the real total."
+  },
+  {
+   "id": "numbers_fertility_rate_measure_error",
+   "type": "find_error",
+   "q": "A planner reads a very low yearly fertility rate. One step is wrong. Which?",
+   "steps": [
+    "Many women delayed their first births during that year.",
+    "The delay can push down the yearly total fertility rate.",
+    "So those women will certainly finish with very few children."
+   ],
+   "wrong": 2,
+   "why": "Some births may occur later. Their completed fertility is not known from one year's rate."
   }
  ]
 }

@@ -1,6 +1,6 @@
 // Population momentum. Pure rules first, then the board. All numbers are hypothetical, in millions.
 import {C} from '../../../../cards/stage.js';
-import {pick,bar} from '../../kit.js';
+import {pick} from '../../kit.js';
 // [children, working age, old]
 const SHAPES={young:[12,8,4],even:[8,8,8],old:[4,8,12]};
 // One step is about 30 years: everyone moves up a group, the old die, and the new adults have the new children. Early deaths and migration are left out.
@@ -39,34 +39,65 @@ export const settings=s=>shown([
  choices('shape','Starting ages',{young:'Young',even:'Even',old:'Old'}),
  ['kids','Children per two adults',[[1.5,'1.5'],[2,'2'],[3,'3']]],
 ],s);
-// the longest bar any setting reaches is 40.5 million
-const Z=[2.6,0,-2.6],X=-2.9,K=.17,f=n=>String(Math.round(n*10)/10);
+// Three terraces, one for each stage of life. One small figure is one million people.
+// Each generation everybody climbs one step, the oldest step off, and each pair of new adults gets its children.
+const ROWS=[{z:3.1,y:0,col:()=>C.cyan,name:'Children'},{z:0,y:.55,col:()=>C.purple,name:'Adults'},{z:-3.1,y:1.1,col:()=>C.mute,name:'Old'}];
+const MID=.75,GAP=.48,f=n=>String(Math.round(n*10)/10);
+// places for a crowd of n (parts of a million become a smaller figure), three deep, centred on the step
+function crowd(n){
+ const k=Math.ceil(n-.001),cols=Math.ceil(k/3);
+ return Array.from({length:k},(_,i)=>({x:MID+(Math.floor(i/3)-(cols-1)/2)*GAP,dz:(i%3-1)*.65,size:i===k-1&&n%1>.01?.45+.4*(n%1):1}));
+}
 export function timeline(g,c){
  const r=sim(c);
- ['Children','Adults','Old'].forEach((t,i)=>g.label(t,-4.4,0,Z[i]));
- const total=g.label('Total '+f(r.totals[0]),0,0,-4.1,'pill');
- const count=[0,1,2].map(i=>g.label('',0,0,Z[i],'num'));
- const set=(i,v)=>{count[i].set(f(v));count[i].at(X+v*K+.6,0,Z[i])};
- let bars=r.path[0].map((v,i)=>bar(g,X,Z[i],v*K,[C.cyan,C.purple,C.mute][i],{d:1.1}));
- r.path[0].forEach((v,i)=>set(i,v));
+ ROWS.forEach(({z,y,name})=>{
+  g.slab(MID,z,7,2.15,C.floor,y+.1);
+  g.label(name,-4.35,y+.9,z);
+ });
+ const person=(row,p)=>{
+  const o=g.group(p.x,ROWS[row].y+.1,ROWS[row].z+p.dz),m=g.mat(ROWS[row].col()),body=g.disc(0,0,0,.115,.34,C.white);
+  body.children[0].material=m;o.add(body);o.add(g.ball(0,.46,0,C.skin,.12));o.m=m;o.size=p.size;
+  o.scale.setScalar(p.size*(row===0?.85:1));return o;
+ };
+ const count=ROWS.map(({z,y})=>g.label('',4.75,y+.5,z,'num'));
+ const total=g.label('Total '+f(r.totals[0]),MID,0,-7.1,'pill');
+ const tally=p=>p.forEach((v,i)=>count[i].set(f(v)));
+ let steps3=r.path[0].map((v,row)=>crowd(v).map(p=>person(row,p)));
+ tally(r.path[0]);
  const events=[1,2,3].map(n=>a=>{
-  const p=r.path[n],[kid,adult,old]=bars;
-  const born=bar(g,X,Z[0],0,C.cyan,{d:1.1});born.to(p[0]*K,a);
-  // each group moves up one row and takes the colour of its new age
-  [[kid,1,C.purple],[adult,2,C.mute]].forEach(([o,row,col])=>{
-   if(a){g.move(o,[X,0,Z[row]],520,.6);g.tint(o.m,col,520)}else{o.position.set(X,0,Z[row]);o.m.color.set(col)}
+  const p=r.path[n],[kids,adults,old]=steps3;
+  old.forEach(o=>{if(!a)g.remove(o);else g.move(o,[o.position.x+5.5,o.position.y,o.position.z-1],600,.6).then(()=>g.remove(o)).catch(()=>{})});
+  // everybody else climbs one step and takes the colour of the new age
+  const climb=(list,row,values)=>{
+   const spots=crowd(values);
+   return list.map((o,i)=>{
+    const q=spots[i],to=[q.x,ROWS[row].y+.1,ROWS[row].z+q.dz];
+    o.scale.setScalar(o.size);
+    if(a){g.move(o,to,600,1);g.tint(o.m,ROWS[row].col(),600)}else{o.position.set(...to);o.m.color.set(ROWS[row].col())}
+    return o;
+   });
+  };
+  const up=climb(kids,1,p[1]),top=climb(adults,2,p[2]);
+  // the newborns come out of the new adults
+  const born=crowd(p[0]).map((q,i)=>{
+   const o=person(0,q);
+   if(a){
+    const from=crowd(p[1])[Math.floor(i*up.length/Math.ceil(p[0]-.001))]||{x:MID,dz:0};
+    const to=o.position.clone().toArray();o.position.set(from.x,ROWS[1].y+.1,ROWS[1].z+from.dz);o.visible=false;
+    g.wait(550).then(()=>{o.visible=true;return g.move(o,to,450,.8)}).catch(()=>{});
+   }
+   return o;
   });
-  g.remove(old);
-  bars=[born,kid,adult];
-  p.forEach((v,i)=>set(i,v));
+  steps3=[born,up,top];
+  tally(p);
   total.set('Total '+f(r.totals[n]),'pill');
   const d=r.totals[n]-r.totals[n-1];
-  return 'Everyone moves up a row and the oldest die. '+f(p[0])+' million are born. The total '+(d>0?'rises.':d<0?'falls.':'holds.');
+  return 'Everyone climbs a step and the oldest leave. The new adults have '+f(p[0])+' million babies. The total '+(d>0?'rises.':d<0?'falls.':'holds.');
  });
  const task=tasks[c.task];
  const verdict=events.pop();
  events.push(a=>{verdict(a);
   const t=r.totals,way=t[3]>t[0]?'larger':t[3]<t[0]?'smaller':'the same size';
   return 'After three generations the population is '+way+': '+f(t[0])+' to '+f(t[3])+' million.'});
- return steps(r,task?task.solved(c,c):true,'Watch each age group move up one row per generation. Numbers are hypothetical, in millions.',events,1100);
+ return steps(r,task?task.solved(c,c):true,'Each full figure is a million people. Watch every generation climb one step. Numbers are hypothetical.',events,1600);
 }

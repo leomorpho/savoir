@@ -1,14 +1,20 @@
 {
  "format": "text/1",
  "mistake": "There is one correct ranking of the biggest emitter.",
- "animation_todo": "A country ranking with a selector: yearly, per person, historical, consumption.",
+ "animation_todo": "A household-style ledger for one country: gases from goods made at home, goods imported and goods exported. One slider moves a factory abroad. Territorial emissions drop while the consumption line barely moves.",
  "exercises": [
   {
    "id": "numbers_who_emits_history",
-   "type": "qa",
-   "q": "One country emits much more yearly than another, yet the second caused more warming. How?",
-   "a": "Warming follows the total over time, and the second emitted for far longer.",
-   "why": "History is part of responsibility."
+   "type": "mcq",
+   "q": "Country A emits more this year than Country B, yet B has caused more warming. How can both be true?",
+   "options": [
+    "B releases its gas higher above the ground",
+    "A has fewer people, so its total counts for less",
+    "A's factories sell goods abroad, which removes their gases",
+    "B has emitted for much longer and built up a larger total"
+   ],
+   "answer": 3,
+   "why": "Warming follows emissions added over time, not this year's amount alone."
   },
   {
    "id": "numbers_who_emits_per_head",
@@ -30,6 +36,18 @@
    "q": "Why may a person's country tell you little about their own emissions?",
    "a": "Rich and poor people in the same country differ greatly, so most inequality in individual emissions lies within countries, not between their averages.",
    "why": "Averages hide individual variation."
+  },
+  {
+   "id": "numbers_who_emits_fe",
+   "type": "find_error",
+   "q": "A minister reports a climate success. Which step is wrong?",
+   "steps": [
+    "The atmosphere must receive less gas, since territorial emissions fell.",
+    "The country closed factories at home.",
+    "It now imports the same goods."
+   ],
+   "wrong": 0,
+   "why": "Production may have moved abroad. Counting consumption shows emissions behind imports."
   }
  ]
 }

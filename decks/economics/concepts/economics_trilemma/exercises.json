@@ -1,21 +1,32 @@
 {
   "format": "text/1",
   "mistake": "A determined government can keep all three.",
-  "animation_todo": "Pick any two and move a foreign rate. The learner sees what breaks or deepens a slump.",
+  "animation_todo": "Three joined levers: peg, free money flows and own rate. One setting raises the foreign rate, and money drains through open capital until the peg strains.",
   "exercises": [
     {
       "id": "economics_trilemma-forced-rate",
-      "type": "qa",
-      "q": "A small country fixes its currency to the dollar and lets money move freely. It is in a slump just as America raises rates. Why is it stuck?",
-      "a": "If it does not follow, money leaves for the higher American return and strains the fixed rate. So it has to raise its own rate, deepening the slump.",
-      "why": "Its other exits are to drop the peg or to restrict money flows. Each throws away something it chose the system to get."
+      "type": "mcq",
+      "q": "A country fixes its currency to the dollar and lets money move freely. It is in a slump as America raises rates. What is its bind?",
+      "options": [
+        "It can cut its rate freely, since the peg holds its currency still whatever money does",
+        "It must follow or strain the peg, unless it drops the peg or restricts money",
+        "It must cut its rate so that foreign money keeps flowing in and holds up the peg",
+        "It can keep the peg only by taxing all imports until American rates fall again"
+      ],
+      "answer": 1,
+      "why": "Money leaves for the higher American return. Each way out gives up something the country chose the system to get."
     },
     {
       "id": "economics_trilemma-britain-peg",
-      "type": "qa",
-      "q": "In 1992 Britain raised interest rates sharply to defend its currency, and traders kept selling. Why did higher rates not reassure them?",
-      "a": "A likely reason is that rates that high hurt borrowers and the economy, so traders could doubt the government would keep them there. They bet it would give up the peg, and it did.",
-      "why": "A defence works only if people believe it will be maintained. Here even a sharp rise announced in a single day did not hold."
+      "type": "find_error",
+      "q": "A government defends a peg with a sharp rate rise. One step is wrong. Which?",
+      "steps": [
+        "Higher rates make holding the currency more rewarding.",
+        "Borrowers and the economy suffer while rates stay high.",
+        "Since the rise is large, traders must believe it will be kept for as long as needed."
+      ],
+      "wrong": 2,
+      "why": "A defence works only if it is expected to last. Britain in 1992 raised rates sharply and still left the peg."
     },
     {
       "id": "economics_trilemma-float-shield",
@@ -23,6 +34,13 @@
       "q": "A poorer country lets its currency float, so in theory it sets its own rates. Why might decisions in Washington still shake it?",
       "a": "Global money tends to flood in when US conditions are easy and rush out when they tighten. A floating currency may not absorb all of that.",
       "why": "Some argue that only limits on money flows give real independence. Others find that floating still helps a good deal, and the question is open."
+    },
+    {
+      "id": "economics_trilemma-choose-pair",
+      "type": "qa",
+      "q": "A country that exports to one large partner wants stable prices with it and open capital markets. What must it accept, and what is one way out if that hurts?",
+      "a": "It must accept the partner's interest rate. The way out is to let the currency float or to limit capital movement.",
+      "why": "Choosing two goals means giving up the third."
     }
   ]
 }

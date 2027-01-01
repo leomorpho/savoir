@@ -1,42 +1,60 @@
 {
-  "format": "text/1",
-  "mistake": "Cash mostly gets wasted or causes inflation, or conditions are always better.",
-  "animation_todo": "Give families cash with or without conditions, a label and spare business capacity. The learner watches schooling, protection and prices.",
-  "exercises": [
-    {
-      "id": "economics_cash_transfers-village-prices",
-      "type": "qa",
-      "q": "Money is handed to many families in rural western Kenya, and local activity jumps. Why did prices barely rise?",
-      "a": "Local shops and firms had spare capacity. When demand grew they could make and sell more, so the money turned into extra output instead of higher prices.",
-      "why": "One family's spending becomes a neighbour's income, which is why activity rose by more than the sum given. Where producers are already working flat out, the same money would be more likely to push prices up."
-    },
-    {
-      "id": "economics_cash_transfers-faded-lead",
-      "type": "qa",
-      "q": "In Uganda, young people given grants were earning far more than others four years later. Five years after that the lead had gone, yet the recipients had not slipped back. What happened?",
-      "a": "Those without grants caught up. The money had moved recipients ahead sooner without leaving them permanently ahead.",
-      "why": "This matters for how a programme is judged. Getting somewhere years early has real value, but it differs from changing where people end up, and how long cash gains last is still debated."
-    },
-    {
-      "id": "economics_cash_transfers-rich-country-work",
-      "type": "qa",
-      "q": "In a US trial, people paid a monthly sum for three years worked slightly less. Supporters and critics can both accept that finding and still disagree. Why can't the trial settle it for them?",
-      "a": "It depends on what the freed time is worth. Lost earnings are a cost, while some see more choice over one's time as a benefit.",
-      "why": "The drop was about one to two hours a week on average, and most of the freed time went to leisure. The study found no gain in job quality, so hopes that people would use it to find better work were not borne out there."
-    },
-    {
-      "id": "economics_cash_transfers-dropout-girls",
-      "type": "qa",
-      "q": "In Malawi, payments requiring school attendance raised schooling more. Why did payments with no requirement do better at preventing teenage marriage and pregnancy?",
-      "a": "A girl who left school lost the conditional money but kept the unconditional money. The difference came from those girls, who were the most at risk.",
-      "why": "A condition rewards the behaviour you want and also withdraws help when it fails. Which design is better depends on whether schooling or protecting the most vulnerable matters more for the programme."
-    },
-    {
-      "id": "economics_cash_transfers-just-a-label",
-      "type": "qa",
-      "q": "In Morocco, a payment to parents was merely described as money for education, and nobody checked attendance. It did nearly as well as enforcing attendance. What does that suggest about where the effect comes from?",
-      "a": "Much of the effect came from the money and the message, without any penalty. A label changes what parents think the money is for.",
-      "why": "If a label does most of the job, checking and punishing may add cost for little gain. It is one setting, so the same may not hold where the obstacle to schooling is different."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "Cash mostly gets wasted or causes inflation, or conditions are always better.",
+ "animation_todo": "A girl's household ledger after leaving school. One setting: payment requires attendance or not. The next payment reaches the ledger or stops.",
+ "exercises": [
+  {
+   "id": "economics_cash_transfers-village-prices",
+   "type": "qa",
+   "q": "Money is handed to many families in rural western Kenya, and local activity jumps. Why did prices barely rise?",
+   "a": "Local shops and firms had spare capacity. When demand grew they could make and sell more, so the money turned into extra output instead of higher prices.",
+   "why": "One family's spending becomes a neighbour's income, which is why activity rose by more than the sum given. Where producers are already working flat out, the same money would be more likely to push prices up."
+  },
+  {
+   "id": "economics_cash_transfers-faded-lead",
+   "type": "qa",
+   "q": "In Uganda, young people given grants were earning far more than others four years later. Five years after that the lead had gone, yet the recipients had not slipped back. What happened?",
+   "a": "Those without grants caught up. The money had moved recipients ahead sooner without leaving them permanently ahead.",
+   "why": "This matters for how a programme is judged. Getting somewhere years early has real value, but it differs from changing where people end up, and how long cash gains last is still debated."
+  },
+  {
+   "id": "economics_cash_transfers-rich-country-work",
+   "type": "qa",
+   "q": "In a US trial, people paid a monthly sum for three years worked slightly less. Supporters and critics can both accept that finding and still disagree. Why can't the trial settle it for them?",
+   "a": "It depends on what the freed time is worth. Lost earnings are a cost, while some see more choice over one's time as a benefit.",
+   "why": "The drop was about one to two hours a week on average, and most of the freed time went to leisure. The study found no gain in job quality, so hopes that people would use it to find better work were not borne out there."
+  },
+  {
+   "id": "economics_cash_transfers-dropout-girls",
+   "type": "mcq",
+   "q": "A programme especially wants to protect girls who might leave school. Why might it choose payments without an attendance condition?",
+   "options": [
+    "It is certain to raise school attendance more than conditions",
+    "It requires no family to have any income beforehand",
+    "A girl who drops out can still receive the money",
+    "It guarantees that no girl will marry at a young age"
+   ],
+   "answer": 2,
+   "why": "A condition can withdraw support from those most at risk when they leave school."
+  },
+  {
+   "id": "economics_cash_transfers-just-a-label",
+   "type": "qa",
+   "q": "In Morocco, a payment to parents was merely described as money for education, and nobody checked attendance. It did nearly as well as enforcing attendance. What does that suggest about where the effect comes from?",
+   "a": "Much of the effect came from the money and the message, without any penalty. A label changes what parents think the money is for.",
+   "why": "If a label does most of the job, checking and punishing may add cost for little gain. It is one setting, so the same may not hold where the obstacle to schooling is different."
+  },
+  {
+   "id": "economics_cash_transfers-cash-prices",
+   "type": "find_error",
+   "q": "A town receives cash while shops have spare capacity. Which step goes wrong?",
+   "steps": [
+    "When people in a town get more money, local prices must rise by the same share.",
+    "Families in a town receive cash and spend some in local shops.",
+    "Shops with spare capacity can sell more, raising incomes."
+   ],
+   "wrong": 0,
+   "why": "Spare capacity lets supply expand, so the extra spending need not mainly raise prices."
+  }
+ ]
 }

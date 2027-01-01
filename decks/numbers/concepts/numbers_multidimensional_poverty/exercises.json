@@ -1,28 +1,46 @@
 {
  "format": "text/1",
  "mistake": "Raising incomes above the poverty line fixes what poor households lack.",
- "animation_todo": "A household with a money meter and a checklist of services. Raise income and see which items stay unmet.",
+ "animation_todo": "One household's ledger beside its street, with cash on one side and pipe, power line and school on the other. One control raises income: the cash grows and the street stays bare.",
  "exercises": [
   {
    "id": "numbers_multidimensional_poverty_no_services",
-   "type": "qa",
-   "q": "A household is well above the money line but lacks a toilet, power and a school. Why might income not fix it?",
-   "a": "Sewers, grids and schools mostly have to be supplied by governments or utilities.",
-   "why": "Public goods cannot be bought one household at a time."
+   "type": "mcq",
+   "q": "A family is above a money poverty line but has no sewer connection. What best explains why more income may not solve it quickly?",
+   "options": [
+    "The money line was set too low, so the family is really still short of cash",
+    "The sewer has to be built for the neighbourhood, not bought by one family",
+    "Sewers reach a street only after its schools and clinics have opened",
+    "The family has spent too little of its new income on living conditions"
+   ],
+   "answer": 1,
+   "why": "Some basics require shared infrastructure that one household cannot simply purchase at a market."
   },
   {
    "id": "numbers_multidimensional_poverty_other_way",
    "type": "qa",
-   "q": "In a country fewer are poor by what they lack than by what they earn. What could explain it?",
-   "a": "Schools, clinics and water reach most people despite very low cash incomes.",
-   "why": "Supplied services lift basics without raising cash."
+   "q": "Fewer people lack basics than fall below a money line in a hypothetical country. What could explain it?",
+   "a": "Schools, clinics, water and other services may reach many people despite low cash incomes.",
+   "why": "Services and cash measure different things."
   },
   {
    "id": "numbers_multidimensional_poverty_report",
    "type": "qa",
-   "q": "A yearly report says more people are multidimensionally poor. What should you check first?",
-   "a": "Which countries had new surveys rather than updated population figures.",
-   "why": "Old poverty rates multiplied by new totals can move a figure."
+   "q": "A yearly total of people with several unmet basics rises. What should you check before saying conditions worsened?",
+   "a": "Whether fresh household surveys show new deprivation or population estimates alone changed the total.",
+   "why": "A model update can change a count."
+  },
+  {
+   "id": "numbers_multidimensional_poverty_income",
+   "type": "find_error",
+   "q": "A planner reviews a family's rising income. Which step is wrong?",
+   "steps": [
+    "A family's income rises above the money line.",
+    "Its missing sewer and power lines are therefore now solved.",
+    "The family should still be checked against each basic it needs."
+   ],
+   "wrong": 1,
+   "why": "Shared infrastructure does not appear because one income rises."
   }
  ]
 }

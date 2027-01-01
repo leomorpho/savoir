@@ -1,11 +1,19 @@
 # Rare huge events
 
-**When a few enormous events carry most of the deaths, a long quiet spell can happen by luck.** Count conflicts and count deaths separately.
+**A long stretch without a huge war does not prove that war became less likely.** When a few enormous wars account for most deaths, long quiet gaps can happen by chance.
 
-## How it works
+## Counts hide size
 
-Battle deaths per person fell steeply from 1950 to about 2005, then turned up, with large spikes, while the number of active conflicts set a record. Most conflicts are small, so their number says little about deadliness. With rare huge wars, a gap of decades cannot separate a real change from chance.
+Picture ten small conflicts beside one vast war. The first period has more conflicts, yet the second can have many more deaths. Count conflicts and deaths separately, and use deaths per person when asking about individual risk.
 
-## A case
+## A trend that turned
 
-A headline says there are more wars than at any time since 1945. Deaths per person can still be far below mid-century levels.
+Battle deaths per person fell steeply from 1950 to about 2005. They later turned up, with large spikes, while the number of active conflicts reached a record. Neither falling rates nor a count settles what comes next.
+
+## Luck and change
+
+Rare events give little evidence about their probability. A gap of decades can reflect a real reduction in risk, but it can also be luck.
+
+## Read a war headline
+
+Ask whether it counts conflicts, deaths or deaths per person. Then check how much a few huge events affect the trend. A record count can exist alongside a death rate far below mid-century levels.

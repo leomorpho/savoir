@@ -1,28 +1,46 @@
 {
   "format": "text/1",
   "mistake": "Common resources must be overused unless the state or one owner takes over.",
-  "animation_todo": "Let herders graze a meadow with or without rules. The learner adds monitoring and outsiders.",
+  "animation_todo": "A meadow seen from above with herds. One setting turns a neighbour-enforced grazing limit on or off, and the grass either recovers each season or thins to bare soil.",
   "exercises": [
     {
       "id": "economics_commons_coase_ostrom-village-rules",
-      "type": "qa",
-      "q": "Logic says each villager should put more animals on a shared meadow until it is ruined. Why have some communities avoided that for centuries?",
-      "a": "The logic assumes strangers who cannot agree on rules. Neighbours can limit who grazes and how much, watch each other and punish breaches.",
-      "why": "This does not happen automatically. It tends to need clear membership, affordable monitoring and ways to settle quarrels, and it can break when outsiders arrive."
+      "type": "mcq",
+      "q": "A shared meadow could be grazed to ruin. Which explains how some communities avoided this for centuries?",
+      "options": [
+        "Neighbours trusted each other, so they needed no limits or checks",
+        "Neighbours limited grazing, watched each other and punished breaches",
+        "One outsider was paid to graze the whole meadow for them",
+        "The grass grew faster as more animals were put on it"
+      ],
+      "answer": 1,
+      "why": "The ruin logic assumes strangers who cannot agree rules. It needs clear membership, affordable monitoring and ways to settle quarrels."
     },
     {
       "id": "economics_commons_coase_ostrom-share-of-catch",
-      "type": "qa",
-      "q": "In a free-for-all fishery, boats race to grab fish. Why can giving each boat a fixed share of a limited total change how its owner treats the stock?",
-      "a": "A rival can no longer take the owner's portion, so racing is pointless. The share is worth more if the fish stay plentiful, giving a stake in the future.",
-      "why": "Such schemes raise a fairness question about who gets the shares at the start. The system also depends on someone setting the total and checking what each boat lands."
+      "type": "find_error",
+      "q": "A fishery introduces fixed shares. One step in this account is wrong. Which?",
+      "steps": [
+        "Each boat gets a share of a limited total catch.",
+        "A rival cannot take that share, so racing loses its point.",
+        "So nobody needs to check what boats land once shares are given."
+      ],
+      "wrong": 2,
+      "why": "Shares depend on someone setting the total and checking landings. Initial allocation also raises fairness questions."
     },
     {
       "id": "economics_commons_coase_ostrom-atmosphere",
       "type": "qa",
-      "q": "A village can guard its pond well. Why is guarding the atmosphere so much harder, even if everyone agrees it matters?",
-      "a": "Its users are billions, it has no boundary that keeps anyone out, use is costly to monitor and no single authority can enforce rules on all.",
-      "why": "Parts of the problem can still be fenced, for example by putting permits on large emitters in one region. Emissions can then shift elsewhere unless others act."
+      "q": "A village guards its pond well. Why might the same method fail for pollution in the air?",
+      "a": "The air has billions of users, no boundary keeping anyone out, costly monitoring and no single authority over all of them.",
+      "why": "Parts can still be fenced, for example with permits for large emitters in one region, though emissions can shift elsewhere."
+    },
+    {
+      "id": "economics_commons_coase_ostrom-outsiders",
+      "type": "qa",
+      "q": "A village has worked well with shared grazing until many newcomers arrive. What would you check before trusting the old rules?",
+      "a": "Whether it is still clear who may graze, whether breaches can be seen and whether there is a way to enforce limits on newcomers.",
+      "why": "The arrangement rests on boundaries and monitoring, which newcomers can strain."
     }
   ]
 }

@@ -1,21 +1,32 @@
 {
  "format": "text/1",
  "mistake": "Using less material per dollar, or producing less at home, means the world uses less.",
- "animation_todo": "A stock of buildings filling up, with a drip of replacement. Add a second, emptier country.",
+ "animation_todo": "A town drawn from above, filling with homes and rail over decades, with a yearly pile of new steel beside it. One setting: the year. The pile swells while empty plots fill, then shrinks to replacing worn pieces.",
  "exercises": [
   {
    "id": "numbers_material_use_steel",
-   "type": "qa",
-   "q": "A country builds its cities for thirty years, then keeps getting richer. Why might new steel demand stop rising?",
-   "a": "Much steel lasts, so later it mainly replaces what wears out.",
-   "why": "The stock in use levels off."
+   "type": "mcq",
+   "q": "A country finishes most of its homes and rail, then keeps getting richer. What is the best reason its yearly steel demand might stop rising?",
+   "options": [
+    "Richer people stop wanting anything made of steel",
+    "Long-lasting stock is largely in place, so new steel mainly replaces wear",
+    "Old steel is remade into new goods as fast as it is bought",
+    "Efficiency rises whenever income does, which cancels all new demand"
+   ],
+   "answer": 1,
+   "why": "Much steel lasts for years. Once the stock is large enough, demand follows replacement more than expansion."
   },
   {
    "id": "numbers_material_use_per_dollar",
-   "type": "qa",
-   "q": "Material used per dollar of output falls. How can total use still rise?",
-   "a": "Output grows faster than the per-dollar need shrinks.",
-   "why": "Totals multiply units by intensity."
+   "type": "find_error",
+   "q": "A country's material use per dollar fell. Which step in this reasoning is wrong?",
+   "steps": [
+    "Each dollar of output now needs less material than before.",
+    "So the country must now use less material in total.",
+    "The total also depends on how many dollars of output there are."
+   ],
+   "wrong": 1,
+   "why": "If output grows faster than the need per dollar shrinks, total use rises."
   },
   {
    "id": "numbers_material_use_imports",

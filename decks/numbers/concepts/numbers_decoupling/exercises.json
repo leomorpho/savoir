@@ -1,14 +1,20 @@
 {
  "format": "text/1",
  "mistake": "Growth always raises emissions, or once emissions fall anywhere the problem is solved.",
- "animation_todo": "Four dials for population, income, efficiency and carbon intensity with a result meter.",
+ "animation_todo": "Two curves over the years, economic output and emissions. One setting: how fast energy gets cleaner. The emissions curve bends from rising to falling, with a faint target path showing that some falls are still too slow.",
  "exercises": [
   {
    "id": "numbers_decoupling_less",
-   "type": "qa",
-   "q": "A country has more and richer people than before yet emits less. What must have changed?",
-   "a": "Less energy per unit of income, or less carbon per unit of energy, or both.",
-   "why": "Improvements outran growth."
+   "type": "mcq",
+   "q": "A country has more and richer people than before yet emits less. What could produce that result?",
+   "options": [
+    "Higher incomes always remove the need for energy",
+    "More people shared the gas, so the total became smaller",
+    "Cleaner or more efficient energy improved faster than activity grew",
+    "A growing economy makes emissions stop counting"
+   ],
+   "answer": 2,
+   "why": "Less energy per unit of income, less carbon per unit of energy, or both can outrun growth."
   },
   {
    "id": "numbers_decoupling_disagree",
@@ -23,6 +29,18 @@
    "q": "Many countries cut emissions while growing. Why may world emissions still rise?",
    "a": "The world total is the sum of all countries, so growth in emissions elsewhere can outweigh the cuts made by the decoupling ones.",
    "why": "A world total is the sum of all."
+  },
+  {
+   "id": "numbers_decoupling_fe",
+   "type": "find_error",
+   "q": "A speaker celebrates one country's falling emissions. Which step is wrong?",
+   "steps": [
+    "This country cuts emissions while its economy grows.",
+    "This shows the two can move apart.",
+    "So world emissions must now be falling."
+   ],
+   "wrong": 2,
+   "why": "Other places can add more than this country removes."
   }
  ]
 }

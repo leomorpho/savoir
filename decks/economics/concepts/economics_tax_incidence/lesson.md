@@ -1,15 +1,13 @@
 # Who bears a tax
 
-**The law says who hands over a tax, but prices decide who is left poorer.** The burden drifts toward whoever has the fewest alternatives.
+**The law says who sends a tax in, but prices decide who ends up poorer.** The burden drifts toward whoever has the fewest alternatives.
 
-## Mechanism
+## A city taxes its businesses
 
-A taxed seller may raise prices, pay suppliers or workers less, or earn less. Buyers or sellers who can easily go elsewhere escape more of it. A tariff, a tax on imports, follows the same rule: compare foreign sellers' pre-tax prices to see whether they absorbed any.
+A city taxes every business inside its borders. Some firms can move away, so they stay only if something gets cheaper. The land cannot move. Its rent or price can fall, leaving landowners with part of a bill addressed to firms.
 
-## Worked example
+## Follow the prices
 
-A city taxes every business inside its limits. Firms can leave, land cannot, so part of the cost ends up as lower rents for landowners.
+A taxed business may charge customers more, pay suppliers or workers less, or keep less for its owners. Those who can easily go elsewhere escape more of it.
 
-## Where it stops
-
-Shares move over time and differ between places. Price rises after a tax increase can be faster than falls after a cut, and shops can cushion a tariff in their margins for a while.
+A tariff is a tax on imports. To test whether foreign sellers pay it, watch their price before the tariff is added, compared with similar untaxed goods. If it does not fall, they are not absorbing it. Shops may absorb some for a while, and price rises can pass through faster than cuts.

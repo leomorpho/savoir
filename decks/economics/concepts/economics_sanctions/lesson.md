@@ -1,15 +1,15 @@
 # What sanctions can do
 
-**Sanctions hurt slowly and rarely force a change.** They work best for modest goals against small, friendly targets with united senders.
+**Sanctions usually hurt slowly and rarely force a government to change course.** They work best for modest goals against small, friendly targets, with senders acting together.
 
-## Mechanism
+## Why the squeeze leaks
 
-A friend depends more on the relationship. Targets reroute, restrict capital flows and lean on unaffected earnings. They may still slow investment and technology.
+A country restricts trade with a large rival. The rival sells through other countries, stops money from leaving and keeps earning from exports that others still buy. Its economy may hold up in the short run. Each sender that stays out gives it another door.
 
-## Worked example
+## Damage that shows later
 
-A sanctioned exporter keeps earning on high energy prices and war spending while its long-run capacity weakens.
+The same rival may lose access to machines and technology. Investment slows and old equipment is harder to replace, so it can do less in later years even without backing down.
 
-## Where it stops
+## Set the aim before judging
 
-Redefining the goal after failure can excuse anything. State the aim before judging, and count the senders' own costs.
+Write down what the sanctions are meant to do: change a policy, limit future capacity or signal disapproval. Judge that aim, and count the costs to the senders. If the aim changes only after the first one fails, almost any result can be called a success.

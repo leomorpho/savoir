@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "A free service cannot harm its users.",
-  "animation_todo": "Set who joins free and let users multi-home. The learner watches fees and lock-in.",
-  "exercises": [
-    {
-      "id": "economics_platforms-who-pays",
-      "type": "qa",
-      "q": "A dating or shopping app lets one group join free and charges the other. What decides which group gets the free ride?",
-      "a": "The free side is the one whose presence the other side values most, or the one that would stay away if charged. Its numbers are what the platform can sell.",
-      "why": "Cost of serving each side matters less than usual here. A platform needs both on board, so it subsidises one to attract the other."
-    },
-    {
-      "id": "economics_platforms-two-apps",
-      "type": "qa",
-      "q": "Suppose drivers and riders all keep two ride apps on their phones. Why does that make it harder for one app to take over and then squeeze everyone?",
-      "a": "Either side can shift to the other app without losing access to the other side. Raising fees sends some drivers or riders across.",
-      "why": "Apps may try to reward loyalty so people stick to one. That is worth watching, because it weakens the main check on their power."
-    },
-    {
-      "id": "economics_platforms-free-harm",
-      "type": "qa",
-      "q": "A service has always been free and one company dominates it. How could its users still be worse off for the lack of rivals?",
-      "a": "It can show more adverts, collect more personal data or let quality slide, because users have nowhere else to go. It can also charge businesses more.",
-      "why": "These harms are harder to measure than a price rise, which makes cases harder to prove. Some argue users still gain a great deal from a free service."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "A free service cannot harm its users.",
+ "animation_todo": "Guests and organisers on two sides of a party app. Raise the guests’ entry fee and watch guests leave, then organisers follow.",
+ "exercises": [
+  {
+   "id": "economics_platforms-who-pays",
+   "type": "mcq",
+   "q": "A shopping app has many buyers. Sellers will pay to reach them, while buyers leave if charged. Which price setup makes most sense?",
+   "options": [
+    "Charge buyers more because they create the sellers’ sales",
+    "Charge both equally so neither side feels it is being favoured",
+    "Keep buyers free and charge sellers for access to them",
+    "Keep sellers free and charge buyers to compare their offers"
+   ],
+   "answer": 2,
+   "why": "The platform keeps the side that attracts the payer on board. Cost of serving each side matters less than usual here. A platform needs both on board, so it subsidises one to attract the other."
+  },
+  {
+   "id": "economics_platforms-two-apps",
+   "type": "qa",
+   "q": "Suppose drivers and riders all keep two ride apps on their phones. Why does that make it harder for one app to take over and then squeeze everyone?",
+   "a": "Either side can shift to the other app without losing access to the other side. Raising fees sends some drivers or riders across.",
+   "why": "Apps may try to reward loyalty so people stick to one. That is worth watching, because it weakens the main check on their power."
+  },
+  {
+   "id": "economics_platforms-free-harm",
+   "type": "find_error",
+   "q": "A free social app has few close rivals. One step is wrong. Which?",
+   "steps": [
+    "It can show more ads without charging a user fee.",
+    "It can collect more data or let quality decline if users have little choice.",
+    "Since users pay no money, weak competition cannot make them worse off."
+   ],
+   "wrong": 2,
+   "why": "Attention, data and quality can all be costs even when the sticker price is zero. These harms are harder to measure than a price rise, which makes cases harder to prove. Some argue users still gain a great deal from a free service."
+  },
+  {
+   "id": "economics_platforms-multi-home",
+   "type": "qa",
+   "q": "Drivers and riders all keep two ride apps. One app raises its fee. Why could that limit its power, and what might change the answer?",
+   "a": "People can switch while still finding the other side on the rival app. Rewards or other barriers that make them use only one app would weaken that check.",
+   "why": "Using both apps makes leaving easier, though it does not remove all market power."
+  }
+ ]
 }

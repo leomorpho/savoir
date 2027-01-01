@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "Because much has been spent, the project must be continued to avoid wasting it.",
-  "animation_todo": "A project bar shows spent money greyed out. The learner changes the cost to finish, the value when finished and the salvage value, and sees the verdict ignore the grey part.",
-  "exercises": [
-    {
-      "id": "economics_marginal_decisions-ticket-storm",
-      "type": "qa",
-      "q": "Someone paid a lot for a non-refundable ticket, and on the day a dangerous storm makes the trip miserable. They say they must go or the money is wasted. What should decide?",
-      "a": "Whether going now is better than staying home. The ticket money is gone either way.",
-      "why": "A past payment cannot be recovered by adding a further loss to it."
-    },
-    {
-      "id": "economics_marginal_decisions-one-more-shift",
-      "type": "qa",
-      "q": "A café makes a good profit across the day. Its last opening hour brings in less than the wages and power it uses. Why keep or drop that hour?",
-      "a": "Judge the hour by what it alone adds and costs, including any custom it brings at other times. The profitable average does not justify it.",
-      "why": "Averages hide the difference between units that pay for themselves and units that do not."
-    },
-    {
-      "id": "economics_marginal_decisions-salvage",
-      "type": "qa",
-      "q": "A firm can finish a half-built machine or scrap it for parts. Which past and future amounts matter?",
-      "a": "The future cost to finish, the value of the finished machine and the scrap value now. The amount already spent does not.",
-      "why": "Scrap value matters because it is still available. Spending already made is not."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "Because much has been spent, the project must be continued to avoid wasting it.",
+ "animation_todo": "A half-built warehouse with the spent 6 sealed under its floor. One setting: the value of the finished building. A two-pan scale weighs it against the cost still to pay and tips to finish or stop.",
+ "exercises": [
+  {
+   "id": "economics_marginal_decisions-ticket-storm",
+   "type": "qa",
+   "q": "Someone paid a lot for a non-refundable ticket, and on the day a dangerous storm makes the trip miserable. They say they must go or the money is wasted. What should decide?",
+   "a": "Whether going now is better than staying home. The ticket money is gone either way.",
+   "why": "A past payment cannot be recovered by adding a further loss to it."
+  },
+  {
+   "id": "economics_marginal_decisions-one-more-shift",
+   "type": "qa",
+   "q": "A café makes a good profit across the day. Its last opening hour brings in less than the wages and power it uses. Why keep or drop that hour?",
+   "a": "Judge the hour by what it alone adds and costs, including any custom it brings at other times. The profitable average does not justify it.",
+   "why": "Averages hide the difference between units that pay for themselves and units that do not."
+  },
+  {
+   "id": "economics_marginal_decisions-salvage",
+   "type": "mcq",
+   "q": "A firm has spent 50 on a half-built machine. Finishing costs 20 more and the finished machine would be worth 30. Scrapping it now brings in 15. What should the firm do?",
+   "options": [
+    "Scrap it, since finishing gains only 10 and scrapping gains 15",
+    "Finish it, since 30 is more than the 20 it still has to spend",
+    "Finish it, since stopping would throw away the 50 already spent",
+    "Either one, since the 50 is lost whatever the firm decides now"
+   ],
+   "answer": 0,
+   "why": "Finishing leaves 30 minus 20. Scrapping leaves 15. The 50 is the same both ways."
+  },
+  {
+   "id": "economics_marginal_decisions-cafe-hour",
+   "type": "find_error",
+   "q": "A café reviews its last opening hour. Which step goes wrong?",
+   "steps": [
+    "The café makes a profit over the whole day.",
+    "The last hour brings in less than it costs and draws no custom at other times.",
+    "Because the day as a whole is profitable, the last hour is worth keeping."
+   ],
+   "wrong": 2,
+   "why": "The profitable hours pay for themselves. They give no reason to keep one that loses money."
+  }
+ ]
 }

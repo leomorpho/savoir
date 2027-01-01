@@ -1,15 +1,15 @@
 # How much a cut costs
 
-**The effect of government spending depends on the state of the economy and the central bank.**
+**The effect of government spending depends on the state of the economy and how the central bank responds.**
 
-## Mechanism
+## The same cut, two economies
 
-In normal times rate changes can offset a cut. With idle resources and rates near zero, lost spending is not replaced and ripples. Spending in one region of a union meets no offsetting rate rise.
+A government cuts a road project. In a boom, the central bank can lower rates and private demand may replace the work. In a slump with rates already near zero, idle workers are not rehired elsewhere. Their lost pay is someone else's lost sales, so the cut ripples.
 
-## Worked example
+## A state is not a whole country
 
-Two equal cuts hit a boom and a deep slump. The slump loses more.
+Money sent to one region brings no rate rise, because the central bank does not act on one budget. The same boost across a whole country may draw a response. Spending that goes on imports also leaks abroad.
 
-## Where it stops
+## Treat the size as an estimate
 
-The multiplier is an estimate, not a constant, and imports leak some effect.
+No single number fits every country or time. Before forecasting, ask what resources are idle, what the central bank can do and where the money will be spent.

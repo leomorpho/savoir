@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "Unused cash was wasted, and high net worth means you can always pay.",
-  "animation_todo": "Set assets, cash and credit and hit income and prices together.",
-  "exercises": [
-    {
-      "id": "economics_liquidity_optionality-wealth-cash-gap",
-      "type": "qa",
-      "q": "A household owns a home outright and has substantial retirement savings, yet borrows at high interest after losing income. What has a statement of its net wealth missed?",
-      "a": "It missed whether the assets can meet immediate bills without delay, penalties or a steep discount. High wealth can coexist with little usable liquidity.",
-      "why": "Selling a home takes time, and retirement assets may be restricted. The timing of spending needs matters alongside the total value of assets minus debts."
-    },
-    {
-      "id": "economics_liquidity_optionality-unused-reserve",
-      "type": "qa",
-      "q": "A cash reserve earns less than an investment portfolio and goes untouched for years. Why is that insufficient evidence that holding it was a mistake?",
-      "a": "The reserve preserved the ability to handle shocks without expensive borrowing or forced sales. Protection can have value even when the event it covers never occurs.",
-      "why": "The forgone return is still a real cost. Judging the decision requires the risks and alternatives known beforehand, rather than treating an uneventful outcome as proof that protection was unnecessary."
-    },
-    {
-      "id": "economics_liquidity_optionality-credit-substitute",
-      "type": "qa",
-      "q": "A household plans to meet any emergency with a credit line instead of cash. Why might that plan be weakest during a recession?",
-      "a": "Income losses, asset declines and tighter lending can coincide. The lender may reduce access or impose costs just when borrowing becomes necessary.",
-      "why": "Dependable credit can substitute for some cash, but its contractual conditions matter. A reserve is especially valuable when the alternative source of spending money depends on the same favourable conditions as household income."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "Unused cash was wasted, and high net worth means you can always pay.",
+ "animation_todo": "A household ledger with a house, retirement savings and cash. Drop an urgent bill on it and change the cash reserve to see whether the home must be sold.",
+ "exercises": [
+  {
+   "id": "economics_liquidity_optionality-wealth-cash-gap",
+   "type": "qa",
+   "q": "A household owns a home outright and has substantial retirement savings, yet borrows at high interest after losing income. What has a statement of its net wealth missed?",
+   "a": "It missed whether the assets can meet immediate bills without delay, penalties or a steep discount. High wealth can coexist with little usable liquidity.",
+   "why": "Selling a home takes time, and retirement assets may be restricted. The timing of spending needs matters alongside the total value of assets minus debts."
+  },
+  {
+   "id": "economics_liquidity_optionality-unused-reserve",
+   "type": "find_error",
+   "q": "A cash reserve earns less than investments and is not used for years. One step is wrong. Which?",
+   "steps": [
+    "Years without using the reserve prove that holding it was a mistake.",
+    "It had a cost in possible returns.",
+    "It may have protected against costly borrowing or forced selling."
+   ],
+   "wrong": 0,
+   "why": "Protection can have value even if no shock occurs, though the forgone return is a real cost. Judge the choice using the risks and alternatives known at the time."
+  },
+  {
+   "id": "economics_liquidity_optionality-credit-substitute",
+   "type": "mcq",
+   "q": "A household keeps only a credit line for emergencies. Why could that be weakest in a recession?",
+   "options": [
+    "A credit line turns a household’s other assets into cash at once",
+    "Lenders always promise more credit when a household loses income",
+    "Income can fall while the lender cuts access or raises borrowing costs",
+    "Borrowing has no cost if the household has not yet used the line"
+   ],
+   "answer": 2,
+   "why": "Credit can replace some cash if it is dependable. Its terms matter because job losses, falling asset values and tighter lending can arrive together."
+  },
+  {
+   "id": "economics_liquidity_optionality-bill-today",
+   "type": "qa",
+   "q": "A household has a valuable home, little cash and an urgent bill. Why can net wealth fail to solve the problem in time?",
+   "a": "The home may not be sellable quickly at a fair price. Borrowing against it may also be expensive or unavailable.",
+   "why": "Net wealth counts value but not how quickly it can be spent without loss."
+  }
+ ]
 }

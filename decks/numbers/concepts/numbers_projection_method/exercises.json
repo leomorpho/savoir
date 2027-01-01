@@ -1,14 +1,20 @@
 {
  "format": "text/1",
  "mistake": "A forecast for the far future is as reliable as one for the next decades.",
- "animation_todo": "Columns of generations advancing one step at a time. Raise or lower assumed births and watch the fan widen with each generation.",
+ "animation_todo": "A population path rising from today's age columns. One setting changes future births and reveals a fan that stays narrow near today and widens later.",
  "exercises": [
   {
    "id": "numbers_projection_method_quarter",
-   "type": "qa",
-   "q": "Why can a world population forecast for twenty-five years ahead be fairly accurate?",
-   "a": "Most people alive then are already born, and death rates change slowly.",
-   "why": "Only the youngest ages depend on future births."
+   "type": "mcq",
+   "q": "A city must plan services twenty-five years ahead. Which group can it project with the most confidence, leaving migration aside?",
+   "options": [
+    "Adults who are already alive today",
+    "Children born near the end of the period",
+    "Parents of those not yet born",
+    "Every age group with the same confidence"
+   ],
+   "answer": 0,
+   "why": "Today's residents can be aged forward using death rates. Future children require extra assumptions about births."
   },
   {
    "id": "numbers_projection_method_country",
@@ -30,6 +36,18 @@
    "q": "A region has a fifth of the world's people but over a third of its newborns. What can you say without any forecast?",
    "a": "Its share of humanity is very likely to rise, though by how much is unsure.",
    "why": "Today's babies are tomorrow's adults, so births set direction more than size."
+  },
+  {
+   "id": "numbers_projection_method_error",
+   "type": "find_error",
+   "q": "A planner reads a long-range projection. One step is wrong. Which?",
+   "steps": [
+    "Two forecasts with the same starting population must stay close for a century.",
+    "One assumes very low birth rates recover and one assumes they stay low.",
+    "The planner notes the source and edition of each forecast."
+   ],
+   "wrong": 0,
+   "why": "Different birth paths compound over generations and can separate the totals widely."
   }
  ]
 }

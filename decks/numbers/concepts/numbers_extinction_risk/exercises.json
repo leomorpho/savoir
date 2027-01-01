@@ -1,14 +1,20 @@
 {
  "format": "text/1",
  "mistake": "A species that is threatened is already lost, so a high rate today means a mass extinction has happened.",
- "animation_todo": "A grid of species with a few assessed. Extrapolate the at-risk share and watch the uncertainty band.",
+ "animation_todo": "A large field of species silhouettes with only a small patch lit as assessed, some of the lit ones marked at risk. One button spreads that share across the dark field, hatched to show an estimate and not a checked list.",
  "exercises": [
   {
    "id": "numbers_extinction_risk_million",
-   "type": "qa",
-   "q": "Only a small fraction of species has been assessed. How can anyone say about a million are threatened?",
-   "a": "By applying the at-risk share of studied groups to an estimate of all species.",
-   "why": "It is an extrapolation showing scale."
+   "type": "mcq",
+   "q": "A headline says about a million species are threatened, although only a small fraction has been assessed. What is the best reading?",
+   "options": [
+    "An at-risk share from studied groups was applied to an estimate of all species",
+    "Scientists checked a million species and found each at risk",
+    "A million species have already gone but await confirmation",
+    "The figure counts every species ever recorded as extinct"
+   ],
+   "answer": 0,
+   "why": "It is an extrapolation that shows scale, not a species-by-species count."
   },
   {
    "id": "numbers_extinction_risk_recorded",
@@ -19,10 +25,28 @@
   },
   {
    "id": "numbers_extinction_risk_mass",
-   "type": "qa",
-   "q": "Species vanish much faster than the usual fossil rate. Why is this not yet a mass extinction?",
-   "a": "A mass extinction is defined by losing more than three quarters of species.",
-   "why": "Rate and total loss differ."
+   "type": "find_error",
+   "q": "A speaker describes a fast extinction rate. Which step is wrong?",
+   "steps": [
+    "A fast extinction rate proves a mass extinction has already happened.",
+    "Species are vanishing much faster than the usual fossil rate.",
+    "A mass extinction means losing more than three quarters of species."
+   ],
+   "wrong": 0,
+   "why": "A rate tells how fast losses occur now. The definition depends on how many species have been lost in total."
+  },
+  {
+   "id": "numbers_extinction_risk_label",
+   "type": "mcq",
+   "q": "A reader sees that a bird is listed as threatened and calls saving it pointless. What is the best reply?",
+   "options": [
+    "The label means it was lost but the record is not updated",
+    "The label says nothing until the species is confirmed extinct",
+    "The label shows a mass extinction has already finished",
+    "The label means it faces risk, so action may still keep it alive"
+   ],
+   "answer": 3,
+   "why": "Threatened species are mostly still alive. The label is a warning."
   }
  ]
 }

@@ -1,11 +1,19 @@
 # Weather noise and the trend
 
-**One year's temperature is not the underlying warming.** Natural swings ride on a steadily climbing human-caused trend, and land warms faster than sea.
+**One hot or cool year does not tell you the underlying warming level.** Natural swings ride on top of a climbing human-caused trend, so a single point can sit above or below it.
 
-## How it works
+## Three meanings of warming
 
-Three things get called the world's warming: one year, the underlying human-caused level, and a long average, which is how the Paris limit is read. A year can exceed a threshold because of an **El Niño** (a warm phase in the Pacific) without the long average having done so. A cooler year after a record does not mean warming stopped. The global average is mostly ocean. Over land, drying ground has less water to evaporate, so land warms more.
+Picture a jagged line of yearly temperatures climbing overall. You could read one year, estimate the human-caused level beneath the wiggles, or average many years. The Paris limit is read as a long average, about twenty years.
 
-## A case
+## A year over the line
 
-A year comes in above 1.5 degrees warmer than the late 1800s. That alone does not mean the limit, read as an average over about twenty years, has been broken.
+Suppose one year is more than 1.5 °C warmer than the late 1800s during **El Niño**, a warm phase in the Pacific. That year crossed the number. The long average may not have. If the next year is cooler, the trend has not necessarily stopped.
+
+## Land and sea
+
+The global average is mostly ocean. Over water, much heat goes into evaporation. Drying land has less water to evaporate, so land warms faster. Someone inland can face more warming than the global figure suggests.
+
+## Name the measure
+
+When a report says a limit was passed, ask whether it means one year or a long average. For your own region, look for land figures rather than relying on the world average.

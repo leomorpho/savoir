@@ -1,15 +1,13 @@
 # Growth by adding inputs
 
-**Growth from more workers, machines and building slows unless the economy uses them better.**
+**Growth based on adding workers and machines slows unless the economy uses them better.**
 
-## Mechanism
+## The twentieth motorway
 
-Adding inputs works while the best projects remain. Later ones earn less while the debt remains. Keeping household income and savings returns low can raise investment and depress consumption. Shifting to consumption takes income from powerful groups.
+A first motorway links busy places and transforms trade. After many similar projects, another road may carry little traffic. Its construction loan remains. If more investment earns less while debt keeps rising, the same policy can turn from a help into a strain.
 
-## Worked example
+## Who pays for the investment
 
-A first motorway transforms trade. The twentieth earns little, yet its loan must still be repaid.
+Low returns for savers can leave households with less income while borrowers get cheap funds to build. Raising consumption then means shifting income away from groups that benefited.
 
-## Where it stops
-
-Reform that creates winners before losers, such as surplus sales at market prices, can ease change. Export discipline can tie help to performance. Demographic boosts fade.
+Schooling, employment and a large working-age share can raise income for a while, but they cannot rise forever. Before backing the next project, compare what it adds with its debt. Ask whether better use of existing assets would do more than building again.

@@ -1,11 +1,17 @@
 # A renewable stock has a limit
 
-**A fish stock can only replace so much each year, so catching more than that shrinks it instead of giving more.** Growth has come from farming.
+**Catch no more than a fish stock can replace.** More effort cannot keep raising a wild catch if fish are being removed faster than they recover.
 
-## How it works
+## A pond with a growth limit
 
-The wild catch has been flat since the late 1980s, while fish farming supplied the growth. Stocks can be counted by number or by weight: many small stocks can be overfished while most landed tonnage comes from larger, better-managed ones. Some farmed fish are fed meal and oil from wild fish, so eating them still draws on the sea.
+Imagine a pond where young fish grow each season. Take a modest catch and enough remain to breed. Take more than the pond replaces, and fewer fish remain next season. Fishing harder can leave less to catch.
 
-## A case
+At sea, the wild catch has been flat since the late 1980s while fish farming supplied growth in eating fish. A wild stock can renew itself, but not without limit.
 
-One report says overfished stocks are rising. Another says most fish landed is sustainable. One counts stocks and the other counts weight.
+## Which fish were counted?
+
+One report counts stocks and finds more small stocks overfished. Another counts landed weight and finds most fish comes from better-managed large stocks. Both can be true because they count different things.
+
+## A farmed fish can use wild fish
+
+A diner chooses farmed salmon to spare wild fish. If its feed includes fish meal or oil from the sea, the choice may still draw on wild stocks. Ask what the farm feeds, not just whether the fish was farmed.

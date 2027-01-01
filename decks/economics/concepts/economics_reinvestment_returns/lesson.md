@@ -1,15 +1,15 @@
 # Growth that adds value
 
-**Investment creates value only if its return beats what the money could earn elsewhere at similar risk.**
+**Investment adds value only if its expected return beats what that money could earn elsewhere at similar risk.**
 
-## Mechanism
+## The next shop, not the first
 
-Past averages do not set the return on the next unit. A new branch may cannibalise old ones. Weak early years can still be worth it over the whole life. Debt repayment or a fund may be the better use, and concentration matters.
+Suppose your first café does well. A second may have higher rent, fewer customers or draw buyers from the first. It can add profit yet earn too little for the money and risk it needs.
 
-## Worked example
+## Judge the whole life
 
-A new shop raises total profit but earns less than the required return, destroying value.
+A new factory may earn little while staff train. One weak year does not decide its value if later cash can justify the wait. Forecasts remain uncertain.
 
-## Where it stops
+## Compare real alternatives
 
-Forecast returns are uncertain and omit effort or replacement costs. Paying down debt is safer but harder to reverse.
+Repaying debt can have a more predictable benefit than expansion, but cash may then be hard to get back. A fund can spread an owner’s wealth beyond the business that also pays them. Before reinvesting, compare the new project’s full cash costs, risk and alternatives, not its old success.

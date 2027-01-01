@@ -9,7 +9,7 @@
    "q": "Sinks remove about half of what people emit each year, and emissions stay level. What happens to the amount in the air, and what would stop it?",
    "a": "It keeps rising, since only part is removed. It stops only when emissions fall to what the sinks take up.",
    "why": "The level follows the difference between what goes in and what comes out.",
-   "see": "A bar shows extra CO2 in the air. Each period, emissions add to it and sinks take a share of what is there. You choose the emissions that keep it level."
+   "see": "Molecules represent extra CO2 in the air. Each period a chimney adds them, while sea and plants take some away. A dashed line marks the starting amount. You choose emissions that keep the amount in the air steady."
   },
   {
    "id": "numbers_co2_flows-fall",
@@ -18,7 +18,7 @@
    "q": "Can the amount of CO2 in the air fall while people still emit some? When?",
    "a": "Yes, when uptake by sea and plants is larger than the emissions. As the excess shrinks, uptake shrinks and the fall slows.",
    "why": "Uptake depends on the extra already in the air, so it does not follow this year's emissions.",
-   "see": "A bar shows extra CO2, with each period's emissions and uptake moving around it. You choose emissions above zero and watch whether the bar shrinks."
+   "see": "Molecules represent extra CO2 in the air. A chimney adds them, while sea and plants take them away each period. You choose emissions above zero and watch whether the amount falls below its starting line."
   },
   {
    "id": "numbers_co2_flows-bath",
@@ -58,6 +58,18 @@
    ],
    "answer": 0,
    "why": "A peak in the flow is not a peak in the stock."
+  },
+  {
+   "id": "numbers_co2_flows-fe",
+   "type": "find_error",
+   "q": "Someone reads that emissions are now flat. Which step is wrong?",
+   "steps": [
+    "If emissions stay flat, the CO2 level in the air stays flat too.",
+    "Suppose emissions stay at the same yearly amount.",
+    "That amount is larger than what sinks take up."
+   ],
+   "wrong": 0,
+   "why": "While more goes in than comes out, the stock keeps rising, even when the flow is steady."
   }
  ]
 }

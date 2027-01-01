@@ -1,14 +1,20 @@
 {
   "format": "text/1",
   "mistake": "Cheaper prices are always good news, and lower inflation makes things cheap again.",
-  "animation_todo": "Give households debt and let prices and banks change. The learner compares productivity-driven price falls with a debt crash and tries monetary responses.",
+  "animation_todo": "A household ledger with pay above and a fixed loan payment below. One setting lowers all pay and prices, and the loan takes up more of the pay bar.",
   "exercises": [
     {
       "id": "economics_deflation_japan-heavier-debt",
-      "type": "qa",
-      "q": "Shops keep getting cheaper, and so does your pay. Your loan contract never changes. Why are you worse off?",
-      "a": "The debt is fixed in money while your income falls, so each payment takes a bigger share of it.",
-      "why": "If many borrowers cut spending to keep up, prices fall further and debts grow heavier still. Savers and lenders gain, but they may not spend enough to make up the gap."
+      "type": "mcq",
+      "q": "Shops get cheaper and so does your pay, while your loan contract stays fixed. Why are you worse off?",
+      "options": [
+        "The debt is fixed in money while your income falls, so each payment takes more of it",
+        "The bank can raise the number of units you owe each time that shop prices go down",
+        "Lower prices make every loan come due early, so you must repay the whole sum at once",
+        "Interest is charged again on whatever part of your pay has not yet fallen with prices"
+      ],
+      "answer": 0,
+      "why": "Borrowers cut spending to keep up, so prices can fall further and debts grow heavier. Savers gain but may not spend enough to fill the gap."
     },
     {
       "id": "economics_deflation_japan-small-team",
@@ -19,10 +25,15 @@
     },
     {
       "id": "economics_deflation_japan-cheap-or-crash",
-      "type": "qa",
-      "q": "Prices fall in two countries. In one, goods get cheaper because they are cheaper to make. In the other, property has crashed and people are deep in debt. Why is the second in more danger?",
-      "a": "In the second, people owe more than before relative to what they own, so they cut spending and banks take losses. Cheaper production does not wreck anyone's balance sheet that way.",
-      "why": "Research across many countries found goods-price falls only weakly tied to slumps. Debt-laden asset crashes did much more harm."
+      "type": "find_error",
+      "q": "A commentator compares two countries with falling prices. One step is wrong. Which?",
+      "steps": [
+        "In one, goods get cheaper because they are cheaper to make.",
+        "In the other, property has crashed and households are deep in debt.",
+        "Since prices fall in both, the two countries face the same danger."
+      ],
+      "wrong": 2,
+      "why": "Debt-laden asset crashes did far more harm in cross-country research than goods-price falls, because they wreck balance sheets."
     },
     {
       "id": "economics_deflation_japan-cheaper-prices",

@@ -1,28 +1,63 @@
 {
-  "format": "text/1",
-  "mistake": "Something already owned, or given without a bill, costs nothing to use.",
-  "animation_todo": "Assign one plot, one worker and one week to competing uses. The learner picks a use and sees the best forgone one appear as its cost, while adding more weak alternatives leaves the cost unchanged.",
-  "exercises": [
-    {
-      "id": "economics_opportunity_cost-owned-land",
-      "type": "qa",
-      "q": "A family owns a shop building outright and says running their café there costs no rent. What is missing?",
-      "a": "The rent another tenant would pay, or what selling and investing the money would earn. Using the building gives that up.",
-      "why": "Ownership removes the bill, not the alternative. The café should earn enough to beat the best other use."
-    },
-    {
-      "id": "economics_opportunity_cost-free-time",
-      "type": "qa",
-      "q": "A free concert requires three hours of queueing. Two people value the concert equally. Why can it be a good deal for one and a bad one for the other?",
-      "a": "Their three hours have different alternative uses. One gives up paid work or urgent care, the other little.",
-      "why": "The price is zero for both, but the cost is what each forgoes."
-    },
-    {
-      "id": "economics_opportunity_cost-best-not-sum",
-      "type": "qa",
-      "q": "A manager adds up the value of four other projects the same team could have done and calls the total the cost of the chosen one. Why is that wrong?",
-      "a": "The team could only have done one of them. The cost is the value of the best single alternative forgone.",
-      "why": "Adding mutually exclusive options counts benefits that could never have been had together."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Something already owned, or given without a bill, costs nothing to use.",
+ "exercises": [
+  {
+   "id": "economics_opportunity_cost-choose",
+   "type": "qa",
+   "task": "choose",
+   "q": "A town can build homes, a depot or a market on one lot. How should it decide if the depot is worth the site?",
+   "a": "Compare the depot’s net benefit with the more valuable of the other feasible projects.",
+   "why": "Only one alternative could have occupied the lot.",
+   "see": "Three miniature plans compete for one town lot. Choose homes, a market or a depot. The chosen plan moves onto the street and the best remaining alternative is highlighted."
+  },
+  {
+   "id": "economics_opportunity_cost-forgone",
+   "type": "qa",
+   "task": "forgone",
+   "q": "The town builds homes. It ranks a market above a depot on that site. What has it given up?",
+   "a": "The market’s net benefit, the best alternative it could have taken.",
+   "why": "The town could never have both a market and a depot on the same site.",
+   "see": "Three miniature plans compete for one town lot. Choose homes, a market or a depot. The chosen plan moves onto the street and the best remaining alternative is highlighted."
+  },
+  {
+   "id": "economics_opportunity_cost-owned-land",
+   "type": "qa",
+   "q": "A family owns a shop building outright and says running their café there costs no rent. What is missing?",
+   "a": "The rent another tenant would pay, or what selling and investing the money would earn. Using the building gives that up.",
+   "why": "Ownership removes the bill, not the alternative. The café should earn enough to beat the best other use."
+  },
+  {
+   "id": "economics_opportunity_cost-free-time",
+   "type": "qa",
+   "q": "A free concert requires three hours of queueing. Two people value the concert equally. Why can it be a good deal for one and a bad one for the other?",
+   "a": "Their three hours have different alternative uses. One gives up paid work or urgent care, the other little.",
+   "why": "The price is zero for both, but the cost is what each forgoes."
+  },
+  {
+   "id": "economics_opportunity_cost-best-not-sum",
+   "type": "mcq",
+   "q": "A team can take on only one of four projects. It picks the first. The others were worth 9, 7 and 4 to the firm. What is the opportunity cost of the choice?",
+   "options": [
+    "20, the value of all three projects it turned down",
+    "4, the value of the weakest project it turned down",
+    "9, the value of the best project it turned down",
+    "Nothing, since the team's salaries are paid either way"
+   ],
+   "answer": 2,
+   "why": "The team could have done only one other project, so only the best one was really given up."
+  },
+  {
+   "id": "economics_opportunity_cost-depot-argument",
+   "type": "find_error",
+   "q": "A town is deciding what to do with a lot it owns. Which step goes wrong?",
+   "steps": [
+    "The town owns the lot, so using it adds no cost to the depot.",
+    "Building the depot on the lot means no homes can be built there.",
+    "The depot should be worth more than the best other use of the lot."
+   ],
+   "wrong": 0,
+   "why": "Ownership removes the purchase bill, not what the lot could have done instead."
+  }
+ ]
 }

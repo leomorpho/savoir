@@ -1,11 +1,15 @@
 # Counting against a normal year
 
-**A death toll depends on what you count: confirmed cases, sampled households, or all deaths minus what would normally be expected.** Each answers a different question.
+**A death toll depends on what it counts: confirmed cases, survey estimates or deaths above expectation.** Different totals can answer different questions without contradicting each other.
 
-## How it works
+## Deaths above expectation
 
-**Excess mortality** is all deaths minus a baseline of expected deaths. It needs no test or certificate, but the baseline is a guess about a world that did not happen, and it nets everything, adding deaths from full hospitals and subtracting avoided ones. **Confirmed counts** give a checked floor. **Household surveys** reach unrecorded deaths but suffer from memory errors and missed displaced families. When total deaths themselves are not recorded, both sides of the subtraction are modelled.
+Suppose a town expects 100 deaths in a normal year but records 140. **Excess mortality** is the 40 above that expected baseline. It can include deaths caused by full hospitals. It also subtracts deaths avoided, such as fewer road crashes.
 
-## A case
+This method needs no disease test, but nobody can observe what would have happened in the normal year. When total deaths are poorly recorded, both totals need modelling.
 
-In a war, monitors may list the deaths they can verify and say the true number is higher. A survey estimate of the extra deaths, including hunger and disease, can be several times larger without either being wrong.
+## A checked floor or a wider estimate
+
+In a war, monitors may publish only deaths they can verify. Their list gives a defensible minimum. A household survey can find deaths missing from records, including those from hunger and disease, but memories fail and displaced families can be missed.
+
+Before comparing tolls, ask which causes and period each covers, what baseline it uses and how deaths were found.

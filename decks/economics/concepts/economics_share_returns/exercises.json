@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "A strong market past or a fast economy guarantees good returns.",
-  "animation_todo": "Draw many markets and many shares, hide losers then show them. The learner changes the price paid.",
-  "exercises": [
-    {
-      "id": "economics_share_returns-survivor",
-      "type": "qa",
-      "q": "Someone judges what shares earn by looking at a century of the market that became the world's most successful. Why is that likely to flatter shares?",
-      "a": "The winner is known only afterwards. Investors at the start could also have bought markets that later stagnated or vanished, and leaving those out raises the average.",
-      "why": "Shares in other markets still beat inflation as a group, so the lesson is about how much to expect and how sure to be."
-    },
-    {
-      "id": "economics_share_returns-few-winners",
-      "type": "qa",
-      "q": "The American stock market as a whole has made enormous gains over the past century. How can it also be true that most single shares did worse than a very safe government loan?",
-      "a": "A small number of firms rose so much that they carry the total. Many others did little or lost money, so the typical share is far below the average.",
-      "why": "Gains can multiply many times over, while a loss stops at everything you put in. That lopsidedness means picking a few shares can easily miss the winners."
-    },
-    {
-      "id": "economics_share_returns-growth-trap",
-      "type": "qa",
-      "q": "You correctly foresee that a country's economy will grow fast for decades. Why might its shares still disappoint you?",
-      "a": "If others expect it too, you pay a high price up front. Some of the growth also goes to firms not on the stock market or to newly issued shares.",
-      "why": "A share return depends on what you paid relative to what you later receive. Good news that everyone already knows is not a bargain."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "A strong market past or a fast economy guarantees good returns.",
+ "animation_todo": "A spread of market paths over a century, with only the winner lit at first. Reveal the rest and watch the average line drop.",
+ "exercises": [
+  {
+   "id": "economics_share_returns-survivor",
+   "type": "find_error",
+   "q": "An investor judges share returns using only the world’s most successful market over a century. One step is wrong. Which?",
+   "steps": [
+    "That market’s success was known only after the period.",
+    "Other markets available at the start may have done much worse or vanished.",
+    "Its average is therefore a fair forecast for any market chosen at the start."
+   ],
+   "wrong": 2,
+   "why": "Choosing the winner after the fact leaves disappointing paths out of the sample. Shares in other markets still beat inflation as a group, so the lesson is about how much to expect and how sure to be."
+  },
+  {
+   "id": "economics_share_returns-few-winners",
+   "type": "qa",
+   "q": "The American stock market as a whole has made enormous gains over the past century. How can it also be true that most single shares did worse than a very safe government loan?",
+   "a": "A small number of firms rose so much that they carry the total. Many others did little or lost money, so the typical share is far below the average.",
+   "why": "Gains can multiply many times over, while a loss stops at everything you put in. That lopsidedness means picking a few shares can easily miss the winners."
+  },
+  {
+   "id": "economics_share_returns-growth-trap",
+   "type": "mcq",
+   "q": "A country is widely expected to grow quickly, and its shares cost a lot. Why can they disappoint even if growth arrives?",
+   "options": [
+    "The high price may already assume that growth, leaving little extra return",
+    "Fast growth must cause every listed company to earn smaller profits",
+    "Share returns cannot include any benefit from economic growth",
+    "Investors receive the country’s entire growth whether firms list or not"
+   ],
+   "answer": 0,
+   "why": "Returns depend on what happens compared with the price paid, and listed owners may not receive all the growth. A share return depends on what you paid relative to what you later receive. Good news that everyone already knows is not a bargain."
+  },
+  {
+   "id": "economics_share_returns-one-history",
+   "type": "qa",
+   "q": "Why should one country’s strong past share returns not be treated as a promise about your next twenty years?",
+   "a": "It is one historical path, possibly chosen because it won. Other markets did differently, and today’s price can also differ from the past.",
+   "why": "A winning sample does not show the whole range of outcomes an investor faced."
+  }
+ ]
 }

@@ -1,15 +1,15 @@
 # Why homes cost
 
-**Where prices far exceed building costs, limits on building often explain it.** Demand and credit matter too.
+**Where home prices far exceed building costs, limits on building often explain part of the gap.** Demand and credit matter too.
 
-## Mechanism
+## More buyers, then what?
 
-Where supply responds, demand becomes homes. Where it cannot, it becomes price. New market homes start chains that free cheaper ones. Current owners vote, future residents do not. Land, not bricks, often carries the value.
+Suppose 1,000 households want to live in a town. If builders can add homes, much of that demand becomes new homes. If rules or scarce usable land block them, buyers compete for existing homes and prices rise. In sought-after places, the land often carries more of the value than the bricks.
 
-## Worked example
+## New homes move people
 
-A popular city builds freely and keeps prices steady, while another with tight rules soars.
+A new expensive block can free an older flat when a tenant moves in. That can start a chain reaching cheaper areas. Nearby rents may still rise while the wider city eases, and new supply does not house the poorest on its own.
 
-## Where it stops
+## Who decides
 
-Rents near a new block may rise while the wider city eases. New building helps gradually and does not house the poorest alone.
+Current residents vote on local plans. Many who would move in cannot yet. When judging a proposal, count both the disruption to neighbours and the homes denied to future residents.

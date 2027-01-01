@@ -1,11 +1,15 @@
 # Life expectancy is a snapshot
 
-**Life expectancy at birth is the average age at death if one year's death rates lasted a whole life.** It is a snapshot, not a forecast, and deaths early in life pull it hardest.
+**Life expectancy at birth is the average age at death if one year's death rates lasted a whole life.** It does not predict exactly how long today's babies will live.
 
-## How it works
+## An average of 35 is not old age at 30
 
-A low figure in history mostly reflects many child deaths: adults who survived could live long. A later-born baby faces the death rates of later years, so it may well outlive today's figure. A bad year lowers it and a normal year restores it without anyone's life being shortened by that amount. Because a death at 30 removes about fifty years from the average, a rise in midlife deaths matters much more than a few years lost in old age. Comparing **life expectancy at 80** with that at birth shows where a gap arises.
+If many children die young, their short lives pull the average down. Adults who survive childhood can still live much longer. A historical figure of 35 does not mean most people were old at 30.
 
-## A case
+## This year's rates can change
 
-A rich country spends heavily on health yet has a lower life expectancy than peers. Those reaching 80 do about as well as anywhere, so most of the gap comes from deaths before 65.
+A bad year can lower life expectancy, then a normal year can restore it. That does not mean each person permanently lost that many years. Babies born today will face later death rates, so their eventual lives may differ.
+
+A death at 30 removes many more possible years than a death late in life. If a rich country lags peers but its 80-year-olds do about as well, look for extra deaths earlier in life.
+
+To compare places, check **life expectancy at 80** alongside the figure at birth. It can show whether a gap is mainly before or after old age.

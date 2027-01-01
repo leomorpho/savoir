@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "Either machines end work, or because totals recover no one is harmed.",
-  "animation_todo": "Automate tasks and watch displaced workers move slowly to new ones, including new entrants.",
-  "exercises": [
-    {
-      "id": "economics_automation_ai-not-the-total",
-      "type": "qa",
-      "q": "Machines wiped out most farm work, yet the country did not end up mostly unemployed. Why can that be true and still leave many people badly hurt?",
-      "a": "New kinds of work appeared, but often for other people, in other places and later. Someone whose skill is replaced may never move into the new jobs.",
-      "why": "The total number of jobs says little about the path. In early industrial Britain output rose for decades before ordinary wages caught up much."
-    },
-    {
-      "id": "economics_automation_ai-no-firing",
-      "type": "qa",
-      "q": "Germany brought in many factory robots in recent decades and lost no jobs on net. Who might still have paid for the change?",
-      "a": "Workers who kept their jobs often earned less than they might have, and fewer young people entered manufacturing. New service jobs made up the total.",
-      "why": "The same kind of robot cost jobs in the American areas that adopted more of them, so how firms and workers adjust matters."
-    },
-    {
-      "id": "economics_automation_ai-beginner-paradox",
-      "type": "qa",
-      "q": "An artificial intelligence (AI) helper makes new employees much more productive and barely changes what veterans do. Why is that still no guarantee that it is good news for beginners?",
-      "a": "If the tool does what beginners were hired to do, or lets fewer staff handle the work, firms may hire fewer of them. Higher output per person and more jobs are different things.",
-      "why": "Early evidence on hiring is descriptive, so it cannot say how much of any change the tool caused."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "Either machines end work, or because totals recover no one is harmed.",
+ "animation_todo": "Twenty named packers shown as figures moving between jobs. Step through the years after a packing machine arrives and see the job total recover while some figures never leave the bench.",
+ "exercises": [
+  {
+   "id": "economics_automation_ai-not-the-total",
+   "type": "mcq",
+   "q": "A packing machine arrives, and five years later the town has as many jobs as before. What can you conclude about the former packers?",
+   "options": [
+    "They recovered, because the total shows that the work was replaced",
+    "They lost their jobs for good, because machines end that kind of work",
+    "Little, because the new jobs may have gone to other people or need other skills",
+    "They now earn more, because a machine raised output in their town"
+   ],
+   "answer": 2,
+   "why": "A total says nothing about which people filled the jobs. You need to follow the packers themselves. The total number of jobs says little about the path. In early industrial Britain output rose for decades before ordinary wages caught up much."
+  },
+  {
+   "id": "economics_automation_ai-no-firing",
+   "type": "find_error",
+   "q": "A factory adds robots and dismisses nobody. One step is wrong. Which?",
+   "steps": [
+    "Some workers who stay may see slower pay growth than they would have had.",
+    "The factory may take on fewer young people than before.",
+    "Since nobody was dismissed, no worker can have paid for the change."
+   ],
+   "wrong": 2,
+   "why": "Costs can arrive as lower earnings for those who stay or as fewer openings for newcomers. Neither shows up as a sacking. The same kind of robot cost jobs in the American areas that adopted more of them, so how firms and workers adjust matters."
+  },
+  {
+   "id": "economics_automation_ai-beginner-paradox",
+   "type": "qa",
+   "q": "An artificial intelligence (AI) helper makes new employees much more productive and barely changes what veterans do. Why is that still no guarantee that it is good news for beginners?",
+   "a": "If the tool does what beginners were hired to do, or lets fewer staff handle the work, firms may hire fewer of them. Higher output per person and more jobs are different things.",
+   "why": "Early evidence on hiring is descriptive, so it cannot say how much of any change the tool caused."
+  },
+  {
+   "id": "economics_automation_ai-judge-change",
+   "type": "qa",
+   "q": "A company says its new system is good for workers because total staff numbers held steady. What two things would you still check?",
+   "a": "What happened to the pay and jobs of the people whose tasks changed, and whether fewer beginners are now hired.",
+   "why": "A steady total can hide displaced people, weaker earnings and a closed route into the job."
+  }
+ ]
 }

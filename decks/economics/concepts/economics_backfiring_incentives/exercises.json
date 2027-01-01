@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "A reward or fine changes only the behaviour its designer had in mind.",
-  "animation_todo": "Set a rule and its measured target. The learner picks a cheap response, and sees the measure improve while the real goal stays or worsens.",
-  "exercises": [
-    {
-      "id": "economics_backfiring_incentives-second-car",
-      "type": "qa",
-      "q": "From 1989 Mexico City kept each car off the road one day a week to clean the air. Why might that add dirty cars to the city?",
-      "a": "A household that must drive daily can get a second car with a different plate. A cheap old one does the job and may pollute more than the first.",
-      "why": "The study of this ban found no sign of cleaner air. The designer counted cars resting on a given day and missed what families would do to keep driving."
-    },
-    {
-      "id": "economics_backfiring_incentives-late-parents",
-      "type": "qa",
-      "q": "In the late 1990s, some day-care centres in Israel started fining parents for late pick-up, and lateness went up. How can a penalty encourage the thing it punishes?",
-      "a": "Before the fine, being late meant imposing on a teacher and feeling bad. The fine turned it into a service with a price, which parents could buy without guilt.",
-      "why": "Lateness stayed high after the fine was removed, so the old feeling did not simply return. It was a small study, and it does not show that every fine backfires."
-    },
-    {
-      "id": "economics_backfiring_incentives-rat-tails",
-      "type": "qa",
-      "q": "A colonial city wants fewer rats and pays for every tail brought in. What would make officials start seeing tailless rats running around?",
-      "a": "Catchers earn from tails, so a live rat without one can breed more paying tails. The reward was for a token of the goal, which can be had without the goal.",
-      "why": "This happened in Hanoi. Any measured stand-in, a test score or a waiting time, invites effort to move the number while the real aim stays put."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "A reward or fine changes only the behaviour its designer had in mind.",
+ "animation_todo": "A rat catcher, a counter of tails and a field of live rats. One setting: what the city pays for, a tail or a whole rat. See which count rises and how many rats remain.",
+ "exercises": [
+  {
+   "id": "economics_backfiring_incentives-second-car",
+   "type": "mcq",
+   "q": "A city bans each car from the road one weekday, chosen by its plate number. Which response would most directly defeat the aim of cleaner air?",
+   "options": [
+    "Households share one car with a neighbour on the banned day",
+    "Households move an errand to a day when their car is allowed",
+    "Households buy a cheap old second car with another plate",
+    "Households take the bus to work on the day of the ban"
+   ],
+   "answer": 2,
+   "why": "A second car lets them keep driving daily, and an old one may pollute more. Sharing and buses serve the aim."
+  },
+  {
+   "id": "economics_backfiring_incentives-late-parents",
+   "type": "qa",
+   "q": "In the late 1990s, some day-care centres in Israel started fining parents for late pick-up, and lateness went up. How can a penalty encourage the thing it punishes?",
+   "a": "Before the fine, being late meant imposing on a teacher and feeling bad. The fine turned it into a service with a price, which parents could buy without guilt.",
+   "why": "Lateness stayed high after the fine was removed, so the old feeling did not simply return. It was a small study, and it does not show that every fine backfires."
+  },
+  {
+   "id": "economics_backfiring_incentives-rat-tails",
+   "type": "qa",
+   "q": "A colonial city wants fewer rats and pays for every tail brought in. What would make officials start seeing tailless rats running around?",
+   "a": "Catchers earn from tails, so a live rat without one can breed more paying tails. The reward was for a token of the goal, which can be had without the goal.",
+   "why": "This happened in Hanoi. Any measured stand-in, a test score or a waiting time, invites effort to move the number while the real aim stays put."
+  },
+  {
+   "id": "economics_backfiring_incentives-bounty-logic",
+   "type": "find_error",
+   "q": "A city reviews its rat bounty. Which step goes wrong?",
+   "steps": [
+    "More tails handed in prove that there are fewer rats in the city.",
+    "The city pays for each rat tail handed in.",
+    "Officials should check how catchers are getting the tails."
+   ],
+   "wrong": 0,
+   "why": "A tail can be had without removing the rat's ability to breed. The counted token is not the goal."
+  }
+ ]
 }

@@ -1,28 +1,52 @@
 {
-  "format": "text/1",
-  "mistake": "Rising measured wealth means people are earning more.",
-  "animation_todo": "Move returns, growth and rates. The learner watches wealth shares and valuation.",
-  "exercises": [
-    {
-      "id": "economics_wealth_inequality-the-race",
-      "type": "qa",
-      "q": "How could inherited money come to count for more and more in a country, even if the heirs never work harder or invent anything?",
-      "a": "If what wealth earns stays above the growth of the whole economy, fortunes that are kept and reinvested grow faster than pay. Spending, taxes, war or inflation can stop this.",
-      "why": "This is the core of Piketty's r greater than g. It describes a tendency under certain conditions. It is not a law that holds whatever governments do."
-    },
-    {
-      "id": "economics_wealth_inequality-paper-rich",
-      "type": "qa",
-      "q": "Interest rates drop and house and share prices jump, while the rents and profits they pay stay the same. Why can the wealth gap widen although nobody is earning more?",
-      "a": "Future income is now valued at a higher price, so people who own assets look richer. They are mostly the already wealthy.",
-      "why": "It helps anyone who already owns a home or shares and makes things harder for someone still trying to buy. A jump in wealth figures need not mean a jump in earnings."
-    },
-    {
-      "id": "economics_wealth_inequality-pension-promise",
-      "type": "qa",
-      "q": "One researcher counts the state pension promised to ordinary workers as part of their wealth, and another leaves it out. Why can they disagree about how unequal the country is?",
-      "a": "The promise is a large asset for people who own little else, so counting it lifts the bottom and middle and shrinks the top's share. But it cannot be sold or inherited.",
-      "why": "Both choices have a case. In the United States, counting Social Security this way makes top wealth shares look roughly flat since 1989, while other work still finds a rise."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "Rising measured wealth means people are earning more.",
+ "animation_todo": "One house with its rent coins falling each year. Slide the interest rate and watch the price tag change while the rent stays the same.",
+ "exercises": [
+  {
+   "id": "economics_wealth_inequality-the-race",
+   "type": "find_error",
+   "q": "A fortune earns more than the economy grows. One step is wrong. Which?",
+   "steps": [
+    "If its returns are reinvested, it can grow faster than pay.",
+    "Spending or taxes can slow or stop that growth.",
+    "So inherited wealth must rise in importance whatever anyone does."
+   ],
+   "wrong": 2,
+   "why": "Piketty’s r greater than g describes a tendency under certain conditions. Spending, taxes or shocks can stop fortunes from gaining importance, so it is not a law that holds whatever governments do."
+  },
+  {
+   "id": "economics_wealth_inequality-paper-rich",
+   "type": "mcq",
+   "q": "Rates fall, share and house prices jump, but profits and rents are unchanged. What has happened to the measured wealth of owners?",
+   "options": [
+    "It rose because owners now receive more cash from their assets each year",
+    "It stayed the same because wealth only counts income that has been paid",
+    "It rose because the same future income is now valued at a higher price",
+    "It fell because lower rates mean each asset earns less than before"
+   ],
+   "answer": 2,
+   "why": "The same future income now has a higher price. Owners of homes and shares look richer and would-be buyers face higher costs, although nobody need be earning more."
+  },
+  {
+   "id": "economics_wealth_inequality-pension-promise",
+   "type": "mcq",
+   "q": "One study adds promised state pensions to household wealth and another does not. Which result is most likely from adding them?",
+   "options": [
+    "The top’s share looks smaller, though the promise cannot be sold or inherited",
+    "The top’s share looks larger, because pensions can be sold in the way shares can",
+    "The shares stay the same, because a promise about the future has no value today",
+    "Every group’s share of the total rises, because all of them gain a new asset"
+   ],
+   "answer": 0,
+   "why": "The promise matters most to people with few other assets. In the United States, counting Social Security makes top wealth shares look roughly flat since 1989, while other work still finds a rise."
+  },
+  {
+   "id": "economics_wealth_inequality-read-chart",
+   "type": "qa",
+   "q": "A chart shows total household wealth up sharply in one year, while pay and rents barely moved. What would you check before saying people earned more?",
+   "a": "Whether asset prices rose. Higher house or share prices raise measured wealth without any extra pay, rent or profit.",
+   "why": "A change in what assets are worth is not the same as a change in what people earn."
+  }
+ ]
 }

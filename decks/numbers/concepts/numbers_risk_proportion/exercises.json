@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "How often something is in the news shows how often it happens, and a falling trend means the problem is solved.",
- "animation_todo": "A wall of headlines beside a grid of actual deaths by cause. Slide the trend and level of a cause and compare.",
+ "animation_todo": "A wall of headlines beside a field of dots for actual deaths. One setting chooses a cause and lights both its stories and its deaths, exposing the mismatch.",
  "exercises": [
   {
    "id": "numbers_risk_proportion_truthful",
@@ -12,10 +12,22 @@
   },
   {
    "id": "numbers_risk_proportion_terror",
-   "type": "qa",
-   "q": "Where does most of the world's terrorism death toll fall?",
-   "a": "Overwhelmingly in countries already in armed conflict, so it is not a danger spread evenly across the world.",
-   "why": "The risk is highly concentrated, so it is not a general danger spread evenly."
+   "type": "mcq",
+   "q": "A report discusses child deaths. One step is wrong. Which?",
+   "options": [
+    "The number and rate of deaths in the places they will visit",
+    "The number of stories about attacks compared with last year",
+    "The most severe attack shown anywhere during those weeks",
+    "The share of all world news devoted to terrorism"
+   ],
+   "answer": 0,
+   "why": "A falling trend does not erase a high remaining level.",
+   "steps": [
+    "The number of child deaths has fallen over several decades.",
+    "Because the trend improved, the remaining level is no longer serious.",
+    "Funding for further prevention can therefore be withdrawn."
+   ],
+   "wrong": 1
   },
   {
    "id": "numbers_risk_proportion_quiz",
@@ -30,6 +42,18 @@
    "q": "Child deaths have fallen sharply over decades. Someone says the problem is basically solved. What has gone wrong?",
    "a": "A trend shows direction, while the level can still be very high.",
    "why": "Better than before is not the same as good."
+  },
+  {
+   "id": "numbers_risk_proportion_error",
+   "type": "find_error",
+   "q": "A report discusses child deaths. One step is wrong. Which?",
+   "steps": [
+    "The number of child deaths has fallen over several decades.",
+    "Many children still die from preventable causes each year.",
+    "Because the trend improved, further work is no longer needed."
+   ],
+   "wrong": 2,
+   "why": "A falling trend does not erase a high remaining level."
   }
  ]
 }

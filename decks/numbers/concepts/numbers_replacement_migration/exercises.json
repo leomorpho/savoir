@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "Admitting young workers once is enough to keep a society young.",
- "animation_todo": "Arrows of new arrivals joining a moving age pyramid. Keep the ratio fixed and watch the arrow grow each year.",
+ "animation_todo": "An age pyramid receiving a stream of young arrivals. One setting switches the goal from keeping total size to keeping the age ratio, showing how the needed stream grows.",
  "exercises": [
   {
    "id": "numbers_replacement_migration_grows",
@@ -12,10 +12,16 @@
   },
   {
    "id": "numbers_replacement_migration_two_aims",
-   "type": "qa",
-   "q": "One politician wants immigration to stop population decline. Another wants to keep workers per retiree constant. Why do these differ hugely?",
-   "a": "The first fills a gap in numbers, the second must offset all ageing, even of migrants.",
-   "why": "Stabilising size is much cheaper than stabilising age."
+   "type": "mcq",
+   "q": "One goal is to keep the total population level. Another is to keep the worker-to-retiree ratio fixed. Why is the second usually harder?",
+   "options": [
+    "It must replace every death with two arrivals of working age",
+    "It depends on arrivals having fewer children than residents",
+    "It counts only arrivals who were born after the policy began",
+    "It must offset the ageing of residents and of earlier arrivals"
+   ],
+   "answer": 3,
+   "why": "A new worker eventually retires, so preserving an age ratio requires further offsetting arrivals."
   },
   {
    "id": "numbers_replacement_migration_young_case",
@@ -23,6 +29,18 @@
    "q": "Why would keeping the ratio of workers to old people need an implausible number of migrants in a very young country?",
    "a": "It starts with an unusually high ratio that ageing will erode fast.",
    "why": "Preserving an unusual balance while large cohorts age is extremely hard."
+  },
+  {
+   "id": "numbers_replacement_migration_error",
+   "type": "find_error",
+   "q": "A planner wants to preserve a young age mix. One step is wrong. Which?",
+   "steps": [
+    "Young arrivals raise the number of workers today.",
+    "Those arrivals will stay at working age in later decades.",
+    "So the planner expects one arrival wave to keep the ratio fixed."
+   ],
+   "wrong": 1,
+   "why": "Migrants age too. Their later retirement changes the ratio again."
   }
  ]
 }

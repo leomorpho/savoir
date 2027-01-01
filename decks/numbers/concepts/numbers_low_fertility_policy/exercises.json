@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "A jump in births after a new payment proves families are becoming larger.",
- "animation_todo": "A row of planned births that a bonus pulls forward. Watch the peak and the later gap, with the lifetime total unchanged.",
+ "animation_todo": "A household calendar with planned births as tokens. One setting adds a payment and pulls tokens earlier, leaving a later gap while the household total stays unchanged.",
  "exercises": [
   {
    "id": "numbers_low_fertility_policy_bonus",
@@ -14,15 +14,21 @@
    "id": "numbers_low_fertility_policy_support",
    "type": "qa",
    "q": "A country with generous leave and childcare still has very low fertility. What is the sensible reading?",
-   "a": "Money and care support may not be the only limit on family size.",
-   "why": "Something beyond cost, such as partnering or preferences, is likely involved."
+   "a": "Money and care support may not be the only limits. Partnership, preferences and home care sharing may also matter, so the policy's effect still needs a comparison.",
+   "why": "A low rate alone does not show that support did nothing."
   },
   {
    "id": "numbers_low_fertility_policy_sharing",
-   "type": "qa",
-   "q": "In two countries most women work for pay. In one, fathers share housework. In the other they do little. Why might births be lower in the second?",
-   "a": "A child costs the mother more there, often her career.",
-   "why": "The load of raising a child lands on top of a job."
+   "type": "mcq",
+   "q": "Two places offer the same childcare and pay. In one, mothers do nearly all the home work. Why might fewer mothers want another child there?",
+   "options": [
+    "The same childcare covers fewer hours when fathers work",
+    "The household's pay matters only to the father's choices",
+    "More of the child's cost can fall on her time and career",
+    "A first child affects her career, but later children do not"
+   ],
+   "answer": 2,
+   "why": "Unshared home work places more of a child's cost on the mother, even when formal support matches."
   },
   {
    "id": "numbers_low_fertility_policy_reasoning",

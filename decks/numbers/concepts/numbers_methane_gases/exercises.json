@@ -1,14 +1,20 @@
 {
  "format": "text/1",
  "mistake": "There is one true conversion from methane to CO2, and fixing gas leaks would end most methane.",
- "animation_todo": "Two decaying blobs of gas after a pulse. Slide the time horizon and compare.",
+ "animation_todo": "Two equal puffs released over a field, one methane and one CO2, drawn as shrinking clouds sized by their warming. One slider sets years since release: the methane cloud starts far larger and fades while the CO2 cloud lingers.",
  "exercises": [
   {
    "id": "numbers_methane_gases_spans",
-   "type": "qa",
-   "q": "One report says methane is about 80 times CO2 and another about 30. Why can both be right?",
-   "a": "They average over different spans. Methane mostly disappears within a few decades, so over a short window it looks far stronger than over a century.",
-   "why": "A short-lived gas looks stronger over a short window."
+   "type": "mcq",
+   "q": "One report puts methane at about 80 times CO2 and another at about 30. Which explanation fits both?",
+   "options": [
+    "One counts methane from farms and the other counts leaks",
+    "They compare the gases over different numbers of years",
+    "One was measured on land and the other at sea",
+    "One report rounded a single fixed value more roughly"
+   ],
+   "answer": 1,
+   "why": "A short-lived gas looks stronger over a short window than a long one."
   },
   {
    "id": "numbers_methane_gases_cool",
@@ -23,6 +29,18 @@
    "q": "A country seals every oil and gas leak. Why is most human-caused methane untouched?",
    "a": "Farming and waste contribute most of the rest.",
    "why": "Fossil fuels are about a third."
+  },
+  {
+   "id": "numbers_methane_gases_fe",
+   "type": "find_error",
+   "q": "A country plans to fix all its oil and gas leaks. Which step is wrong?",
+   "steps": [
+    "Fossil fuel leaks release methane.",
+    "Sealing them can lower the methane level fairly quickly.",
+    "So this would end most human-caused methane."
+   ],
+   "wrong": 2,
+   "why": "Farming is the largest source, and waste adds more."
   }
  ]
 }

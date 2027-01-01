@@ -1,14 +1,20 @@
 {
  "format": "text/1",
  "mistake": "A determined person will always find another way, so restriction is useless.",
- "animation_todo": "A crisis curve that rises and falls over time, with a barrier that delays access.",
+ "animation_todo": "A calm abstract wave of crisis intensity rising and falling over time, with no person or method shown. One slider changes the delay before access to danger: a longer delay lets the wave subside, and a crisis-line marker stays visible.",
  "exercises": [
   {
    "id": "numbers_suicide_lethal",
-   "type": "qa",
-   "q": "Someone says restricting a very lethal means cannot help, as people find another way. Why is that often wrong?",
-   "a": "Many crises pass, and delay lets many people survive.",
-   "why": "Time and lower lethality both matter."
+   "type": "mcq",
+   "q": "Someone says limiting access to a highly lethal means cannot help because people will simply use another. What is the best reply?",
+   "options": [
+    "All other means disappear when one is restricted",
+    "A crisis stays fixed, so delay cannot change anything",
+    "Delay and less lethal alternatives can leave more people alive",
+    "Restriction works only after national records become complete"
+   ],
+   "answer": 2,
+   "why": "Many crises pass. Time and lower lethality can both help people survive."
   },
   {
    "id": "numbers_suicide_records",
@@ -23,6 +29,18 @@
    "q": "Suicide is often seen as a rising problem of rich societies. What does the world picture from 2000 to 2021 show?",
    "a": "Most deaths are in low- and middle-income countries and the world rate fell.",
    "why": "Local experience can differ from the global trend."
+  },
+  {
+   "id": "numbers_suicide_fe",
+   "type": "find_error",
+   "q": "A student compares suicide figures. Which step is wrong?",
+   "steps": [
+    "Stigma and weak records can affect how deaths are reported.",
+    "So the country with the lower reported figure is certainly safer.",
+    "National figures are therefore estimates."
+   ],
+   "wrong": 1,
+   "why": "Differences in recording can account for some of a gap between figures."
   }
  ]
 }

@@ -1,49 +1,67 @@
 {
-  "format": "text/1",
-  "mistake": "The company, or the foreign country, named by the law is the one that pays.",
-  "animation_todo": "Put buyers and sellers on either side of a tax wedge. The learner changes how easily each can leave and which side legally pays, and sees the burden follow mobility rather than the law.",
-  "exercises": [
-    {
-      "id": "economics_tax_incidence-cut-then-restore",
-      "type": "qa",
-      "q": "A government cuts the sales tax on restaurant meals, and later puts it back to the old rate. Why might menu prices end up higher than where they started?",
-      "a": "Firms tend to pass a rise on faster and more fully than a cut. Little of the saving reaches diners on the way down, while much more of the increase reaches them on the way back.",
-      "why": "In France in 2009 owners kept more than half of a large cut and diners got the smallest share. Who gains from a tax change depends on how prices actually move, whatever the law intends."
-    },
-    {
-      "id": "economics_tax_incidence-tax-the-firm",
-      "type": "qa",
-      "q": "A government raises the tax on company profits and says ordinary workers won't pay a cent. Why can't the law guarantee that?",
-      "a": "A company only passes costs along to people. It may respond by paying lower wages, raising prices or returning less to owners, depending on who has the fewest options.",
-      "why": "Studies of local business taxes find workers carry a meaningful share, but estimates differ by place and method. It would be just as wrong to assume workers pay all of it."
-    },
-    {
-      "id": "economics_tax_incidence-city-and-land",
-      "type": "qa",
-      "q": "A city taxes every business inside its borders, and some of the cost ends up on people who own land there. How does that happen?",
-      "a": "Businesses can move elsewhere, so they will only stay if something gets cheaper. Land cannot move, so its rent or price can fall. The side with nowhere to go takes the loss.",
-      "why": "A nationwide tax gives firms far fewer places to flee, so results from one city's tax do not simply scale up to a country."
-    },
-    {
-      "id": "economics_tax_incidence-price-test",
-      "type": "qa",
-      "q": "A government says its new tariff is being paid by foreign producers. What would you watch to check the claim?",
-      "a": "The price foreign sellers charge before the tariff. If they are absorbing it, that price should fall compared with similar untaxed goods.",
-      "why": "In the American tariffs of 2018 and 2019 the pre-tax prices did not fall, so importers bore almost all of the cost. Comparing with untaxed goods guards against mistaking a general price trend for the tariff's effect."
-    },
-    {
-      "id": "economics_tax_incidence-innocent-dryers",
-      "type": "qa",
-      "q": "A country taxes imported washing machines and not dryers. Why might dryers get more expensive too?",
-      "a": "The two are often bought and priced as a pair, so sellers raised the price of both.",
-      "why": "This happened with the American washing machine tariffs of 2018. Protection created some jobs, but at a very high cost to consumers for each one."
-    },
-    {
-      "id": "economics_tax_incidence-shelf-lag",
-      "type": "qa",
-      "q": "A tariff is paid in full by importers, yet shop prices at first rise by less than the tariff. How is that possible?",
-      "a": "The firms in between can take smaller margins for a while, so part of the cost stays with them before reaching shoppers.",
-      "why": "The cost is still borne inside the importing country. Cushioning by retailers does not mean foreigners paid."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "The company, or the foreign country, named by the law is the one that pays.",
+ "animation_todo": "A tax wedge between a price buyers pay and a price sellers keep on a market graph. One setting: how easily buyers can go elsewhere. The wedge shifts its split between the two sides.",
+ "exercises": [
+  {
+   "id": "economics_tax_incidence-cut-then-restore",
+   "type": "qa",
+   "q": "A government cuts the sales tax on restaurant meals, and later puts it back to the old rate. Why might menu prices end up higher than where they started?",
+   "a": "Firms tend to pass a rise on faster and more fully than a cut. Little of the saving reaches diners on the way down, while much more of the increase reaches them on the way back.",
+   "why": "In France in 2009 owners kept more than half of a large cut and diners got the smallest share. Who gains from a tax change depends on how prices actually move, whatever the law intends."
+  },
+  {
+   "id": "economics_tax_incidence-tax-the-firm",
+   "type": "qa",
+   "q": "A government raises the tax on company profits and says ordinary workers won't pay a cent. Why can't the law guarantee that?",
+   "a": "A company only passes costs along to people. It may respond by paying lower wages, raising prices or returning less to owners, depending on who has the fewest options.",
+   "why": "Studies of local business taxes find workers carry a meaningful share, but estimates differ by place and method. It would be just as wrong to assume workers pay all of it."
+  },
+  {
+   "id": "economics_tax_incidence-city-and-land",
+   "type": "qa",
+   "q": "A city taxes every business inside its borders, and some of the cost ends up on people who own land there. How does that happen?",
+   "a": "Businesses can move elsewhere, so they will only stay if something gets cheaper. Land cannot move, so its rent or price can fall. The side with nowhere to go takes the loss.",
+   "why": "A nationwide tax gives firms far fewer places to flee, so results from one city's tax do not simply scale up to a country."
+  },
+  {
+   "id": "economics_tax_incidence-price-test",
+   "type": "mcq",
+   "q": "A country adds a tariff to imported bicycles. Which observation best shows that foreign makers are bearing it?",
+   "options": [
+    "Their pre-tariff price stays put while shop prices rise",
+    "Shop prices at first rise by less than the size of the tariff",
+    "Foreign makers are the ones named on the customs paperwork",
+    "Their pre-tariff price falls against similar untaxed goods"
+   ],
+   "answer": 3,
+   "why": "A lower pre-tariff price means they receive less. A small shop price rise could mean domestic shops are absorbing it."
+  },
+  {
+   "id": "economics_tax_incidence-innocent-dryers",
+   "type": "qa",
+   "q": "A country taxes imported washing machines and not dryers. Why might dryers get more expensive too?",
+   "a": "The two are often bought and priced as a pair, so sellers raised the price of both.",
+   "why": "This happened with the American washing machine tariffs of 2018. Protection created some jobs, but at a very high cost to consumers for each one."
+  },
+  {
+   "id": "economics_tax_incidence-shelf-lag",
+   "type": "qa",
+   "q": "A tariff is paid in full by importers, yet shop prices at first rise by less than the tariff. How is that possible?",
+   "a": "The firms in between can take smaller margins for a while, so part of the cost stays with them before reaching shoppers.",
+   "why": "The cost is still borne inside the importing country. Cushioning by retailers does not mean foreigners paid."
+  },
+  {
+   "id": "economics_tax_incidence-firm-pays",
+   "type": "find_error",
+   "q": "A minister discusses a higher tax on company profits. Which step goes wrong?",
+   "steps": [
+    "The company alone bears a profit tax, so no worker or customer can lose.",
+    "The law requires companies to send in a higher profit tax.",
+    "Watching wages, prices and returns to owners can show who loses."
+   ],
+   "wrong": 0,
+   "why": "A company can only pass the cost to people: workers, customers or owners, depending on who has the fewest options."
+  }
+ ]
 }

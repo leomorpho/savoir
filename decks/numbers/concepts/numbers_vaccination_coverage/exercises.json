@@ -1,28 +1,46 @@
 {
  "format": "text/1",
  "mistake": "A tool that exists and reaches most people has solved the problem.",
- "animation_todo": "A crowd with some immune, a few not. Add one case and see whether it spreads as coverage moves.",
+ "animation_todo": "A school yard of children, one arriving with measles. One control sets how many are immune, and the outbreak either burns through the gaps or stops at them.",
  "exercises": [
   {
    "id": "numbers_vaccination_coverage_third",
    "type": "qa",
-   "q": "Why watch the third dose of a routine vaccine more closely than the first?",
-   "a": "It shows that families can return to a working clinic repeatedly.",
-   "why": "Completion measures a lasting health system."
+   "q": "Why can the third dose of a routine vaccine tell you more about a health service than the first?",
+   "a": "It shows that families could return repeatedly to a working service.",
+   "why": "Completion depends on access that lasts beyond one visit."
   },
   {
    "id": "numbers_vaccination_coverage_measles",
-   "type": "qa",
-   "q": "Over four in five children get a measles shot. Why does measles still break out?",
-   "a": "It is so contagious that about 95 in 100 must be immune.",
-   "why": "The threshold depends on how easily the disease spreads."
+   "type": "mcq",
+   "q": "A hypothetical town has reached most children with one measles shot, but measles spreads through a school. What best explains this?",
+   "options": [
+    "Enough children remain unprotected for this very contagious disease to spread",
+    "Most children are protected, so the outbreak must end before reaching others",
+    "A first shot works only for children who attended the clinic in the same week",
+    "The germ has resisted the vaccine in every child who received one shot"
+   ],
+   "answer": 0,
+   "why": "Measles needs a very high level of immunity to stop outbreaks. Many children having one dose can still leave enough gaps."
   },
   {
    "id": "numbers_vaccination_coverage_stop_early",
    "type": "qa",
-   "q": "A tuberculosis patient feels well after a few weeks and stops antibiotics. Why does this matter to others?",
-   "a": "Survivors may include germs resistant to the standard drugs, which can spread.",
-   "why": "Incomplete treatment selects harder strains."
+   "q": "A tuberculosis patient stops antibiotics after feeling better. Why can this matter to other people?",
+   "a": "Germs that survive may be resistant to treatment and can spread.",
+   "why": "Feeling better does not show that treatment is complete."
+  },
+  {
+   "id": "numbers_vaccination_coverage_resistance",
+   "type": "find_error",
+   "q": "A team reviews a malaria tool that once worked well. Which step is wrong?",
+   "steps": [
+    "Mosquitoes in a village become resistant to the chemical on a malaria tool.",
+    "The tool reaches as many households as before, so it protects them just as well.",
+    "The team should measure what the tool still does as well as who has it."
+   ],
+   "wrong": 1,
+   "why": "Reach and effect are separate. Resistance can weaken a tool that is still widely used."
   }
  ]
 }

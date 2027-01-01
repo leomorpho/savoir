@@ -1,15 +1,13 @@
 # Who gains from trade
 
-**Trade raises total income, but the gains spread thinly while losses hit particular people.**
+**Trade raises total income, but its gains can spread thinly while losses hit particular people.**
 
-## Mechanism
+## Cheap shirts and a closed factory
 
-Large economies make much of what they use, so their total gain is modest compared with small ones. Cheap imports matter to shoppers who buy many goods. A gain for the whole does not mean losers were compensated.
+Cheaper imported shirts save many households a little. A local shirt factory closes and its workers lose jobs. The total savings can exceed the loss, yet the losers are easy to see and may receive no compensation.
 
-## Worked example
+## Size and spending change the stakes
 
-A factory closes in one town while millions save a few coins on clothes. The savings are larger in total but invisible.
+A small economy usually relies more on imports, so cutting all trade would hurt it more than a very large one. Lower goods prices can matter especially to households that spend much of their budget on goods. How strongly gains favour poorer households is disputed.
 
-## Where it stops
-
-Estimates of the total gain depend on models. Whether poorer households benefit more is disputed.
+Estimates of the total gain depend on economic models. When opening trade, ask which households save, which places lose work and whether there is a real way to help those losers.

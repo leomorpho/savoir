@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "If you are comfortable with risk you can afford it.",
-  "animation_todo": "Set deadline, income and temperament. The learner drops the market and sees who must sell.",
-  "exercises": [
-    {
-      "id": "economics_risk_capacity-calm-deadline",
-      "type": "qa",
-      "q": "Someone welcomes market swings but needs their invested money for an essential payment in six months. Why does their confidence give an incomplete picture of suitable risk?",
-      "a": "They may be willing to bear losses without being financially able to bear them. A fixed payment can force a sale before any recovery.",
-      "why": "Tolerance concerns willingness. Capacity concerns consequences. Confidence cannot change the payment date or ensure the investment will be worth enough when it arrives."
-    },
-    {
-      "id": "economics_risk_capacity-retirement-age",
-      "type": "qa",
-      "q": "Two households need the same amount for tuition next year and have identical savings. One signs a contract that will cover the tuition from guaranteed income. How does this change the risk each can afford in its savings?",
-      "a": "The household with the contract no longer depends on selling investments to pay tuition. That gives it more room to absorb a loss, assuming the same other obligations.",
-      "why": "Risk capacity depends on which bills the investments must cover. A dependable outside payment can change that capacity even when the account balance and the spending deadline stay the same."
-    },
-    {
-      "id": "economics_risk_capacity-ample-cushion",
-      "type": "qa",
-      "q": "A household could afford a large investment loss but repeatedly sells during market falls. Why is its strong financial position insufficient to make an aggressive strategy workable?",
-      "a": "Its capacity is high, but its tolerance may be low. A strategy that provokes repeated abandonment can fail in practice despite being financially affordable.",
-      "why": "Ability and willingness impose separate constraints. Assessing both helps distinguish a financial shortfall from a mismatch between the strategy and the investor’s likely behavior."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "If you are comfortable with risk you can afford it.",
+ "animation_todo": "A savings path with a tuition bill marked on a calendar. Drag the bill closer and watch whether a price dip forces a sale.",
+ "exercises": [
+  {
+   "id": "economics_risk_capacity-calm-deadline",
+   "type": "mcq",
+   "q": "Someone is relaxed about price swings but needs invested money for essential tuition in six months. What matters most for suitable risk?",
+   "options": [
+    "Their calm means they can safely wait beyond the tuition date",
+    "A six-month horizon guarantees shares will recover after a fall",
+    "A fall could force a sale before the tuition is due, despite their calm",
+    "Their comfort with swings shows the loss would have no real effect"
+   ],
+   "answer": 2,
+   "why": "Willingness to bear a loss does not make the money unnecessary when the bill arrives. Tolerance concerns willingness. Capacity concerns consequences. Confidence cannot change the payment date or ensure the investment will be worth enough when it arrives."
+  },
+  {
+   "id": "economics_risk_capacity-retirement-age",
+   "type": "qa",
+   "q": "Two households need the same amount for tuition next year and have identical savings. One signs a contract that will cover the tuition from guaranteed income. How does this change the risk each can afford in its savings?",
+   "a": "The household with the contract no longer depends on selling investments to pay tuition. That gives it more room to absorb a loss, assuming the same other obligations.",
+   "why": "Risk capacity depends on which bills the investments must cover. A dependable outside payment can change that capacity even when the account balance and the spending deadline stay the same."
+  },
+  {
+   "id": "economics_risk_capacity-ample-cushion",
+   "type": "find_error",
+   "q": "A household can afford a large loss but sells whenever prices fall. One step is wrong. Which?",
+   "steps": [
+    "The household’s financial strength proves an aggressive strategy will work for it.",
+    "Their finances may give them a high capacity to bear the loss.",
+    "Repeated panic selling shows a tolerance problem the plan should address."
+   ],
+   "wrong": 0,
+   "why": "A plan must be affordable and something the household can actually follow. Ability and willingness impose separate constraints. Assessing both helps distinguish a financial shortfall from a mismatch between the strategy and the investor’s likely behavior."
+  },
+  {
+   "id": "economics_risk_capacity-new-contract",
+   "type": "qa",
+   "q": "A guaranteed contract will now pay next year’s tuition. How can this change the risk a household can afford in its other savings?",
+   "a": "It no longer needs those savings for that bill, so it may have more capacity for losses, if other obligations and the contract remain dependable.",
+   "why": "Capacity depends on what the money must do, not the account balance alone."
+  }
+ ]
 }

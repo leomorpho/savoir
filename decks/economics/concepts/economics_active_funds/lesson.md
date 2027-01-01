@@ -2,14 +2,14 @@
 
 **Active investors together hold the market, so after higher costs they trail it on average.** Some beat it, but skill is hard to see.
 
-## Mechanism
+## One beats another
 
-One manager's gain is another's loss. With thousands of funds, long winning streaks occur by chance. A tilt toward cheap, profitable or small firms can look like skill. Someone still has to research prices.
+Imagine a market owned by index funds and stock pickers. When one picker beats the market, other active holdings must lag enough to balance it. Higher fees come out of their combined returns. More cleverness changes who wins, not the group’s gross share of the market.
 
-## Worked example
+## A streak can be luck
 
-A fund beats the market while holding more cheap, profitable firms. Its exposures may explain it.
+With thousands of funds, one can win several years in a row by chance. A fund may also outperform because it holds more cheap or highly profitable firms. Those tilts can reflect risk, mispricing or a lucky search, and may vanish after costs.
 
-## Where it stops
+## Why anyone still researches
 
-Factor premiums can reflect risk, mispricing or lucky searching, and can disappear after costs.
+If nobody studied companies, prices could miss information and offer opportunities. Before paying for a fund, compare results after fees with a fair benchmark and ask whether luck or known exposures explain them.

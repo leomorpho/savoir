@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "Any export industry can do for a poor economy what factories once did.",
-  "animation_todo": "Choose a factory or a software sector and set automation and market access. The learner sees how many jobs each creates.",
-  "exercises": [
-    {
-      "id": "economics_factories_deindustrialisation-escalator",
-      "type": "qa",
-      "q": "A poor country's people cannot afford to buy much. Why could a shoe factory there still grow to employ thousands, when a chain of hair salons would find it much harder?",
-      "a": "The factory can sell abroad, so it is not limited by what local people can spend. A haircut has to be sold where it is made.",
-      "why": "Manufacturing also takes workers with little schooling and tends to become more productive over time. Together these made it a route out of poverty that few services can match."
-    },
-    {
-      "id": "economics_factories_deindustrialisation-shorter-ladder",
-      "type": "qa",
-      "q": "Factory jobs in many developing countries have started shrinking while those countries are still fairly poor. What might cause that, when rich countries got much further first?",
-      "a": "Modern factories need fewer workers for the same output, and China and a few other big exporters already supply much of the world. A newcomer has less room to expand and hire.",
-      "why": "Jobs in factories fall in every country eventually, as spending moves to services. The new thing is how early it happens. The share of blame between technology and trade is hard to separate."
-    },
-    {
-      "id": "economics_factories_deindustrialisation-software-hope",
-      "type": "qa",
-      "q": "A government says software exports will do for its economy what textile mills once did for others. What is the main reason for doubt?",
-      "a": "Software can bring in a lot of money while hiring relatively few, mostly well educated people. Mills could absorb huge numbers with little schooling.",
-      "why": "Some economists think tradable services could still carry much of the load, through their spending and spread of skills. It is an open question, since the large countries that got rich in the past mostly went through factories first."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "Any export industry can do for a poor economy what factories once did.",
+ "animation_todo": "Export buyers, a factory gate and a software office beside local job seekers. One setting: the export industry. The gate or office admits a different crowd for the same earnings.",
+ "exercises": [
+  {
+   "id": "economics_factories_deindustrialisation-escalator",
+   "type": "qa",
+   "q": "A poor country's people cannot afford to buy much. Why could a shoe factory there still grow to employ thousands, when a chain of hair salons would find it much harder?",
+   "a": "The factory can sell abroad, so it is not limited by what local people can spend. A haircut has to be sold where it is made.",
+   "why": "Manufacturing also takes workers with little schooling and tends to become more productive over time. Together these made it a route out of poverty that few services can match."
+  },
+  {
+   "id": "economics_factories_deindustrialisation-shorter-ladder",
+   "type": "qa",
+   "q": "Factory jobs in many developing countries have started shrinking while those countries are still fairly poor. What might cause that, when rich countries got much further first?",
+   "a": "Modern factories need fewer workers for the same output, and China and a few other big exporters already supply much of the world. A newcomer has less room to expand and hire.",
+   "why": "Jobs in factories fall in every country eventually, as spending moves to services. The new thing is how early it happens. The share of blame between technology and trade is hard to separate."
+  },
+  {
+   "id": "economics_factories_deindustrialisation-software-hope",
+   "type": "mcq",
+   "q": "A country wants an export industry that can absorb many workers with little schooling. Why might software alone fall short?",
+   "options": [
+    "Software cannot be sold to customers in other countries",
+    "Its foreign earnings leave local spending completely unchanged",
+    "Factory goods cannot be sold to buyers outside the country",
+    "It can earn much while hiring relatively few such workers"
+   ],
+   "answer": 3,
+   "why": "The need is broad employment, not only foreign earnings."
+  },
+  {
+   "id": "economics_factories_deindustrialisation-shoe-plant",
+   "type": "find_error",
+   "q": "Someone compares a shoe factory with hair salons. Which step goes wrong?",
+   "steps": [
+    "Local people have limited money to spend.",
+    "A factory that sells abroad can grow beyond that local limit.",
+    "Hair salons can therefore export haircuts just as easily as shoes."
+   ],
+   "wrong": 2,
+   "why": "Most haircuts must be supplied where the customer is, unlike shoes shipped abroad."
+  }
+ ]
 }

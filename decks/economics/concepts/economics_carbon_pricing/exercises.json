@@ -1,28 +1,46 @@
 {
   "format": "text/1",
   "mistake": "Requiring the same cut from everyone is the cheapest way to reduce emissions.",
-  "animation_todo": "Give factories different cutting costs and set one price or one quota. The learner compares total cost and sees the effect of a rebate.",
+  "animation_todo": "Two factories drawn as cost-of-cutting curves under one price line. One setting raises the price, and each factory cuts until its next tonne costs that much.",
   "exercises": [
     {
       "id": "economics_carbon_pricing-cheapest-cut",
-      "type": "qa",
-      "q": "A rule orders every factory to cut pollution by the same amount. Why might a price on each tonne get the same total cut more cheaply?",
-      "a": "Factories that can cut easily do a lot to avoid paying, and those for which cutting is very costly pay instead. The effort goes where it is cheapest.",
-      "why": "A price does not say how much total pollution will fall, unless it comes as a cap with tradable permits. It can also hit poorer households hard without rebates."
+      "type": "mcq",
+      "q": "A rule orders every factory to cut pollution by the same amount. Why may a price per tonne achieve the same total more cheaply?",
+      "options": [
+        "A price forces every factory to make exactly the same cut",
+        "Pollution falls to zero once there is any charge at all",
+        "Factories with cheap cuts do more, while costly ones pay instead",
+        "Factories with costly cuts must close so others can grow"
+      ],
+      "answer": 2,
+      "why": "Effort goes where it is cheapest. A tax alone does not fix total pollution, and costs can hit poorer households."
     },
     {
       "id": "economics_carbon_pricing-rebate-backlash",
-      "type": "qa",
-      "q": "A government taxes fuel to cut emissions and sends the money back to households. Why might voters still turn against it?",
-      "a": "The extra cost at the pump is seen every week, while the rebate can be easy to miss. The climate benefit is spread worldwide and arrives much later.",
-      "why": "Canada scrapped its consumer charge despite rebates. How much this reflects poor communication, real hardship or distrust of government is open to argument."
+      "type": "find_error",
+      "q": "A government expects support because it returns a fuel tax to households. One step is wrong. Which?",
+      "steps": [
+        "Fuel costs more at the pump, which people see often.",
+        "A rebate reaches households later or less visibly.",
+        "So returning the money ensures voters will see themselves as no worse off."
+      ],
+      "wrong": 2,
+      "why": "Visible costs and diffuse benefits make pricing politically fragile. Canada scrapped its consumer charge despite rebates."
     },
     {
       "id": "economics_carbon_pricing-future-weight",
       "type": "qa",
-      "q": "Two experts agree on the science of climate change but name very different prices for a tonne of carbon. What judgment could explain the gap?",
-      "a": "How much a harm far in the future counts compared with one today. Giving distant damage more weight makes today's emissions look far more costly.",
-      "why": "This is partly an ethical choice about people not yet born, and partly about money and risk. Estimates of the damage itself also differ."
+      "q": "Two experts agree on climate science but name very different prices for a tonne of carbon. What judgement could explain the gap?",
+      "a": "How much a harm far in the future counts compared with one today. Greater weight on future damage gives a higher price.",
+      "why": "This is partly ethics about people not yet born and partly money and risk. Damage estimates also differ."
+    },
+    {
+      "id": "economics_carbon_pricing-cap-or-tax",
+      "type": "qa",
+      "q": "A government wants certainty about total emissions rather than the price firms pay. Which design fits, and what is uncertain?",
+      "a": "A cap with tradable permits fixes the total. The price of a permit may then move.",
+      "why": "A tax does the reverse, setting the price while the total can vary."
     }
   ]
 }

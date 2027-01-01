@@ -1,15 +1,15 @@
 # Measurement choices
 
-**Inequality trends depend on what income is counted and compared.**
+**Inequality trends depend on what income is counted and what is compared.**
 
-## Mechanism
+## Gaps force choices
 
-Tax records miss some income and public services. Choices about sharing these change the result. Comparing average output with median pay mixes growth with distribution, and price indexes matter. Bargaining power affects pay beyond productivity.
+Suppose a state builds roads that no household receives a bill for. A researcher must decide who benefits. Splitting the value equally raises poorer households’ incomes a lot in relative terms. Splitting it in proportion to income leaves the ratios unchanged. Tax records also miss some income, so two honest estimates can differ.
 
-## Worked example
+## Average is not the middle
 
-Output per hour and the pay bill rise while the middle worker gets little, because raises go to the top.
+In a firm of five, one top earner gets a huge raise and four others get none. Average pay rises, but the middle worker gains nothing. A chart that sets average output against median pay therefore mixes growth with how it is shared. The price index used to adjust for inflation also matters.
 
-## Where it stops
+## A gap does not break the link
 
-Different measures can both be honest. Faster productivity still tends to lift pay year to year.
+Faster productivity growth still tends to lift pay over short spans, while weaker bargaining power can pull the other way. Before drawing a conclusion from one chart, ask what it counts, who it compares and which prices it uses.

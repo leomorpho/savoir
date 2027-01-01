@@ -2,14 +2,16 @@
 
 **Technology need not shrink total work, but it can hurt particular workers for a long time.**
 
-## Mechanism
+## New work, different people
 
-New work appears, often for others, elsewhere and later. Workers can keep jobs yet earn less, and fewer young people enter. Higher productivity does not mean more jobs for beginners.
+Imagine a firm installs a machine that packs boxes, and twenty packers are no longer needed. Cheaper delivery may create new jobs later, perhaps in another town and needing other skills. The total can recover while a packer never moves into the new work.
 
-## Worked example
+## Losses without a sacking
 
-A tool helps newcomers most, but firms may hire fewer of them.
+A worker can also keep a job and earn less than before. A firm can hire fewer beginners without firing anyone, which closes a route into the trade.
 
-## Where it stops
+## A helpful tool can still cut hiring
 
-Early AI effects are descriptive and unsettled. Past patterns are not guarantees.
+Suppose an AI tool lets a new clerk handle twice as many forms. That raises output per person. If customers do not want many more forms handled, the firm may need fewer new clerks. Higher productivity and more beginner jobs are different things.
+
+Early evidence on AI and hiring is descriptive and unsettled, and past patterns do not guarantee the next one. When judging a change, follow the affected people and new entrants, not only the total.

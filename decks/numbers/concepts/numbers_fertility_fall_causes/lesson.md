@@ -1,11 +1,17 @@
 # Timing tests a causal story
 
-**A proposed cause must come before its effect and fit places where it was absent.** Large social changes, such as the fall in birth rates, usually have several causes, not one switch.
+**A cause must be present before its effect.** To test a single-cause story, check the timing and whether the same change happened without that cause.
 
-## How it works
+## The line was already falling
 
-Birth rates fell where **child deaths** fell (parents no longer need extra births to be sure some children survive), girls went to school, contraception spread, children became costlier and small families became normal. They fell widely, including in many countries that are not rich, so wealth is not required. To test a single-cause story, ask: was the change already under way before the cause appeared? Did it happen where the cause was absent? China's births fell steeply before the one-child rule. Europe's murder rate fell for centuries before modern police.
+Suppose birth rates fall for years, then a government introduces a family limit. The limit cannot explain the earlier fall, although it may affect what happens later. China's births fell steeply before its one-child rule.
 
-## A case
+Europe's murder rate also fell for centuries before modern police. Police may still reduce crime, but they cannot explain changes before they existed.
 
-A village programme offering contraception at the door cut births by about a sixth compared with neighbours. That shows access matters, but the whole national fall was far bigger, so other changes mattered too.
+## Several roads to smaller families
+
+Birth rates fell where child deaths fell, girls went to school, contraception spread, children became costlier and small families became normal. Falls in many places that were not rich show that wealth is not required.
+
+In one village programme, contraception offered at the door cut births by about a sixth compared with neighbouring villages. Access mattered, but the whole national fall was far larger.
+
+Before crediting a policy, compare the trend before it, after it and in places without it. A real effect can explain only part of the change.

@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "A single published figure measures a fact of nature that does not depend on the cut-off.",
- "animation_todo": "Settlements of different sizes on a map. Move the urban threshold and watch the national urban share jump.",
+ "animation_todo": "A map of houses at different distances from water, some with unreliable taps. One setting moves the pass mark up the service ladder and changes which houses light up as served.",
  "exercises": [
   {
    "id": "numbers_urban_definition_compare",
@@ -26,10 +26,28 @@
   },
   {
    "id": "numbers_urban_definition_density",
-   "type": "qa",
-   "q": "A rule that calls every dense cluster a town makes countries comparable. What might it misdescribe?",
-   "a": "A packed farming settlement whose work and services are those of a village.",
-   "why": "Density captures closeness, not how people make a living."
+   "type": "mcq",
+   "q": "A rule calls every dense cluster of homes urban. What is its main limit when planning jobs and services?",
+   "options": [
+    "It cannot be applied the same way in two countries",
+    "It must leave out every settlement with a small population",
+    "It counts the services of a place but misses its crowding",
+    "It may include farming settlements with few town services"
+   ],
+   "answer": 3,
+   "why": "Density captures closeness. It does not show how people earn a living or which services they can reach."
+  },
+  {
+   "id": "numbers_urban_definition_error",
+   "type": "find_error",
+   "q": "A planner compares water access in two towns. One step is wrong. Which?",
+   "steps": [
+    "Town A counts homes with a protected source nearby. Town B requires safe water at home.",
+    "Town A's higher figure therefore shows that its homes have better service.",
+    "The planner then decides where to send repair crews."
+   ],
+   "wrong": 1,
+   "why": "Town A uses an easier pass mark. Recount both with one definition before comparing them."
   }
  ]
 }

@@ -1,11 +1,19 @@
 # Slow harm and net trade
 
-**Heat and cold mostly kill by worsening other illness, so their toll shows only in statistics.** A net figure can hide that different places gain and lose.
+**Heat and cold mostly kill by making other illness worse, so their toll appears in statistics more than on certificates.** A world net figure can hide places that lose.
 
-## How it works
+## What a certificate misses
 
-Heat worsens heart, lung and kidney trouble, which is what certificates record. Today most temperature-linked deaths are from cold, largely moderately chilly days, because there are many of them. Warming lowers some cold deaths and adds heat deaths, with poor, hot places projected to lose most, so a lower global net need not mean safety anywhere in particular.
+Picture a severe heatwave. A person with heart trouble dies, and the certificate names the heart. Looking only for the word "heat" misses that death. Comparing deaths with the number normally expected can reveal the extra toll. Lung and kidney trouble can worsen too.
 
-## A case
+## Ordinary cold adds up
 
-A severe heatwave leaves few certificates mentioning heat, though thousands more people may have died than expected.
+Today most temperature-linked deaths are from cold, largely from moderately chilly days. Each adds a small risk, and there are many of them.
+
+## Gains and losses
+
+Warming lowers some cold deaths and adds heat deaths. Poor, hot places are projected to lose most. A lower net total across the world would not make those places safer.
+
+## For a local plan
+
+Do not choose from the global net alone. Check excess deaths, the local mix of heat and cold, and who has poor protection. Watch mild cold as well as famous extreme days.

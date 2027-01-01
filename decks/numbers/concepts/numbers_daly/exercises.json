@@ -1,14 +1,20 @@
 {
  "format": "text/1",
  "mistake": "Ranking health problems by deaths shows what matters most, and the weights in DALYs are measurements.",
- "animation_todo": "Bars of deaths and of lost healthy years side by side. Change the age at death and the weight and watch ranks swap.",
+ "animation_todo": "Stacks of death years and years with illness. One setting changes a condition's disability weight, changing only its illness stack and possibly its total rank.",
  "exercises": [
   {
    "id": "numbers_daly_back",
-   "type": "qa",
-   "q": "Back pain kills almost no one yet ranks among major health problems. What must be counted besides deaths?",
-   "a": "Years lived in poor health, each as a fraction of a lost healthy year.",
-   "why": "Common, long-lasting problems add up."
+   "type": "mcq",
+   "q": "Back pain causes very few deaths but ranks high in DALYs. What explains this?",
+   "options": [
+    "Each long-lasting case counts as one early death after a year",
+    "Partial years of poor health add up across many people",
+    "Its weight is set higher because it is common among workers",
+    "Deaths from other causes are shared out among its sufferers"
+   ],
+   "answer": 1,
+   "why": "DALYs count time lived in poor health as well as time lost by death. A common condition can accumulate many partial years."
   },
   {
    "id": "numbers_daly_newborn",
@@ -23,6 +29,18 @@
    "q": "Why might a blind person object to the DALY weight for blindness?",
    "a": "Those living with a condition often rate it less badly than outsiders do.",
    "why": "The weight is a survey-based judgement."
+  },
+  {
+   "id": "numbers_daly_error",
+   "type": "find_error",
+   "q": "A health planner reads a DALY table. One step is wrong. Which?",
+   "steps": [
+    "The table counts time lost through early death and poor health.",
+    "It assigns a weight to each condition using judgments of severity.",
+    "So the weights are neutral physical facts that no patient could dispute."
+   ],
+   "wrong": 2,
+   "why": "Disability weights depend on judgments and whose experience is considered."
   }
  ]
 }

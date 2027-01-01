@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "Sensitivity of 3 degrees means the world will be 3 degrees warmer in 2100.",
- "animation_todo": "A CO2 lever and a temperature that creeps to its long-run value, with feedbacks switched on one at a time.",
+ "animation_todo": "A globe with an ice cap and a thermometer after CO2 has doubled. One slider moves through the centuries: the ice edge retreats, vapour thickens and the temperature climbs well past its first step.",
  "exercises": [
   {
    "id": "numbers_climate_sensitivity_feedback",
@@ -19,10 +19,28 @@
   },
   {
    "id": "numbers_climate_sensitivity_2100",
-   "type": "qa",
-   "q": "Someone reads sensitivity is about 3 °C and concludes 2100 will be 3 °C warmer. What is wrong?",
-   "a": "It is a long-run figure for a doubling, and 2100 depends on emissions.",
-   "why": "Scenario and time matter."
+   "type": "mcq",
+   "q": "A report gives a sensitivity of about 3 °C. A reader concludes that 2100 will be 3 °C warmer. What is the best correction?",
+   "options": [
+    "Sensitivity is the direct effect of CO2 before any feedbacks",
+    "It gives the warming of land alone in the year of the doubling",
+    "It applies to past ice ages and not to future gases",
+    "It describes long-run warming for a doubling, and 2100 depends on emissions"
+   ],
+   "answer": 3,
+   "why": "Sensitivity is not tied to a date or to a particular emissions path."
+  },
+  {
+   "id": "numbers_climate_sensitivity_fe",
+   "type": "find_error",
+   "q": "Someone explains warming from doubled CO2. Which step is wrong?",
+   "steps": [
+    "The extra CO2 warms the planet directly.",
+    "Warming shrinks ice and adds water vapour to the air.",
+    "Those changes cancel much of the warming, so the total is below the direct effect."
+   ],
+   "wrong": 2,
+   "why": "Less reflective ice and more water vapour add heat, so feedbacks amplify the warming."
   }
  ]
 }

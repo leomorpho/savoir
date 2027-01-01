@@ -1,11 +1,15 @@
 # Where to put the emissions
 
-**A chart of emissions depends on whether electricity counts at the power station or at its user.** Some sources are also easy to miss, such as cement chemistry and contrails.
+**The largest sector on an emissions chart depends on how electricity is assigned.** Its emissions can be counted at the power station or passed to the places that use the power.
 
-## How it works
+## The same smoke, two charts
 
-Electricity and heat are the largest direct source, about a third. Allocate that power to users and industry comes first. Part of cement's CO2 comes out of the raw material. Aircraft at altitude leave **contrails**, thin clouds that trap heat, plus nitrogen oxides, so flying warms more than its CO2 alone. Flying is concentrated among few people.
+Picture a power station feeding a factory. One chart files the smoke under electricity and heat, the largest direct source at about a third. Another gives it to the factory. Then industry comes first, although nothing in the air changed.
 
-## A case
+## Sources outside the fuel
 
-Two charts from the same year show different biggest sectors. One counts power at the station, one passes it on to whoever used it.
+Part of cement's CO2 comes out of the raw material, so clean power cannot remove it. Jets high up also leave **contrails**, thin clouds that trap heat, and release nitrogen oxides. Flying therefore warms more than its CO2 alone. Flying is also concentrated among few people.
+
+## Before picking a target
+
+Check where electricity is placed. A plan aimed at power stations changes the supply. A plan aimed at buildings or industry can also reduce how much power is needed. For cement and aviation, look beyond fuel CO2.

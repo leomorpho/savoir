@@ -1,19 +1,21 @@
 # Mortgage design
 
-A home loan decides who carries rate risk. **Floating loans pass rate changes to households quickly. Long fixed loans shield the borrower and leave the risk with whoever holds the loan.**
+**A floating loan passes rate changes to the household. A fixed loan shields it and leaves the risk with the holder of the loan.**
 
 ## Who feels a rise
 
-![A $100 loan, interest only, while market rates jump in year three. Change whether the loan is floating or fixed.](lab:who)
+Take a $100 loan paying interest only. Market rates jump in year three. Compare what the borrower pays with each type of loan.
 
-With floating loans, spending slows sooner, more so where debts are large compared with income. With fixed loans, mainly new borrowers feel it.
+![A five-year rate diagram compares household payments with the lender’s funding cost on a $100 interest-only loan. Market rates jump in year three. Change whether the loan is floating or fixed.](lab:who)
 
-## The lock-in
+With a floating loan the payment follows the market, so there is less left to spend. This bites sooner where debts are large relative to income. With a fixed loan the payment stays, so mainly new borrowers feel the rise.
 
-A fixed loan is valuable to keep when rates are higher.
+## Why owners stay put
 
-![An owner with a cheap fixed loan stays or moves after rates rise. Change which the owner does.](lab:lock)
+A cheap fixed loan becomes worth keeping when rates rise.
 
-Moving means borrowing again at today's rate, so some people stay, and fewer homes reach the market. A loan that can move with its owner eases this.
+![An owner with a cheap fixed loan stays or moves after rates rise. Change which the owner does. Compare the payment trace with the new loan rate and watch the loan card at the two homes.](lab:lock)
 
-The risk does not vanish. The holder of a low fixed loan loses value as rates rise.
+Moving means borrowing again at today’s rate, so some owners stay and fewer homes reach the market. A loan that can move with its owner eases this.
+
+The risk has not vanished: a loan paying an old low rate is worth less to its holder. Before calling a fixed loan safe, ask who holds it and how they fund it.

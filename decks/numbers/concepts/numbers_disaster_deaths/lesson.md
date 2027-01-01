@@ -1,11 +1,17 @@
 # Hazard is not disaster
 
-**Whether a hazard becomes a mass killing depends largely on warning and escape, while money losses follow property in harm's way.** The two can move in opposite directions.
+**A powerful hazard becomes a disaster according to who is exposed and whether they can escape.** Deaths and money losses can move in opposite directions.
 
-## How it works
+## Same storm, different outcome
 
-Deaths from natural disasters per person fell enormously over a century, helped by warnings, shelters and relief. Economic losses keep rising, mainly because more and costlier property sits on coasts and flood plains. A higher damage record alone does not show storms grew stronger. Early twentieth-century floods and droughts often became famines.
+Imagine two similar cyclones reaching a coast. Before one, warnings spread and people walk to shelters. Before the other, they stay in weak homes. The winds may match while deaths differ sharply.
 
-## A case
+Over a century, deaths per person from natural disasters fell enormously, helped by warnings, shelters and relief. In the early twentieth century, floods and droughts often became famines.
 
-A cyclone-prone country cut deaths dramatically through warnings, volunteers and shelters, while storms kept coming.
+## More in harm's way
+
+Now add expensive homes and businesses along the coast. A storm can destroy more property than an older storm of similar strength. Damage records have risen mainly with the amount and value of exposed property. They do not alone prove storms became stronger.
+
+## Choose the response
+
+To save lives, ask who receives warnings and can reach safety. To reduce money losses, examine what is being built where water and wind strike. One success does not guarantee the other.

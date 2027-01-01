@@ -1,15 +1,15 @@
 # Pensions as a relay
 
-**Most state pensions pay today's retirees from today's workers**, not from a personal pot.
+**Most state pensions pay today's retirees from today's workers, not from a personal pot.**
 
-## Mechanism
+## The relay
 
-With fewer workers per retiree, something must give: retirement age, pension size, contributions or worker numbers. Funded savings shift risk to individuals but still buy goods made by future workers.
+A worker pays in for thirty years. Much of that money has already gone to people who are retired. The worker's pension will depend on those paying in later. Some systems have a buffer fund, but it does not replace this flow.
 
-## Worked example
+## Fewer hands, same promises
 
-A minister promises to keep age, pensions and contributions unchanged while workers shrink. Only more workers, faster productivity or borrowing can fill the gap.
+If workers fall relative to retirees, something must change: pension age, pension size, contributions or the number of workers. Migration and more older people or women in jobs can help. Faster productivity may ease the strain but cannot be ordered. Borrowing only delays the choice.
 
-## Where it stops
+## Saving does not escape ageing
 
-Buffer funds help, but do not replace the flow. Growth cannot be ordered.
+Funds buy claims on goods that future workers make. If few people work, the output may be smaller and returns may suffer. Funding also shifts more market and lifespan risk onto each saver.

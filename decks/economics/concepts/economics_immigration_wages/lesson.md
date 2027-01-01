@@ -2,14 +2,14 @@
 
 **Newcomers add demand as well as labour, so average wage effects are usually small, though some groups lose.**
 
-## Mechanism
+## Workers are customers too
 
-They rent, shop and prompt investment. Closest substitutes, often earlier immigrants, face more pressure. Fiscal effects depend on age and work.
+Suppose 10,000 people move to a city and look for work. More job seekers would push pay down if nothing else changed. But they also rent flats, buy food and use services. Firms invest to serve them and hire more, so demand for workers rises alongside supply.
 
-## Worked example
+## Who competes most closely
 
-A city's workforce jumps and local spending jumps too.
+An average can hide a loser. A cook who arrived five years ago may have similar skills and language limits to a new cook. They chase the same jobs, so the earlier arrival can see weaker pay while a local moves into work that relies on fluency. Workers without a school-leaving certificate are also more exposed.
 
-## Where it stops
+## What an average leaves out
 
-Evidence on particular episodes is debated, and housing or services can strain in the short run.
+Housing and public services can strain in the short run. The effect on public money depends largely on newcomers’ ages and whether they work. Evidence on particular episodes is still debated. Ask who competes, over what period, and with what effect on rents and services.

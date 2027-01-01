@@ -2,14 +2,14 @@
 
 **High health spending can come mainly from high prices and administration, not from more care.**
 
-## Mechanism
+## Same visits, bigger bill
 
-Patients cannot shop in an emergency, often lack knowledge and are insured. Every system limits use somehow: price, waiting or rules.
+Two countries have similar numbers of doctor visits. One pays much more for each drug, procedure and hospital stay, with heavier paperwork. Telling patients to visit less would miss much of the gap.
 
-## Worked example
+## Why shopping is hard
 
-A country pays far more per visit yet has no more visits, so telling patients to use less would miss the gap.
+A person rushed to hospital cannot compare sellers, may not know what treatment is needed and often has insurance paying much of the bill. Planned care is easier to shop for.
 
-## Where it stops
+## Every system sets limits
 
-Planned care is easier to shop for. Lower prices mean lower income for someone, so reform is contested.
+A hospital budget may mean no bill at the desk but longer waiting. Charges limit use too and tend to weigh most on poorer people. Lowering prices can cut someone's income, so reform is contested. Ask which limit a system uses and who bears it.

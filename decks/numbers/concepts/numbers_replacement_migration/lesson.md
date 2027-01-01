@@ -1,11 +1,17 @@
 # Migration and age
 
-**Migration can hold a population's size, but it cannot cheaply hold its age mix, because migrants grow old too.** Keeping a fixed number of workers per retiree needs ever larger waves.
+**Migration can offset population loss, but cannot cheaply freeze an age mix.** New arrivals age too, so keeping a fixed ratio of workers to older people can require ever larger inflows.
 
-## How it works
+## Filling a gap differs from staying young
 
-Filling the gap between deaths and births keeps the total steady. Keeping the **ratio** of working-age to old people requires offsetting everyone who ages, including earlier arrivals, so each wave must be larger than the last. A very young country would need implausibly large numbers to preserve its unusual balance. Migration can still help, especially for particular jobs, but it cannot stop ageing by itself.
+Suppose deaths outnumber births. Migration can fill that gap and keep the total population steady. Keeping the same ratio of working-age to old people is harder because both the current population and earlier migrants retire.
 
-## A case
+Each inflow helps today but later adds to the older group. To preserve a fixed ratio, later inflows must offset those new retirees as well.
 
-A UN study found that holding the number of people in a region was a matter of less than a million immigrants a year, while holding the worker-to-retiree ratio needed many times more.
+## The required numbers can be very different
+
+A UN study of one region found that holding its total population needed less than a million immigrants a year, while holding its worker-to-retiree ratio needed many times more.
+
+A very young country starts with an unusually high ratio. Preserving it can require implausibly large inflows.
+
+Migration can still help fill jobs and support a population. Set a clear goal first: total size, particular skills or an age ratio. They are different policy problems.

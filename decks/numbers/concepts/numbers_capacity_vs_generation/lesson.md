@@ -1,19 +1,21 @@
 # A rating is not the energy made
 
-Power and energy are easy to confuse. **A plant's rating is the most it can deliver at once, and what it actually produces over time depends on how often it runs near that rating.** The share it reaches is its capacity factor.
+**Check how long a plant delivers power, not only its maximum rating.** Equal ratings do not mean equal electricity over time.
 
-## A rating is only a ceiling
+## The ceiling and the day
 
-Ratings are in kilowatts (kW), energy in kilowatt-hours (kWh). Assume solar gets 6 full-power hours a day and the steady plant 18. Two plants have the same rating. One runs most of the day. The other depends on sunshine. Guess how much larger the solar rating must be to make the same daily energy, then try it.
+A kilowatt (kW) rating says how fast a plant can deliver. A kilowatt-hour (kWh) measures energy made or used. **Capacity factor** is the share of the maximum possible output reached over time.
 
-![A steady plant and a solar plant, each with a rating bar and the energy it makes over a day. Change the solar rating.](lab:solar)
+In this hypothetical day, solar has less full-power time than a steady plant. Change its rating until their daily totals match.
 
-Matching the daily total still leaves the night empty. When energy arrives matters too.
+![Two power graphs fill through night, morning, midday and evening. Dashed lines mark maximum ratings; filled areas show energy made. Change the solar rating.](lab:solar)
 
-## Batteries need two numbers
+A matching total does not give solar power at night. The hour when energy arrives matters too.
 
-A battery has a **power** rating, how fast it delivers, and an **energy** capacity, how much it holds. It stores energy and makes none. The model starts full and ignores losses.
+## A battery has two limits
 
-![A battery delivers to a town hour by hour. Change how much energy the battery holds and watch whether it lasts.](lab:battery)
+Its **power** says how fast it delivers. Its **energy** says how much it holds. It stores electricity rather than making it.
 
-Energy divided by power gives the hours it can run at full power.
+![A battery tank drains through an outlet to light a town hour by hour. Change its stored energy and watch which hours it covers.](lab:battery)
+
+A battery that delivers quickly may still empty before the evening ends. One with plenty stored may still be too slow for demand. Check both.

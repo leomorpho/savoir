@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "A projection is a single forecast of what will happen, and temperature levelling off ends the effects.",
- "animation_todo": "A fan of warming paths with toggles for current policy or full pledges, and a slower sea-level curve.",
+ "animation_todo": "A coastline cross-section with a temperature curve above it. One year slider runs past the point where the curve flattens, while the water line keeps creeping up the shore.",
  "exercises": [
   {
    "id": "numbers_warming_outlook_two_headlines",
@@ -12,10 +12,16 @@
   },
   {
    "id": "numbers_warming_outlook_old",
-   "type": "qa",
-   "q": "A 2015 forecast was higher than a similar one ten years later. Was the old one badly wrong?",
-   "a": "Not necessarily. Projections say what follows from the policies of their day, and governments have since adopted more, which lowers the figure.",
-   "why": "The conditions differ."
+   "type": "mcq",
+   "q": "A projection made ten years ago was higher than a new one. What should you check before calling the old one wrong?",
+   "options": [
+    "Whether the older report used larger numbers on its charts",
+    "Whether sea level has stopped rising since it was made",
+    "Whether policies assumed then have since changed",
+    "Whether one of the two reports was printed in a warmer year"
+   ],
+   "answer": 2,
+   "why": "A projection follows its assumptions. Newly adopted policies can lower the figure."
   },
   {
    "id": "numbers_warming_outlook_sea",
@@ -23,6 +29,18 @@
    "q": "Temperature stops rising at a projected level in 2100. Why is that not the end of effects?",
    "a": "Slow parts such as the sea keep changing for centuries.",
    "why": "Some systems lag far behind."
+  },
+  {
+   "id": "numbers_warming_outlook_fe",
+   "type": "find_error",
+   "q": "A town plans for the coast. Which step is wrong?",
+   "steps": [
+    "Sea level will stop rising as soon as temperature levels off.",
+    "A projection has temperature levelling off in 2100.",
+    "The sea responds slowly, over centuries."
+   ],
+   "wrong": 0,
+   "why": "A steady temperature does not stop slow parts of the system from changing."
   }
  ]
 }

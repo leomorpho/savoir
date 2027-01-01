@@ -1,15 +1,13 @@
 # Where you work
 
-**The same worker can earn several times more in a richer country**, because tools, management and institutions multiply what skills produce.
+**The same worker can earn much more in a richer country.** Tools, management and institutions change what those skills can produce.
 
-## Mechanism
+## A welder moves
 
-Comparisons of similar workers show large gaps that prices do not explain. Opening the door can also raise training at home, since more people study for work abroad. Very large migration might change the places receiving it, and nothing that large has been observed.
+A welder takes the same skill to a workplace with better machines, organisation, reliable courts and more customers. Pay can rise sharply without any new training. Comparisons of similar workers find large gaps even after allowing for local prices.
 
-## Worked example
+## A move can affect those staying
 
-A welder with no new training moves and earns several times more.
+Higher pay abroad may make training more attractive. More people may study nursing at home, while only some leave. That can offset part of the loss of skilled workers, though it does not happen everywhere.
 
-## Where it stops
-
-Gains are uneven. Some competing workers may lose, and claims about world output rest on models pushed far beyond experience.
+One person's gain does not settle very large migration. Some competing workers may lose, and huge inflows might change the places receiving them. Before projecting a world gain, ask whether workplaces stay as productive at that scale.

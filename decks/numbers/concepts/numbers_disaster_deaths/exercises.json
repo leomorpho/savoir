@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "Rising damage shows storms are stronger, and deaths depend only on the strength of the hazard.",
- "animation_todo": "A storm heading to a coast: build homes or shelters and see damage and deaths change separately.",
+ "animation_todo": "A coast seen from above with one fixed cyclone track. One slider places more costly buildings by the shore, with shelters already in use: the damage bill climbs while people still reach safety.",
  "exercises": [
   {
    "id": "numbers_disaster_deaths_cyclone",
@@ -12,10 +12,16 @@
   },
   {
    "id": "numbers_disaster_deaths_record",
-   "type": "qa",
-   "q": "A storm sets a damage record. Why is that weak proof storms grew stronger?",
-   "a": "Richer coasts hold more costly property to destroy.",
-   "why": "Exposure drives losses."
+   "type": "mcq",
+   "q": "A storm sets a record for property damage. What is the strongest reason not to call it the strongest storm on that evidence alone?",
+   "options": [
+    "Money losses also depend on how much costly property was exposed",
+    "Damage can only happen after warnings have failed",
+    "Deaths and damage always move in opposite directions",
+    "Shelters make buildings harder to destroy"
+   ],
+   "answer": 0,
+   "why": "More valuable buildings in harm's way can raise losses without stronger wind or water."
   },
   {
    "id": "numbers_disaster_deaths_famine",
@@ -23,6 +29,18 @@
    "q": "Why did droughts and floods cause much of the early twentieth century's disaster toll?",
    "a": "Many became famines when relief could not reach people.",
    "why": "Failed harvests kill over months."
+  },
+  {
+   "id": "numbers_disaster_deaths_fe",
+   "type": "find_error",
+   "q": "A planner studies a safer coast. Which step is wrong?",
+   "steps": [
+    "Warnings and shelters help people survive similar cyclones.",
+    "Deaths fall while more costly homes are built on the coast.",
+    "So lower deaths show that property losses must also fall."
+   ],
+   "wrong": 2,
+   "why": "Protecting people and protecting expensive property are different outcomes."
   }
  ]
 }

@@ -1,28 +1,46 @@
 {
   "format": "text/1",
   "mistake": "A sovereign can simply walk away, or debt ratios alone say who is in danger.",
-  "animation_todo": "Set currency, tax capacity and bank holdings. The learner decides to repay or default and sees each cost.",
+  "animation_todo": "A government's bill due to foreign lenders, with home banks holding some bonds. One setting is the share held at home, and choosing to default dents those banks and their lending more.",
   "exercises": [
     {
       "id": "economics_sovereign_default-no-bailiff",
-      "type": "qa",
-      "q": "No court can repossess a country. So why does a government facing a painful bill to foreign lenders usually pay anyway?",
-      "a": "Default carries its own costs. Credit dries up for a time, the country's own banks holding its bonds can be badly damaged, and the economy tends to fall into recession.",
-      "why": "These costs do the work a court would do, though imperfectly. When paying becomes more painful than the fallout, governments do default, and history has many cases."
+      "type": "mcq",
+      "q": "No court can repossess a country. Why does a government facing a painful foreign bill often pay anyway?",
+      "options": [
+        "Default cuts credit, damages home banks and tends to bring recession",
+        "Foreign lenders can take over its land and ports without asking any court",
+        "It can always print the foreign currency it owes, so paying costs nothing",
+        "Its own courts must first approve any payment that the government delays"
+      ],
+      "answer": 0,
+      "why": "These costs do the work a court would do, though imperfectly. When paying hurts more than the fallout, governments do default."
     },
     {
       "id": "economics_sovereign_default-two-debtors",
-      "type": "qa",
-      "q": "A rich country and a poor one owe the same amount relative to the size of their economies. Why might only the poor one be in serious trouble?",
-      "a": "The poor government collects less tax and often owes foreigners in foreign currency. The rich one may borrow at home in its own money, which it can create if pressed.",
-      "why": "Creating money is no free exit, since inflation quietly shortchanges bondholders. But it avoids running out of the currency the debt is written in."
+      "type": "find_error",
+      "q": "An analyst compares two indebted countries. One step is wrong. Which?",
+      "steps": [
+        "Both owe the same amount relative to the size of their economies.",
+        "One collects little tax and owes a foreign currency.",
+        "Since the ratios match, both are equally likely to run short of money."
+      ],
+      "wrong": 2,
+      "why": "Tax capacity and the currency of the debt matter. A country that borrows in its own money can create it if pressed, though inflation can follow."
     },
     {
       "id": "economics_sovereign_default-holdout",
       "type": "qa",
-      "q": "A government offers its lenders new bonds worth less, and most accept. Why might one fund refuse, and why does that trouble everyone else?",
-      "a": "It can sue for full payment and hope to be paid to go away. If that works, others wonder why they accepted a loss, so future deals get slower and harder.",
-      "why": "Holdouts argue that they are only enforcing the contract, and that the threat of lawsuits keeps governments honest. In Argentina's case a court fight ended in a large payment to them."
+      "q": "A government offers lenders bonds worth less and most accept. Why could one fund that refuses make later deals harder?",
+      "a": "If the refuser is paid in full after suing, others may wonder why they accepted a loss and refuse next time.",
+      "why": "Holdouts say they only enforce the contract and keep governments honest. In Argentina's case a court fight ended in a large payment to them."
+    },
+    {
+      "id": "economics_sovereign_default-bank-link",
+      "type": "qa",
+      "q": "A government plans to default while its own banks hold many of its bonds. What should it examine first?",
+      "a": "How large the bank losses would be, since failing banks could turn the default into a deeper recession.",
+      "why": "Domestic holdings make default more costly at home, which affects the choice to restructure and how."
     }
   ]
 }

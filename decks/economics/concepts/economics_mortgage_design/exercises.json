@@ -9,7 +9,7 @@
    "q": "Market rates move sharply, up or down. Which loan and which lender funding give the household the payment it wants without the lender losing money in any year?",
    "a": "If rates rise, a fixed loan funded with long fixed money. If rates fall, a floating loan funded with short money, so both sides reprice together.",
    "why": "Whoever holds a fixed side carries the rate change. The lender is safest when what it earns and what it pays reprice together.",
-   "see": "A loan runs for five years as market rates jump or drop. Change whether the loan is floating or fixed and whether the lender borrows short or long. Watch what the household pays and what the lender keeps each year."
+   "see": "A five-year rate diagram compares what the household pays with what the lender pays for funding. Change whether the loan is floating or fixed and whether the lender borrows short or long. The gap shows a gain or loss for the lender; yearly amounts appear below as market rates jump or drop."
   },
   {
    "id": "economics_mortgage_design_move",
@@ -18,7 +18,7 @@
    "q": "An owner with a fixed home loan must move after market rates have changed. When should they carry the loan along, and when should they repay and borrow again?",
    "a": "Carry it when new loans cost more than the old rate. Repay and borrow again when new loans are cheaper.",
    "why": "The old rate travels only if the loan does. Its worth depends on how it compares with current rates.",
-   "see": "An owner with a fixed rate relocates after market rates have risen or fallen. Change whether they repay and borrow again or carry the loan to the new home, and compare the yearly payments."
+   "see": "An owner with a fixed rate relocates after market rates have risen or fallen. Change whether they repay and borrow again or carry the loan to the new home. The loan card is replaced or travels with them. Compare the household’s payment trace with the new loan rate."
   },
   {
    "id": "economics_mortgage_design_speed",
@@ -39,6 +39,31 @@
    "q": "A borrower has a thirty-year fixed rate and feels safe from rate rises. Where did the risk go?",
    "a": "To whoever owns the loan, who keeps receiving a low rate while money costs more elsewhere, so the loan loses value.",
    "why": "Fixing the payment moves the risk rather than removing it."
+  },
+  {
+   "id": "economics_mortgage_design_passing",
+   "type": "find_error",
+   "q": "Two households owe the same amount, one floating and one fixed. Market rates jump. One step is wrong. Which?",
+   "steps": [
+    "The floating borrower’s payment rises.",
+    "The fixed borrower’s payment stays the same.",
+    "Since the fixed payment stays, the rate rise costs no one anything on that loan."
+   ],
+   "wrong": 2,
+   "why": "The lender or other holder of the fixed loan receives a rate below the new market one, so the loan is worth less."
+  },
+  {
+   "id": "economics_mortgage_design_locked",
+   "type": "mcq",
+   "q": "An owner has a cheap fixed loan, and new loans now cost far more. They want to move. Which best explains why they might stay?",
+   "options": [
+    "Moving would mean giving up the cheap rate and borrowing at today’s higher one",
+    "The fixed loan’s payment would rise the moment they listed the home",
+    "Their house can no longer be sold because its loan has a fixed rate",
+    "Fixed loans keep losing value to the owner as market rates rise"
+   ],
+   "answer": 0,
+   "why": "The cheap rate is valuable to the borrower, unless the loan can move to the new home."
   }
  ]
 }

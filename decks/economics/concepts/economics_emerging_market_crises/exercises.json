@@ -1,28 +1,46 @@
 {
   "format": "text/1",
   "mistake": "A country with a balanced budget cannot face a currency crisis.",
-  "animation_todo": "Add dollar debt and lenders leaving. The learner adds reserves and local-currency borrowing.",
+  "animation_todo": "A firm's ledger with local sales on one side and a dollar debt on the other. One setting drops the currency, and the debt bar stretches while sales stay the same.",
   "exercises": [
     {
       "id": "economics_emerging_market_crises-debt-swells",
-      "type": "qa",
-      "q": "A company earns in its local currency and has borrowed in dollars. Its sales are steady, but the currency suddenly loses half its value. Why could it go bankrupt?",
-      "a": "Each dollar now costs twice as much local money, so the debt has doubled in the terms it earns. Its income has not changed, so it may be unable to pay.",
-      "why": "When many firms and banks are in the same position, their failures push the currency down further. A weak currency can help exporters, but it crushes anyone who owes dollars."
+      "type": "mcq",
+      "q": "A firm earns local money and owes dollars. Sales are steady but the currency halves. Why could it go bankrupt?",
+      "options": [
+        "Its sales counted in local money halve at the same moment as the currency does",
+        "The lender can now demand that the debt be repaid in goods instead of dollars",
+        "Each dollar now costs twice as much local money, so the debt doubles to it",
+        "A weaker currency legally bars the firm from raising any of its prices at home"
+      ],
+      "answer": 2,
+      "why": "Income has not changed but the debt in local terms has. A weak currency may help exporters but crushes dollar debtors."
     },
     {
       "id": "economics_emerging_market_crises-sound-budget",
-      "type": "qa",
-      "q": "Before 1997 Thailand and South Korea had government budgets in good shape. Why did that not protect them from a severe crisis?",
-      "a": "The danger sat with private firms and banks that had borrowed short-term in dollars. When lenders stopped renewing and currencies fell, those debts became unpayable.",
-      "why": "The usual story of a currency crisis blames a spendthrift government. That fits some cases, but looking only at the budget would have missed this one."
+      "type": "find_error",
+      "q": "An analyst rules out a crisis. One step is wrong. Which?",
+      "steps": [
+        "The government's budget is in good shape.",
+        "Private banks and firms owe large short-term dollar debts.",
+        "Since the government is prudent, a fall in the currency cannot make those debts unpayable."
+      ],
+      "wrong": 2,
+      "why": "The danger can sit with private borrowers. Thailand and South Korea had sound budgets before 1997 and still suffered a severe crisis."
     },
     {
       "id": "economics_emerging_market_crises-never-again",
       "type": "qa",
-      "q": "After the 1997 crisis, several Asian governments piled up huge stores of dollars instead of spending them at home. Why might that make sense?",
-      "a": "The reserves act as self-insurance. If foreign money suddenly leaves, the country can meet the demand for dollars itself instead of turning to the International Monetary Fund (IMF) and accepting its terms.",
-      "why": "Another reading is that buying dollars also kept their currencies cheap, which helped exporters. Both motives may have been at work, and economists disagree on the balance."
+      "q": "A government builds large dollar reserves instead of spending at home. What protection does this buy, and what should it weigh?",
+      "a": "It can meet a sudden demand for dollars itself rather than turning to outside lenders and their terms. It must weigh the cost of holding them and any effect on the currency.",
+      "why": "Reserves act as self-insurance, and some argue they also kept currencies cheap to help exporters."
+    },
+    {
+      "id": "economics_emerging_market_crises-local-borrow",
+      "type": "qa",
+      "q": "A firm sells only at home and can borrow cheaply in dollars or at a higher rate in local currency. What risk should it weigh before choosing the cheaper loan?",
+      "a": "A fall in the local currency would raise the dollar debt while its sales stay local. A higher local rate avoids that mismatch.",
+      "why": "A lower rate can hide a risk that arrives all at once when the currency falls."
     }
   ]
 }

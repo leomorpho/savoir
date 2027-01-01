@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "A successful randomised trial proves the programme will work anywhere.",
-  "animation_todo": "Randomly assign villages, then change who runs the programme and where. The learner sees a clean result fail to travel.",
-  "exercises": [
-    {
-      "id": "economics_development_rcts-new-manager",
-      "type": "qa",
-      "q": "In Kenya, short-contract teachers raised test scores when a charity ran the programme. The government ran the same scheme and scores did not move. What does this warn us about?",
-      "a": "A trial result belongs to the programme as run by those people in that setting. A different organisation may face different resistance and incentives, and get a different result.",
-      "why": "Both versions were tested by lottery, so the first result was not simply wrong. Political opposition is a likely explanation. Pilots are often run by enthusiasts, which is another reason results can shrink at scale."
-    },
-    {
-      "id": "economics_development_rcts-why-lottery",
-      "type": "qa",
-      "q": "Villages that joined a new school programme end up doing better than villages that did not. Why does it matter whether a lottery decided which ones joined?",
-      "a": "If people chose, the joining villages might already have been richer or keener. A lottery makes the groups alike on average, so the difference can be put down to the programme.",
-      "why": "With enough villages, chance balances even the things nobody thought to measure. It does not guarantee the same effect somewhere else."
-    },
-    {
-      "id": "economics_development_rcts-narrow-answers",
-      "type": "qa",
-      "q": "Trials can tell you whether free nets beat sold ones. Why can they say much less about how a poor country becomes rich?",
-      "a": "National growth turns on things like policy and institutions that cannot easily be handed out by lottery to some countries and not others.",
-      "why": "Supporters of trials reply that solid answers to small questions add up and can change millions of lives, while grand theories of growth are much harder to test. The argument is over how much this method should steer policy."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "A successful randomised trial proves the programme will work anywhere.",
+ "animation_todo": "A village map with a teaching programme assigned by lottery. One setting: who runs it, charity or government. The same lesson books arrive but the score changes.",
+ "exercises": [
+  {
+   "id": "economics_development_rcts-new-manager",
+   "type": "qa",
+   "q": "In Kenya, short-contract teachers raised test scores when a charity ran the programme. The government ran the same scheme and scores did not move. What does this warn us about?",
+   "a": "A trial result belongs to the programme as run by those people in that setting. A different organisation may face different resistance and incentives, and get a different result.",
+   "why": "Both versions were tested by lottery, so the first result was not simply wrong. Political opposition is a likely explanation. Pilots are often run by enthusiasts, which is another reason results can shrink at scale."
+  },
+  {
+   "id": "economics_development_rcts-why-lottery",
+   "type": "mcq",
+   "q": "Villages choose whether to join a school programme, and joiners do better. What would a lottery among enough willing villages add?",
+   "options": [
+    "It would make selected and unselected villages alike on average",
+    "It would ensure the same effect in every other country",
+    "It would ensure every village received identical teaching",
+    "It would show why whole nations have different incomes"
+   ],
+   "answer": 0,
+   "why": "Chance tackles differences between groups. It does not make a local result universal."
+  },
+  {
+   "id": "economics_development_rcts-narrow-answers",
+   "type": "qa",
+   "q": "Trials can tell you whether free nets beat sold ones. Why can they say much less about how a poor country becomes rich?",
+   "a": "National growth turns on things like policy and institutions that cannot easily be handed out by lottery to some countries and not others.",
+   "why": "Supporters of trials reply that solid answers to small questions add up and can change millions of lives, while grand theories of growth are much harder to test. The argument is over how much this method should steer policy."
+  },
+  {
+   "id": "economics_development_rcts-scale-pilot",
+   "type": "find_error",
+   "q": "A government wants to copy a charity's successful teaching trial. Which step goes wrong?",
+   "steps": [
+    "The lottery showed gains for the programme as the charity ran it.",
+    "The same result must follow when the government runs it elsewhere.",
+    "A test under the planned organisation could check whether gains remain."
+   ],
+   "wrong": 1,
+   "why": "A different manager and setting can change how the programme works."
+  }
+ ]
 }

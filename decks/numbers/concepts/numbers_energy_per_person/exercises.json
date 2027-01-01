@@ -1,35 +1,53 @@
 {
  "format": "text/1",
  "mistake": "More energy always lengthens lives by the same amount, or the world as a whole must simply use less.",
- "animation_todo": "A curve of life against energy use with two places on it. Add the same amount to each.",
+ "animation_todo": "A curve of lifespan against energy use with a clinic low on it and a large house high on it. One control adds the same energy to both and shows how far each climbs.",
  "exercises": [
   {
    "id": "numbers_energy_per_person_village",
-   "type": "qa",
-   "q": "The same extra energy goes to a poor village and a rich suburb. Why does it buy more life in the village?",
-   "a": "The first energy goes to essentials such as clinics and safe water.",
-   "why": "Returns diminish once basics are covered."
+   "type": "mcq",
+   "q": "The same extra power goes to an unserved clinic and a well-equipped home. Where is the likely larger health gain?",
+   "options": [
+    "At the home, which already has appliances ready to use it",
+    "The same at both, since both receive the same energy",
+    "At whichever of the two has the higher income",
+    "At the clinic, where it supplies basics that are missing"
+   ],
+   "answer": 3,
+   "why": "The first useful supply can meet essential needs, while later additions often give smaller health gains."
   },
   {
    "id": "numbers_energy_per_person_both",
    "type": "qa",
-   "q": "One campaigner says use less energy, another says billions need more. Can both be right?",
-   "a": "Both can be right if they mean different people. Some countries use far more than a long, healthy life seems to require, while billions live well below that.",
-   "why": "Use per head varies enormously."
+   "q": "Can one person ask a rich place to use less energy while another says billions need more?",
+   "a": "Yes. They may mean different people with very different access to basic services.",
+   "why": "A world average hides that difference."
   },
   {
    "id": "numbers_energy_per_person_chart",
    "type": "qa",
-   "q": "Countries using more energy live longer. A minister concludes burning more fuel will lengthen lives. What is missing?",
-   "a": "Richer countries also afford better health care, food and water.",
-   "why": "Shared causes can make two things rise together."
+   "q": "Countries that use more energy tend to live longer. Why is this not enough to say more fuel will lengthen lives?",
+   "a": "Higher income can also provide health care, food and clean water.",
+   "why": "A link can have shared causes."
   },
   {
    "id": "numbers_energy_per_person_rich_flat",
    "type": "qa",
-   "q": "Rich countries hold their energy use flat. Why might world use still climb?",
-   "a": "Growth has come from places that still use little per person.",
-   "why": "The total follows where use is growing."
+   "q": "If rich countries hold energy use flat, why can world use still grow?",
+   "a": "Use can grow in places where people still have little energy per person.",
+   "why": "The total includes many countries."
+  },
+  {
+   "id": "numbers_energy_per_person_cause",
+   "type": "find_error",
+   "q": "A minister reads an energy and lifespan chart. Which step is wrong?",
+   "steps": [
+    "Countries with more energy use tend to have longer lifespans.",
+    "Richer countries can also pay for better food and health care.",
+    "Therefore burning more fuel alone guarantees longer lives."
+   ],
+   "wrong": 2,
+   "why": "The association does not isolate the effect of fuel from other changes that money buys."
   }
  ]
 }

@@ -1,7 +1,8 @@
-// Shares and bonds drifting apart, and ways to bring the mix back. Pure rules, then the columns.
+// Shares and bonds drifting apart, and ways to bring the mix back. Pure rules, then the dials.
+import {Mesh,Shape,ShapeGeometry,Vector2,Vector3} from 'three';
 import {C} from '../../../../cards/stage.js';
-import {shown} from '../../../../cards/steps.js';
-import {pick,money,run} from '../../kit.js';
+import {shown,steps} from '../../../../cards/steps.js';
+import {pick,money} from '../../kit.js';
 const BOND=.03;
 export const path=next=>[.3,.3,next];
 // mix: the share held in shares at the start. yearly: sell and buy back to the mix after every year. add: new money each year. into: where it goes.
@@ -57,21 +58,85 @@ export const settings=s=>shown([
  ['add','New savings',[[0,'$0'],[10,'$10'],[20,'$20']]],
  ['into','Savings go',[['both','In the mix'],['lag','To bonds']]],
 ],s);
+// A flat drawing that faces the camera: x goes right and y up, in board units from the middle.
+function sheet(g){
+ const root=g.group(0,.55,0);root.quaternion.copy(g.cam.quaternion);root.translateZ(8);root.updateMatrixWorld(true);
+ const live=g.group(0,0,0,root),mats={};
+ const poly=(points,colour,z=0)=>{
+  const o=new Mesh(new ShapeGeometry(new Shape(points.map(p=>new Vector2(...p)))),mats[colour]||=g.mat(colour));
+  o.position.z=z;live.add(o);
+ };
+ const dot=(x,y,r,colour,z)=>poly(Array.from({length:20},(_,i)=>[x+r*Math.cos(i*Math.PI/10),y+r*Math.sin(i*Math.PI/10)]),colour,z);
+ const line=(points,w,colour,z=0)=>points.slice(1).forEach(([x,y],i)=>{
+  const [a,b]=points[i],l=Math.hypot(x-a,y-b)||1,dx=(b-y)/l*w/2,dy=(x-a)/l*w/2;
+  poly([[a+dx,b+dy],[a-dx,b-dy],[x-dx,y-dy],[x+dx,y+dy]],colour,z);
+  dot(a,b,w/2,colour,z);dot(x,y,w/2,colour,z);
+ });
+ const world=(x,y)=>new Vector3(x,y,0).applyMatrix4(root.matrixWorld).toArray();
+ const text=(s,x,y,cls='')=>{const t=g.label(s,...world(x,y),cls);t.to=(a,b)=>t.at(...world(a,b));return t};
+ const clear=()=>{live.children.forEach(o=>o.geometry.dispose());live.clear()};
+ return {poly,dot,line,text,clear};
+}
+// A dial is the whole portfolio: its area is the money, its blue slice the shares, its gold slice the bonds.
+function dial(d,x,y,shares,bonds,r){
+ const share=shares/(shares+bonds),turn=(a,b,colour)=>{
+  const n=Math.max(2,Math.ceil((b-a)*60)),points=[[x,y]];
+  for(let i=0;i<=n;i++)points.push(at(x,y,r,a+(b-a)*i/n));
+  d.poly(points,colour);
+ };
+ turn(0,share,C.blue);turn(share,1,C.gold);
+ d.line(Array.from({length:49},(_,i)=>at(x,y,r,i/48)),r>1?.07:.035,C.dark,.02);
+ for(const a of [0,share])d.line([[x,y],at(x,y,r,a)],r>1?.07:.035,C.dark,.02);
+}
+// a share of a full turn, clockwise from the top
+const at=(x,y,r,a)=>[x+r*Math.sin(a*Math.PI*2),y+r*Math.cos(a*Math.PI*2)];
 export function timeline(g,c){
- const r=sim(c),task=tasks[c.task];
+ const r=sim(c),task=tasks[c.task],d=sheet(g);
  const other=c.task==='contribute'?sim({...c,add:0}):sim({...c,yearly:false});
  const share=x=>Math.round(x.shares/(x.shares+x.bonds)*100);
- const cols=s=>s.rows.map(x=>({parts:[[x.shares,C.blue],[x.bonds,C.gold]],text:share(x)+'%'}));
  const name=c.task==='contribute'?'With savings':c.yearly?'Rebalanced':'Your plan';
  const captions=path(c.next).map((v,i)=>'Year '+(i+1)+': shares '+(v<0?'fall ':'rise ')+Math.abs(v*100)+'%, bonds 3%. '+share(r.rows[i+1])+'% shares now.');
  const ok=task?task.solved(c,c):c.next>0||r.end>=other.end-.5;
- return run(g,{
-  panels:[{title:'Left alone',cols:cols(other)},{title:name,cols:cols(r)}],
-  max:Math.max(...[...r.rows,...other.rows].map(x=>x.shares+x.bonds)),
-  first:'Blue is shares, gold is bonds. Labels show the percent held in shares.',
-  captions,
-  verdict:c.task==='contribute'?'After two strong years: '+Math.round(r.weight*100)+'% shares, against '+Math.round(other.weight*100)+'% with no new savings.'
-   :'Year three began with '+Math.round(r.weight*100)+'% shares. This ends with '+money(r.end)+', left alone '+money(other.end)+'.',
-  ok,result:r,
+ const most=Math.max(...[...r.rows,...other.rows].map(x=>x.shares+x.bonds));
+ const radius=(x,full)=>full*Math.sqrt((x.shares+x.bonds)/most);
+ const limit=c.task==='risk'?PLANS[c.plan].limit:c.task==='contribute'?c.limit:null;
+ const sides=[[other,'Left alone',-2.8,false],[r,name,2.8,true]];
+ const tags=sides.map(([,title,x])=>{d.text(title,x,4.75);return {sum:d.text('',x,-2.15,'num'),note:d.text('',x,-2.95,'none')}});
+ if(limit)d.text('<span style="color:'+C.red+'">\u258c</span> limit '+limit+'%',0,4.05);
+ d.text('Year by year \u2192',0,-4.95);
+ const draw=(n,q)=>{
+  d.clear();
+  sides.forEach(([run,,x,mine],k)=>{
+   let now=run.rows[n],trade='';
+   if(n){
+    const was=run.rows[n-1],move=path(c.next)[n-1];
+    // first the market moves the slices, then any trade or new money
+    const drift={shares:was.shares*(1+move),bonds:was.bonds*(1+BOND)};
+    const mix=(a,b,f)=>({shares:a.shares+(b.shares-a.shares)*f,bonds:a.bonds+(b.bonds-a.bonds)*f});
+    const acts=mine&&(c.yearly||c.add);
+    now=!acts?mix(was,run.rows[n],q):q<.6?mix(was,drift,q/.6):mix(drift,run.rows[n],(q-.6)/.4);
+    if(mine&&c.add&&q>.55){
+     trade='+$'+c.add+' new money';
+     const to=c.into==='lag'?C.gold:C.blue;
+     for(let i=0;i<c.add/5;i++)d.dot(x-.45+i*.3,3.7-Math.min(1,(q-.55)/.45)*1.7-i%2*.2,.14,c.into==='both'&&i%2?C.gold:to,.06);
+    }else if(mine&&c.yearly&&q>.6)trade='sold back to '+c.mix+'%';
+   }
+   const size=radius(now,2.35),y=.95;
+   dial(d,x,y,now.shares,now.bonds,size);
+   // where the mix started, and the limit of this round
+   const mark=(a,colour)=>d.line([at(x,y,size-.3,a),at(x,y,size+.3,a)],0.17,colour,.05);
+   mark(c.mix/100,C.mute);if(limit)mark(limit/100,C.red);
+   for(let i=0;i<=n;i++){const past=i===n?now:run.rows[i];dial(d,x+(i-1.5)*1.3,-3.9,past.shares,past.bonds,radius(past,.6))}
+   tags[k].sum.set(share(now)+'% shares','num');
+   tags[k].note.set(trade,trade?'':'none');
+  });
+ };
+ draw(0,1);
+ const events=captions.map((text,i)=>a=>{
+  if(a)g.tween(1000,q=>draw(i+1,q));else draw(i+1,1);
+  return text;
  });
+ events.push(()=>c.task==='contribute'?'After two strong years: '+Math.round(r.weight*100)+'% shares, against '+Math.round(other.weight*100)+'% with no new savings.'
+  :'Year three began with '+Math.round(r.weight*100)+'% shares. This ends with '+money(r.end)+', left alone '+money(other.end)+'.');
+ return steps(r,ok,'Blue is shares, gold is bonds. The grey mark is the starting mix.',events,1300);
 }

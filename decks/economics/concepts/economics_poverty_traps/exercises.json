@@ -1,42 +1,53 @@
 {
-  "format": "text/1",
-  "mistake": "Cheap small loans lift poor people out of poverty, and poor countries as a whole are stuck in traps.",
-  "animation_todo": "Set a household's asset threshold and give one lump sum or many small ones. The learner sees which path crosses it and how loans help only ready businesses.",
-  "exercises": [
-    {
-      "id": "economics_poverty_traps-big-or-small",
-      "type": "qa",
-      "q": "A charity can give a very poor family one large gift, such as livestock, or the same value in small monthly amounts. Why would a poverty trap favour the large gift?",
-      "a": "If there is a threshold, only a push big enough to cross it changes where the family ends up. Small amounts can be used up while the family stays below it.",
-      "why": "Above the threshold, a household earns enough to keep building on its own. Where no threshold exists, size matters far less, so the case depends on showing there is one."
-    },
-    {
-      "id": "economics_poverty_traps-whole-nation",
-      "type": "qa",
-      "q": "If a whole country were caught in a poverty trap, what would its history over several decades look like, and is that what we mostly see?",
-      "a": "It would show a long standstill at low income. Most poor countries have grown instead, many quickly, so the country-wide trap finds little support.",
-      "why": "A trap can still hold particular households or villages inside a growing economy. So the idea can justify targeted help without explaining why nations differ."
-    },
-    {
-      "id": "economics_poverty_traps-glowing-stories",
-      "type": "qa",
-      "q": "A lender shows you dozens of borrowers whose shops have thrived, all real. Why can this still badly overstate what the loans do?",
-      "a": "You see the winners, not the typical borrower. Those who choose to borrow may also be unusually enterprising and would have done well without the loan.",
-      "why": "A fair test offers loans by chance and compares similar people with and without the offer. Pooled trials of that kind found modest business growth and little change in average income."
-    },
-    {
-      "id": "economics_poverty_traps-who-gains",
-      "type": "qa",
-      "q": "Small loans are offered across a poor neighbourhood. Who is likely to use one to grow something, and why not most others?",
-      "a": "People already running a business, who have something ready to expand. Many others never wanted to be entrepreneurs and would rather have a steady wage.",
-      "why": "Many tiny businesses exist because there is no job to be had. Cheap credit does not turn every such owner into a builder of firms, so a real benefit to some shrinks in the average."
-    },
-    {
-      "id": "economics_poverty_traps-debt-fear",
-      "type": "qa",
-      "q": "Trials across several countries found no sign that small loans did widespread harm. Why does that still leave room for some borrowers to have been badly hurt by debt?",
-      "a": "The finding is about the typical effect across everyone offered a loan. Harm to a minority, or a debt crisis in one particular market, can hide inside an average that looks mild.",
-      "why": "The same averaging hides a minority who gained, such as people who already ran a business. The trials do show that neither a great escape from poverty nor a general debt trap was the typical experience."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "Cheap small loans lift poor people out of poverty, and poor countries as a whole are stuck in traps.",
+ "animation_todo": "A staircase with a ledge above a family's starting assets. One setting: one gift or monthly pieces. The family crosses the ledge or slips back.",
+ "exercises": [
+  {
+   "id": "economics_poverty_traps-big-or-small",
+   "type": "qa",
+   "q": "A charity can give a very poor family one large gift, such as livestock, or the same value in small monthly amounts. Why would a poverty trap favour the large gift?",
+   "a": "If there is a threshold, only a push big enough to cross it changes where the family ends up. Small amounts can be used up while the family stays below it.",
+   "why": "Above the threshold, a household earns enough to keep building on its own. Where no threshold exists, size matters far less, so the case depends on showing there is one."
+  },
+  {
+   "id": "economics_poverty_traps-whole-nation",
+   "type": "qa",
+   "q": "If a whole country were caught in a poverty trap, what would its history over several decades look like, and is that what we mostly see?",
+   "a": "It would show a long standstill at low income. Most poor countries have grown instead, many quickly, so the country-wide trap finds little support.",
+   "why": "A trap can still hold particular households or villages inside a growing economy. So the idea can justify targeted help without explaining why nations differ."
+  },
+  {
+   "id": "economics_poverty_traps-glowing-stories",
+   "type": "find_error",
+   "q": "A lender shows several successful borrowers. Which step goes wrong?",
+   "steps": [
+    "Some borrowers' shops really did thrive.",
+    "Those winners show the typical effect of offering loans to anyone.",
+    "A comparison with similar people who had no offer would test the effect."
+   ],
+   "wrong": 1,
+   "why": "Chosen winners omit other borrowers and may include people who would have succeeded without loans."
+  },
+  {
+   "id": "economics_poverty_traps-who-gains",
+   "type": "mcq",
+   "q": "Small loans are offered across a neighbourhood. Who is most likely to use one to expand a business?",
+   "options": [
+    "Anyone who is poor enough to qualify for a loan",
+    "Someone seeking a steady wage rather than running a shop",
+    "Every borrower, since credit itself creates new customers",
+    "Someone already running a business that can use more stock"
+   ],
+   "answer": 3,
+   "why": "A loan can add to an existing opportunity. It does not make every borrower want or have one."
+  },
+  {
+   "id": "economics_poverty_traps-debt-fear",
+   "type": "qa",
+   "q": "Trials across several countries found no sign that small loans did widespread harm. Why does that still leave room for some borrowers to have been badly hurt by debt?",
+   "a": "The finding is about the typical effect across everyone offered a loan. Harm to a minority, or a debt crisis in one particular market, can hide inside an average that looks mild.",
+   "why": "The same averaging hides a minority who gained, such as people who already ran a business. The trials do show that neither a great escape from poverty nor a general debt trap was the typical experience."
+  }
+ ]
 }

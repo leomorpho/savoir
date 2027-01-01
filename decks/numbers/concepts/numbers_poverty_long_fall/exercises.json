@@ -1,35 +1,46 @@
 {
  "format": "text/1",
  "mistake": "A world trend describes what is happening everywhere.",
- "animation_todo": "A stack of regions making up world poverty. Remove one region and watch the shape of the fall change.",
+ "animation_todo": "A world map with a poverty line chart beside it. One switch removes China from the chart and the long fall changes shape while the map shows which places remain.",
  "exercises": [
   {
    "id": "numbers_poverty_long_fall_china",
-   "type": "qa",
-   "q": "A speaker credits a set of global policies after 1981 for lifting people everywhere. What happens to the story without China?",
-   "a": "It weakens, since outside China the count rose until about 2000.",
-   "why": "One country accounts for much of the fall."
+   "type": "mcq",
+   "q": "A speaker says one set of policies reduced poverty everywhere after the early 1980s. What check most directly tests that claim?",
+   "options": [
+    "Check whether the world share fell faster than the world count",
+    "Compare the world total before and after the policies began",
+    "Look at how the count moved in places outside China",
+    "Check that the early and late figures use the same money unit"
+   ],
+   "answer": 2,
+   "why": "A large country can drive a world total. The claim says everywhere, so look beyond that country."
   },
   {
    "id": "numbers_poverty_long_fall_stall",
    "type": "qa",
-   "q": "World extreme poverty plunged and then almost stopped. What shifted under the average?",
-   "a": "Asia's fast-growing countries ran out of extremely poor people.",
-   "why": "The remainder live where rates stay flat."
+   "q": "World extreme poverty fell quickly, then nearly stalled. What changed underneath the total?",
+   "a": "Several fast-growing countries had few extremely poor people left, while more of those remaining lived where progress was slow.",
+   "why": "The places shaping the total changed."
   },
   {
    "id": "numbers_poverty_long_fall_flat",
    "type": "qa",
-   "q": "A region's share of extreme poverty is unchanged for ten years. How can things be getting worse in one sense?",
-   "a": "With a growing population the same share means more people.",
-   "why": "Rates and counts can move differently."
+   "q": "A region keeps the same poverty share while its population grows. How can things get worse in one sense?",
+   "a": "The same share of a larger population means more people in poverty.",
+   "why": "Shares and counts answer different questions."
   },
   {
    "id": "numbers_poverty_long_fall_commons",
-   "type": "qa",
-   "q": "A village loses common land for fuel and grazing, and people take small cash wages. Why might an income chart show progress?",
-   "a": "Free food and fuel were barely counted, while new cash is.",
-   "why": "A money measure misses what has no price."
+   "type": "find_error",
+   "q": "A village loses common land and takes small cash wages. Which step is wrong?",
+   "steps": [
+    "Losing common land removes nothing that a family used, because it paid no rent for it.",
+    "The family starts earning small cash wages.",
+    "An income chart may then show more than the family really gained."
+   ],
+   "wrong": 0,
+   "why": "Free fuel and food were useful even though they had no price."
   }
  ]
 }

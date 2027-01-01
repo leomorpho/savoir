@@ -1,11 +1,15 @@
 # Income and the moving curve
 
-**Richer places live longer, but the whole curve of life expectancy against income has moved up over time.** So a pattern in one year does not say growth is the main cause of gains.
+**Richer places often live longer, but life expectancy at a given income has risen over time.** A one-year income pattern does not show how much growth caused later gains.
 
-## How it works
+## The same income, a different world
 
-At one moment a country's income goes with a range of life expectancy, rising steeply at first then flattening. Over decades, the same income has come to buy much longer lives, largely because health knowledge spread: germs, clean water, vaccines, antibiotics. Costly to discover, cheap to use. Countries with similar incomes still differ by many years, according to what they do with them. How much growth itself matters is still argued.
+Imagine two countries with similar income, one long ago and one later. The later one can expect much longer lives because knowledge about germs, clean water, vaccines and antibiotics has spread. Some discoveries were costly to make but cheaper to use.
 
-## A case
+At one moment, life expectancy rises steeply with income at low levels and then flattens. Over decades, the whole relationship has moved upward.
 
-A country today with the income per person that a rich country had a century ago can live decades longer than that country did. The curve moved. The income did not need to.
+## Income still leaves room for choices
+
+Countries with similar incomes can differ by many years. Water, clinics, vaccination and schooling affect what income can achieve. The share of past gains due to growth is still debated.
+
+So do not tell a country that its only route to longer lives is waiting to become richer. Also do not claim income never matters. Compare both movement along today's curve and changes in the curve over time.

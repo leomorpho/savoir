@@ -9,7 +9,7 @@
    "q": "Why might an electric car need less energy at the start than a petrol car for the same trip, even if its electricity comes from burning fuel?",
    "a": "The engine wastes most of its fuel as heat, while an electric motor wastes little. The power station loses some, but usually less overall.",
    "why": "Each step that turns heat into motion loses energy, and the chain's losses multiply.",
-   "see": "Bars show energy at the start, delivered to the car and used for motion. You choose an engine or electric motor and where electricity comes from. Red shows losses."
+   "see": "An energy ribbon runs from the source through an engine or electric motor to a moving car. Its width shows energy at the start, delivered and useful. Red branches carry heat lost. You choose the machine and where electricity comes from."
   },
   {
    "id": "numbers_primary_final_useful-heat",
@@ -18,17 +18,17 @@
    "q": "Why can a heat pump heat a home with less energy at the start than a fuel boiler?",
    "a": "It moves warmth from outdoors instead of making all of it, so it delivers several units of heat for each unit of electricity.",
    "why": "The extra heat comes from the surroundings. Power station losses reduce the gain but can leave a net saving.",
-   "see": "Bars show energy at the start, delivered to the home and useful heat. You choose a boiler, electric coil or heat pump, and where electricity comes from."
+   "see": "An energy ribbon runs from the source through a heater to a warm home. Red branches carry losses; a cyan branch brings outdoor warmth into a heat pump. You choose a boiler, electric coil or heat pump, and where electricity comes from."
   },
   {
    "id": "numbers_primary_final_useful-shares",
    "type": "mcq",
    "q": "Two reports of the same year give wind very different shares of energy, and both sums are correct. What could explain it?",
    "options": [
-    "One report counts only wind that was wasted",
-    "One counts wind's electricity as it is, the other as the fuel it would replace",
-    "One report measures capacity and the other measures useful heat",
-    "Wind's share cannot vary if both are correct"
+    "One counts wind's rating, the other counts the electricity it made",
+    "One counts wind's electricity, the other the fuel it would replace",
+    "One counts wind only in windy months, the other all year round",
+    "One counts wind used at home, the other only wind sold abroad"
    ],
    "answer": 1,
    "why": "A counting method chooses where in the chain to measure, which changes every share."
@@ -38,12 +38,12 @@
    "type": "mcq",
    "q": "A planner sizes clean electricity to equal all the energy now held in the fuel used by a country's cars. What is the main error?",
    "options": [
-    "Clean electricity cannot run a car",
-    "The fuel's energy is zero once burned",
-    "Most of that fuel energy was lost as heat, so the service needs less",
-    "Cars need more electricity than the fuel held"
+    "Much clean power is lost as heat, so the trips need far more",
+    "Electric cars make part of their own energy while driving",
+    "The fuel's energy should be counted at the refinery instead",
+    "Much fuel energy was lost as heat, so the trips need less"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "The target is the distance driven, not the fuel poured in."
   },
   {
@@ -53,11 +53,23 @@
    "options": [
     "Less, since electricity is always more efficient",
     "The same, since heat is heat",
-    "None, since the home burns nothing",
-    "More, since the station loses energy before the coil"
+    "More, since the station loses energy before the coil",
+    "None, since the home burns nothing"
    ],
-   "answer": 3,
+   "answer": 2,
    "why": "The coil turns electricity into heat one for one, but the station already lost much of the fuel."
+  },
+  {
+   "id": "numbers_primary_final_useful-error",
+   "type": "find_error",
+   "q": "A planner sizes power for a switch from petrol to electric cars. Which step is wrong?",
+   "steps": [
+    "The city wants to keep the same trips after changing cars.",
+    "Petrol engines lose much of their fuel energy as heat.",
+    "So clean electricity must equal all the energy stored in the old petrol."
+   ],
+   "wrong": 2,
+   "why": "The job is the travel. An electric motor can need less starting energy, although losses still count."
   }
  ]
 }

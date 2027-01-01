@@ -1,15 +1,19 @@
 # Opportunity cost
 
-**The cost of a choice is the best thing you give up to make it**, whether or not any money changes hands.
+**The cost of a choice is the best thing you give up to make it.** A town can own an empty lot, pay nothing for it, and still give up something valuable by putting a depot there.
 
-## Mechanism
+## A free lot has another use
 
-Time, land, staff and savings can each do only one job at once. A plan with no bill can still be expensive if it displaces something valuable. The comparison is with the best realistic alternative, not with every alternative added together.
+The lot could instead be rented out or turned into homes. Once the depot stands on it, those uses are gone. The value of the best of them is part of the depot's cost, even though no bill arrives.
 
-## Worked example
+The town has three proposals. Watch which one stays behind when you build on the lot.
 
-A town owns an empty lot and calls building a depot there free. The lot could be rented out or turned into homes. Whatever the best of those is worth is part of the depot's cost.
+![Three miniature plans compete for one town lot. Choose homes, a market or a depot. The chosen plan moves onto the street and the best remaining alternative is highlighted.](lab:site)
 
-## Where it stops
+If the depot goes up, the homes are the best plan lost. Build the homes instead and the market becomes the best alternative.
 
-Alternatives are estimates, and some values are hard to price. Naming what is displaced still beats treating it as zero.
+## Compare one alternative, not a pile
+
+Time, land, staff and savings can each do only one job at once. So compare the plan with the best realistic alternative. Adding up every other use would count benefits you could never have had together.
+
+Before approving the depot, ask what would happen on that lot otherwise. The answer is an estimate, and some values are hard to price. A rough estimate still beats treating the lot as worth nothing.

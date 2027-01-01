@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "An industry that grows while subsidised shows the policy worked.",
-  "animation_todo": "Give a firm support, a learning curve and an exit rule. The learner removes the subsidy and sees whether it survives, and compares cost with gain.",
-  "exercises": [
-    {
-      "id": "economics_industrial_policy-lasting-lead",
-      "type": "qa",
-      "q": "A subsidised industry grows fast and wins market share. What would have to happen after the money stops before you could call the policy a success?",
-      "a": "It should keep competing without help, ideally with benefits to other firms. Growth while money flows may only be the money, whereas a lasting advantage suggests something was learned.",
-      "why": "Even survival is not the whole test, since the gain has to be worth what it cost and what else the money could have done. Studies of single cases also struggle to know what would have happened anyway."
-    },
-    {
-      "id": "economics_industrial_policy-war-shield",
-      "type": "qa",
-      "q": "During the Napoleonic wars, some French regions were far more cut off from British yarn than others. Why is that a better test of protection than comparing industries a government chose to protect?",
-      "a": "War decided who was shielded, so it was not a matter of officials picking strong or weak candidates. Later differences are easier to credit to the protection itself.",
-      "why": "When governments choose, they may back likely winners or struggling friends, and either muddles the result. The French case still concerns one industry in one period."
-    },
-    {
-      "id": "economics_industrial_policy-exit-rule",
-      "type": "qa",
-      "q": "A new industry really would become competitive with a few years of learning. Why might protecting it still turn out badly?",
-      "a": "Protected firms and their workers gain a reason to lobby for protection to continue. Without a firm end or a performance test, shelter can remove the pressure to learn.",
-      "why": "Supporters answer that good design can handle this, with temporary help tied to results. Critics doubt that governments can stick to such promises, so the argument is partly about politics."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "An industry that grows while subsidised shows the policy worked.",
+ "animation_todo": "A new workshop with support shown as scaffolding. One setting: how much learning happens before the scaffold is removed. The workshop stands or folds.",
+ "exercises": [
+  {
+   "id": "economics_industrial_policy-lasting-lead",
+   "type": "qa",
+   "q": "A subsidised industry grows fast and wins market share. What would have to happen after the money stops before you could call the policy a success?",
+   "a": "It should keep competing without help, ideally with benefits to other firms. Growth while money flows may only be the money, whereas a lasting advantage suggests something was learned.",
+   "why": "Even survival is not the whole test, since the gain has to be worth what it cost and what else the money could have done. Studies of single cases also struggle to know what would have happened anyway."
+  },
+  {
+   "id": "economics_industrial_policy-war-shield",
+   "type": "mcq",
+   "q": "Why is an accidental wartime blockade useful for studying protection?",
+   "options": [
+    "The war made every region identical apart from protection",
+    "One blockade shows that protection will work in any industry",
+    "Officials did not choose which regions gained protection",
+    "Protected firms paid none of the costs of trade disruption"
+   ],
+   "answer": 2,
+   "why": "Chance exposure reduces the problem of officials choosing likely winners or struggling firms."
+  },
+  {
+   "id": "economics_industrial_policy-exit-rule",
+   "type": "qa",
+   "q": "A new industry really would become competitive with a few years of learning. Why might protecting it still turn out badly?",
+   "a": "Protected firms and their workers gain a reason to lobby for protection to continue. Without a firm end or a performance test, shelter can remove the pressure to learn.",
+   "why": "Supporters answer that good design can handle this, with temporary help tied to results. Critics doubt that governments can stick to such promises, so the argument is partly about politics."
+  },
+  {
+   "id": "economics_industrial_policy-subsidy-score",
+   "type": "find_error",
+   "q": "A subsidised industry grows quickly. Which step goes wrong?",
+   "steps": [
+    "The firms receive public money and increase sales.",
+    "Higher sales while receiving money prove they can compete without it.",
+    "After support ends, firms can be tested on whether they survive and compete."
+   ],
+   "wrong": 1,
+   "why": "Growth during support does not show what will happen without support or whether the gain repaid its cost."
+  }
+ ]
 }

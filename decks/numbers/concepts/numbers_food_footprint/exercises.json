@@ -1,35 +1,53 @@
 {
  "format": "text/1",
  "mistake": "Food miles and supermarket waste are the main drivers of food's impact.",
- "animation_todo": "A food's emissions split into farm, processing and transport bars. Switch food and distance.",
+ "animation_todo": "One meal's path from field to table drawn as a strip of smoke at each stage. One control swaps local beef for distant peas and the farm stage changes far more than the journey.",
  "exercises": [
   {
    "id": "numbers_food_footprint_local",
-   "type": "qa",
-   "q": "A shopper chooses local beef over shipped peas to help the climate. What is wrong?",
-   "a": "Beef's production emits far more than shipping the peas.",
-   "why": "Production usually dwarfs transport."
+   "type": "mcq",
+   "q": "A shopper wants to cut food emissions. Which comparison is most useful when choosing local beef or shipped peas?",
+   "options": [
+    "Emissions from both production and transport for each food",
+    "The distance each food travelled and how it was carried",
+    "The emissions from packaging and shop storage for each",
+    "The amount of each food that shops throw away unsold"
+   ],
+   "answer": 0,
+   "why": "Transport is only part of the chain, and beef production usually has a much larger impact than peas."
   },
   {
    "id": "numbers_food_footprint_dairy",
    "type": "qa",
-   "q": "Why can beef from a dairy cow have a smaller footprint than beef from a beef herd?",
-   "a": "Much of the dairy cow's feed and methane is counted against its milk.",
-   "why": "Shared production splits the cost."
+   "q": "Why can beef from a dairy cow carry a smaller footprint than beef from a beef herd?",
+   "a": "Some of the dairy animal's feed use and methane is counted against its milk.",
+   "why": "Joint products share a production impact."
   },
   {
    "id": "numbers_food_footprint_waste",
    "type": "qa",
-   "q": "A campaign against food waste targets only supermarkets. What does it miss?",
-   "a": "Homes, which waste far more than shops do.",
-   "why": "Target where the quantity is."
+   "q": "What does a food waste campaign miss if it examines only supermarkets?",
+   "a": "Waste in homes and restaurants, which can be much larger.",
+   "why": "Target the places where food is discarded."
   },
   {
    "id": "numbers_food_footprint_farms",
    "type": "qa",
-   "q": "Two farms grow the same food at the same distance. Why might one be far better for the climate?",
-   "a": "Feed, land clearing, fertiliser and handling vary widely between producers.",
-   "why": "Method matters as much as the food."
+   "q": "Why can two farms growing the same food at the same distance have different climate impacts?",
+   "a": "They may use different feed, land clearing, fertiliser and handling.",
+   "why": "Production methods vary."
+  },
+  {
+   "id": "numbers_food_footprint_milage",
+   "type": "find_error",
+   "q": "A shopper judges a food by its label. Which step is wrong?",
+   "steps": [
+    "The food that travelled farthest must have the largest climate impact.",
+    "A shopper compares beef from nearby with peas from overseas.",
+    "The beef's production emits far more than the peas' journey."
+   ],
+   "wrong": 0,
+   "why": "Distance is one stage. Production can matter far more."
   }
  ]
 }

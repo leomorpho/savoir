@@ -1,14 +1,20 @@
 {
  "format": "text/1",
  "mistake": "A low rank for a disease shows that people in that country are protected from it.",
- "animation_todo": "A bar of deaths by cause with a lever that removes early infections. Later diseases rise into view.",
+ "animation_todo": "A sorted list of causes built from coloured death tiles. One setting combines or splits cancers and reorders the list without changing any tile.",
  "exercises": [
   {
    "id": "numbers_causes_of_death_dementia",
-   "type": "qa",
-   "q": "In a very poor country dementia is far down the list of causes of death. Why is that weak evidence of protection?",
-   "a": "Many people die before the ages when dementia usually strikes.",
-   "why": "Competing causes remove people before later diseases can."
+   "type": "mcq",
+   "q": "A country ranks dementia very low as a cause of death, and many people die young. Which check best tests whether older people are protected?",
+   "options": [
+    "Compare dementia's rank with a country that has a longer life expectancy",
+    "Count every dementia death without considering the age of residents",
+    "Combine dementia with all other diseases and compare the total rank",
+    "Compare dementia death rates among people of the same older ages"
+   ],
+   "answer": 3,
+   "why": "Age-specific comparisons reduce the effect of deaths happening before old age. Rank alone depends on competing causes."
   },
   {
    "id": "numbers_causes_of_death_grouping",
@@ -23,6 +29,18 @@
    "q": "A planner assumes heart disease matters only in rich countries. What is wrong?",
    "a": "Stroke and heart disease are leading killers even in low-income countries.",
    "why": "As infections fall, chronic disease takes a larger share."
+  },
+  {
+   "id": "numbers_causes_of_death_error",
+   "type": "find_error",
+   "q": "A news editor compares two death rankings. One step is wrong. Which?",
+   "steps": [
+    "One report combines all cancers and the other lists each separately.",
+    "Different top causes prove that one report used false death records.",
+    "The editor considers withdrawing one of the reports."
+   ],
+   "wrong": 1,
+   "why": "The same deaths can rank differently when categories differ. Check the grouping first."
   }
  ]
 }

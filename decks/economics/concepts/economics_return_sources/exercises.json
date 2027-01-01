@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "Company profit growth passes straight to shareholders.",
-  "animation_todo": "Change profit, share count, multiple and dividends. The learner watches the return split.",
-  "exercises": [
-    {
-      "id": "economics_return_sources-profit-dilution",
-      "type": "qa",
-      "q": "A company raises annual profit from £100 to £120 while its share count rises from 100 to 120. Why might an existing shareholder see no improvement in the earnings supporting each share?",
-      "a": "Earnings remain £1 per share because profit and share count grow equally. The company grows, but the existing share represents a smaller fraction of it.",
-      "why": "Dilution concerns the claim per share, not just the company total. New shares are not automatically harmful: their proceeds may fund investments that later raise earnings per share."
-    },
-    {
-      "id": "economics_return_sources-earnings-without-gains",
-      "type": "qa",
-      "q": "A company steadily raises earnings per share and pays dividends, yet its shareholders have a disappointing decade. What can reconcile those facts without assuming the accounts are false?",
-      "a": "Investors may end the decade paying a much lower multiple of earnings. That fall in valuation can offset the earnings growth and cash distributions.",
-      "why": "The price-to-earnings multiple connects business earnings with the price investors will pay. An initially demanding valuation can leave owners with poor returns despite operating progress."
-    },
-    {
-      "id": "economics_return_sources-repeat-rerating",
-      "type": "qa",
-      "q": "A fund explains years of gains by saying investors kept paying higher multiples for unchanged earnings. What makes that a fragile basis for forecasting the same return?",
-      "a": "The gains depended on expanding valuation rather than growing earnings or cash distributions. Further expansion requires future buyers to pay still more for each pound earned.",
-      "why": "Multiples reflect assumptions about growth and risk and can change sharply. The explanation is valid for the past, but it supplies no independent reason that the same revaluation should continue."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "Company profit growth passes straight to shareholders.",
+ "animation_todo": "One company as a pie cut into shares. Slide the number of new shares and watch each slice of the same profit shrink.",
+ "exercises": [
+  {
+   "id": "economics_return_sources-profit-dilution",
+   "type": "find_error",
+   "q": "Profit rises from £100 to £120 and shares rise from 100 to 120. One step is wrong. Which?",
+   "steps": [
+    "The company’s total profit has risen.",
+    "Profit supporting each share has also risen because total profit rose.",
+    "A new share issue could still pay off later if the money earns enough."
+   ],
+   "wrong": 1,
+   "why": "Both rose in the same proportion, so earnings per share stayed £1. Dilution concerns the claim per share, not just the company total. New shares are not automatically harmful: their proceeds may fund investments that later raise earnings per share."
+  },
+  {
+   "id": "economics_return_sources-earnings-without-gains",
+   "type": "mcq",
+   "q": "Earnings per share rise for ten years and dividends arrive, yet shareholders lose money. Which is the most direct possible explanation?",
+   "options": [
+    "Investors now pay much less for each pound of earnings",
+    "The company’s higher earnings guarantee that its share price fell",
+    "Dividends always reduce shareholder returns when profits increase",
+    "The company issued no new shares during any of the ten years"
+   ],
+   "answer": 0,
+   "why": "A large fall in the multiple can outweigh business growth and cash payments. The price-to-earnings multiple connects business earnings with the price investors will pay. An initially demanding valuation can leave owners with poor returns despite operating progress."
+  },
+  {
+   "id": "economics_return_sources-repeat-rerating",
+   "type": "qa",
+   "q": "A fund explains years of gains by saying investors kept paying higher multiples for unchanged earnings. What makes that a fragile basis for forecasting the same return?",
+   "a": "The gains depended on expanding valuation rather than growing earnings or cash distributions. Further expansion requires future buyers to pay still more for each pound earned.",
+   "why": "Multiples reflect assumptions about growth and risk and can change sharply. The explanation is valid for the past, but it supplies no independent reason that the same revaluation should continue."
+  },
+  {
+   "id": "economics_return_sources-past-rerating",
+   "type": "qa",
+   "q": "A fund’s gains came mainly from buyers paying more for the same earnings. What should you not assume about the next decade?",
+   "a": "That the same return will repeat. It would need valuations to rise again, while earnings and cash paid out may tell a different story.",
+   "why": "A past change in what buyers pay is not a reliable source of repeated growth."
+  }
+ ]
 }

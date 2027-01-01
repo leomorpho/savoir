@@ -1,11 +1,17 @@
 # Within and between
 
-**Inequality can rise inside countries and fall across the world, if poor countries grow faster than rich ones.** Say whether you mean ratios or gaps.
+**Say which people you compare and whether you mean ratios or gaps.** Inequality can rise within countries while falling across the world's people.
 
-## How it works
+## Two views of the same world
 
-Treating all people as one population, income inequality fell after about 2000, because very large poor countries caught up even as gaps widened inside many. As those countries move above the world's middle, their further gains pull them away from the poorer half. Whether the fall continues is uncertain. Meanwhile the gap in money between a richer and poorer person can grow even while their ratio stays the same.
+Imagine gaps widening within a large country, while many people in that country also catch up with people elsewhere. A view inside the country shows more distance. A view of all people can show less.
 
-## A case
+After about 2000, income inequality across the world's people fell, mainly as very large poor countries caught up with richer ones, despite widening gaps inside many countries.
 
-A politician says inequality is soaring, a researcher says world inequality fell. One speaks of within-country gaps and the other of all people together.
+That fall need not last forever. As once-poor countries move above the world's middle, further growth can carry their people away from the poorer half.
+
+## Twice the money, twice the gap
+
+One person has 5 money units and another has 50. Both incomes double. The richer person still has ten times as much, so the ratio stays the same. The money gap grows.
+
+"Relative inequality" uses ratios. "Absolute inequality" follows the difference in money. Choose the one that matches the question.

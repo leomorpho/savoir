@@ -1,11 +1,15 @@
 # Cheaper with every doubling
 
-**Small standard products made in huge numbers tend to get cheaper with each doubling of production. Big one-off projects learn much less.** Do not assume today's price lasts.
+**Do not assume every technology will get cheaper at the same pace.** Small standard products often learn faster than large one-off projects.
 
-## How it works
+## A million versus one
 
-Solar panels and batteries are identical units made by the million, so factories keep improving. Large reactors are few, huge and often redesigned on site. United States reactor costs rose, while some other countries' records were flatter or cheaper, though those figures leave out borrowing costs or come from the builders, so the comparison is debated. A price held constant in a long plan likely overstates the cost of things that are still learning.
+Picture a factory making identical solar panels in huge numbers. A repair to the process can help the next batch, and the next. Batteries also benefit from repeated production.
 
-## A case
+A large reactor is a huge project, often redesigned for its site. Lessons can be harder to carry over. Costs for some countries' reactors rose, while other records were flatter or cheaper. Those comparisons are debated because some omit borrowing costs or rely on builders' figures.
 
-A planner uses today's battery price for twenty years. The plan probably makes a battery-heavy future look costlier than it will be.
+## A long plan needs a moving price
+
+Suppose a planner keeps a young battery price unchanged for twenty years. If production grows and costs keep falling, the plan may make batteries look dearer than they turn out. That is an error in the assumption, not a promise about the future.
+
+Ask what gets repeated. Then test more than one price path before choosing.

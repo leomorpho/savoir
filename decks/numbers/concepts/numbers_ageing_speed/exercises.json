@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "Ageing is only a problem for rich countries with long lives.",
- "animation_todo": "A population pyramid moving forward. Set how fast births fell and watch how sharply the top widens.",
+ "animation_todo": "An age pyramid moving forward through time. One setting changes how suddenly births fell, making the large old-age band arrive gradually or all at once.",
  "exercises": [
   {
    "id": "numbers_ageing_speed_two_speeds",
@@ -19,10 +19,28 @@
   },
   {
    "id": "numbers_ageing_speed_middle",
-   "type": "qa",
-   "q": "Why can a middle-income country face sharper ageing than a rich one?",
-   "a": "A very fast birth decline raises its old share quickly, with less money to prepare.",
-   "why": "Ageing depends on the age mix, not on wealth."
+   "type": "mcq",
+   "q": "A middle-income country had a rapid fall in births. Why might its care planning be harder than a rich country's slower transition?",
+   "options": [
+    "Its old people will need more care each than those in rich countries",
+    "Its workers will retire earlier than workers in rich countries did",
+    "The old share can rise quickly, with less money and time to prepare",
+    "Falling births raise care costs before the old share changes"
+   ],
+   "answer": 2,
+   "why": "A sharp age shift compresses preparation. Income limits resources, but does not itself set the age mix."
+  },
+  {
+   "id": "numbers_ageing_speed_error",
+   "type": "find_error",
+   "q": "A minister plans for care. One step is wrong. Which?",
+   "steps": [
+    "Births fell sharply a few decades ago.",
+    "The large group born before the fall will reach old age only gradually.",
+    "So care services can safely be planned later."
+   ],
+   "wrong": 1,
+   "why": "A large group followed by much smaller ones can make the old share rise quickly."
   }
  ]
 }

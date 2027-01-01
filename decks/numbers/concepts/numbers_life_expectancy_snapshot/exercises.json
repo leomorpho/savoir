@@ -1,14 +1,20 @@
 {
  "format": "text/1",
  "mistake": "Life expectancy says how long a typical person lives, so a figure of 35 means adults were old at 30.",
- "animation_todo": "Survival curves with the average marked. Add deaths at age 2 or age 80 and compare how far the marker moves.",
+ "animation_todo": "A crowd shown as survival bars from birth to old age. One setting adds childhood deaths or later-life deaths, making the average marker move much farther for childhood deaths.",
  "exercises": [
   {
    "id": "numbers_life_expectancy_snapshot_museum",
-   "type": "qa",
-   "q": "A sign says an ancient town had life expectancy of 35. A visitor says someone aged 30 was nearly old. What is wrong?",
-   "a": "Many child deaths pull the average down, while survivors could live much longer.",
-   "why": "An average at birth is not an age at which adults die."
+   "type": "mcq",
+   "q": "A museum says life expectancy at birth was 35. Which fact would most directly challenge the claim that people aged 30 were nearly old?",
+   "options": [
+    "Many people who survived childhood lived well beyond 60",
+    "The museum's figure was rounded to the nearest five years",
+    "Some newborns that year died before they reached one",
+    "A modern country now has a higher life expectancy at birth"
+   ],
+   "answer": 0,
+   "why": "A birth average includes childhood deaths. Survival after childhood reveals that it was not a typical adult age of death."
   },
   {
    "id": "numbers_life_expectancy_snapshot_babies",
@@ -30,6 +36,18 @@
    "q": "A pandemic cuts world life expectancy by almost two years, and soon it is back. How?",
    "a": "It summarises one year's death rates, which returned to normal.",
    "why": "Nobody's personal lifespan was shortened by that amount."
+  },
+  {
+   "id": "numbers_life_expectancy_snapshot_error",
+   "type": "find_error",
+   "q": "A commentator reads a sharp one-year fall in life expectancy. One step is wrong. Which?",
+   "steps": [
+    "A crisis raised death rates during that year.",
+    "Every living person therefore has that many fewer years ahead.",
+    "The commentator announces that retirements will all be shorter by that amount."
+   ],
+   "wrong": 1,
+   "why": "The figure assumes one year's rates last a whole life. It does not take that amount from every person."
   }
  ]
 }

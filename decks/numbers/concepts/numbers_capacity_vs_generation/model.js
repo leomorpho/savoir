@@ -1,6 +1,7 @@
 // Power and energy. Hypothetical plants and a day in four six-hour parts. Battery: one hour per step.
 import {C} from '../../../../cards/stage.js';
-import {pick,bar,travel} from '../../kit.js';
+import {pick} from '../../kit.js';
+import {CylinderGeometry,TorusGeometry,ExtrudeGeometry,Shape} from 'three';
 // Solar gets the equal of 6 full-power hours a day; a steady plant runs the equal of 18.
 const SUN=[0,1.5,3,1.5];
 export function sim({kind,solar,rating,power,energy,demand,hours}){
@@ -38,44 +39,114 @@ const unit=(values,u)=>values.map(v=>[v,v+' '+u]);
 export const settings=s=>shown([
  ['solar','Solar rating',unit([10,20,30,60],'kW')],['power','Battery power',unit([1,2,4],'kW')],['energy','Battery energy',unit([4,8,16],'kWh')],
 ],s);
-const X=-3;
-export function timeline(g,c){
- const r=sim(c),task=tasks[c.task],ok=task?task.solved(c,c):true;
- if(c.kind==='day'){
-  const K=.0185,rows=[{name:'Steady',z:-2,col:C.blue,rating:c.rating,parts:r.steady},{name:'Solar',z:1.8,col:C.gold,rating:c.solar,parts:r.sunny}];
-  const label=rows.map(v=>{
-   g.label(v.name,-4.4,0,v.z);g.label(v.rating+' kW',-4.4,0,v.z-1.3,'pill');
-   // the short bar is the most the plant can give at once
-   bar(g,X,v.z-1.3,v.rating*.11,v.col,{d:.4});
-   return g.label('',X,0,v.z,'num');
+// Everything stands on one upright plane, like a diagram on a wall.
+const Z=5,WHEN=['night','morning','midday','evening'];
+const still=o=>{o.traverse(m=>{m.castShadow=m.receiveShadow=false});return o};
+function kit(g){
+ const wall=g.group(0,0,Z);
+ const box=(x,y,w,h,col,{d=.2,z=0,p=wall}={})=>{const o=g.group(x,y,z,p);o.m=g.mat(col);g.box(o,w,h,d,.04,o.m,0,0,0);still(o);return o};
+ const shape=(geo,col,x,y,z=0,p=wall)=>{const o=g.group(x,y,z,p);o.m=g.mat(col);g.put(o,geo,o.m);still(o);return o};
+ // grows upward from its foot
+ const column=(x,y,w,col,o={})=>{const c=g.group(x,y,o.z||0,wall),m=g.mat(col),inner=g.group(0,0,0,c);g.box(inner,w,1,o.d||.2,.01,m,0,.5,0);still(c);
+  c.m=m;c.set=h=>{c.h=h;c.visible=h>.001;inner.scale.y=Math.max(h,.001)};c.set(0);
+  c.to=(h,a,ms=500)=>{if(!a){c.set(h);return}const from=c.h;g.tween(ms,q=>c.set(from+(h-from)*q))};return c};
+ const label=(t,x,y,cls)=>g.label(t,x,y,Z+.3,cls);
+ return {wall,box,shape,column,label};
+}
+const FLAT=(r,h)=>{const c=new CylinderGeometry(r,r,h,32);c.rotateX(Math.PI/2);return c};
+function day(g,c,r,ok){
+ const {wall,box,shape,column,label}=kit(g);
+ // a power graph each: height is kW, width is time, so the filled area is energy
+ const K=.11,X=-2.7,W=1.88,rows=[{name:'Steady',y:.8,col:C.blue,rating:c.rating,parts:r.steady},{name:'Solar',y:4.55,col:C.gold,rating:c.solar,parts:r.sunny}];
+ WHEN.forEach((t,i)=>label(t,X+W*(i+.5),.15));
+ rows.forEach(v=>{
+  box(X+2*W,v.y-.05,4*W+.1,.08,C.steel);
+  for(let i=1;i<4;i++)box(X+W*i,v.y+.1,.05,.2,C.steel);
+  const top=v.y+v.rating*K;
+  for(let x=X+.15;x<X+4*W;x+=.36)box(x,top,.2,.07,v.col,{z:.15});
+  v.areas=v.parts.map((made,i)=>column(X+W*(i+.5),v.y,W-.05,v.col));
+  label(v.name+'<i>rated '+v.rating+' kW</i>',-4.4,v.y-.15);
+  v.total=label('0 kWh',X+W*3.4,top+.65,'num');v.sum=0;
+ });
+ // the steady plant: a turbine wheel in its casing
+ const sy=rows[0].y+1.45;
+ shape(new TorusGeometry(.62,.11,10,36),C.steel,-4.4,sy);
+ const rotor=g.group(-4.4,sy,0,wall);
+ for(let i=0;i<6;i++){const a=g.group(0,0,0,rotor);a.rotation.z=i*Math.PI/3;box(0,.29,.19,.42,C.blue,{p:a,d:.12}).rotation.y=.5}
+ shape(FLAT(.14,.34),C.mute,0,0,0,rotor);
+ // the solar panel, with the sun where the day has got to
+ const py=rows[1].y+1.45,panel=g.group(-4.4,py,0,wall);
+ box(0,-.42,.12,.7,C.steel,{p:panel,d:.12});box(0,-.76,.7,.1,C.steel,{p:panel});
+ const face=g.group(0,0,0,panel);face.rotation.z=.16;
+ const cells=[];
+ for(let i=0;i<3;i++)for(let k=0;k<2;k++)cells.push(box((i-1)*.46,(k-.5)*.4,.41,.35,C.night,{p:face,d:.1}));
+ const sun=g.group(-5.1,py+1,0,wall);
+ shape(FLAT(.25,.1),C.gold,0,0,0,sun);
+ for(let i=0;i<8;i++){const a=g.group(0,0,0,sun);a.rotation.z=i*Math.PI/4;box(0,.4,.07,.15,C.gold,{p:a,d:.08})}
+ const moon=shape(FLAT(.23,.1),C.lilac,-4.4,py+1.05);
+ const sky=i=>{sun.visible=i>0;moon.visible=i<1;if(i>0)sun.position.set(-5.3+(i-1)*.85,py+(i===2?1.2:.75),0);
+  cells.forEach(o=>o.m.color.set(i>0?C.sky:C.night))};
+ sky(0);
+ const events=WHEN.map((when,i)=>a=>{
+  sky(i);
+  rows.forEach(v=>{
+   const made=v.parts[i];
+   v.areas[i].to(made/6*K,a);
+   v.sum+=made;v.total.set(v.sum+' kWh');
   });
-  const total=[0,0];
-  const events=['night','morning','midday','evening'].map((when,i)=>a=>{
-   rows.forEach((v,k)=>{
-    const made=v.parts[i];
-    if(made)travel(g,[X+total[k]*K,v.z-1.3],[X+total[k]*K,v.z],made*K-.04,v.col,a,{d:1});
-    total[k]+=made;label[k].set(total[k]+' kWh');label[k].at(X+total[k]*K+.9,0,v.z);
-   });
-   return i===0?'At night, the steady plant keeps adding energy. Solar adds nothing.':'The '+when+' adds more energy. The long bars are energy made so far.';
-  });
-  events.push(()=>r.made===r.flat?'Same energy over the day, from a solar rating three times as large.':'Over the day, solar made '+r.made+' kWh and the steady plant '+r.flat+' kWh.');
-  return steps(r,task?ok:r.made>=r.flat,'One day. Assume full-power hours of 18 for the steady plant and 6 for solar.',events,1000);
- }
- const K=.4;
- g.label('Battery',-4.4,0,-2.5);g.label('Town',-4.4,0,1.2);
- const tank=bar(g,X,-2.5,c.energy*K,C.green,{d:1.1});
- const need=c.demand*c.hours;
- g.slab(X+need*K+.04,1.2,.08,1.8,C.gold,.6);
- g.label('needed',X+need*K,0,2.8,'pill gold');
- const held=g.label(c.energy+' kWh',X+c.energy*K+.9,0,-2.5,'num');
- let got=0,left=c.energy;
+  if(a)g.tween(700,q=>{rotor.rotation.z=-q*Math.PI*2});
+  return ['At night, the steady plant keeps turning. Solar adds nothing.','Morning: the sun is up, and solar starts to fill its graph.',
+   'Midday: solar is at its best, yet stays under its dashed rating.','Evening: the sun sinks. The coloured area is the energy made.'][i];
+ });
+ events.push(()=>r.made===r.flat?'Same energy over the day, from a solar rating three times as large.':'Over the day, solar made '+r.made+' kWh and the steady plant '+r.flat+' kWh.');
+ return steps(r,ok,'Dashed lines are ratings. A day has 18 full-power hours for the steady plant, 6 for solar.',events,1000);
+}
+function night(g,c,r,ok){
+ const {wall,box,shape,column,label}=kit(g);
+ // the tank is as tall as the energy it holds, the outlet pipe as thick as the power it can give
+ const K=.4,TX=-4.15,TY=1,H=c.energy*K,pipe=c.power*.14;
+ box(TX,TY-.09,2.1,.14,C.steel,{d:.6});
+ for(const s of [-1,1])box(TX+s*.98,TY+H/2,.09,H,C.steel,{d:.5});
+ box(TX,TY+H+.04,2.05,.09,C.steel,{d:.5});
+ const juice=column(TX,TY,1.8,C.green,{d:.35});juice.set(H);
+ for(let e=2;e<c.energy;e+=2)box(TX+.72,TY+e*K,.34,.04,C.white,{z:.22,d:.04});
+ const held=label(c.energy+' kWh',TX,TY+H+.55,'num');
+ label('Battery',TX,TY-.55);
+ const PY=TY+pipe/2;
+ box((TX+1+.3)/2,PY,.3-TX-1,pipe,C.mute,{d:.3});
+ label('gives up to '+c.power+' kW',-1.2,PY+pipe/2+.8);
+ const houses=[...Array(c.demand)].map((v,i)=>{
+  const x=1.35+i*1.18,y=TY;
+  box(x,y+.48,.98,.95,C.wood,{d:.5});
+  const roof=new Shape().moveTo(-.64,0).lineTo(.64,0).lineTo(0,.6).closePath();
+  shape(new ExtrudeGeometry(roof,{depth:.56,bevelEnabled:false}),C.brown,x,y+.96,-.28);
+  const win=box(x,y+.55,.48,.44,C.off,{z:.28,d:.08});
+  box(x,y+.55,.05,.44,C.dark,{z:.33,d:.03});
+  const no=g.group(x,y+1.95,0,wall);
+  for(const a of [.75,-.75])box(0,0,.6,.14,C.red,{p:no}).rotation.z=a;
+  no.visible=false;
+  return {win,no};
+ });
+ const mid=1.35+(c.demand-1)*.59;
+ box((.3+mid+(c.demand-1)*.59)/2,TY-.09,mid+(c.demand-1)*.59-.3+.2,.14,C.mute,{d:.3});
+ label('town needs '+c.demand+' kW',Math.max(mid,2.2),TY-.6);
+ // one lamp for each hour keeps the story of the evening
+ const lamps=r.out.map((v,i)=>{const x=(i-(c.hours-1)/2)*1.6+1.5,y=5.4,o=shape(FLAT(.24,.14),C.white,x,y);label('hour '+(i+1),x,y-.65);return o});
+ let left=c.energy;
  const events=r.out.map((v,i)=>a=>{
-  if(v)travel(g,[X+(left-v)*K,-2.5],[X+got*K,1.2],v*K-.04,C.green,a,{d:1});
-  left-=v;got+=v;tank.to(left*K,a);held.set(left+' kWh');held.at(X+left*K+.9,0,-2.5);
-  const miss=c.demand-v;
-  if(miss){bar(g,X+got*K,1.2,miss*K-.04,C.red,{d:1,h:.2});got+=miss}
-  return 'Hour '+(i+1)+': the town gets '+v+' of '+c.demand+' kWh.'+(miss?' The red part is missing.':'');
+  left-=v;juice.to(left*K,a,700);held.set(left+' kWh');
+  houses.forEach((h,k)=>{h.win.m.color.set(k<v?C.gold:C.off);h.no.visible=k>=v});
+  if(a&&v)for(let k=0;k<v*2;k++){
+   const b=g.ball(TX+1,PY,Z+.3,C.gold,.11),end=[.4,PY,Z+.3];
+   g.wait(k*90).then(()=>g.move(b,end,420)).then(()=>g.remove(b)).catch(()=>{});
+  }
+  lamps[i].m.color.set(v<c.demand?C.red:C.green);
+  return 'Hour '+(i+1)+': the town gets '+v+' of '+c.demand+' kWh.'+(v<c.demand?' Dark houses go without.':'');
  });
  events.push(()=>r.short?'The battery ran short: '+(c.power<c.demand?'it cannot deliver fast enough.':'it emptied too soon.'):'The battery covered every hour.');
- return steps(r,ok&&!r.short,'Each step is one hour, from a full battery with no losses. The yellow wall marks '+need+' kWh needed.',events,900);
+ return steps(r,ok&&!r.short,'A full battery, no losses. Each house takes 1 kW, so the evening needs '+c.demand*c.hours+' kWh.',events,900);
+}
+export function timeline(g,c){
+ const r=sim(c),task=tasks[c.task],ok=task?task.solved(c,c):true;
+ return c.kind==='day'?day(g,c,r,task?ok:r.made>=r.flat):night(g,c,r,ok);
 }

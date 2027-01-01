@@ -1,11 +1,17 @@
 # What a hunger measure sees
 
-**Different hunger measures catch different problems, and the headline figure is a model, not a headcount.** Ask what was measured: food supply, worry or a child's body.
+**Ask whether a hunger figure measures food supply, worry about food or a child's body.** Different measures catch different problems.
 
-## How it works
+## Three windows on one home
 
-**Undernourishment** estimates whether a person's diet provides enough energy, from a country's food supply, a guess at how unequally it is shared and what people need. **Food insecurity** is asked directly and records worry and skipped meals even when average calories are enough. **Stunting**, being too short for age, builds up slowly and records long-term undernutrition and infection, while weight can change within weeks. Cheap calories poor in nutrients can leave a stunted child and an obese parent in one home.
+A mother usually gets enough energy from food, but sometimes skips meals and does not know whether she can buy more. A direct survey about **food insecurity** can record her worry. A broad calorie estimate may show her as fed.
 
-## A case
+**Undernourishment** is modelled from national food supply, how unequally food may be shared and the energy people need. It is not a person-by-person count.
 
-A mother usually gets enough calories yet often does not know whether she can buy food. A survey of worries catches her. A calorie model may not.
+A child is short for their age. **Stunting**, meaning unusually short for age, builds over a long period and can record undernutrition and infection. Weight can fall and recover within weeks.
+
+## One pot, two problems
+
+Cheap food can supply many calories but too little protein, vitamins or minerals. A child may fail to grow while a parent has obesity. Looking only at calories would miss what the child needs.
+
+No single figure shows every kind of food trouble. Pick the measure that matches the question, and check what was actually observed.

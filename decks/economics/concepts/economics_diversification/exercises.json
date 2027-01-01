@@ -1,49 +1,60 @@
 {
-  "format": "text/1",
-  "mistake": "More accounts or funds mean less risk, and knowing your employer makes its shares safe.",
-  "animation_todo": "Mix holdings and a job with shared exposures. The learner shocks one industry and the whole economy.",
-  "exercises": [
-    {
-      "id": "economics_diversification-nested-funds",
-      "type": "qa",
-      "q": "A household adds a technology fund to a broad share fund that already owns the same technology companies. Why could this make its portfolio less diversified?",
-      "a": "It raises the weight on businesses already held. The extra fund name can conceal a larger shared exposure rather than introduce an independent source of returns.",
-      "why": "The relevant unit is the underlying investment and its economic risks. A broad fund remains broad, but adding a concentrated overlapping fund changes the combined portfolio."
-    },
-    {
-      "id": "economics_diversification-imperfect-motion",
-      "type": "qa",
-      "q": "Two investments often rise in the same years, yet combining them reduces fluctuations. How is that possible?",
-      "a": "They need not move by the same amount at the same time. Returns that are imperfectly correlated can partly offset one another within a portfolio.",
-      "why": "Negative correlation is not required for a diversification benefit. Its size depends on the investments’ variability, their weights and how closely their returns move together."
-    },
-    {
-      "id": "economics_diversification-crisis-test",
-      "type": "qa",
-      "q": "A widely diversified share portfolio falls during a global recession. Why does that loss alone fail to show that diversification was useless?",
-      "a": "Many firms share exposure to the economy. Diversification reduces dependence on particular firms, while a recession can damage a broad range of them together.",
-      "why": "The relevant comparison is the risk of the portfolio against concentrated alternatives, rather than whether it ever loses money. Co-movement can also increase under stress, weakening protection just when it is wanted."
-    },
-    {
-      "id": "economics_diversification-employer-double",
-      "type": "qa",
-      "q": "An employee argues that holding much of their savings in employer shares is safe because they know the business well. What household risk does that argument miss?",
-      "a": "The same company shock can reduce investment wealth and employment income together. Familiarity does not remove this concentration of financial assets and future earnings.",
-      "why": "The employee may understand the business better than outsiders without being able to prevent its failure. Losing wages at the same time as savings can also create pressure to sell investments."
-    },
-    {
-      "id": "economics_diversification-same-age",
-      "type": "qa",
-      "q": "Two workers of the same age have equal savings. One has secure earnings and the other relies on business-sensitive commissions. Why might the same investment mix expose them to different household risk?",
-      "a": "Their future earnings provide different cushions against losses. If commissions fall when investments fall, the second household can lose income and wealth at the same time.",
-      "why": "Human capital belongs in total wealth even though it is absent from an investment statement. Its security and connection to market returns matter alongside its estimated size."
-    },
-    {
-      "id": "economics_diversification-future-rich",
-      "type": "qa",
-      "q": "A young professional expects high lifetime earnings and calls an emergency cash reserve unnecessary. Why is that reasoning incomplete?",
-      "a": "Expected future earnings are uncertain and cannot reliably pay an immediate bill. An income interruption can arrive before those earnings are received.",
-      "why": "Human capital has economic value without being readily spendable. Accessible savings help bridge the gap between long-run earning potential and obligations due now."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "More accounts or funds mean less risk, and knowing your employer makes its shares safe.",
+ "animation_todo": "Holdings drawn as boxes with company icons inside. Fire a technology shock and watch every box that shares those companies shake together.",
+ "exercises": [
+  {
+   "id": "economics_diversification-nested-funds",
+   "type": "mcq",
+   "q": "A saver’s broad fund already holds several large technology firms. Which change best reduces their technology concentration?",
+   "options": [
+    "Add a second technology fund that holds many of the same firms",
+    "Move some money from those holdings into assets driven less by the same risks",
+    "Split the existing fund across two accounts at different providers",
+    "Choose a technology fund with more names but similar company exposure"
+   ],
+   "answer": 1,
+   "why": "New labels or accounts do not change what the money rests on. The underlying exposure does. The relevant unit is the underlying investment and its economic risks. A broad fund remains broad, but adding a concentrated overlapping fund changes the combined portfolio."
+  },
+  {
+   "id": "economics_diversification-imperfect-motion",
+   "type": "qa",
+   "q": "Two investments often rise in the same years, yet combining them reduces fluctuations. How is that possible?",
+   "a": "They need not move by the same amount at the same time. Returns that are imperfectly correlated can partly offset one another within a portfolio.",
+   "why": "Negative correlation is not required for a diversification benefit. Its size depends on the investments’ variability, their weights and how closely their returns move together."
+  },
+  {
+   "id": "economics_diversification-crisis-test",
+   "type": "find_error",
+   "q": "A diversified share portfolio falls in a global recession. One step is wrong. Which?",
+   "steps": [
+    "Many companies can suffer from the same economic shock.",
+    "A loss means diversification gave no protection against any firm’s failure.",
+    "The fair comparison includes what a more concentrated portfolio would risk."
+   ],
+   "wrong": 1,
+   "why": "Diversification can reduce firm-specific risk without removing losses shared across the market. The relevant comparison is the risk of the portfolio against concentrated alternatives, rather than whether it ever loses money. Co-movement can also increase under stress, weakening protection just when it is wanted."
+  },
+  {
+   "id": "economics_diversification-employer-double",
+   "type": "qa",
+   "q": "An employee argues that holding much of their savings in employer shares is safe because they know the business well. What household risk does that argument miss?",
+   "a": "The same company shock can reduce investment wealth and employment income together. Familiarity does not remove this concentration of financial assets and future earnings.",
+   "why": "The employee may understand the business better than outsiders without being able to prevent its failure. Losing wages at the same time as savings can also create pressure to sell investments."
+  },
+  {
+   "id": "economics_diversification-same-age",
+   "type": "qa",
+   "q": "Two workers of the same age have equal savings. One has secure earnings and the other relies on business-sensitive commissions. Why might the same investment mix expose them to different household risk?",
+   "a": "Their future earnings provide different cushions against losses. If commissions fall when investments fall, the second household can lose income and wealth at the same time.",
+   "why": "Human capital belongs in total wealth even though it is absent from an investment statement. Its security and connection to market returns matter alongside its estimated size."
+  },
+  {
+   "id": "economics_diversification-future-rich",
+   "type": "qa",
+   "q": "A young professional expects high lifetime earnings and calls an emergency cash reserve unnecessary. Why is that reasoning incomplete?",
+   "a": "Expected future earnings are uncertain and cannot reliably pay an immediate bill. An income interruption can arrive before those earnings are received.",
+   "why": "Human capital has economic value without being readily spendable. Accessible savings help bridge the gap between long-run earning potential and obligations due now."
+  }
+ ]
 }

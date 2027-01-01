@@ -1,14 +1,20 @@
 {
   "format": "text/1",
   "mistake": "Running the economy hot keeps unemployment low forever, and any inflation is cured the same way.",
-  "animation_todo": "Set demand, supply shocks and trust in the central bank. The learner watches expectations, prices and jobs.",
+  "animation_todo": "A curve linking jobs and price rises. One setting raises what people expect inflation to be, and the whole curve shifts upward so the old bargain disappears.",
   "exercises": [
     {
       "id": "economics_phillips_expectations-trick-expires",
-      "type": "qa",
-      "q": "A government keeps the economy running hot to hold unemployment very low. Why does the trick stop working after a while?",
-      "a": "People learn to expect the inflation and build it into pay and prices. The boost to jobs fades, and keeping it would need inflation that rises faster and faster.",
-      "why": "It worked at first because raises and price rises caught people by surprise. A policy that depends on surprise is hard to repeat."
+      "type": "mcq",
+      "q": "A government keeps the economy running hot to hold unemployment very low. Why does this stop working after a while?",
+      "options": [
+        "People learn to expect the inflation and build it into pay and prices",
+        "Firms run out of workers, so wages fall and prices settle",
+        "Inflation makes employers forget to raise their prices each year",
+        "Spending stops having any effect once unemployment has fallen"
+      ],
+      "answer": 0,
+      "why": "The boost worked through surprise. Once people expect it, keeping the effect would need inflation that rises faster and faster."
     },
     {
       "id": "economics_phillips_expectations-believed-bank",
@@ -26,10 +32,15 @@
     },
     {
       "id": "economics_phillips_expectations-cause-and-cure",
-      "type": "qa",
-      "q": "Prices are surging. One adviser blames jammed supply chains and costly energy, another blames too much spending money. Why does it matter which one is closer to right?",
-      "a": "Raising interest rates works by curbing spending. That hits the cause if demand is the problem. If supply is, it can cost jobs without unclogging ports or making energy cheaper.",
-      "why": "For the surge of 2021 to 2023 most accounts include both and argue over the shares. Even a supply shock can justify higher rates if it threatens to become a lasting habit."
+      "type": "find_error",
+      "q": "Ports are jammed and prices are rising. One step in an adviser's plan is wrong. Which?",
+      "steps": [
+        "Interest rate rises work by curbing spending.",
+        "Jammed ports limit how many goods arrive.",
+        "So raising rates will clear the ports and remove the cause of the rise."
+      ],
+      "wrong": 2,
+      "why": "Rates cannot move goods through a port. They can cost jobs while leaving that cause. A supply shock may still justify action if it threatens to become a lasting habit."
     },
     {
       "id": "economics_phillips_expectations-soft-landing",

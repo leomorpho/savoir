@@ -1,15 +1,13 @@
 # The factory ladder
 
-**Factories once lifted countries by hiring many and selling abroad, but the ladder now looks shorter.**
+**Factories once lifted poor countries by hiring many and selling abroad. That ladder now looks shorter.**
 
-## Mechanism
+## A mill and a software firm
 
-A factory can sell far beyond local spending and hire workers with little schooling. Automation and giant exporters leave newcomers less room. Factory jobs then peak earlier and lower. Some service exports earn much money while hiring few.
+A mill can sell far beyond local demand and hire workers with little schooling. A software firm may also earn much foreign money, but employ fewer people who are mostly well educated. Export earnings alone do not tell you how widely work spreads.
 
-## Worked example
+## Why the first rung is harder
 
-A software export boom brings foreign earnings but mostly to the well educated, while a mill would have hired thousands.
+Modern factories need fewer workers for the same output. A few giant exporters already supply much of the world, leaving newcomers less room. In many countries, factory employment now peaks while incomes are still fairly low.
 
-## Where it stops
-
-Services may still spread skills and demand. How much they can replace factories is unsettled.
+Service exports may still spread skills and local spending, though how far they can replace factories is unsettled. When choosing an export plan, count likely jobs and who can do them, as well as money earned.

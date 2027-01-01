@@ -1,11 +1,17 @@
 # The news is not the risk
 
-**News reports what is new, sudden and visible, which is a poor guide to what is common.** Judge danger from counts and rates, and check which way a trend and its level each point.
+**News favors what is new, sudden and visible. That is a poor guide to what is common.** Judge risk with counts and rates, then separate its direction from its level.
 
-## How it works
+## The rare event fills the screen
 
-Common, slow causes of death rarely make stories. Terrorism is a tiny share of deaths and concentrated in countries already in conflict, yet it dominates coverage. Attention can still be argued for, since attacks spread fear or provoke wars, but it has a cost when it crowds out bigger killers. Pictures of the world can also be out of date in either direction. A quiz that people fail shows outdated beliefs about **the topics chosen**, not blanket pessimism.
+A sudden attack can dominate headlines while a slow, common cause of death rarely appears. Every story can be true and still give a distorted picture because editors choose what to report.
 
-## A case
+Terrorism causes a tiny share of deaths, concentrated in countries already in conflict. Attention can still be justified when attacks spread fear or provoke wars. It has a cost when it crowds out bigger killers.
 
-Child deaths can be falling fast (the **trend**) while millions of children still die each year (the **level**). Good news about direction does not say the problem is solved.
+## Falling is not finished
+
+Child deaths can fall quickly while millions of children still die each year. Falling is the **trend**. The number still dying is the **level**. A better direction does not mean the problem is solved.
+
+A quiz can reveal outdated beliefs about the topics its authors chose. Failing it does not prove that someone is pessimistic about everything.
+
+Before moving resources after a headline, ask how often the harm occurs, who faces it and what larger problem would lose attention.

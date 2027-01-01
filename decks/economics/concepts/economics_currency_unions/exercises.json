@@ -1,21 +1,32 @@
 {
   "format": "text/1",
   "mistake": "Sharing a currency brings only benefits, or calming markets requires spending money.",
-  "animation_todo": "Shock one member of a union and add fiscal transfers or migration. The learner also switches on a central bank pledge.",
+  "animation_todo": "A map of a currency union with one member in slump. One setting turns shared budget transfers on or off, and the slumping area's job losses shrink or deepen.",
   "exercises": [
     {
       "id": "economics_currency_unions-no-cushion",
-      "type": "qa",
-      "q": "A slump hits one country in a currency union but not the others. Why is this harder to handle than a slump in a country with its own money?",
-      "a": "It cannot cut its own interest rate or let its currency fall. Without shared budgets or easy moving of workers, much of the adjustment comes through lost jobs and lower pay.",
-      "why": "Membership still brings gains, such as no currency risk between members. The question is whether the other cushions are strong enough to replace what was given up."
+      "type": "mcq",
+      "q": "A slump hits one member of a currency union while others boom. What makes it harder to handle than in a country with its own money?",
+      "options": [
+        "It cannot borrow from anyone outside the union at all",
+        "Its workers lose the right to move to other members",
+        "It cannot cut its own rate or let its currency fall",
+        "Its banks must hold only the bonds of other members"
+      ],
+      "answer": 2,
+      "why": "Without shared budgets or easy moving of workers, much of the adjustment comes through lost jobs and lower pay."
     },
     {
       "id": "economics_currency_unions-one-sentence",
-      "type": "qa",
-      "q": "In 2012 the European Central Bank's head promised to do whatever it takes to save the euro, and borrowing costs fell before he spent anything under that promise. Why could words be enough?",
-      "a": "Lenders had been charging more partly from fear that others would flee. Knowing a buyer with unlimited euros stood ready, they no longer had the same reason to run first.",
-      "why": "The promise worked because the bank could keep it. Its programme was never used, which suggests the panic had been partly self-fulfilling."
+      "type": "find_error",
+      "q": "A commentator explains how a central bank promise calmed markets. One step is wrong. Which?",
+      "steps": [
+        "Lenders feared that others would flee, so they demanded more to lend.",
+        "A central bank with unlimited money stood ready to buy.",
+        "Its words could work even if it had no power to carry them out."
+      ],
+      "wrong": 2,
+      "why": "The promise worked because the bank could keep it. In 2012 borrowing costs fell before anything was spent under it."
     },
     {
       "id": "economics_currency_unions-two-drown",
@@ -23,6 +34,13 @@
       "q": "A government's finances start to look shaky. Why can that sink its own banks, and why can that then make the government shakier still?",
       "a": "The banks hold the government's bonds, so falling bond prices cause them losses. The government then borrows to rescue them, adding to the debt that worried lenders.",
       "why": "This loop hit parts of the euro area. It hit countries that could not print their own money to break it."
+    },
+    {
+      "id": "economics_currency_unions-plan-cushions",
+      "type": "qa",
+      "q": "A region plans to share a currency with its neighbours. What cushions would you ask about before one member slumps?",
+      "a": "Whether workers can move easily, whether there is a shared budget to help, and whether a lender of last resort can stop panics.",
+      "why": "With no own rate or exchange rate, those cushions must carry the adjustment."
     }
   ]
 }

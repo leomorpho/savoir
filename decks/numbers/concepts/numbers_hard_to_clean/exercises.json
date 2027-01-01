@@ -1,21 +1,32 @@
 {
  "format": "text/1",
  "mistake": "Switching a factory's energy to renewables makes its product clean.",
- "animation_todo": "A kiln with two smoke sources: fuel and rock. Swap the fuel and watch only one stream vanish.",
+ "animation_todo": "A cement kiln with two visible gas streams, one from the burner and one from the heated limestone. One switch changes the burner from coal to wind power: the first stream stops and the rock stream keeps flowing.",
  "exercises": [
   {
    "id": "numbers_hard_to_clean_wind_cement",
-   "type": "qa",
-   "q": "A kiln now runs on wind power. Why should a buyer still expect a large carbon footprint?",
-   "a": "Heating limestone releases carbon dioxide from the rock itself.",
-   "why": "Process emissions remain."
+   "type": "mcq",
+   "q": "A cement maker says its kiln now runs entirely on wind power, so its cement is clean. What is the best reply?",
+   "options": [
+    "The limestone itself releases carbon dioxide when heated",
+    "Wind power varies, so the kiln must still be burning some coal",
+    "Cement soaks up so much gas later that the source hardly matters",
+    "Only the trucks that deliver the cement still emit anything"
+   ],
+   "answer": 0,
+   "why": "Changing the fuel removes the fuel emissions. The rock still gives off carbon dioxide."
   },
   {
    "id": "numbers_hard_to_clean_coke",
-   "type": "qa",
-   "q": "Why is another heat source for a blast furnace not enough to make its steel clean?",
-   "a": "The coke also pulls oxygen from the ore, releasing carbon dioxide.",
-   "why": "The chemical job needs another way."
+   "type": "find_error",
+   "q": "A plan aims to clean up a steel blast furnace. Which step is wrong?",
+   "steps": [
+    "The furnace uses coke while it turns ore into iron.",
+    "Coke does nothing except supply heat.",
+    "So a plan must deal with more than the heat source."
+   ],
+   "wrong": 1,
+   "why": "Coke also strips oxygen from the ore, which releases carbon dioxide."
   },
   {
    "id": "numbers_hard_to_clean_scrap",

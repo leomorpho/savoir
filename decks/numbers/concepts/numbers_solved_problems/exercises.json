@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "If one pollution problem was solved, others will be solved the same way, or pollution can only fall if the economy shrinks.",
- "animation_todo": "A pollutant card with toggles for number of sources, substitutes and visible harm, and a chance of success.",
+ "animation_todo": "A map with the sources of one pollutant and a single ban stamp. One setting changes the pollutant from a factory chemical to CO2: a few dots become countless chimneys and exhausts, and most escape the same stamp.",
  "exercises": [
   {
    "id": "numbers_solved_problems_slow_heal",
@@ -12,10 +12,16 @@
   },
   {
    "id": "numbers_solved_problems_co2_hard",
-   "type": "qa",
-   "q": "Why is CO2 much harder than lead in petrol or ozone chemicals?",
-   "a": "It comes from nearly all fossil use and its harm is delayed and spread.",
-   "why": "The easy conditions are missing."
+   "type": "mcq",
+   "q": "A city ended one pollutant quickly with a ban. Which case is most likely to resist the same approach?",
+   "options": [
+    "A solvent from a few plants that has a ready substitute",
+    "A gas from nearly all energy use whose harm arrives much later",
+    "A fuel additive with harm felt on the same streets",
+    "A chemical in one product that shoppers can easily swap"
+   ],
+   "answer": 1,
+   "why": "Many sources, delayed harm and no easy swap remove the conditions that helped earlier cleanups."
   },
   {
    "id": "numbers_solved_problems_growth",
@@ -23,6 +29,18 @@
    "q": "Someone says pollution can only fall if the economy shrinks. What does the clean-up of air in rich countries suggest?",
    "a": "Cleaner fuels and filters can cut pollution while the economy grows.",
    "why": "Substitution breaks the link."
+  },
+  {
+   "id": "numbers_solved_problems_fe",
+   "type": "find_error",
+   "q": "Someone reviews the ozone ban. Which step is wrong?",
+   "steps": [
+    "New releases of the chemicals were largely stopped.",
+    "The ozone hole is still there years later.",
+    "So the ban must have failed."
+   ],
+   "wrong": 2,
+   "why": "Chemicals released earlier stay in the air for decades, so healing lags behind the cut."
   }
  ]
 }

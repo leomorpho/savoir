@@ -2,14 +2,18 @@
 
 **Taxes on things that can move or hide leak more than taxes on land and broad spending.**
 
-## Mechanism
+## Where the profit appears
 
-Land does not shrink when taxed. Profits shift to low-tax offices through fees for brands, and wealth slides into exempt assets. Only income above a bracket threshold pays the higher rate, but withdrawing benefits can bite very hard.
+A shop operates in a high-tax country. A tiny office elsewhere owns the brand and charges fees. The fees cut profit at home and add it where tax is low. A shared minimum top-up tax narrows the gain.
 
-## Worked example
+## Land stays put
 
-A firm sells in one country but books profit in a tiny office that owns its brand. A shared minimum top-up tax narrows the gain.
+Land cannot move or shrink, so taxing bare land distorts less than taxing factory profit. A landowner with little cash may still struggle, and valuing land is hard.
 
-## Where it stops
+## Brackets and benefits
 
-Valuing private assets or land is hard, and fairness matters. Past wealth taxes with exemptions do not prove every design fails.
+Only income above a bracket threshold pays the higher rate, so crossing it still leaves more money. Losing means-tested benefits as pay rises is a different matter and can take a large share.
+
+## Holes spread
+
+Exempt one asset and wealth moves into it. Past wealth taxes with many exemptions do not prove every design fails, though valuation stays hard.

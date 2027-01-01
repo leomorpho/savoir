@@ -1,28 +1,46 @@
 {
  "format": "text/1",
  "mistake": "The world is split into a rich group and a poor group with almost nobody between.",
- "animation_todo": "A histogram of world incomes with a toggle between equal steps and doubling steps.",
+ "animation_todo": "The world's households as a hill along an income ruler. One switch changes the ruler from equal amounts to equal doublings, and the squashed spike becomes a broad hump.",
  "exercises": [
   {
    "id": "numbers_income_distribution_two_camps",
-   "type": "qa",
-   "q": "A teacher draws the world as rich and poor with nobody between. Why is that outdated?",
-   "a": "Very large poor countries grew and moved many people into the middle.",
-   "why": "The gap filled in."
+   "type": "mcq",
+   "q": "A teacher draws all people as rich or poor with an empty space between. What is the best correction?",
+   "options": [
+    "The two camps remain, but the rich camp has become the larger one",
+    "The camps have merged because incomes are now nearly equal",
+    "Only rich countries contain people with middling incomes",
+    "Many people now live on incomes between the two extremes"
+   ],
+   "answer": 3,
+   "why": "Growth in large poor countries helped fill the middle. Large differences still exist."
   },
   {
    "id": "numbers_income_distribution_nurse",
    "type": "qa",
-   "q": "A nurse with a middling income in a rich country wonders how they compare with all humanity. Where are they likely to be?",
-   "a": "Near the top of the world spread, perhaps in the top tenth, because most people live on far less than a middling rich-country income.",
-   "why": "Rich-country incomes lie far to the right of most people's."
+   "q": "A nurse earns a middling income in a rich country. Why might they still be near the top of world incomes?",
+   "a": "Most people live on less than a middling income in a rich country.",
+   "why": "Their country and the whole world are different comparison groups."
   },
   {
    "id": "numbers_income_distribution_scale",
    "type": "qa",
-   "q": "Why might a chart space one, two, four and eight dollars equally?",
-   "a": "Life changes with multiples of income, not fixed sums.",
-   "why": "Each step doubles what a person can buy."
+   "q": "Why might an income chart place one, two, four and eight at equal distances?",
+   "a": "Each step is the same multiple, a doubling of income.",
+   "why": "This shows proportional change and keeps low incomes visible."
+  },
+  {
+   "id": "numbers_income_distribution_gain",
+   "type": "find_error",
+   "q": "A planner compares the same cash gain to two households. Which step is wrong?",
+   "steps": [
+    "Two households receive the same small cash amount.",
+    "Because the amount is the same, it raises both incomes by the same proportion.",
+    "The poorer household may therefore be able to change more about its life."
+   ],
+   "wrong": 1,
+   "why": "The same amount is a larger share of a lower income."
   }
  ]
 }

@@ -1,15 +1,17 @@
 # Judging market power
 
-**A large share is not proof of weak competition. Ask whether rivals can challenge and what happens to prices, pay and choice.**
+**A large market share alone does not prove weak competition. Check whether rivals can challenge and what happens to customers and workers.**
 
-## Mechanism
+## Winning or blocking
 
-Firms can win by being better, then use position to block others. Buying a future rival and clauses that stop workers moving reduce competition without big changes in share.
+Imagine one phone repair chain becomes popular because it fixes phones well and cheaply. A rival can still open and win customers. Its share may be large without blocking competition.
 
-## Worked example
+Now suppose it buys a small firm with a promising new repair tool and stops developing it. Removing a future rival can protect old profits before market shares change.
 
-A firm buys a small rival's promising product and shelves it.
+## Power over workers
 
-## Where it stops
+A contract stopping a worker from joining a competing shop means rival employers cannot easily bid for them. The current employer may feel less pressure to raise pay, even if the worker never leaves.
 
-Markup estimates are disputed. Evidence on particular deals is often firmer than on whole economies.
+## Evidence has limits
+
+Markup estimates are disputed, and evidence on a particular deal is often firmer than a claim about a whole economy. Ask whether prices, pay, choice or entry worsen, and why.

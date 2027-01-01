@@ -1,15 +1,15 @@
 # Sequence of returns
 
-The order of returns seems not to matter. **Once money is taken out, early losses hurt more than late ones, because less is left to recover.**
+**Once money is taken out, early losses hurt more than late ones because less is left to recover.**
 
-## Order alone changes nothing
+## Order alone is harmless
 
-With nothing added or removed, multiplying the same returns in any order gives the same ending balance. Try removing money each year and watch the two orders separate.
+With nothing added or removed, the same returns in another order end at the same balance. Remove spending money each year and the orders can separate.
 
-![Two savers get identical yearly returns, one with the loss first and one last. Change how much each takes out every year.](lab:order)
+![Two paths trace the same returns with the loss first in blue and last in purple. Change yearly spending. Slopes show market returns and red drops show withdrawals; watch how each withdrawal leaves less money for the next return.](lab:order)
 
-## Why the gap opens
+## Spending misses the rebound
 
-Money spent after a fall is money that misses the rebound. A later gain repairs the market fall, not the spending.
+After an early fall, money withdrawn cannot share a later recovery. Spending less or using a cash reserve can reduce sales at low prices. A reserve is finite and may earn less. In these examples it earns nothing.
 
-A saver who can spend less after a bad year, or keep some cash for the first shocks, sells less at the worst time. A reserve is finite, and money held aside may earn less than money invested. In these examples it earns nothing. It lowers the risk without removing it. Long slumps, high spending or a long life can still exhaust everything.
+High spending, a long slump or a long life can still use up savings. Test a retirement plan with a bad first year, not only its average return.

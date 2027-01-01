@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "More years in school automatically mean more learning.",
- "animation_todo": "A classroom where attendance and reading level fill separately.",
+ "animation_todo": "A classroom of ten-year-olds, all seated, facing one short story. One switch changes from counting seats to asking each child to read it, and only those who understand stay lit.",
  "exercises": [
   {
    "id": "numbers_learning_poverty_story",
@@ -19,10 +19,28 @@
   },
   {
    "id": "numbers_learning_poverty_measure",
-   "type": "qa",
-   "q": "A ministry reports rising enrolment as proof that children learn more. What measure would test it?",
-   "a": "A reading test of ten-year-olds, including those out of school, such as the share who cannot read and understand a short text.",
-   "why": "Measure the outcome, not the input."
+   "type": "mcq",
+   "q": "A ministry says children learn more because enrolment rose. Which evidence would best test that claim?",
+   "options": [
+    "The number of new desks placed in classrooms",
+    "The total years each school promises to offer",
+    "The number of teachers hired after registration opened",
+    "The share of ten-year-olds who can read a short text, including those out of school"
+   ],
+   "answer": 3,
+   "why": "Enrolment is an input. A reading measure checks what children can do."
+  },
+  {
+   "id": "numbers_learning_poverty_fe",
+   "type": "find_error",
+   "q": "A report describes a school system. Which step is wrong?",
+   "steps": [
+    "Nearly every ten-year-old reads well, because nearly every child enrolled.",
+    "The country has nearly every child starting primary school.",
+    "Reading and understanding is a separate outcome from attendance."
+   ],
+   "wrong": 0,
+   "why": "A child can be in class without learning to read and understand a short text."
   }
  ]
 }

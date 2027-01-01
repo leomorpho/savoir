@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "A higher price always means demand has risen, or that sellers will now sell more.",
-  "animation_todo": "Draw both curves. The learner applies events such as a frost or a craze and watches which curve shifts and how price and quantity move together or apart.",
-  "exercises": [
-    {
-      "id": "economics_supply_demand_shifts-price-up-sales-down",
-      "type": "qa",
-      "q": "Fuel prices jump after refinery fires, and people drive less. A commentator says demand has collapsed, so prices will soon fall back. What is mistaken?",
-      "a": "The fires cut supply. People are buying less because of the higher price, a movement along demand, not a fall in demand.",
-      "why": "Prices stay high while supply stays short, whatever the lower sales figures suggest."
-    },
-    {
-      "id": "economics_supply_demand_shifts-both-up",
-      "type": "qa",
-      "q": "Over a year both the price and the number of rentals in a city rise. Which shift fits best, and what would you still check?",
-      "a": "A rise in demand fits, for instance more jobs. Check whether supply also changed, since two shifts can combine.",
-      "why": "A supply cut alone would raise price while lowering quantity."
-    },
-    {
-      "id": "economics_supply_demand_shifts-subsidy",
-      "type": "qa",
-      "q": "A government subsidises the purchase of a good whose supply cannot grow quickly. What happens first?",
-      "a": "Demand rises against a fixed supply, so much of the subsidy shows up as a higher price.",
-      "why": "Buyer support helps most when producers can expand."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "A higher price always means demand has risen, or that sellers will now sell more.",
+ "animation_todo": "A fruit market graph with price and quantity axes. One setting: the event, frost or health craze. One curve slides and the meeting point moves, leaving the old point visible.",
+ "exercises": [
+  {
+   "id": "economics_supply_demand_shifts-price-up-sales-down",
+   "type": "qa",
+   "q": "Fuel prices jump after refinery fires, and people drive less. A commentator says demand has collapsed, so prices will soon fall back. What is mistaken?",
+   "a": "The fires cut supply. People are buying less because of the higher price, a movement along demand, not a fall in demand.",
+   "why": "Prices stay high while supply stays short, whatever the lower sales figures suggest."
+  },
+  {
+   "id": "economics_supply_demand_shifts-both-up",
+   "type": "qa",
+   "q": "Over a year both the price and the number of rentals in a city rise. Which shift fits best, and what would you still check?",
+   "a": "A rise in demand fits, for instance more jobs. Check whether supply also changed, since two shifts can combine.",
+   "why": "A supply cut alone would raise price while lowering quantity."
+  },
+  {
+   "id": "economics_supply_demand_shifts-subsidy",
+   "type": "mcq",
+   "q": "A government starts paying part of the price for people who buy a good whose supply cannot grow quickly. What is the most likely first effect?",
+   "options": [
+    "The price holds and far more units are sold",
+    "The price rises and soaks up much of the payment",
+    "The price falls by about the amount of the payment",
+    "The price rises and buyers lose all wish for the good"
+   ],
+   "answer": 1,
+   "why": "Demand rises against a nearly fixed supply, so competition among buyers pushes the price up."
+  },
+  {
+   "id": "economics_supply_demand_shifts-fuel-reasoning",
+   "type": "find_error",
+   "q": "Refinery fires are followed by dearer fuel and less driving. Which step goes wrong?",
+   "steps": [
+    "The fires leave less fuel to sell, so the price rises.",
+    "Drivers meet the higher price by driving less.",
+    "Less driving shows demand has collapsed, so the price must soon fall."
+   ],
+   "wrong": 2,
+   "why": "Buying less because of the price is a movement along demand. The price can stay high while supply stays short."
+  }
+ ]
 }

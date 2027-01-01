@@ -1,28 +1,46 @@
 {
  "format": "text/1",
  "mistake": "The risk of one event equals the risk a person faces overall.",
- "animation_todo": "Repeated dice throws. Change risk per throw and number of throws and watch the lifetime total.",
+ "animation_todo": "A woman's life as a path with one marked gate per birth, each with the same small chance of harm. One control sets the number of births and the gates multiply along the path.",
  "exercises": [
   {
    "id": "numbers_maternal_mortality_lifetime",
-   "type": "qa",
-   "q": "Why is the gap in lifetime risk of maternal death even wider than the per-birth gap?",
-   "a": "Where each birth is riskier, women also tend to give birth more often.",
-   "why": "The two disadvantages multiply."
+   "type": "mcq",
+   "q": "In a hypothetical comparison, each birth is more dangerous in country A, and women there also give birth more often. What happens to the gap in lifetime risk?",
+   "options": [
+    "It matches the per-birth gap, because each woman has one life",
+    "It is wider than the per-birth gap, because more births add chances",
+    "It is narrower than the per-birth gap, because risk spreads over births",
+    "It is set by the number of births alone, whatever each one's risk"
+   ],
+   "answer": 1,
+   "why": "Lifetime risk depends on both the danger at each birth and how often a woman faces it."
   },
   {
    "id": "numbers_maternal_mortality_emergency",
    "type": "qa",
-   "q": "Why is it harder to cut deaths in childbirth than deaths from a disease with a vaccine?",
-   "a": "Dangers strike suddenly and need skilled care within hours.",
-   "why": "Delivery needs readiness at all times."
+   "q": "Why is a planned clinic visit alone not enough to prevent deaths from birth emergencies?",
+   "a": "Dangers can strike suddenly, so skilled care and equipment must be available when they happen.",
+   "why": "The timing of an emergency cannot be scheduled."
   },
   {
    "id": "numbers_maternal_mortality_checkbox",
+   "type": "find_error",
+   "q": "A death certificate gains a pregnancy box. Which step is wrong?",
+   "steps": [
+    "A new pregnancy box on death certificates can only add deaths that really were maternal.",
+    "After the box appears, the reported maternal death rate rises.",
+    "Part of the rise may come from recording, so care may not have changed by as much."
+   ],
+   "wrong": 0,
+   "why": "A tick box can also be marked by mistake, adding unrelated deaths."
+  },
+  {
+   "id": "numbers_maternal_mortality_events",
    "type": "qa",
-   "q": "A death certificate gains a pregnancy tick box and reported maternal deaths climb. Why not just say care got worse?",
-   "a": "The box changed what gets counted, including both missed and unrelated deaths.",
-   "why": "A measurement change is mixed with any real change."
+   "q": "A woman faces the same risk at each birth. Why can her lifetime risk still depend on how many births she has?",
+   "a": "Each birth creates another chance for a serious emergency.",
+   "why": "A risk per event is not the same as a risk across all events."
   }
  ]
 }

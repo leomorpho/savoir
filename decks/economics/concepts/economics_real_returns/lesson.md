@@ -1,15 +1,15 @@
 # Real and nominal
 
-**A return matters only after prices.** The real return is what your money can buy after inflation, roughly the stated return minus inflation.
+**A return matters only after prices.** The **real return** is how much more you can buy, roughly the stated return minus inflation.
 
-## Mechanism
+## More money, less shopping
 
-Nominal figures count currency. If prices rise as fast as your balance, you can buy nothing more. A debtor gains when inflation runs above what the interest rate allowed for, and a saver loses.
+Suppose an account pays 5 percent while prices rise 7 percent. The balance grows, but it buys about 2 percent less than before. A 2 percent account with stable prices would leave you better off.
 
-## Worked example
+The same test applies to pay and debt. A raise smaller than the price rise is a cut in what you can buy. A borrower gains when inflation turns out higher than the interest rate allowed for, while the lender loses.
 
-An account pays 5 percent while prices rise 7 percent. You have more money and can buy about 2 percent less. A 2 percent return with no inflation would leave you better off.
+## The quick subtraction has limits
 
-## Where it stops
+Subtracting inflation drifts for large rates. Your own basket may also rise faster or slower than the average, and tax on the stated gain can widen the gap.
 
-The subtraction is a shortcut that drifts for large rates. Inflation is also an average, and your own basket may differ. Taxes on nominal gains can widen the gap.
+Before calling a rate good, ask what prices are likely to do and what you would keep after tax.

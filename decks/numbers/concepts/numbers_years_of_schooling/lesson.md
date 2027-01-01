@@ -1,11 +1,19 @@
 # Averages lag reality
 
-**An average over all adults changes slowly, because it mixes generations schooled long ago with recent ones.** Ratios can also have different numerators and denominators.
+**Average adult schooling changes slowly and does not show how schools are doing today.** It blends people educated long ago with recent school leavers.
 
-## How it works
+## One generation at a time
 
-Better-schooled young people replace older ones, so average schooling rises even if no school improves. A reform shows up slowly. A **gross enrolment ratio** divides students of every age by the size of one age group, so it can exceed 100%. World averages can also cancel opposite gaps: girls and boys enrol about equally overall and women outnumber men in higher education, while serious gaps against girls persist in parts of sub-Saharan Africa and in Afghanistan.
+Imagine a town that opens many schools. Only the newest leavers gain at first. Older adults keep the schooling they had. The average rises as better-schooled young people replace older ones, even if schools stop improving today.
 
-## A case
+## A ratio can pass 100%
 
-A country opens many new schools. Adult average schooling barely moves for years, because only the newest leavers carry the effect.
+A **gross enrolment ratio** counts students of any age, then divides by the number in one set age group. Older students are included on top, so the result can exceed 100%.
+
+## Opposite gaps can cancel
+
+World enrolment of girls and boys is about equal overall, and women outnumber men in higher education. Serious gaps against girls still persist in parts of sub-Saharan Africa and in Afghanistan. A world average cannot show access in each place.
+
+## Judge a reform
+
+Look at recent groups rather than all adults. For equality, check places and levels of schooling separately. A flat adult average soon after reform is not proof of failure.

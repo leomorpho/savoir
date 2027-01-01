@@ -1,15 +1,15 @@
 # Lending creates money
 
-**A bank loan creates a deposit, and repayment deletes it.**
+**A bank loan creates a deposit, and repaying the loan deletes it.** The bank does not have to move a saver's money first.
 
-## Mechanism
+## A baker borrows
 
-The loan is the bank's asset and the deposit its promise to pay. Lending is limited by willing creditworthy borrowers, capital and interest rates, not by waiting for spare reserves. When many repay and few borrow, money shrinks.
+A bank lends a baker money by writing that sum into the baker's account. The loan is the bank's asset. The deposit is the bank's promise to pay. No saver's balance falls, and the baker can spend at once. When the baker repays, the deposit is cancelled and that money is gone.
 
-## Worked example
+## Why extra reserves may sit idle
 
-A bank lends a baker 10,000 by writing that sum into the baker's account. No saver's balance falls.
+A central bank fills banks with reserves. Yet a firm with no good project does not want a loan, and a bank will not lend to someone unlikely to repay. Capital rules and interest rates also limit lending. So reserves can rise a lot while lending barely moves.
 
-## Where it stops
+## The limit is real
 
-Central banks set the price of reserves and regulators set capital rules, so banks cannot create money without limit.
+Banks cannot create money without end. Central banks set the price of reserves and regulators set capital rules. If many households repay and few borrow, the amount of money can shrink.

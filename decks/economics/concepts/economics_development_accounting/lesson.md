@@ -1,15 +1,15 @@
 # Beyond machines and schooling
 
-**Machines and schooling explain only part of why some workers produce much more.** The rest is how well they are used, and that remainder is partly measured ignorance.
+**Machines and schooling explain only part of why some workers produce much more.** The rest includes how well both are used, plus whatever economists measure badly.
 
-## Mechanism
+## Same looms, different output
 
-Weak firms can keep workers and capital that better ones would use well. Management practices do not spread automatically. A scarce machine should earn a lot, so missing investment hints at other barriers. The leftover also absorbs measurement errors.
+Two factories buy the same looms. One tracks faults and stock, repairs problems early and gets far more cloth from each worker. Good practices do not always spread on their own.
 
-## Worked example
+Across an economy, weak firms can hold on to workers and machines that better firms would use well. Then the whole country produces less, even without any difference in available technology.
 
-Two factories buy the same looms. One tracks faults and stock and gets far more from them.
+## Read the leftover carefully
 
-## Where it stops
+The part left unexplained is often called technology, but it also collects errors and differences in hours. Hours can be lower by choice or because work is scarce.
 
-Hours differ too, partly by choice. A slowdown in the leftover may reflect mismeasurement, slower technological payoff or smaller inventions.
+Before buying more machines for a struggling industry, ask why the existing ones produce so little, and why outside money is not already rushing in.

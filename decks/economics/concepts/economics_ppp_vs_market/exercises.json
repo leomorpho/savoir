@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "One converted number gives the true size of an economy for every purpose.",
-  "animation_todo": "Convert the same output at a market rate and at local prices. The learner moves the exchange rate and local wages and sees which figure reacts.",
-  "exercises": [
-    {
-      "id": "economics_ppp_vs_market-cheap-haircut",
-      "type": "qa",
-      "q": "A haircut costs far less in a poor country than in a rich one, though the barber is just as quick. Why?",
-      "a": "Wages across a country follow what its traded industries can pay. Where factories are less productive, barbers earn less too, and a haircut can't be imported to even out prices.",
-      "why": "So when a country's factories become more productive, its haircuts usually grow dearer, although barbering has not changed. Economists call this the Balassa-Samuelson effect."
-    },
-    {
-      "id": "economics_ppp_vs_market-dollar-debt",
-      "type": "qa",
-      "q": "A country's currency plunges, yet local food and rent hardly change. Why might foreigners who have lent it dollars be alarmed while daily life looks much the same?",
-      "a": "Dollar debts must be paid with what the currency can fetch abroad, which just shrank. What people can buy at home has moved much less.",
-      "why": "Each figure answers its own question. Households also feel the fall through anything imported, such as fuel."
-    },
-    {
-      "id": "economics_ppp_vs_market-two-reports",
-      "type": "qa",
-      "q": "One report says a large poorer economy is already bigger than a richer one. Another says it is well behind. How can both be honest?",
-      "a": "One converts output at what money buys locally, the other at exchange rates, which show what it can buy abroad.",
-      "why": "Both figures answer questions, and neither is the one true size."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "One converted number gives the true size of an economy for every purpose.",
+ "animation_todo": "A household ledger with rent, food and a dollar loan payment. One setting: the exchange rate. The loan line changes sharply while the local lines stay nearly still.",
+ "exercises": [
+  {
+   "id": "economics_ppp_vs_market-cheap-haircut",
+   "type": "qa",
+   "q": "A haircut costs far less in a poor country than in a rich one, though the barber is just as quick. Why?",
+   "a": "Wages across a country follow what its traded industries can pay. Where factories are less productive, barbers earn less too, and a haircut can't be imported to even out prices.",
+   "why": "So when a country's factories become more productive, its haircuts usually grow dearer, although barbering has not changed. Economists call this the Balassa-Samuelson effect."
+  },
+  {
+   "id": "economics_ppp_vs_market-dollar-debt",
+   "type": "qa",
+   "q": "A country's currency plunges, yet local food and rent hardly change. Why might foreigners who have lent it dollars be alarmed while daily life looks much the same?",
+   "a": "Dollar debts must be paid with what the currency can fetch abroad, which just shrank. What people can buy at home has moved much less.",
+   "why": "Each figure answers its own question. Households also feel the fall through anything imported, such as fuel."
+  },
+  {
+   "id": "economics_ppp_vs_market-two-reports",
+   "type": "mcq",
+   "q": "A lender wants to know whether a government can repay a debt in dollars. Which conversion of its income matters most?",
+   "options": [
+    "Parity, since it shows how much the money buys at home",
+    "Parity, since it removes all changes in the currency's value",
+    "The market rate, since that is what buys the dollars",
+    "Either one, since both measure the same true size"
+   ],
+   "answer": 2,
+   "why": "Dollar debts are paid with what local money can fetch on the currency market."
+  },
+  {
+   "id": "economics_ppp_vs_market-haircut-logic",
+   "type": "find_error",
+   "q": "Someone explains cheap haircuts in a poorer country. Which step goes wrong?",
+   "steps": [
+    "Haircuts there cost far less than in a richer country.",
+    "Haircuts cannot be imported, so prices need not even out across countries.",
+    "So barbers there must be far slower at cutting hair."
+   ],
+   "wrong": 2,
+   "why": "Barbers can be just as quick. Lower wages across the economy make their service cheap."
+  }
+ ]
 }

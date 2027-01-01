@@ -1,11 +1,19 @@
 # Gross loss and net loss
 
-**Losing canopy, converting forest and net change are different counts.** Satellite loss includes fires and harvest. Net figures subtract regrowth.
+**Canopy loss, forest conversion and net change are three different counts.** A burned forest, a harvested one and a forest turned into pasture can all look bare from space.
 
-## How it works
+## What each count asks
 
-**Deforestation** means forest converted to another use. **Net loss** subtracts new forest from cleared forest, so planted saplings can offset old forest removed. **Tree cover loss** seen from space counts any vanished canopy, including fires, so it swings with bad fire years. Farming drives almost all tropical clearing, though much cleared land never becomes productive quickly. Policy can change the rate.
+**Tree cover loss** is any canopy that vanished, including fire and harvest, so a bad fire year raises it. **Deforestation** is forest turned into another use. **Net loss** subtracts new forest from cleared forest.
 
-## A case
+## Planting elsewhere
 
-A country fells old forest and plants an equal area. Its net figure looks fine while something has been lost.
+Suppose a country fells an old forest and plants an equal area. The net figure shows no loss. Young trees are still not the old forest, so something has gone that the total hides.
+
+## Why clearing happens
+
+Farming drives almost all tropical clearing. Yet much cleared land is burned, abandoned or held for a while instead of becoming productive quickly. Less food demand or better yields may therefore leave part of the clearing. Policy can also change the rate.
+
+## Choose the right number
+
+To judge a ban on turning forest into pasture, look at conversion, not all canopy loss. To judge what old forest survives, ask for gross loss alongside the net.

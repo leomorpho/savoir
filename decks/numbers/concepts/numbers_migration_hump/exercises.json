@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "Poverty alone drives emigration, so the poorest send the most people, mostly to the richest countries.",
- "animation_todo": "Dots for households with money and distance. Raise income and see which destinations become affordable.",
+ "animation_todo": "A household and three destinations on a map with travel costs. One setting raises savings, lighting up destinations the household can afford to reach.",
  "exercises": [
   {
    "id": "numbers_migration_hump_middle",
@@ -19,10 +19,28 @@
   },
   {
    "id": "numbers_migration_hump_nearby",
-   "type": "qa",
-   "q": "News images suggest most African emigrants head to Europe. Why do most stay in Africa?",
-   "a": "A nearby move is what people can afford, and refugees arrive there first.",
-   "why": "Distance adds cost and barriers."
+   "type": "mcq",
+   "q": "A household wants to leave a dangerous area but has little money. Which factor most directly explains why it may first move nearby?",
+   "options": [
+    "Nearby countries always offer higher pay than distant ones",
+    "A shorter journey can cost less and face fewer barriers",
+    "Families usually plan to seek permanent settlement next door",
+    "Distance matters for workers but not for people fleeing danger"
+   ],
+   "answer": 1,
+   "why": "The destination people can reach depends on their means and barriers as well as their wishes."
+  },
+  {
+   "id": "numbers_migration_hump_error",
+   "type": "find_error",
+   "q": "A researcher studies growth and emigration. One step is wrong. Which?",
+   "steps": [
+    "A pattern across countries shows what growth will do inside each one.",
+    "Richer developing countries often send more migrants than the poorest.",
+    "Countries differ in many ways besides income."
+   ],
+   "wrong": 0,
+   "why": "Comparing places is not following one place over time, where faster growth can bring fewer departures."
   }
  ]
 }

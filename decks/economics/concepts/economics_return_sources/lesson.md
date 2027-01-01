@@ -1,15 +1,13 @@
 # Where returns come from
 
-**A share return comes from earnings per share, what investors pay for them and cash paid out.**
+**A share return comes from earnings per share, the price investors put on them and cash paid to you.**
 
-## Mechanism
+## A larger company, same slice
 
-Company profit can rise while each share's claim is diluted by new shares. A falling price relative to earnings can offset growth. Rising valuation cannot repeat forever.
+Suppose profit rises from £100 to £120, while shares rise from 100 to 120. Each share still earns £1. The company is bigger, but your share claims the same earnings. New shares can help if their money later raises earnings per share.
 
-## Worked example
+## Good business, weak decade
 
-Profit and share count both rise a fifth, so each share earns the same.
+A company can earn more and pay dividends while investors become willing to pay much less for each pound of earnings. That price fall can offset the business gains.
 
-## Where it stops
-
-New shares can fund good projects. Valuation changes depend on rates and risk.
+Past gains from ever-higher prices per pound earned are fragile. Future buyers must pay more again. When explaining a return, separate growth per share, cash paid out and change in the price investors will pay.

@@ -58,6 +58,18 @@
    ],
    "answer": 2,
    "why": "The area under the whole path counts, not where it ends."
+  },
+  {
+   "id": "numbers_carbon_budget-fe",
+   "type": "find_error",
+   "q": "A planner compares two routes to the same low yearly emissions. Which step is wrong?",
+   "steps": [
+    "One route cuts early and another late, ending at the same yearly emissions.",
+    "Since they finish alike, both added the same amount to warming.",
+    "Warming follows the running total of emissions."
+   ],
+   "wrong": 1,
+   "why": "Warming follows the total over the whole path. Waiting adds more before the finish."
   }
  ]
 }

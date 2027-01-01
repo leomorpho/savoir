@@ -1,28 +1,46 @@
 {
   "format": "text/1",
   "mistake": "Rising school or hospital bills prove only waste, or nothing can be done.",
-  "animation_todo": "Raise factory productivity while a string quartet stays fixed. The learner compares wages and prices.",
+  "animation_todo": "A factory bench and a string quartet side by side. One setting speeds up factory output, and wages rise in both, so the price tag of the performance climbs against the goods.",
   "exercises": [
     {
       "id": "economics_baumol-quartet-pay",
-      "type": "qa",
-      "q": "A string quartet plays no faster than it did two hundred years ago. Why has the cost of hiring one still risen a great deal?",
-      "a": "Its players could take other jobs, where output and pay have climbed. To keep them, pay must rise too, even though they produce the same performance.",
-      "why": "The same logic reaches nursing and teaching. It is about relative prices: services grow dearer compared with goods that are now made with far less labour."
+      "type": "mcq",
+      "q": "A string quartet plays no faster than long ago. Why has hiring one risen so much in cost?",
+      "options": [
+        "Modern instruments make each performance take far longer",
+        "Audiences now require the players to perform more pieces",
+        "Goods have become dearer, which forces every service to fall",
+        "Its players could take other jobs where output and pay have climbed"
+      ],
+      "answer": 3,
+      "why": "To keep them, pay must rise even though the performance is the same. The same logic reaches nursing and teaching."
     },
     {
       "id": "economics_baumol-not-poorer",
-      "type": "qa",
-      "q": "Over decades a country spends a growing share of its income on health and schooling. Why is that not necessarily a sign that it is getting poorer?",
-      "a": "Goods have become much cheaper to make, so the same income buys plenty of them and leaves more for services. Spending more of it on services can come with being richer.",
-      "why": "It does not show that every rise is healthy. Waste, weak competition or heavy administration can push prices up too, and the shares are argued over."
+      "type": "find_error",
+      "q": "A commentator says rising school and health shares prove a country is poorer. One step is wrong. Which?",
+      "steps": [
+        "Goods have become much cheaper to make.",
+        "Services that are hard to speed up cost relatively more.",
+        "So a larger share spent on services must mean the country is poorer."
+      ],
+      "wrong": 2,
+      "why": "A richer country can buy plenty of cheap goods and still spend more on services. That does not show every price rise is healthy."
     },
     {
       "id": "economics_baumol-not-all-disease",
       "type": "qa",
-      "q": "American hospital prices roughly tripled in about twenty years. A hospital chief says this is just the price of hands-on work, so nothing can be done. Why is that too quick?",
-      "a": "Slow productivity gives one reason for hospital prices to rise, but not proof that it explains the whole rise. Insurance, administration and demand may also push prices up, and some of that could be changed.",
-      "why": "Economists disagree about the shares. The useful test is whether the same care could be given with much less labour, and whether something other than wages is driving the bill."
+      "q": "A hospital chief says rising prices are just the cost of hands-on work and nothing can be done. What would you check?",
+      "a": "Whether the same care could use less labour, and whether insurance, administration or demand also push up the bill.",
+      "why": "Slow productivity explains part of the rise, not proof that it explains all of it."
+    },
+    {
+      "id": "economics_baumol-school-budget",
+      "type": "qa",
+      "q": "A school cannot teach twice as many lessons per teacher without harming lessons, yet other wages rise. What happens to the cost of teaching, and what choice remains?",
+      "a": "It tends to rise compared with goods. The school or voters can pay more, or accept less service, after checking for other waste.",
+      "why": "Rising pay elsewhere makes teachers costlier to keep even when lessons take the same time."
     }
   ]
 }

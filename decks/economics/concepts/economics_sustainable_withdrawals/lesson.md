@@ -1,15 +1,13 @@
 # Spending from savings
 
-**No withdrawal rate guarantees a lifetime**: spending rules, returns, inflation and longevity all matter.
+**No withdrawal rate guarantees a lifetime. Spending rules, returns, inflation and how long you live all matter.**
 
-## Mechanism
+## A positive balance can still fail
 
-A fixed share of the balance never runs out but the income can shrink too far. A fixed inflation-adjusted amount protects spending but strains assets after losses. Flexibility helps only when cuts are possible.
+Suppose you always take 4 percent of what remains. The account may stay above zero, but income shrinks after losses. It can become too small for food or rent. Taking a fixed inflation-adjusted amount protects spending while putting more pressure on savings.
 
-## Worked example
+## What can you change?
 
-A balance 25 times spending implies 4 percent, not a guarantee.
+A holiday budget may be cut after weak returns. Essential care may not. Dependable income can cover part of what savings otherwise must fund.
 
-## Where it stops
-
-Taxes, fees and dependable income change the answer. Plans need rules for bad years.
+A balance twenty-five times annual spending implies a 4 percent first withdrawal, not permanent security. Taxes and fees matter too. Set a rule for bad years, and decide which spending could really move.

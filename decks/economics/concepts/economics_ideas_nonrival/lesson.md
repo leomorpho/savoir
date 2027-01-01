@@ -1,15 +1,13 @@
 # Ideas as fuel
 
-**An idea can be used by everyone at once**, so it can keep raising output where more land or tools cannot.
+**Everyone can use an idea at once.** Adding users does not wear it out, so it can raise output in ways that one more tool cannot.
 
-## Mechanism
+## A seed design and a crowded field
 
-Shared designs do not get used up. But finding new ones is getting costlier, and inventors capture only part of the benefit, so markets alone may fund too little research.
+A better seed design can be planted in every suitable field. One farmer using it takes nothing from another. Adding more farmers to one field is different, because they must share the same land and each extra worker adds less.
 
-## Worked example
+## The next idea is not free
 
-One better seed design can plant every field. Adding a tenth farmer to one field adds little.
+Using a design can cost little, while finding it takes people, time and money. New discoveries may also be getting harder to make. An inventor often cannot charge everyone who learns from the work, so private firms may do less research than society would want.
 
-## Where it stops
-
-Using an idea can be nearly free while inventing it needs people, time and money. Stronger patents reward inventors but can block follow-on work.
+Patents reward inventors but can raise prices and block follow-on work. Research support has to weigh both problems.

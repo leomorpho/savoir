@@ -1,15 +1,13 @@
 # Output is not income
 
-**Gross domestic product (GDP) per head counts what is produced inside a border**, not what typical residents receive.
+**GDP per head counts production inside a border per resident.** It does not show what a typical resident receives. GDP means gross domestic product.
 
-## Mechanism
+## Output can pass through
 
-Foreign owners may take home profits booked locally. Cross-border commuters produce output but are not counted as residents. An average also hides how gains are shared, so the middle household can stall while the total climbs.
+A multinational moves its patents onto the books of a small country. Recorded output soars there, but much of the income belongs to foreign owners, and local wages and shops may hardly notice. Workers who cross the border each day can also raise the figure, since their output counts and they are not counted as residents.
 
-## Worked example
+## An average hides the middle
 
-A multinational moves patents to a small country. Its recorded output soars while wages and shops barely notice.
+Even income that stays home can go mostly to a few. The total climbs while the middle household stands still.
 
-## Where it stops
-
-National income adjusts for flows abroad, and median household income follows the middle. Each answers its own question.
+National income adjusts for money flowing to and from abroad. Median household income follows the household in the middle. If you want to know whether a typical family gained, look at the second, after taxes and transfers.

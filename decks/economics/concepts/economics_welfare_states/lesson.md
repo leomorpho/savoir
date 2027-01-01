@@ -2,14 +2,14 @@
 
 **Large governments mainly buy pensions, health, education and benefits, funded by broad taxes on many people.**
 
-## Mechanism
+## Where savings could come from
 
-Spending counts differ: benefits bought through employers or tax breaks may not show as government. Redistribution depends on taxes and spending together. Wars and crises have ratcheted the state upward.
+A politician promises a much smaller state by cutting officials and soldiers. Administration and defence are fairly small parts of spending. Large cuts must reach programmes that many people use.
 
-## Worked example
+## Look at both sides
 
-A broad sales tax hits the poor harder, but the services it funds benefit them more, so equality can rise.
+A sales tax takes a bigger slice from a poor family than a rich one. If it funds services and payments worth most to poorer households, the whole system can still reduce inequality. It still matters which taxes are chosen.
 
-## Where it stops
+## Same care, different route
 
-Similar totals can hide different coverage and risk sharing. This does not settle who should pay more.
+One country pays for pensions and health through taxes. Another uses employers, private insurance and tax breaks. Government spending looks different although families receive similar things. Coverage, cost and who bears risk can still differ. Wars and crises have also pushed states larger.

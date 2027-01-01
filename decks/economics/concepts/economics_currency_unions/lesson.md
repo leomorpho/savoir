@@ -1,15 +1,15 @@
 # One money, many places
 
-**A shared currency removes a country's own rate and exchange rate**, so it needs other cushions.
+**Sharing a currency removes a country's own interest rate and exchange rate, so it needs other cushions.**
 
-## Mechanism
+## One member slumps
 
-Adjustment comes through mobile workers, shared budgets or lower pay and jobs. Banks holding their government's debt can drag each other down. A credible lender of last resort can stop a panic.
+One country in the union has mass layoffs while the others boom. It cannot cut its own rate or let its currency fall. Workers may move away, shared budgets may send help, or pay and jobs must fall. Membership still removes currency risk between members.
 
-## Worked example
+## A bank and government loop
 
-One member slumps while others boom. It cannot cut its own rate or devalue.
+Banks hold their government's bonds. When the government looks shaky, bond prices fall and the banks lose money. Rescuing them adds government debt, which worries lenders further.
 
-## Where it stops
+## A believable backstop
 
-Membership removes currency risk among members. The question is whether cushions are strong enough.
+Lenders may flee because they expect others to flee. A central bank that can credibly lend in any amount can remove that reason, sometimes without using the promise at all. It cannot repair finances that are truly unsound.

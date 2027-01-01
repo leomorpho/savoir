@@ -1,28 +1,46 @@
 {
  "format": "text/1",
  "mistake": "Renewable electricity means renewable energy overall.",
- "animation_todo": "A pie of energy use with electricity as one slice. Clean the grid, then electrify cars and heat.",
+ "animation_todo": "A town with a power plant, cars and boilers, smoke coming from whatever burns. One control electrifies the cars and boilers after the plant has already gone clean.",
  "exercises": [
   {
    "id": "numbers_electricity_not_energy_mayor",
    "type": "qa",
-   "q": "A mayor says the city's power is now entirely renewable so the climate work is finished. What remains?",
-   "a": "Fuel burned directly in cars, boilers and furnaces.",
-   "why": "Electricity is one slice of energy."
+   "q": "A city has renewable electricity but still has petrol cars and gas boilers. Why is its energy not all renewable?",
+   "a": "Those machines burn fuel directly rather than using the city's electricity.",
+   "why": "A clean grid does not switch every energy user."
   },
   {
    "id": "numbers_electricity_not_energy_two_cars",
-   "type": "qa",
-   "q": "Identical electric cars are driven in a hydropower country and a coal country. Why does one cut far more carbon?",
-   "a": "The electricity is only as clean as the grid.",
-   "why": "Upstream power sets the footprint."
+   "type": "mcq",
+   "q": "Two identical electric cars charge on different grids. Why can one have a much lower climate impact?",
+   "options": [
+    "Its motor turns more of the charge into motion",
+    "Its battery holds more energy from each charge",
+    "Its country uses less electricity for other things",
+    "Its grid burns less fuel to make the electricity"
+   ],
+   "answer": 3,
+   "why": "The effect of charging depends on how the grid's electricity is made."
   },
   {
    "id": "numbers_electricity_not_energy_heating",
    "type": "qa",
-   "q": "A country triples its solar power. Name two kinds of emissions this leaves untouched and say why.",
-   "a": "Fuel burned in vehicles, boilers and factory furnaces. They do not use electricity, so a cleaner grid changes nothing until they switch to it.",
-   "why": "Only users of electricity gain from a cleaner grid."
+   "q": "A country adds much solar power. What can remain unchanged for emissions?",
+   "a": "Fuel burned in vehicles, boilers and furnaces that have not switched to electricity.",
+   "why": "A cleaner grid affects electricity users."
+  },
+  {
+   "id": "numbers_electricity_not_energy_grid",
+   "type": "find_error",
+   "q": "A planner describes a clean energy change. Which step is wrong?",
+   "steps": [
+    "A city's electricity is now renewable.",
+    "So its petrol buses now run on renewable energy too.",
+    "Moving buses to that electricity would extend the benefit."
+   ],
+   "wrong": 1,
+   "why": "A petrol bus burns fuel directly until it is replaced or changes fuel."
   }
  ]
 }

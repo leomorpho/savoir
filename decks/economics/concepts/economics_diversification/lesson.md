@@ -1,15 +1,15 @@
 # Hidden concentration
 
-**Diversification depends on how holdings react to the same shock, not on the number of names.** That includes your job.
+**Diversification depends on how holdings react to the same shock, not on how many names you hold.** Your job counts too.
 
-## Mechanism
+## Look inside the funds
 
-Funds can overlap. Imperfectly linked returns partly offset. A shared recession can hit many at once. Future earnings are part of household wealth, so employer shares tie salary and savings to one firm.
+Suppose you own a broad share fund, then add a technology fund. Many companies may appear in both. The second fund name raises your exposure to them rather than spreading it.
 
-## Worked example
+## Shocks that travel together
 
-Two funds hold the same technology companies. Adding the second raises the same exposure.
+Holdings can partly offset each other even when they often rise together, if they do not move by the same amount at the same time. A recession can still hurt many firms at once. A loss in a crisis does not alone prove that spreading money was useless.
 
-## Where it stops
+## The salary is part of the picture
 
-Diversification reduces firm-specific risk, not all losses. Future wages cannot pay an immediate bill.
+If your pay and savings depend on your employer’s shares, one company failure can hit both. Future wages cannot pay today’s bill. Before adding a fund or employer shares, ask which shocks it shares with your existing money and income.

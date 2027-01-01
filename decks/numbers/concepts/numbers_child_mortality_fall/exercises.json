@@ -1,35 +1,46 @@
 {
  "format": "text/1",
  "mistake": "The same cheap tools will finish the job if there are more of them.",
- "animation_todo": "A column of child deaths split by cause. Add cheap tools and watch newborn causes take up more of what remains.",
+ "animation_todo": "A health post and a village, with a sick child at home and one with a birth going wrong. One control picks what is added (more packets, or a skilled birth attendant) and shows which child it reaches.",
  "exercises": [
   {
    "id": "numbers_child_mortality_fall_salts",
    "type": "qa",
-   "q": "Why can a packet of salts and sugar in clean water sometimes replace a hospital drip for diarrhoea?",
-   "a": "The gut takes up sugar and salt together, and water follows them.",
-   "why": "Replacing lost water and salts keeps the child alive."
+   "q": "A child with diarrhoea can drink. How can a mix of sugar and salt in clean water help?",
+   "a": "The gut takes up sugar and salt together, and water follows them. This replaces fluid and salt the child is losing.",
+   "why": "The mix works through absorption, and it must actually reach the child in time."
   },
   {
    "id": "numbers_child_mortality_fall_remaining",
-   "type": "qa",
-   "q": "Vaccines and nets cut deaths a lot. Why can't more of them finish the job?",
-   "a": "Many remaining deaths are newborn ones needing skilled care at birth.",
-   "why": "The causes that remain need different tools."
+   "type": "mcq",
+   "q": "A hypothetical district has cut infections with vaccines and nets. Most remaining child deaths happen during or just after birth. What should it examine next?",
+   "options": [
+    "Whether health workers can deliver extra vaccine doses to each home",
+    "Whether each home now keeps a larger stock of rehydration salts",
+    "Whether a skilled, equipped person can reach each birth in time",
+    "Whether every family now sleeps under a newer bed net at night"
+   ],
+   "answer": 2,
+   "why": "The cause has changed. Birth emergencies need care at the moment they happen, which more stock or higher average income does not guarantee."
   },
   {
    "id": "numbers_child_mortality_fall_growing",
    "type": "qa",
-   "q": "Every country's child death rate stays unchanged. Why might the world's yearly total still rise?",
-   "a": "More births occur where the risk is highest.",
-   "why": "Composition of births changes the total."
+   "q": "Each country's child death risk stays unchanged. Why might the world's yearly total still rise?",
+   "a": "More births may occur in the countries where the risk is highest.",
+   "why": "The mix of places changes even though no single place gets worse."
   },
   {
    "id": "numbers_child_mortality_fall_series",
-   "type": "qa",
-   "q": "One group reports 4.9 million child deaths for a year and another projects 4.8 million next year. Why not say deaths fell?",
-   "a": "They use different sources and methods, so only a change within one series counts.",
-   "why": "Mixing series produces false trends."
+   "type": "find_error",
+   "q": "One step in this comparison is wrong. Which?",
+   "steps": [
+    "The two groups' numbers can be read as one series because both count child deaths.",
+    "The second group's number for the later year is lower than the first group's.",
+    "Before saying deaths fell, the team should know how each number was made."
+   ],
+   "wrong": 0,
+   "why": "Counting the same thing is not enough. Different sources and methods can produce a gap without any real change."
   }
  ]
 }

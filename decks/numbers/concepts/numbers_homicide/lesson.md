@@ -1,11 +1,15 @@
 # Counts, rates and shares
 
-**A count says how much there is, a rate says how much per person, and a share says how big a slice of something.** Each answers a different question, and they can move in opposite directions.
+**A count says how many, a rate compares it with exposure, and a share shows its part of a whole.** Each answers a different question, and they can move in opposite directions.
 
-## How it works
+## More events, lower risk
 
-A bigger population can have more events and a lower risk per person. A budget can set a record in money and still take a smaller share of a faster-growing economy. A national rate also hides where events cluster: a few places and groups can carry much of a total, so most residents face far less than the average risk.
+A large region records more murders than a small one. The small region records more murders for every 100,000 residents. More killing happens in the first, but one resident of the second faces the higher average risk.
 
-## A case
+That average can still mislead. Killings may cluster in a few places or groups, leaving most residents far below the national rate.
 
-One region has more murders than another because it has many more people, while the second has more murders for every 100,000 residents. "Where does more killing happen?" and "Where is one person more at risk?" have different answers. Likewise, a government can spend more on its army every year while the army takes a shrinking share of national income.
+## A larger bill, a smaller slice
+
+A government can spend more on its army while its economy grows even faster. The money **count** rises. The army's **share** of national income falls.
+
+Match the figure to the decision. Use counts to plan services for every case, rates to compare risk and shares to compare burdens. Then check whether an average hides places or groups that need different action.

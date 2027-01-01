@@ -9,7 +9,7 @@
    "q": "A price will dip before it recovers. Why can borrowing a moderate amount help, while borrowing much more can ruin you?",
    "a": "Moderate debt magnifies the gain and survives the dip. Heavy debt leaves too little of your own money, so the lender sells before the recovery.",
    "why": "The loan is fixed while the price moves, so your share takes the whole swing. The path decides whether you still own the asset at the end.",
-   "see": "A price falls and then recovers above its start. Change how much of the purchase is borrowed. Gold shows the loan and green your own money. Heavy borrowing triggers a sale during the dip and loses the recovery."
+   "see": "A house represents an asset whose price falls and then recovers above its start. Change how much of the purchase is borrowed. A gold block shows the fixed loan and a green cushion your own money. If your share gets too small, a crane removes the asset while the price path continues."
   },
   {
    "id": "economics_leverage_ruin_owe",
@@ -18,17 +18,17 @@
    "q": "How can a lender sell your whole investment and leave you still owing money?",
    "a": "If the price drops too fast to sell earlier, the sale raises less than the loan, and you may owe the difference.",
    "why": "A lender cannot always sell at the level that covers the debt. A sudden fall skips past it.",
-   "see": "Change how much is borrowed and whether the price falls in steps or all at once. A heavy loan with a sudden drop leaves a red debt after the asset is sold, even though the price later recovers."
+   "see": "Change how much is borrowed and whether the price falls in steps or all at once. The house represents the asset, supported by the loan and your own money. A sudden fall can leave its value below the loan. The crane removes the sold asset, and the red amount shows what you still owe."
   },
   {
    "id": "economics_leverage_ruin_two_buyers",
    "type": "mcq",
    "q": "Two investors hold the same asset and expect the same final price. One borrowed most of the money. What is the key difference in risk?",
    "options": [
-    "The borrower will earn a lower return if the price rises",
+    "The borrower gains less than the cash buyer if the price ends higher",
     "The borrower can be forced to sell before the price recovers",
-    "The cash buyer cannot lose money",
-    "There is no difference if the final price is the same"
+    "The cash buyer cannot lose money if they hold for long enough",
+    "Little differs, because both hold until the same final price"
    ],
    "answer": 1,
    "why": "Debt brings repayment claims and sale triggers that act along the way. The cash buyer can still lose money but usually can wait."
@@ -45,6 +45,25 @@
    ],
    "answer": 2,
    "why": "A 30 percent fall on doubled exposure loses 60 percent of your money. Recovering from 40 back to 100 takes a 150 percent gain."
+  },
+  {
+   "id": "economics_leverage_ruin_forced-sale",
+   "type": "find_error",
+   "q": "An asset bought with debt falls, then recovers. One step is wrong. Which?",
+   "steps": [
+    "The loan can stay the same while the owner’s stake shrinks.",
+    "A lender may sell when the stake breaches its rule.",
+    "The later recovery automatically gives the borrower back the sold asset."
+   ],
+   "wrong": 2,
+   "why": "A forced sale removes ownership. A later price rise cannot help on the asset already sold."
+  },
+  {
+   "id": "economics_leverage_ruin_loan-test",
+   "type": "qa",
+   "q": "Two buyers expect the same final price, but one borrows heavily. What would you test before calling the two plans equally safe?",
+   "a": "Whether each can survive the lowest price along the way, including the lender’s sale rule and any debt left after a sharp gap.",
+   "why": "The same ending price does not guarantee the borrower gets there still owning the asset."
   }
  ]
 }

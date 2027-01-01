@@ -1,21 +1,32 @@
 {
   "format": "text/1",
   "mistake": "Any tax falls where the law points, and a raise into a higher bracket can lower take-home pay.",
-  "animation_todo": "Tax land, profit and wealth while money moves to exemptions and havens. The learner adds a minimum tax and a benefit withdrawal.",
+  "animation_todo": "A map with land fixed in place and a brand office that can move. One setting raises the tax rate, and the profit marker slides to another country while the plot of land stays.",
   "exercises": [
     {
       "id": "economics_what_to_tax-land-stays",
-      "type": "qa",
-      "q": "A government can raise the same sum by taxing factory profits or the value of bare land. Why do many economists expect the land tax to do less harm?",
-      "a": "Land cannot move or shrink, so taxing it does not reduce how much there is. Firms can invest less or shift profits abroad to escape a profit tax.",
-      "why": "Fairness and politics still bite. A person with valuable land and little cash may struggle to pay, and valuing bare land apart from buildings takes work."
+      "type": "mcq",
+      "q": "A government can raise the same sum from factory profit or bare land. Why do many economists expect the land tax to do less harm?",
+      "options": [
+        "Land values never change, so officials can set the tax once and collect it forever",
+        "Landowners always hold more spare cash than factory owners, so paying is painless",
+        "Land cannot move or shrink in response, while profit and investment can",
+        "A tax on land is absorbed by the government itself, so nobody is made any poorer"
+      ],
+      "answer": 2,
+      "why": "Taxing land does not reduce how much there is. Fairness and valuation remain problems."
     },
     {
       "id": "economics_what_to_tax-raise-fear",
-      "type": "qa",
-      "q": "A worker turns down a raise because it would tip him into a higher income tax bracket. What has he misunderstood?",
-      "a": "Only the income above the threshold is taxed at the higher rate. Everything below is taxed as before, so the raise still leaves him with more.",
-      "why": "There can be real exceptions when a benefit is withdrawn as income rises. Those come from the benefit rules, not from the tax brackets themselves."
+      "type": "find_error",
+      "q": "A worker decides whether to accept a raise. One step is wrong. Which?",
+      "steps": [
+        "The raise takes some income above a higher tax threshold.",
+        "Only the income above the threshold is taxed at the higher rate.",
+        "Since a higher rate applies, the whole salary now pays it and take-home pay falls."
+      ],
+      "wrong": 2,
+      "why": "Income below the threshold is taxed as before. Loss of means-tested benefits is a separate rule that can bite hard."
     },
     {
       "id": "economics_what_to_tax-poor-trap",

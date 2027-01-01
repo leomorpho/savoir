@@ -1,11 +1,15 @@
 # Connected is not served
 
-**Being connected, or within range, does not mean being able to use much.** Count what people actually get, not only whether a link exists.
+**Check what people can actually use, not only whether a connection exists.** A wire or signal does not guarantee a useful service.
 
-## How it works
+## A wire and a dark room
 
-A household may count as having electricity with one dim bulb and frequent cuts. Connections can grow as fast as population, leaving the number without unchanged. Electric light does not mean clean cooking: many households still cook over wood or charcoal indoors. Similarly, most offline people already live within reach of a mobile signal. Cost of a phone and data, skills and something worth using keep them off.
+Picture a village counted as having electricity. Each home has one dim bulb and frequent cuts. A shop runs a diesel generator. The connection is real, but the service is weak.
 
-## A case
+New connections can grow with the population, so the number without electricity may barely change. Electric light also does not replace a smoky cooking fire. Some homes with lights still cook over wood, charcoal or kerosene indoors.
 
-A village is reported with full access, yet a shop runs a diesel generator. The report counts the wire, not the supply.
+## Signal is not an online life
+
+Many offline people already live within reach of a mobile signal. They may lack a suitable phone, money for data, skills or a reason to use it. Extending a mast's range does not remove those barriers.
+
+When a plan says "access", ask what can be done, how reliably and at what cost to the user.

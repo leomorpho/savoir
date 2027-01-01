@@ -1,15 +1,13 @@
 # Willing is not able
 
-**Risk tolerance is willingness to endure losses, risk capacity is whether you can afford them.**
+**Risk tolerance is your willingness to endure losses. Risk capacity is whether you can afford them.**
 
-## Mechanism
+## The bill has a date
 
-Deadlines, dependable income and essential bills set capacity. A person may be calm but forced to sell, or able but prone to panic. Both constrain a workable plan.
+Suppose someone enjoys market swings but must pay tuition in six months from invested money. A fall can force them to sell before any recovery. Confidence does not move the deadline or restore the money.
 
-## Worked example
+## Calm and cushion are different
 
-Someone at ease with swings needs the money in six months. A fall forces a sale.
+Another person may have secure income and ample savings, so they can afford a loss, yet panic and sell during every fall. Their plan must fit their behaviour too.
 
-## Where it stops
-
-A long horizon allows recovery without promising it.
+A dependable outside payment can free savings from a bill. Essential expenses, income security and time all affect capacity. A long horizon allows recovery without promising it. Before choosing risk, list what must be paid, when and whether you would stay with the plan after a loss.

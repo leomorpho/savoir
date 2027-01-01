@@ -1,11 +1,17 @@
 # Delay saves lives
 
-**Many suicidal crises pass with time, so putting highly lethal means out of reach can save lives.** Suicide is preventable, and recorded figures are estimates.
+**Putting highly lethal means out of reach can save lives during a suicidal crisis.** Many crises pass with time, and delay can give a person a chance to survive and receive help.
 
-## How it works
+## Delay changes the outcome
 
-Many who survive a crisis do not go on to die by suicide, so limiting access to very lethal means works even though other means exist. Suicide usually kills more people than murder and battle combined, mostly in low- and middle-income countries. The world rate fell between 2000 and 2021 while it rose in the Americas. Stigma and weak death records make national figures hard to compare. Anyone in crisis should contact local emergency services or a crisis line.
+Imagine a person in crisis who cannot quickly reach a highly lethal means. The barrier creates time. Other means may exist, but replacing one is not certain and may be less lethal. Many who survive a crisis do not go on to die by suicide.
 
-## A case
+Restricting access can lower total suicides instead of shifting them all to other methods. Suicide is preventable.
 
-A country restricts access to a highly lethal means, and total suicides fall rather than shifting wholly to other methods.
+## Read figures with care
+
+Stigma and weak death records can affect what is recorded, so country figures are estimates. In data from 2000 to 2021, most suicide deaths were in low- and middle-income countries. The world rate fell while the rate in the Americas rose.
+
+## If someone is in danger
+
+Anyone in crisis should contact local emergency services or a crisis line.

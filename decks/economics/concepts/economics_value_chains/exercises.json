@@ -1,21 +1,32 @@
 {
   "format": "text/1",
   "mistake": "Bilateral trade values show where goods are really made and how exposed a country is.",
-  "animation_todo": "Build a product from parts across countries and move assembly. The learner compares gross exports with value added and finds a single point of failure.",
+  "animation_todo": "One phone sits on a world map with each part's origin marked by value added. A single setting moves final assembly between countries, and the export bar jumps while the parts stay put.",
   "exercises": [
     {
       "id": "economics_value_chains-phone-label",
-      "type": "qa",
-      "q": "A phone assembled in China is sold in America, and trade figures book its whole factory price as a Chinese export. Why does this mislead?",
-      "a": "Much of that value is parts made in other countries. China is credited with all of it, though its assembly added only a small slice.",
-      "why": "The designer's profit is a further piece that does not show up in that factory price at all. Counting value added by each country gives a smaller gap between America and China."
+      "type": "find_error",
+      "q": "A phone assembled in one country is shipped to another. One step in this reading of the trade figures is wrong. Which?",
+      "steps": [
+        "The chip and screen were made elsewhere and sent to the assembly country.",
+        "The trade record books the phone's whole factory price as an export of the assembly country.",
+        "So the assembly country must have produced the whole of that value."
+      ],
+      "wrong": 2,
+      "why": "The record credits the last country with parts it did not make. Counting the value added by each country gives a smaller gap between the assembler and the buyer."
     },
     {
       "id": "economics_value_chains-moved-assembly",
-      "type": "qa",
-      "q": "A company moves final assembly from China to Vietnam to reduce its exposure to China. Why might it be more exposed than it looks?",
-      "a": "The Vietnamese plant may still depend on parts from China, so a disruption there would still reach the product.",
-      "why": "As American imports shifted toward Vietnam and Mexico, those countries bought more from China. Diversifying the deeper stages is slower and dearer than moving the last one."
+      "type": "mcq",
+      "q": "A company moves final assembly from China to Vietnam to reduce its exposure to China. What most needs checking before it counts as less exposed?",
+      "options": [
+        "Whether the phones now appear as exports from Vietnam in trade records",
+        "Whether the move lowered the total value of imports from China",
+        "Whether the Vietnamese plant still depends on parts made in China",
+        "Whether assembly in Vietnam adds a larger share of the price"
+      ],
+      "answer": 2,
+      "why": "A disruption to Chinese parts would still reach the product. As American imports shifted toward Vietnam and Mexico, those countries bought more from China. Moving deeper stages is slower and dearer."
     },
     {
       "id": "economics_value_chains-one-maker",
@@ -23,6 +34,13 @@
       "q": "A government wants to know which imports could hurt most if cut off. Why is the value of trade with each country a poor guide?",
       "a": "It shows where goods were last handled, not where hard-to-replace parts come from. A small part with very few makers can halt a large product.",
       "why": "Advanced chips made in Taiwan are a standard worry. The measurement problem is clear, while how much to pay for safer supply is a matter of judgement."
+    },
+    {
+      "id": "economics_value_chains-moved-counter",
+      "type": "qa",
+      "q": "A tiny coating used in a large machine costs very little and has a single maker. Why should a planner worry about it despite its small share of import value?",
+      "a": "If that one maker stops, the whole machine cannot be finished, and there is nowhere else to buy it quickly.",
+      "why": "Value measures spending, not how hard a part is to replace. How much to pay for a safer second supplier is still a judgement."
     }
   ]
 }

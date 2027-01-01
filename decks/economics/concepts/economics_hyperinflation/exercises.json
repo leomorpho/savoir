@@ -1,21 +1,32 @@
 {
   "format": "text/1",
   "mistake": "Printing a bit less quickly is enough to end runaway inflation.",
-  "animation_todo": "Set a budget gap and tax delay. The learner changes the currency rule and budget and watches expectations.",
+  "animation_todo": "A government cash box between tax assessment and tax collection. One setting is how fast prices rise, and the collected notes buy fewer goods, leaving a wider gap.",
   "exercises": [
     {
       "id": "economics_hyperinflation-tax-melts",
-      "type": "qa",
-      "q": "A government prints money to cover a gap, and prices begin to race. Why can this inflation itself make the gap bigger?",
-      "a": "Taxes are worked out before they are paid. By the time the money arrives it buys much less, so the government's real income falls and it prints even more.",
-      "why": "This loop is why hyperinflation accelerates. Stopping it means closing the gap some other way, not just printing more slowly."
+      "type": "mcq",
+      "q": "A government prints money to cover a gap and prices race. Why can the inflation make the gap larger?",
+      "options": [
+        "Taxpayers must pay in foreign money, which the government cannot use",
+        "Higher prices automatically reduce the number of workers to tax",
+        "Taxes collected later buy much less than when they were assessed",
+        "The central bank must return every new note to the treasury"
+      ],
+      "answer": 2,
+      "why": "The government's real income falls between the bill and the payment, so it prints even more."
     },
     {
       "id": "economics_hyperinflation-overnight",
-      "type": "qa",
-      "q": "Ending ordinary inflation can bring a long slump. On one economist's reading, Germany's runaway inflation of 1923 stopped within weeks without one. What would explain that?",
-      "a": "It was driven by the expectation of endless printing. A new currency, a balanced budget and an end to central bank lending to the government made people stop expecting it.",
-      "why": "Thomas Sargent made this case from the classic episodes. A new currency without the budget change would have been unlikely to be believed."
+      "type": "find_error",
+      "q": "A minister plans to stop runaway inflation. One step is wrong. Which?",
+      "steps": [
+        "Printing has been paying the government's bills.",
+        "People expect the printing to continue.",
+        "So printing a little less each month will restore trust, even with the same budget gap."
+      ],
+      "wrong": 2,
+      "why": "The gap still has to be filled, so people can still expect new money. A believable change to the budget and to money is needed."
     },
     {
       "id": "economics_hyperinflation-dollar-swap",
@@ -23,6 +34,13 @@
       "q": "A country whose money has lost people's trust drops it and starts using US dollars. Why can this stop the inflation, and what does the country give up?",
       "a": "Its government can no longer print the money people use, so that source of inflation is shut off. It also loses the power to set its own interest rate or print in a crisis.",
       "why": "Ecuador did this in 2000. The same limit that builds trust can hurt later, when a slump calls for cheaper money."
+    },
+    {
+      "id": "economics_hyperinflation-dollar-trade",
+      "type": "qa",
+      "q": "A government considers adopting a foreign currency after people lose trust in its own. What should voters be told they will gain and lose?",
+      "a": "Printing is shut off as a source of inflation, but the country loses its own interest rate and the ability to print in a crisis.",
+      "why": "The limit that builds trust can hurt later when a slump calls for cheaper money."
     }
   ]
 }

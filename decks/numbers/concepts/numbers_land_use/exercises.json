@@ -1,35 +1,53 @@
 {
  "format": "text/1",
  "mistake": "Food production is mostly crops for people, and cities are what is using up the land.",
- "animation_todo": "A harvest split into bowls for people, animals and fuel. Move shares and see food delivered.",
+ "animation_todo": "A harvest as a stream splitting into people, animals and fuel, ending in plates. One control moves grain from animals to plates and the plates fill.",
  "exercises": [
   {
    "id": "numbers_land_use_cities",
    "type": "qa",
-   "q": "Someone worried about running out of land blames cities. Where is the much bigger claim?",
-   "a": "Farming, above all pasture and feed for livestock.",
-   "why": "Built-up land is a tiny fraction."
+   "q": "Someone blames cities for most human land use. What larger use should they examine?",
+   "a": "Farming, especially pasture and crops grown to feed livestock.",
+   "why": "Built areas occupy much less land than farming."
   },
   {
    "id": "numbers_land_use_feed",
-   "type": "qa",
-   "q": "Grain fed to animals returns as meat and milk. Why is it still a large loss of food energy?",
-   "a": "The animal uses most of the energy to live and move.",
-   "why": "Only a share returns as food."
+   "type": "mcq",
+   "q": "Grain is fed to an animal and later eaten as meat or milk. Why is some food energy lost on the way?",
+   "options": [
+    "The animal uses much of that energy to live and move",
+    "Meat and milk hold energy that people cannot digest",
+    "Grain loses most of its energy while it is stored",
+    "Feed crops yield less per field than food crops do"
+   ],
+   "answer": 0,
+   "why": "Only part of the animal's feed energy returns as animal food."
   },
   {
    "id": "numbers_land_use_grazing",
    "type": "qa",
-   "q": "Someone proposes ending all grazing and growing vegetables on that land. What is the snag?",
-   "a": "Much of it is too dry, steep or rough to plough.",
-   "why": "Land quality limits the swap."
+   "q": "Why can grazing land sometimes produce food where crop farming cannot?",
+   "a": "It may be too dry, steep or rough to plough, while animals can eat grass there.",
+   "why": "The land does not necessarily suit both uses."
   },
   {
    "id": "numbers_land_use_fuel",
    "type": "qa",
-   "q": "Why can a rule about car fuel change how much of a harvest is left for food?",
-   "a": "Crops turned into fuel are unavailable for eating or feeding in the same form.",
-   "why": "Demand for fuel competes with food and feed."
+   "q": "How can a rule requiring crop fuel leave less food from the same harvest?",
+   "a": "Crops used as fuel cannot also be eaten in that form or fed to animals.",
+   "why": "A harvest has competing destinations."
+  },
+  {
+   "id": "numbers_land_use_tonnage",
+   "type": "find_error",
+   "q": "A planner reads a record maize harvest. Which step is wrong?",
+   "steps": [
+    "A maize harvest reaches a record tonnage.",
+    "All of each added tonne therefore becomes food on a plate.",
+    "A planner should check how much goes to animals and fuel."
+   ],
+   "wrong": 1,
+   "why": "Feed conversion and fuel use mean tonnage differs from food reaching people."
   }
  ]
 }

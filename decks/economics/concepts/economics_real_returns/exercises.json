@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "A higher interest rate or bigger balance always means being richer.",
-  "animation_todo": "Set a savings rate and an inflation rate. The learner watches the balance climb while a basket of goods it can buy grows or shrinks.",
-  "exercises": [
-    {
-      "id": "economics_real_returns-raise-and-prices",
-      "type": "qa",
-      "q": "A worker gets a 4 percent raise while the prices they pay rise 6 percent. Are they better off?",
-      "a": "No. Their pay buys about 2 percent less than before.",
-      "why": "The raise is real money but not more purchasing power."
-    },
-    {
-      "id": "economics_real_returns-cheap-loan",
-      "type": "qa",
-      "q": "Someone borrows at 6 percent when everyone expects 10 percent inflation, and their pay rises with prices. Why might this be cheap borrowing?",
-      "a": "They repay money that buys much less than what they borrowed. The real rate is about minus 4 percent.",
-      "why": "A large nominal rate can still be a negative real rate."
-    },
-    {
-      "id": "economics_real_returns-two-accounts",
-      "type": "qa",
-      "q": "Country A pays 9 percent on savings with 8 percent inflation. Country B pays 3 percent with 0 percent inflation. Where does a saver gain more purchasing power?",
-      "a": "In B, about 3 percent against about 1 percent in A, before taxes and currency changes.",
-      "why": "Compare after inflation, not headline rates."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "A higher interest rate or bigger balance always means being richer.",
+ "animation_todo": "A savings jar beside a shopping basket. One setting: the inflation rate. The money grows by the same amount while the number of goods it can buy rises or falls.",
+ "exercises": [
+  {
+   "id": "economics_real_returns-raise-and-prices",
+   "type": "qa",
+   "q": "A worker gets a 4 percent raise while the prices they pay rise 6 percent. Are they better off?",
+   "a": "No. Their pay buys about 2 percent less than before.",
+   "why": "The raise is real money but not more purchasing power."
+  },
+  {
+   "id": "economics_real_returns-cheap-loan",
+   "type": "qa",
+   "q": "Someone borrows at 6 percent when everyone expects 10 percent inflation, and their pay rises with prices. Why might this be cheap borrowing?",
+   "a": "They repay money that buys much less than what they borrowed. The real rate is about minus 4 percent.",
+   "why": "A large nominal rate can still be a negative real rate."
+  },
+  {
+   "id": "economics_real_returns-two-accounts",
+   "type": "mcq",
+   "q": "Country A pays 9 percent on savings with 8 percent inflation. Country B pays 3 percent with stable prices. Ignoring tax and currency changes, where does a saver gain more buying power?",
+   "options": [
+    "In A, because its stated interest rate is much higher",
+    "In B, because the gain there is about three times as large",
+    "In A, because higher inflation raises the value of savings",
+    "In neither, because both come out about equal after prices"
+   ],
+   "answer": 1,
+   "why": "A leaves about 1 percent after prices and B about 3 percent."
+  },
+  {
+   "id": "economics_real_returns-raise-check",
+   "type": "find_error",
+   "q": "A worker judges a pay rise. Which step goes wrong?",
+   "steps": [
+    "Pay rises by 4 percent.",
+    "The prices the worker pays rise by 6 percent.",
+    "The worker has more money and so can buy more than before."
+   ],
+   "wrong": 2,
+   "why": "Prices rose faster than pay, so the larger pay buys about 2 percent less."
+  }
+ ]
 }

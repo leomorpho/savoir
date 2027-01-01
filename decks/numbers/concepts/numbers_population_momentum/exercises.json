@@ -25,12 +25,12 @@
    "type": "mcq",
    "q": "A country had very few births for a generation. Families now return to two children per couple. What happens to the population next, leaving migration aside?",
    "options": [
-    "It can keep shrinking for some time, since few people are reaching parent age",
     "It stops shrinking at once, since each couple now replaces itself",
+    "It can keep shrinking for some time, since few people are reaching parent age",
     "It grows at once, since more babies are born per couple than before",
     "It stays level until the old generation has grown smaller, then grows"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "The small generation becomes the parents. Even at two children each, they add few babies while larger older groups die."
   },
   {
@@ -39,11 +39,11 @@
    "q": "A report says the world's number of children has stopped rising, while the total population is still expected to grow for decades. Which explanation fits?",
    "options": [
     "Newborn numbers are sure to rise again soon",
-    "Large young groups are aging into ages once held by small groups",
     "The count of children must be wrong if the total is still rising",
-    "Only migration between countries can raise a total with level births"
+    "Only migration between countries can raise a total with level births",
+    "Large young groups are aging into ages once held by small groups"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "The bottom of the age mix can level off while adults and older ages keep filling. Longer lives add to this."
   },
   {
@@ -51,13 +51,25 @@
    "type": "mcq",
    "q": "Which statement about a population a few decades ahead is on the firmest ground?",
    "options": [
-    "The number of working-age people, since most of them are already born",
-    "The number of newborns, since family size rarely changes",
-    "The number of migrants, since borders are recorded",
-    "The exact total, since today's birth rate fixes it"
+    "Newborn numbers, since family size changes very little",
+    "Working-age numbers, since most of those people are born",
+    "Migrant numbers, since border crossings are recorded",
+    "The exact total, since today's birth rate settles it"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "People already born can be aged forward with fewer assumptions. Future births and migration are guesses."
+  },
+  {
+   "id": "numbers_population_momentum-error",
+   "type": "find_error",
+   "q": "A town has many children and few old residents. Families now have two children per two adults, with no migration. One step is wrong. Which?",
+   "steps": [
+    "Each new group is about the size of its parents' group.",
+    "The large group of children will move into adulthood and later old age.",
+    "So the total population must stop growing immediately."
+   ],
+   "wrong": 2,
+   "why": "Older rows are still filling with larger groups, while few people leave from old age. The total can keep growing."
   }
  ]
 }

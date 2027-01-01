@@ -1,14 +1,20 @@
 {
  "format": "text/1",
  "mistake": "The problem is mostly how much plastic we use, and recycling bins take care of it.",
- "animation_todo": "Waste from two cities flowing to landfill, rivers or the sea, with collection as a lever.",
+ "animation_todo": "A street map of one city beside a river, with the same bottles dropped at every house. One setting: how many streets the truck visits. After rain, litter from unvisited streets travels down the river.",
  "exercises": [
   {
    "id": "numbers_plastic_fate_two_cities",
-   "type": "qa",
-   "q": "Two cities use the same plastic but one sends far more to the sea. What is the likeliest difference?",
-   "a": "Whether rubbish gets collected. Collected waste mostly ends in landfill or incinerators, while uncollected waste can be washed into rivers.",
-   "why": "Uncollected waste is dumped where water carries it."
+   "type": "mcq",
+   "q": "Two cities use the same amount of plastic, but one sends far more down its river. Which difference most likely explains it?",
+   "options": [
+    "Its residents sort fewer items into recycling bins",
+    "Its shops hand out thinner wrappers",
+    "Its landfill is larger and farther from the centre",
+    "Much of its rubbish is never collected"
+   ],
+   "answer": 3,
+   "why": "Collected waste mostly goes to landfill or incinerators. Uncollected waste can wash into water."
   },
   {
    "id": "numbers_plastic_fate_patch",
@@ -23,6 +29,18 @@
    "q": "You sort plastic into the recycling bin. Why is that no guarantee of new plastic?",
    "a": "Collected plastic is often mixed or dirty, so much is rejected and much of what is processed becomes lower-grade material.",
    "why": "Mixed and dirty material is hard to reuse."
+  },
+  {
+   "id": "numbers_plastic_fate_fe",
+   "type": "find_error",
+   "q": "A campaign plans to clear the Pacific garbage patch. Which step is wrong?",
+   "steps": [
+    "Better rubbish trucks on land would remove the whole Pacific patch.",
+    "The patch is a thin scatter rather than a solid island.",
+    "It contains a lot of fishing gear."
+   ],
+   "wrong": 0,
+   "why": "Fishing gear does not come from household collection, so that part needs its own fix."
   }
  ]
 }

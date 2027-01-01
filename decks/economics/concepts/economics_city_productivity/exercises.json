@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "The whole urban pay gap is what a move would give anyone.",
-  "animation_todo": "Move workers with different skills between places. The learner splits the gap into sorting and place.",
-  "exercises": [
-    {
-      "id": "economics_city_productivity-crowded-why",
-      "type": "qa",
-      "q": "Cities are expensive and crowded, yet firms keep paying more to have workers there. What can a big city give a firm that a quiet town cannot?",
-      "a": "A deep pool of workers to match with jobs, specialised suppliers close by, and ideas that pass between people. Together these can raise what each person produces.",
-      "why": "Matching matters for workers too. With many employers in reach, you can find the job that suits your skill and leave a bad one."
-    },
-    {
-      "id": "economics_city_productivity-sorting",
-      "type": "qa",
-      "q": "Someone points out that city workers earn much more and concludes that moving to a city would raise anyone's pay by that whole gap. What is wrong with this?",
-      "a": "Part of the gap exists because people with more skill or drive are more likely to live in cities. Only the rest is something the place itself adds.",
-      "why": "Following the same people as they move suggests about half the raw gap is about who is there. The part the city adds is partly learned over time and kept after leaving."
-    },
-    {
-      "id": "economics_city_productivity-suburb-not-far",
-      "type": "qa",
-      "q": "Many office workers can now work from home some days. Why might that send them to the city's outer suburbs more than to a remote village?",
-      "a": "If they still go in some days, they need to be within reach of the office. A longer trip made less often becomes bearable, but a very long one does not.",
-      "why": "This has been called a donut effect: the centre empties a little and the ring around it grows. Fully remote workers have more freedom, but they are a different case."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "The whole urban pay gap is what a move would give anyone.",
+ "animation_todo": "A map with workers and employers as dots. Grow the town with one slider and watch more close matches join by lines.",
+ "exercises": [
+  {
+   "id": "economics_city_productivity-crowded-why",
+   "type": "mcq",
+   "q": "Firms keep paying more for staff in an expensive, crowded city. Which best explains why that can make sense?",
+   "options": [
+    "Staff can produce more there through better matches, suppliers and shared ideas",
+    "Higher rents raise output there, because staff must work harder to cover them",
+    "Crowding lowers each worker’s output, but firms there have no way to leave it",
+    "City staff produce more only because more skilled people choose to live there"
+   ],
+   "answer": 0,
+   "why": "Density can add to output, although part of the pay gap does reflect who lives there. Matching matters for workers too. With many employers in reach, you can find the job that suits your skill and leave a bad one."
+  },
+  {
+   "id": "economics_city_productivity-sorting",
+   "type": "find_error",
+   "q": "City workers earn much more than rural workers. One step is wrong. Which?",
+   "steps": [
+    "Any rural worker who moves will gain the whole raw gap at once.",
+    "Some of the gap may reflect skill or drive among people who live in cities.",
+    "Following movers can help separate the place effect from who moves."
+   ],
+   "wrong": 0,
+   "why": "Part of the gap reflects who lives in cities. Following movers suggests this is about half. The city’s own contribution builds partly over time and can stay with people after they leave."
+  },
+  {
+   "id": "economics_city_productivity-suburb-not-far",
+   "type": "qa",
+   "q": "Many office workers can now work from home some days. Why might that send them to the city's outer suburbs more than to a remote village?",
+   "a": "If they still go in some days, they need to be within reach of the office. A longer trip made less often becomes bearable, but a very long one does not.",
+   "why": "This has been called a donut effect: the centre empties a little and the ring around it grows. Fully remote workers have more freedom, but they are a different case."
+  },
+  {
+   "id": "economics_city_productivity-test-claim",
+   "type": "qa",
+   "q": "A study finds that city workers earn more. What would you look at to learn how much the city itself adds?",
+   "a": "Follow the same workers before and after they move, including how their pay changes over time. That reduces the effect of differences between people.",
+   "why": "Comparing different residents alone mixes place with skill and drive."
+  }
+ ]
 }

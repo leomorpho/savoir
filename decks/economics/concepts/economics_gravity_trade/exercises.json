@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "Countries only trade because they are different, and cheap shipping makes distance irrelevant.",
-  "animation_todo": "Set the size and distance between pairs of economies. The learner sees trade volume change and variety emerge from longer runs.",
-  "exercises": [
-    {
-      "id": "economics_gravity_trade-cars-both-ways",
-      "type": "qa",
-      "q": "Two equally rich countries with the same skills both make cars. Why would they still gain by selling cars to each other?",
-      "a": "Each can make fewer models in longer runs, which lowers costs, and buyers in both get more choice by importing the rest.",
-      "why": "The older idea of trade needs countries to differ in what they are relatively good at. This explanation works even between near twins, so long as size brings savings and people like variety."
-    },
-    {
-      "id": "economics_gravity_trade-far-but-connected",
-      "type": "qa",
-      "q": "Ships and phone calls are vastly cheaper than a century ago. Why might two distant countries still trade much less than two neighbours of the same size?",
-      "a": "Distance carries costs beyond freight: time differences, language, trust, contracts and simply knowing whom to deal with.",
-      "why": "Across many studies the drag of distance has not faded. Cheaper transport helps both near and far partners, so it does not by itself remove the advantage of being close."
-    },
-    {
-      "id": "economics_gravity_trade-hostile-neighbour",
-      "type": "qa",
-      "q": "A government dislikes its large next-door neighbour and wants to shift trade to a friendly country across the world. What will it be pushing against?",
-      "a": "The pull of size and distance. A big, close economy is a natural partner, and a faraway one carries extra costs that goodwill does not remove.",
-      "why": "Tariffs and agreements can shift trade, so politics is not powerless. But the shift usually has a price, because the new partner is harder and dearer to deal with."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "Countries only trade because they are different, and cheap shipping makes distance irrelevant.",
+ "animation_todo": "A map with two economies as circles. One setting: distance between them. The trade band thins as they move apart even when freight is cheap.",
+ "exercises": [
+  {
+   "id": "economics_gravity_trade-cars-both-ways",
+   "type": "mcq",
+   "q": "Two equally skilled neighbouring countries each make cars. Why might trading cars between them still help?",
+   "options": [
+    "Each can make fewer models in longer runs",
+    "One must be unable to make any sort of car at all",
+    "Shipping cars between them must cost nothing at all",
+    "Their buyers must all want exactly the same model"
+   ],
+   "answer": 0,
+   "why": "Scale lowers production costs, while imports keep more choices available."
+  },
+  {
+   "id": "economics_gravity_trade-far-but-connected",
+   "type": "find_error",
+   "q": "Cheap calls and shipping reach two distant countries. Which step goes wrong?",
+   "steps": [
+    "Once calls and shipping are cheap, distance creates no cost in doing business.",
+    "Freight and communication become cheaper.",
+    "Time zones and unfamiliar contracts can still make dealings harder."
+   ],
+   "wrong": 0,
+   "why": "Lower transport cost removes only part of the burden of distance."
+  },
+  {
+   "id": "economics_gravity_trade-hostile-neighbour",
+   "type": "qa",
+   "q": "A government dislikes its large next-door neighbour and wants to shift trade to a friendly country across the world. What will it be pushing against?",
+   "a": "The pull of size and distance. A big, close economy is a natural partner, and a faraway one carries extra costs that goodwill does not remove.",
+   "why": "Tariffs and agreements can shift trade, so politics is not powerless. But the shift usually has a price, because the new partner is harder and dearer to deal with."
+  },
+  {
+   "id": "economics_gravity_trade-two-markets",
+   "type": "qa",
+   "q": "A firm can sell to a large country far away or an equally large one next door with a shared language. Freight costs are the same. Which likely costs less to deal with, and why?",
+   "a": "The neighbour. Time zones, language, trust, contracts and contacts add costs that freight prices do not show.",
+   "why": "Distance and unfamiliarity are more than shipping."
+  }
+ ]
 }

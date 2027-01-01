@@ -1,11 +1,19 @@
 # Conditional projections
 
-**A warming projection says what follows from stated policies, so compare only like with like.** Effects such as sea rise continue long after temperature levels off.
+**A warming projection is a result under stated assumptions, not one forecast of the future.** Compare two figures only after checking what each assumes about policy and pledges.
 
-## How it works
+## Two honest headlines
 
-Figures differ by whether they count only policies now in force or assume all pledges are kept, and each has a probability range. Projections made years ago were higher partly because governments have since adopted more, not only because they were wrong. The sea responds over centuries, so stabilising temperature does not end the change.
+Suppose one report says 2.8 °C and another says 2.3 °C. The first may count only policies now in force. The second may assume every pledge is kept. Both can be sound, and each still has a probability range.
 
-## A case
+## Why older figures differ
 
-Two headlines, 2.8 °C and 2.3 °C, can both be right: one counts current policy, the other all pledges.
+Projections made years ago were higher partly because governments have adopted more policies since. A change in the conditions lowers the figure without showing that the old calculation was simply wrong.
+
+## Level is not finished
+
+Picture temperature levelling off. Sea level keeps responding for centuries, because the ocean adjusts slowly. Stopping the rise in temperature does not stop every effect.
+
+## Before comparing
+
+Line up the policy assumption, the date and the likely range. A coastal planner should also look past the year the temperature settles, since water can keep rising.

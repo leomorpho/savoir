@@ -1,28 +1,46 @@
 {
  "format": "text/1",
  "mistake": "Something small worldwide cannot matter much anywhere, or must be the main driver if it is in the news.",
- "animation_todo": "A world bar with a tiny slice and a zoomed map where that slice sits in one spot.",
+ "animation_todo": "A map with one power line into one town and a small world bar beside it. One control moves new data centres from spread out to clustered and the town's line overloads while the world bar stays put.",
  "exercises": [
   {
    "id": "numbers_electricity_demand_local",
-   "type": "qa",
-   "q": "Data centres use a couple of percent of world electricity. Why can one region scramble to build lines?",
-   "a": "They concentrate in a few places, making a large local load.",
-   "why": "Concentration changes the local picture."
+   "type": "mcq",
+   "q": "A cluster of data centres strains one region while adding little to the world's total electricity use. Why?",
+   "options": [
+    "They run only at the hours when world demand peaks",
+    "Their large demand falls on the same few local grids",
+    "Their demand is left out of the world total",
+    "They use more power than all the homes in the world"
+   ],
+   "answer": 1,
+   "why": "A small global share can still be a large addition at one location."
   },
   {
    "id": "numbers_electricity_demand_driver",
    "type": "qa",
-   "q": "A friend says AI is surely the main reason the world will need more electricity. What would you point to?",
-   "a": "Ordinary growth in appliances, vehicles and industry across billions.",
-   "why": "Current forecasts put them as a minor part of growth."
+   "q": "Why might AI be in the news without being the main cause of world electricity growth?",
+   "a": "Wider use of appliances, cooling, vehicles and industry can add more demand overall.",
+   "why": "A visible source need not be the largest."
   },
   {
    "id": "numbers_electricity_demand_two_figures",
    "type": "qa",
-   "q": "Two respected bodies give different figures for data-centre use. Why might neither be wrong?",
-   "a": "They can cover different years and draw the boundary differently.",
-   "why": "Estimates depend on definitions and timing."
+   "q": "Why can two careful estimates of data-centre electricity use differ?",
+   "a": "They may cover different years or include different things within data centres.",
+   "why": "A boundary affects the total."
+  },
+  {
+   "id": "numbers_electricity_demand_grid",
+   "type": "find_error",
+   "q": "A planner assesses a proposed data centre. Which step is wrong?",
+   "steps": [
+    "Data centres use a small share of world electricity.",
+    "So each local line has plenty of room for a new one.",
+    "A planner should check capacity where it would connect."
+   ],
+   "wrong": 1,
+   "why": "A world share cannot show the load on one line."
   }
  ]
 }

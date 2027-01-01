@@ -1,28 +1,46 @@
 {
   "format": "text/1",
   "mistake": "A long expansion is overdue for a recession, or one miss proves a forecaster useless.",
-  "animation_todo": "Draw many years with random shocks and a reacting policy. The learner sees probabilities only make sense over many runs.",
+  "animation_todo": "A grid of many possible years. One setting is the stated chance of recession, and the shaded years show that no single year can confirm or refute it.",
   "exercises": [
     {
       "id": "economics_recession_forecasts-forecast-undoes",
-      "type": "qa",
-      "q": "Suppose a perfectly trusted forecaster announces that a recession will begin exactly one year from today. Why would the announcement itself make it hard to be right?",
-      "a": "Firms and households would react at once by cutting spending, and policymakers would try to head it off. The slump might start early, shrink or never happen.",
-      "why": "A weather forecast does not change the weather, but an economic forecast can change behaviour. That is only part of the story: many recessions also begin with shocks nobody could have timed."
+      "type": "mcq",
+      "q": "A trusted forecaster announces a recession in exactly one year. Why is it now hard for the forecast to be right?",
+      "options": [
+        "A forecast forces the central bank to raise its rate that day",
+        "Recessions can only start after a long expansion has ended",
+        "Households cannot change spending once a forecast is made",
+        "Firms and policymakers react at once, so the timing can change"
+      ],
+      "answer": 3,
+      "why": "The warning can bring a slump early, shrink it or head it off. Many recessions also start with shocks nobody could have timed."
     },
     {
       "id": "economics_recession_forecasts-old-boom",
-      "type": "qa",
-      "q": "A country's economy has grown for ten years straight, and a commentator says a recession is now overdue. What is wrong with that reasoning?",
-      "a": "An expansion does not wear out with age. In postwar American data, a long one was no more likely to end in any given month than a short one. Something has to knock it over.",
-      "why": "It feels right because we think of growth as a cycle with a rhythm. A long expansion may still have built up risks such as heavy borrowing, but those are the things to look for, not the age."
+      "type": "find_error",
+      "q": "A commentator says a long expansion is overdue for a recession. One step is wrong. Which?",
+      "steps": [
+        "The economy has grown for many years.",
+        "Risks such as heavy borrowing may have built up.",
+        "So its age alone shows that a recession is now due."
+      ],
+      "wrong": 2,
+      "why": "In postwar American data, long expansions were no more likely to end in a given month than short ones. Something has to knock it over."
     },
     {
       "id": "economics_recession_forecasts-two-in-three",
       "type": "qa",
-      "q": "In late 2022 many economists put the odds of an American recession within a year at about two in three. None came. Why does that alone not show they reasoned badly?",
-      "a": "A two in three chance leaves one in three that nothing happens. A probability can only be judged over many calls, by whether such events happen about as often as claimed.",
-      "why": "The longer record is less kind: forecasters have missed nearly all the recessions that did happen. So one miss proves little, while a pattern of misses says a lot."
+      "q": "Economists put the odds of a recession within a year at two in three, and none comes. What would you need before saying they reasoned badly?",
+      "a": "Their record over many forecasts, to see whether such events happen about as often as claimed.",
+      "why": "One miss fits a one-in-three chance. The longer record is less kind, since forecasters have missed nearly all recessions that happened."
+    },
+    {
+      "id": "economics_recession_forecasts-plan-anyway",
+      "type": "qa",
+      "q": "A shop owner asks for the date of the next recession before taking a big loan. What should a forecaster offer instead?",
+      "a": "A range of odds and a plan for both outcomes, such as keeping enough cash to survive a fall in sales.",
+      "why": "Signals shift the chance without setting a date, so decisions should survive either result."
     }
   ]
 }

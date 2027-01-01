@@ -1,11 +1,15 @@
 # Harm per unit delivered
 
-**Compare energy sources by harm per unit of electricity, not by how dramatic their accidents are.** Fear can cause deaths too.
+**Compare sources by harm for the electricity they deliver.** A dramatic rare accident can draw attention from harm that happens every day.
 
-## How it works
+## The smoke outside the window
 
-Coal and oil kill far more people per unit of electricity than wind, solar or nuclear, mostly through air pollution that harms people daily. At Fukushima, evacuation-related deaths far exceeded recognised radiation deaths. Experts' estimates of pollution deaths differ several times over, yet even the lowest leaves coal vastly ahead.
+Imagine a town keeping a coal plant because a nuclear accident sounds frightening. The coal smoke harms people living with it day after day. A fair comparison includes that routine harm as well as accidents.
 
-## A case
+Coal and oil cause far more deaths per unit of electricity than wind, solar or nuclear, mostly through air pollution. Estimates vary greatly, but even the lower estimates keep coal far ahead of solar in harm.
 
-A town keeps its coal plant because nuclear accidents frighten people. The daily smoke is left out of the comparison.
+## A response can also harm
+
+After the Fukushima accident, deaths linked to evacuation and disruption far exceeded deaths recognised from radiation. That does not mean danger should be ignored. It means a response must weigh both the hazard and the harm caused by leaving or delaying care.
+
+When comparing choices, count harms from ordinary operation, accidents and responses for the same amount of power.

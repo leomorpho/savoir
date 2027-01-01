@@ -1,11 +1,21 @@
 # At risk is not gone
 
-**"Threatened" means at risk, not extinct, and a fast rate is not yet a mass loss.** Species totals are often extrapolated from the few assessed.
+**Threatened means at risk of extinction, not already gone.** A species on a warning list is still alive in most cases, and a fast rate of loss is not yet a mass extinction.
 
-## How it works
+## From a few to all
 
-The **Red List** has assessed only a small fraction of species. The often quoted million threatened species applies the share at risk among well-studied groups to an estimate of all species, so it shows scale, not a count. Species recorded extinct since 1500 are far fewer, partly because confirming an extinction takes years. A **mass extinction** means losing over three quarters of species, which has not happened.
+Imagine checking a few hundred kinds of animal in well-studied groups and finding some at risk. Applying that share to an estimate of every species gives a large number. It shows the scale of the problem. It is not a list of checked species.
 
-## A case
+The **Red List** has assessed only a small fraction of species. The often quoted million threatened species comes from this kind of extrapolation.
 
-Tens of thousands are listed as threatened while under a thousand are recorded extinct. Threatened species are mostly still alive: the label warns of the future.
+## Gone takes proof
+
+Species recorded extinct since 1500 are far fewer than those listed as threatened. Proving that none survive can take years, and listed species are mostly still living.
+
+## A term with a threshold
+
+A **mass extinction** means losing more than three quarters of species. That has not happened. A rate far above the usual fossil rate is a warning about where things may go.
+
+## Read the warning
+
+Treat a threatened label as a reason to act while the species can still be saved. Before quoting a total, ask whether it counts assessed species or estimates all of them.

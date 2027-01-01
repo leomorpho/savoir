@@ -1,26 +1,37 @@
 {
   "format": "text/1",
   "mistake": "Zero tariffs mean trade is as easy as inside a shared market, and agreements only remove tariffs.",
-  "animation_todo": "Negotiate tariffs between large countries and then add border checks. The learner sees retaliation deter cheating and paperwork cut trade at zero tariffs.",
+  "animation_todo": "A lorry of cheese approaches a border with the tariff showing zero. One setting switches membership of the shared market, and forms, inspections and a lengthening queue appear.",
   "exercises": [
     {
       "id": "economics_trade_agreements-why-bargain",
-      "type": "qa",
-      "q": "Lowering its own tariffs would help a large country's shoppers. Why might it still refuse to do so without a promise from others?",
-      "a": "A large buyer can push part of a tariff's cost onto foreign sellers, so it is tempted to keep tariffs. Bargaining lets all give up that temptation together.",
-      "why": "If each large country taxes the others, most end up worse off than with mutual cuts. Governments also find it easier to face down protected firms when exporters stand to gain."
+      "type": "mcq",
+      "q": "Lowering its own tariffs would help a large country's shoppers. Why might it still wait for partners to cut theirs too?",
+      "options": [
+        "Cutting alone always leaves its shoppers worse off, because cheaper imports destroy more than they save them",
+        "A treaty lets it swap tariffs for other barriers that partners have agreed never to notice or challenge",
+        "Its own exporters pay the tariff whenever it lowers one, unless partners promise to repay them",
+        "It can push some of a tariff's cost onto foreign sellers, and bargaining lets all give up that temptation together"
+      ],
+      "answer": 3,
+      "why": "If large countries all tax one another, most end up worse off than with mutual cuts. Exporters who stand to gain also help the government face down protected firms."
     },
     {
       "id": "economics_trade_agreements-tied-hands",
-      "type": "qa",
-      "q": "A government privately wants low tariffs but faces a powerful industry demanding protection. How can signing a treaty help it?",
-      "a": "Breaking the treaty would bring retaliation against the country's exporters, so the government can credibly refuse and exporters have reason to back it.",
-      "why": "The promise is useful because it is costly to break. It works only if partners would in fact retaliate."
+      "type": "find_error",
+      "q": "A government wants to keep tariffs low despite a loud industry. One step in the argument for signing a treaty is wrong. Which?",
+      "steps": [
+        "Under the treaty, raising tariffs would invite retaliation against the country's exporters.",
+        "So exporters have a reason to back the government when the industry asks for protection.",
+        "The treaty works even if partners would never retaliate, because signing is enough."
+      ],
+      "wrong": 2,
+      "why": "The promise is useful because breaking it is costly. If nobody would respond, there is little to restrain the government."
     },
     {
       "id": "economics_trade_agreements-into-the-void",
       "type": "qa",
-      "q": "A country loses a ruling at the World Trade Organization and appeals, knowing the appeals court cannot sit. Why does that matter for the whole system?",
+      "q": "Suppose a country loses a trade ruling and appeals, knowing the appeals court cannot sit. Why does that matter for the whole system?",
       "a": "The ruling never takes effect, so the loser faces no authorised consequence. Rules become much easier to ignore.",
       "why": "The United States blocked new appeal judges, which stalled the court from 2019. Some members agreed an interim arrangement among themselves, which does not cover everyone."
     },

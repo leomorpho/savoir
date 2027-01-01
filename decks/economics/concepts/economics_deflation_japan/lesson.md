@@ -1,15 +1,19 @@
 # Falling prices and debt
 
-**Falling prices make fixed debts heavier and can feed on themselves**, especially when rates are near zero and banks are failing.
+**Falling prices make fixed debts heavier and can feed on themselves,** especially when rates are near zero and banks are failing.
 
-## Mechanism
+## Pay falls, loan stays
 
-Incomes fall while debt payments do not. Borrowers cut spending and default, banks fail and take knowledge of borrowers with them. A small positive inflation target gives room to cut rates and ease pay adjustment. Lower inflation does not reverse earlier rises.
+Shops cut prices and employers cut pay, but your loan payment does not change. It takes a larger share of income. Borrowers spend less or default. Prices fall further and banks can fail, taking knowledge of local borrowers with them.
 
-## Worked example
+## Two kinds of cheap
 
-Under a gold standard, countries that left it earlier could create money sooner and recovered sooner.
+Goods can get cheaper because making them takes less work. That is far less harmful than a property crash that leaves people owing more than they own.
 
-## Where it stops
+## Why aim above zero
 
-Cheaper production is far less harmful than a debt-laden asset crash. Japan's slow total growth owes much to a shrinking workforce. The exact target of 2 percent is a convention.
+A small positive inflation target leaves room to cut rates in a slump and makes pay adjustment easier. Exactly 2 percent is a convention. Lower inflation also does not undo earlier price rises: only falling prices would.
+
+## Read growth with care
+
+A country with a shrinking workforce may grow slowly in total while doing better per working-age adult. Japan's slow total growth owes much to this.

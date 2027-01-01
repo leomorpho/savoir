@@ -1,15 +1,13 @@
 # Resource wealth
 
-**Resource wealth can weaken an economy if it crowds out other exports, frees rulers from taxpayers or makes budgets swing.**
+**Resource wealth can weaken an economy if it squeezes other exports, frees rulers from taxpayers or makes budgets swing.** It is a risk, not a rule.
 
-## Mechanism
+## A gas boom reaches a factory
 
-Foreign demand pushes up the currency, so other exporters struggle. Revenue without taxes weakens the bargain between rulers and citizens. Spending each boom year's income as it arrives amplifies price swings.
+A country strikes gas. Foreign buyers want its currency to buy it, so the currency rises. A local factory's goods now cost more abroad, and cheaper imports arrive. Losing that factory can also lose skills that are hard to rebuild.
 
-## Worked example
+## Spend the income on purpose
 
-A country strikes gas. Its currency rises and factories lose foreign buyers, while the budget now depends on one volatile price.
+If rulers need few taxes, citizens may have less leverage over them. If each boom year is spent at once, a price fall can force sharp cuts.
 
-## Where it stops
-
-Outcomes vary with institutions and spending rules. A savings fund helps only if governments obey it, and a poor country may rightly invest more now.
+A savings fund can steady spending and keep wealth for later, but only if officials follow its rules. A poor country with urgent needs may still have good reason to invest more now. Judge the plan by both the needs and the budget's exposure to price falls.

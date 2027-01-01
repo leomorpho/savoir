@@ -1,15 +1,13 @@
 # Size and distance
 
-**Much trade is similar rich countries swapping varieties, and it rises with size and falls with distance.**
+**Trade often links similar countries. It rises with their economic size and falls with distance.**
 
-## Mechanism
+## Two neighbours both make cars
 
-Longer production runs lower costs and buyers like choice, so near-identical countries still trade. Distance carries more than freight: language, trust, time zones and knowing whom to deal with.
+Each neighbour can make fewer car models in longer runs, lowering costs, and import other models. Buyers in both countries get more choice. Two countries need not be very different for trade to make sense.
 
-## Worked example
+## Distance is more than shipping
 
-Two neighbours both make cars and sell them to each other, each making fewer models in longer runs.
+A faraway partner can also mean different languages, time zones, contracts, less trust and fewer personal contacts. Cheaper calls and freight help nearby trade as well as distant trade, so closeness can still matter.
 
-## Where it stops
-
-Policy can redirect trade, usually at a cost. Cheaper shipping has not removed the pull of closeness.
+Governments can use agreements or tariffs to redirect trade, but moving business away from a large neighbour may cost more. When choosing a new export market, check both its size and the whole cost of dealing there, not only freight.

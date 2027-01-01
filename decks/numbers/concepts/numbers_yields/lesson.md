@@ -1,11 +1,19 @@
 # More from the same land
 
-**Higher yields let harvests grow far faster than the land used, mostly through inputs that can change.** Efficiency can spare land, or make clearing more tempting.
+**Higher yields can grow harvests without the same growth in farmland.** Then ask whether the extra harvest spares land or rewards more clearing.
 
-## How it works
+## A field that changes
 
-Since the early 1960s grain output has multiplied while harvested land grew only a little: better seed, fertiliser, irrigation, pest control and machines. A large yield gap often reflects missing inputs and roads, not bad soil. Nitrogen in the air cannot be used by crops. A factory process turns it into fertiliser using hydrogen mostly from natural gas, so gas prices can reach bread. Use is very uneven: some places apply too much, others too little. Bigger harvests could mean less land needed, or more profit from clearing.
+Suppose a farmer gets seed suited to the area, water at the right time, fertiliser and a way to control pests. The same field can produce much more. Machines and roads can also help turn a possible harvest into one that reaches market.
 
-## A case
+Since the early 1960s, world grain output multiplied while harvested land grew only a little. Better inputs carried much of that rise. A low yield compared with another place often reflects missing inputs, roads or credit, not poor soil alone.
 
-A forest-side farmer gets bigger harvests. One person says the forest is safer, another that clearing now pays. Both mechanisms can happen. Land rules decide.
+## Gas in a loaf of bread
+
+Plants cannot use nitrogen directly from the air. Factories turn it into fertiliser using hydrogen mostly from natural gas. A gas price shock can raise fertiliser costs and later affect bread.
+
+Fertiliser is uneven: some places apply too much and others too little.
+
+## Land saved or cleared?
+
+A forest-side farmer gets bigger harvests. If demand stays fixed, less land may be needed. If each cleared field now earns more and rules allow expansion, clearing may increase. Efficiency alone does not protect the forest.

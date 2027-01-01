@@ -1,28 +1,46 @@
 {
  "format": "text/1",
  "mistake": "When a country is promoted to middle-income, its poor people have stopped being poor.",
- "animation_todo": "Households under a country's average bar. Raise the bar over the line and watch individuals stay.",
+ "animation_todo": "A row of houses in one country with their average marked against a middle-income line. One control raises the richest incomes until the average crosses, while the poor houses stay the same.",
  "exercises": [
   {
    "id": "numbers_income_groups_promoted",
    "type": "qa",
-   "q": "A country is promoted to middle-income. Why might a very poor family notice nothing?",
-   "a": "The label follows the average crossing a line, not any one household.",
-   "why": "An average can rise while many stay poor."
+   "q": "A country is promoted to middle-income. Why might a very poor family notice no change?",
+   "a": "The label follows the country's average crossing a line, not that family's income or services.",
+   "why": "An average can rise while individual households do not."
   },
   {
    "id": "numbers_income_groups_charity",
-   "type": "qa",
-   "q": "A charity helps only in low-income countries to reach the extremely poor. What does it miss?",
-   "a": "About half of them, who live in middle-income countries.",
-   "why": "Averages hide who is poor."
+   "type": "mcq",
+   "q": "A charity wants to reach extremely poor households, not just poor countries. What is its best correction?",
+   "options": [
+    "Look for poor households inside middle-income countries too",
+    "Drop each country as soon as its average crosses the line",
+    "Use each country's average to estimate every family's income",
+    "Work in whichever low-income countries have the lowest averages"
+   ],
+   "answer": 0,
+   "why": "A national label describes an average, while poor households can remain within middle-income countries."
   },
   {
    "id": "numbers_income_groups_rank",
    "type": "qa",
-   "q": "Why can a fixed income bar tell you something a bottom-quarter ranking cannot?",
-   "a": "The group can shrink or empty if incomes really rise.",
-   "why": "Ranks are relative. A bar is absolute."
+   "q": "Why can a fixed income bar tell you something a poorest-quarter ranking cannot?",
+   "a": "The group below the bar can shrink or empty when incomes rise. A poorest quarter still has members.",
+   "why": "A fixed standard and a relative position differ."
+  },
+  {
+   "id": "numbers_income_groups_label",
+   "type": "find_error",
+   "q": "A planner reads a country's new income label. Which step is wrong?",
+   "steps": [
+    "A country's average income crosses the middle-income line.",
+    "Every household in it has therefore crossed the same line.",
+    "Some households may still be extremely poor."
+   ],
+   "wrong": 1,
+   "why": "An average can cross a line while many households remain far below it."
   }
  ]
 }

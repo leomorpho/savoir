@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "Raising the tax rate is enough to raise revenue in a mostly informal economy.",
-  "animation_todo": "Send income through employers, firms or cash. The learner changes reporting and watches what the tax office collects at the same rate.",
-  "exercises": [
-    {
-      "id": "economics_tax_capacity-two-taxpayers",
-      "type": "qa",
-      "q": "In Denmark, wages reported by employers are almost never hidden from the tax office, while self-reported income often is. What does this suggest about why poor countries collect so little?",
-      "a": "What matters greatly is whether someone else records the income. Where most people work for cash with no paperwork, the state has little to check against.",
-      "why": "The audits compared income under the same law in the same country, which points to the paper trail. A higher tax rate does little for income the state cannot see."
-    },
-    {
-      "id": "economics_tax_capacity-invoice-chain",
-      "type": "qa",
-      "q": "Under a value-added tax, why would a business want its supplier to put each sale on paper?",
-      "a": "It needs the invoice to claim back the tax paid on its supplies. That same invoice records the supplier's sale where the tax office can find it.",
-      "why": "Each buyer's interest helps expose the seller, so the tax partly polices itself. The chain weakens at the final sale, since an ordinary shopper claims nothing back."
-    },
-    {
-      "id": "economics_tax_capacity-port-and-giants",
-      "type": "qa",
-      "q": "A state with a small tax office and a mostly cash economy wants revenue. Why might it rely heavily on import duties and a few large firms?",
-      "a": "They are easy to see. Goods pass through ports where they can be checked, and large firms keep books, while millions of small cash earnings are hard to find.",
-      "why": "It is a sensible adaptation with costs, since the burden falls on a narrow base. Widening it means building records, one tax and one sector at a time."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "Raising the tax rate is enough to raise revenue in a mostly informal economy.",
+ "animation_todo": "Sales travelling toward a tax office. One setting: invoices required or not at business sales. Recorded links appear to the office, but the cash sale to a shopper remains faint.",
+ "exercises": [
+  {
+   "id": "economics_tax_capacity-two-taxpayers",
+   "type": "mcq",
+   "q": "Two people earn the same amount. One employer reports pay to the tax office. The other is paid in unrecorded cash. Why is taxing the first easier?",
+   "options": [
+    "The employer creates a record the office can check",
+    "The first person faces a higher legal tax rate",
+    "The second person earns money that has no legal owner",
+    "The employer pays every tax owed by all cash workers"
+   ],
+   "answer": 0,
+   "why": "Reliable records make income visible. Raising a rate does not create those records."
+  },
+  {
+   "id": "economics_tax_capacity-invoice-chain",
+   "type": "find_error",
+   "q": "A tax office traces a value added tax. Which step goes wrong?",
+   "steps": [
+    "A business asks its supplier for an invoice to claim tax back.",
+    "The invoice records the supplier's sale.",
+    "An ordinary shopper needs the same refund claim, so the final sale is equally visible."
+   ],
+   "wrong": 2,
+   "why": "The final shopper usually has no input tax to reclaim, so that link is weaker."
+  },
+  {
+   "id": "economics_tax_capacity-port-and-giants",
+   "type": "qa",
+   "q": "A state with a small tax office and a mostly cash economy wants revenue. Why might it rely heavily on import duties and a few large firms?",
+   "a": "They are easy to see. Goods pass through ports where they can be checked, and large firms keep books, while millions of small cash earnings are hard to find.",
+   "why": "It is a sensible adaptation with costs, since the burden falls on a narrow base. Widening it means building records, one tax and one sector at a time."
+  },
+  {
+   "id": "economics_tax_capacity-higher-rate",
+   "type": "qa",
+   "q": "Most shop sales in a town are unrecorded cash. The government doubles its sales tax rate. Why might revenue rise far less than hoped, and who carries more of it?",
+   "a": "The office still cannot see the cash sales. The extra tax falls mainly on sellers who already keep records and their customers.",
+   "why": "A rate applies to what the state can find, so a narrow base carries the increase."
+  }
+ ]
 }

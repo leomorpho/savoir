@@ -1,11 +1,17 @@
 # Animals as converters
 
-**An animal returns only part of the food energy it eats, so feeding crops to animals uses far more land than eating crops.** Much farmland and part of the harvest serve animals and fuel.
+**Count the food people receive after feed, not just the crops grown.** Animals use much of the energy in their feed to live and move.
 
-## How it works
+## A harvest with several destinations
 
-Farming covers over a third of the world's land. Cities and roads take around 1%. Most farmland is used for livestock through pasture and feed, yet animal foods give a far smaller share of calories and protein. Only a little over half of major crop calories go directly to people. Rules that require fuel from crops draw more away. But much grazing land is too dry or steep to plough, where animals turn grass into food.
+Imagine a maize harvest. Some goes straight to people. Some feeds cows or chickens. Some becomes vehicle fuel. The field's tonnage does not tell you how much food reaches a plate.
 
-## A case
+Animal foods return only part of the energy eaten by the animal. Much farmland supplies pasture and feed, yet animal foods provide a smaller share of human calories and protein. Fuel rules can draw some crops away from food.
 
-A record maize harvest may add less to human food than its tonnage suggests, if much goes to feed and fuel.
+## Why cities are not the whole story
+
+Farming covers far more land than cities and roads. If the aim is to understand pressure on land, follow fields and pasture as well as built-up areas.
+
+## Grazing is not one thing
+
+A steep, dry hillside may support grazing animals but not be suitable for ploughing. There, animals can turn grass people cannot eat into food. Ending grazing would not automatically make that land a vegetable field.

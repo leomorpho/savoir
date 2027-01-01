@@ -1,15 +1,13 @@
 # Schooling and learning
 
-**Years in school are not the same as learning, and a private pay gain need not become national growth.**
+**Years in school are not the same as learning.** A pay gain for one person also need not become growth for everyone.
 
-## Mechanism
+## More years, little skill
 
-Children can attend without mastering skills. Skills also need demand and useful jobs. Some pay from schooling may signal ability to employers, which raises one person's place without raising total output.
+Suppose a country doubles the years children spend in school, but they still struggle with basic tasks. Enrolment rises without much new skill. Even skilled workers need firms and rules that let them use what they know.
 
-## Worked example
+## What raises one person's pay
 
-A country doubles school years but test scores barely move. Growth does not follow enrolment alone.
+Schooling can build abilities. It can also act as a **signal** that helps employers pick among applicants. If everyone gets the same credential, that second benefit may disappear. Both effects can happen, and their shares are debated.
 
-## Where it stops
-
-Natural experiments find real pay returns to schooling. Skill building and signalling can both operate, and the split is debated.
+Before expanding school, check what students will learn, not only how long they will attend. To test whether school raises pay, compare groups whose schooling differed for reasons unrelated to their ability.

@@ -1,11 +1,21 @@
 # Look inside the world total
 
-**A world average can be driven by one giant and then stall while others have not moved.** Ask which places make the total change, and how old data were built.
+**Break a world trend into places before applying it to anyone.** One large country can drive a fall while other places stall.
 
-## How it works
+## One region can carry the line
 
-Extreme poverty fell from about half of people in the early 1980s to about a tenth, much of it in China. Outside China the count rose until around 2000. As Asia's fast-growing countries ran out of extremely poor people, those left live mainly where war, weak states or slow growth keep the rate flat, so the world figure has nearly stalled. With a growing population, a flat share means more poor people. Early centuries are reconstructed from thin records, and a money measure can miss food or fuel once taken free from common land.
+Extreme poverty fell greatly after the early 1980s, much of it in China. Outside China, the number of extremely poor people rose until around 2000.
 
-## A case
+Imagine a chart of the world bending downward because one very large country improves quickly. A village in a region with war or slow growth may see no such change. The world line cannot tell that village's story.
 
-A smooth line from 1820 to today treats old reconstructions and recent household surveys as equally solid. They are not.
+As several fast-growing Asian countries ran out of extremely poor people, those remaining increasingly lived where war, weak states or slow growth held poverty high. The world fall then nearly stalled.
+
+## Share or number?
+
+Suppose a region has the same poverty share over time, but its population grows. More people are poor even though the percentage stayed still. Ask which measure the claim uses.
+
+## A long line has different evidence
+
+Early centuries are rebuilt from thin records. Recent years often have household surveys. A smooth line can make both look equally solid.
+
+A money measure can also miss free food or fuel lost when common land disappears. New cash and lost access may not appear with equal care.

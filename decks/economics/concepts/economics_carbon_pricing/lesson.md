@@ -1,15 +1,15 @@
 # Pricing pollution
 
-**A price on each unit of pollution moves cuts to whoever can make them most cheaply.** Harm to others is an external cost that a market price otherwise ignores.
+**A price on each unit of pollution moves cuts to whoever can make them most cheaply.** It puts the harm to others, an external cost, into the decision.
 
-## Mechanism
+## Two factories
 
-Firms that cut easily do more, costly ones pay. Visible costs and diffuse benefits make it politically fragile. The right price depends partly on how much future harm counts today.
+One factory can cut emissions with a cheap new motor. Another must rebuild its kiln at great cost. The same cut for both forces expensive work. A charge per tonne makes the first cut more and the second pay where that is cheaper.
 
-## Worked example
+## Price or limit
 
-A uniform cut forces an expensive factory and a cheap one to do the same. A charge shifts the effort to the cheap one.
+A tax sets a price but not the final amount of pollution. A cap with tradable permits sets an amount, while the permit price can move.
 
-## Where it stops
+## Why support is fragile
 
-A tax fixes price not quantity, unlike a cap with permits. Rebates can help poorer households and still be hard to see.
+Fuel costs are visible each week. A rebate can be easy to miss and climate benefits arrive later and are widely spread. Rebates can help poorer households but cannot ensure support. The right price also depends on how much future harm counts today.

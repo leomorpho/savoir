@@ -1,15 +1,15 @@
 # Keeping the pool together
 
-**Insurance can unravel when healthy members leave**, which raises the cost for those who remain.
+**Insurance can unravel when healthy members leave, raising the cost for those who remain.**
 
-## Mechanism
+## The shrinking pool
 
-Each price rise pushes out those who gain least. Group pools and mandates stop the exit, at the price that some buy more than they would choose. Free care raises use, and whether that helps depends on who and what.
+A plan raises its price. Healthy members, who expect to gain least, drop out. The remaining group is sicker, so the price rises again. Eventually few or no people can buy. A workplace pool or a requirement to join stops the exit, although some pay for more cover than they would choose.
 
-## Worked example
+## Read health studies carefully
 
-A plan's price rises, the healthiest leave, and it rises again until nobody buys.
+A lottery study may find no clear change in blood pressure after two years, yet a modest effect could be too small to detect. It can still show protection from large bills and less depression.
 
-## Where it stops
+## Free does not mean useless or ideal
 
-A small study can miss modest health effects while showing clear financial protection.
+Free care raises use. Whether extra use helps depends on the patient and the treatment. Charges can deter needless and useful visits, because patients cannot always tell which is which.

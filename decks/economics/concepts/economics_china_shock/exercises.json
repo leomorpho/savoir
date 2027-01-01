@@ -1,21 +1,32 @@
 {
   "format": "text/1",
   "mistake": "Displaced workers quickly move to new industries and places.",
-  "animation_todo": "Expose several towns to import competition. The learner changes moving costs and skills and watches employment over ten years.",
+  "animation_todo": "A map of one furniture town and a distant growing region, watched over ten years. One setting changes the cost of moving, and dots either leave, find work or stay idle.",
   "exercises": [
     {
       "id": "economics_china_shock-why-not-move",
-      "type": "qa",
-      "q": "A furniture town loses its main employer to imports, while jobs are growing a few states away. Why might most laid-off workers stay put anyway?",
-      "a": "Their homes, families and ties are in the town, and the new jobs often need different skills. Moving is costly and risky.",
-      "why": "This is what happened in many American areas exposed to Chinese imports: employment stayed low a decade later. A model that assumes people move easily misses that."
+      "type": "mcq",
+      "q": "A furniture town loses its main employer to imports while jobs grow a few states away. Which forecast is most reasonable?",
+      "options": [
+        "Most laid-off workers move quickly, so local employment recovers within a year",
+        "Nobody can move, so employment in the whole country must fall",
+        "Many stay because of homes, ties and skills, so employment can remain low for years",
+        "Cheaper furniture for shoppers soon replaces the town's lost wages"
+      ],
+      "answer": 2,
+      "why": "Many American areas exposed to Chinese imports had low employment a decade later. A model that assumes people move easily misses that."
     },
     {
       "id": "economics_china_shock-both-true",
-      "type": "qa",
-      "q": "Imports from China made many goods cheaper for Americans and also devastated some towns. How can economists accept both and still argue?",
-      "a": "The two effects fall on different people. The argument is over how large each is and whether, added together, the nation came out ahead.",
-      "why": "Some find job gains in services and in firms using imported inputs that offset part of the loss. Even a positive total would leave the hardest hit places worse off."
+      "type": "find_error",
+      "q": "A report argues about imports that close factories while making goods cheaper. One step is wrong. Which?",
+      "steps": [
+        "Shoppers across the country pay less for imported goods.",
+        "Some towns lose their main employer and stay depressed for years.",
+        "If the national gain is positive, no town has been left worse off."
+      ],
+      "wrong": 2,
+      "why": "A total adds gains and losses that fall on different people. Even a positive total would leave the hardest hit places worse off."
     },
     {
       "id": "economics_china_shock-germany-contrast",
@@ -23,6 +34,13 @@
       "q": "China's rise hit many American factory towns, yet research suggests Germany's job numbers came out roughly even. What helps explain the difference?",
       "a": "Germany was also selling China the machines it needed, so losses in some industries were matched by gains in others.",
       "why": "The same outside shock can have different effects depending on what a country makes. That is a reason to be careful about carrying one country's experience to another."
+    },
+    {
+      "id": "economics_china_shock-town-check",
+      "type": "qa",
+      "q": "A new import surge is about to reach two towns. One makes the same goods and its workers have narrow skills and own their homes. The other has many industries and workers who often switch. What would you expect, and what would you do first?",
+      "a": "The first is likely to suffer longer. Check how exposed its jobs are and what stops workers switching, before assuming they will simply move.",
+      "why": "Ties to homes and skills slow adjustment, while a mix of industries gives displaced workers more nearby options."
     }
   ]
 }

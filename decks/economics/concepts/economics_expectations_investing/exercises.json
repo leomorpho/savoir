@@ -1,49 +1,60 @@
 {
-  "format": "text/1",
-  "mistake": "Good companies are good investments at any price.",
-  "animation_todo": "Set price, payments and required return. The learner sees implied growth and funding needs.",
-  "exercises": [
-    {
-      "id": "economics_expectations_investing-record-disappointment",
-      "type": "qa",
-      "q": "A business reports record profits, yet its shares fall on the announcement. What would make that a sensible market response?",
-      "a": "The price may have required even higher future profits, or investors may now require a higher return for risk. Record profits alone do not establish a bargain.",
-      "why": "A price compares future cash with what investors pay today. New information changes that comparison, and the relevant benchmark is the future already reflected in the price."
-    },
-    {
-      "id": "economics_expectations_investing-loss-making-bargain",
-      "type": "qa",
-      "q": "A loss-making company and a highly profitable company both improve their outlook. Why could buying the loss-making company still produce the better investment return?",
-      "a": "Its price may have assumed a still worse future, while the profitable company’s price may already require exceptional success. The investment depends on the improvement relative to the price paid.",
-      "why": "Current profitability is only part of a claim on future cash. A loss-making company remains risky, and a low price cannot make a recovery inevitable."
-    },
-    {
-      "id": "economics_expectations_investing-price-mindreading",
-      "type": "qa",
-      "q": "An analyst infers ambitious growth from a share price. Why could another analyst infer modest growth from that same price without making an arithmetic mistake?",
-      "a": "They may assume different required returns, future payouts, or timing. Price alone does not identify a unique growth forecast.",
-      "why": "A lower required return makes distant cash worth more today, so less growth may justify the same price. Implied expectations must always be stated together with the assumptions producing them."
-    },
-    {
-      "id": "economics_expectations_investing-implied-growth-transfer",
-      "type": "qa",
-      "q": "A reverse valuation says a company’s current share price requires cash paid to owners to grow forever. What must an analyst examine before treating that implied growth rate as a credible investment case?",
-      "a": "Whether the business can produce that cash after funding the investment growth needs, and whether the assumed required return fits its risk. The price alone cannot establish either.",
-      "why": "Solving the valuation equation makes the required performance explicit. It does not demonstrate that the company can deliver it or that another combination of assumptions is less plausible."
-    },
-    {
-      "id": "economics_expectations_investing-changed-hurdle",
-      "type": "qa",
-      "q": "One reverse valuation of a £200 share implies 3 percent growth forever. Another implies 5 percent. Both start with a £10 payment next year. How can both calculations be internally consistent?",
-      "a": "The first can assume an 8 percent required return and the second a 10 percent required return. Each leaves a 5 percentage point gap between required return and growth.",
-      "why": "Price identifies that gap in this model, not the two inputs separately. A reverse valuation states conditional expectations rather than discovering an objective market forecast."
-    },
-    {
-      "id": "economics_expectations_investing-funding-growth",
-      "type": "qa",
-      "q": "An analyst values a company by assuming that every pound of profit reaches owners while the business expands rapidly through costly new factories. What is missing from the implied growth story?",
-      "a": "The money required for expansion must be deducted before calculating cash available to owners. The forecast otherwise counts cash as both distributed and reinvested.",
-      "why": "Growth is valuable only after paying for the investment that enables it. A reverse calculation is useful when its operating and financing assumptions form a feasible business story."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "Good companies are good investments at any price.",
+ "animation_todo": "A price curve against implied growth for a £200 share. Drag the required return and watch the growth needed move along the curve.",
+ "exercises": [
+  {
+   "id": "economics_expectations_investing-record-disappointment",
+   "type": "find_error",
+   "q": "A firm reports record profit and its shares fall. One step is wrong. Which?",
+   "steps": [
+    "The price may have expected an even higher profit.",
+    "Record profit alone proves the market reacted irrationally.",
+    "A change in the return investors require could also matter."
+   ],
+   "wrong": 1,
+   "why": "The news must be compared with what was priced and with the risk investors now see. A price compares future cash with what investors pay today. New information changes that comparison, and the relevant benchmark is the future already reflected in the price."
+  },
+  {
+   "id": "economics_expectations_investing-loss-making-bargain",
+   "type": "qa",
+   "q": "A loss-making company and a highly profitable company both improve their outlook. Why could buying the loss-making company still produce the better investment return?",
+   "a": "Its price may have assumed a still worse future, while the profitable company’s price may already require exceptional success. The investment depends on the improvement relative to the price paid.",
+   "why": "Current profitability is only part of a claim on future cash. A loss-making company remains risky, and a low price cannot make a recovery inevitable."
+  },
+  {
+   "id": "economics_expectations_investing-price-mindreading",
+   "type": "qa",
+   "q": "An analyst infers ambitious growth from a share price. Why could another analyst infer modest growth from that same price without making an arithmetic mistake?",
+   "a": "They may assume different required returns, future payouts, or timing. Price alone does not identify a unique growth forecast.",
+   "why": "A lower required return makes distant cash worth more today, so less growth may justify the same price. Implied expectations must always be stated together with the assumptions producing them."
+  },
+  {
+   "id": "economics_expectations_investing-implied-growth-transfer",
+   "type": "qa",
+   "q": "A reverse valuation says a company’s current share price requires cash paid to owners to grow forever. What must an analyst examine before treating that implied growth rate as a credible investment case?",
+   "a": "Whether the business can produce that cash after funding the investment growth needs, and whether the assumed required return fits its risk. The price alone cannot establish either.",
+   "why": "Solving the valuation equation makes the required performance explicit. It does not demonstrate that the company can deliver it or that another combination of assumptions is less plausible."
+  },
+  {
+   "id": "economics_expectations_investing-changed-hurdle",
+   "type": "mcq",
+   "q": "Two analysts value the same share and next payment. One asks for a higher return than the other. What growth does the higher-return analyst need to justify the price?",
+   "options": [
+    "Less growth, because a higher required return raises today’s price",
+    "The same growth, because both analysts see the same share price",
+    "More growth, because their required return is higher in this model",
+    "No growth, because the next payment is already known to both"
+   ],
+   "answer": 2,
+   "why": "With the price and next payment fixed, the gap between required return and growth is fixed in this simple model. Price identifies that gap in this model, not the two inputs separately. A reverse valuation states conditional expectations rather than discovering an objective market forecast."
+  },
+  {
+   "id": "economics_expectations_investing-funding-growth",
+   "type": "qa",
+   "q": "An analyst values a company by assuming that every pound of profit reaches owners while the business expands rapidly through costly new factories. What is missing from the implied growth story?",
+   "a": "The money required for expansion must be deducted before calculating cash available to owners. The forecast otherwise counts cash as both distributed and reinvested.",
+   "why": "Growth is valuable only after paying for the investment that enables it. A reverse calculation is useful when its operating and financing assumptions form a feasible business story."
+  }
+ ]
 }

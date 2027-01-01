@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "There is a fixed number of jobs, so each arrival displaces one.",
-  "animation_todo": "Add workers who also consume. The learner changes their skills, age and employment.",
-  "exercises": [
-    {
-      "id": "economics_immigration_wages-more-hands",
-      "type": "qa",
-      "q": "A city's workforce jumps within months as many people arrive from abroad. Why might local wages not fall, even though more people now want work?",
-      "a": "The newcomers are also customers. They spend and rent, firms invest to serve them, and so demand for workers rises along with the supply.",
-      "why": "The idea of a fixed stock of jobs misses this. Miami after the 1980 Cuban boatlift is the famous test, though economists still argue about what happened to its least educated workers."
-    },
-    {
-      "id": "economics_immigration_wages-closest-rival",
-      "type": "qa",
-      "q": "A new wave of immigrants arrives. Why might the people who feel the most wage pressure be immigrants who came a few years earlier?",
-      "a": "They are the closest substitutes, with similar skills and similar language limits, so they compete for the same jobs. Many locals can move to work that relies on fluency.",
-      "why": "This is why an average near zero can sit alongside real losses for one group. Workers without a school-leaving certificate are the other group most exposed."
-    },
-    {
-      "id": "economics_immigration_wages-budget-sign",
-      "type": "qa",
-      "q": "Two countries take in the same number of immigrants. In one they add to the public purse and in the other they drain it. What could explain the difference?",
-      "a": "Who came and whether they work. Working-age people in jobs tend to pay in more than they use, while old arrivals or low employment push the balance the other way.",
-      "why": "Across rich countries the net effect has usually been small in either direction. The children of immigrants tend to be strong net contributors too."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "There is a fixed number of jobs, so each arrival displaces one.",
+ "animation_todo": "A city street of shops and job queues. Add newcomers with one slider and watch queues lengthen at once, then customers and new vacancies appear.",
+ "exercises": [
+  {
+   "id": "economics_immigration_wages-more-hands",
+   "type": "find_error",
+   "q": "Many people move to a city within months. One step is wrong. Which?",
+   "steps": [
+    "More people now look for work there.",
+    "The number of jobs is fixed, so each newcomer who works takes a job from a resident.",
+    "Newcomers also spend and rent, which gives firms a reason to hire and invest."
+   ],
+   "wrong": 1,
+   "why": "Newcomers add demand as well as labour, so jobs are not a fixed stock. Miami after the 1980 Cuban boatlift is a famous test, though economists still dispute the effect on its least educated workers."
+  },
+  {
+   "id": "economics_immigration_wages-closest-rival",
+   "type": "mcq",
+   "q": "Many cooks arrive from abroad. Whose pay is likely to feel the most pressure?",
+   "options": [
+    "Immigrant cooks who arrived a few years ago and have similar language limits",
+    "Local managers who run the restaurants and rely on fluent English",
+    "Local workers in every trade, by about the same amount for each",
+    "Builders, because the newcomers will need more places to live"
+   ],
+   "answer": 0,
+   "why": "Close substitutes compete for the same jobs, while many locals can move to work that relies on fluency. So a near-zero average can hide real losses. Workers without a school-leaving certificate are also exposed."
+  },
+  {
+   "id": "economics_immigration_wages-budget-sign",
+   "type": "qa",
+   "q": "Two countries take in the same number of immigrants. In one they add to the public purse and in the other they drain it. What could explain the difference?",
+   "a": "Who came and whether they work. Working-age people in jobs tend to pay in more than they use, while old arrivals or low employment push the balance the other way.",
+   "why": "Across rich countries the net effect has usually been small in either direction. The children of immigrants tend to be strong net contributors too."
+  },
+  {
+   "id": "economics_immigration_wages-average-hides",
+   "type": "qa",
+   "q": "A study finds that a city’s average wage barely moved after many arrivals. A resident says this shows nobody lost. What would you check?",
+   "a": "Pay for the groups who compete most closely with the newcomers, such as earlier immigrants and workers with little schooling. Also check rents and services.",
+   "why": "A near-zero average can combine gains for some with real losses for others."
+  }
+ ]
 }

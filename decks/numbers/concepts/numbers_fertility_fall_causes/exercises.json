@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "One visible policy or condition, such as wealth or a famous rule, explains the whole change.",
- "animation_todo": "A falling line with policy markers on it. Toggle each marker on and see whether the drop started before or after.",
+ "animation_todo": "A birth-rate line falling across a timeline with one policy marker. One setting drags the marker across years, showing how much of the fall came before it.",
  "exercises": [
   {
    "id": "numbers_fertility_fall_causes_timing",
@@ -12,10 +12,16 @@
   },
   {
    "id": "numbers_fertility_fall_causes_access",
-   "type": "qa",
-   "q": "Villages given free contraception had about a sixth fewer births than neighbours. The national rate fell from seven to two. What follows?",
-   "a": "Access lowers births, but much else must also have changed.",
-   "why": "A real effect can be much smaller than the total change."
+   "type": "mcq",
+   "q": "Villages offered contraception at the door had fewer births than comparable neighbours. Across the country, births had fallen much more. What is the best conclusion?",
+   "options": [
+    "Access had an effect, while other influences likely mattered too",
+    "Access explains the whole national fall",
+    "Access had no effect because neighbours also saw births fall",
+    "The national fall proves the village comparison is wrong"
+   ],
+   "answer": 0,
+   "why": "The village gap supports an effect of access. Its size does not explain all of the larger national change."
   },
   {
    "id": "numbers_fertility_fall_causes_mortality",
@@ -30,6 +36,18 @@
    "q": "Murder fell steeply over centuries in Europe, beginning long before modern police. A speaker credits police. What is the best reply?",
    "a": "Police cannot explain a fall already under way, though they may add to it.",
    "why": "Stronger states and changing norms are leading explanations, and they are hard to separate."
+  },
+  {
+   "id": "numbers_fertility_fall_causes_error",
+   "type": "find_error",
+   "q": "A speaker explains a long fall in murder. One step is wrong. Which?",
+   "steps": [
+    "Modern police explain why murder began falling centuries before they existed.",
+    "Police may have helped reduce crime after they arrived.",
+    "Stronger states and changing norms are other explanations to examine."
+   ],
+   "wrong": 0,
+   "why": "A cause cannot produce a change that began before it existed."
   }
  ]
 }

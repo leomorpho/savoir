@@ -9,7 +9,7 @@
    "q": "An investment averages zero percent a year but swings widely. What must the average return do for the money to at least stay even over several years?",
    "a": "It must be clearly positive, large enough to cover the drag that the swings create. A larger swing needs a larger average.",
    "why": "Losses and gains fall on different balances. Uneven returns pull the compound rate below the plain average, so the average has to rise to make up the difference.",
-   "see": "Two rows of money start at 100 dollars. Change the average return while each year swings widely above and below it. Watch the swinging row fall behind the steady row, then find an average high enough to return to the start."
+   "see": "Two fields of dollar squares start at one hundred dollars. Change the average return while one field swings widely above and below it. Squares appear for gains and shrink away for losses. The starting line marks one hundred dollars; find the smallest average that brings the swinging balance back to it."
   },
   {
    "id": "economics_geometric_returns_keep",
@@ -18,17 +18,17 @@
    "q": "A portfolio averages zero percent with no money added or removed. Would starting with the gain instead of the loss protect it? What would?",
    "a": "Starting with the gain changes nothing, because the multiplications give the same result in either order. Smaller swings keep more of the money.",
    "why": "Without money moving in or out, order cannot matter. The size of the swings decides how far the compound rate falls below the average.",
-   "see": "The average return is zero over four years. Change whether a gain or loss comes first, and how large the swings are. The final amount stays the same when only the order changes, and improves only when the swings shrink."
+   "see": "Two fields of dollar squares compare steady and swinging returns over four years, with a line marking the starting one hundred dollars. Change the swing and whether a gain or loss comes first. Each percentage changes the squares currently there. Order alone leaves the ending amount unchanged; smaller swings preserve more."
   },
   {
    "id": "economics_geometric_returns_two_funds",
    "type": "mcq",
    "q": "Fund A returns the same amount every year. Fund B has a higher average return but swings a lot. What can you conclude about which ends with more money?",
    "options": [
-    "Fund A, because swings always lose money",
-    "Fund B, because a higher average always wins",
-    "It depends on how much higher B's average is compared with its swings",
-    "They end equal, because swings cancel out over many years"
+    "Fund A, because any swing in returns always loses more than a higher average adds",
+    "Fund B, because a higher average return always ends ahead whatever its swings are",
+    "It depends on how much higher B's average is compared with the size of its swings",
+    "They end equal, because B's good and bad years cancel out over a long enough time"
    ],
    "answer": 2,
    "why": "Volatility lowers the compound rate below the average, but a large enough average can more than cover that gap. Both numbers are needed."
@@ -38,13 +38,32 @@
    "type": "mcq",
    "q": "A balance falls by 40 percent. What gain would bring it back to where it began?",
    "options": [
-    "Exactly 40 percent",
+    "Exactly 40 percent, because the gain only has to reverse the same percentage",
     "More than 40 percent, because the gain applies to a smaller balance",
-    "Less than 40 percent, because of compounding",
-    "No gain can bring it back"
+    "Less than 40 percent, because compounding helps the gain along the way",
+    "Exactly 40 percent, but only if the gain arrives within a single year"
    ],
    "answer": 1,
    "why": "After a fall the base is smaller, so the same percentage earns fewer dollars. The gain needed is larger than the loss."
+  },
+  {
+   "id": "economics_geometric_returns_order",
+   "type": "find_error",
+   "q": "An account has no money added or removed. It loses 20 percent one year and gains 20 percent the next. One step is wrong. Which?",
+   "steps": [
+    "The gain applies to a smaller balance than the one that took the loss.",
+    "The account therefore ends below where it began.",
+    "Putting the gain first would leave the account where it began."
+   ],
+   "wrong": 2,
+   "why": "The same two multiplications give the same end in either order. The loss then falls on a larger balance."
+  },
+  {
+   "id": "economics_geometric_returns_steady-choice",
+   "type": "qa",
+   "q": "Two savings plans have the same average yearly return, but one swings much more. Which should you expect to compound faster, and why?",
+   "a": "The steadier one. Gains and losses act on changing balances, so wider swings pull the compound rate further below the same average.",
+   "why": "The plain average hides how uneven returns multiply together."
   }
  ]
 }

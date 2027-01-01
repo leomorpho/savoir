@@ -1,14 +1,20 @@
 {
  "format": "text/1",
  "mistake": "A better birth ratio this year means the shortfall of women is shrinking.",
- "animation_todo": "Two columns of births each year, with a running total of the shortfall. Improve the ratio and watch the total keep growing.",
+ "animation_todo": "Rows of newborn figures for successive years beside a growing shortfall column. One setting reduces the birth ratio skew, slowing each new addition without erasing the old ones.",
  "exercises": [
   {
    "id": "numbers_missing_women_small",
-   "type": "qa",
-   "q": "Why did smaller families sometimes mean fewer girls born where sons were strongly wanted?",
-   "a": "Fewer births left more couples with no son by chance, so some selected for one.",
-   "why": "Preference plus small size plus technology creates the pressure."
+   "type": "mcq",
+   "q": "Where parents strongly want a son, why can smaller families increase pressure for sex selection?",
+   "options": [
+    "With fewer births, the chance that each baby is a boy goes down",
+    "With fewer births, more couples would have no son by chance",
+    "Parents with one child value a son's earnings less than before",
+    "Smaller families can afford scans, which alone creates the preference"
+   ],
+   "answer": 1,
+   "why": "A limit on births leaves fewer chances for a son. Selection requires both a preference and a way to act."
   },
   {
    "id": "numbers_missing_women_running",
@@ -23,6 +29,18 @@
    "q": "A badly skewed birth ratio returned to normal within about two decades although sex scans stayed available. Suggest one plausible explanation and one piece of evidence that would support it.",
    "a": "One leading explanation is that the preference for sons weakened, as women gained education and earnings and parents relied less on a son in old age. Surveys of parents' stated preferences changing alongside those shifts would support it. Policy and enforcement could also contribute.",
    "why": "Technology did not leave, so something about what people wanted or were allowed to do must have changed."
+  },
+  {
+   "id": "numbers_missing_women_error",
+   "type": "find_error",
+   "q": "A health report follows birth ratios. One step is wrong. Which?",
+   "steps": [
+    "The ratio has moved closer to the usual level.",
+    "Boys are still born above that level each year.",
+    "So the total number of missing women has already stopped growing."
+   ],
+   "wrong": 2,
+   "why": "Each year still above the usual level adds to the running total, though more slowly."
   }
  ]
 }

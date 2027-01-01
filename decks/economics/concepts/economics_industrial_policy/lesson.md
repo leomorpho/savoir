@@ -1,15 +1,13 @@
 # Betting on an industry
 
-**Support is a success only if the industry stands without it and the gain exceeds the cost.**
+**A supported industry succeeds only if it can stand without help and the gains justify the cost.**
 
-## Mechanism
+## Growth can be bought for a while
 
-Temporary shelter can let firms learn by doing. It also gives them a reason to lobby for more. Growth while money flows may just be the money. Comparing governments' chosen industries with others mixes their choice with the effect.
+A government pays a new industry, and it grows. That may show only that the money is flowing. Stop the support. If firms still compete and others have learned from them, the case for the policy is stronger, though you must still weigh what else the money could have done.
 
-## Worked example
+## Temporary protection needs an exit
 
-Wartime blockades shielded some regions by chance. Their later advantage is easier to credit to protection than one chosen by officials.
+Protection may give firms time to learn. It also gives them a reason to lobby for more. A firm end date and a performance test can help, if a government is willing to keep them.
 
-## Where it stops
-
-Credible exits and performance tests help, but governments may not keep them. One case cannot settle the general question.
+Comparing hand-picked industries with others mixes the choice with the support. A wartime blockade that shielded some regions by chance gives a cleaner comparison, but one historical case cannot settle every policy.

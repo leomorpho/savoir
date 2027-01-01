@@ -1,15 +1,15 @@
 # Where tariffs spread
 
-**A tariff changes more than the price of the protected good.**
+**A tariff, a tax on imports, changes more than the price of the good it protects.** Its costs can land on other firms at home.
 
-## Mechanism
+## Dearer steel reaches other factories
 
-Buyers of protected inputs face higher costs. Partners retaliate. Currency and workers shift, weighing on exporters. A tariff on one country can move imports elsewhere without shrinking the overall deficit.
+A country taxes imported steel to help its steel mills. A firm that builds farm machines now pays more for steel. Its machines cost more, so it sells fewer and may cut shifts. Partners can retaliate by taxing its exports. The currency can also rise, which makes every export dearer abroad, although how far it moves is uncertain.
 
-## Worked example
+## Blocking one seller
 
-Protecting steel can cost jobs in the far larger industries that use steel.
+A heavy tariff on one supplier can cut imports from that country while buyers turn to other foreign sellers. The total trade deficit may barely move, because the country still spends more than it produces.
 
-## Where it stops
+## Judge the tariff by its goal
 
-The size of currency effects is uncertain. Security or bargaining goals may justify costs, but those are different goals from jobs or deficits.
+For jobs, count the firms that use the taxed input and those that could be hit in return, not only the protected mill. For security or bargaining, some cost may be worth paying. That is a different goal and should be judged as one.

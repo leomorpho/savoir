@@ -1,15 +1,13 @@
 # What a trial shows
 
-**A lottery shows what a programme did for those studied**, not what it will do everywhere.
+**A lottery can show what a programme did for those studied.** It does not show what the programme will do everywhere.
 
-## Mechanism
+## Same lesson plan, different runner
 
-Chance makes treated and untreated groups alike, including in traits nobody measured. A result depends on who ran the programme, where and at what scale. Some big questions about national growth cannot be randomised.
+In Kenya, contract teachers raised test scores when a charity ran the programme. When the government ran it, scores did not move. A trial tests the whole programme as delivered, including who manages it and how people respond.
 
-## Worked example
+## What chance settles
 
-A charity's teaching scheme raises scores. The same scheme run by government does not.
+If villages choose to join, the keen or richer ones may differ from the start. With enough villages, a lottery makes the two groups alike on average, even in ways nobody measured. That helps explain the difference in results.
 
-## Where it stops
-
-Small solid answers can add up and save lives. External validity needs its own evidence.
+Some broad questions, such as why a country grows rich, cannot easily be assigned by lottery. Before copying a successful pilot, ask who ran it, where it ran and whether its effect survives at the planned scale.

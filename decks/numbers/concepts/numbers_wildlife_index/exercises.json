@@ -1,21 +1,32 @@
 {
  "format": "text/1",
  "mistake": "A wildlife index down 70% means 70% of animals are gone.",
- "animation_todo": "Several populations of different sizes. Shrink a small one and watch the average move as much as for a big one.",
+ "animation_todo": "A frog pond and a large lake drawn to scale, above two bars: total frogs and average percentage change. One slider empties the small pond from 10 frogs to 1 while the lake holds a gain.",
  "exercises": [
   {
    "id": "numbers_wildlife_index_rise",
-   "type": "qa",
-   "q": "An index reports a steep average decline while the total number of monitored animals rises. How?",
-   "a": "It averages each population's percentage change, so small collapses count fully.",
-   "why": "The average is not weighted by animals."
+   "type": "mcq",
+   "q": "A nature index shows a steep average decline while the total number of monitored animals rises. What could explain this?",
+   "options": [
+    "The index must be weighting each population by its animals",
+    "Rising totals prove the falling populations recovered",
+    "Some small populations fell steeply while large ones grew",
+    "Every monitored species must have lost the same share"
+   ],
+   "answer": 2,
+   "why": "Each population's percentage change counts, so small collapses weigh as much as large gains."
   },
   {
    "id": "numbers_wildlife_index_typical",
-   "type": "qa",
-   "q": "Why can an average decline over half be true while most populations show no overall trend?",
-   "a": "A few very steep falls pull the average down.",
-   "why": "The typical case differs from the average."
+   "type": "find_error",
+   "q": "A friend explains a large fall in the index. Which step is wrong?",
+   "steps": [
+    "The index averages percentage changes across populations.",
+    "So a large fall means the typical population shrank by that amount.",
+    "A few very steep falls can pull the average down."
+   ],
+   "wrong": 1,
+   "why": "An average can fall sharply while most populations show no overall trend."
   },
   {
    "id": "numbers_wildlife_index_warn",

@@ -1,21 +1,32 @@
 {
   "format": "text/1",
   "mistake": "Debt only falls if repaid, or there is one safe debt ratio for every country.",
-  "animation_todo": "Set interest, growth, deficit and currency. The learner watches the ratio and a market panic.",
+  "animation_todo": "A debt bar and an income bar growing year by year. One setting is the gap between interest and growth, and the debt ratio bends down or up.",
   "exercises": [
     {
       "id": "economics_public_debt-shrinking-debt",
-      "type": "qa",
-      "q": "A government borrows a little more every year and repays nothing. How can its debt still become a smaller burden over time?",
-      "a": "If the economy grows faster than the debt does, the debt shrinks compared with income. That needs growth above the interest rate and only modest new borrowing.",
-      "why": "After 1945 rich countries cut their debt ratios largely this way, helped by inflation, budget surpluses before interest and interest rates held down by rules. It can reverse if rates rise above growth."
+      "type": "mcq",
+      "q": "A government borrows a little more each year and repays nothing. How can its debt still become a smaller burden?",
+      "options": [
+        "The interest rate is above growth, so new borrowing is cheap",
+        "The economy grows faster than the debt, so the ratio falls",
+        "Borrowing stops counting as debt after enough years pass",
+        "Lenders forgive debts that grow more slowly than prices"
+      ],
+      "answer": 1,
+      "why": "Growth raises income against which debt is measured. After 1945 rich countries cut ratios partly this way, helped by inflation, surpluses before interest and rules holding rates down."
     },
     {
       "id": "economics_public_debt-japan-italy",
-      "type": "qa",
-      "q": "Japan owes much more than Italy, measured against its economy. Why has Italy often been seen as the more fragile borrower?",
-      "a": "Japan borrows in its own currency, largely from home. Italy owes euros it cannot print, so worried lenders can push up its interest rate and squeeze it.",
-      "why": "Higher rates then worsen the debt, which can feed the worry. Printing money is no free escape either, since it can bring inflation."
+      "type": "find_error",
+      "q": "An analyst compares Japan and Italy. One step is wrong. Which?",
+      "steps": [
+        "Japan borrows in its own currency, largely from home.",
+        "Italy owes euros it cannot print.",
+        "So Japan, with the larger ratio, must be the more fragile borrower."
+      ],
+      "wrong": 2,
+      "why": "The currency and lenders matter as well as the ratio. Italy has often been seen as more fragile, though printing is no free escape."
     },
     {
       "id": "economics_public_debt-british-jolt",
@@ -23,6 +34,13 @@
       "q": "Britain borrows in its own currency. Why could a plan for unfunded tax cuts in 2022 still throw its government bond market into turmoil?",
       "a": "Lenders demanded much higher returns. Pension funds then had to sell government bonds to raise cash, pushing prices down further until the central bank stepped in.",
       "why": "Its own currency protects a government from running out of money, but not from a sudden jump in borrowing costs. Forced selling can turn doubt into a spiral."
+    },
+    {
+      "id": "economics_public_debt-rate-turn",
+      "type": "qa",
+      "q": "A government has relied on growth running above its interest rate to shrink its debt ratio. Rates then rise above growth. What should change in its plan?",
+      "a": "It can no longer count on the ratio falling while it keeps borrowing. It may need a smaller deficit, and should check how soon old debt must be renewed.",
+      "why": "The race between interest and growth can reverse, especially when debt must be refinanced."
     }
   ]
 }

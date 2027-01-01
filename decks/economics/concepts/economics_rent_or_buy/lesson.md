@@ -1,15 +1,13 @@
 # Cost of owning
 
-**A mortgage payment is not the cost of owning.** Compare unrecoverable costs, forgone returns, price risk and flexibility.
+**A mortgage payment is not the cost of owning.** Compare lost costs, alternative returns, price risk and flexibility.
 
-## Mechanism
+## Same monthly payment
 
-Principal builds equity. Interest, upkeep, taxes and transaction fees do not. Equity tied up could earn elsewhere. Short stays spread fees over little time.
+Suppose rent and a mortgage payment are both $1,500. Part of the mortgage repays the loan and builds equity. The owner may also pay interest, repairs and taxes. Buying and selling add fees, while money in the home cannot earn elsewhere.
 
-## Worked example
+## How long will you stay?
 
-A rent and payment are equal, but the owner also pays repairs and forgoes returns on the deposit.
+A short stay spreads transaction fees over little time and leaves little time to recover from a price fall. A long stay helps with fees but cannot guarantee a gain.
 
-## Where it stops
-
-Price changes are uncertain, and a long stay still does not guarantee a gain.
+Owning without a mortgage also ties up savings. Before deciding, compare the full cash flows over your likely stay, including what renting lets you keep invested and how much flexibility you need.

@@ -1,28 +1,46 @@
 {
  "format": "text/1",
  "mistake": "If inequality rose in your country, inequality among the world's people must have risen.",
- "animation_todo": "Two countries' income distributions moving toward or apart, with a toggle for within, between and whole-world views.",
+ "animation_todo": "Two countries' households on one income ruler. One control grows the poorer country's incomes: its own spread widens while the two hills move closer together.",
  "exercises": [
   {
    "id": "numbers_global_inequality_both",
-   "type": "qa",
-   "q": "A politician says inequality is soaring. A researcher says global inequality fell. How can both be right?",
-   "a": "Gaps widened inside countries while poor countries caught up between them.",
-   "why": "The between-country effect can outweigh the within-country one."
+   "type": "mcq",
+   "q": "A politician says inequality rose in one country. A researcher says inequality among all people fell. What can make both claims true?",
+   "options": [
+    "Ratios grew inside the country while money gaps there shrank",
+    "The researcher counted each country once, whatever its population",
+    "The country's gap is too small to show in any world measure",
+    "Gaps grew inside countries while poor countries caught up with rich ones"
+   ],
+   "answer": 3,
+   "why": "Within-country gaps and between-country gaps can move in opposite directions."
   },
   {
    "id": "numbers_global_inequality_china_more",
    "type": "qa",
-   "q": "China's growth narrowed world inequality. Why could more of the same now work the other way?",
-   "a": "Most Chinese are now above the world's middle, so their gains widen the gap to the poorer half.",
-   "why": "Where people sit in the world distribution decides the effect."
+   "q": "Why can further growth in a country that has caught up have a different effect on world inequality?",
+   "a": "More of its people may now be above the world's middle, so their gains can widen the distance from the poorer half.",
+   "why": "The starting position within the world changes the effect."
   },
   {
    "id": "numbers_global_inequality_ratio_gap",
    "type": "qa",
-   "q": "One person lives on 5 dollars a day and another on 50. Both double. What changed?",
-   "a": "The ratio stayed ten to one while the money gap doubled.",
-   "why": "Relative and absolute inequality answer different questions."
+   "q": "Two incomes double. What stays the same and what grows?",
+   "a": "Their ratio stays the same while the money gap between them grows.",
+   "why": "Relative and absolute measures ask different questions."
+  },
+  {
+   "id": "numbers_global_inequality_claim",
+   "type": "find_error",
+   "q": "A presenter explains a falling world measure. Which step is wrong?",
+   "steps": [
+    "If the measure for all people falls, gaps inside each country must have fallen.",
+    "Very large poor countries have caught up with richer ones.",
+    "Incomes inside some of those countries have also spread further apart."
+   ],
+   "wrong": 0,
+   "why": "Catching up between countries can outweigh wider gaps inside them."
   }
  ]
 }

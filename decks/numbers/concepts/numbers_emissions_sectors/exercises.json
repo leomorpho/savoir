@@ -1,14 +1,20 @@
 {
  "format": "text/1",
  "mistake": "A sector chart shows one fixed ranking of where emissions come from.",
- "animation_todo": "Bars by sector with a switch that moves electricity to its users.",
+ "animation_todo": "A power station wired to homes and a factory, above a chart of sectors. One switch moves the smoke counted at the station down the wires to its users, and the tallest bar changes while the sky does not.",
  "exercises": [
   {
    "id": "numbers_emissions_sectors_charts",
-   "type": "qa",
-   "q": "One chart shows power as biggest. Another, from the same data, shows industry. How?",
-   "a": "They place electricity differently. One counts its emissions at the power station, the other hands them to the users, and industry uses a great deal.",
-   "why": "Allocation changes the ranking."
+   "type": "mcq",
+   "q": "One chart ranks power first and another, using the same data, ranks industry first. What is the likeliest difference?",
+   "options": [
+    "One chart moves electricity emissions to the users",
+    "One chart leaves out the emissions of factories",
+    "One chart shows a year with far less industry",
+    "One chart counts only gases from cement"
+   ],
+   "answer": 0,
+   "why": "Passing power emissions to users adds them to industry and removes them from power."
   },
   {
    "id": "numbers_emissions_sectors_cement",
@@ -23,6 +29,18 @@
    "q": "A truck and a jet burn the same fuel. Why can the jet warm the climate more?",
    "a": "High up it forms contrails and releases nitrogen oxides.",
    "why": "Effects beyond CO2 matter at altitude."
+  },
+  {
+   "id": "numbers_emissions_sectors_fe",
+   "type": "find_error",
+   "q": "A firm compares cargo by truck and by jet. Which step is wrong?",
+   "steps": [
+    "A truck and a jet burn the same amount of similar fuel.",
+    "So both trips must warm the climate equally.",
+    "Jets can form contrails and release nitrogen oxides high up."
+   ],
+   "wrong": 1,
+   "why": "Effects at altitude add warming beyond the CO2 from the fuel."
   }
  ]
 }

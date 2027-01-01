@@ -1,21 +1,32 @@
 {
   "format": "text/1",
   "mistake": "A weaker currency quickly boosts exports, and experts can predict it.",
-  "animation_todo": "Price trade in local or dominant currency and depreciate. The learner also unwinds a borrowing trade.",
+  "animation_todo": "A crate of coffee with two price tags, buyer's and seller's. One setting switches invoicing between dollars and local money, then the currency falls and only one tag changes.",
   "exercises": [
     {
       "id": "economics_exchange_rates-dollar-tags",
-      "type": "qa",
-      "q": "Suppose Brazil's currency drops sharply against the dollar, yet a buyer in Europe finds Brazilian goods no cheaper. How can that be?",
-      "a": "Many exports are priced in dollars, and that price does not move just because the seller's currency did. Brazil's imports, also billed in dollars, cost more at once.",
-      "why": "Exporters now earn more in local money on each sale, which may draw them to sell more over time. The quick boost that the textbook expects is often small."
+      "type": "mcq",
+      "q": "Brazil's currency drops sharply against the dollar, yet a buyer in Europe finds Brazilian goods no cheaper. What best explains it?",
+      "options": [
+        "The buyer must pay an extra tax whenever a currency falls",
+        "Brazil's firms must raise local prices to the old exchange rate",
+        "Europe's central bank offsets the fall with higher interest rates",
+        "Many exports are priced in dollars, so the listed price does not move"
+      ],
+      "answer": 3,
+      "why": "Exporters now earn more in local money per sale, which may draw them to sell more over time. The quick boost is often small."
     },
     {
       "id": "economics_exchange_rates-carry-snap",
-      "type": "qa",
-      "q": "Investors borrow cheaply in Japanese yen and lend where interest rates are high. Why can a small rise in Japan's rate set off a stampede?",
-      "a": "The trade relies on cheap borrowing and a yen that does not jump. When that looks doubtful, many sell their investments to repay at once, pushing the yen up and hurting the rest.",
-      "why": "This happened in August 2024, and share markets around the world fell sharply. Years of small gains can be lost in days."
+      "type": "find_error",
+      "q": "An investor explains a strategy that borrows yen to lend elsewhere. One step is wrong. Which?",
+      "steps": [
+        "Borrowing in yen is cheap, so lending where rates are higher earns a gap.",
+        "Many investors hold the same position.",
+        "Because the gains arrive steadily, there is no way for them to be lost quickly."
+      ],
+      "wrong": 2,
+      "why": "A rise in the yen or in its interest rate can send many to sell at once. This happened in August 2024, when share markets fell sharply."
     },
     {
       "id": "economics_exchange_rates-bank-forecast",
@@ -23,6 +34,13 @@
       "q": "A bank tells you where the euro will be against the dollar in six months, with charts on trade and interest rates. Why should you stay doubtful?",
       "a": "Over horizons of a year or less, models built on such things have rarely done better than assuming the rate stays where it is.",
       "why": "A detailed story can sound convincing and still forecast poorly. Over several years, differences in price levels between countries do pull rates back and give some guidance."
+    },
+    {
+      "id": "economics_exchange_rates-forecast-use",
+      "type": "qa",
+      "q": "A bank offers a confident six-month forecast for a currency, with charts. You must pay an invoice in that currency then. How would you plan?",
+      "a": "Do not rely on the forecast. Plan so that a large move either way would be bearable, since short-run forecasts rarely beat assuming the rate stays put.",
+      "why": "A detailed story can sound convincing and still forecast poorly."
     }
   ]
 }

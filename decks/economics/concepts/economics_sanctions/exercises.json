@@ -1,21 +1,32 @@
 {
   "format": "text/1",
   "mistake": "Tough sanctions quickly force a government to change course.",
-  "animation_todo": "Choose target size, goal and number of senders. The learner watches leakage and slow capacity damage.",
+  "animation_todo": "A map with a target, its suppliers and the countries applying pressure. One setting changes how many join, and trade lines reroute around those left outside.",
   "exercises": [
     {
       "id": "economics_sanctions-small-friend",
-      "type": "qa",
-      "q": "Why might sanctions work better against a small friendly country than against a large hostile one?",
-      "a": "A small friend depends more on the relationship and has more to lose by breaking it, while a large rival can withstand pressure and will not want to be seen yielding.",
-      "why": "Success was also likelier when the goal was modest and the senders acted together. Every gap in that unity gives the target another door to trade through."
+      "type": "mcq",
+      "q": "A group wants sanctions to change one policy. Which case gives the best chance?",
+      "options": [
+        "A small friendly country, with a modest demand and senders acting together",
+        "A large hostile country, with one sender and a demand to replace its government",
+        "A small country, with a demand it sees as a threat to its survival and many traders stepping in",
+        "A large friendly country, with a sweeping demand and senders acting alone"
+      ],
+      "answer": 0,
+      "why": "A small friend has more to lose by breaking the relationship, a modest demand is easier to yield on, and unity leaves fewer ways around."
     },
     {
       "id": "economics_sanctions-forecast-miss",
-      "type": "qa",
-      "q": "Russia faced sweeping sanctions in 2022, yet its economy shrank far less that year than forecast. What cushioned it?",
-      "a": "It was still earning a great deal from energy at high prices, the state restricted money leaving, and war spending supported demand.",
-      "why": "The main European oil ban and price cap began only late that year. Rerouting through other countries mattered mostly afterwards."
+      "type": "find_error",
+      "q": "A forecaster assessed the 2022 sanctions on Russia. One step is wrong. Which?",
+      "steps": [
+        "Russia was still earning a great deal from energy at high prices.",
+        "The state restricted money leaving and war spending supported demand.",
+        "So the economy avoided the forecast fall, which shows the sanctions can have no later effect on its capacity."
+      ],
+      "wrong": 2,
+      "why": "A smaller first-year fall says little about investment and technology later. The main European oil ban and price cap began only late that year."
     },
     {
       "id": "economics_sanctions-failed-or-not",
@@ -23,6 +34,13 @@
       "q": "A sanctioned government has not changed its policy. Why is that not enough to call the sanctions worthless?",
       "a": "They may still slow its technology, investment and earnings, which limits what it can do later even if it does not back down.",
       "why": "The catch is that an aim discovered after the first one fails can excuse any result, and sanctions cost the senders too. The goal should be stated before judging."
+    },
+    {
+      "id": "economics_sanctions-pick-aim",
+      "type": "qa",
+      "q": "A group of countries agrees sanctions, but one large trader refuses to join. What does that do to the plan, and what would you check next?",
+      "a": "It gives the target another door to trade through. Check what the target can buy and sell there, and whether the goal is modest enough to survive the leak.",
+      "why": "Every gap in the senders' unity weakens the pressure."
     }
   ]
 }

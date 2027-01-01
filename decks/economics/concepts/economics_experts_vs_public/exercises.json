@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "If experts agree, the policy question is settled. If they disagree with you, they or you are ignoring facts.",
-  "animation_todo": "Split an argument into an effect claim and a value weight. The learner toggles each and sees which one changes the decision.",
-  "exercises": [
-    {
-      "id": "economics_experts_vs_public-told-and-unmoved",
-      "type": "qa",
-      "q": "Americans in a study were told that economists overwhelmingly disagreed with them, and very few changed their minds. Why needn't this mean they simply ignore facts?",
-      "a": "They may doubt assumptions buried in the expert answer, such as whether a government would really hand tax money back. Without that trust, the conclusion doesn't follow for them.",
-      "why": "Stubbornness may also play a part. The researchers' reading suggests the useful conversation is about those assumptions, since repeating the verdict did little."
-    },
-    {
-      "id": "economics_experts_vs_public-panel-agrees",
-      "type": "qa",
-      "q": "A panel of leading economists agrees almost unanimously that a trade rule will raise prices. Why doesn't that settle whether to adopt it?",
-      "a": "The agreement is about what happens. Adopting it also means weighing who gains, who loses and what else people care about, such as a town's jobs.",
-      "why": "The effect still matters: supporters should own the cost. A critic could also ask how representative a small, mostly elite academic panel is."
-    },
-    {
-      "id": "economics_experts_vs_public-forecast-record",
-      "type": "qa",
-      "q": "Someone says economists failed to see a major financial crisis coming, so their agreement about a tariff's effects is worthless. Why is that too quick?",
-      "a": "Weak forecasting of big turns does justify some doubt. But predicting when a crisis will hit is a different task from judging what one policy tends to do, where there may be much research.",
-      "why": "It remains fair to ask how strong the evidence is on each question. Agreement is closest where research is deep, and less informative where it is thin."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "If experts agree, the policy question is settled. If they disagree with you, they or you are ignoring facts.",
+ "animation_todo": "A town street with higher shop prices beside an open factory, and a balance holding the two. One setting: how much the voter values local jobs. The choice tips while the price effect stays put.",
+ "exercises": [
+  {
+   "id": "economics_experts_vs_public-told-and-unmoved",
+   "type": "qa",
+   "q": "Americans in a study were told that economists overwhelmingly disagreed with them, and very few changed their minds. Why needn't this mean they simply ignore facts?",
+   "a": "They may doubt assumptions buried in the expert answer, such as whether a government would really hand tax money back. Without that trust, the conclusion doesn't follow for them.",
+   "why": "Stubbornness may also play a part. The researchers' reading suggests the useful conversation is about those assumptions, since repeating the verdict did little."
+  },
+  {
+   "id": "economics_experts_vs_public-panel-agrees",
+   "type": "qa",
+   "q": "A panel of leading economists agrees almost unanimously that a trade rule will raise prices. Why doesn't that settle whether to adopt it?",
+   "a": "The agreement is about what happens. Adopting it also means weighing who gains, who loses and what else people care about, such as a town's jobs.",
+   "why": "The effect still matters: supporters should own the cost. A critic could also ask how representative a small, mostly elite academic panel is."
+  },
+  {
+   "id": "economics_experts_vs_public-forecast-record",
+   "type": "mcq",
+   "q": "Economists missed a big financial crisis. Someone says their shared view on a tariff's effects is therefore worthless. What is the best reply?",
+   "options": [
+    "Ignore the miss, since experts who agree are rarely wrong",
+    "Reject the tariff view, since all forecasts fail alike",
+    "Accept the tariff view, but only if the public shares it",
+    "Judge the tariff evidence on its own, with some caution"
+   ],
+   "answer": 3,
+   "why": "Timing a crisis and judging what one policy tends to do are different tasks. The miss still justifies asking how good the evidence is."
+  },
+  {
+   "id": "economics_experts_vs_public-rule-debate",
+   "type": "find_error",
+   "q": "A voter and an economist argue over a trade rule. Which step goes wrong?",
+   "steps": [
+    "The evidence says the rule will raise prices and protect some jobs.",
+    "The voter values those jobs more than the lower prices.",
+    "So the voter must be denying that the rule raises prices."
+   ],
+   "wrong": 2,
+   "why": "Someone can accept an effect and still choose the policy because of what they value."
+  }
+ ]
 }

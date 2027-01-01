@@ -1,28 +1,46 @@
 {
  "format": "text/1",
  "mistake": "The source with the most frightening accidents is the most dangerous.",
- "animation_todo": "Deaths per unit of electricity as stacked bars, with accident and daily-pollution parts.",
+ "animation_todo": "Two towns making the same electricity, one from coal and one from solar, over many years. One control runs time, and daily smoke adds harm steadily in a way no single headline shows.",
  "exercises": [
   {
    "id": "numbers_energy_deaths_town",
    "type": "qa",
-   "q": "A town prefers coal to nuclear because nuclear accidents frighten people. What is left out?",
-   "a": "Coal harms people every day through its smoke.",
-   "why": "Routine harm can outweigh rare accidents."
+   "q": "A town compares coal with nuclear only by the fear of accidents. What important harm does it miss?",
+   "a": "Coal's everyday air pollution can harm people even without an accident.",
+   "why": "Routine harm belongs in the comparison."
   },
   {
    "id": "numbers_energy_deaths_fukushima",
    "type": "qa",
-   "q": "After Fukushima, what was linked to far more deaths than radiation?",
-   "a": "The evacuation and disruption around it. It shows that the response to a feared danger carries risks that must be weighed against the danger.",
-   "why": "The response to a feared danger carries its own risks."
+   "q": "What does the Fukushima evacuation show about a response to danger?",
+   "a": "Evacuation and disruption can cause deaths too, so both the hazard and the response need care.",
+   "why": "A protective action can carry its own risks."
   },
   {
    "id": "numbers_energy_deaths_uncertain",
-   "type": "qa",
-   "q": "Estimates of yearly deaths from fossil air pollution differ several-fold. Why can we still say coal is far deadlier than solar?",
-   "a": "Even the lowest estimate leaves an enormous gap.",
-   "why": "Uncertainty changes the size, not the ranking."
+   "type": "mcq",
+   "q": "Estimates of fossil air-pollution deaths differ, but even low ones remain far above solar's harm. What follows?",
+   "options": [
+    "The size of the gap is unsure, but not which source harms more",
+    "The two sources cannot be ranked until the estimates agree",
+    "The lowest estimate shows that coal and solar harm about equally",
+    "The ranking holds only if accident deaths are left out"
+   ],
+   "answer": 0,
+   "why": "A wide range can still support a clear ranking when it does not overlap the alternative."
+  },
+  {
+   "id": "numbers_energy_deaths_units",
+   "type": "find_error",
+   "q": "A planner compares energy sources. Which step is wrong?",
+   "steps": [
+    "The source with fewer total deaths is safer, however little electricity it made.",
+    "A planner has death counts for two power sources.",
+    "The sources delivered very different amounts of electricity."
+   ],
+   "wrong": 0,
+   "why": "Harm must be compared for the same amount of electricity delivered."
   }
  ]
 }

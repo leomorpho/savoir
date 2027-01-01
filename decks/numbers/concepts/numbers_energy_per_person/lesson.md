@@ -1,11 +1,15 @@
 # Diminishing returns
 
-**The first energy a poor society gets buys much more life than extra energy in a rich one.** Using less and using more can both be sensible for different people.
+**Ask who gets the extra energy and what basic need it serves.** The first supply can buy much more life than extra supply in a rich home.
 
-## How it works
+## A fridge before a third screen
 
-Energy per person varies over twentyfold. Lifespan and development rise steeply with the first energy, such as powered clinics, clean water and refrigeration, then flatten, though where is debated. Much of the coming growth in world energy is in places that use little per head, especially in Asia, which also leads in building clean technology. A link between energy use and lifespan does not show energy alone causes it: income buys both.
+Picture power reaching a clinic that lacked refrigeration. Medicines can stay cold and staff can work at night. Now add the same amount of power to a home already able to meet its basic needs. It may mainly run another screen.
 
-## A case
+At low energy use, gains in lifespan and development tend to be steep. They flatten later, though the point is debated. So one group may need more energy while another could use less.
 
-The same extra power given to a poor village and a rich suburb adds far more years of life in the village.
+Energy use per person varies widely between countries. Much future growth is in places that use little per person, especially in Asia, which also leads in building clean technology.
+
+## Do not give energy all the credit
+
+Countries using more energy often live longer. Richer countries can also afford better food, water and health care. The pattern alone does not prove fuel caused every gain. Before choosing a policy, name the service people lack and whom it will reach.

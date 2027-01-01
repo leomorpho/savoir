@@ -1,15 +1,13 @@
 # Cash buys choice
 
-**Liquidity is money you can reach quickly without a big loss**, and it prevents forced sales.
+**Liquidity is money you can reach quickly without a big loss. It can prevent forced sales or costly borrowing.**
 
-## Mechanism
+## Rich on paper
 
-Wealth locked in a house may not pay a bill. A credit line can shrink in a recession. Cash has a forgone return, the price of protection.
+Suppose someone owns a home outright and has retirement savings. They lose income and face a bill this month. The home takes time to sell, and retirement money may be restricted. High total wealth does not mean the bill can be paid easily.
 
-## Worked example
+## Borrowed backup
 
-A household owns its home outright but borrows expensively after losing income.
+A credit line can help, but a lender may reduce it or raise costs during a recession, just when income falls. A cash reserve gives a choice that does not depend on new approval.
 
-## Where it stops
-
-The right reserve depends on obligations, income risk and reliable alternatives.
+Cash may earn less elsewhere. Going unused does not alone show it was wasted. Set a reserve by comparing bills, income risk and dependable other sources, then ask what could fail at the same time.

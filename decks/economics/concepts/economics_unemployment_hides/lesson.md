@@ -1,15 +1,13 @@
 # Behind the jobless rate
 
-**The unemployment rate usually counts only people without a job who are available and have actively looked recently**, so it can improve without anyone finding work.
+**The unemployment rate usually counts only jobless people who can start work and have looked recently.** It can fall without anyone finding a job.
 
-## Mechanism
+## A factory closes
 
-People who give up searching, or cannot start work, are in neither the unemployed count nor the labour force. Workers kept on payroll with no hours are not unemployed. The share of working-age adults in jobs catches some of this. The safe level of unemployment is an estimate that can be badly wrong.
+A year later a town's unemployment rate is back to normal. Many former staff have stopped searching. They now count neither as unemployed nor as part of the labour force, so the rate improves although few were rehired. The share of working-age adults with jobs would show the loss.
 
-## Worked example
+## Attached but idle
 
-A plant closes and, a year later, the rate is back to normal. Half the former staff have stopped looking, so hardly anyone was rehired.
+Some schemes keep workers on an employer's payroll with few or no hours, with the state paying part of their wages. This preserves links and skills, yet lost work barely shows in unemployment.
 
-## Where it stops
-
-No single number is enough. Schemes that keep people attached to employers can preserve skills, and they also hide lost work.
+The safe level of unemployment cannot be observed, only estimated, sometimes badly. Before declaring a job market healthy, also check the employment share and the hours people work.

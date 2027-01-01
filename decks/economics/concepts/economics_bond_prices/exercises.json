@@ -1,50 +1,69 @@
 {
- "format": "interactive/1",
- "mistake": "A bond from a safe borrower cannot lose value.",
- "exercises": [
-  {
-   "id": "economics_bond_prices_loss",
-   "type": "qa",
-   "task": "loss",
-   "q": "Market rates jump well above your bond's rate. Why would a short bond lose less than a long one if sold now?",
-   "a": "It has fewer years of below-market payments, and its repayment arrives soon, so less value is lost.",
-   "why": "Distant payments are discounted most. A long bond has more of its value far away.",
-   "see": "Each column is a yearly payment with its value today in blue. Change the number of years left while the market rate is higher than the bond pays, and compare the total price loss."
-  },
-  {
-   "id": "economics_bond_prices_gain",
-   "type": "qa",
-   "task": "gain",
-   "q": "How do market rates and the years left set the price of an old bond that pays a fixed rate?",
-   "a": "Rates below its fixed rate lift the price above face value and rates above push it below. More years make either move larger.",
-   "why": "Fixed payments are worth more or less against the going rate, and more of them means a bigger difference.",
-   "see": "A bond with a fixed rate can be valued at different market rates and lengths. Change both settings and watch the total value of the payments rise above or fall below 100 dollars."
-  },
-  {
-   "id": "economics_bond_prices_forced",
-   "type": "mcq",
-   "q": "An institution holds only bonds that are certain to be repaid. How can rising rates still bring it down?",
-   "options": [
-    "The borrower is more likely to default",
-    "If it must sell early to pay withdrawals, the lower price becomes a real loss",
-    "Its coupons are reduced",
-    "The bonds must be repaid early"
-   ],
-   "answer": 1,
-   "why": "Safe from default is not safe to sell at any moment."
-  },
-  {
-   "id": "economics_bond_prices_curve",
-   "type": "mcq",
-   "q": "Investors accept a lower yearly rate on a ten-year loan than on a two-year one. What might they believe?",
-   "options": [
-    "Short rates will fall later, so locking in today's long rate looks worthwhile",
-    "Long loans are always safer",
-    "Prices will certainly rise quickly",
-    "The borrower will default within two years"
-   ],
-   "answer": 0,
-   "why": "A long rate partly reflects expected future short rates, plus a premium for waiting. Expectations can be wrong."
-  }
- ]
+  "format": "interactive/1",
+  "mistake": "A bond from a safe borrower cannot lose value.",
+  "exercises": [
+    {
+      "id": "economics_bond_prices_loss",
+      "type": "qa",
+      "task": "loss",
+      "q": "Market rates jump well above your bond's rate. Why would a short bond lose less than a long one if sold now?",
+      "a": "It has fewer years of below-market payments, and its repayment arrives soon, so less value is lost.",
+      "why": "Distant payments are discounted most. A long bond has more of its value far away.",
+      "see": "Coins mark yearly payments on a timeline, with the final coin including repayment. Change the number of years left while the market rate is higher than the bond pays. Each payment shrinks as it travels back to today. Its value adds to a price ruler below, beside a $100 repayment mark."
+    },
+    {
+      "id": "economics_bond_prices_gain",
+      "type": "qa",
+      "task": "gain",
+      "q": "How do market rates and the years left set the price of an old bond that pays a fixed rate?",
+      "a": "Rates below its fixed rate lift the price above face value and rates above push it below. More years make either move larger.",
+      "why": "Fixed payments are worth more or less against the going rate, and more of them means a bigger difference.",
+      "see": "Coins mark the fixed payments from a bond, including repayment at the end. Change what new bonds pay and how many years remain. Watch each payment shrink as it travels back to today and adds to the price ruler below. Compare the total with the $100 repayment mark."
+    },
+    {
+      "id": "economics_bond_prices_forced",
+      "type": "mcq",
+      "q": "An institution holds only bonds that are certain to be repaid. How can rising rates still bring it down?",
+      "options": [
+        "Selling early to pay withdrawals turns a lower price into a loss",
+        "The rise makes the borrower more likely to stop paying its coupons",
+        "The yearly payments on its old bonds shrink as new rates climb",
+        "Its bonds must be repaid early at a lower value than promised"
+      ],
+      "answer": 0,
+      "why": "Safe from default is not safe to sell at any moment."
+    },
+    {
+      "id": "economics_bond_prices_curve",
+      "type": "mcq",
+      "q": "Lenders accept a lower yearly rate on a ten-year loan than on a two-year one. What could they reasonably believe?",
+      "options": [
+        "A ten-year loan cannot lose value if the borrower stays safe",
+        "Short rates will rise later, so the long loan will pay more in total",
+        "The borrower is certain to fail within the first two years",
+        "Short rates will fall later, so locking in today's long rate is worthwhile"
+      ],
+      "answer": 3,
+      "why": "A long rate partly reflects expected future short rates, plus a premium for waiting. Expectations can be wrong."
+    },
+    {
+      "id": "economics_bond_prices-safe-seller",
+      "type": "find_error",
+      "q": "A saver wants to sell a safe ten-year bond after rates rise. One step is wrong. Which?",
+      "steps": [
+        "Newly issued bonds now pay a higher rate than this one.",
+        "A buyer can get that higher rate elsewhere.",
+        "Since the borrower is safe, the buyer will still pay full face value for this bond."
+      ],
+      "wrong": 2,
+      "why": "The buyer pays less until the return on your bond matches what is available elsewhere."
+    },
+    {
+      "id": "economics_bond_prices-match-need",
+      "type": "qa",
+      "q": "You know you will need your money in two years. A safe two-year bond and a safe ten-year bond are on offer. What risk separates them, and which fits the need?",
+      "a": "The ten-year bond may sell at a loss if rates rise before you need the money. The two-year bond repays by then, so it fits better if you hold it to the end.",
+      "why": "Matching the length to when you need money avoids being forced to sell at a lower price."
+    }
+  ]
 }

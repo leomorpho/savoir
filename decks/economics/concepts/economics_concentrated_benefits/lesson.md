@@ -1,15 +1,13 @@
 # Small costs, large stakes
 
-**A small group with a large stake organises more easily than a large group with tiny stakes**, so a policy bad for most can last for decades.
+**A few people with a lot at stake organise more easily than many with a little.** So a policy that costs most people more can last.
 
-## Mechanism
+## A few coins against millions
 
-Each consumer loses too little to spend time fighting. Each producer stands to lose a lot, so they lobby, supply information and follow every decision. The same pull can draw a regulator toward the industry it watches, without bribes.
+A trade rule costs each person a few coins a year and gives a handful of firms millions. No shopper gains enough from repeal to campaign. The firms have every reason to lobby, supply information and attend every hearing. What matters is each actor's own stake, not the total.
 
-## Worked example
+## A pull on regulators too
 
-A trade rule costs each person a few coins a year and gives a few firms millions. Nobody campaigns over coins, and the firms never miss a hearing.
+An agency set up to police an industry hears often from that industry and rarely from the public. Over time it may come to see things the industry's way, without any bribe.
 
-## Where it stops
-
-This is a tendency, not a law. Other forces can outweigh organised money, and a claim that predicts both outcomes explains nothing.
+This is a tendency, not a law. Organised groups can lose. When you wonder why a costly rule survives, ask who gains enough to defend it. To test the idea, say beforehand what would count against it.

@@ -1,21 +1,23 @@
 # Bank runs
 
-Money that can leave at once often funds assets that cannot be sold quickly. **Fear that others will leave first can break a firm that could otherwise have paid.**
+**Fear that others will leave first can break a bank that could otherwise have paid.** It holds money that can leave at once, but its loans cannot be sold quickly without a loss.
 
-## Why rushing makes sense
+## Why the first in line matters
 
-Latecomers may get nothing, so each depositor has a reason to go early.
+The bank keeps some cash and lends the rest. If depositors rush, it sells loans cheaply and runs short. Latecomers may get nothing, so going early makes sense.
 
-![A bank keeps $20 in cash and lends $80. Depositors arrive one by one. Change whether deposits are insured.](lab:run)
+![A bank keeps $20 in cash beside a counter and lends $80, represented by houses behind it. Change whether deposits are insured and watch who withdraws.](lab:run)
 
-Insurance removes the reason to race. A central bank can also lend against good assets so they are not dumped cheaply.
+Insurance removes the reason to race. A central bank can also lend against good loans so they are not dumped.
 
-![The same run, without insurance. Change whether the bank can borrow against the true value of its loans.](lab:lend)
+![Depositors demand cash at the counter while houses represent tied-up loans. Change whether emergency lending lets the bank pledge those loans instead of selling them.](lab:lend)
 
 ## A run with no queue
 
-Heavily borrowed firms often live on overnight loans. When lenders grow unsure who holds losses, they simply do not renew. Hurried sales push prices down, which hurts others holding the same assets.
+A firm that borrows overnight needs lenders to renew each day. If they doubt who holds losses, they simply stop. Hurried sales push down prices and hurt others holding the same assets.
 
-![A firm funded by daily loans holds assets worth a little less than it owes. Change whether it has a backstop.](lab:night)
+![A firm funded by daily loans holds assets worth a little less than it owes. Lender terminals disconnect their funding links. Change whether it has a backstop.](lab:night)
 
-A backstop may not reach every firm. It cannot repair assets that are truly worth less, and deciding that in a panic is hard.
+## What a backstop cannot do
+
+It can supply cash against good assets. It cannot restore value that is truly gone, may not reach every firm, and telling the two apart in a panic is hard.

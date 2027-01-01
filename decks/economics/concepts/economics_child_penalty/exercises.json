@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "The gap comes mainly from employers paying women less for identical work.",
-  "animation_todo": "Set job greediness and substitutability for a couple. The learner watches earnings paths after a child.",
-  "exercises": [
-    {
-      "id": "economics_child_penalty-greedy-hours",
-      "type": "qa",
-      "q": "Two lawyers have a baby. An always-on-call job pays much more than double what a job with half its hours pays. Why might this push even a fair-minded couple into unequal careers?",
-      "a": "Together they earn more if one takes the always-available job and the other the flexible one. Habits and expectations then often decide that the flexible one is the mother.",
-      "why": "Goldin calls these greedy jobs. They pay a premium for being available, so a couple can end up unequal even if employers pay men and women the same for the same work."
-    },
-    {
-      "id": "economics_child_penalty-adoption",
-      "type": "qa",
-      "q": "One might think mothers earn less after a child because of pregnancy and birth. What does it tell us that adoptive mothers in Norway see their earnings fall in the same way?",
-      "a": "Recovering from birth cannot be the main cause. The fall comes from how care and paid work get divided once there is a child to look after.",
-      "why": "It shifts attention from bodies to jobs, norms and choices made under constraints, though people disagree about which of those weighs most."
-    },
-    {
-      "id": "economics_child_penalty-pharmacy",
-      "type": "qa",
-      "q": "A pharmacist can hand a customer over to a colleague, while a deal lawyer often cannot. Why would that affect the pay gap between mothers and fathers?",
-      "a": "If workers can stand in for each other, long or unpredictable hours earn no special premium. Working fewer or set hours then costs much less.",
-      "why": "Pharmacy is the standard example, and the gap there nearly vanishes. It suggests that how work is organised matters alongside leave and childcare."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "The gap comes mainly from employers paying women less for identical work.",
+ "animation_todo": "Two partners’ earnings lines from a first child onward. Slide the premium for being always available and watch the lines split.",
+ "exercises": [
+  {
+   "id": "economics_child_penalty-greedy-hours",
+   "type": "mcq",
+   "q": "Two equally skilled lawyers have a baby. An on-call job pays far more than double a half-time-equivalent one. Why might their careers split?",
+   "options": [
+    "Employers must pay a mother less than a father for the identical on-call role",
+    "The household earns more if one takes the on-call job and the other the flexible one",
+    "Each partner earns most by splitting the flexible and on-call work equally",
+    "The flexible job pays the same per hour, so neither choice affects earnings"
+   ],
+   "answer": 1,
+   "why": "Goldin calls these greedy jobs because they pay extra for availability. Specialising raises household income, and norms often shape who steps back. The couple can become unequal even with equal pay for equal work."
+  },
+  {
+   "id": "economics_child_penalty-adoption",
+   "type": "find_error",
+   "q": "Someone explains why mothers’ earnings fall after a child arrives. One step is wrong. Which?",
+   "steps": [
+    "Adoptive mothers can see a similar fall in earnings.",
+    "Recovery from birth must therefore be the main cause.",
+    "How care and paid work are divided is a likely part of the explanation."
+   ],
+   "wrong": 1,
+   "why": "Adoptive mothers did not give birth, so a similar fall points beyond physical recovery. It shifts attention from bodies to jobs, norms and choices made under constraints, though people disagree about which of those weighs most."
+  },
+  {
+   "id": "economics_child_penalty-pharmacy",
+   "type": "qa",
+   "q": "A pharmacist can hand a customer over to a colleague, while a deal lawyer often cannot. Why would that affect the pay gap between mothers and fathers?",
+   "a": "If workers can stand in for each other, long or unpredictable hours earn no special premium. Working fewer or set hours then costs much less.",
+   "why": "Pharmacy is the standard example, and the gap there nearly vanishes. It suggests that how work is organised matters alongside leave and childcare."
+  },
+  {
+   "id": "economics_child_penalty-workplace-change",
+   "type": "qa",
+   "q": "A firm offers more leave, but only staff who are always reachable get promoted. Why might the earnings gap between mothers and fathers remain?",
+   "a": "The job still pays a large premium for availability. If one partner steps back from it, their career still falls behind. Making colleagues able to cover would lower that premium.",
+   "why": "Leave does not by itself change what the job rewards after someone returns."
+  }
+ ]
 }

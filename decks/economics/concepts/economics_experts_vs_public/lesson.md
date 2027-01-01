@@ -1,15 +1,13 @@
 # Effects and values
 
-**Agreement about what a policy does is not agreement about whether to adopt it.** Effects are evidence, values are choices, and people often disagree because they assume different effects.
+**Agreeing on what a policy does is not agreeing to adopt it.** Effects call for evidence. Choosing among them also depends on what you value.
 
-## Mechanism
+## A rule that protects a town
 
-A surprising expert answer often rests on unstated assumptions, such as whether a government will really compensate losers. Forecasting a crisis and judging one policy's usual effect are different tasks with different track records.
+Suppose experts agree that a trade rule will raise prices. A voter may accept that and still support it, because it keeps jobs in one town. That is a choice about who should gain and who should pay. Saying prices will not rise would be a different claim, and a mistaken one if the experts are right.
 
-## Worked example
+## Find the source of the gap
 
-Experts agree a trade rule raises prices. A voter may still favour it to keep a town's jobs, but should own the higher prices.
+People can also disagree because they assume different effects. An expert may assume that winners' tax money is handed back to households. A voter who doubts that can reasonably reach another answer.
 
-## Where it stops
-
-Panels can be narrow and research thin. Ask how much evidence sits behind each claim, and which part of the disagreement is about values.
+Research can be thin and expert panels narrow. Before choosing a side, separate three questions: what happens, how strong the evidence is, and which outcome you prefer.

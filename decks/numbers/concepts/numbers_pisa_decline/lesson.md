@@ -1,11 +1,15 @@
 # Who took the test
 
-**An average test score depends on who is tested as well as on what they learned.** A decline that started earlier cannot be explained by a later shock alone.
+**A lower average test score can reflect a different group being tested, not only less learning.** A trend that began before a shock also cannot be explained by that shock alone.
 
-## How it works
+## Who sits the test
 
-Rich-country scores in an international assessment of 15-year-olds fell sharply around the pandemic, but some declines began before it and continued after schools reopened. Causes remain unsettled. When more weaker students stay in school and sit the test, the average can fall although no one learns less.
+Imagine 90 pupils stay in school one year. Next year, 10 weaker pupils who once would have left also stay. They learn and take the test, but lower the average. The first 90 may have learned just as much.
 
-## A case
+## Check the timing
 
-A country keeps more struggling pupils in school, and the average drops even though those pupils gained by staying.
+An international test of 15-year-olds showed sharp rich-country falls around the pandemic. Some scores were already slipping before it, and some fell again after schools reopened. Closures alone fit poorly as the full explanation. Causes remain unsettled.
+
+## Before blaming teaching
+
+Compare who took each test, then look at the longer trend. Scores for comparable pupils can help separate a change in learning from a change in the tested group. A fall is still worth investigating, especially if the mix stayed stable.

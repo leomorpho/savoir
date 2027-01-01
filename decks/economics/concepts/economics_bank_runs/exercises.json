@@ -1,57 +1,69 @@
 {
- "format": "interactive/1",
- "mistake": "Only a bank that is already broken can be brought down by a run.",
- "exercises": [
-  {
-   "id": "economics_bank_runs_calm",
-   "type": "qa",
-   "task": "calm",
-   "q": "A sound bank has lent most of its deposits out and fear starts a run. What can pay everyone without dumping its loans?",
-   "a": "Deposit insurance removes the reason to rush. Without it, a lender of last resort can pay against good loans, but the bank must pledge those loans to get the cash.",
-   "why": "The problem is timing, not value. Insurance stops the race, while emergency lending only supplies cash during it.",
-   "see": "Depositors arrive one by one at a bank holding part of its money as cash. Change whether deposits are insured and whether emergency loans are available. Watch cash, loans and unpaid money change."
-  },
-  {
-   "id": "economics_bank_runs_broken",
-   "type": "qa",
-   "task": "broken",
-   "q": "Depositors rush to a bank. When can emergency lending against its loans save them all, and when can it not?",
-   "a": "It can when the loans are worth what the bank owes and only cash is missing. It cannot when value is missing. Insurance can then repay depositors, but the loss still falls on someone.",
-   "why": "Lack of cash and lack of value are different problems. Liquidity help fixes only the first.",
-   "see": "The bank's loans are worth their full amount in some rounds and less in others. Change whether emergency loans are available and whether deposits are insured. Watch how much money stays unpaid."
-  },
-  {
-   "id": "economics_bank_runs_overnight",
-   "type": "qa",
-   "q": "A financial firm has no depositors and borrows overnight against securities. Rumours spread that some of those securities are bad. Describe how it can fail without any queue, and what a backstop can and cannot do.",
-   "a": "Lenders stop renewing, so the firm must sell quickly and cheaply, which lowers prices for others too. A backstop can bridge good assets but cannot restore missing value and may not cover the firm.",
-   "why": "Short funding, heavy borrowing and uncertainty about who holds losses can turn a small loss into a chain of forced sales."
-  },
-  {
-   "id": "economics_bank_runs_why_penalty",
-   "type": "mcq",
-   "q": "A central bank lends in a panic only against good assets and at a high price. What is the purpose?",
-   "options": [
-    "To help firms that are merely short of cash without rewarding reckless ones",
-    "To make every firm solvent again",
-    "To stop depositors from ever withdrawing",
-    "To earn as much money as possible from the crisis"
-   ],
-   "answer": 0,
-   "why": "Good security protects the lender and favours sound firms, and the price discourages use unless other funding is gone. Telling sound from broken quickly is still hard."
-  },
-  {
-   "id": "economics_bank_runs_spread",
-   "type": "mcq",
-   "q": "Losses hit a corner of the market that is small compared with the whole economy. When is wider damage most likely?",
-   "options": [
-    "When the losses are held by patient savers with no debt",
-    "When they sit in heavily borrowed firms funded by money that must be renewed, and nobody knows which",
-    "When the losses are reported openly and early",
-    "When share prices fall by more than the losses"
-   ],
-   "answer": 1,
-   "why": "Debt, short funding and doubt about who is exposed make lenders pull back from many firms at once."
-  }
- ]
+  "format": "interactive/1",
+  "mistake": "Only a bank that is already broken can be brought down by a run.",
+  "exercises": [
+    {
+      "id": "economics_bank_runs_calm",
+      "type": "qa",
+      "task": "calm",
+      "q": "A sound bank has lent most of its deposits out and fear starts a run. What can pay everyone without dumping its loans?",
+      "a": "Deposit insurance removes the reason to rush. Without it, a lender of last resort can pay against good loans, but the bank must pledge those loans to get the cash.",
+      "why": "The problem is timing, not value. Insurance stops the race, while emergency lending only supplies cash during it.",
+      "see": "Cash sits beside a bank counter, while houses behind it represent loans. Change whether deposits are insured and whether emergency loans are available. Depositors leave with money or an unpaid claim. Insurance keeps most from rushing; emergency lending leaves the houses standing, with locks marking pledged loans."
+    },
+    {
+      "id": "economics_bank_runs_broken",
+      "type": "qa",
+      "task": "broken",
+      "q": "Depositors rush to a bank. When can emergency lending against its loans save them all, and when can it not?",
+      "a": "It can when the loans are worth what the bank owes and only cash is missing. It cannot when value is missing. Insurance can then repay depositors, but the loss still falls on someone.",
+      "why": "Lack of cash and lack of value are different problems. Liquidity help fixes only the first.",
+      "see": "Houses behind the counter represent the bank’s loans, sometimes worth less than the amount lent. Change whether emergency loans are available and whether deposits are insured. Watch cash reach depositors, houses disappear in cheap sales or gain locks when pledged, and the unpaid total change."
+    },
+    {
+      "id": "economics_bank_runs_overnight",
+      "type": "qa",
+      "q": "A financial firm has no depositors and borrows overnight against securities. Rumours spread that some of those securities are bad. Describe how it can fail without any queue, and what a backstop can and cannot do.",
+      "a": "Lenders stop renewing, so the firm must sell quickly and cheaply, which lowers prices for others too. A backstop can bridge good assets but cannot restore missing value and may not cover the firm.",
+      "why": "Short funding, heavy borrowing and uncertainty about who holds losses can turn a small loss into a chain of forced sales."
+    },
+    {
+      "id": "economics_bank_runs_why_penalty",
+      "type": "mcq",
+      "q": "A central bank lends in a panic only against good assets, at a high price. What is the main purpose of both conditions?",
+      "options": [
+        "To make every firm solvent again, however poor its assets",
+        "To stop depositors from withdrawing until the panic has passed",
+        "To give the central bank the highest possible profit from the crisis",
+        "To help sound firms that lack cash while limiting reckless use of the help"
+      ],
+      "answer": 3,
+      "why": "Good security protects the lender and favours sound firms. The price discourages use unless other funding is gone. Telling sound from broken quickly is still hard."
+    },
+    {
+      "id": "economics_bank_runs_spread",
+      "type": "mcq",
+      "q": "Losses hit a part of the market that is small compared with the economy. When is wider damage most likely?",
+      "options": [
+        "When patient savers with no debt hold the losses and can wait",
+        "When indebted firms living on daily loans hold them, unseen",
+        "When large firms hold them and report every loss openly and early",
+        "When share prices fall further than the losses would justify"
+      ],
+      "answer": 1,
+      "why": "Debt, short funding and doubt about who is exposed make lenders pull back from many firms at once."
+    },
+    {
+      "id": "economics_bank_runs-insured-check",
+      "type": "find_error",
+      "q": "A manager plans for a run on a bank whose loans are worth less than it owes. One step is wrong. Which?",
+      "steps": [
+        "Deposit insurance can repay depositors, although the loss still falls on someone.",
+        "A central bank lending against the loans can give cash for their true value.",
+        "So emergency lending alone will let the bank repay every depositor in full."
+      ],
+      "wrong": 2,
+      "why": "Lending cannot create value that is missing. It bridges a shortage of cash, not a hole between assets and debts."
+    }
+  ]
 }

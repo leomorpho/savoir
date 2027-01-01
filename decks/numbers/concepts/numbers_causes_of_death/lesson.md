@@ -1,11 +1,15 @@
 # Causes compete and group
 
-**A cause of death can rank low because something else got there first, and rankings depend on how causes are grouped.** Read a ranking with both in mind.
+**A disease's rank depends on other causes of death and on how diseases are grouped.** A low place in a ranking does not by itself show protection.
 
-## How it works
+## Earlier deaths change what appears later
 
-People who die young from infections or problems around birth never reach the ages when dementia or many cancers strike. So a low rank is weak evidence of protection. Stroke and heart disease are now among the top killers even in low-income countries, alongside infections and birth problems. Lump all cancers together and they outweigh heart disease from blocked arteries. Split them and no single cancer does.
+Many dementias and cancers become more common at older ages. Where many people die young from infections or problems around birth, fewer live to face those later risks. Dementia can rank low without people being protected from it.
 
-## A case
+Heart disease and stroke are now among the leading killers even in low-income countries, alongside infections and birth problems.
 
-One report calls heart disease the biggest killer and another says cancer, using the same data. Each grouped the causes differently. Both can be honest.
+## One data set, two headlines
+
+Combine all cancers into one group and they can outweigh heart disease caused by blocked arteries. List each cancer separately and none may rank above that heart disease. Two honest reports can differ because their boxes differ.
+
+For planning, do not read the order alone. Check death rates by age and see exactly what each category includes. A group containing many diseases may need several different responses.

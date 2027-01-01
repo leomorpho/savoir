@@ -1,15 +1,15 @@
 # Slow adjustment
 
-**When imports wipe out local industries, people often do not move**, so damage can last a decade.
+**When imports wipe out a local industry, people often do not move, and the damage can last a decade.** Cheaper goods and jobs elsewhere do not erase it.
 
-## Mechanism
+## A town loses its furniture plant
 
-Homes, families and skills tie workers to places. The net national effect mixes losses with cheaper goods and jobs elsewhere. What a country sells affects its exposure.
+Imported furniture takes the plant's orders and it closes. Jobs are growing a few states away. But workers own homes here, care for relatives here and have skills the new jobs do not want. Moving is costly and risky, so most stay. Years later, employment in the town is still low.
 
-## Worked example
+## Gains and losses land in different places
 
-A furniture town loses its main employer while jobs grow states away. Most stay and employment stays low.
+Shoppers elsewhere pay less, and some firms that use imported parts hire. Even if the national total is positive, the town is worse off. How large each side is remains disputed.
 
-## Where it stops
+## Do not copy one country's story
 
-Countries differ, as a machine exporter can gain from the same rise. Net effects are disputed.
+A country that also sells the rising exporter its machines can gain jobs in one industry while losing them in another. Before predicting damage, ask what a place makes, how exposed it is and how easily its workers could switch.

@@ -1,21 +1,32 @@
 {
   "format": "text/1",
   "mistake": "A deficit is a loss and a surplus a sign of strength.",
-  "animation_todo": "Run a deficit and choose its financing. The learner triggers lenders to leave and compares both countries.",
+  "animation_todo": "A ledger shows goods flowing in and claims flowing out. One setting changes the funding from long investment to short foreign loans, then lenders decline to renew and only the short loans vanish.",
   "exercises": [
     {
       "id": "economics_trade_deficits-where-money-goes",
-      "type": "qa",
-      "q": "A country buys far more from abroad than it sells, year after year. The sellers now hold its currency. What happens to that money?",
-      "a": "It largely returns as lending or as purchases of the country's assets, such as bonds, shares and property.",
-      "why": "So the deficit and the inflow are two sides of one account. That does not make it harmless, since debts and assets sold carry future claims."
+      "type": "mcq",
+      "q": "A country keeps buying more from abroad than it sells, and foreign sellers end up holding its currency. What usually happens to that money?",
+      "options": [
+        "It disappears from the world once the goods are delivered",
+        "It returns as lending or as purchases of the country's assets",
+        "It must be spent on the country's exports within the year",
+        "It is returned to the buyers as cheaper prices"
+      ],
+      "answer": 1,
+      "why": "The deficit and the inflow are two sides of one account. That does not make it harmless, since debts and sold assets carry future claims."
     },
     {
       "id": "economics_trade_deficits-two-borrowers",
-      "type": "qa",
-      "q": "Two countries have trade deficits of the same size. Why might one be heading for a crisis while the other is not?",
-      "a": "It depends on what the money funds and how it is borrowed. Short-term foreign-currency loans for a bubble can vanish suddenly, while long-term investment is far steadier.",
-      "why": "A country that must keep refinancing debt it cannot print is exposed if lenders lose confidence. Borrowing long-term in its own currency gives much more room."
+      "type": "find_error",
+      "q": "An adviser compares two countries with equal trade deficits. One step is wrong. Which?",
+      "steps": [
+        "The first borrows short-term in foreign currency to fund a property boom.",
+        "The second receives long-term investment into factories.",
+        "Since their deficits are equal, both face the same chance of a sudden crisis."
+      ],
+      "wrong": 2,
+      "why": "Risk depends on what the money funds and how it is borrowed. Short foreign-currency loans can vanish suddenly, while long-term investment is steadier."
     },
     {
       "id": "economics_trade_deficits-surplus-mirror",
@@ -23,6 +34,13 @@
       "q": "A country sells much more than it buys and is praised for it. How could that surplus be a sign that its own households are doing poorly?",
       "a": "If households receive too small a share of income, they cannot buy what the economy makes, and the excess gets sold abroad.",
       "why": "This turns a sign of strength into a sign that spending at home is too weak. It is one explanation offered for China and Germany, and it is debated."
+    },
+    {
+      "id": "economics_trade_deficits-reading-surplus",
+      "type": "qa",
+      "q": "A politician points at a large deficit with one partner country and calls it a loss. Why is that single number a weak basis for the claim?",
+      "a": "A gap with one partner says little. The overall balance reflects how much the whole country invests compared with how much it saves.",
+      "why": "Money earned by sellers returns as lending or asset purchases. Whether that is safe depends on what it funds and how it is owed."
     }
   ]
 }

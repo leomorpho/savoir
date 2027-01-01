@@ -1,15 +1,13 @@
 # What a state can see
 
-**A state can tax income it can see.** Records from employers, banks and firms matter more than the rate on paper.
+**A state can tax only what it can reliably find.** A higher rate does little for income it cannot see.
 
-## Mechanism
+## A payslip and a cash sale
 
-Cash earnings leave little to check. States then lean on imports and large firms. A value added tax creates a paper trail because each business wants its supplier's invoice, though the chain weakens at the final sale.
+An employer reports a worker's pay, giving the tax office a record. A self-employed person may report cash income with less to check against. Where much work leaves no paperwork, governments often rely more on imports at ports and large firms with accounts.
 
-## Worked example
+## Invoices can connect sales
 
-Wages reported by employers are rarely hidden, while self-reported income often is, under the same law.
+With a value added tax, a business wants an invoice from its supplier to claim back tax paid on inputs. That invoice records the supplier's sale. The chain is weaker at the final sale because an ordinary shopper has no refund to claim.
 
-## Where it stops
-
-Narrow tax bases burden some more than others. Building records takes years, one sector at a time.
+Taxes that reach only visible sectors burden a narrow base. Before raising a rate, ask which income and sales records already exist, who is missed and how new records could be built.

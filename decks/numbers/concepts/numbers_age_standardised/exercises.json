@@ -25,12 +25,12 @@
    "type": "mcq",
    "q": "A region's age-adjusted rate of a disease falls, while the number of patients in its hospitals rises. What fits best?",
    "options": [
-    "The adjusted rate must be wrong, since patients are rising",
-    "Risk at each age can fall while more people live to ages where the disease is common",
-    "The rise in patients proves risk at each age is rising",
-    "The adjustment removes real patients, so hospitals should ignore it"
+    "The adjusted rate is wrong if patient numbers are rising",
+    "Rising patient numbers show that risk at each age is rising",
+    "Risk at each age can fall while more people reach high-risk ages",
+    "Adjustment removes real patients, so care planning can ignore them"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "The adjusted rate answers how risky it is at a given age. The patient count answers how much care is needed."
   },
   {
@@ -38,12 +38,12 @@
    "type": "mcq",
    "q": "An insurer asks how many claims to expect from two member groups next year. One group is much older. Which figure should drive the estimate?",
    "options": [
+    "Each group's risk at each age, applied to its own age mix",
     "The age-adjusted rates, since they are fairer",
     "The overall death rate of the country, applied to both",
-    "Each group's risk at each age, applied to its own age mix",
     "Each group's risk at each age, applied to one shared mix"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Planning for actual load needs the actual ages. Shared mixes are for comparing risk."
   },
   {
@@ -52,12 +52,24 @@
    "q": "Two countries report the death rate among children under five. When is age adjustment least needed?",
    "options": [
     "It is essential, since one country may have far more old people",
-    "It is needed only when the countries differ in size",
     "Least here, since the comparison already covers one narrow age band",
+    "It is needed only when the countries differ in size",
     "It is needed only when one rate is more than double the other"
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "A rate for a narrow age group already compares people of similar age. The number of old people does not enter it."
+  },
+  {
+   "id": "numbers_age_standardised-error",
+   "type": "find_error",
+   "q": "Two towns report deaths. One step is wrong. Which?",
+   "steps": [
+    "Town A records more deaths per resident than town B.",
+    "Town A also has a much larger share of old residents.",
+    "So a resident of any given age faces more risk in town A."
+   ],
+   "wrong": 2,
+   "why": "The overall rates mix age and risk. Compare each age group to judge risk for people of the same age."
   }
  ]
 }

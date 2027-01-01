@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "A strong historical record shows the strategy works.",
-  "animation_todo": "Run thousands of random rules and show the best, then test on fresh data.",
-  "exercises": [
-    {
-      "id": "economics_backtesting-hidden-search",
-      "type": "qa",
-      "q": "Two strategies have identical impressive historical records. One was specified before testing. The other won a search across thousands of rules. Why is the second record weaker evidence of an advantage?",
-      "a": "Its apparent success may be the extreme lucky result selected from many failures. The record must be judged against the whole search, not as one preplanned test.",
-      "why": "Even economically meaningless rules can generate strong historical winners when enough versions are tried. Choices of dates and definitions count as trials too."
-    },
-    {
-      "id": "economics_backtesting-reused-holdout",
-      "type": "qa",
-      "q": "A researcher keeps five years of market data aside, tests a strategy on it, revises the strategy after a disappointment, and repeats until it succeeds. Why is the final test no longer independent confirmation?",
-      "a": "The reserved data have influenced the strategy through repeated revisions. They are now part of development, so the final result can fit their particular noise.",
-      "why": "Calling observations out of sample does not make them untouched. Credible confirmation needs evidence that was not used directly or indirectly to choose the rule."
-    },
-    {
-      "id": "economics_backtesting-untradeable-history",
-      "type": "qa",
-      "q": "A historical strategy buys shares using annual profits that were published several months after each simulated purchase. What makes the impressive result unpersuasive even before considering transaction costs?",
-      "a": "The strategy uses information unavailable at the purchase date. This look-ahead bias gives the simulation an advantage a real investor could not have had.",
-      "why": "Data must be aligned with publication dates, rather than merely the accounting period they describe. A historically accurate value can still be unusable information at the simulated decision time."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "A strong historical record shows the strategy works.",
+ "animation_todo": "A cloud of random trading rules on old prices. Add more rules and watch the best record rise, then fail on a fresh stretch of prices.",
+ "exercises": [
+  {
+   "id": "economics_backtesting-hidden-search",
+   "type": "qa",
+   "q": "Two strategies have identical impressive historical records. One was specified before testing. The other won a search across thousands of rules. Why is the second record weaker evidence of an advantage?",
+   "a": "Its apparent success may be the extreme lucky result selected from many failures. The record must be judged against the whole search, not as one preplanned test.",
+   "why": "Even economically meaningless rules can generate strong historical winners when enough versions are tried. Choices of dates and definitions count as trials too."
+  },
+  {
+   "id": "economics_backtesting-reused-holdout",
+   "type": "find_error",
+   "q": "A researcher tests a rule on reserved data, changes it after each poor result and repeats. One step is wrong. Which?",
+   "steps": [
+    "The changes can fit quirks of the reserved data.",
+    "The data remain independent because they were called a test set.",
+    "Fresh evidence would help check the final rule."
+   ],
+   "wrong": 1,
+   "why": "A label does not keep data untouched. Results that shape a rule become part of building it. Calling observations out of sample does not make them untouched. Credible confirmation needs evidence that was not used directly or indirectly to choose the rule."
+  },
+  {
+   "id": "economics_backtesting-untradeable-history",
+   "type": "mcq",
+   "q": "A simulation buys a share using annual profit before that profit was published. What is the decisive fault?",
+   "options": [
+    "It assumes annual profit can be useful to investors at all",
+    "It tests a rule over more than one company’s past prices",
+    "It leaves out whether the same rule worked in another country",
+    "It uses information a buyer did not have at the trade date"
+   ],
+   "answer": 3,
+   "why": "The trade relied on future knowledge. Its impressive result could not have been obtained that way. Data must be aligned with publication dates, rather than merely the accounting period they describe. A historically accurate value can still be unusable information at the simulated decision time."
+  },
+  {
+   "id": "economics_backtesting-count-search",
+   "type": "qa",
+   "q": "A seller shows one brilliant trading rule after testing many variants. What would you ask to judge how surprising its record is?",
+   "a": "How many rules, settings and date ranges were tried, and whether untouched data tested the chosen rule. Also include trading costs.",
+   "why": "A winner chosen after many attempts has had many chances to fit noise."
+  }
+ ]
 }

@@ -1,15 +1,13 @@
 # Comparative advantage
 
-**Trade can help both sides even when one is better at everything**, because what matters is what each gives up to make something.
+**Trade can help both sides even when one is better at everything.** What matters is what each gives up to make something.
 
-## Mechanism
+## The fast lawyer still hires a typist
 
-Comparative advantage goes to whoever has the lower opportunity cost. The faster producer cannot do everything at once, so its time is best spent where its lead is largest. The other side should do what it loses least at.
+A lawyer types faster than their assistant and also argues cases that earn far more. Every hour the lawyer types is an hour not spent on a case. The slower assistant gives up much less by typing. So the assistant types, the lawyer argues, and together they get more done.
 
-## Worked example
+## Compare what each gives up
 
-A lawyer types faster than their assistant but earns far more arguing cases. Each hour of typing forgoes legal work, so the assistant should type even though they are slower.
+The one who gives up less of the other task has the **comparative advantage**. Being faster at both does not give you that advantage at both. If two people give up exactly the same, specialising for this reason gains nothing.
 
-## Where it stops
-
-Gains for both sides do not mean gains for every person. Moving into a new line of work takes time, and some skills do not transfer.
+Before keeping a job in house because you do it best, ask what you would otherwise be doing with that time. Remember too that both sides can gain while some people lose, since moving to new work takes time.

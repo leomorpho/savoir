@@ -1,14 +1,20 @@
 {
  "format": "text/1",
  "mistake": "Any loss of trees is deforestation, and a neutral net figure means nothing was lost.",
- "animation_todo": "A forest tile map: cut, burn or replant tiles, and watch three different counters.",
+ "animation_todo": "A map of old forest next to empty pasture. One slider fells old tiles and plants as many saplings on the pasture. The net-area line stays flat while the shaded area of old forest shrinks.",
  "exercises": [
   {
    "id": "numbers_deforestation_fire",
-   "type": "qa",
-   "q": "Satellite tree-cover loss jumps one year and falls the next. Why might neither swing say much about clearing?",
-   "a": "Loss includes fires, which vary from year to year.",
-   "why": "Canopy loss is not all conversion."
+   "type": "mcq",
+   "q": "Satellite tree-cover loss jumps in one year and drops the next, while a ban on clearing stays unchanged. What is the best first reading?",
+   "options": [
+    "The ban failed in one year and started working in the next",
+    "Planted saplings must have been counted as lost forest",
+    "Fire or harvest may be moving canopy loss, so check what happened to the land",
+    "The net forest area must have swung by the same amount"
+   ],
+   "answer": 2,
+   "why": "Tree cover loss includes fires and harvest. It does not by itself show conversion to another use."
   },
   {
    "id": "numbers_deforestation_yields",
@@ -19,10 +25,28 @@
   },
   {
    "id": "numbers_deforestation_net",
-   "type": "qa",
-   "q": "A country clears old forest and plants the same area elsewhere. What can its net figure hide?",
-   "a": "Young planted forest is not the same as the old forest removed.",
-   "why": "Net numbers cancel unlike things."
+   "type": "find_error",
+   "q": "A report praises a country's forests. Which step is wrong?",
+   "steps": [
+    "A country felled old forest and planted an equal area elsewhere.",
+    "Nothing of value was lost, because the areas match.",
+    "The net figure records no forest loss."
+   ],
+   "wrong": 1,
+   "why": "Net figures cancel unlike things. A young plantation does not replace an old forest."
+  },
+  {
+   "id": "numbers_deforestation_pasture",
+   "type": "mcq",
+   "q": "A ban aims to stop forest being turned into pasture. Which measure most directly tests it?",
+   "options": [
+    "Area of canopy lost for any reason",
+    "Area of forest converted to another use",
+    "Forest area after adding all new plantations",
+    "Number of saplings planted elsewhere"
+   ],
+   "answer": 1,
+   "why": "Conversion matches the ban. Canopy loss includes other causes, and net area can hide clearing."
   }
  ]
 }

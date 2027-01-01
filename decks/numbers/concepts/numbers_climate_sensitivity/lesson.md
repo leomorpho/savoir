@@ -1,11 +1,17 @@
 # Warming from doubled CO2
 
-**Climate sensitivity is the long-run warming if CO2 doubles and stays there, and feedbacks more than double the direct effect.** It is not a forecast for any date.
+**Climate sensitivity says how much warming follows a lasting doubling of CO2, not what a given year will be like.** Feedbacks make the long-run effect more than twice the direct one.
 
-## How it works
+## Warming that changes the planet
 
-CO2 alone would warm a little over one degree per doubling. Warming then shrinks snow and ice, which reflect sunlight, and lets the air hold more water vapour, which traps more heat. The best estimate is about 3 °C, from physics, measurements and past climates. The high end is debated. The temperature in a given year depends on how much is actually emitted, and the planet takes centuries to adjust fully.
+Imagine CO2 doubles and stays there. The extra gas alone would warm a little over one degree. Warming then melts snow and ice, so less sunlight is reflected away. Warmer air also holds more water vapour, which traps more heat. The result is further warming.
 
-## A case
+The best estimate is about 3 °C, drawing on physics, measurements and past climates. How high it could be is debated. Ice ages show that the planet can respond strongly to a push.
 
-Ice ages show how strongly the planet responds to a push, because those same feedbacks act on future warming.
+## A date needs a path
+
+A temperature in 2100 depends on how much is actually emitted. The planet also takes centuries to adjust fully. Sensitivity alone cannot give that date's temperature.
+
+## Using the number
+
+When you see "about 3 °C", ask whether it describes a doubling held for a long time or a projection under a stated emissions path. Choosing a lower path can change the second while the sensitivity stays the same.

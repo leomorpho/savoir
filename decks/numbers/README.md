@@ -2,7 +2,7 @@
 
 Ways to read figures about the world: how a number is made, what it leaves out and what mechanism drives it. The subjects are people, health, income, food, energy, materials, nature, climate, schooling and violence. Dates and magnitudes appear only as settings for a case and go out of date. Nothing here asks you to remember them or to calculate.
 
-77 concepts in one deck, grouped below into 11 topics for reading. 8 are hands-on and 69 are text cards with a plan for a later model. Every card has at least three application questions.
+77 concepts in one deck, grouped below into 11 topics for reading. 9 are hands-on and 68 are text cards with a plan for a later model. Every card has at least three application questions.
 
 ## Order
 

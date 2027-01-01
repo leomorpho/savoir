@@ -1,11 +1,15 @@
 # Healthy years lost
 
-**A DALY is one lost year of healthy life, adding early death to time lived in poor health.** Counting it changes which problems rank high, and its weights are judgements.
+**A DALY is one lost year of healthy life.** It combines years lost by early death with time lived in poor health, using judgments about how severe each condition is.
 
-## How it works
+## A death is not the only loss
 
-A death of a newborn removes nearly a whole lifetime. A death late in life removes few years. Long-lasting conditions such as back pain or depression count for a fraction of each year lived with them, so common ones add up. The **disability weight**, the fraction for each condition, comes from surveys asking people how bad a condition is. It depends on who is asked, and people who live with a condition often judge it less severely than outsiders.
+A newborn death removes nearly a whole lifetime. A death late in life removes fewer years. A common, long-lasting condition such as back pain or depression can add many lost healthy years even when it causes few deaths.
 
-## A case
+Each year with a condition counts only as a fraction of a lost healthy year. That fraction is its **disability weight**.
 
-Back pain kills almost no one yet ranks high by lost healthy years. Newborn problems kill far fewer than stroke yet rank higher for the same reason: years.
+## Who decides the weight?
+
+Surveys ask people how bad conditions are. Answers depend on who is asked, and people living with a condition often judge it less severely than outsiders. The weight is a judgment, not a physical measurement like height.
+
+A DALY ranking can bring disability and early death into view. It does not decide every priority. Before using it to fund care, check its weights and who bears the harm, including conditions that death counts barely show.

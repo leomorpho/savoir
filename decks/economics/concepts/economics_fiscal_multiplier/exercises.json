@@ -1,28 +1,46 @@
 {
   "format": "text/1",
   "mistake": "A cut of the same size always reduces output by the same amount.",
-  "animation_todo": "Choose boom or slump and central bank response. The learner sees ripple rounds change.",
+  "animation_todo": "Coins passing from a road project through shops in a town. One setting chooses boom or deep slump, and the central bank either refills the flow or lets the gaps spread.",
   "exercises": [
     {
       "id": "economics_fiscal_multiplier-same-cut",
-      "type": "qa",
-      "q": "Two governments make identical spending cuts. One does so in a boom, the other in a slump with interest rates already at zero. Why is the second likely to lose far more output?",
-      "a": "In a boom the central bank can lower rates and private demand fills the gap. In the slump it has little room and resources are idle, so the lost spending is not replaced.",
-      "why": "One person's spending is another's income, so an unreplaced cut ripples on. How large the effect is in any particular case remains an estimate, not a constant."
+      "type": "mcq",
+      "q": "Two governments make identical spending cuts, one in a boom and one in a deep slump with rates at zero. Why may the second lose more output?",
+      "options": [
+        "A cut always removes more output when the government making it is already large",
+        "The central bank cannot offset much and idle resources are not replaced",
+        "People in a slump stop buying imports, so the whole cut falls on local producers",
+        "The second government has to repay its old debt at once, which doubles the cut"
+      ],
+      "answer": 1,
+      "why": "One person's spending is another's income, so an unreplaced cut ripples on. How large the effect is remains an estimate."
     },
     {
       "id": "economics_fiscal_multiplier-one-state",
-      "type": "qa",
-      "q": "Sending extra federal money to one American state seems to raise its output quite a lot. Why might spending the same way across the whole country in normal times do less?",
-      "a": "The central bank does not raise interest rates because of one state, but it may respond to a nationwide boost. That offsets part of the effect.",
-      "why": "A member of a currency union is in a similar position to a state, since the shared central bank does not react to one budget. Separately, where much extra income goes on imports, the effect is smaller."
+      "type": "find_error",
+      "q": "A minister predicts that a nationwide boost will work like one sent to a single state. One step is wrong. Which?",
+      "steps": [
+        "Extra money for one state does not move the central bank's rate.",
+        "A nationwide boost may lead the central bank to raise rates.",
+        "So both will have the same effect on output per unit spent."
+      ],
+      "wrong": 2,
+      "why": "A rate response offsets part of a nationwide boost. Where much extra income goes on imports, the effect is smaller too."
     },
     {
       "id": "economics_fiscal_multiplier-forecast-miss",
       "type": "qa",
-      "q": "After 2010, European countries that had planned bigger budget cuts fell further short of their growth forecasts. What did that suggest the forecasters had got wrong?",
-      "a": "They had underestimated how much output each cut would cost. If their assumption had been right, the size of the cuts would not predict the size of the miss.",
-      "why": "Countries cutting hardest may have had other troubles too, so the pattern needs care. Still, the finding led the International Monetary Fund (IMF) to conclude its earlier assumption had been too low."
+      "q": "Forecasters planned budget cuts and then saw growth fall further short in countries with bigger planned cuts. What might they have got wrong?",
+      "a": "They may have underestimated how much output each cut would cost. If their assumption had been right, cut size should not predict the size of the miss.",
+      "why": "Countries cutting hardest may have had other troubles, so the pattern needs care. It led the IMF to conclude its earlier assumption was too low."
+    },
+    {
+      "id": "economics_fiscal_multiplier-import-leak",
+      "type": "qa",
+      "q": "A town spends extra public money on goods that are mostly made elsewhere. A second town spends it on local repair work. Where should more of the first-round boost stay, and what else matters?",
+      "a": "The local repair work keeps more of it in the town. Idle workers and the central bank response also shape the total effect.",
+      "why": "Spending on imports leaks away, but the size of any multiplier remains an estimate."
     }
   ]
 }

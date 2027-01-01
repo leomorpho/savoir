@@ -1,15 +1,15 @@
 # When money funds the gap
 
-**Runaway inflation usually starts when a government covers a budget hole with new money.**
+**Runaway inflation usually starts when a government covers a budget hole with new money.** Ending it takes a believable change to the budget and to money.
 
-## Mechanism
+## The hole feeds itself
 
-Prices race, and taxes collected later buy less, so the hole grows. Stopping it needs a credible change to the budget and money, not just slower printing. Adopting a foreign currency stops printing and removes the power to respond to slumps.
+A government prints to pay wages. Prices race. Taxes are set today but collected later, when the money buys much less. The government's real income falls, so it prints even more.
 
-## Worked example
+## Slower printing is not enough
 
-A state prints to pay wages, tax receipts lose value before arriving and it prints more.
+People who expect the printing to continue spend money quickly and ask for higher prices. A new currency helps only if the budget also changes and the central bank stops lending to the government. One influential reading finds that some classic cases ended quickly once people believed this, but each case needs its own evidence.
 
-## Where it stops
+## Borrowing another money
 
-One influential reading finds some classic cases ended fast once people believed the change. Each case needs its own evidence.
+A country can adopt a foreign currency so its government cannot print it. That can stop one source of inflation, but it also removes the power to set its own rate or print money in a slump.

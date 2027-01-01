@@ -1,70 +1,88 @@
 {
-  "format": "text/1",
-  "mistake": "Either nature or institutions decides everything, and a correlation shows which.",
-  "animation_todo": "Two regions share a border. The learner switches which side had a past system, removes a disease and sees which gap each change explains.",
-  "exercises": [
-    {
-      "id": "economics_institutions_evidence-great-flip",
-      "type": "qa",
-      "q": "Former colonies that were crowded and prosperous in 1500 tend to be poorer today than ones that were thinly peopled. Why might colonial rule explain such a flip better than good land or climate could?",
-      "a": "Land and climate stayed much the same, so by themselves they struggle to reverse a ranking. Rulers may have set up systems to extract wealth where there were many people and riches, and protected property where Europeans settled.",
-      "why": "This is the reading of Daron Acemoglu, Simon Johnson and James Robinson. It does not prove their case, since other things also changed after 1500, but simple persistence of early advantages cannot produce the reversal."
-    },
-    {
-      "id": "economics_institutions_evidence-settler-deaths",
-      "type": "qa",
-      "q": "Researchers used how often European settlers died in different colonies to explain which of those places are rich today. What must be true for that to say something about institutions?",
-      "a": "Those death rates must have shaped what kind of rule was set up, and must affect incomes today mainly in that way. They also have to be measured reasonably well.",
-      "why": "Each link is contested. Disease may hurt income directly, and critics say many of the death figures were borrowed or not comparable. The authors argue the result holds, and the argument is unresolved."
-    },
-    {
-      "id": "economics_institutions_evidence-dictator-growth",
-      "type": "qa",
-      "q": "Some countries grew very fast under rulers no one could vote out. Why is this not a simple disproof of the idea that institutions matter?",
-      "a": "Institutions here mostly means whether people can keep what they produce and invest safely. A ruler may protect that for a time without holding elections.",
-      "why": "The strain is real: if any fast grower can be said to have had good enough institutions, the idea explains too much. Critics also argue that schooling and policy came first and freer politics later."
-    },
-    {
-      "id": "economics_institutions_evidence-worm-test",
-      "type": "qa",
-      "q": "Treating children for hookworm in the American South was followed by higher incomes later, with the biggest gains where infection had been worst. Why is this useful for judging whether nature itself affects prosperity?",
-      "a": "A disease was removed while government and law stayed the same, so the gain is hard to credit to better institutions. The bigger rise in badly hit areas ties it to the disease.",
-      "why": "It shows a direct effect exists. It does not show how much of the gap between whole countries comes from disease, which is what the two sides really disagree about."
-    },
-    {
-      "id": "economics_institutions_evidence-through-history",
-      "type": "qa",
-      "q": "A tropical disease killed many newcomers in one colony long ago. How could that disease make the country poorer today even if nobody there catches it any more?",
-      "a": "It could have deterred settlers, so the colonial power built a system for taking resources rather than one protecting property. That kind of system can outlast the disease.",
-      "why": "This is how geography can matter through history. The direct view replies that in many places disease still weakens people now, and both routes can operate together."
-    },
-    {
-      "id": "economics_institutions_evidence-escapes",
-      "type": "qa",
-      "q": "Botswana is landlocked and dry, and Singapore sits in the tropics, yet both became far richer. Why don't these success stories show that geography has no effect?",
-      "a": "A country can succeed despite a handicap. The two cases show that a hard setting does not fix a country's fate, but not what burden the setting puts on countries in general.",
-      "why": "A few exceptions can undo a claim that nature decides everything, but they cannot measure the average burden. Small or unusual places may also have had advantages others lack."
-    },
-    {
-      "id": "economics_institutions_evidence-the-line",
-      "type": "qa",
-      "q": "In Peru, a colonial forced labour zone ended two centuries ago. Why compare villages just inside its old boundary with those just outside, instead of comparing the whole zone with the rest of the country?",
-      "a": "Places a short distance apart share much the same soil, altitude and climate. A jump in living standards right at the line is then hard to blame on nature.",
-      "why": "Far apart places differ in countless ways. The design still depends on the line not having been drawn to follow some existing difference, so that has to be checked."
-    },
-    {
-      "id": "economics_institutions_evidence-carried-how",
-      "type": "qa",
-      "q": "A harsh colonial system ends and everyone who lived under it dies. How can a region still be poorer because of it many generations later?",
-      "a": "Things get handed on. Who owned the land, which roads and schools were built, and how much people trust each other all shape what the next generation can do.",
-      "why": "The channel has to be shown case by case. In the Peruvian case the evidence points to land holding and public goods. After the slave trades, lower trust seems to pass down through beliefs and habits."
-    },
-    {
-      "id": "economics_institutions_evidence-twin-neighbours",
-      "type": "qa",
-      "q": "A study finds that hundreds of districts with a certain past are poorer today. Why might that be far less impressive than the number of districts suggests?",
-      "a": "Neighbouring districts tend to share soil, markets and history, so they are not separate tests. A few clumps on a map can look like hundreds of pieces of evidence.",
-      "why": "Allowing for this weakens some well known results, while others, especially those comparing either side of a sharp boundary, are still widely accepted."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "Either nature or institutions decides everything, and a correlation shows which.",
+ "animation_todo": "A map with two neighbouring villages divided by an old boundary over matching hills and soil. One setting: past colonial rule on or off one side. Roads and land holdings leave a gap that lasts.",
+ "exercises": [
+  {
+   "id": "economics_institutions_evidence-great-flip",
+   "type": "qa",
+   "q": "Former colonies that were crowded and prosperous in 1500 tend to be poorer today than ones that were thinly peopled. Why might colonial rule explain such a flip better than good land or climate could?",
+   "a": "Land and climate stayed much the same, so by themselves they struggle to reverse a ranking. Rulers may have set up systems to extract wealth where there were many people and riches, and protected property where Europeans settled.",
+   "why": "This is the reading of Daron Acemoglu, Simon Johnson and James Robinson. It does not prove their case, since other things also changed after 1500, but simple persistence of early advantages cannot produce the reversal."
+  },
+  {
+   "id": "economics_institutions_evidence-settler-deaths",
+   "type": "qa",
+   "q": "Researchers used how often European settlers died in different colonies to explain which of those places are rich today. What must be true for that to say something about institutions?",
+   "a": "Those death rates must have shaped what kind of rule was set up, and must affect incomes today mainly in that way. They also have to be measured reasonably well.",
+   "why": "Each link is contested. Disease may hurt income directly, and critics say many of the death figures were borrowed or not comparable. The authors argue the result holds, and the argument is unresolved."
+  },
+  {
+   "id": "economics_institutions_evidence-dictator-growth",
+   "type": "qa",
+   "q": "Some countries grew very fast under rulers no one could vote out. Why is this not a simple disproof of the idea that institutions matter?",
+   "a": "Institutions here mostly means whether people can keep what they produce and invest safely. A ruler may protect that for a time without holding elections.",
+   "why": "The strain is real: if any fast grower can be said to have had good enough institutions, the idea explains too much. Critics also argue that schooling and policy came first and freer politics later."
+  },
+  {
+   "id": "economics_institutions_evidence-worm-test",
+   "type": "qa",
+   "q": "Treating children for hookworm in the American South was followed by higher incomes later, with the biggest gains where infection had been worst. Why is this useful for judging whether nature itself affects prosperity?",
+   "a": "A disease was removed while government and law stayed the same, so the gain is hard to credit to better institutions. The bigger rise in badly hit areas ties it to the disease.",
+   "why": "It shows a direct effect exists. It does not show how much of the gap between whole countries comes from disease, which is what the two sides really disagree about."
+  },
+  {
+   "id": "economics_institutions_evidence-through-history",
+   "type": "qa",
+   "q": "A tropical disease killed many newcomers in one colony long ago. How could that disease make the country poorer today even if nobody there catches it any more?",
+   "a": "It could have deterred settlers, so the colonial power built a system for taking resources rather than one protecting property. That kind of system can outlast the disease.",
+   "why": "This is how geography can matter through history. The direct view replies that in many places disease still weakens people now, and both routes can operate together."
+  },
+  {
+   "id": "economics_institutions_evidence-escapes",
+   "type": "qa",
+   "q": "Botswana is landlocked and dry, and Singapore sits in the tropics, yet both became far richer. Why don't these success stories show that geography has no effect?",
+   "a": "A country can succeed despite a handicap. The two cases show that a hard setting does not fix a country's fate, but not what burden the setting puts on countries in general.",
+   "why": "A few exceptions can undo a claim that nature decides everything, but they cannot measure the average burden. Small or unusual places may also have had advantages others lack."
+  },
+  {
+   "id": "economics_institutions_evidence-the-line",
+   "type": "mcq",
+   "q": "Why compare villages just inside and just outside an old colonial boundary?",
+   "options": [
+    "Distant places never differ in their past systems of rule",
+    "A boundary proves that nature affects only one side",
+    "Nearby villages count as wholly independent evidence",
+    "Nearby places are likely to share climate and soil"
+   ],
+   "answer": 3,
+   "why": "The comparison reduces natural differences, but only if the line did not already follow an important divide."
+  },
+  {
+   "id": "economics_institutions_evidence-carried-how",
+   "type": "qa",
+   "q": "A harsh colonial system ends and everyone who lived under it dies. How can a region still be poorer because of it many generations later?",
+   "a": "Things get handed on. Who owned the land, which roads and schools were built, and how much people trust each other all shape what the next generation can do.",
+   "why": "The channel has to be shown case by case. In the Peruvian case the evidence points to land holding and public goods. After the slave trades, lower trust seems to pass down through beliefs and habits."
+  },
+  {
+   "id": "economics_institutions_evidence-twin-neighbours",
+   "type": "qa",
+   "q": "A study finds that hundreds of districts with a certain past are poorer today. Why might that be far less impressive than the number of districts suggests?",
+   "a": "Neighbouring districts tend to share soil, markets and history, so they are not separate tests. A few clumps on a map can look like hundreds of pieces of evidence.",
+   "why": "Allowing for this weakens some well known results, while others, especially those comparing either side of a sharp boundary, are still widely accepted."
+  },
+  {
+   "id": "economics_institutions_evidence-success-exception",
+   "type": "find_error",
+   "q": "Someone uses a rich tropical state to discuss geography. Which step goes wrong?",
+   "steps": [
+    "The state became rich despite a setting that can bring disease.",
+    "Its success shows that a hard setting need not fix a country's fate.",
+    "So its success shows geography has no average effect anywhere."
+   ],
+   "wrong": 2,
+   "why": "One success can overcome a burden. It cannot measure that burden across other places."
+  }
+ ]
 }

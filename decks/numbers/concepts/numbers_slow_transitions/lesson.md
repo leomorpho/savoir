@@ -1,11 +1,15 @@
 # Falling share, rising use
 
-**A new energy source often adds to old ones instead of replacing them, so a falling share can hide rising use.** A short drop from a supply shock is not a turning point.
+**Check the amount as well as the share.** A fuel can take a smaller slice of a growing energy total while more of it is burned.
 
-## How it works
+## A bigger pie
 
-Coal, wood and dung are still burned in huge quantities, though their shares fell as other sources grew. **Peak oil** now usually means demand stops growing. Forecasts differ on electric cars, plastics and policy, not mainly geology. A fall caused by closed shipping routes is a supply shock, and demand can return. History warns that transitions take decades, but policy and fast-falling clean technology could make this one different.
+Imagine a village first burns ten baskets of wood. Later it uses more energy, adding gas and electricity while burning even more wood. Wood's slice can shrink as a share while its pile grows.
 
-## A case
+Coal, wood and dung are still burned in huge amounts, even where their shares have fallen. New sources often add to old ones before they replace them.
 
-Coal's share is far lower than a century ago, while the world burns more coal than ever. The pie grew.
+## A drop is not automatically a turn
+
+If a shipping route closes, oil demand may fall because supply cannot arrive. When oil flows again, demand may return. **Peak oil** usually means demand stops growing over time, not one sudden bad period.
+
+Energy transitions have taken decades before. Public policy and clean technology that falls quickly in cost could make this one different. Before calling a peak, look for a lasting fall in use and ask what caused it.

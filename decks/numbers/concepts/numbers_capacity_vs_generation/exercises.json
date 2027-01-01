@@ -9,7 +9,7 @@
    "q": "A solar farm and a steady plant have the same rating. Why does the steady plant make more electricity over a year, and how could solar match it?",
    "a": "The rating is only the maximum. Solar stops at night and runs near the maximum for few hours, so it needs a much larger rating to match the energy.",
    "why": "Energy is power times time. Fewer full-power hours must be made up with more power.",
-   "see": "Two rows show a steady plant and solar with a rating bar and the energy made through night, morning, midday and evening. You change the solar rating until the daily totals match."
+   "see": "Two power graphs fill through night, morning, midday and evening beside a turbine and solar panel. Dashed lines mark maximum ratings; the filled areas show energy made. You change the solar rating until the daily energy totals match."
   },
   {
    "id": "numbers_capacity_vs_generation-night",
@@ -18,19 +18,19 @@
    "q": "Two batteries have the same power rating, yet one covers a whole evening and the other runs out early. What else decides it?",
    "a": "The energy the battery holds. Power says how fast it delivers, and energy divided by power says how long it lasts.",
    "why": "A large power rating with little stored energy empties fast. Little power with much energy cannot meet a high demand.",
-   "see": "A battery bar sends energy to a town hour by hour. You choose the battery's power and energy. Missing energy shows red, either because the battery is too slow or empty."
+   "see": "A battery tank drains through an outlet to light houses hour by hour. You choose its power and stored energy. Outlet width shows the delivery limit; tank height shows storage. Red crosses mark houses left without power, and hour markers record shortfalls."
   },
   {
    "id": "numbers_capacity_vs_generation-record",
    "type": "mcq",
    "q": "A technology made up most of the new generating capacity this year. What can you safely conclude?",
    "options": [
-    "It now produces most of the electricity",
-    "It will produce most of next year's electricity",
-    "Investment in its rating was high, but its share of electricity needs generation data",
-    "Its capacity factor is higher than the other technologies'"
+    "It now produces most of the electricity on the grid",
+    "Much capacity was added, but its output needs generation data",
+    "It will make most of the new electricity next year",
+    "It runs more of the time than the other technologies"
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "New ratings are only additions to a large existing fleet, and each runs a different share of the time."
   },
   {
@@ -51,13 +51,25 @@
    "type": "mcq",
    "q": "Why can adding batteries help an evening shortfall without adding to the electricity a grid produces?",
    "options": [
-    "They turn power ratings into new energy",
-    "They move energy made earlier to the hours when it is needed, losing a little on the way",
-    "They raise the capacity factor of every plant they connect to",
-    "They make each unit of power count as more energy"
+    "They add electricity by charging faster than they drain",
+    "They raise the maximum rating of the solar plants",
+    "They move earlier electricity to the hours that need it",
+    "They raise the share of time the plants run"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Storage shifts energy in time. It does not create it."
+  },
+  {
+   "id": "numbers_capacity_vs_generation-error",
+   "type": "find_error",
+   "q": "A town considers two power sources with the same rating. Which step is wrong?",
+   "steps": [
+    "Each plant can deliver the same maximum power at one instant.",
+    "The solar plant runs near that maximum for less time than the steady plant.",
+    "So the two must produce the same electricity over the year."
+   ],
+   "wrong": 2,
+   "why": "Equal maximum power says nothing about equal time at full output."
   }
  ]
 }

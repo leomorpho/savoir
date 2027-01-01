@@ -1,15 +1,15 @@
 # Borrowing in another money
 
-**Short debts in foreign currency can turn a currency fall into bankruptcy.**
+**Short debts in foreign currency can turn a currency fall into bankruptcy.** A healthy government budget does not protect private borrowers.
 
-## Mechanism
+## Earn local, owe dollars
 
-A devaluation raises the debt in local terms while earnings stay the same. When lenders refuse to renew, firms sell and the currency falls further. A sound government budget does not protect private borrowers.
+A firm sells at home and borrowed in dollars. Its sales are steady, but its currency loses half its value. Each dollar now costs twice as much local money, so the debt has doubled in the terms the firm earns. When lenders also refuse to renew, the firm sells assets and the currency falls further.
 
-## Worked example
+## Look beyond the budget
 
-A firm earns local money and owes dollars. The currency halves and its debt doubles.
+A government can have sound finances while its banks and firms owe short-term dollars. Check who owes, in which currency and how soon.
 
-## Where it stops
+## Insurance has a price
 
-Reserves act as self-insurance at a cost, and may also keep a currency cheap.
+A central bank can store dollars to meet a sudden rush out. That buys time without accepting outside terms, but the reserves cost something to hold. Buying them may also keep the currency cheap, and economists disagree about the motives.

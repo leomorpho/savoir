@@ -1,11 +1,19 @@
 # Which emissions question
 
-**Who emits most depends on whether you count yearly totals, per person, history, production or consumption.** Each is accurate and answers another question.
+**There is no single ranking of who emits most.** Yearly totals, emissions per person, history, production and consumption each answer a different question.
 
-## How it works
+## Four ways to rank
 
-Temperature follows the total built up over time, so early industrialisers matter. A large country's yearly total divides over many people. Charging emissions to where goods are **used** instead of made raises the figure for importers, and can erase some of a rich country's apparent cuts. Differences between rich and poor people inside one country are now large: most individual inequality in emissions lies within countries.
+Picture a large country with a high yearly total shared among many people. A smaller one may emit more per person. A country that industrialised early may have added more over time, and warming follows that built-up total.
 
-## A case
+## Made here, used there
 
-A country's territorial emissions fall as factories close and the same goods are imported. The atmosphere may be no better off.
+Suppose a rich country closes factories and buys the same goods from abroad. Its territorial emissions fall. Counting emissions where goods are **used** raises its figure and can erase some of the apparent cut. The atmosphere may be no better off.
+
+## People inside borders
+
+Rich and poor people in one country can emit very differently. Most inequality in individual emissions now lies within countries, not between their averages. A passport says little about one person's footprint.
+
+## Ask the question first
+
+For present reductions, yearly totals show the scale. For fairness, add per person and history. To judge an industrial cut, check imports too.

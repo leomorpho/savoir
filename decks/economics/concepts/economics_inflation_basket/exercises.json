@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "There is one true inflation rate that applies to everyone.",
-  "animation_todo": "Fill a basket with food and housing and let prices shift. The learner changes substitution and housing treatment and watches the index and a long-run wage line diverge.",
-  "exercises": [
-    {
-      "id": "economics_inflation_basket-beef-chicken",
-      "type": "qa",
-      "q": "Beef prices soar, so families buy chicken instead. Why does an index that keeps pricing last year's shopping list probably overstate the squeeze?",
-      "a": "It assumes people still buy as much beef as before. Switching softens the blow, so the fixed list shows a larger rise in living costs than they faced.",
-      "why": "An index that follows the switching has its own issue: settling for chicken may leave people a bit worse off. Choosing how to count that is a judgment."
-    },
-    {
-      "id": "economics_inflation_basket-owners-rent",
-      "type": "qa",
-      "q": "Rents jump while other prices stay flat. Why might US inflation react more than the main euro-area figure, even if rents rose equally in both?",
-      "a": "The US index also imagines a rent that homeowners pay themselves, giving housing much more weight. The euro-area index counts tenants' rent but leaves owners' housing costs out.",
-      "why": "Many people own their homes and pay no such rent, so there is a case for either. It means the two headline numbers should be compared with care."
-    },
-    {
-      "id": "economics_inflation_basket-half-century",
-      "type": "qa",
-      "q": "Two economists agree on every paycheck since the 1970s, yet one says real wages grew and the other says they barely did. How?",
-      "a": "They may adjust for prices with different indexes. A gap of well under a percentage point a year compounds over decades into a very different story.",
-      "why": "Before arguing over causes, check the yardstick. No index is simply correct, though some handle substitution and quality better than others."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "There is one true inflation rate that applies to everyone.",
+ "animation_todo": "A household shopping cart with beef and chicken. One setting: fixed or switching basket. The same new shelf prices give two different totals.",
+ "exercises": [
+  {
+   "id": "economics_inflation_basket-beef-chicken",
+   "type": "qa",
+   "q": "Beef prices soar, so families buy chicken instead. Why does an index that keeps pricing last year's shopping list probably overstate the squeeze?",
+   "a": "It assumes people still buy as much beef as before. Switching softens the blow, so the fixed list shows a larger rise in living costs than they faced.",
+   "why": "An index that follows the switching has its own issue: settling for chicken may leave people a bit worse off. Choosing how to count that is a judgment."
+  },
+  {
+   "id": "economics_inflation_basket-owners-rent",
+   "type": "qa",
+   "q": "Rents jump while other prices stay flat. Why might US inflation react more than the main euro-area figure, even if rents rose equally in both?",
+   "a": "The US index also imagines a rent that homeowners pay themselves, giving housing much more weight. The euro-area index counts tenants' rent but leaves owners' housing costs out.",
+   "why": "Many people own their homes and pay no such rent, so there is a case for either. It means the two headline numbers should be compared with care."
+  },
+  {
+   "id": "economics_inflation_basket-half-century",
+   "type": "mcq",
+   "q": "Two economists use the same pay records over several decades. One finds real wages grew strongly and the other barely at all. What should you check first?",
+   "options": [
+    "Which of them used the more recent copy of the pay records",
+    "Which price index each used to adjust the pay figures",
+    "Whether pay was higher at the end than at the start",
+    "Whether prices rose in every single year of the period"
+   ],
+   "answer": 1,
+   "why": "A small yearly gap between indexes compounds into a very different account of what wages buy."
+  },
+  {
+   "id": "economics_inflation_basket-beef-index",
+   "type": "find_error",
+   "q": "Beef prices soar and families switch to chicken. Which step goes wrong?",
+   "steps": [
+    "An index with last year's amount of beef measures exactly the rise in cost families now face.",
+    "Families now buy less beef and more chicken than last year.",
+    "Switching to chicken softens the blow, though it may not remove it."
+   ],
+   "wrong": 0,
+   "why": "The fixed list assumes families still buy the old amount of beef, so it probably overstates their squeeze."
+  }
+ ]
 }

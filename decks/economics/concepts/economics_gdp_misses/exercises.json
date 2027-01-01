@@ -1,49 +1,67 @@
 {
-  "format": "text/1",
-  "mistake": "GDP measures everything produced, precisely, and a jump means new production.",
-  "animation_todo": "Move activities between unpaid and paid, and update a statistician's base picture. The learner watches GDP change while actual work stays fixed.",
-  "exercises": [
-    {
-      "id": "economics_gdp_misses-free-map",
-      "type": "qa",
-      "q": "Millions stop buying satnav devices because a free phone app does the job. What happens to measured output, and to the drivers?",
-      "a": "Measured output falls, since sales disappear and the free app adds little. The drivers are at least as well off. Value without a price slips out of the total.",
-      "why": "Advertising revenue connected to such services is counted, but it can be far below what users would ask to give them up."
-    },
-    {
-      "id": "economics_gdp_misses-short-hours",
-      "type": "qa",
-      "q": "Country A produces more per person than country B. Why might a typical person still rather be born in B?",
-      "a": "B may offer longer lives, more free time and a more even share. Output counts none of the first two and hides who gets what.",
-      "why": "One comparison of France with the United States found the gap in wellbeing far smaller than the gap in income. Such measures depend on how you weigh the ingredients."
-    },
-    {
-      "id": "economics_gdp_misses-overnight",
-      "type": "qa",
-      "q": "In 2014 Nigeria's gross domestic product (GDP) jumped by most of its own size overnight. No new factories, no oil boom that day. What happened?",
-      "a": "Statisticians updated the base picture of the economy, which was over two decades old. Industries that had grown since then were now properly counted.",
-      "why": "The earlier figure was wrong about the structure, so the jump corrects a measurement. It says nothing about growth on that day."
-    },
-    {
-      "id": "economics_gdp_misses-debt-ratio",
-      "type": "qa",
-      "q": "A government's statisticians revise gross domestic product (GDP) sharply upward, and suddenly its debt looks much more manageable. Why should a lender be careful?",
-      "a": "The ratio fell because the bottom number grew. The same debt is owed. The revision may show a larger economy to tax, but it added no new money that day.",
-      "why": "Tax collected as a share of GDP also falls after such a revision, which can reveal that the state reaches less of the economy than was thought."
-    },
-    {
-      "id": "economics_gdp_misses-night-lights",
-      "type": "qa",
-      "q": "Researchers compare a country's official growth with how fast its lights at night brighten, seen from space. Why can a gap between the two raise suspicion without proving that the government lied?",
-      "a": "Officials cannot easily dress up the lights, so reported growth running well ahead of them is a warning. But light misses some activity and tracks output imperfectly, so one country's gap could have an innocent cause.",
-      "why": "The method assumes light tracks activity similarly across kinds of government. Across many countries it suggests autocracies overstate growth, and the exact size is an estimate."
-    },
-    {
-      "id": "economics_gdp_misses-nursery",
-      "type": "qa",
-      "q": "Two neighbours each mind their own child. One day they start paying each other to mind the other's child instead. Why would the economy look bigger with no more care being given?",
-      "a": "The care is now a paid service, so its value is counted. The same work was unpaid and left out before.",
-      "why": "Measured growth can reflect work moving from home to the market, not more being done."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "GDP measures everything produced, precisely, and a jump means new production.",
+ "animation_todo": "Two homes and two children, with a measured output meter. One setting: parents mind their own child or pay each other. The meter moves while the care stays the same.",
+ "exercises": [
+  {
+   "id": "economics_gdp_misses-free-map",
+   "type": "qa",
+   "q": "Millions stop buying satnav devices because a free phone app does the job. What happens to measured output, and to the drivers?",
+   "a": "Measured output falls, since sales disappear and the free app adds little. The drivers are at least as well off. Value without a price slips out of the total.",
+   "why": "Advertising revenue connected to such services is counted, but it can be far below what users would ask to give them up."
+  },
+  {
+   "id": "economics_gdp_misses-short-hours",
+   "type": "qa",
+   "q": "Country A produces more per person than country B. Why might a typical person still rather be born in B?",
+   "a": "B may offer longer lives, more free time and a more even share. Output counts none of the first two and hides who gets what.",
+   "why": "One comparison of France with the United States found the gap in wellbeing far smaller than the gap in income. Such measures depend on how you weigh the ingredients."
+  },
+  {
+   "id": "economics_gdp_misses-overnight",
+   "type": "qa",
+   "q": "In 2014 Nigeria's gross domestic product (GDP) jumped by most of its own size overnight. No new factories, no oil boom that day. What happened?",
+   "a": "Statisticians updated the base picture of the economy, which was over two decades old. Industries that had grown since then were now properly counted.",
+   "why": "The earlier figure was wrong about the structure, so the jump corrects a measurement. It says nothing about growth on that day."
+  },
+  {
+   "id": "economics_gdp_misses-debt-ratio",
+   "type": "mcq",
+   "q": "Statisticians revise a country's GDP sharply upward, so its debt looks smaller relative to output. What should a careful lender conclude?",
+   "options": [
+    "The economy may be larger, but no debt was paid off",
+    "The government now has that much extra cash to repay with",
+    "The country produced all of the extra output that very day",
+    "The debt itself shrank in line with the revised ratio"
+   ],
+   "answer": 0,
+   "why": "Only the estimate of output changed. It may show more to tax, yet it adds no money and removes no debt."
+  },
+  {
+   "id": "economics_gdp_misses-night-lights",
+   "type": "qa",
+   "q": "Researchers compare a country's official growth with how fast its lights at night brighten, seen from space. Why can a gap between the two raise suspicion without proving that the government lied?",
+   "a": "Officials cannot easily dress up the lights, so reported growth running well ahead of them is a warning. But light misses some activity and tracks output imperfectly, so one country's gap could have an innocent cause.",
+   "why": "The method assumes light tracks activity similarly across kinds of government. Across many countries it suggests autocracies overstate growth, and the exact size is an estimate."
+  },
+  {
+   "id": "economics_gdp_misses-nursery",
+   "type": "qa",
+   "q": "Two neighbours each mind their own child. One day they start paying each other to mind the other's child instead. Why would the economy look bigger with no more care being given?",
+   "a": "The care is now a paid service, so its value is counted. The same work was unpaid and left out before.",
+   "why": "Measured growth can reflect work moving from home to the market, not more being done."
+  },
+  {
+   "id": "economics_gdp_misses-free-app",
+   "type": "find_error",
+   "q": "Drivers stop buying satnav devices and use a free app. Which step goes wrong?",
+   "steps": [
+    "Sales of satnav devices disappear from measured output.",
+    "So measured output shows that drivers are now worse off.",
+    "The free app adds little to output although drivers value it."
+   ],
+   "wrong": 1,
+   "why": "Output counts priced production. Losing sales to a useful free service does not show that users lost anything."
+  }
+ ]
 }

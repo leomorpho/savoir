@@ -1,11 +1,17 @@
 # Estimates with error bars
 
-**Many world figures are estimates built from patchy data and assumptions, so quote them with their range and edition.** A change between editions can be a revision, not an event.
+**Many world figures are estimates built from incomplete data and assumptions.** Quote their range and edition, and do not mistake a revision for a real change.
 
-## How it works
+## The past can be recalculated
 
-Births, deaths and causes of death are not registered everywhere. **Surveys** ask a sample and scale it up. Models fill the gaps. Rival teams can reasonably differ, and each new edition can revise earlier years. Compare years **within one edition**. If two ranges overlap widely, the data may not tell the values apart. An estimate that was predicted from income cannot then be used as independent proof that income matters.
+Suppose one report estimates that 70 households in every 1,000 were poor in a past year. A later edition says 85 for that same year after changing the poverty line and price data. The households did not become poorer because a new report appeared.
 
-## A case
+Births, deaths and causes of death are not registered everywhere. A **survey** asks a sample and scales it up. A statistical model fills gaps using assumptions. Teams can reasonably differ, and a new edition can revise earlier years.
 
-A report put extreme poverty in one past year at about 700 million. A later one put the same year well over 800 million. Nobody became poorer: the line and the price data had changed. A census can also be delayed or disputed because the count shifts seats and money.
+## What can be compared?
+
+Compare years within one edition. If two ranges overlap widely, the data may not clearly tell their values apart.
+
+Do not use an estimate predicted from income as independent proof that income matters. The link may have been put there by the method.
+
+Before claiming change, ask what was measured, what was filled in and whether the method stayed the same. Census results can also be delayed or contested because counts affect political seats and money.

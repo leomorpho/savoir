@@ -1,28 +1,46 @@
 {
-  "format": "text/1",
-  "mistake": "Aid either works or does not, whatever its purpose.",
-  "animation_todo": "Choose an aid goal and a government's funding mix. The learner sees measurable health results, uncertain growth and weaker taxpayer leverage.",
-  "exercises": [
-    {
-      "id": "economics_aid-two-verdicts",
-      "type": "qa",
-      "q": "One person says aid has saved millions of lives. Another says it has not made poor countries rich. How can both have a point?",
-      "a": "They judge different goals. Narrow health aid can be delivered and measured, while national growth has many causes and studies disagree on aid's effect on it.",
-      "why": "Cross-country studies range from a small positive effect on growth to none that is reliable. So asking whether aid works, without saying for what, invites people to talk past each other."
-    },
-    {
-      "id": "economics_aid-foreign-paymaster",
-      "type": "qa",
-      "q": "A government gets much of its money from foreign donors instead of from its own people. Why might that make it listen to citizens less?",
-      "a": "A ruler who needs taxes must keep taxpayers somewhat willing. One paid from abroad depends less on them, so citizens have less to bargain with.",
-      "why": "Others reply that aid aimed at vaccines or bed nets can save lives even under a poor government, and cutting it hurts people who had no say in how they are ruled. How much aid damages accountability is disputed."
-    },
-    {
-      "id": "economics_aid-judge-goal",
-      "type": "qa",
-      "q": "A donor funds bed nets and also hopes national income will rise. After five years malaria is down but growth is unchanged. What verdict is fair?",
-      "a": "The health goal was met. The growth hope was not shown, and one project could hardly be expected to decide it.",
-      "why": "Judge the aim the money could plausibly deliver, and state each aim before looking."
-    }
-  ]
+ "format": "text/1",
+ "mistake": "Aid either works or does not, whatever its purpose.",
+ "animation_todo": "A clinic, bed nets and a national growth line. One setting: aid aimed at nets on or off. Malaria falls while the separate growth line need not move.",
+ "exercises": [
+  {
+   "id": "economics_aid-two-verdicts",
+   "type": "qa",
+   "q": "One person says aid has saved millions of lives. Another says it has not made poor countries rich. How can both have a point?",
+   "a": "They judge different goals. Narrow health aid can be delivered and measured, while national growth has many causes and studies disagree on aid's effect on it.",
+   "why": "Cross-country studies range from a small positive effect on growth to none that is reliable. So asking whether aid works, without saying for what, invites people to talk past each other."
+  },
+  {
+   "id": "economics_aid-foreign-paymaster",
+   "type": "find_error",
+   "q": "A government relies mainly on donor money. Which step goes wrong?",
+   "steps": [
+    "It may need local taxpayers less than a tax-funded government.",
+    "Therefore it cannot respond to citizens at all.",
+    "Citizens may have less bargaining power when their taxes matter less."
+   ],
+   "wrong": 1,
+   "why": "Reduced dependence on taxpayers can weaken a pressure to respond, but it does not end all responsiveness."
+  },
+  {
+   "id": "economics_aid-judge-goal",
+   "type": "mcq",
+   "q": "Bed nets reduce malaria, but national growth does not change. What is the fairest verdict?",
+   "options": [
+    "The whole project failed because national growth is unchanged",
+    "The health aim was met, while the growth hope was not shown",
+    "The growth aim was met because healthier people must earn more",
+    "All aid works because this health project reduced disease"
+   ],
+   "answer": 1,
+   "why": "A narrow health result can succeed without proving a broad national growth result."
+  },
+  {
+   "id": "economics_aid-cut-consequence",
+   "type": "qa",
+   "q": "A donor worries that aid lets a ruler ignore citizens, and considers stopping a vaccine programme there. What has to be weighed before stopping?",
+   "a": "Who would lose the vaccines, against how much stopping would really make the ruler answer to citizens. The people hurt may have had no say in the government.",
+   "why": "A concern about accountability does not remove the direct harm from ending health help."
+  }
+ ]
 }

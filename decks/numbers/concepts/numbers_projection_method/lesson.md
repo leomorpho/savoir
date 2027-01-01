@@ -1,11 +1,17 @@
 # Why forecasts hold, then drift
 
-**Population projections carry today's people forward, so the near future is mostly already born.** Further out, they rest on assumptions about births that compound.
+**Population projections carry today's people forward.** The near future includes many people already born, while distant years depend more on assumptions that build on each other.
 
-## How it works
+## A forecast ages the crowd
 
-A projection ages each group of people by a year and applies assumed birth, death and migration rates. Most adults in a few decades already exist. Migration makes one country far less predictable than the world, where moves cancel. Long-range figures swing because a small change in assumed fertility multiplies through generations. Where births are concentrated today shows which regions' share will rise, but not how large they will be. Forecasting teams differ mainly on whether very low fertility partly recovers or keeps falling.
+A projection moves each age group forward and assumes future births, deaths and moves. Most adults a few decades ahead are alive now. Their number is easier to project than the number of babies born to today's children.
 
-## A case
+Small changes in assumed birth rates can compound across generations. Teams may barely differ for 2050 but differ by over a billion people by 2100. One expects very low fertility to recover partly. Another expects it to stay low.
 
-One team expects birth rates that fell very low to drift back up. Another assumes they stay low. They barely differ for 2050 and can differ by over a billion people by 2100. Quote a long-range figure with its source and edition.
+## One country can turn faster
+
+People can move into or out of one country. Across the whole world those moves cancel, so migration can make a national forecast less predictable.
+
+A region with many of today's births is likely to gain a larger share of people later. Births show direction more firmly than the final size.
+
+For a long-range decision, compare several credible paths and quote their source and edition. Do not plan around one distant point as though it were measured.

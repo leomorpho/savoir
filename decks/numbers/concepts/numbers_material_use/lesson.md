@@ -1,11 +1,19 @@
 # Stocks fill, then level off
 
-**A country uses lots of steel and concrete while it builds up, then mainly replaces what wears out.** Efficiency per unit can improve while total use still rises.
+**Total material use depends on how much is being built as well as on how efficiently.** A place that is still adding homes and rail needs far more than one that mostly replaces what wears out.
 
-## How it works
+## Buildings stay in use
 
-Cement, steel, plastics and ammonia underpin modern life. Long-lasting stock such as buildings and rail eventually saturates. An economy can use less material per dollar yet dig more each year if output grows faster. A rich country that moved heavy industry abroad may consume the same materials through imports. People in low-income countries have far less per head and still need homes and roads, so world totals can keep climbing.
+Picture a town with few homes and no rail line. While it builds them, cement and steel pour in. Those things then stand for years. Once most people have them, new material goes mainly into replacement, so demand can stop rising. Plastics and ammonia are basic to modern life too.
 
-## A case
+## A smaller amount per dollar
 
-A rich country's mines and smelters shrink while its purchases grow. Its own territory shows savings. The materials behind its imports may not.
+Suppose each dollar of output needs less material than before. If output grows faster than that need shrinks, the total dug up each year still rises.
+
+## Where the steel was made
+
+Imagine a rich country that closes its smelters and buys the same goods from abroad. Its own territory records a saving. The materials behind the imports may be just as large, so the planet may gain nothing.
+
+## Before predicting a peak
+
+Ask how much stock people already have, and count what arrives in imports. People in low-income countries have far less per person and still need homes and roads. Rich countries levelling off does not mean the world total will.

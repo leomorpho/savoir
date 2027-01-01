@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "A bigger total means a bigger risk or a heavier burden.",
- "animation_todo": "Two regions of dots with events inside. Toggle count, rate per resident and share of income, and watch the ranking swap.",
+ "animation_todo": "Two towns shown as crowds with affected figures lit. One setting grows the larger town's population, so its lit count stays high while the lit fraction thins.",
  "exercises": [
   {
    "id": "numbers_homicide_cluster",
@@ -26,10 +26,28 @@
   },
   {
    "id": "numbers_homicide_more_events",
-   "type": "qa",
-   "q": "A city has more road injuries this year than ten years ago. Its population grew by half. What is the fair comparison of risk?",
-   "a": "Injuries per resident or per trip in each year.",
-   "why": "A rate adjusts for how many people could have been hurt."
+   "type": "mcq",
+   "q": "A city records more road injuries this year than ten years ago, after many people moved in. Which figure best shows whether one trip has become riskier?",
+   "options": [
+    "Total injuries in each of the two years",
+    "Injuries per resident in each of the two years",
+    "The injury share of all hospital visits each year",
+    "Injuries per trip in each of the two years"
+   ],
+   "answer": 3,
+   "why": "The question is about one trip, so trips are the exposure. Residents may now travel more or less often than before."
+  },
+  {
+   "id": "numbers_homicide_error",
+   "type": "find_error",
+   "q": "A health office compares two towns. One step is wrong. Which?",
+   "steps": [
+    "Town A records more infections and has far more residents than town B.",
+    "The larger count means each resident of town A faces more risk.",
+    "The office should plan enough care for every recorded case."
+   ],
+   "wrong": 1,
+   "why": "Counts from unequal populations cannot compare risk. Compare infections per resident."
   }
  ]
 }

@@ -9,7 +9,7 @@
    "q": "A costlier fund earns somewhat more before fees than a cheap one. When is it worth paying for?",
    "a": "Only when the extra return is larger than the extra fee, since the fee compounds too.",
    "why": "The comparison is what you keep. A higher gross return can be eaten by a yearly charge and by the growth that charge would have earned.",
-   "see": "A costlier fund earns a little more before fees. Change the size of its extra fee and follow thirty years of growth. The blue part is what stays, gold is extra fees and red is growth lost on those fees."
+   "see": "Two widening flows compare the cheap fund above with the costlier fund below over thirty years. Change the extra yearly fee. The lower blue flow shows what the costlier fund keeps; its green outline marks the cheap fund’s size. Compare the ending amounts after fees."
   },
   {
    "id": "economics_fees_taxes_defer",
@@ -18,17 +18,17 @@
    "q": "Deferring tax means paying a somewhat higher rate at the end. Can it still beat paying yearly, and what decides it?",
    "a": "Yes, over a long period the untaxed money can earn enough to outweigh the higher rate. Over a short period it often cannot.",
    "why": "Deferred tax stays invested until due. The longer it stays, the more the extra growth matters.",
-   "see": "Two accounts start with the same money. Change the tax rate at the end and the number of years. Compare the yearly-taxed balance with what the deferred account leaves after paying its final tax."
+   "see": "Two widening flows compare an account taxed yearly above with a deferred account below. Change the final tax rate and the number of years. Gold drops show yearly tax paid; the deferred flow’s gold slice marks tax still owed. Compare what each leaves to spend after the final tax."
   },
   {
    "id": "economics_fees_taxes_larger_balance",
    "type": "mcq",
    "q": "An account that defers tax shows a larger balance than one taxed every year. What tells you whether the saver is ahead?",
    "options": [
-    "The larger balance shown",
-    "The yearly return of each account",
-    "What each leaves to spend after all taxes and costs, from the same starting money",
-    "The number of tax payments made"
+    "Which of the two accounts shows the larger balance before final tax",
+    "Which of the two accounts had the higher yearly return before any tax",
+    "What each leaves to spend after all taxes and costs, from the same start",
+    "Which of the two accounts has paid the smaller amount of tax up to now"
    ],
    "answer": 2,
    "why": "Part of the deferred balance may be a tax bill not yet paid."
@@ -45,6 +45,25 @@
    ],
    "answer": 0,
    "why": "The early fee also removes every later return on that money."
+  },
+  {
+   "id": "economics_fees_taxes_spendable",
+   "type": "find_error",
+   "q": "A tax-deferred account shows a larger balance than a taxed-each-year account. One step is wrong. Which?",
+   "steps": [
+    "Some tax on the deferred account may still be due.",
+    "The larger shown balance alone proves it gives more money to spend.",
+    "Compare both after tax and costs from the same starting money."
+   ],
+   "wrong": 1,
+   "why": "A balance can include a future tax bill. Spendable money is the fair comparison."
+  },
+  {
+   "id": "economics_fees_taxes_choose-fund",
+   "type": "qa",
+   "q": "A dearer fund has a higher return before fees. What must you compare before deciding it was worth the extra charge?",
+   "a": "The money left after all fees. The extra gross return must be large enough to cover the charge and the growth lost on it.",
+   "why": "A fund’s headline return is not the amount its owner keeps."
   }
  ]
 }

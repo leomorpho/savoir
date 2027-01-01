@@ -1,11 +1,17 @@
 # Growth and emissions
 
-**Emissions can fall while the economy grows if energy gets cleaner or more efficient faster than output rises.** Falling is not the same as falling fast enough.
+**Emissions can fall while an economy grows when energy gets cleaner or less is needed fast enough.** A fall in one country does not settle whether the world is falling fast enough.
 
-## How it works
+## Two changes pull apart
 
-Emissions depend on people, income per person, energy per unit of income and carbon per unit of energy. Many countries now cut emissions while growing, but world emissions have still risen. Critics say the cuts may be far too slow for a tight temperature limit, which is why some argue for less consumption. Whether technology can go fast enough is disputed.
+Imagine more people with higher incomes. If each unit of income needs less energy, or each unit of energy releases less carbon, the total can still fall. The improvements must outrun the added activity.
 
-## A case
+Many countries have cut emissions while growing. World emissions have still risen, because increases elsewhere can outweigh those cuts.
 
-A country with more and richer people emits less than thirty years ago: efficiency and cleaner energy outran growth.
+## Direction and speed
+
+A falling line is better than a rising one. It can still be too slow for a tight temperature limit. That gap is why some people argue for less consumption. Others expect technology to move faster. The question is disputed.
+
+## Judge a success claim
+
+Ask which territory is counted, how fast emissions fall and what happens to the world total. A national decline shows growth and emissions can separate. It does not show the whole job is done.

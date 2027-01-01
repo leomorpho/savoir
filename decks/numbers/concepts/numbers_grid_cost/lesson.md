@@ -1,11 +1,15 @@
 # Cheap plant, costly system
 
-**The cheapest plant per unit does not make the cheapest grid, because a grid must supply every hour.** Value depends on when power comes.
+**Price a grid across every hour, not just each plant.** A cheap unit of power may arrive when the grid needs it less.
 
-## How it works
+## Noon is not midnight
 
-**Levelised cost** spreads one plant's price over what it produces. Solar and wind are often cheapest by it, but a grid needs storage, backup or lines for nights and still winters. Midday solar all arrives at once and can even sell below zero. Backup that rarely runs must still be paid for. Wider grids, cheaper storage, flexible demand and surplus capacity can reduce the problem, and how large it gets at high shares is disputed.
+Imagine solar farms sending power all at noon. There may be more than homes and factories can use. That evening, the panels stop while lights remain on. A grid needs storage, backup or lines that bring power from elsewhere.
 
-## A case
+**Levelised cost** spreads a plant's price over what it produces. Solar and wind often look cheap by this measure. It does not include every cost of making supply meet demand.
 
-On a bright spring day some producers pay to get rid of power, since supply swamps demand and stopping is costly.
+On a sunny day, a price can fall below zero when stopping a producer costs more than paying to get rid of power. Rarely used backup still costs money.
+
+## What can ease the mismatch
+
+Wider grids, cheaper storage, flexible demand and extra generating capacity can reduce the problem. How large it becomes with a high solar and wind share is debated. Compare the whole supply plan, including the hours with weak wind and no sun.

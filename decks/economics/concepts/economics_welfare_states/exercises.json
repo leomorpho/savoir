@@ -1,7 +1,7 @@
 {
   "format": "text/1",
   "mistake": "Big welfare states are paid mostly by the rich, or can be shrunk mainly by cutting officials.",
-  "animation_todo": "Set taxes, benefits and private provision. The learner compares spending, net redistribution and coverage.",
+  "animation_todo": "Two household ledgers buying the same health care and pension. One setting moves the payment from taxes to an employer plan, and government spending changes while the basket stays.",
   "exercises": [
     {
       "id": "economics_welfare_states-where-it-goes",
@@ -26,10 +26,16 @@
     },
     {
       "id": "economics_welfare_states-regressive-fair",
-      "type": "qa",
-      "q": "A sales tax takes a bigger slice from a poor family than from a rich one. How can a country that leans heavily on it still end up much more equal?",
-      "a": "What matters is taxes and spending together. A broad tax raises large sums, and the services and payments it funds are worth the most to lower income households.",
-      "why": "Judging one tax at a time can mislead. It still matters which taxes are used, since some discourage work or saving more than others."
+      "type": "mcq",
+      "q": "A sales tax takes a bigger slice from poorer families. How can a country that leans on it end up more equal?",
+      "options": [
+        "Rich families pay none of the tax on their own spending, but give more to charity as a result",
+        "Sales taxes push shop prices down over time, which raises what poor families can afford to buy",
+        "A broad tax falls only on goods that poorer families never buy, whatever the law may appear to say",
+        "What matters is taxes and spending together, and the services help poorer homes most"
+      ],
+      "answer": 3,
+      "why": "Judging one tax at a time can mislead. It still matters which taxes are used."
     },
     {
       "id": "economics_welfare_states-hidden-pipe",
@@ -40,10 +46,15 @@
     },
     {
       "id": "economics_welfare_states-who-pays",
-      "type": "qa",
-      "q": "A party promises Nordic-style services and says only the rich will have to pay. Why should the way Denmark raises its money make voters doubtful?",
-      "a": "Denmark relies on broad taxes, including a high sales tax on nearly everything and heavy taxes on ordinary earnings. The large sums come from the many, who also get a lot back.",
-      "why": "This does not settle whether taxing the top more is right. It shows that one of the best known large welfare states was not built mainly that way."
+      "type": "find_error",
+      "q": "A party promises large services paid for only by the rich. One step is wrong. Which?",
+      "steps": [
+        "Large welfare states spend heavily on services many people use.",
+        "Denmark relies on broad taxes, including a high sales tax and taxes on ordinary earnings.",
+        "So Denmark shows that such services can be funded mainly by taxing only the rich."
+      ],
+      "wrong": 2,
+      "why": "Denmark's large sums come from the many, who also get a lot back. This does not settle whether to tax the top more."
     }
   ]
 }

@@ -9,7 +9,7 @@
    "q": "Shares rise sharply for years and the owner makes no trades. Why can the portfolio now be riskier than planned, and what fixes it without guessing the market?",
    "a": "Shares have become a larger slice. Trading back to the chosen mix restores the intended exposure.",
    "why": "Weights follow current values, not the amounts first invested. Restoring them is risk control, not a forecast.",
-   "see": "Shares and bonds rise and then crash. Change the share held at the start and whether the portfolio is reset each year. The blue part shows shares, gold shows bonds, and labels give the share of shares."
+   "see": "Two portfolio dials compare leaving the mix alone with your plan. Change the starting share percentage and whether you rebalance each year. Blue slices show shares, gold shows bonds, grey marks the starting mix, and red marks the round’s limit. Follow the small yearly dials to check the mix before the crash."
   },
   {
    "id": "economics_rebalancing_contribute",
@@ -18,17 +18,17 @@
    "q": "Selling winners would cost tax. How can ongoing savings bring the mix back, and what limits this?",
    "a": "Send new money to the underweight part. It works only as far as the savings are large compared with the drift.",
    "why": "New money changes the weights without a sale, but small contributions cannot undo a large drift.",
-   "see": "After two strong years for shares, change how much is saved each year and where it goes. The mix returns toward the plan only when enough new money is sent to the smaller part."
+   "see": "Two portfolio dials compare no new savings with your plan. Change how much is saved each year and where it goes. Dots feed new money into your dial, changing its blue share slice and gold bond slice. Small dials record each year; compare the mix after two strong years with the red limit."
   },
   {
    "id": "economics_rebalancing_why_sell",
    "type": "mcq",
    "q": "An investor sells some shares after a rally to restore a chosen mix. What justifies it?",
    "options": [
-    "They know shares will fall next",
-    "It keeps the risk they chose",
-    "It reliably raises returns",
-    "It avoids all taxes"
+    "It moves money out before the fall that a rally makes likely",
+    "It keeps the portfolio at the risk they chose",
+    "It reliably raises the return earned over many years",
+    "It locks in gains so the portfolio cannot lose them"
    ],
    "answer": 1,
    "why": "It may lag if the rise continues. Its case is control of exposure."
@@ -38,13 +38,32 @@
    "type": "mcq",
    "q": "Shares keep rising for years. Compared with never touching the portfolio, a yearly-rebalanced one will most likely:",
    "options": [
-    "Earn more",
+    "Earn more, because it keeps buying the part that costs less",
     "Earn less, while carrying less share risk",
-    "Earn the same",
-    "Lose money"
+    "Earn the same, while carrying less share risk",
+    "Earn less, while carrying the same share risk"
    ],
    "answer": 1,
    "why": "It keeps trimming the faster-growing part. That is the price of keeping risk steady."
+  },
+  {
+   "id": "economics_rebalancing_drift-check",
+   "type": "find_error",
+   "q": "A mix starts at 60 percent shares. Shares rise far more than bonds and the owner does not trade. One step is wrong. Which?",
+   "steps": [
+    "Shares now make up a larger fraction of the portfolio.",
+    "A share fall now hits more of the portfolio.",
+    "Since no new money was invested, the portfolio keeps its original risk."
+   ],
+   "wrong": 2,
+   "why": "Current values set the mix. A winner grows into a larger share even without a trade."
+  },
+  {
+   "id": "economics_rebalancing_no-sale",
+   "type": "qa",
+   "q": "Selling would cost tax. You still want your old mix. What can you try with new savings, and when might it be too little?",
+   "a": "Put new money into the underweight investment. It may be too little when the drift is large compared with regular savings.",
+   "why": "New money can change weights without selling, but its size limits the correction."
   }
  ]
 }

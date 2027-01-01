@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "Most uprooted people are refugees in rich countries, and exile is short.",
- "animation_todo": "A map with flows from a conflict zone: most stop inside the country, many in a neighbouring one, few further.",
+ "animation_todo": "A map with people leaving a conflict area. One setting draws an international border at different places, changing who remains internally displaced and who has crossed outside their country.",
  "exercises": [
   {
    "id": "numbers_forced_displacement_internal",
@@ -12,10 +12,16 @@
   },
   {
    "id": "numbers_forced_displacement_neighbour",
-   "type": "qa",
-   "q": "Why do most refugees end up in neighbouring, often poorer, countries?",
-   "a": "They flee with little money to the nearest safe place and hope to return.",
-   "why": "Distance and cost matter, and wars are mostly in poorer regions."
+   "type": "mcq",
+   "q": "Why are many refugees hosted near the country they fled, including in relatively poor states?",
+   "options": [
+    "It is reachable with little money and keeps return possible",
+    "The Convention applies only in the first country reached",
+    "Neighbouring states are required to offer permanent settlement",
+    "Most refugees pick it for work opportunities before safety"
+   ],
+   "answer": 0,
+   "why": "Urgent flight and limited means often lead to the nearest safe country. That does not mean the host is rich."
   },
   {
    "id": "numbers_forced_displacement_years",
@@ -23,6 +29,18 @@
    "q": "Fleeing sounds like a brief emergency. Why do so many refugees stay abroad for years?",
    "a": "Wars can last decades and few are offered permanent settlement elsewhere.",
    "why": "Return waits on safety."
+  },
+  {
+   "id": "numbers_forced_displacement_error",
+   "type": "find_error",
+   "q": "An aid team classifies a family. One step is wrong. Which?",
+   "steps": [
+    "The family fled fighting and reached another town in the same country.",
+    "Because it fled, it is a refugee under the Refugee Convention.",
+    "The team then asks which government is responsible for its protection."
+   ],
+   "wrong": 1,
+   "why": "Without crossing a border, the family is internally displaced. Its own government remains responsible."
   }
  ]
 }

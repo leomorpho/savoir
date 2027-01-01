@@ -1,15 +1,15 @@
 # Why cities pay
 
-**Cities raise productivity through matching, suppliers and shared ideas**, though some of the gap is who moves there.
+**Cities can raise what people produce through better job matches, nearby suppliers and shared ideas.**
 
-## Mechanism
+## A better fit
 
-A deep labour pool helps workers find fitting jobs. Following movers separates the place effect from sorting. Hybrid work makes suburbs attractive.
+Imagine a sound engineer in a town with one studio, then in a city with thirty. The city gives more chances to find work that fits their skill and to leave a poor match. Firms get a deeper pool to hire from, specialised suppliers nearby and ideas passing between people.
 
-## Worked example
+## Who moves matters
 
-City workers earn more, but moving does not give everyone the whole gap.
+City workers earn more, but part of that gap reflects who chooses to live there. Following the same people as they move separates the place’s effect from that sorting. A newcomer should not expect the whole raw gap on arrival. Some gains build over time and can last after leaving.
 
-## Where it stops
+## Hybrid work shifts the edge
 
-Effects learned in cities can persist. Remote work loosens the tie for some.
+If you travel to the office two days a week, a longer trip can be bearable, so outer suburbs may look attractive. A remote village may still be too far. Fully remote work loosens the tie further, but for only some people.

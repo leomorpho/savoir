@@ -1,3 +1,4 @@
+import * as numbers_mean_median from './concepts/numbers_mean_median/model.js';
 import * as population_momentum from './concepts/numbers_population_momentum/model.js';
 import * as age_standardised from './concepts/numbers_age_standardised/model.js';
 import * as poverty_line from './concepts/numbers_poverty_line/model.js';
@@ -7,6 +8,7 @@ import * as recycling_limits from './concepts/numbers_recycling_limits/model.js'
 import * as primary_final_useful from './concepts/numbers_primary_final_useful/model.js';
 import * as carbon_budget from './concepts/numbers_carbon_budget/model.js';
 export const models={
+ numbers_mean_median,
  'numbers_population_momentum':population_momentum,
  'numbers_age_standardised':age_standardised,
  'numbers_poverty_line':poverty_line,

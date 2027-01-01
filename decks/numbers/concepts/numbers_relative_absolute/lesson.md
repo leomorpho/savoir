@@ -1,11 +1,17 @@
 # Relative and absolute change
 
-**A relative change says how much something changed compared with where it started. An absolute change says by how much in units.** Ask for both before judging a change.
+**A relative change compares a change with its starting point. An absolute change gives the size of the step.** Ask for both before judging whether a change matters.
 
-## How it works
+## The starting point changes the meaning
 
-"Risk doubled" is **relative**. It could mean 1 in a million became 2, or 1 in 10 became 2 in 10. **Percentage points** measure the gap between two percentages: from 10% to 15% is 5 points, but a 50% relative rise. A large relative change on a tiny base can matter little. A small one on a huge base can matter enormously. Percentage falls and rises are not symmetric either: after a fall of half, only a doubling gets you back.
+A risk that doubles from 1 in a million to 2 in a million adds little to one person's risk. A doubling from 10 in 100 to 20 in 100 adds ten people in every 100. The headline "doubled" is true both times.
 
-## A case
+Suppose screening cuts deaths from 5 to 4 per 1,000 people over ten years. It gives 20% fewer deaths and 1 fewer death per 1,000 screened. A small absolute step can still matter greatly when millions are exposed.
 
-A screening test cuts deaths from 5 to 4 per 1,000 people over ten years. That is "20% fewer deaths" and also 1 death avoided per 1,000 screened. Both are true, and they feel very different.
+## Points and percentages
+
+A rise from 10% to 15% is 5 **percentage points**, the gap between two percentages. It is also a 50% rise from the starting share.
+
+Falls and rises work from different bases. After a value halves, it must double to return. A rise of one half is not enough.
+
+Before acting, ask: compared with what start, and how many more or fewer in real units?

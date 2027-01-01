@@ -1,7 +1,7 @@
 {
  "format": "text/1",
  "mistake": "A newer, different figure for the same year means conditions changed.",
- "animation_todo": "A past-year estimate with a shaded range. Switch edition and watch the whole line move without time passing.",
+ "animation_todo": "A line of past-year estimates with a shaded range. One setting switches report edition and redraws the whole line while the years stay fixed.",
  "exercises": [
   {
    "id": "numbers_modelled_estimates_revision",
@@ -26,10 +26,28 @@
   },
   {
    "id": "numbers_modelled_estimates_overlap",
-   "type": "qa",
-   "q": "Two countries have estimated maternal death rates of 210 and 240, each with a wide range that overlaps heavily. What can you fairly say?",
-   "a": "The data do not clearly show which rate is higher.",
-   "why": "Ranking them from the central values overstates what is known."
+   "type": "mcq",
+   "q": "Two countries have estimated maternal death rates of 210 and 240, with wide ranges that overlap heavily. What should a report say?",
+   "options": [
+    "The second is higher, since its central estimate is larger",
+    "The data do not clearly show which underlying rate is higher",
+    "The rates are equal, since any overlap proves no difference",
+    "The higher estimate is probably a revision of the lower one"
+   ],
+   "answer": 1,
+   "why": "Central estimates alone overstate the precision. Heavy overlap does not prove equality either."
+  },
+  {
+   "id": "numbers_modelled_estimates_error",
+   "type": "find_error",
+   "q": "A reader compares two report editions. One step is wrong. Which?",
+   "steps": [
+    "A higher figure for a past year in the new edition shows that year got worse.",
+    "The reader then notes that the newer edition changed its method.",
+    "The reader checks the range each edition gives."
+   ],
+   "wrong": 0,
+   "why": "The year was already over. A new edition can change the estimate without any change in what happened."
   }
  ]
 }

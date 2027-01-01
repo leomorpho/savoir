@@ -1,14 +1,20 @@
 {
  "format": "text/1",
  "mistake": "More cars mean more deaths, and safer cars solve the problem.",
- "animation_todo": "A street with walkers, riders and cars. Toggle speed, separation and car safety.",
+ "animation_todo": "A single crossing where a car meets a walker. One setting: the street design, shared or separated with a raised slow crossing. The paths show whether the two can meet, whatever protection the car has inside.",
  "exercises": [
   {
    "id": "numbers_road_deaths_cars_only",
-   "type": "qa",
-   "q": "A government focuses only on making cars protect occupants. Why would it miss much of the problem?",
-   "a": "About half the dead are walkers, cyclists and motorcycle riders.",
-   "why": "Protection must reach the exposed."
+   "type": "mcq",
+   "q": "Most local road victims are walkers and riders. A plan improves protection for people inside cars. What is missing?",
+   "options": [
+    "A way to make walkers buy newer cars",
+    "A larger number of cars to reduce mixing",
+    "A guarantee that higher incomes will end the deaths",
+    "Protection for the people struck outside those cars"
+   ],
+   "answer": 3,
+   "why": "Occupant protection does not directly address people exposed on the street."
   },
   {
    "id": "numbers_road_deaths_split",
@@ -23,6 +29,18 @@
    "q": "Poor countries have few cars yet high road death rates. Why?",
    "a": "Unprotected people mix with vehicles with few safeguards.",
    "why": "Each vehicle is more dangerous without protection."
+  },
+  {
+   "id": "numbers_road_deaths_fe",
+   "type": "find_error",
+   "q": "A town compares road safety. Which step is wrong?",
+   "steps": [
+    "Its fewer cars must be what caused the higher death rate.",
+    "A town has fewer cars than a larger town.",
+    "Its road death rate is higher."
+   ],
+   "wrong": 0,
+   "why": "Street design, speed, rules and vehicle safeguards can differ. A car count alone does not explain risk."
   }
  ]
 }

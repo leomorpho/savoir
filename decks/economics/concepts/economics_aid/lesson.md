@@ -1,15 +1,13 @@
 # What aid can do
 
-**Aid's effect depends on what it is for.** Delivering vaccines is far easier to show than raising national growth.
+**Aid's effect depends on what it is meant to do.** Delivering vaccines is easier to show than raising national growth.
 
-## Mechanism
+## Bed nets and two hopes
 
-Narrow health goals can be delivered and measured. Growth has many causes. Money from abroad may also reduce a ruler's need to answer to taxpayers.
+A donor funds bed nets and hopes both to reduce malaria and raise national income. Later, malaria falls but growth is unchanged. The health aim was met. The larger hope was not shown, and one project could hardly settle it because growth has many causes.
 
-## Worked example
+## Who pays the government
 
-One critic says aid has not made countries rich, while a supporter says it saved millions of lives. They judge different goals.
+A ruler who needs local taxes must keep taxpayers somewhat willing to pay. A ruler funded from abroad may depend on them less. How much aid weakens accountability is disputed.
 
-## Where it stops
-
-Accountability effects are disputed, and cutting aid hurts people who had no say in their government.
+Cutting aid can hurt people who had no say in their government. Before judging a project, state its aim and check what it delivered. Then look for effects on how rulers answer to citizens.
