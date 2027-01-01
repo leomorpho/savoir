@@ -1,13 +1,19 @@
 # Token purpose
 
-**Accept a token only for its intended recipient and purpose.** A login token tells a client who signed in. An access token authorises calls to a particular API. They are not interchangeable.
+**Accept a token only for its intended recipient and purpose.** A genuine signature proves who made a token, not where it may be used.
 
-## The boundary
+## Who is it for?
 
-Use a maintained verification library with trusted issuer configuration. Verification includes the expected issuer, intended audience, time limits and allowed verification algorithms, as well as the signature. A valid signature alone says nothing about whether this API was meant to accept the token. Clients should treat access tokens as opaque; their internal format is the issuer's agreement with the API.
+A **token** is a signed note that a program shows to get in. A **login token** tells an app who signed in. An **access token** permits calls to one API. Its **audience** names who it is for. Watch the door when a login token arrives.
 
-## Apply it
+![A web app shows its login token to the Orders API. Change what the API checks.](lab:login)
 
-A service calling as itself needs its own service identity. A service acting for a user needs appropriately scoped delegated authority. Obtain a token intended for the downstream service instead of blindly forwarding one addressed elsewhere.
+With the signature alone, any genuine token gets in. They are not interchangeable.
 
-Mutual transport authentication identifies both ends of a connection. A token can carry delegated identity across service boundaries, but every recipient must still verify it and enforce authority.
+## Check all of it
+
+Use a maintained library. Check the trusted issuer, the audience, the time limits, the allowed algorithms and the signature. A client should treat an access token as opaque: it does not read what is inside.
+
+## Calling onward
+
+A service calling as itself needs its own identity. A service acting for a user gets a new token, addressed to the next API and limited to the task. It does not forward the one it received. Each recipient checks it and enforces authority, even over a mutually authenticated connection.

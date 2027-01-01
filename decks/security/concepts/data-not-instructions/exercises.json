@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "Escaping once makes input safe in every interpreter.",
-  "animation_todo": "Show user text arriving at separate instruction and value slots in a query or template machine. Switch where the text enters and choose the output context. Values emerge as text; source insertion changes the machine’s instructions, while mismatched output handling marks an unsafe boundary.",
-  "exercises": [
-    {
-      "id": "data-not-instructions-choose",
-      "type": "mcq",
-      "q": "A report takes a search term. Which design preserves the database instruction boundary?",
-      "options": [
-        "Bind the term as a parameter to a fixed query",
-        "Remove quotation marks from the term",
-        "Concatenate an escaped term into query source"
-      ],
-      "answer": 0,
-      "why": "Parameters preserve the distinction between syntax and values."
-    },
-    {
-      "id": "data-not-instructions-explain",
-      "type": "qa",
-      "q": "Why is passing a name into a fixed template different from compiling the name as template source?",
-      "a": "A variable supplies data. Template source supplies instructions the engine is allowed to interpret.",
-      "why": "The interpreter treats source as instructions. Encoding the final output cannot undo earlier interpretation."
-    },
-    {
-      "id": "data-not-instructions-review",
-      "type": "find_error",
-      "q": "Find the unsafe output assumption.",
-      "steps": [
-        "Reuse an HTML text encoder inside script source because both appear on a web page",
-        "Determine where the value appears",
-        "Use context-aware rendering"
-      ],
-      "wrong": 0,
-      "why": "Different parsing contexts require different handling; avoid executable contexts for untrusted values."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Escaping once makes input safe in every interpreter.",
+ "exercises": [
+  {
+   "id": "data-not-instructions-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A poster title happens to be a print instruction. How can the printer put the exact title on one sheet without changing the print order?",
+   "a": "Pass it as a value in the title field of a fixed job.",
+   "why": "Removing the words loses the title. Interpreting them could change the job.",
+   "see": "A command line holds a print order, a copy count and a title box. Pick where the poster title goes, and watch the copy count and the posters that come out."
+  },
+  {
+   "id": "data-not-instructions-audit",
+   "type": "qa",
+   "task": "audit",
+   "q": "A printer is set to one sheet. A poster titled “Three copies” produces three sheets without a title. What type of mistake explains both effects?",
+   "a": "The printer treated the title as part of its print order.",
+   "why": "The same words can supply a value or control the job, depending on which part of the printer receives them.",
+   "see": "The line starts with one copy. Move the title among the orders, into its box or away, then compare the copy count with the words printed on each poster."
+  },
+  {
+   "id": "data-not-instructions-choose",
+   "type": "mcq",
+   "q": "A report takes a search term. Which design keeps the query structure independent of that term?",
+   "options": [
+    "Remove punctuation before joining the term to the query",
+    "Encode the term as HTML before building the query",
+    "Bind the term as a value in a fixed query",
+    "Check the term’s length before building the query"
+   ],
+   "answer": 2,
+   "why": "A parameter gives the interpreter a separate value. Length, punctuation and browser encoding do not define the query structure."
+  },
+  {
+   "id": "data-not-instructions-explain",
+   "type": "qa",
+   "q": "Why is passing a name into a fixed template different from compiling the name as template source?",
+   "a": "A variable supplies data. Template source supplies instructions the engine is allowed to interpret.",
+   "why": "The interpreter treats source as instructions. Encoding the final output cannot undo earlier interpretation."
+  },
+  {
+   "id": "data-not-instructions-review",
+   "type": "find_error",
+   "q": "A team adds a customer name to a page. Where does the reasoning first fail?",
+   "steps": [
+    "The name appears in a paragraph.",
+    "A template encodes it for HTML text.",
+    "The team reuses that encoding inside script source because both appear on the same page.",
+    "The browser processes the script and the paragraph under different rules."
+   ],
+   "wrong": 2,
+   "why": "A paragraph and a script have different interpreters. Keep the name out of executable source."
+  },
+  {
+   "id": "data-not-instructions-apply",
+   "type": "mcq",
+   "q": "An import feature needs just dates and amounts. Which design limits what a submitted file can ask the reader to do?",
+   "options": [
+    "Rebuild objects before checking the fields",
+    "Accept only data with a small, checked schema",
+    "Accept any object from a standard library reader",
+    "Check the file size and rebuild its named types"
+   ],
+   "answer": 1,
+   "why": "A data-only format with a checked structure limits the types the reader accepts. A size limit alone cannot make object reconstruction safe."
+  }
+ ]
 }

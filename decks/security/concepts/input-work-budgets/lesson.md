@@ -1,13 +1,19 @@
 # Input work budgets
 
-**Limit the resources produced by parsing, not just the bytes received.** A compact input can declare a huge allocation, expand into large output, or require deep recursion and expensive matching.
+**Limit what parsing produces, not just the bytes received.** A small input can claim a huge size, unpack into far more, or nest very deeply.
 
-## The boundary
+## What does a small upload cost?
 
-Check declared sizes against policy before allocating. Use bounded reads and track actual output. Apply separate limits to decompressed bytes, object counts, nesting depth and processing time. Validate arithmetic used for allocation sizes, and stop cleanly when a limit is exceeded.
+An upload is tiny on the wire. It is unpacked into memory, which other jobs share.
+
+![Choose what each job is limited by, then watch the unpacked blocks fill the memory grid.](lab:example)
+
+The limit on upload bytes never sees the unpacked size. Only a limit on the output stops the job while there is still room.
+
+Check a declared size against your limit before reserving memory. Read in bounded pieces and count the real output. Give unpacked bytes, item counts, nesting depth and processing time their own limits, and stop cleanly when one is reached.
 
 ## Apply it
 
-Regular-expression correctness describes which text matches, not the cost of deciding. Prefer maintained engines with predictable resource guarantees for untrusted input. Otherwise choose unambiguous patterns, cap inputs, and use enforceable execution budgets. Compiling once saves setup work but does not bound matching work.
+A regular expression can match correctly and still take far too long on some text. For input you do not trust, prefer engines with predictable cost, or bound input and run time. Compiling once does not bound matching.
 
-Per-request limits combine with total concurrency limits: many individually bounded requests can still exhaust the process. Enforce budgets at appropriate layers, release partial allocations on failure, and observe limit rejections without logging the sensitive input itself.
+A per-request limit needs a companion limit on how many requests run together. Release partial work on failure, and count rejections without logging sensitive input.

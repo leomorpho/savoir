@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "Removing a leaked credential from source removes its authority.",
-  "animation_todo": "Show a leaked credential copied outside a repository and an active service door. Choose revocation, history cleanup or investigation first. Cleanup removes repository text but the copied credential still opens the door until its authority is revoked.",
-  "exercises": [
-    {
-      "id": "security-response-choose",
-      "type": "mcq",
-      "q": "A live service secret is found in a public repository. What comes first?",
-      "options": [
-        "Rename the file",
-        "Rewrite history and assume safety",
-        "Revoke or rotate the authority, then investigate and clean up"
-      ],
-      "answer": 2,
-      "why": "Removing text does not invalidate copies."
-    },
-    {
-      "id": "security-response-explain",
-      "type": "qa",
-      "q": "Why might a lower-severity reachable issue deserve attention before an unreachable higher-severity one?",
-      "a": "Patch priority depends on actual exposure, active use, asset impact and mitigations as well as potential severity.",
-      "why": "Potential impact and practical exposure are separate inputs to a remediation decision."
-    },
-    {
-      "id": "security-response-review",
-      "type": "find_error",
-      "q": "Which response claim is wrong?",
-      "steps": [
-        "Verify that the fix reached deployment",
-        "Track affected assets",
-        "Assume a request filter enforces every business authorisation rule"
-      ],
-      "wrong": 2,
-      "why": "Legitimate-looking requests can still violate object permissions or business rules."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Removing a leaked credential from source removes its authority.",
+ "exercises": [
+  {
+   "id": "security-response-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Two services have separate passes. One was copied. How do you block the copy while leaving the other service running?",
+   "a": "Revoke the exposed pass at its issuer. Leave the unrelated pass alone.",
+   "why": "The service checks whether the pass is valid. Editing the original file never changes that check.",
+   "see": "A pass with its own tooth pattern sits in a file, and a copy leaves it. Choose the first action and watch the list of accepted patterns and the data below it."
+  },
+  {
+   "id": "security-response-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A service pass leaked into a file. How could the file be clean while a copy still works?",
+   "a": "Remove the file without revoking the pass.",
+   "why": "The service still honours the old pass even after its original source disappears.",
+   "see": "The original sits in a file and a copy moves away. Compare removing the file with striking a pass off the list, then watch whether the copy still reaches the data."
+  },
+  {
+   "id": "security-response-choose",
+   "type": "mcq",
+   "q": "A public repository contains a live service credential. Which action directly ends the authority of copies already taken?",
+   "options": [
+    "Restrict access to the repository",
+    "Remove the value from previous commits",
+    "Revoke the credential at its issuer",
+    "Move future credentials into a vault"
+   ],
+   "answer": 2,
+   "why": "Only the issuer changes what the service accepts. Limiting exposure and improving storage still matter."
+  },
+  {
+   "id": "security-response-explain",
+   "type": "qa",
+   "q": "Why might a lower-severity reachable issue deserve attention before an unreachable higher-severity one?",
+   "a": "Patch priority depends on actual exposure, active use, asset impact and mitigations as well as potential severity.",
+   "why": "Potential impact and practical exposure are separate inputs to a remediation decision."
+  },
+  {
+   "id": "security-response-review",
+   "type": "find_error",
+   "q": "A team investigates an order service. Which step leaves a gap?",
+   "steps": [
+    "The team blocks malformed requests at the edge.",
+    "It checks that the filter is deployed everywhere.",
+    "It lets each valid request update any order it names.",
+    "It records which accounts made updates."
+   ],
+   "wrong": 2,
+   "why": "A well-formed request can still name another customer’s order. The service needs an ownership check."
+  },
+  {
+   "id": "security-response-case",
+   "type": "mcq",
+   "q": "A service revokes an exposed pass. Which evidence best bounds the possible impact?",
+   "options": [
+    "Access logs from first exposure through revocation",
+    "A list of commits after the file was removed",
+    "The number of replacement passes issued",
+    "A scan of the current repository contents"
+   ],
+   "answer": 0,
+   "why": "Use the exposure window to look for actions taken with that pass. Clean files alone say little about earlier use."
+  }
+ ]
 }

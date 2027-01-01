@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "Locally verified tokens can always be revoked immediately.",
-  "animation_todo": "Move issued tokens along a timeline toward expiry while verifiers hold cached key sets. Change token lifetime, account-disable time and key-publication overlap. Show which requests still pass offline verification and which fail after a lookup or expiry.",
-  "exercises": [
-    {
-      "id": "token-lifecycle-choose",
-      "type": "mcq",
-      "q": "An API verifies tokens offline and has no revocation channel. A user is disabled just after receiving a token. What bounds remaining access?",
-      "options": [
-        "Removing the user name from the directory immediately invalidates the signature",
-        "The token expiry, unless another control blocks access",
-        "The next refresh automatically cancels all old tokens"
-      ],
-      "answer": 1,
-      "why": "Offline verification does not observe account changes by itself."
-    },
-    {
-      "id": "token-lifecycle-explain",
-      "type": "qa",
-      "q": "Why publish a new verification key before issuing tokens signed with it?",
-      "a": "Verifiers need time to obtain it. Keeping old verification keys during the overlap also preserves legitimate unexpired tokens.",
-      "why": "Key publication and token issuance happen at different times across distributed verifiers."
-    },
-    {
-      "id": "token-lifecycle-review",
-      "type": "find_error",
-      "q": "Which session design assumption is wrong?",
-      "steps": [
-        "Keep refresh credentials protected",
-        "Rotate them with a defined reuse policy",
-        "Assume refresh-token rotation instantly revokes every issued access token"
-      ],
-      "wrong": 2,
-      "why": "Already issued access tokens follow their own expiry and revocation rules."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Locally verified tokens can always be revoked immediately.",
+ "exercises": [
+  {
+   "id": "token-lifecycle-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A user is disabled right after receiving an access token. How can an API stop them at once, and what limits the damage if it cannot ask the account server?",
+   "a": "To stop them at once it must check something on each call, such as the account or a cancel list. Without that, only a short token lifetime limits the window.",
+   "why": "A token verified locally carries no news of later changes.",
+   "see": "A disabled user calls an API at minutes 5, 30 and 70. Choose how long the token lasts and whether the API only reads it or asks the account server. Data goes to the user on each call that is accepted."
+  },
+  {
+   "id": "token-lifecycle-stay",
+   "type": "qa",
+   "task": "stay",
+   "q": "A disabled user still gets data half an hour later from an API that only reads tokens. Give two ways this can happen.",
+   "a": "Their access token lasts longer than that, even if the refresh token was cancelled. Or the refresh token still works and fetches new access tokens.",
+   "why": "Issued tokens and the right to get new ones have to be handled separately.",
+   "see": "A disabled user calls an API at minutes 5, 30 and 70. Each round offers the token lifetime and the API's check, or whether the refresh token still works. Data goes to the user on accepted calls."
+  },
+  {
+   "id": "token-lifecycle-choose",
+   "type": "mcq",
+   "q": "An API verifies 20-minute tokens locally, with no cancel list. An admin disables a user and cancels their refresh token. When does the user lose access to the API?",
+   "options": [
+    "When the current access token expires",
+    "At once, when the account is disabled",
+    "At once, when the refresh token is cancelled",
+    "When the signing keys are next replaced on schedule"
+   ],
+   "answer": 0,
+   "why": "The API sees neither change. Cancelling the refresh token only stops the next access token from being issued."
+  },
+  {
+   "id": "token-lifecycle-explain",
+   "type": "qa",
+   "q": "A team starts signing tokens with a new key the same second it publishes that key. Some APIs reject good tokens for a few minutes. What should they do instead?",
+   "a": "Publish the new verification key first, wait until verifiers have fetched it, then sign with it. Keep the old key until its tokens have expired.",
+   "why": "Verifiers keep a copy of the keys and learn of changes later than the issuer."
+  },
+  {
+   "id": "token-lifecycle-review",
+   "type": "find_error",
+   "q": "A team plans its sessions. Which step is wrong?",
+   "steps": [
+    "Refresh tokens are stored in protected storage.",
+    "Each refresh token is replaced when used, and reuse raises an alarm.",
+    "So replacing a refresh token also cancels the access tokens issued before.",
+    "Access tokens last ten minutes."
+   ],
+   "wrong": 2,
+   "why": "Access tokens already issued follow their own expiry. Rotating the refresh token does not reach them."
+  },
+  {
+   "id": "token-lifecycle-key",
+   "type": "mcq",
+   "q": "A signing key is known to be stolen. Tokens signed with it are valid for another hour. What is the right move for the key?",
+   "options": [
+    "Remove it now and let people sign in again",
+    "Keep it for an hour, so that no session breaks",
+    "Publish a new key and keep both for a day",
+    "Cancel the refresh tokens and keep the key"
+   ],
+   "answer": 0,
+   "why": "Anyone with the stolen key can sign new tokens for as long as it is accepted. Interrupted sessions are the price of rejecting them."
+  }
+ ]
 }

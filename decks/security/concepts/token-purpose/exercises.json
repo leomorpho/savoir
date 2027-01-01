@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "A valid signed token is acceptable to every service.",
-  "animation_todo": "Show a client, front API and downstream API with addressed token envelopes. Change token audience, purpose and delegated scope. Each recipient opens only matching envelopes; forwarding the front API envelope leaves the downstream gate closed.",
-  "exercises": [
-    {
-      "id": "token-purpose-choose",
-      "type": "mcq",
-      "q": "An API receives a correctly signed login token addressed to a web client. Should it accept it as API authority?",
-      "options": [
-        "Yes, the signature establishes authority",
-        "No, its purpose and audience do not match",
-        "Yes, if it contains a user name"
-      ],
-      "answer": 1,
-      "why": "Authenticity does not establish the intended recipient or permission."
-    },
-    {
-      "id": "token-purpose-explain",
-      "type": "qa",
-      "q": "A service needs to call another API for a user. Why should it obtain a downstream-scoped token?",
-      "a": "The downstream API needs authority intended for its own audience and limited to the delegated operation.",
-      "why": "Authority must match the receiving API; a user identity alone does not establish delegated scope."
-    },
-    {
-      "id": "token-purpose-review",
-      "type": "find_error",
-      "q": "Find the mistake in this verifier review.",
-      "steps": [
-        "Use a maintained signature-verification library",
-        "Skip audience checking because the signature passed",
-        "Configure the trusted issuer"
-      ],
-      "wrong": 1,
-      "why": "An authentic token issued for a different recipient must still be rejected."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A valid signed token is acceptable to every service.",
+ "exercises": [
+  {
+   "id": "token-purpose-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A web app must call an API for its signed-in user. Which token should it send, and what must the API check besides the signature?",
+   "a": "A token whose audience is that API, and the API must check the audience.",
+   "why": "The signature only proves who made the token. The audience says who may accept it.",
+   "see": "A web app sends a signed token to an API with a door. Choose which token it sends and whether the API checks only the signature or the audience too. The door opens or stays shut."
+  },
+  {
+   "id": "token-purpose-wrong",
+   "type": "qa",
+   "task": "wrong",
+   "q": "An API accepts a genuine, unexpired token that was issued for a different service. What did the API fail to check?",
+   "a": "The audience. It checked the signature only, so any token from the issuer got in.",
+   "why": "A signature says who made the token, not who it is for.",
+   "see": "A web app sends a signed token to an API. Each question names a token the API should not accept. Choose the token and what the API checks, and watch whether the door opens."
+  },
+  {
+   "id": "token-purpose-choose",
+   "type": "mcq",
+   "q": "An API receives a correctly signed, unexpired login token. It was addressed to the web app where the user signed in. What should the API do?",
+   "options": [
+    "Refuse it, since it was not issued for this API",
+    "Accept it, since the signature proves it is genuine",
+    "Accept it, since it names a signed-in user",
+    "Accept it for reading, but refuse it for writing"
+   ],
+   "answer": 0,
+   "why": "The token tells the web app who signed in. It grants no authority over this API, however genuine it is."
+  },
+  {
+   "id": "token-purpose-explain",
+   "type": "qa",
+   "q": "A service received a user's access token. It now has to call a second API for that user. Why should it get a new token instead of forwarding the one it has?",
+   "a": "The token it has is addressed to the first service. The second API needs a token addressed to itself, limited to the delegated task.",
+   "why": "A forwarded token is either refused, or accepted by an API that should not take it."
+  },
+  {
+   "id": "token-purpose-review",
+   "type": "find_error",
+   "q": "A team describes how its API checks tokens. Which step is wrong?",
+   "steps": [
+    "A maintained library verifies the signature with the trusted issuer's keys.",
+    "Tokens past their expiry time are refused.",
+    "The audience need not be checked, because only our issuer can sign a token.",
+    "After that, the API still checks what this caller may do."
+   ],
+   "wrong": 2,
+   "why": "The same issuer signs tokens for many apps and APIs. Without the audience check, each of them works here."
+  },
+  {
+   "id": "token-purpose-client",
+   "type": "mcq",
+   "q": "A web app decodes its access token and reads the user's role from it to decide which menu to show. After an issuer change the app breaks. What was the mistake?",
+   "options": [
+    "It read a token whose format only the issuer and the API agree on",
+    "It decoded the token before checking the signature a second time",
+    "It should have read the role from the token's audience field",
+    "It should have asked for a token that lasts much longer"
+   ],
+   "answer": 0,
+   "why": "A client should treat an access token as opaque: a string to pass on. Its inside is for the API, and may change."
+  }
+ ]
 }

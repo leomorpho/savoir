@@ -1,11 +1,19 @@
 # Permission ceilings
 
-**A permission grant works only inside the applicable limits.** A grant gives authority; a boundary caps authority. A cap alone grants nothing. In a policy system with explicit-deny precedence, adding an allow cannot override a matching explicit deny.
+**A grant works only inside the limits that apply.** A grant gives authority, a limit caps it, and a deny rule forbids it.
 
-## The boundary
+## Three gates
 
-Keep the evaluation model explicit. Different systems combine identity grants, resource grants and organisation limits differently. Do not generalise one provider's exceptions to another. For access across administrative domains, establish both the caller's authority and the resource owner's trust using the system's documented rules.
+In this system a delete must pass every gate. The limit includes deleting, but a deny rule matches. Watch whether more grants help.
 
-## Apply it
+![A delete request meets three gates: grant, limit and deny rule. A deny rule matches. Change the number of grants.](lab:stack)
 
-Start with the requested identity, action, resource and context. Find the applicable grants and restrictions. A missing grant and an explicit prohibition both deny access, but require different fixes. Narrow the precise rule responsible; broadening unrelated permissions adds risk without resolving the prohibition.
+No number of grants beats a matching deny, where deny takes priority. And a limit alone grants nothing: with no grant, the request stops at the first gate.
+
+## Know your system's rules
+
+Systems combine identity grants, resource grants and organisation limits in different ways. Do not carry one provider's exceptions over to another. Across two organisations, check both that the caller may act and that the owner of the resource trusts them.
+
+## Fix the right thing
+
+Start from who asks, which action, which resource and in what context. A missing grant and a matching deny both refuse, but need different fixes. Change the one rule responsible. Widening other permissions adds risk and solves nothing.

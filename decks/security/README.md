@@ -1,6 +1,6 @@
 # Security
 
-Twenty text-first concepts about defensive engineering. Learn identity and authority before application boundaries, then risk, data protection and operational containment. Exercises test decisions rather than attack procedures or product trivia.
+Twenty interactive lessons about defensive engineering. Learn identity and authority before application boundaries, then risk, data protection and operational containment. Exercises test decisions rather than attack procedures or product trivia.
 
 | Concept | Common mistake |
 |---|---|
@@ -25,4 +25,4 @@ Twenty text-first concepts about defensive engineering. Learn identity and autho
 | [Use the resource you validated](concepts/file-capabilities/lesson.md) | A safe-looking path remains safe until it is opened. |
 | [Bound the work input creates](concepts/input-work-budgets/lesson.md) | A small request always creates a small amount of work. |
 
-Cryptographic operations use established libraries and lifecycle controls. Algorithm weaknesses, attack derivations, protocol construction and jurisdiction-specific legal guidance are outside this deck. Each concept has three varied exercises and a later animation idea.
+Cryptographic operations use established libraries and lifecycle controls. Algorithm weaknesses, attack derivations, protocol construction and jurisdiction-specific legal guidance are outside this deck. Each lesson includes a diagram with one setting, two hands-on exercises and four text questions.

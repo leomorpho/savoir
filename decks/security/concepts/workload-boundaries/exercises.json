@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "A container boundary makes broad runtime permissions harmless.",
-  "animation_todo": "Show a deployer creating a worker with selectable identity badges, secret mounts and host doors. Toggle permitted selections and administration capabilities. The worker reaches every resource its effective identity and mounts permit; external admission restrictions keep forbidden options unavailable.",
-  "exercises": [
-    {
-      "id": "workload-boundaries-choose",
-      "type": "mcq",
-      "q": "A developer may deploy a workload that can choose a privileged service identity. What authority must the permission review include?",
-      "options": [
-        "Only its image name",
-        "Only the source repository permission",
-        "The authority of identities and secrets the workload may select"
-      ],
-      "answer": 2,
-      "why": "Indirectly reachable authority belongs in the deployment boundary."
-    },
-    {
-      "id": "workload-boundaries-explain",
-      "type": "qa",
-      "q": "Why must runtime restrictions be enforced outside the workload’s control?",
-      "a": "A compromised workload should not be able to grant itself privileges or remove the restrictions intended to contain it.",
-      "why": "A restriction that the contained process can remove does not provide reliable containment."
-    },
-    {
-      "id": "workload-boundaries-review",
-      "type": "find_error",
-      "q": "Which sandbox assumption is wrong?",
-      "steps": [
-        "Restrict identities and host mounts",
-        "Drop unnecessary capabilities",
-        "Treat any container with broad host privileges as equivalent to a restricted container"
-      ],
-      "wrong": 2,
-      "why": "The effective privileges determine containment, not the container label."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A container boundary makes broad runtime permissions harmless.",
+ "exercises": [
+  {
+   "id": "workload-boundaries-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "How should a container receive file access for a job that only needs its own folder?",
+   "a": "Mount only that folder, with writes allowed only if the job must update it.",
+   "why": "The mounted subtree determines which files become visible; its access mode determines whether writes are allowed.",
+   "see": "A host tree has a job folder and a secret folder above an empty container file view. Choose the mounted subtree and access mode, then watch which folders appear inside and whether the job can do its work."
+  },
+  {
+   "id": "workload-boundaries-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Which read-only file mount should a deployment reviewer reject for a job that needs only its own folder?",
+   "a": "A mount of the whole host disk.",
+   "why": "Read-only access still exposes readable secrets elsewhere in that tree.",
+   "see": "Both proposed mounts are read-only. Choose the one a reviewer must reject, then watch whether the secret folder appears in the container file view along with the job folder."
+  },
+  {
+   "id": "workload-boundaries-choose",
+   "type": "mcq",
+   "q": "A developer may deploy workloads using a privileged service identity. What must the permission review include?",
+   "options": [
+    "Only the permissions to select and start an image",
+    "Only the deployment repository and its reviewers",
+    "The authority of identities and secrets the workloads may select",
+    "The container names and the namespaces they use"
+   ],
+   "answer": 2,
+   "why": "Indirectly reachable authority belongs in the deployment boundary."
+  },
+  {
+   "id": "workload-boundaries-explain",
+   "type": "qa",
+   "q": "Why must runtime restrictions be enforced outside the workload’s control?",
+   "a": "A compromised workload should not be able to grant itself privileges or remove the restrictions intended to contain it.",
+   "why": "A restriction that the contained process can remove does not provide reliable containment."
+  },
+  {
+   "id": "workload-boundaries-review",
+   "type": "find_error",
+   "q": "A team reviews a container job that processes unreviewed files. Which assumption is wrong?",
+   "steps": [
+    "The deployer may select only the job identity.",
+    "The container receives a read-only mount of the entire host disk, so host secrets are inaccessible.",
+    "Admission checks reject host administration privileges.",
+    "Runtime restrictions are enforced outside the job."
+   ],
+   "wrong": 1,
+   "why": "Read-only prevents writes, but the process can still read files permitted by its identity inside the mounted subtree."
+  },
+  {
+   "id": "workload-boundaries-case",
+   "type": "mcq",
+   "q": "A build job runs code from an unreviewed change. A later release step needs a secret. Which arrangement best limits the build code?",
+   "options": [
+    "Keep both steps in one job and use the secret only at release time",
+    "Run the build in a separate job that cannot access the release secret",
+    "Mount the release secret read-only throughout the build job",
+    "Give both steps the release identity but hide its name from logs"
+   ],
+   "answer": 1,
+   "why": "Code can use the authority available to its job. Separating jobs keeps the release secret outside the build code’s authority."
+  }
+ ]
 }

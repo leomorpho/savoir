@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "A safe-looking path remains safe until it is opened.",
-  "animation_todo": "Show a directory name pointing to a file while validation and opening occur on a timeline. Move the directory entry between those events. Compare resolving the name twice with using an already opened handle; the latter keeps the operation attached to its original object.",
-  "exercises": [
-    {
-      "id": "file-capabilities-choose",
-      "type": "mcq",
-      "q": "A process validates a pathname, then opens it later. What can invalidate the check?",
-      "options": [
-        "The named object can change between the two operations",
-        "A validated string freezes directory entries",
-        "Opening always repeats the application policy check"
-      ],
-      "answer": 0,
-      "why": "Names resolve through mutable filesystem state."
-    },
-    {
-      "id": "file-capabilities-explain",
-      "type": "qa",
-      "q": "Why check properties on an opened handle when possible?",
-      "a": "The check and later operation refer to the same opened object instead of resolving a mutable name twice.",
-      "why": "A handle identifies the opened object while a path may resolve to a different object later."
-    },
-    {
-      "id": "file-capabilities-review",
-      "type": "find_error",
-      "q": "Which file-safety conclusion is wrong?",
-      "steps": [
-        "Restrict worker filesystem permissions",
-        "Assume string-prefix validation alone guarantees containment during concurrent path changes",
-        "Use maintained directory-scoped operations"
-      ],
-      "wrong": 1,
-      "why": "Containment needs enforcement during resolution, not merely a string comparison."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A safe-looking path remains safe until it is opened.",
+ "exercises": [
+  {
+   "id": "file-capabilities-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A worker must never read the private file, although the name it was given can be repointed. How should it check and read?",
+   "a": "Open once, check that open file, and read through it.",
+   "why": "The check and the read then concern the same object.",
+   "see": "A folder tree holds a public report, a private file and one name pointing at the report. Choose what the worker checks and how it reads, then watch which file its line reaches."
+  },
+  {
+   "id": "file-capabilities-break",
+   "type": "qa",
+   "task": "break",
+   "q": "At what moment can a repointed name defeat a worker that checks first?",
+   "a": "Between the check and the later lookup of the name.",
+   "why": "Each lookup of a name can find a different object.",
+   "see": "The worker is given. Choose when the name is pointed elsewhere, then watch the check, the opening and the read, and see which file the worker actually reads."
+  },
+  {
+   "id": "file-capabilities-choose",
+   "type": "mcq",
+   "q": "A service checks that a path points to an allowed file, then opens the path. Why can it still read another file?",
+   "options": [
+    "The name can be pointed at another object between the two steps",
+    "The check is cached, so the open uses its older result for the file",
+    "Opening a path skips folder permissions that the check had applied",
+    "A checked path is normalised again into a different text before use"
+   ],
+   "answer": 0,
+   "why": "The check looks the name up once and the open looks it up again. The folder may have changed in between."
+  },
+  {
+   "id": "file-capabilities-explain",
+   "type": "qa",
+   "q": "Why check properties on an opened handle when possible?",
+   "a": "The check and later operation refer to the same opened object instead of resolving a mutable name twice.",
+   "why": "A handle identifies the opened object while a path may resolve to a different object later."
+  },
+  {
+   "id": "file-capabilities-review",
+   "type": "find_error",
+   "q": "A team hardens its file worker. Which step gives false confidence?",
+   "steps": [
+    "The worker runs with access to one storage folder only.",
+    "A library resolves paths inside that folder while opening.",
+    "A prefix test on the path string is taken as proof of containment.",
+    "File type is checked on the opened file."
+   ],
+   "wrong": 2,
+   "why": "A string says nothing about links or later changes in the folder."
+  },
+  {
+   "id": "file-capabilities-case",
+   "type": "mcq",
+   "q": "A worker has opened the right file inside its folder. What is still to be decided?",
+   "options": [
+    "Whether this caller is allowed to read that particular file",
+    "Whether the open file can be renamed into another file",
+    "Whether its name still starts with the folder’s text",
+    "Whether the handle will follow the name when it changes"
+   ],
+   "answer": 0,
+   "why": "Containment limits which files can be reached. It does not say who may read them."
+  }
+ ]
 }

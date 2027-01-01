@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "A shared permanent credential is operationally simpler and equally safe.",
-  "animation_todo": "Show three workers holding distinct expiring badges beside a shared-badge alternative. Change badge lifetime, granted doors and which badge leaks. Revoke the leaked badge and watch which workers retain access and whether the leaked badge can renew.",
-  "exercises": [
-    {
-      "id": "credential-scope-choose",
-      "type": "mcq",
-      "q": "One consumer leaks a credential shared by twelve services. Which design would make containment more precise?",
-      "options": [
-        "Issue a distinct expiring credential to each service",
-        "Hide the shared secret in a different file",
-        "Rotate the shared secret more often"
-      ],
-      "answer": 0,
-      "why": "Distinct credentials allow targeted revocation and attribution."
-    },
-    {
-      "id": "credential-scope-explain",
-      "type": "qa",
-      "q": "Why can a short observation window produce a permission set that breaks recovery?",
-      "a": "Recovery operations may not occur during that window. Review rare legitimate paths before removing their permissions.",
-      "why": "Observed activity is evidence about normal operation, not an exhaustive specification of legitimate behaviour."
-    },
-    {
-      "id": "credential-scope-review",
-      "type": "find_error",
-      "q": "Which identity plan contains a wrong assumption?",
-      "steps": [
-        "Assume expiration prevents a compromised workload from renewing forever",
-        "Attest the workload identity",
-        "Exchange attestation for an expiring credential"
-      ],
-      "wrong": 0,
-      "why": "Containment must disable renewal or remove the workload authority as well."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A shared permanent credential is operationally simpler and equally safe.",
+ "exercises": [
+  {
+   "id": "credential-scope-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Three services use a database. A thief copies the key of one of them. How can the thief be cut off while the other two keep working?",
+   "a": "Each service needs its own key. Then cancel only the key that leaked.",
+   "why": "A shared key can only be cancelled for everyone at once. Separate keys can be cancelled one by one.",
+   "see": "Three services hold keys to a database, and a thief holds a copy of one. Choose whether they share a key and whose key to cancel. Watch who is refused after the cancelling."
+  },
+  {
+   "id": "credential-scope-expiry",
+   "type": "qa",
+   "task": "expiry",
+   "q": "Each service has its own expiring key. In which case does a thief still get in after the leaked key has expired?",
+   "a": "When the thief controls the service itself and renewal is still allowed, so it keeps getting new keys.",
+   "why": "Expiry limits one key. Containing a compromised service also means ending its renewal.",
+   "see": "A thief holds either a copy of one service's key or control of the service. Choose this and whether renewal is allowed. The old keys expire, services get new ones, and the thief tries to get in."
+  },
+  {
+   "id": "credential-scope-choose",
+   "type": "mcq",
+   "q": "Twelve services share one permanent database password, and it has just leaked from one of them. Which change would best limit the damage of the next such leak?",
+   "options": [
+    "Give each service its own short-lived credential",
+    "Keep the shared password in an encrypted vault",
+    "Change the shared password automatically every week",
+    "Let only the twelve services' network reach the database"
+   ],
+   "answer": 0,
+   "why": "Then one leak exposes one identity, which can be cancelled alone and soon expires. The other ideas help, but all twelve still share one key."
+  },
+  {
+   "id": "credential-scope-explain",
+   "type": "qa",
+   "q": "A team watches a new service for one week and removes every permission it did not use. Months later, restoring from a backup fails. Why?",
+   "a": "Restoring is rare and did not happen that week, so its permissions looked unused. Rare recovery paths need review before removal.",
+   "why": "A short watch shows normal work, not everything the service must be able to do."
+  },
+  {
+   "id": "credential-scope-review",
+   "type": "find_error",
+   "q": "A team responds to a service that an attacker now controls. Which step of their reasoning is wrong?",
+   "steps": [
+    "The service gets a new credential from the platform every hour.",
+    "So the attacker's current credential stops working within an hour.",
+    "So after an hour the attacker can no longer reach the database.",
+    "Each service has its own identity, so the others are not affected."
+   ],
+   "wrong": 2,
+   "why": "The attacker controls the service, which can fetch the next credential. Its renewal or its rights must be switched off."
+  },
+  {
+   "id": "credential-scope-attest",
+   "type": "mcq",
+   "q": "A platform can tell which program is running and hand it a credential that lasts one hour. What should it check before it does so?",
+   "options": [
+    "That it is the expected program in the expected environment, asking for the expected use",
+    "That the request comes from somewhere inside the company's own network, from a known address",
+    "That the program can show the long-lived password that was stored in its configuration file",
+    "That some program on the same machine was given a credential for this before"
+   ],
+   "answer": 0,
+   "why": "Trust has to be tied to the intended workload, environment and audience (who the credential is for). Network place or a neighbour proves none of these."
+  }
+ ]
 }

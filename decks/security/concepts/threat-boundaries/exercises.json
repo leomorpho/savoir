@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "Adding controls without a system model guarantees depth.",
-  "animation_todo": "Draw a data flow through two access gates sharing one identity source, beside gates with independent constraints. Change which trust dependency fails. Highlight both shared gates opening together, then show the surviving independent gate containing the request.",
-  "exercises": [
-    {
-      "id": "threat-boundaries-choose",
-      "type": "mcq",
-      "q": "Two access checks both trust the same identity provider. Why might they fail together?",
-      "options": [
-        "Two controls always multiply protection",
-        "Their screens use the same wording",
-        "They share a critical trust dependency"
-      ],
-      "answer": 2,
-      "why": "Counting controls hides correlated failures."
-    },
-    {
-      "id": "threat-boundaries-explain",
-      "type": "qa",
-      "q": "What should a team do after identifying an important risk besides writing it down?",
-      "a": "Choose and own a response, implement it or explicitly accept it, and verify whether the response addresses the risk.",
-      "why": "A risk register becomes useful when decisions have owners and evidence of effectiveness."
-    },
-    {
-      "id": "threat-boundaries-review",
-      "type": "find_error",
-      "q": "Find the weak threat-model step.",
-      "steps": [
-        "Count controls without examining shared failure dependencies",
-        "Describe assets and flows",
-        "Examine trust boundaries"
-      ],
-      "wrong": 0,
-      "why": "Independent constraints matter more than the number of checks."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Adding controls without a system model guarantees depth.",
+ "exercises": [
+  {
+   "id": "threat-boundaries-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Two gates guard some records, and the first trusts one sign-in source. What should the second gate trust, so that one take-over never opens both?",
+   "a": "Something that does not fail with the first source, such as a key held separately. Then one take-over opens at most one gate.",
+   "why": "Layers add depth only when they fail for different reasons.",
+   "see": "The round says whether gate 1 trusts the login server or the phone key. Change what Gate 2 trusts, then watch the thief take over gate 1's source and try both gates."
+  },
+  {
+   "id": "threat-boundaries-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A system has two access gates. Under which design does taking over a single source let a thief through both?",
+   "a": "When both gates trust that same source. Taking it over satisfies both checks at once.",
+   "why": "Two checks with one shared dependency behave like one check.",
+   "see": "Gate 1's source is fixed by the round. Change what Gate 2 trusts and which source the thief takes over, then watch how many gates open."
+  },
+  {
+   "id": "threat-boundaries-choose",
+   "type": "mcq",
+   "q": "An admin action needs a single sign-on login and then a confirmation in a second tool. Both accounts come from the same identity provider. What does the second step add if the provider is compromised?",
+   "options": [
+    "Full protection, since the attacker must still find the second tool",
+    "Protection, as long as the two tools are run by different teams",
+    "Very little, since the attacker can sign in to both",
+    "A delay that is enough, since the second login is logged"
+   ],
+   "answer": 2,
+   "why": "Both steps accept whatever the compromised provider vouches for. Different tools or teams do not make the trust independent, and a log does not block anything."
+  },
+  {
+   "id": "threat-boundaries-explain",
+   "type": "qa",
+   "q": "What should a team do after identifying an important risk, besides writing it down?",
+   "a": "Choose a response with an owner, carry it out or accept the risk explicitly, and check that the response really addresses the risk.",
+   "why": "A list of risks helps only when decisions have owners and evidence that they work."
+  },
+  {
+   "id": "threat-boundaries-review",
+   "type": "find_error",
+   "q": "A team reviews its payment service. Which step of their reasoning is wrong?",
+   "steps": [
+    "We drew how payment data moves from the browser to the database.",
+    "We marked where the service accepts data from an outside partner.",
+    "We now have five checks on that path, so one failing cannot matter.",
+    "The partner risk we accept has an owner and a review date."
+   ],
+   "wrong": 2,
+   "why": "A count says nothing about shared dependencies. The five checks may all trust the same key or server and fail together."
+  },
+  {
+   "id": "threat-boundaries-first",
+   "type": "mcq",
+   "q": "A team wants to harden a new service this week. Which first step gives the best basis for choosing controls?",
+   "options": [
+    "Add the controls that a similar service already uses",
+    "List what must be protected and where data crosses into trust",
+    "Turn on every security feature the platform offers",
+    "Start with the attacks that have been in the news lately"
+   ],
+   "answer": 1,
+   "why": "Controls chosen without knowing the assets and trust boundaries may guard the wrong thing and share failures."
+  }
+ ]
 }

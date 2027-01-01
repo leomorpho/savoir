@@ -1,13 +1,20 @@
 # Login resilience
 
-**Protect login with several controls aimed at different failure modes.** Per-account lockout alone can block legitimate users and miss attempts spread across many accounts and sources.
+**A lock on each account misses attempts spread across many accounts.** Combine controls, and keep a way in for the real owner.
 
-## The boundary
+## One try per door
 
-Use long passwords, screening against compromised choices, secure password storage through established libraries, and layered rate controls. Prefer origin-bound public-key sign-in when supported. A credential bound to the genuine site's origin gives stronger resistance to a lookalike login page than a code a person can relay.
+Strangers each try one account with a common password, which one account happens to use. Then another owner mistypes once and tries again.
 
-## Apply it
+![Four accounts, each with its own miss counter. Choose the limit and watch which accounts open and whether the owner gets in.](lab:doors)
 
-Recovery must uphold the same account boundary. Keep responses consistent for existing and nonexistent accounts across visible messages, status codes, redirects and processing paths. A generic sentence alone does not make the flow uniform.
+Each account sees at most one miss, so a lock after several misses never fills. A count across all accounts sees the pattern and asks for an extra check, such as a second proof of identity. A weak password tried early would still get through, so screen passwords too.
 
-Rate limits should consider account, source and aggregate patterns while allowing a recovery path for legitimate users. Measure actual outcomes and avoid exposing secrets in telemetry. A successful login still needs object-level authorisation; stronger authentication does not grant broader rights.
+## In a real service
+
+- Allow long passwords and reject known leaked ones.
+- Store passwords with an established password library.
+- Limit by account, source and overall pattern. This slows attempts but does not stop all of them.
+- Prefer passkeys: they only work on the genuine site.
+- Make recovery answer alike for known and unknown accounts, including timing.
+- Signing in grants no extra rights.

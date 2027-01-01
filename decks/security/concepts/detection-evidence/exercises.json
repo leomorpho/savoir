@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "A detector with few false positives makes every alert credible.",
-  "animation_todo": "Feed ordinary and incident event tokens into a detector and its investigation queue. Change incident rarity, false-alarm rate and telemetry availability. Display the mix of benign and incident alerts, and show a broken feed as lost visibility rather than an empty safe queue.",
-  "exercises": [
-    {
-      "id": "detection-evidence-choose",
-      "type": "mcq",
-      "q": "A very rare incident detector has a small false-alarm rate but a noisy queue. What can explain this?",
-      "options": [
-        "Many ordinary events collectively produce many false alarms",
-        "The detector must miss every incident",
-        "False alarms cannot occur with good recall"
-      ],
-      "answer": 0,
-      "why": "The population of benign events matters as well as the rate."
-    },
-    {
-      "id": "detection-evidence-explain",
-      "type": "qa",
-      "q": "Why document a detection rule’s blind spots?",
-      "a": "Investigators need to know what missing telemetry or assumptions can make the detector silent; no alert is not proof of no incident.",
-      "why": "A detector can only speak about events its telemetry and assumptions let it observe."
-    },
-    {
-      "id": "detection-evidence-review",
-      "type": "find_error",
-      "q": "Find the unsafe detection practice.",
-      "steps": [
-        "Test representative benign events",
-        "Interpret a broken telemetry feed as evidence that incidents stopped",
-        "Version and review rule changes"
-      ],
-      "wrong": 1,
-      "why": "Lost visibility must be detected separately."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A detector with few false positives makes every alert credible.",
+ "exercises": [
+  {
+   "id": "detection-evidence-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A one-odd-event rule fills the queue with harmless alerts. Which rule keeps the real incident and leaves the harmless ones out here?",
+   "a": "Alert on two odd events that belong to the same account.",
+   "why": "A shared account gives a reason to link the events. Being close in time is often coincidence.",
+   "see": "Accounts stand in columns and odd events sit in front of them, one row per minute. Change what the rule needs and watch which events reach the tray."
+  },
+  {
+   "id": "detection-evidence-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can an alert queue stay empty while an incident is happening?",
+   "a": "The events stop arriving at the detector and nothing watches for a silent feed.",
+   "why": "An empty queue then means lost visibility, not safety.",
+   "see": "Events travel from a system to a detector. Change the state of the feed and of the feed check, then run the detector and see what the team receives in its tray."
+  },
+  {
+   "id": "detection-evidence-choose",
+   "type": "mcq",
+   "q": "A very rare incident detector has a small false-alarm rate, yet most alerts are harmless. What best explains this?",
+   "options": [
+    "So many ordinary events arrive that a few mistakes add up",
+    "Such a detector must be missing most of the real incidents",
+    "A small false-alarm rate is only possible if the tests were wrong",
+    "Analysts labelled real incidents as harmless in most cases"
+   ],
+   "answer": 0,
+   "why": "A small share of a very large number of ordinary events can far exceed the few real incidents."
+  },
+  {
+   "id": "detection-evidence-explain",
+   "type": "qa",
+   "q": "Why document a detection rule’s blind spots?",
+   "a": "Investigators need to know what missing telemetry or assumptions can make the detector silent; no alert is not proof of no incident.",
+   "why": "A detector can only speak about events its telemetry and assumptions let it observe."
+  },
+  {
+   "id": "detection-evidence-review",
+   "type": "find_error",
+   "q": "A team maintains its detection rules. Which step is unsafe?",
+   "steps": [
+    "Ordinary events are replayed against every rule change.",
+    "Rule changes are reviewed and can be rolled back.",
+    "A silent log feed is read as a quiet period with no incidents.",
+    "Alert outcomes are recorded and used for tuning."
+   ],
+   "wrong": 2,
+   "why": "A silent feed may be broken. Lost visibility must raise its own warning."
+  },
+  {
+   "id": "detection-evidence-case",
+   "type": "mcq",
+   "q": "A change to the logging pipeline renames the field that a rule reads. What is the best next step?",
+   "options": [
+    "Keep the rule as it is, since its logic has not been edited",
+    "Replay a known incident through the new pipeline and expect an alert",
+    "Count alerts for a week and treat a low count as a good result",
+    "Lower the rule’s threshold so that it matches more events"
+   ],
+   "answer": 1,
+   "why": "Only a test through the changed pipeline shows that the rule can still see what it looks for."
+  }
+ ]
 }

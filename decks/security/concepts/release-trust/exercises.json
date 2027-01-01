@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "Any valid artifact signature proves an approved release.",
-  "animation_todo": "Move a release artifact through source, builder and deployment checkpoints with evidence tags. Change signer identity, source revision and build workflow. A valid signature passes only its authenticity checkpoint; deployment opens only when every tag matches release policy.",
-  "exercises": [
-    {
-      "id": "release-trust-choose",
-      "type": "mcq",
-      "q": "An artifact has a valid signature from an unknown build identity. Is it ready for production?",
-      "options": [
-        "Yes, if its filename matches",
-        "Yes, any valid signature is enough",
-        "No, the signer and build provenance must match release policy"
-      ],
-      "answer": 2,
-      "why": "Authenticity from an arbitrary signer is not release approval."
-    },
-    {
-      "id": "release-trust-explain",
-      "type": "qa",
-      "q": "Why maintain a deployed component inventory rather than only a dependency manifest?",
-      "a": "It identifies which deployed artifacts actually contain a newly affected component and version.",
-      "why": "Source dependencies can differ from the components in the artifact actually running."
-    },
-    {
-      "id": "release-trust-review",
-      "type": "find_error",
-      "q": "Which build-trust step is unsafe?",
-      "steps": [
-        "Run untrusted proposed changes without release secrets",
-        "Restrict federated identity to the intended repository and workflow",
-        "Trust every job from a shared CI issuer as the same workload"
-      ],
-      "wrong": 2,
-      "why": "A shared issuer serves many unrelated jobs; workload-specific claims must be constrained."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Any valid artifact signature proves an approved release.",
+ "exercises": [
+  {
+   "id": "release-trust-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A deployment gate lets in any validly signed artifact. What should it require instead, for daily releases and for a freeze on one reviewed build?",
+   "a": "For daily releases, the identity of your own release workflow, with the expected source. For a freeze, the digest of the reviewed artifact.",
+   "why": "A valid signature or a shared build service says too little. A digest names one exact file.",
+   "see": "Two signed releases arrive at the gate. The round says which one is wanted. Change what the gate accepts, then watch which releases reach production."
+  },
+  {
+   "id": "release-trust-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can bad software pass a gate that checks only the signer, or only the claimed source?",
+   "a": "With only the signer, unreviewed code built by your own workflow passes. With only a source claim, a stranger can write any source.",
+   "why": "The signer and the source must be checked together.",
+   "see": "The round fixes what the gate checks. Change who built the suspicious release and which code went into it, then watch whether it passes the gate and reaches production."
+  },
+  {
+   "id": "release-trust-choose",
+   "type": "mcq",
+   "q": "An artifact has a valid signature. The signing certificate names a job on the hosted build service your company uses. What still has to be checked?",
+   "options": [
+    "Nothing more, since that service is one your company chose",
+    "That the certificate has not expired since the day it signed",
+    "That the repository, workflow and environment are the expected ones",
+    "That the file name and version number match the release notes"
+   ],
+   "answer": 2,
+   "why": "The service signs for every job of every customer. Only the specific identity says it was your approved release job."
+  },
+  {
+   "id": "release-trust-explain",
+   "type": "qa",
+   "q": "Why keep an inventory of deployed components, and not only the dependency file in the source repository?",
+   "a": "It shows which running releases really contain an affected component and version.",
+   "why": "What is running can differ from what the source currently lists."
+  },
+  {
+   "id": "release-trust-review",
+   "type": "find_error",
+   "q": "A team describes its build setup. Which step is unsafe?",
+   "steps": [
+    "Pull requests from outsiders are built in a job without release secrets.",
+    "Only the release workflow of our repository may request the signing identity.",
+    "The deploy gate accepts any job that the shared build service vouches for.",
+    "Package versions are reviewed and locked before a release."
+   ],
+   "wrong": 2,
+   "why": "The shared service vouches for many unrelated jobs. The gate must constrain the repository, workflow and environment."
+  },
+  {
+   "id": "release-trust-package",
+   "type": "mcq",
+   "q": "Your build uses a private package. Someone publishes a public package with the same name and a higher version. What protects the build best?",
+   "options": [
+    "A rule that fixes which registry provides that name, with locked versions",
+    "A rule that always takes the newest version, so that fixes arrive quickly",
+    "A check that every downloaded package carries some valid signature",
+    "A review of the dependency file after each release has been deployed"
+   ],
+   "answer": 0,
+   "why": "An explicit registry rule and locked versions stop the build from choosing the look-alike. A signature from its own author would still be valid."
+  }
+ ]
 }

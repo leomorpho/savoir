@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "Blocking cross-origin reads blocks cross-origin actions.",
-  "animation_todo": "Show a browser with a session-cookie jar, an unrelated page and an account server. Toggle automatic cookie attachment, request-forgery checks and response-reading permission. Requests can reach the server without readable responses; the action gate shows which changes actually execute.",
-  "exercises": [
-    {
-      "id": "browser-ambient-authority-choose",
-      "type": "mcq",
-      "q": "A cross-origin form submits a state-changing request with a session cookie. The other site cannot read the response. Is the action necessarily blocked?",
-      "options": [
-        "Yes, cookies never accompany forms",
-        "Yes, unreadable responses imply no action",
-        "No, response-reading restrictions do not necessarily prevent processing"
-      ],
-      "answer": 2,
-      "why": "Sending a request and reading its result are different browser decisions."
-    },
-    {
-      "id": "browser-ambient-authority-explain",
-      "type": "qa",
-      "q": "Why must a safe navigation method avoid changing account settings?",
-      "a": "Some cross-site navigations can carry cookies. State changes need explicit request-forgery protection rather than reliance on navigation alone.",
-      "why": "Automatic credential attachment means a navigation is not evidence of a deliberate account change."
-    },
-    {
-      "id": "browser-ambient-authority-review",
-      "type": "find_error",
-      "q": "Which browser-security conclusion is wrong?",
-      "steps": [
-        "Protect state-changing endpoints",
-        "Restrict framing of sensitive pages",
-        "Treat a strict response-reading policy as sufficient request-forgery protection"
-      ],
-      "wrong": 2,
-      "why": "The server may process a request whose response the initiating site cannot read."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Blocking cross-origin reads blocks cross-origin actions.",
+ "exercises": [
+  {
+   "id": "browser-ambient-authority-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A signed-in bank customer pays a shop while another site submits a transfer in their name. The browser sends the cookie with both. What should the bank ask for so only the shop payment happens?",
+   "a": "The login cookie plus a secret token that only the bank’s own page holds.",
+   "why": "The other site can cause the cookie to be sent, but it cannot read the token.",
+   "see": "Two forms reach a bank. Choose what the bank asks for before it moves a coin. Watch the shop payment and the other site’s transfer. Press the play button to follow each step in the diagram above."
+  },
+  {
+   "id": "browser-ambient-authority-audit",
+   "type": "qa",
+   "task": "audit",
+   "q": "Another site could not read the bank’s reply, yet its transfer went through. What did the bank rely on?",
+   "a": "It accepted the cookie and only hid the reply from the other site.",
+   "why": "Hiding a reply happens after the bank has already acted.",
+   "see": "Two forms reach a bank. Switch what the bank asks for and see which coins move and which replies are hidden. Press the play button to follow each step in the diagram above."
+  },
+  {
+   "id": "browser-ambient-authority-choose",
+   "type": "mcq",
+   "q": "Another site submits a form to your bank. Your browser adds your cookie, and the site cannot read the reply. What can happen?",
+   "options": [
+    "Nothing, because an unread reply cancels the request",
+    "The transfer happens, though the site sees no result",
+    "Nothing, because cookies never travel with forms",
+    "The transfer happens only if the reply is read"
+   ],
+   "answer": 1,
+   "why": "Sending a request and reading its result are separate browser decisions."
+  },
+  {
+   "id": "browser-ambient-authority-explain",
+   "type": "qa",
+   "q": "Why must a safe navigation method avoid changing account settings?",
+   "a": "Some cross-site navigations can carry cookies. State changes need explicit request-forgery protection rather than reliance on navigation alone.",
+   "why": "Automatic credential attachment means a navigation is not evidence of a deliberate account change."
+  },
+  {
+   "id": "browser-ambient-authority-review",
+   "type": "find_error",
+   "q": "A team reviews its account settings page. Which step is wrong?",
+   "steps": [
+    "Require a page token for every change.",
+    "Limit which sites may frame the page.",
+    "Treat hidden replies as enough to stop forged changes.",
+    "Keep plain page visits free of changes."
+   ],
+   "wrong": 2,
+   "why": "The server can act on a request whose reply the other site never sees."
+  },
+  {
+   "id": "browser-ambient-authority-apply",
+   "type": "mcq",
+   "q": "A link in an email opens an address that deletes a project as soon as it loads. What is the best fix?",
+   "options": [
+    "Keep the address but make it long and hard to guess",
+    "Keep the address but hide the reply from other sites",
+    "Require a protected form submission to delete",
+    "Keep the address but require an encrypted connection"
+   ],
+   "answer": 2,
+   "why": "A page visit should not change anything. The change needs a deliberate, protected request."
+  }
+ ]
 }

@@ -2,7 +2,13 @@
 
 **Collect less sensitive data and control every copy's lifetime.** Data never collected cannot be exposed by a later storage failure. Define a purpose, owner and retention period before collecting it.
 
-## The boundary
+## A name can come back
+
+Watch what the analyst can learn from a coded visit when a second file arrives.
+
+![Choose which other file reaches the analyst. A matching code links the visit to a named person.](lab:example)
+
+The code replaces the name. Anyone who can still make the link needs to be included in the access review.
 
 Removing direct names does not guarantee anonymity. If extra information can reconnect records to a person, the linkage remains sensitive. Tokenisation replaces a value with a substitute whose mapping is kept separately; encryption protects a value with a key. Both still require controls on recovery authority and usage.
 

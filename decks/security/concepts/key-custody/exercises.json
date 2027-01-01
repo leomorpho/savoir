@@ -1,38 +1,69 @@
 {
-  "format": "text/1",
-  "mistake": "Encrypting a database protects it even when every reader can obtain its keys.",
-  "animation_todo": "Show a payload locked by a data key, that key inside a wrapping-key vault, and readers with separate storage and unwrap badges. Toggle each badge and key version. Ciphertext access alone reveals nothing; combined access recovers the payload, while rotation leaves old records tied to their versions.",
-  "exercises": [
-    {
-      "id": "key-custody-choose",
-      "type": "mcq",
-      "q": "Who can recover encrypted records if the same identity can read ciphertext and request every unwrap operation?",
-      "options": [
-        "Nobody, because the database is encrypted",
-        "That identity, so its authority remains part of the security boundary",
-        "Only the database vendor"
-      ],
-      "answer": 1,
-      "why": "Key-service access is recovery authority."
-    },
-    {
-      "id": "key-custody-explain",
-      "type": "qa",
-      "q": "What is protected by the higher-level key in envelope encryption?",
-      "a": "The data key. The data key protects the bulk payload; the higher-level key need not process the entire payload.",
-      "why": "Separating bulk encryption from key protection permits distinct custody and access policies."
-    },
-    {
-      "id": "key-custody-review",
-      "type": "find_error",
-      "q": "Find the rotation mistake.",
-      "steps": [
-        "Switch and verify consumers during overlap",
-        "Leave the old secret valid indefinitely to avoid checking migration completion",
-        "Introduce a replacement secret"
-      ],
-      "wrong": 1,
-      "why": "Overlap is temporary; finish by revoking the obsolete authority."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Encrypting a database protects it even when every reader can obtain its keys.",
+ "exercises": [
+  {
+   "id": "key-custody-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A job must copy encrypted backups but must never see the contents. Which rights should it keep?",
+   "a": "Allow the job to read encrypted records and deny access to the key service.",
+   "why": "It can move the stored bytes without permission to recover the data key.",
+   "see": "A storage shelf holds a locked page. Choose access for a backup job. The page can reach the job still locked, open for reading, or stay on the shelf."
+  },
+  {
+   "id": "key-custody-break",
+   "type": "qa",
+   "task": "break",
+   "q": "An approved restore job has one of two permissions. What else does it need to read the backup?",
+   "a": "It needs both the encrypted record and permission to use its key. Grant only the missing right.",
+   "why": "Neither the key service alone nor storage alone supplies the readable record.",
+   "see": "A job has access to either the stored record or the key service already. Pick the missing permission. Watch the locked page and whether the job can open it."
+  },
+  {
+   "id": "key-custody-choose",
+   "type": "mcq",
+   "q": "One identity may read every encrypted record and use the key service for each. Which boundary still matters for confidentiality?",
+   "options": [
+    "Only access to the physical storage media",
+    "Only the location of the wrapping keys",
+    "Only membership in the database admin group",
+    "Control of the identity with both permissions"
+   ],
+   "answer": 3,
+   "why": "That identity can recover readable records through its approved operations, even if higher-level keys stay inside a separate service."
+  },
+  {
+   "id": "key-custody-explain",
+   "type": "qa",
+   "q": "What is protected by the higher-level key in envelope encryption?",
+   "a": "The data key. The data key protects the bulk payload; the higher-level key need not process the entire payload.",
+   "why": "Separating bulk encryption from key protection permits distinct custody and access policies."
+  },
+  {
+   "id": "key-custody-review",
+   "type": "find_error",
+   "q": "A service changes its access secret. Find the mistake.",
+   "steps": [
+    "Make the replacement available during a short overlap.",
+    "Move clients and verify they use the replacement.",
+    "Keep the old value valid indefinitely for possible rollbacks."
+   ],
+   "wrong": 2,
+   "why": "A temporary overlap supports switching clients. Leaving the old value valid keeps unnecessary access alive."
+  },
+  {
+   "id": "key-custody-case",
+   "type": "mcq",
+   "q": "New records use a different wrapping key. What must be checked before retiring the previous one?",
+   "options": [
+    "Whether any retained data keys still require it",
+    "Whether new records use the latest label",
+    "Whether the new key is held in the same region",
+    "Whether clients restarted after the switch"
+   ],
+   "answer": 0,
+   "why": "Older records may still need the previous key. Verify recovery of retained records after migration."
+  }
+ ]
 }

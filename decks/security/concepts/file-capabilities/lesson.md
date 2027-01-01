@@ -1,13 +1,19 @@
 # File capabilities
 
-**Bind file operations to the resource actually opened, not to an earlier name check.** Directory entries and symbolic links can change between checking a path and using it.
+**Bind file operations to the file actually opened, not to an earlier check of its name.** Folder entries and links can change in between.
 
-## The boundary
+## Which file does the name mean now?
 
-Joining strings and checking a prefix proves little about what the operating system will resolve. Path separators, normalisation, links and concurrent changes all affect the resulting object. Prefer maintained directory-scoped APIs that enforce containment during resolution, with guarantees suited to the operation and platform.
+A worker may read a public report. While it works, somebody makes the same name point to a private file.
+
+![Choose how the worker reads. The name can be pointed elsewhere between the check and the read.](lab:example)
+
+A name is looked up again each time it is used. An open file stays the same object, whatever the name points to later.
+
+Joining strings and comparing a prefix proves little about what the system will open. Separators, links and concurrent changes all affect the result. Prefer maintained folder-scoped operations that enforce containment while opening, with guarantees that fit the platform.
 
 ## Apply it
 
-Once a file is open, check relevant properties on the handle and perform the operation through that handle. This avoids silently switching to a different named object between validation and use. Some operations still need specialised atomic APIs; do not pretend a handle solves every filesystem race.
+Once a file is open, check it through its **handle**, the reference to that open file, and work through the same handle. Some operations need their own atomic calls, since a handle does not solve every file race.
 
-Apply least privilege to the worker and choose a dedicated storage root. Define policies for links, file types, overwrites and permissions. Correct containment limits reachable files; it does not decide whether a caller is authorised to read an in-root file.
+Give the worker least privilege and its own storage folder. Set rules for links, file types and overwrites. Containment limits which files can be reached; it does not decide whether this caller may read one of them.

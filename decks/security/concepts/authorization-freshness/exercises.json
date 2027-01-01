@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "A once-correct cached permission remains correct for new content.",
-  "animation_todo": "Place membership snapshots and documents on a shared timeline. Remove one viewer, then publish a document. Change cache age and minimum policy version. A stale allow exposes the new document unless the version gate waits for a sufficiently fresh decision.",
-  "exercises": [
-    {
-      "id": "authorization-freshness-choose",
-      "type": "mcq",
-      "q": "A removed folder member can read a document created after removal because the app cached an allow. What failed?",
-      "options": [
-        "The permission decision was too old for the content",
-        "The document ID was not random enough",
-        "The role names were too short"
-      ],
-      "answer": 0,
-      "why": "A formerly correct allow can be wrong after membership changes."
-    },
-    {
-      "id": "authorization-freshness-explain",
-      "type": "qa",
-      "q": "What does a minimum permission-version requirement on new content accomplish?",
-      "a": "It prevents an older permission snapshot from authorising access to that content.",
-      "why": "New content must not be protected using membership information from before a relevant revocation."
-    },
-    {
-      "id": "authorization-freshness-review",
-      "type": "find_error",
-      "q": "Find the policy-cache mistake.",
-      "steps": [
-        "Cache decisions for performance",
-        "Treat cached allow decisions as valid indefinitely because the user previously had access",
-        "Identify which relationships permit access"
-      ],
-      "wrong": 1,
-      "why": "Revocation requires a freshness and invalidation contract."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A once-correct cached permission remains correct for new content.",
+ "exercises": [
+  {
+   "id": "authorization-freshness-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Membership changes between a saved access decision and publication of a new page. What decision should govern that page?",
+   "a": "Use one that includes the membership change, whether the person joined or left.",
+   "why": "A saved refusal can block a new member. A saved approval can leak content to someone who left.",
+   "see": "A clock advances while a reader joins or leaves a folder. Use the saved decision or check again. A new page either moves to the reader or stays locked."
+  },
+  {
+   "id": "authorization-freshness-audit",
+   "type": "qa",
+   "task": "audit",
+   "q": "A folder member leaves before a document is published but still sees it. A new member has the opposite problem. How could the same design cause both?",
+   "a": "It reused decisions made before the membership changes.",
+   "why": "Saved decisions can be out of date in either direction.",
+   "see": "The membership label changes first. A new page appears next. Compare a decision saved before the change with one that includes it and see who gets the page."
+  },
+  {
+   "id": "authorization-freshness-choose",
+   "type": "mcq",
+   "q": "A saved approval lasts five minutes. A reader leaves a folder a minute later. Which condition protects a document added just after removal?",
+   "options": [
+    "The decision includes the removal",
+    "The approval has time left to run",
+    "The reader signs in again first",
+    "The document has a new identifier"
+   ],
+   "answer": 0,
+   "why": "The permission check must reflect the removal. A new login or identifier does not update an old approval."
+  },
+  {
+   "id": "authorization-freshness-explain",
+   "type": "qa",
+   "q": "What does a minimum permission-version requirement on new content accomplish?",
+   "a": "It prevents an older permission snapshot from authorising access to that content.",
+   "why": "New content must not be protected using membership information from before a relevant revocation."
+  },
+  {
+   "id": "authorization-freshness-review",
+   "type": "find_error",
+   "q": "A new folder member cannot read a new document. Where did the decision go wrong?",
+   "steps": [
+    "At noon the app saves a refusal for Jo.",
+    "At 12:01 Jo becomes a member.",
+    "At 12:02 the app publishes a document for all current members.",
+    "At 12:03 the app treats the noon refusal as proof that Jo is outside the folder."
+   ],
+   "wrong": 3,
+   "why": "A refusal also goes stale. The membership change came after the cached decision."
+  },
+  {
+   "id": "authorization-freshness-apply",
+   "type": "mcq",
+   "q": "A new file requires permission version 12. A nearby copy has reached version 11 and says yes. What should the app do if it cannot check version 12 or later yet?",
+   "options": [
+    "Serve the file if the approval is recent",
+    "Use the approval for a preview only",
+    "Hold the file until a suitable check succeeds",
+    "Ask the reader to sign in and use version 11"
+   ],
+   "answer": 2,
+   "why": "The missing change might end access. Even part of the new file needs a decision that meets its version requirement."
+  }
+ ]
 }

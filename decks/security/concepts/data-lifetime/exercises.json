@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "Replacing names makes retained records anonymous.",
-  "animation_todo": "Show personal records branching into a primary store, logs, derived tables and backups. Trigger deletion, backup expiry and restore in different orders. Restored copies reappear unless deletion records are reapplied before access opens.",
-  "exercises": [
-    {
-      "id": "data-lifetime-choose",
-      "type": "mcq",
-      "q": "A dataset replaces names with codes, but another table maps codes back to people. What follows?",
-      "options": [
-        "The linkage and records still need protection",
-        "The mapping can be published safely",
-        "The dataset is necessarily anonymous"
-      ],
-      "answer": 0,
-      "why": "Reidentification remains possible through the mapping."
-    },
-    {
-      "id": "data-lifetime-explain",
-      "type": "qa",
-      "q": "Why keep deletion records outside the backup being restored?",
-      "a": "They let the restore process reapply later deletions before making old data available again.",
-      "why": "A restored snapshot predates later deletion requests, so restoration needs newer lifecycle information."
-    },
-    {
-      "id": "data-lifetime-review",
-      "type": "find_error",
-      "q": "Which retention plan assumption is wrong?",
-      "steps": [
-        "Assume deleting the primary row removes all retained copies",
-        "Track copies in logs and derived stores",
-        "Define backup expiry and restore handling"
-      ],
-      "wrong": 0,
-      "why": "Secondary stores and backups have their own lifetimes and restoration paths."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Replacing names makes retained records anonymous.",
+ "exercises": [
+  {
+   "id": "data-lifetime-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "An analyst needs coded visits but no names. Which other list could they receive without directly naming visitors by code?",
+   "a": "A list using unrelated codes with no matching entries in this example. Keep the matching name list separate.",
+   "why": "The visit code acts as a link when the analyst also has a name against that code.",
+   "see": "A coded visit arrives on the left. Send a second list from one of two offices. A line appears when a code on the right names the visitor."
+  },
+  {
+   "id": "data-lifetime-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A coded visit is missing the patient’s name. What would make the name recoverable by a direct lookup?",
+   "a": "A list matching the code on the visit to a name.",
+   "why": "Matching the same identifier joins the files even though neither one alone shows the named visit.",
+   "see": "The visit carries one code. Give the analyst a list with that code or an unrelated code and watch whether the name can be linked to the visit."
+  },
+  {
+   "id": "data-lifetime-choose",
+   "type": "mcq",
+   "q": "A team replaces customer names with codes. A support tool can recover the names. How should the team treat the export?",
+   "options": [
+    "Allow access wherever names are hidden",
+    "Protect both the export and the lookup route",
+    "Apply retention limits only to the name list",
+    "Allow reuse after changing the code length"
+   ],
+   "answer": 1,
+   "why": "Anyone with access to both parts can reconnect these records. The absence of a name in the export is insufficient."
+  },
+  {
+   "id": "data-lifetime-explain",
+   "type": "qa",
+   "q": "Why keep deletion records outside the backup being restored?",
+   "a": "They let the restore process reapply later deletions before making old data available again.",
+   "why": "A restored snapshot predates later deletion requests, so restoration needs newer lifecycle information."
+  },
+  {
+   "id": "data-lifetime-review",
+   "type": "find_error",
+   "q": "A customer requests deletion. Where does this plan go wrong?",
+   "steps": [
+    "The team removes the live row and its search entry.",
+    "It records the deletion outside its backups.",
+    "It opens restored data to users before applying the deletion list.",
+    "It expires old backup files on schedule."
+   ],
+   "wrong": 2,
+   "why": "The restored copy may predate the request. Reapply deletions before letting anyone use it."
+  },
+  {
+   "id": "data-lifetime-case",
+   "type": "mcq",
+   "q": "An app needs a count of completed orders. Which logging policy avoids retaining customer email addresses in the first place?",
+   "options": [
+    "Mask email addresses when displaying logs",
+    "Encrypt the full order before logging it",
+    "Replace each email with a reversible code",
+    "Log only an order-completed event"
+   ],
+   "answer": 3,
+   "why": "A count needs the event alone. A display filter, encryption or reversible code still leaves data to manage."
+  }
+ ]
 }

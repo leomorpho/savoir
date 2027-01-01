@@ -1,13 +1,19 @@
 # Tenant authority
 
-**Authorise the caller's action on the specific resource.** Knowing who signed in is authentication. Deciding whether that identity may read this order or edit this field is authorisation.
+**Check what the caller may do with this particular record.** Authentication tells you who signed in. Authorisation decides whether that person can read an invoice or edit a field.
 
-## The boundary
+## Whose rights count?
 
-Never trust a request's tenant identifier or role field as proof of authority. Derive scope from trusted identity and policy. Use allowlisted update fields so profile edits cannot overwrite internal privileges. A privileged helper must check the caller's rights before using its own broader rights; otherwise it lends its authority to the wrong caller.
+A tenant is a customer whose data a service keeps separate from other customers. Oak and Elm share a billing service. Its clerk can read both invoices. Watch which owner field the rule compares for a reader who works only for Oak.
 
-## Apply it
+![Change whose rights are compared with each invoice’s owner. Matching rows move into the response.](lab:export)
 
-In pooled storage, enforce tenant scope below ordinary handler code where possible, such as with tenant-scoped credentials or database policies. Verify every entry point, including background jobs and exports.
+The clerk needs broad access to do its work. It must still check the caller’s rights on every invoice it releases.
 
-Dedicated tenant resources offer stronger separation at greater cost and operational effort. A hybrid can dedicate resources to some tenants and pool others. Neither layout eliminates authorisation checks: isolation boundaries and caller permissions solve related but different problems.
+## Where to check
+
+Get the caller’s tenant and permissions from trusted identity and policy records. A tenant name in a request is just a claim. List which fields a user may change so a profile edit cannot grant a new role.
+
+In shared storage, use tenant-specific credentials or database rules where possible. Check every route to the data, including background jobs and exports.
+
+Giving each tenant separate storage can improve isolation at extra cost. Some systems use both layouts. Even a dedicated store still needs rules about who may edit or read each record.

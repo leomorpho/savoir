@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "Any allow overrides a restriction.",
-  "animation_todo": "Move a request ticket through a grant gate, boundary gate and prohibition gate. Toggle each matching rule. A grant alone opens only its gate; an explicit prohibition stops the ticket despite other open gates.",
-  "exercises": [
-    {
-      "id": "permission-ceilings-choose",
-      "type": "mcq",
-      "q": "A service has a grant to delete an archive, but an applicable explicit-deny rule forbids deletion. This system gives deny precedence. What changes the outcome?",
-      "options": [
-        "Remove or narrow the matching prohibition through its owner",
-        "Attach the grant first",
-        "Add a second grant"
-      ],
-      "answer": 0,
-      "why": "A grant cannot cancel an explicit prohibition."
-    },
-    {
-      "id": "permission-ceilings-explain",
-      "type": "qa",
-      "q": "A boundary permits reads and writes. The identity has only a read grant. Does the boundary grant writes?",
-      "a": "No. It limits possible grants; it does not supply the missing write grant.",
-      "why": "A ceiling constrains a grant; confusing the two can silently expand the intended authority."
-    },
-    {
-      "id": "permission-ceilings-review",
-      "type": "find_error",
-      "q": "Review this access investigation. Which step is wrong?",
-      "steps": [
-        "Add an unrestricted grant to override the prohibition",
-        "Identify caller, action and resource",
-        "Find the matching explicit prohibition"
-      ],
-      "wrong": 0,
-      "why": "The prohibition itself must be addressed under the documented evaluation rules."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Any allow overrides a restriction.",
+ "exercises": [
+  {
+   "id": "permission-ceilings-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A delete is refused. A grant allows it, but a deny rule that takes priority forbids it. What is the smallest change that lets it through?",
+   "a": "Narrow the deny rule so that it no longer matches this delete. Adding grants changes nothing.",
+   "why": "A matching deny wins over any grant, and other rules need no change.",
+   "see": "A delete request faces three gates: grant, limit and deny rule. Each round says what is in the way. Choose the number of grants and whether to narrow the deny rule. The gates open or stay shut and the request walks as far as it can."
+  },
+  {
+   "id": "permission-ceilings-cap",
+   "type": "qa",
+   "task": "cap",
+   "q": "An identity has no grant for writing. Its permission limit includes both reading and writing. Can it write?",
+   "a": "No. A limit only caps what grants give. A grant for writing is still needed.",
+   "why": "A ceiling never supplies the permission itself.",
+   "see": "A write request faces a grant gate and a limit gate. No deny rule matches. Choose whether a grant allows writing and what the limit includes. The request passes only when both gates open."
+  },
+  {
+   "id": "permission-ceilings-choose",
+   "type": "mcq",
+   "q": "A service has a grant to delete an archive. An organisation-wide deny rule, which takes priority, forbids it. The team must be able to delete. What works?",
+   "options": [
+    "Ask the rule's owner to narrow it for this case",
+    "Give the service a second, broader delete grant",
+    "Raise the service's permission limit to allow all",
+    "Attach the delete grant to the archive as well"
+   ],
+   "answer": 0,
+   "why": "Only a change to the matching deny rule helps. Grants on either side and a wider limit all stay below it."
+  },
+  {
+   "id": "permission-ceilings-explain",
+   "type": "qa",
+   "q": "A team raises an identity's permission limit from read-only to read and write. The identity has one grant, for reading. A write still fails. Why?",
+   "a": "The limit only says what grants may give at most. No grant gives writing.",
+   "why": "Reading a ceiling as a grant leads people to expect access that was never given."
+  },
+  {
+   "id": "permission-ceilings-review",
+   "type": "find_error",
+   "q": "A team investigates why a nightly job cannot delete old files. Which step is wrong?",
+   "steps": [
+    "The job's identity has a grant to delete those files.",
+    "An organisation rule denies deleting in that storage, and deny takes priority.",
+    "So we add a second grant on the files themselves, which will outweigh the deny.",
+    "The log shows which rule refused the job."
+   ],
+   "wrong": 2,
+   "why": "Grants do not add up against a matching deny. The deny rule itself has to change, through its owner."
+  },
+  {
+   "id": "permission-ceilings-access",
+   "type": "mcq",
+   "q": "A service is refused when it writes to a report folder. No deny rule matches and the permission limit includes writing. What should the team do first?",
+   "options": [
+    "Add a grant for writing to that folder",
+    "Raise the permission limit to every action",
+    "Remove the organisation's deny rules",
+    "Give the service an administrator role"
+   ],
+   "answer": 0,
+   "why": "Without a matching deny and inside the limit, what is missing is the grant. The narrow grant fixes it; the others widen access for no reason."
+  }
+ ]
 }

@@ -1,13 +1,19 @@
 # Outbound boundary
 
-**A server fetching a user-selected URL lends its network reach to that request.** Internal services and platform identity endpoints may trust that reach. Treat outbound connections as an authority boundary.
+**A server fetching a user's link uses its own network access for them.** Check every destination it connects to, including each new one it is sent to.
 
-## The boundary
+## Two links that moved
 
-Prefer an allowlist of destinations required by the feature, along with restricted schemes, ports and methods. Enforce egress policy outside the application too. If the feature must fetch arbitrary public destinations, use a dedicated fetch service with no internal reach or workload secrets.
+A preview server fetches two public links, and both sites answer "I moved" (a redirect). Watch where the server is willing to go next.
 
-## Apply it
+![Choose what the server does with a new address. Watch which pages reach the user.](lab:fetch)
 
-Checking a hostname once is insufficient if the eventual connection uses a different resolution or follows an unchecked redirect. Apply the destination policy to the actual connection and every redirect. A maintained networking component should handle connection details while preserving certificate and hostname verification.
+A check on the first link says nothing about the second stop. Checking each stop keeps useful moves working.
 
-Also bound response sizes, decompressed output, time and redirects. Destination safety does not imply resource safety. Log approved request metadata without recording credentials or sensitive URL parameters.
+## In a real service
+
+- Prefer a list of allowed destinations, schemes and ports.
+- Apply the rule to the address actually connected to. A name can resolve differently later.
+- Block private addresses in the network too, outside the application code.
+- A fetcher for any public page belongs on a separate machine with no internal access or secrets.
+- Limit response size, time and number of redirects.

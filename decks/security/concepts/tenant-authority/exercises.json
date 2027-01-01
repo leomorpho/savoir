@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "Being logged in authorises any object reachable by ID.",
-  "animation_todo": "Show two tenants’ invoice cabinets and a helper holding a master key. Change the caller identity, requested invoice and object-check setting. With the check enabled the helper opens only permitted drawers; an unchecked request exposes the other tenant’s invoice.",
-  "exercises": [
-    {
-      "id": "tenant-authority-choose",
-      "type": "mcq",
-      "q": "A signed-in user requests an invoice belonging to another tenant. What decides whether it may be returned?",
-      "options": [
-        "Whether the invoice ID exists",
-        "Whether the caller may read that particular invoice",
-        "Whether the request passed the edge firewall"
-      ],
-      "answer": 1,
-      "why": "Authentication and network filtering do not grant object access."
-    },
-    {
-      "id": "tenant-authority-explain",
-      "type": "qa",
-      "q": "Why use an allowlist of editable profile fields?",
-      "a": "A caller must not turn input fields into authority to modify internal properties such as roles or tenant ownership.",
-      "why": "Input controls must preserve the distinction between ordinary user data and server-owned security state."
-    },
-    {
-      "id": "tenant-authority-review",
-      "type": "find_error",
-      "q": "Which helper-service step is unsafe?",
-      "steps": [
-        "Accept a caller-chosen resource identifier",
-        "Use administrator authority without checking the caller against that resource",
-        "Authenticate the caller"
-      ],
-      "wrong": 1,
-      "why": "The helper must not lend its own privileges to an unauthorised caller."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Being logged in authorises any object reachable by ID.",
+ "exercises": [
+  {
+   "id": "tenant-authority-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A clerk can read invoices for two customers. A reader may see only their own customer’s invoice. How should the clerk handle a request for both?",
+   "a": "Check the reader’s right to each invoice and return only the one they may see.",
+   "why": "The clerk’s ability to fetch a page says nothing about the reader’s authority to receive it.",
+   "see": "Two invoice rows carry an owner, Oak or Elm. Pick whose rights are compared with that owner, or hold both rows. Matching rows move into the response sent to the reader."
+  },
+  {
+   "id": "tenant-authority-audit",
+   "type": "qa",
+   "task": "audit",
+   "q": "A reader with access to one customer finds both customers’ invoices in an export. The clerk can read both. Which permission check could explain the extra page?",
+   "a": "The export used the clerk’s rights instead of the reader’s rights.",
+   "why": "The clerk serves both customers, so both invoices satisfy a check against the clerk alone.",
+   "see": "The reader and the clerk have different team lists. Switch which list is compared with each invoice owner. A red row in the response belongs to the other customer."
+  },
+  {
+   "id": "tenant-authority-choose",
+   "type": "mcq",
+   "q": "A signed-in support agent requests an invoice outside their usual tenant. What decides whether the service may return it?",
+   "options": [
+    "The tenant name supplied on the request",
+    "The agent’s read permission for this invoice",
+    "The billing service’s permission to fetch it",
+    "The agent’s permission to open the invoice screen"
+   ],
+   "answer": 1,
+   "why": "Access to a screen or service is broader than access to one invoice. The tenant named in a request is not proof of permission."
+  },
+  {
+   "id": "tenant-authority-explain",
+   "type": "qa",
+   "q": "Why use an allowlist of editable profile fields?",
+   "a": "A caller must not turn input fields into authority to modify internal properties such as roles or tenant ownership.",
+   "why": "Input controls must preserve the distinction between ordinary user data and server-owned security state."
+  },
+  {
+   "id": "tenant-authority-review",
+   "type": "find_error",
+   "q": "An export returns another tenant’s records. Which step crossed the permission boundary?",
+   "steps": [
+    "A clerk verifies that Lee signed in.",
+    "Lee asks for a list of invoices by ID.",
+    "The clerk includes each invoice its own account can read.",
+    "The clerk records the IDs it returned."
+   ],
+   "wrong": 2,
+   "why": "The clerk must check which of those invoices Lee may read. A log records the decision after it happens."
+  },
+  {
+   "id": "tenant-authority-apply",
+   "type": "mcq",
+   "q": "A team moves each tenant to a separate database. Within a tenant, some staff may read invoices but cannot issue refunds. Which check is still needed?",
+   "options": [
+    "Check the database belongs to the tenant",
+    "Check the invoice is in the tenant’s database",
+    "Check the employee can open this invoice",
+    "Check the employee may refund this invoice"
+   ],
+   "answer": 3,
+   "why": "Storage separates customers. A refund is a distinct action that needs its own permission."
+  }
+ ]
 }

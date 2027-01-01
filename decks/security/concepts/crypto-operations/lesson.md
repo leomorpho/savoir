@@ -2,7 +2,13 @@
 
 **Use maintained cryptographic libraries and plan upgrades across stored formats and clients.** Inventory where cryptography is used, who owns the keys, which versions appear in stored records, and which clients must interoperate.
 
-## The boundary
+## Can the reader open both?
+
+A new writer has started, but the archive still holds old records. Watch where each page stops.
+
+![Choose the formats a reader supports. Each record’s tag needs a socket of the same shape before its content can be read.](lab:example)
+
+Check that readers handle both formats before switching writers. Retire the old reader support only when the remaining records and recovery plan allow it.
 
 Keep algorithm selection and protocol negotiation inside established implementations. Versioned formats, migration tooling, tests and rollback plans make an upgrade possible. A configuration switch alone does not teach old readers how to decode a new format or recover old data.
 

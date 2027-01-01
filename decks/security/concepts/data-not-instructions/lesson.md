@@ -1,13 +1,18 @@
-# Data not instructions
+# Data and instructions
 
-**Keep untrusted values separate from the instructions an interpreter executes.** A parameterised query fixes the query structure and supplies values separately. Joining user text into query source discards that boundary.
+**Keep user values separate from instructions.** An interpreter follows instructions written in its own language. A word that is ordinary text in one place can be an order in another.
 
-## The boundary
+## One poster
 
-The same distinction applies to templates: trusted templates receive untrusted data as variables. Compiling user text as a template gives it the authority of template source. Escaping output afterwards cannot undo server-side interpretation that already happened.
+Imagine a printer that reads one line: a command, a copy count and a box for the title. Watch what happens to the title “Two copies”.
 
-## Apply it
+![Paste the title among the orders, put it in its box or leave it out. Watch the copy count change and what gets printed.](lab:printer)
 
-Browser output also has contexts. HTML text, an attribute, a URL and script source obey different rules. Use a maintained context-aware template system, avoid injecting data into executable contexts, and validate permitted URL schemes separately from encoding.
+Only the title box preserves both the title and the original job.
 
-Some object-serialization formats reconstruct executable objects. Do not load them from untrusted sources. Choose a data-only format with schema validation, size limits and explicitly permitted types. A parser being part of the standard library does not make all of its inputs safe.
+## Where the distinction matters
+
+- **Queries.** Write a fixed query and supply values separately as parameters. A search term belongs in a parameter.
+- **Templates.** Put user text in a variable. Compiling it as template source lets the engine interpret it. Escaping the output afterwards comes too late.
+- **Browser output.** HTML text, attributes, URLs and scripts have different rules. Use a maintained template system that handles each context. Keep user data out of executable source. Check allowed URL schemes separately.
+- **Stored objects.** Some formats can rebuild objects that run code. For untrusted input, use a data-only format, specify the allowed types and check the structure and size.

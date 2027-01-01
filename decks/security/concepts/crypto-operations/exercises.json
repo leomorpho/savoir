@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "Choosing a sound algorithm completes cryptographic engineering.",
-  "animation_todo": "Show old and new record formats moving toward readers with different supported versions, alongside a server certificate chain. Change migration order, reader upgrades and missing intermediates. Compatible readers open records; fresh strict clients stop at incomplete certificate chains.",
-  "exercises": [
-    {
-      "id": "crypto-operations-choose",
-      "type": "mcq",
-      "q": "A server works in a browser but fails in fresh strict clients because the chain is incomplete. What is the appropriate fix?",
-      "options": [
-        "Deploy the required intermediate chain and retest real clients",
-        "Assume browser success proves correct configuration",
-        "Disable verification in strict clients"
-      ],
-      "answer": 0,
-      "why": "Browser caches can mask an incomplete chain."
-    },
-    {
-      "id": "crypto-operations-explain",
-      "type": "qa",
-      "q": "Why does algorithm configuration alone not establish upgrade readiness?",
-      "a": "Stored formats, old keys, readers and protocol peers need a compatible migration and tested rollback plan.",
-      "why": "Changing a setting does not migrate existing records or upgrade independent clients."
-    },
-    {
-      "id": "crypto-operations-review",
-      "type": "find_error",
-      "q": "Which certificate-monitoring claim is wrong?",
-      "steps": [
-        "Assume public transparency records prevent all unauthorised issuance",
-        "Track expiry and renewal",
-        "Monitor public issuance records"
-      ],
-      "wrong": 0,
-      "why": "Monitoring provides visibility and detection, not an issuance veto."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "Choosing a sound algorithm completes cryptographic engineering.",
+ "exercises": [
+  {
+   "id": "crypto-operations-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A writer has started producing new records while old records remain. Which formats should readers support during the overlap?",
+   "a": "Both formats, with all required keys available.",
+   "why": "Old data stays in its original format until it is migrated. Fresh data may already require the new reader.",
+   "see": "An old and a new record, each with its own version tag, approach a reader. Choose the supported formats and watch which tags fit a socket and whose content becomes ordered lines."
+  },
+  {
+   "id": "crypto-operations-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a release pass tests on current records yet fail to read an older archive?",
+   "a": "Test only new records with a reader that has dropped the old format.",
+   "why": "The archive was never converted, so the new reader cannot interpret it.",
+   "see": "The reader has a socket for one version or for both. Pick a setup where one record is put in order and the other stays jumbled, then compare the two."
+  },
+  {
+   "id": "crypto-operations-choose",
+   "type": "mcq",
+   "q": "A fresh client lacks a required intermediate certificate that another client cached. Which change addresses the deployment gap?",
+   "options": [
+    "Serve the required chain and test fresh clients",
+    "Renew the leaf certificate with the same chain",
+    "Retest using only the client with a warm cache",
+    "Increase the renewal monitoring frequency"
+   ],
+   "answer": 0,
+   "why": "The fresh client still needs the missing intermediate. A cached copy can hide the omission during testing."
+  },
+  {
+   "id": "crypto-operations-explain",
+   "type": "qa",
+   "q": "Why does algorithm configuration alone not establish upgrade readiness?",
+   "a": "Stored formats, old keys, readers and protocol peers need a compatible migration and tested rollback plan.",
+   "why": "Changing a setting does not migrate existing records or upgrade independent clients."
+  },
+  {
+   "id": "crypto-operations-review",
+   "type": "find_error",
+   "q": "A service monitors its public certificates. Which claim goes too far?",
+   "steps": [
+    "The team tracks expected hostnames and issuers.",
+    "It alerts on unexpected issuance records.",
+    "Those alerts prevent an unexpected certificate from being issued.",
+    "The team separately checks renewal deadlines."
+   ],
+   "wrong": 2,
+   "why": "A record can reveal issuance after the fact. Monitoring cannot veto that issuance."
+  },
+  {
+   "id": "crypto-operations-case",
+   "type": "mcq",
+   "q": "Which test gives the strongest evidence that rolling back a writer upgrade is safe?",
+   "options": [
+    "Start the previous release with a blank store",
+    "Run the new reader against an old backup",
+    "Read records made during the rollout with the rollback release",
+    "Check the new writer’s version label in production"
+   ],
+   "answer": 2,
+   "why": "Rollback puts earlier code in front of records that might already have the new format. Test that combination directly."
+  }
+ ]
 }

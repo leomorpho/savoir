@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "A public-looking URL proves the connection is safe.",
-  "animation_todo": "Show a preview worker connecting to a public site, a redirect and an internal service. Change redirect destination, connection-time validation and egress permissions. The connection either stops at the network boundary or reaches an unintended internal destination.",
-  "exercises": [
-    {
-      "id": "outbound-boundary-choose",
-      "type": "mcq",
-      "q": "A URL passes a public-address check, then the client follows a redirect. What must happen next?",
-      "options": [
-        "Trust the redirect because the first URL passed",
-        "Apply destination policy to the redirect and actual connection",
-        "Disable certificate checks to keep the fetch reliable"
-      ],
-      "answer": 1,
-      "why": "Each connection must satisfy policy; the initial name is not a lasting guarantee."
-    },
-    {
-      "id": "outbound-boundary-explain",
-      "type": "qa",
-      "q": "Why isolate a public-URL preview service from internal networks?",
-      "a": "It reduces the authority lent to user-selected requests and prevents the feature from reaching internal services.",
-      "why": "An outbound feature should have only the network authority required by its purpose."
-    },
-    {
-      "id": "outbound-boundary-review",
-      "type": "find_error",
-      "q": "Which fetch review step is wrong?",
-      "steps": [
-        "Restrict reachable destinations",
-        "Assume input validation alone makes unrestricted network access safe",
-        "Limit response size and time"
-      ],
-      "wrong": 1,
-      "why": "Network enforcement and checks at connection time are needed to preserve the boundary."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A public-looking URL proves the connection is safe.",
+ "exercises": [
+  {
+   "id": "outbound-boundary-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A preview server gets two links. One site moved to a new public page. The other link points on to a private page. How should the server preview the first and keep the private page in?",
+   "a": "Check every new address before following it.",
+   "why": "Each new address is a new destination and needs the same check as the first.",
+   "see": "A server fetches two moved links for a user. Choose whether it follows, checks or refuses new addresses, and watch which pages travel back. Press the play button to follow each step in the diagram above."
+  },
+  {
+   "id": "outbound-boundary-audit",
+   "type": "qa",
+   "task": "audit",
+   "q": "Two links passed the first address check, yet a private page showed up in a preview. How did the server handle new addresses?",
+   "a": "It followed them without checking.",
+   "why": "The first check says nothing about where a site sends the server next.",
+   "see": "Two links point onward, one to a public page and one to a private page. Switch the rule for new addresses and see what reaches the user. Press the play button to follow each step in the diagram above."
+  },
+  {
+   "id": "outbound-boundary-choose",
+   "type": "mcq",
+   "q": "A link passes the public-address check, then the site sends a redirect. What should the fetcher do?",
+   "options": [
+    "Follow it, because the first address already passed",
+    "Follow it only if it also uses an encrypted connection",
+    "Check the new address and the actual connection again",
+    "Follow it, but shorten the time allowed for a reply"
+   ],
+   "answer": 2,
+   "why": "Every stop is a new destination. Encryption and time limits do not say where the request goes."
+  },
+  {
+   "id": "outbound-boundary-explain",
+   "type": "qa",
+   "q": "Why isolate a public-URL preview service from internal networks?",
+   "a": "It reduces the authority lent to user-selected requests and prevents the feature from reaching internal services.",
+   "why": "An outbound feature should have only the network authority required by its purpose."
+  },
+  {
+   "id": "outbound-boundary-review",
+   "type": "find_error",
+   "q": "A team reviews its link preview feature. Which step is wrong?",
+   "steps": [
+    "List the schemes and ports the feature needs.",
+    "Block private addresses in the network as well.",
+    "Give a link full network access once it looks valid.",
+    "Limit the size of each reply."
+   ],
+   "wrong": 2,
+   "why": "How a link looks does not decide where the connection ends up."
+  },
+  {
+   "id": "outbound-boundary-apply",
+   "type": "mcq",
+   "q": "A service must fetch pages from any public site. Which design limits the harm if a check is missed?",
+   "options": [
+    "Run it beside internal services and log every request",
+    "Run it apart, with no internal access or secrets",
+    "Run it beside internal services with a longer block list",
+    "Run it with a smaller limit on the size of replies"
+   ],
+   "answer": 1,
+   "why": "A separate fetcher has nothing private to reach. Logs and size limits do not remove that access."
+  }
+ ]
 }

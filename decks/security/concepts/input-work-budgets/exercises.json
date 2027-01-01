@@ -1,38 +1,70 @@
 {
-  "format": "text/1",
-  "mistake": "A small request always creates a small amount of work.",
-  "animation_todo": "Show compressed input expanding into memory blocks shared by concurrent workers. Change declared size, actual expansion, nesting and active-request count. Separate input, output and concurrency limits stop different growth paths before the shared budget fills.",
-  "exercises": [
-    {
-      "id": "input-work-budgets-choose",
-      "type": "mcq",
-      "q": "An upload limit caps compressed bytes. Which extra budget is essential when expanding the upload?",
-      "options": [
-        "The actual decompressed output size",
-        "Only its declared content type",
-        "Only its filename length"
-      ],
-      "answer": 0,
-      "why": "Compressed size does not bound expanded output."
-    },
-    {
-      "id": "input-work-budgets-explain",
-      "type": "qa",
-      "q": "Why check a declared record length before allocating storage for it?",
-      "a": "The sender chooses the declaration; a size field does not prove bytes exist or that the allocation fits the service budget.",
-      "why": "Allocating on an unchecked declaration gives an untrusted sender control over resource commitment."
-    },
-    {
-      "id": "input-work-budgets-review",
-      "type": "find_error",
-      "q": "Find the incorrect resource-safety assumption.",
-      "steps": [
-        "Assume a precompiled regular expression has bounded matching cost for every input",
-        "Cap nesting and output size",
-        "Bound total active requests"
-      ],
-      "wrong": 0,
-      "why": "Compilation does not change the matching algorithm’s worst-case work."
-    }
-  ]
+ "format": "interactive/1",
+ "mistake": "A small request always creates a small amount of work.",
+ "exercises": [
+  {
+   "id": "input-work-budgets-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "One upload unpacks enormously among several honest ones. Which limits keep memory from overflowing?",
+   "a": "A limit on each job’s unpacked output and a limit on jobs running together.",
+   "why": "One bounds a single job, the other bounds their total.",
+   "see": "Small uploads wait above a memory grid of sixteen cells. Choose the limit per job and how many jobs run together, then watch the cells fill."
+  },
+  {
+   "id": "input-work-budgets-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can uploads that each respect the per-job limit still exhaust memory?",
+   "a": "Run many large ones at the same time.",
+   "why": "The limit bounds one job, not their sum.",
+   "see": "Each job is held to six cells. Choose how many run at once and how large they are, and try to push the memory grid past its sixteen cells."
+  },
+  {
+   "id": "input-work-budgets-choose",
+   "type": "mcq",
+   "q": "An upload limit caps compressed bytes. Which extra budget is essential when the service unpacks the upload?",
+   "options": [
+    "A cap on the unpacked bytes actually produced, checked while unpacking",
+    "A cap on the declared unpacked size, read once from the archive header",
+    "A cap on the compression ratio, computed after unpacking has finished",
+    "A lower cap on compressed bytes, chosen from typical honest uploads"
+   ],
+   "answer": 0,
+   "why": "The header is chosen by the sender, and a check after unpacking comes too late."
+  },
+  {
+   "id": "input-work-budgets-explain",
+   "type": "qa",
+   "q": "Why check a declared record length before allocating storage for it?",
+   "a": "The sender chooses the declaration; a size field does not prove bytes exist or that the allocation fits the service budget.",
+   "why": "Allocating on an unchecked declaration gives an untrusted sender control over resource commitment."
+  },
+  {
+   "id": "input-work-budgets-review",
+   "type": "find_error",
+   "q": "A team protects its parser. Which assumption is wrong?",
+   "steps": [
+    "A precompiled regular expression has bounded matching cost for any input.",
+    "Nesting depth is capped before the parser descends further.",
+    "The number of requests being parsed at once is bounded.",
+    "Rejections for exceeding a limit are counted."
+   ],
+   "wrong": 0,
+   "why": "Compiling saves setup work. It does not change how long a bad match can take."
+  },
+  {
+   "id": "input-work-budgets-case",
+   "type": "mcq",
+   "q": "A record says it holds a huge number of items, and the body is only a few bytes long. What should the parser do first?",
+   "options": [
+    "Compare the declared count with its limit before reserving memory",
+    "Reserve memory for the count and release it if the items are missing",
+    "Trust the count because the body passed the upload size limit",
+    "Read the whole body twice to see whether the count changes"
+   ],
+   "answer": 0,
+   "why": "Memory reserved for a claimed count is spent even if the items never arrive."
+  }
+ ]
 }
