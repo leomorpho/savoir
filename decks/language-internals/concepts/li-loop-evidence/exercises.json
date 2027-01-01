@@ -1,17 +1,35 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Slow async requests always mean the loop is blocked.",
- "animation_todo": "Change blocking work, pool queues and remote latency; compare loop lag and request latency, then stall the probe itself.",
  "exercises": [
+  {
+   "id": "li-loop-evidence-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A request has no connection yet, but its timer fires on time. Where might the delay be?",
+   "a": "In the wait for a connection.",
+   "why": "A task that suspends while waiting for a slot leaves the loop free for other work.",
+   "see": "Move the delay between a blocking call, a queue for a connection and a remote server. Three timelines show when a timer is due, what the loop thread runs and where the request is."
+  },
+  {
+   "id": "li-loop-evidence-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A client is already connected. How could a slow call delay both its reply and an unrelated timer?",
+   "a": "Make a blocking call on the event loop.",
+   "why": "A timer needs the same thread. It cannot run until the blocking call returns.",
+   "see": "Move the delay between a blocking call, a queue for a connection and a remote server. Three timelines show when a timer is due, what the loop thread runs and where the request is."
+  },
   {
    "type": "mcq",
    "q": "Requests are slow, but a loop-lag probe fires on time. What should be checked first?",
    "options": [
-    "Connection acquisition and remote waits",
-    "Only CPU instructions in the loop scheduler",
-    "Whether every async function has a yield added"
+    "Time spent in the scheduling callback",
+    "CPU time spent dispatching timers",
+    "Pool acquisition and remote response time",
+    "The frequency of explicit yields on the loop"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "Low loop lag suggests the scheduler is getting turns. Requests can still spend their time queued for a scarce resource or remote result.",
    "id": "li-loop-evidence-1"
   },
@@ -37,6 +55,13 @@
    "a": "A stack sample or profile of the loop thread showing where it is spending time.",
    "why": "Lag shows scheduling delay. The stack supplies the code location causing it.",
    "id": "li-loop-evidence-3"
+  },
+  {
+   "id": "li-loop-evidence-transfer",
+   "type": "qa",
+   "q": "All timer samples look fine during an outage, but there is a gap in the sample times. What could the graph hide?",
+   "a": "The loop may have stalled through the whole gap.",
+   "why": "A probe running on that loop cannot record samples while the loop is stuck."
   }
  ]
 }

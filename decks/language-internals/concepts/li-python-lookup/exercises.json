@@ -1,15 +1,33 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The instance dictionary always wins over the class.",
- "animation_todo": "Change data and non-data descriptors and instance entries; trace which source wins each read.",
  "exercises": [
+  {
+   "id": "li-python-lookup-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A bill already has a stored total. Which class attribute lets you reuse it, and which can keep control of the read?",
+   "a": "A cached property permits reuse. An ordinary property keeps control.",
+   "why": "An ordinary property is a data descriptor. A cached property lets the instance entry take priority.",
+   "see": "A read falls through three lookup levels. Change the class attribute and watch which level catches the name: the class property on top, or the stored entry below it."
+  },
+  {
+   "id": "li-python-lookup-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can an old computed value appear after its inputs change, even though the getter would produce the right value?",
+   "a": "Keep a stale entry under the name of a cached property.",
+   "why": "The entry takes priority, so the getter never sees the changed inputs.",
+   "see": "Choose the class attribute and whether an old entry is stored. The read falls level by level and returns the old value or runs the getter."
+  },
   {
    "type": "mcq",
    "q": "An object has a class property named total and an instance dictionary entry also named total. With normal lookup, which controls obj.total?",
    "options": [
-    "The property, because it is a data descriptor",
-    "The instance entry always wins",
-    "The most recently created of the two"
+    "The property takes priority as a data descriptor",
+    "The entry takes priority as local state",
+    "The last write sets the order for this read",
+    "The conflict triggers an attribute error"
    ],
    "answer": 0,
    "why": "Data descriptors take priority over instance dictionary entries. The result does not depend on creation order.",
@@ -33,6 +51,13 @@
    "wrong": 2,
    "why": "Implicit special-method lookup normally consults the type, bypassing that instance entry.",
    "id": "li-python-lookup-3"
+  },
+  {
+   "id": "li-python-lookup-transfer",
+   "type": "qa",
+   "q": "Two instances share a cached property. Only one has a result stored under that name. Which one runs the getter on its next read?",
+   "a": "The instance without a stored result.",
+   "why": "Each instance has its own dictionary, so one cached result cannot satisfy both reads."
   }
  ]
 }

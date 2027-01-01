@@ -1,15 +1,33 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Shielding or finally makes cleanup immune to cancellation.",
- "animation_todo": "Choose a shared deadline, shield scope and repeated cancellation; show which work survives and who still waits.",
  "exercises": [
+  {
+   "id": "li-cancel-boundary-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A caller can be cancelled while waiting for a receipt. How can the write continue while the caller stops waiting?",
+   "a": "Shield the separate write task and keep an owner for its result.",
+   "why": "A shield blocks cancellation forwarded through that wait. The caller still receives cancellation.",
+   "see": "Cancel the caller with or without a shield, or cancel the writer directly behind the shield. Follow the red signal and see whether the receipt reaches storage."
+  },
+  {
+   "id": "li-cancel-boundary-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A shielded task still stops on cancellation. How could that happen?",
+   "a": "Its owner cancelled the task directly.",
+   "why": "A shield does not block requests sent directly to the inner task.",
+   "see": "Cancel the caller with or without a shield, or cancel the writer directly behind the shield. Follow the red signal and see whether the receipt reaches storage."
+  },
   {
    "type": "mcq",
    "q": "A caller awaits shield(inner_task) and is cancelled. What is the intended effect?",
    "options": [
-    "Both tasks become immune to cancellation",
-    "The caller gets cancellation while inner_task can continue",
-    "The caller waits normally until inner_task ends"
+    "The inner task receives cancellation first",
+    "The caller gets cancellation and the inner task may continue",
+    "The caller waits until the inner task finishes",
+    "Both tasks defer cancellation until the write completes"
    ],
    "answer": 1,
    "why": "Shield blocks forwarding that cancellation into the inner task. It does not suppress cancellation in the caller.",
@@ -33,6 +51,13 @@
    "a": "No. It handles the ValueError subgroup; failures of other types continue propagating.",
    "why": "Exception groups retain separate failures. Matching one kind does not erase unrelated failures.",
    "id": "li-cancel-boundary-3"
+  },
+  {
+   "id": "li-cancel-boundary-transfer",
+   "type": "qa",
+   "q": "A cleanup routine enters a final block, then waits for a release operation. Can another cancellation matter?",
+   "a": "Yes. The release can be interrupted while it waits.",
+   "why": "Cleanup code can suspend just like ordinary work."
   }
  ]
 }

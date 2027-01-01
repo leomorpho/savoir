@@ -1,15 +1,33 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A tiny slice owns only the bytes visible through it.",
- "animation_todo": "Trim a view and then copy it; show the original backing array remaining live until all views disappear.",
  "exercises": [
+  {
+   "id": "li-go-retained-array-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A long-lived cache keeps a short field from a large buffer. How can the buffer be freed?",
+   "a": "Copy the field into its own storage and keep only that copy.",
+   "why": "Only a copy removes the last pointer into the large buffer.",
+   "see": "Choose a plain subslice, a subslice with its capacity cut, or a copy. Memory is drawn cell by cell with the cache slice pointer, length and capacity. Watch which cells are freed."
+  },
+  {
+   "id": "li-go-retained-array-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A field was cut from a buffer with its capacity limited to its length. Is the buffer freed?",
+   "a": "No. The slice still points into the buffer.",
+   "why": "Capacity limits what the slice may extend into, not what the collector keeps.",
+   "see": "Choose a plain subslice, a subslice with its capacity cut, or a copy. Memory is drawn cell by cell with the cache slice pointer, length and capacity. Watch which cells are freed."
+  },
   {
    "type": "mcq",
    "q": "A long-lived cache stores 16 bytes as a subslice of a huge buffer. What releases the huge buffer when no other owner needs it?",
    "options": [
-    "Copy the field into independent storage and drop the original view",
-    "Reslice the field to length 16 again",
-    "Give the subslice capacity 16 without copying"
+    "Copy the field into its own storage and drop the view",
+    "Cut the view down to length 16 a second time",
+    "Limit the view to capacity 16 without copying",
+    "Set the input variable to nil and keep the view"
    ],
    "answer": 0,
    "why": "The view keeps the backing array reachable. A smaller visible range does not give the allocation a smaller lifetime.",
@@ -37,6 +55,13 @@
    "a": "Small cached views or long-lived references retaining large backing arrays, and caches or pools retaining oversized buffers.",
    "why": "Memory in use depends on what remains reachable, not only on the rate of new allocation.",
    "id": "li-go-retained-array-3"
+  },
+  {
+   "id": "li-go-retained-array-transfer",
+   "type": "qa",
+   "q": "A cache entry shows 16 bytes. Can it keep megabytes alive?",
+   "a": "Yes, if it is a view into a large backing array.",
+   "why": "Reachability follows the pointer to the allocation, not the visible length."
   }
  ]
 }

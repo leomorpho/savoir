@@ -1,17 +1,35 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Many goroutines mean unlimited parallel execution and no OS-thread cost.",
- "animation_todo": "Change CPU work, socket waits and blocking file calls; compare runnable goroutines, OS threads and idle connections.",
  "exercises": [
+  {
+   "id": "li-go-runtime-capacity-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A service needs to wait for many sockets without one OS thread for each wait. Which waiting mechanism helps?",
+   "a": "Use socket operations that park goroutines through the runtime poller.",
+   "why": "A parked goroutine does not need a dedicated OS thread while its socket waits.",
+   "see": "Choose what the first two goroutines do. Small stacks are goroutines, outlines are OS threads, and two fixed strips are Go execution slots. Watch whether waiting keeps a thread or lets another goroutine reuse it."
+  },
+  {
+   "id": "li-go-runtime-capacity-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Only two threads may execute Go code at once. How could four threads still be occupied?",
+   "a": "Two block in system calls while two others execute Go code.",
+   "why": "The execution-slot limit does not cap threads blocked in system calls.",
+   "see": "Choose what the first two goroutines do. Small stacks are goroutines, outlines are OS threads, and two fixed strips are Go execution slots. Watch whether waiting keeps a thread or lets another goroutine reuse it."
+  },
   {
    "type": "mcq",
    "q": "A Go service has many goroutines blocked in ordinary file reads. Why can OS-thread count grow?",
    "options": [
-    "Each goroutine always permanently owns a thread",
-    "Those reads may occupy threads while blocked",
-    "GOMAXPROCS forbids the runtime from creating another thread"
+    "Every goroutine permanently owns an OS thread",
+    "Idle connections keep a thread blocked per socket",
+    "Those reads can keep OS threads occupied while blocked",
+    "The runtime must raise its Go execution-slot limit"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Some blocking system calls tie up threads. The runtime may create or use others so runnable goroutines can continue.",
    "id": "li-go-runtime-capacity-1"
   },
@@ -33,6 +51,13 @@
    "a": "Only a few idle connections are retained; excess connections are discarded after a burst, so the next burst needs replacements.",
    "why": "Active connection capacity and idle reuse capacity are separate settings with different effects.",
    "id": "li-go-runtime-capacity-3"
+  },
+  {
+   "id": "li-go-runtime-capacity-transfer",
+   "type": "qa",
+   "q": "Six runnable goroutines share two execution slots. Does starting six more let all twelve execute Go code together?",
+   "a": "No. They still share the same two execution slots.",
+   "why": "More runnable work increases the queue; it does not create execution slots."
   }
  ]
 }

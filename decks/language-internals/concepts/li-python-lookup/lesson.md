@@ -2,11 +2,17 @@
 
 **An attribute read follows a lookup rule. An entry in the instance dictionary can override some class attributes, but a data descriptor can take priority over it.**
 
+A bill has yesterday’s total in its instance dictionary. Watch the read fall through the lookup levels.
+
+![Switch the class attribute between a property and a cached property. The read falls through three lookup levels and stops at the first one holding the name.](lab:demo)
+
+The stored value can sit untouched even when the reader gets a different result.
+
 ## Managed access
 
 A descriptor is an object on a class that customizes access through methods such as `__get__`. A data descriptor also defines `__set__` or `__delete__`. Properties use this machinery to enforce managed access.
 
-Under ordinary attribute lookup, a data descriptor on the type wins first. Next comes an instance dictionary entry. A non-data descriptor, such as an ordinary method, is considered after that entry. Custom `__getattribute__` can alter this behavior.
+Under ordinary attribute lookup, a data descriptor with a getter wins first. Next comes an instance dictionary entry. A non-data descriptor, such as an ordinary method, is considered after that entry. Custom `__getattribute__` can alter this behavior.
 
 That distinction explains a useful cache pattern: a non-data descriptor computes a result and writes it into the instance dictionary. Later reads find the stored result first.
 

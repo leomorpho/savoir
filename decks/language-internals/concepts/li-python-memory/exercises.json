@@ -1,15 +1,33 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Deleting a Python name immediately returns its memory to the operating system.",
- "animation_todo": "Remove names, break cycles and vary allocator occupancy; compare live objects, traced allocation and resident memory.",
  "exercises": [
+  {
+   "id": "li-python-memory-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "How could an object disappear after collection while its page stays in the process?",
+   "a": "Another live object occupies the same page.",
+   "why": "The allocator cannot return the entire page while another object still uses it.",
+   "see": "A purple object sits on a page. Choose what else exists and delete its local name. The collector clears unused objects before this allocator returns any empty page."
+  },
+  {
+   "id": "li-python-memory-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can deleting a local name leave the same object available to other code?",
+   "a": "A cache or queue can hold a second strong reference.",
+   "why": "Removing the local name cuts one path to the object.",
+   "see": "The purple object is reached through a local name. Add a second link or an unrelated object, then watch which links survive deletion and which objects survive collection."
+  },
   {
    "type": "mcq",
    "q": "del buffer runs, but another cache still refers to the same object. What happened?",
    "options": [
-    "The object must be destroyed immediately",
-    "One reference was removed; the object remains reachable",
-    "Only its cached copy survives as independent storage"
+    "The object becomes eligible for collection",
+    "The cache still reaches the same object",
+    "The cache now owns a separate copy",
+    "The cached entry becomes a weak reference"
    ],
    "answer": 1,
    "why": "Names and objects are different. Another reference keeps the same object alive.",
@@ -38,6 +56,13 @@
    "a": "Its traceback can retain frames whose local variables still reference that payload.",
    "why": "The exception reaches more than its message: traceback and frame references can extend the lifetime of application data.",
    "id": "li-python-memory-3"
+  },
+  {
+   "id": "li-python-memory-transfer",
+   "type": "qa",
+   "q": "A weak reference is the only remaining link to an object. Does the link keep it alive?",
+   "a": "No. The object is eligible for collection.",
+   "why": "A weak reference observes the target without owning it."
   }
  ]
 }

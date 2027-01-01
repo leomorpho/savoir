@@ -1,10 +1,16 @@
 # Bound the work you create
 
-**Limit how much work exists, as well as how much runs. A semaphore inside a million tasks leaves a million tasks waiting in memory.**
+**Limit how much work exists, as well as how much runs. A semaphore inside each of a million tasks still leaves a million tasks in memory.**
 
 ## Two limits
 
 An execution limit protects a scarce resource, such as database connections. An admission limit bounds tasks and queued inputs before they consume memory.
+
+Six jobs arrive before any can finish. Watch how many tasks reach memory and how many get a connection.
+
+![Give two connections to six jobs. Move the permit check from inside each task to before creation, or admit one job at a time. Count the tasks left waiting in memory.](lab:run)
+
+A purple block is a task already created in memory. A job still waiting at the top is not a task yet.
 
 A fixed worker set reading from a bounded queue can provide both. When the queue fills, the producer must wait: this is backpressure. It only works if the producer stops creating work while it waits.
 

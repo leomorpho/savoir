@@ -10,6 +10,12 @@ The runtime can schedule other goroutines on other threads. That does not make t
 
 Preemption helps a busy goroutine give other goroutines turns. It does not make a shared-data race safe or cancel arbitrary work on demand.
 
+Six goroutines share two execution slots. Compare CPU work, socket waits and file calls that block an OS thread.
+
+![Choose what the first two goroutines do. Small stacks are goroutines, outlines are OS threads, and two fixed strips are Go execution slots. Watch whether waiting keeps a thread or lets another goroutine reuse it.](lab:run)
+
+This is a small scheduling example, not a prediction of thread counts. Waiting for a socket and blocking a thread have different costs.
+
 ## In Go
 
 `GOMAXPROCS` limits how many threads execute Go code simultaneously; it does not cap the total number of OS threads. Network I/O commonly uses the runtime poller, while blocking ordinary file operations can occupy threads.

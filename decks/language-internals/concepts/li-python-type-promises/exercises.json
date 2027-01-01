@@ -1,15 +1,33 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A runtime protocol match proves method signatures and all annotated behavior.",
- "animation_todo": "Toggle structural presence checks, full validation and truthful or false narrowing predicates; show what each proves.",
  "exercises": [
+  {
+   "id": "li-python-type-promises-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "isinstance with a runtime protocol accepts an object whose send() takes no argument. How do you stop the failing call?",
+   "a": "Compare the method's parameters too, or use an object whose send really takes the argument.",
+   "why": "A runtime protocol check reads member names only.",
+   "see": "A call drops an argument onto a method block. Change the check or the object's method and watch the gate open or stay shut, and whether the argument fits."
+  },
+  {
+   "id": "li-python-type-promises-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can an object pass isinstance for a protocol and still raise TypeError when called?",
+   "a": "It has a member with the right name but parameters that do not accept the call.",
+   "why": "Presence of a name says nothing about how it can be called.",
+   "see": "Choose the object's method and how strict the check is. The check opens or shuts a gate, then the call tries to fit its argument into the method."
+  },
   {
    "type": "mcq",
    "q": "An object passes isinstance(obj, P) for a runtime-checkable Protocol. What has that alone established?",
    "options": [
-    "Every future return value satisfies its annotation",
-    "Every method accepts exactly the annotated arguments",
-    "The required members are present"
+    "Every return value matches its annotation",
+    "Every method accepts the annotated arguments",
+    "The required member names are present",
+    "The class inherits from the protocol"
    ],
    "answer": 2,
    "why": "Runtime protocol checks are structural presence checks. They do not replace static checking or boundary validation.",
@@ -24,15 +42,28 @@
   },
   {
    "type": "find_error",
-   "q": "A TypeIs[str] predicate receives int | str. Which implementation violates its narrowing promise?",
+   "q": "A function is annotated to return TypeIs[str] and receives an int or a str. Which statement describes a broken one?",
    "steps": [
-    "It returns true for every string.",
-    "It returns false for every integer.",
-    "It also returns false for empty strings and lets the else branch treat them as integers."
+    "It returns true for every string it receives.",
+    "It returns false for every integer it receives.",
+    "It returns false for empty strings, so the else branch treats them as integers."
    ],
    "wrong": 2,
    "why": "TypeIs narrows both branches. Excluding valid strings from the positive classification makes the negative branch unsound.",
    "id": "li-python-type-promises-3"
+  },
+  {
+   "id": "li-python-type-promises-4",
+   "type": "mcq",
+   "q": "A JSON request body is annotated as a typed dictionary with an integer age. A client sends age as text. What happens at runtime without extra code?",
+   "options": [
+    "The annotation converts the text to an integer",
+    "The annotation rejects the request with TypeError",
+    "The text is accepted and stays text",
+    "The field is dropped because its type differs"
+   ],
+   "answer": 2,
+   "why": "Annotations are not enforced at runtime, so untrusted input needs explicit validation."
   }
  ]
 }

@@ -1,15 +1,33 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A caller timing out automatically stops the goroutine it started.",
- "animation_todo": "Let the receiver leave early; compare unbuffered sends, a one-result buffer and cancellation-aware worker exit.",
  "exercises": [
+  {
+   "id": "li-go-worker-exit-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A caller may give up early. The worker should stop computing and exit. What does it need?",
+   "a": "Cancellation that the worker checks while computing and while sending.",
+   "why": "A buffer only frees the send. Stopping the work takes a signal the worker listens to.",
+   "see": "Choose an unbuffered channel, a buffer of one, or a worker that also watches for cancellation. Both goroutine stacks are drawn. Watch whether the worker stack ever empties."
+  },
+  {
+   "id": "li-go-worker-exit-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A worker finished its computation but its goroutine never goes away. The caller timed out. What is it doing?",
+   "a": "Blocked sending on an unbuffered channel with no receiver.",
+   "why": "An unbuffered send needs a partner, and the caller has left.",
+   "see": "Choose an unbuffered channel, a buffer of one, or a worker that also watches for cancellation. Both goroutine stacks are drawn. Watch whether the worker stack ever empties."
+  },
   {
    "type": "mcq",
    "q": "A caller times out and leaves. Its worker later sends one result on an unbuffered channel. What can happen?",
    "options": [
-    "The runtime cancels the worker automatically",
-    "The caller receives it after returning",
-    "The worker blocks forever with no receiver"
+    "The runtime stops the worker when its caller returns",
+    "The send fails with an error and the worker moves on",
+    "The worker blocks forever, with no receiver for its send",
+    "The channel is closed for it and the value is discarded"
    ],
    "answer": 2,
    "why": "Goroutine lifetimes are independent. Returning from the receiver does not unblock a send that now has no partner.",
@@ -33,6 +51,13 @@
    "wrong": 2,
    "why": "The shutdown operation may still be waiting for handlers. Main must wait for that completion explicitly.",
    "id": "li-go-worker-exit-3"
+  },
+  {
+   "id": "li-go-worker-exit-transfer",
+   "type": "qa",
+   "q": "A result channel has capacity one. The caller leaves. Does the worker stop computing?",
+   "a": "No. It finishes the work, drops the value into the buffer and exits.",
+   "why": "The buffer changes whether the send blocks, not whether the work runs."
   }
  ]
 }

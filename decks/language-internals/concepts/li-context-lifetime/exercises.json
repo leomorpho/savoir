@@ -1,17 +1,35 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Passing request context gives background work the right lifetime automatically.",
- "animation_todo": "Change task creation time and cancellation inheritance; show request values and lifetime as separate lanes.",
  "exercises": [
+  {
+   "id": "li-context-lifetime-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A job must finish even if the client leaves, but must not run forever. Which context fixes this?",
+   "a": "An independent context that keeps the trace ID and has its own deadline.",
+   "why": "The deadline belongs to the job, so the disconnect does not end it and a silent server cannot hold it forever.",
+   "see": "Choose the job context: the request context, an independent one with no deadline, or one with its own deadline. Two timelines show the request and the job, before and after the client disconnects."
+  },
+  {
+   "id": "li-context-lifetime-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A job carries the trace ID but stops as soon as the client disconnects. What did it inherit?",
+   "a": "The request context, including its cancellation.",
+   "why": "The request context carries values and lifetime together.",
+   "see": "Choose the job context: the request context, an independent one with no deadline, or one with its own deadline. Two timelines show the request and the job, before and after the client disconnects."
+  },
   {
    "type": "mcq",
    "q": "A Python task is created when a ContextVar holds request A. The parent then binds request B before the child reads it. With the normal copied context, what does the child see?",
    "options": [
-    "No value because the parent changed it",
-    "Request B",
-    "Request A"
+    "No value, because the parent rebound the variable",
+    "Request A, copied when the task was created",
+    "Request B, the newest value the parent bound",
+    "Request A at first, then B after the next await"
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "Task creation copies the bindings at that time. Later parent rebinding does not update the child context.",
    "id": "li-context-lifetime-1"
   },
@@ -33,6 +51,13 @@
    "wrong": 1,
    "why": "The group context is cancelled when Wait returns, including successful completion.",
    "id": "li-context-lifetime-3"
+  },
+  {
+   "id": "li-context-lifetime-transfer",
+   "type": "qa",
+   "q": "A job copies only the trace ID into a background context with no deadline. Is its lifetime now right?",
+   "a": "No. Nothing bounds it, so a silent server can keep it alive indefinitely.",
+   "why": "Removing inherited cancellation also removes the old bound. A new one has to be added."
   }
  ]
 }

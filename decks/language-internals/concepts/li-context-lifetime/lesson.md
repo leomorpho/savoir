@@ -8,6 +8,12 @@ If a task copies its parent's context when it starts, later changes in the paren
 
 Copying bindings does not deep-copy every value. A mutable object stored in a context can still be shared. Prefer immutable request metadata and avoid treating context as a shared-state synchronization tool.
 
+A background job takes the trace ID and calls a server that never answers.
+
+![Choose the job context: the request context, an independent one with no deadline, or one with its own deadline. Two timelines show the request and the job, before and after the client disconnects.](lab:run)
+
+Copying the trace ID says nothing about where the job bar ends.
+
 ## Who owns the work?
 
 Request-scoped work should end with the request. Work deliberately surviving a disconnect needs a different owner, a deadline, and a way to report failure. Dropping cancellation inheritance without adding a new bound can leak work.

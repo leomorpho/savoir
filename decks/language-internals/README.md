@@ -4,7 +4,7 @@ Practical runtime and language behavior for readers who already write Python or 
 
 The existing [Python Concurrency](../python-concurrency) deck teaches coroutine creation, task ownership, gather versus TaskGroup, cancellation propagation, thread timeouts, thread/process choice and async races. This deck builds on those ideas rather than repeating their cards.
 
-**Status:** 16 concepts in `text/1`, one card each, with three ordinary exercises per card. Model plans are recorded for later work; every current exercise works as plain text.
+Each lesson has a diagram with one setting, two hands-on exercises and four text questions.
 
 | Concept | Common mistake |
 |---|---|

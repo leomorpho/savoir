@@ -1,15 +1,33 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Removing the GIL makes compound shared operations safe.",
- "animation_todo": "Choose threads, subinterpreters or processes and show shared state and transfer boundaries separately.",
  "exercises": [
   {
+   "id": "li-python-isolation-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Two workers check a shared table and then store a value. What should a lock cover, and when does it only add waiting?",
+   "a": "Cover check and store together when both want the same key. A lock shared across unrelated keys only adds waiting.",
+   "why": "A lock is needed where one worker's decision can go stale because of the other.",
+   "see": "Two threads run instructions, listed top to bottom in time, above a shared dictionary. Choose what one lock covers and watch whether a stale check replaces a stored value or a thread waits."
+  },
+  {
+   "id": "li-python-isolation-break",
+   "type": "qa",
+   "task": "break",
+   "q": "Each table call is safe on its own. How can one worker still overwrite the other's value?",
+   "a": "Both check the same key before either stores, so both store.",
+   "why": "Safe single calls do not form one indivisible operation.",
+   "see": "Two threads check and store in a shared dictionary, row by row in time. Change what the lock covers and whether they use the same key, and watch the stored values."
+  },
+  {
    "type": "mcq",
-   "q": "Two free-threaded Python workers each check whether a key is missing, then insert a value. Individual dictionary operations are protected. Is the pair automatically atomic?",
+   "q": "Two free-threaded Python workers each check whether a key is missing, then insert a value. Each dictionary call is protected. Is the pair atomic?",
    "options": [
-    "Yes, if each worker uses a different temporary variable",
-    "Yes; container protection covers any sequence",
-    "No; both checks can pass before either insertion"
+    "Yes, container protection spans the whole pair",
+    "Yes, unless the two values differ in type",
+    "No, both can check before either one inserts",
+    "No, the dictionary's structure gets corrupted"
    ],
    "answer": 2,
    "why": "Protecting the container’s internal structure does not combine multiple calls into one indivisible application operation.",
@@ -24,15 +42,28 @@
   },
   {
    "type": "find_error",
-   "q": "A multithreaded service starts a worker by fork. Which assumption is unsafe?",
+   "q": "A service with several threads holding locks starts a child worker with fork. Which statement is wrong?",
    "steps": [
-    "The child receives a snapshot of process memory.",
-    "Every inherited lock must have a live owning thread in the child.",
-    "A safer start strategy can avoid copying the application parent’s thread state."
+    "The child gets a copy of the parent's memory, including the locks.",
+    "Each copied lock still has its owning thread in the child to release it.",
+    "A fork server can start workers without copying the service's threads."
    ],
    "wrong": 1,
    "why": "Only the forking thread survives in the child. A lock held by another parent thread can remain held with no child thread able to release it.",
    "id": "li-python-isolation-3"
+  },
+  {
+   "id": "li-python-isolation-4",
+   "type": "mcq",
+   "q": "A worker in a subinterpreter must receive a task list from the main interpreter. What is the sound approach?",
+   "options": [
+    "Append to a module-level list both can import",
+    "Guard the shared module list with a thread lock",
+    "Send it through a supported inter-interpreter queue",
+    "Store it in a global before starting the worker"
+   ],
+   "answer": 2,
+   "why": "Each interpreter has its own module instances, so data must be transferred explicitly."
   }
  ]
 }

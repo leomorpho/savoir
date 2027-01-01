@@ -6,6 +6,12 @@
 
 An async function may return a cached value without waiting. Awaiting it continues in the same task step. A timer becoming due does not interrupt that step. Cancellation also needs a chance to be delivered.
 
+A heartbeat is ready. Watch who gets the next turn on the loop.
+
+![Choose a cached lookup, a pending read, or a cached lookup with a yield. The picture shows who is on the loop thread over time, the ready queue and tasks waiting for data.](lab:run)
+
+A gap in the lookup is what lets another task onto the thread.
+
 For a long loop of small operations, insert an occasional deliberate yield. For substantial computation, move the work off the loop; yielding does not make computation parallel.
 
 ## In Python

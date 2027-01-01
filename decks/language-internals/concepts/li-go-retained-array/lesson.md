@@ -8,6 +8,12 @@ A cache keeps a short field cut from a large input buffer. The cache entry looks
 
 If the short field must live much longer than the input, copy it into independent storage. Copying has a cost; the benefit is releasing the larger allocation once no other references remain.
 
+A cache keeps a two-cell field from a sixteen-cell input buffer. Then the request ends and the collector runs.
+
+![Choose a plain subslice, a subslice with its capacity cut, or a copy. Memory is drawn cell by cell with the cache slice pointer, length and capacity. Watch which cells are freed.](lab:run)
+
+What the pointer lands in stays, however small the length is.
+
 ## Reuse is not ownership
 
 An object pool can reduce allocation churn, but it must not become the only place an application stores required state. Items may disappear. Conversely, returning a huge buffer to an application-managed cache can retain it for a long time. Bound retained sizes and avoid sharing pooled mutable storage after it has been returned.

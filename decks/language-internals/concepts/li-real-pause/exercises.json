@@ -1,17 +1,35 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Every await gives the event loop a turn.",
- "animation_todo": "Change cache hits to pending reads and choose default or eager task start; show exactly when the caller yields.",
  "exercises": [
+  {
+   "id": "li-real-pause-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A task processes only cached results. How can a heartbeat get a turn before the task finishes?",
+   "a": "Add a deliberate suspension between batches.",
+   "why": "A chain of immediate answers can run in a single turn.",
+   "see": "Choose a cached lookup, a pending read, or a cached lookup with a yield. The picture shows who is on the loop thread over time, the ready queue and tasks waiting for data."
+  },
+  {
+   "id": "li-real-pause-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can a task keep the loop across many awaits?",
+   "a": "Await results that are already available, without an extra yield.",
+   "why": "An await can finish within the current task step.",
+   "see": "Choose a cached lookup, a pending read, or a cached lookup with a yield. The picture shows who is on the loop thread over time, the ready queue and tasks waiting for data."
+  },
   {
    "type": "mcq",
    "q": "An async cache lookup always returns immediately. A task awaits it repeatedly while processing a large list. Why is the heartbeat task late?",
    "options": [
-    "The word await does not force a suspension",
-    "The heartbeat must be on another process",
-    "Cache hits cancel timers"
+    "The loop postpones timers until every task finishes",
+    "The lookups can finish in the current turn",
+    "Await moves the heartbeat to another thread",
+    "Each hit resets the heartbeat deadline"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "An immediate result lets the current task continue. The event loop gets control only at a real suspension or completion.",
    "id": "li-real-pause-1"
   },
@@ -33,6 +51,13 @@
    "a": "Yield periodically, for example with asyncio.sleep(0). Move heavy CPU work off the loop, often to a process pool.",
    "why": "A deliberate suspension helps responsiveness; it does not add computing capacity.",
    "id": "li-real-pause-3"
+  },
+  {
+   "id": "li-real-pause-transfer",
+   "type": "qa",
+   "q": "A timer is due during a long calculation. Can the timer itself interrupt the current task?",
+   "a": "No. The calculation must return control or be moved away from the loop.",
+   "why": "Being due makes a timer eligible to run when the loop gets a turn."
   }
  ]
 }

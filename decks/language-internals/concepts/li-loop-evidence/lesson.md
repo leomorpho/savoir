@@ -6,6 +6,12 @@
 
 Loop lag is how late a scheduled callback actually runs. A long synchronous call on the loop delays many unrelated tasks and the probe itself. A connection-pool queue or slow remote server may delay requests while the probe remains timely.
 
+Watch a timer come due while a request waits for its reply.
+
+![Move the delay between a blocking call, a queue for a connection and a remote server. Three timelines show when a timer is due, what the loop thread runs and where the request is.](lab:run)
+
+Only the blocking call covers the loop thread and leaves a gap in the timer samples.
+
 When lag rises, inspect what occupies the loop thread. A thread stack or sampling profile can reveal a synchronous client call or computation. Debug logging can identify callbacks that eventually return after running too long.
 
 When lag stays low, inspect queue wait, connection acquisition and remote call time. More loop scheduling cannot create downstream capacity.

@@ -8,6 +8,12 @@ Give an operation one deadline that includes acquisition, useful work and cleanu
 
 A scope that owns child tasks must stop and join them before it ends. Asking them to cancel is only the beginning. If multiple children fail, preserve the separate failures rather than assuming there is only one.
 
+An inner task is writing a receipt. Watch how a cancellation reaches it.
+
+![Cancel the caller with or without a shield, or cancel the writer directly behind the shield. Follow the red signal and see whether the receipt reaches storage.](lab:run)
+
+A shield stops one route into the inner task. Its owner still has to track the result.
+
 ## Cleanup still runs code
 
 A cleanup block may itself wait. A second cancellation request can interrupt that wait. Keep cleanup bounded and design explicitly for interrupted cleanup. Close an abandoned async iterator explicitly when deterministic release matters.

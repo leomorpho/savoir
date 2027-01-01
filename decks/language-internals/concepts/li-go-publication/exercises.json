@@ -1,15 +1,33 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A small atomic-looking field is safe to share without synchronization.",
- "animation_todo": "Toggle a plain flag, atomic flag and channel handshake; show ordering edges between writes and reads.",
  "exercises": [
+  {
+   "id": "li-go-publication-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Make this safe: a writer fills a result, raises a ready flag, and a reader then reads it.",
+   "a": "Use an atomic store and load for the flag, and do not change the result afterwards.",
+   "why": "The observed store orders the earlier writes before the read, and nothing writes while the reader reads.",
+   "see": "Choose a plain flag, an atomic flag, or an atomic flag followed by one more write. Writer and reader are two columns with time running down. A solid arrow between them is a guaranteed order."
+  },
+  {
+   "id": "li-go-publication-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A ready flag is atomic, yet the reader still sees a torn result. What can the writer be doing?",
+   "a": "Changing the result after storing the flag.",
+   "why": "Publication covers what happened before the store, not writes made later.",
+   "see": "Choose a plain flag, an atomic flag, or an atomic flag followed by one more write. Writer and reader are two columns with time running down. A solid arrow between them is a guaranteed order."
+  },
   {
    "type": "mcq",
    "q": "One goroutine fills a result then atomically stores ready=true. Another observes that store with an atomic load and reads the result. No later writes occur. Why can this be safe?",
    "options": [
-    "A boolean always synchronizes ordinary memory",
-    "All fields become atomic after one atomic store",
-    "The observing atomic operation publishes the earlier writes"
+    "A boolean write is indivisible, so it publishes all earlier writes",
+    "One atomic store makes every field of the result atomic",
+    "The load that observes the store orders the earlier writes before it",
+    "The reader starts later in the source, so it runs after the writes"
    ],
    "answer": 2,
    "why": "The synchronization orders prior writes before the observing reader. It does not turn every ordinary access into an atomic operation.",
@@ -33,6 +51,13 @@
    "a": "No. Freeze the result after publication or synchronize subsequent mutations too.",
    "why": "Publication orders what happened before it; it does not grant perpetual protection to future changes.",
    "id": "li-go-publication-3"
+  },
+  {
+   "id": "li-go-publication-transfer",
+   "type": "qa",
+   "q": "A ready flag is a single boolean. Is a plain write to it safe when another goroutine polls it?",
+   "a": "No. Nothing orders the write before the read, so it is a data race.",
+   "why": "Small size does not create synchronization."
   }
  ]
 }

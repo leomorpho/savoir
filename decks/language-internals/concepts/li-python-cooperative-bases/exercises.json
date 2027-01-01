@@ -1,15 +1,33 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "super always calls the method in the textual parent class.",
- "animation_todo": "Change a diamond hierarchy and show the resulting method-resolution chain and cooperative calls.",
  "exercises": [
   {
+   "id": "li-python-cooperative-bases-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "Two mixins share a base. Both and the base define save. How can each contribute once to the same call?",
+   "a": "Have each mixin pass control on once with super and let the base finish.",
+   "why": "The actual object’s order lists the shared base once, after both mixins.",
+   "see": "Method bodies stand in the order of the object. Change how the first method calls onward and watch which bodies the call reaches and which one it jumps over."
+  },
+  {
+   "id": "li-python-cooperative-bases-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How could one sibling get skipped when two mixins share a base method?",
+   "a": "Run the other sibling first and have it call the shared base directly.",
+   "why": "A named call jumps straight to that implementation, bypassing the next method in the order.",
+   "see": "Choose which mixin comes first and how it calls onward. The call runs down the method order, lighting each body it reaches. A direct call jumps over one."
+  },
+  {
    "type": "mcq",
-   "q": "For an instance of D, the MRO is D, A, B, Root. A.method calls super().method(). Where does lookup continue?",
+   "q": "D’s order starts D, A, B, Root. Each defines save. In A.save, which implementation does super().save() reach?",
    "options": [
-    "Root, because it is A’s written parent",
-    "B",
-    "D, restarting lookup"
+    "Root.save, the base of A",
+    "B.save, next in the order",
+    "D.save, the initial entry",
+    "A.save, the current method"
    ],
    "answer": 1,
    "why": "The call continues after A in the actual instance type’s MRO. It does not independently recompute A’s parent chain.",
@@ -17,11 +35,11 @@
   },
   {
    "type": "find_error",
-   "q": "Two mixins participate in cooperative initialization. Which change risks skipping one?",
+   "q": "A report should pass through two checks before the base saves it. Which step bypasses a check?",
    "steps": [
-    "Both accept the arguments needed by the chain.",
-    "One calls a named shared base directly instead of continuing with super.",
-    "Both leave remaining arguments for the next participant."
+    "The first check accepts the report and its metadata.",
+    "It calls the base save method directly, ahead of the second check.",
+    "The base writes the report to disk."
    ],
    "wrong": 1,
    "why": "A direct base call jumps out of the cooperative MRO route and can skip siblings or duplicate common-base initialization.",
@@ -33,6 +51,13 @@
    "a": "The subclass hook handles validation without controlling namespace preparation or the behavior of the class object itself.",
    "why": "Choose the hook whose scope matches the need; namespace construction is an earlier and broader responsibility.",
    "id": "li-python-cooperative-bases-3"
+  },
+  {
+   "id": "li-python-cooperative-bases-transfer",
+   "type": "qa",
+   "q": "A uses super to call save. B follows A in the order but defines no save. Root follows B and defines save. Where does the call go?",
+   "a": "Root.",
+   "why": "The search starts after A and continues until it finds the requested method."
   }
  ]
 }

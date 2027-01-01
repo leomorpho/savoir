@@ -1,15 +1,33 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A semaphore inside every task bounds memory as well as concurrency.",
- "animation_todo": "Change creation limits, queue capacity and pool size; show tasks piling up before the resource.",
  "exercises": [
+  {
+   "id": "li-bound-created-work-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A service has two connections and cannot afford waiting tasks. How can it keep both busy?",
+   "a": "Reserve a slot before creating each task. Allow two active reservations.",
+   "why": "An internal permit check runs after the task already occupies memory.",
+   "see": "Give two connections to six jobs. Move the permit check from inside each task to before creation, or admit one job at a time. Count the tasks left waiting in memory."
+  },
+  {
+   "id": "li-bound-created-work-break",
+   "type": "qa",
+   "task": "break",
+   "q": "How can six tasks exist while only two are using the database?",
+   "a": "Create all six, then require a permit inside each task.",
+   "why": "The permit limits use of the resource but leaves other tasks waiting.",
+   "see": "Give two connections to six jobs. Move the permit check from inside each task to before creation, or admit one job at a time. Count the tasks left waiting in memory."
+  },
   {
    "type": "mcq",
    "q": "A million tasks are created. Each first acquires Semaphore(10). What has been bounded?",
    "options": [
     "The number inside the protected section",
-    "The total number of task objects",
-    "The total bytes of all inputs"
+    "The number of tasks awaiting a permit",
+    "The number of inputs held by live tasks",
+    "The number of tasks the producer creates"
    ],
    "answer": 0,
    "why": "Waiting tasks still exist. The semaphore limits entry to a section, not task creation or queued input memory.",
@@ -38,6 +56,13 @@
    "a": "Each holder waits for a resource that only a holder can release. Remove the nested acquisition or restructure ownership.",
    "why": "A limit can create a deadlock if work holding capacity depends on work waiting for that same capacity.",
    "id": "li-bound-created-work-3"
+  },
+  {
+   "id": "li-bound-created-work-transfer",
+   "type": "qa",
+   "q": "The producer spawns one new task to wait for each bounded queue insertion. What can grow?",
+   "a": "The number of pending insertion tasks.",
+   "why": "Backpressure works when the producer itself waits before generating more work."
   }
  ]
 }

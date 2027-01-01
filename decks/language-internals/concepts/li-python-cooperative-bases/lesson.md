@@ -8,6 +8,12 @@ The method resolution order, or MRO, is the sequence Python searches for methods
 
 Inside a method, `super()` continues after the defining class in that object's MRO. It is not a fixed jump to one named parent. This lets several mixins each contribute work before passing control onward.
 
+A and B both inherit from Root. The order here is A, B, Root. Watch which method bodies light up.
+
+![Switch between a direct call to Root and super(). The call moves down the method order and each body that runs lights up.](lab:demo)
+
+A direct call skips B. With `super()`, B runs before Root.
+
 Cooperative methods need compatible calling conventions. Each participant calls onward once and consumes only the arguments it owns. Direct calls to a named base can skip another participant or repeat shared-base work.
 
 ## Construction hooks

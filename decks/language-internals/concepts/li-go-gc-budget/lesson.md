@@ -10,6 +10,12 @@ If the live set itself approaches the budget, repeated collections recover littl
 
 Concurrent marking also needs help from running code. A write barrier records relevant pointer changes so mutation cannot hide reachable objects while the collector is scanning.
 
+A heap fills until it reaches its soft limit, then the collector frees what nothing references.
+
+![Choose how much data stays live. The heap is drawn cell by cell under its soft limit, with one mark per collection. Watch how often it has to collect for the same amount of new data.](lab:run)
+
+Collection frees only the unreferenced cells. The marks compare few collections with many. A real program would show different counts.
+
 ## In Go
 
 `GOGC` controls growth headroom using the live heap and scannable roots. `GOMEMLIMIT` is a soft limit on runtime-managed memory, not a hard process RSS ceiling. The collector limits how much CPU it consumes, so memory may exceed that target rather than collecting endlessly.

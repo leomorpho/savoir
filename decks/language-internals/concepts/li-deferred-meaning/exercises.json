@@ -1,15 +1,33 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Deferred interpretation means all expressions run later and safety happens automatically.",
- "animation_todo": "Choose eager strings, structured templates and deferred annotations; show expression evaluation and rendering as separate events.",
  "exercises": [
+  {
+   "id": "li-deferred-meaning-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A user's value contains a markup tag and goes into a web page. How should the page be built so the tag shows as typed?",
+   "a": "Keep the value as a separate template part and have the renderer escape it.",
+   "why": "Structure carries the boundary; the renderer has to honor it.",
+   "see": "A value is fused into one string or kept as its own part, then a renderer builds the page. Choose the method and watch whether the page turns bold or shows the tag."
+  },
+  {
+   "id": "li-deferred-meaning-break",
+   "type": "qa",
+   "task": "break",
+   "q": "A template keeps the value separate. How can a tag in that value still act as markup?",
+   "a": "The renderer joins the parts without escaping the value.",
+   "why": "A template alone does not protect anything.",
+   "see": "Choose how the string is built and rendered. The value travels into the literal, then a renderer produces a page that either shows the tag or obeys it."
+  },
   {
    "type": "mcq",
    "q": "A template string contains a call that fetches a value. Is that call delayed until a renderer consumes the template?",
    "options": [
-    "No; creating the template evaluates its interpolation expressions",
-    "Yes; every expression is stored as unevaluated code",
-    "Only if the renderer asks for the expression text"
+    "No, creating the template runs the call",
+    "Yes, the call is stored as unevaluated code",
+    "Yes, until the renderer asks for that value",
+    "No, but only if the call has no arguments"
    ],
    "answer": 0,
    "why": "Structured templates defer combination and interpretation, not the normal evaluation of interpolation values.",
@@ -24,15 +42,28 @@
   },
   {
    "type": "find_error",
-   "q": "A tool reads deferred annotations while a module is still defining classes. Which claim fails?",
+   "q": "A tool reads deferred annotations while a module is still defining its classes. Which statement is wrong?",
    "steps": [
-    "Function definition can succeed before a referenced class exists.",
-    "Reading the annotation can trigger name resolution.",
-    "Deferral guarantees that looking up a missing name will succeed."
+    "A function can be defined before a class it mentions exists.",
+    "Reading its annotation can make Python look up that class name.",
+    "Because lookup was deferred, the missing name is now found."
    ],
    "wrong": 2,
    "why": "Deferred evaluation changes when names are resolved. A reader can still request resolution too early.",
    "id": "li-deferred-meaning-3"
+  },
+  {
+   "id": "li-deferred-meaning-4",
+   "type": "mcq",
+   "q": "A search page builds its database query from a template string. Which handling keeps a user's value from changing the query?",
+   "options": [
+    "Join all parts in order, then run the text",
+    "Send each value as a bound query parameter",
+    "Escape the value using web page rules first",
+    "Rely on the template type to block injection"
+   ],
+   "answer": 1,
+   "why": "Parameters keep values out of the query syntax. Web page escaping follows the wrong destination's rules."
   }
  ]
 }

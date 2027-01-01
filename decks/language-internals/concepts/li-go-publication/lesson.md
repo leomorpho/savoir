@@ -8,6 +8,12 @@ Suppose one goroutine fills a result and then announces readiness. Another must 
 
 A lock, channel handoff or correctly used atomic publication can establish the needed ordering. The guarantee applies to writes before publication; later mutation needs its own protection.
 
+A writer fills a result and raises a ready flag. A reader waits for the flag.
+
+![Choose a plain flag, an atomic flag, or an atomic flag followed by one more write. Writer and reader are two columns with time running down. A solid arrow between them is a guaranteed order.](lab:run)
+
+The arrow covers only what is above the store in the writer column.
+
 ## In Go
 
 A send synchronizes with its corresponding receive. An atomic ready flag can publish a previously written ordinary field when a load observes the store, provided no unsynchronized later writes race with readers.

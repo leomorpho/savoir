@@ -1,15 +1,33 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A garbage-collector memory limit is a hard cap on resident memory.",
- "animation_todo": "Change live heap, allocation rate and soft limit; show collection frequency and a live set that cannot fit.",
  "exercises": [
+  {
+   "id": "li-go-gc-budget-fix",
+   "type": "qa",
+   "task": "fix",
+   "q": "A service stays under its soft limit but collects rarely. What does its live data look like?",
+   "a": "Much smaller than the limit, leaving a lot of room for new allocations.",
+   "why": "Free room between the live data and the limit decides how much can be allocated before the next collection.",
+   "see": "Choose how much data stays live. The heap is drawn cell by cell under its soft limit, with one mark per collection. Watch how often it has to collect for the same amount of new data."
+  },
+  {
+   "id": "li-go-gc-budget-break",
+   "type": "qa",
+   "task": "break",
+   "q": "The heap goes past the soft limit although the collector keeps running. Why is that possible?",
+   "a": "The live data alone is larger than the limit, and the limit is soft.",
+   "why": "Referenced cells cannot be freed, and the runtime does not spend all CPU on useless collections.",
+   "see": "Choose how much data stays live. The heap is drawn cell by cell under its soft limit, with one mark per collection. Watch how often it has to collect for the same amount of new data."
+  },
   {
    "type": "mcq",
    "q": "A Go service retains more live data than its soft memory target allows. What should you expect?",
    "options": [
-    "Collection guarantees the target can never be exceeded",
-    "More collection may recover little, and memory may exceed the target",
-    "The collector deletes the oldest reachable objects"
+    "Collection guarantees the limit is never exceeded",
+    "Collection recovers little, and memory may exceed the limit",
+    "The collector frees the oldest referenced objects",
+    "Allocations fail as soon as the limit is reached"
    ],
    "answer": 1,
    "why": "Live objects cannot be reclaimed. The soft limit must allow useful execution rather than spend all CPU repeatedly rediscovering the same live set.",
@@ -33,6 +51,13 @@
    "a": "To preserve the marking rules when references change, preventing a reachable object from being missed.",
    "why": "Application mutation and collector scanning overlap; the collector must account for edges changed after part of the heap was scanned.",
    "id": "li-go-gc-budget-3"
+  },
+  {
+   "id": "li-go-gc-budget-transfer",
+   "type": "qa",
+   "q": "Live data nearly fills the limit. What happens to collection as the service keeps allocating?",
+   "a": "It runs much more often, because each run frees only a little room.",
+   "why": "Each collection ends with little headroom, so the limit is reached again quickly."
   }
  ]
 }
