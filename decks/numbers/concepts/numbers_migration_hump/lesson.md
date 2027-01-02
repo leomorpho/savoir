@@ -6,6 +6,8 @@
 
 Suppose two households want better work elsewhere. One cannot pay the fare or survive while looking. The other can, and has a relative abroad. The second may move even though the first is poorer.
 
+![A household and three destinations with rising costs. Change its savings and see which places it can afford to reach.](lab:means)
+
 Middle-income countries often send more emigrants than the poorest. More schooled young adults may also have better chances to move.
 
 ## Two comparisons, two questions

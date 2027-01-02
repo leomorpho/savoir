@@ -6,6 +6,8 @@
 
 Imagine two countries with similar income, one long ago and one later. The later one can expect much longer lives because knowledge about germs, clean water, vaccines and antibiotics has spread. Some discoveries were costly to make but cheaper to use.
 
+![A curve of life length against income with one country on it. Change the period and watch the curve rise.](lab:curve)
+
 At one moment, life expectancy rises steeply with income at low levels and then flattens. Over decades, the whole relationship has moved upward.
 
 ## Income still leaves room for choices

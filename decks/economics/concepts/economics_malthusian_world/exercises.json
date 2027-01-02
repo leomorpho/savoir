@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Any big invention must have made ordinary people permanently richer.",
- "animation_todo": "A fixed field that feeds a village over generations. One setting: crop yield. The village grows until each household's plate returns close to its old size.",
  "exercises": [
+  {
+   "id": "economics_malthusian_world-escape-trap",
+   "type": "qa",
+   "task": "escape",
+   "q": "With fixed land, what would let food per household keep rising instead of being swallowed by population growth?",
+   "a": "Gains that keep coming and families that stay smaller.",
+   "why": "One gain is absorbed when more children survive and more homes share the same land.",
+   "see": "Houses stand on fixed land. You choose one farming advance or repeated ones, and large or small families. Over three generations, watch the number of homes and the food each has."
+  },
+  {
+   "id": "economics_malthusian_world-plague-then-recover",
+   "type": "qa",
+   "task": "wages",
+   "q": "A plague leaves fewer people on the same land. Why might the survivors' better living standard not last?",
+   "a": "As numbers recover, the land is shared among more people again and each one gets less.",
+   "why": "The gain depends on workers staying scarce.",
+   "see": "Six homes share fixed land. You choose whether plague strikes and whether numbers recover later. Watch the food per home rise and perhaps fall back."
+  },
   {
    "id": "economics_malthusian_world-better-crop",
    "type": "qa",

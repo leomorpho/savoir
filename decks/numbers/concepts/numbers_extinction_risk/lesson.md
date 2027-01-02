@@ -8,6 +8,8 @@ Imagine checking a few hundred kinds of animal in well-studied groups and findin
 
 The **Red List** has assessed only a small fraction of species. The often quoted million threatened species comes from this kind of extrapolation.
 
+![A field of species with a small checked patch, some at risk. Change whether the figure covers only those or all species.](lab:spread)
+
 ## Gone takes proof
 
 Species recorded extinct since 1500 are far fewer than those listed as threatened. Proving that none survive can take years, and listed species are mostly still living.

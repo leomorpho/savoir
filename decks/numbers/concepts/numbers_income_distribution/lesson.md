@@ -6,6 +6,10 @@
 
 On a **log scale**, one, two, four and eight money units are equally spaced. Each step doubles income. One extra unit doubles a person's income at one, but adds only a little at eight.
 
+![Columns count households along an income ruler. Change between steps of equal amounts and steps that double.](lab:ruler)
+
+![A poorer and a richer household stand as two columns. Change which one receives one extra unit.](lab:gain)
+
 That is why a fixed gain can change much more for a poorer household. The same scale helps show a wide spread without crushing most people into one corner.
 
 ## The middle has people in it

@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Cheaper prices are always good news, and lower inflation makes things cheap again.",
-  "animation_todo": "A household ledger with pay above and a fixed loan payment below. One setting lowers all pay and prices, and the loan takes up more of the pay bar.",
   "exercises": [
+    {
+      "id": "economics_deflation_japan_weight",
+      "type": "qa",
+      "task": "weight",
+      "q": "A loan payment is fixed in money. What happens to its weight when pay and prices move together, up or down?",
+      "a": "It takes a larger share of pay when pay falls and a smaller share when pay rises.",
+      "why": "The payment does not move with prices, so what moves is its share of pay.",
+      "see": "A green bar shows pay and a locked gold bar shows a loan payment. Change whether pay and prices fall, rise or hold. The green bar moves, the gold one shakes but stays, and the share it takes updates."
+    },
+    {
+      "id": "economics_deflation_japan_zero",
+      "type": "qa",
+      "task": "zero",
+      "q": "A firm needs real pay to fall without cutting anyone's payslip. How can inflation make that possible?",
+      "a": "With some inflation, freezing pay or raising it by less than prices lowers real pay. At zero inflation it takes a cut in the number.",
+      "why": "A positive target gives room to adjust pay without actual cuts.",
+      "see": "One bar shows the number on a payslip and another what it buys. Change the inflation target and the payslip change. The bars show whether real pay falls while the written number stays level or rises."
+    },
     {
       "id": "economics_deflation_japan-heavier-debt",
       "type": "mcq",

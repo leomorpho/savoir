@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Ranking health problems by deaths shows what matters most, and the weights in DALYs are measurements.",
- "animation_todo": "Stacks of death years and years with illness. One setting changes a condition's disability weight, changing only its illness stack and possibly its total rank.",
  "exercises": [
+  {
+   "id": "numbers_daly_see",
+   "type": "qa",
+   "task": "see",
+   "q": "A common long illness causes few deaths. Which measure can show it outweighing a deadlier condition: deaths, years of life lost or DALYs?",
+   "a": "DALYs, because they add time lived in poor health to years lost by death.",
+   "why": "Deaths and life years see only mortality.",
+   "see": "Two columns compare a long illness with a deadlier one. Choose deaths, life years lost or DALYs. The column heights change. Compare which illness ranks higher under each measure."
+  },
+  {
+   "id": "numbers_daly_weight",
+   "type": "qa",
+   "task": "weight",
+   "q": "Nobody's health changes, but another group is asked how bad a condition is. What can happen to its rank?",
+   "a": "The rank can flip. A milder judgment counts each year less, a harsher one counts it more.",
+   "why": "Disability weights are judgments, not measurements.",
+   "see": "An illness column sits beside another condition. Choose whether people living with it or outsiders judge severity. Only the years-ill blocks change. The death-related part of the comparison stays fixed."
+  },
   {
    "id": "numbers_daly_back",
    "type": "mcq",

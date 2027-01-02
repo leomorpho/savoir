@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "One converted number gives the true size of an economy for every purpose.",
- "animation_todo": "A household ledger with rent, food and a dollar loan payment. One setting: the exchange rate. The loan line changes sharply while the local lines stay nearly still.",
  "exercises": [
+  {
+   "id": "economics_ppp_vs_market-pick-measure",
+   "type": "qa",
+   "task": "convert",
+   "q": "How do you choose between market exchange rates and purchasing power parity?",
+   "a": "Use market rates for foreign debts and trade, and parity to compare what incomes buy at home.",
+   "why": "Each conversion answers a different question.",
+   "see": "A ledger shows local rent, food and a dollar loan. You choose the conversion and whether the currency halves. The loan row changes sharply while local rows barely move."
+  },
+  {
+   "id": "economics_ppp_vs_market-dearer-cut",
+   "type": "qa",
+   "task": "haircut",
+   "q": "Why can a haircut become dearer in a country even though barbers cut no faster?",
+   "a": "Factories become more productive, wages rise across the economy, and barbers must be paid more to stay.",
+   "why": "Services cannot be imported to even out prices.",
+   "see": "Factories, a barber and coin stacks are shown. You change how much factories produce and how fast the barber works. Watch wages and the haircut price."
+  },
   {
    "id": "economics_ppp_vs_market-cheap-haircut",
    "type": "qa",

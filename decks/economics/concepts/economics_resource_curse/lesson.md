@@ -6,6 +6,8 @@
 
 A country strikes gas. Foreign buyers want its currency to buy it, so the currency rises. A local factory's goods now cost more abroad, and cheaper imports arrive. Losing that factory can also lose skills that are hard to rebuild.
 
+![A gas field, a currency gauge and a factory crate for a buyer abroad. Change foreign demand for gas and watch whether the crate still sells.](lab:currency)
+
 ## Spend the income on purpose
 
 If rulers need few taxes, citizens may have less leverage over them. If each boom year is spent at once, a price fall can force sharp cuts.

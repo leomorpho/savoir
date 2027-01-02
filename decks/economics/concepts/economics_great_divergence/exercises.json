@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "One obvious advantage explains a historic lead, and seeing it first is proof.",
- "animation_todo": "Two living standard lines over time for Europe and China. One setting: the proposed date of divergence. Candidate causes that arrive after that date fade out.",
  "exercises": [
+  {
+   "id": "economics_great_divergence-sieve",
+   "type": "qa",
+   "task": "sieve",
+   "q": "Suppose a gap between two regions was already clear by a certain date. What must be true of any cause proposed for it?",
+   "a": "It has to be in place before the gap appears. Something that arrives later cannot have opened it, though arriving earlier does not show that it did.",
+   "why": "Dating rules causes out. It does not weigh the ones that remain.",
+   "see": "A time axis shows when a gap is clear, before 1700 or around 1800 in this teaching sketch. Choose a cause: old market rules, coal near mills, later railways or mass schooling. A cause arriving after the gap is crossed out."
+  },
+  {
+   "id": "economics_great_divergence-test",
+   "type": "qa",
+   "task": "test",
+   "q": "A region had a proposed advantage and later grew mills. What kind of check could tell whether that advantage mattered, rather than some other story?",
+   "a": "Look for a pattern this story predicts and others do not, such as where mills gathered, and study places that had the advantage but grew no mills.",
+   "why": "The mere presence of an advantage fits every story that accepts it.",
+   "see": "Five places are shown, each with the proposed advantage. Choose what to look at, mere presence or where mills grew, and whether to compare places without mills. Only a distinct prediction with a contrast can separate the stories."
+  },
   {
    "id": "economics_great_divergence-why-date",
    "type": "qa",

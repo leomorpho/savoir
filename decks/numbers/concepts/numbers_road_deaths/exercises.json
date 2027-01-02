@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "More cars mean more deaths, and safer cars solve the problem.",
- "animation_todo": "A single crossing where a car meets a walker. One setting: the street design, shared or separated with a raised slow crossing. The paths show whether the two can meet, whatever protection the car has inside.",
  "exercises": [
+  {
+   "id": "numbers_road_deaths_victims",
+   "type": "qa",
+   "task": "victims",
+   "q": "Why should a road safety plan start with who is being killed?",
+   "a": "The right fix depends on it. Walkers need slower speeds and crossings, while passengers need protection inside the car.",
+   "why": "A fix helps only those it reaches.",
+   "see": "A car approaches a crossing. Each round says who the victims are. Choose a fix. The car gains protection, slows before a raised crossing or more cars appear."
+  },
+  {
+   "id": "numbers_road_deaths_street",
+   "type": "qa",
+   "task": "street",
+   "q": "How can a street act on the meeting of cars and walkers itself, even without changing how many cars there are?",
+   "a": "By lowering vehicle speeds and separating the paths.",
+   "why": "Design decides whether and how hard they meet.",
+   "see": "A walker crosses a street as a car arrives. Change the speed and whether paths are separated. The car reaches the walker, slows or stops short of a raised crossing."
+  },
   {
    "id": "numbers_road_deaths_cars_only",
    "type": "mcq",

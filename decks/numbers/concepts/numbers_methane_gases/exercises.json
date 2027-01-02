@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "There is one true conversion from methane to CO2, and fixing gas leaks would end most methane.",
- "animation_todo": "Two equal puffs released over a field, one methane and one CO2, drawn as shrinking clouds sized by their warming. One slider sets years since release: the methane cloud starts far larger and fades while the CO2 cloud lingers.",
  "exercises": [
+  {
+   "id": "numbers_methane_gases_cut",
+   "type": "qa",
+   "task": "cut",
+   "q": "Methane and CO2 behave differently after releases fall. Which level drops within decades, and which one keeps building unless releases stop?",
+   "a": "Methane's level can drop within years to decades. CO2 lasts for centuries and keeps building while it is added.",
+   "why": "How long a gas lasts decides how its level answers a cut.",
+   "see": "Two clouds over a field stand for methane and CO2 in the air. Choose whose releases fall. Decades later one cloud shrinks quickly while the other only stops growing."
+  },
+  {
+   "id": "numbers_methane_gases_sources",
+   "type": "qa",
+   "task": "sources",
+   "q": "Why does a plan aimed only at fossil fuel leaks miss most human methane, and what would a broader plan add?",
+   "a": "Fossil fuels are about a third. Farming is the largest source and waste adds more, so they need action too.",
+   "why": "Most human methane comes from elsewhere than leaks.",
+   "see": "Three stacks of blocks show illustrative shares from fossil leaks, farming and waste. Choose two sources to address. Their blocks turn green and a total shows how much methane is covered."
+  },
   {
    "id": "numbers_methane_gases_spans",
    "type": "mcq",

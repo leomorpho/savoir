@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A newer, different figure for the same year means conditions changed.",
- "animation_todo": "A line of past-year estimates with a shaded range. One setting switches report edition and redraws the whole line while the years stay fixed.",
  "exercises": [
+  {
+   "id": "numbers_modelled_estimates_one_edition",
+   "type": "qa",
+   "task": "fair",
+   "q": "You want to know whether a figure changed between two past years. Which report editions should the two numbers come from, and why?",
+   "a": "Both from the same edition, so a change of method or data cannot pose as a change in the world.",
+   "why": "Different editions can recalculate the same years.",
+   "see": "Posts show estimates for the first and last of five years. You choose which edition each number is read from. Mixing editions creates a difference that comes from the method."
+  },
+  {
+   "id": "numbers_modelled_estimates_clear_gap",
+   "type": "qa",
+   "task": "ranges",
+   "q": "Two estimated rates differ. When can you say with some confidence which is higher?",
+   "a": "When the gap is large compared with the uncertainty, so the ranges do not overlap much.",
+   "why": "Middle estimates alone overstate the precision.",
+   "see": "Two ranges are drawn around middle estimates. You change the gap between the middles and the width of each range. Only a wide gap with narrow ranges separates them."
+  },
   {
    "id": "numbers_modelled_estimates_revision",
    "type": "qa",

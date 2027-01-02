@@ -6,6 +6,8 @@
 
 A first motorway links busy places and transforms trade. After many similar projects, another road may carry little traffic. Its construction loan remains. If more investment earns less while debt keeps rising, the same policy can turn from a help into a strain.
 
+![Towns are joined road by road while loans pile up. Change the number of roads and compare the traffic on later ones.](lab:roads)
+
 ## Who pays for the investment
 
 Low returns for savers can leave households with less income while borrowers get cheap funds to build. Raising consumption then means shifting income away from groups that benefited.

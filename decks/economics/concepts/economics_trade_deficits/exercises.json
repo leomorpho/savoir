@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "A deficit is a loss and a surplus a sign of strength.",
-  "animation_todo": "A ledger shows goods flowing in and claims flowing out. One setting changes the funding from long investment to short foreign loans, then lenders decline to renew and only the short loans vanish.",
   "exercises": [
+    {
+      "id": "economics_trade_deficits_stop",
+      "type": "qa",
+      "task": "stop",
+      "q": "Two countries run the same trade deficit. What kind of funding and use would keep one safe from a sudden stop?",
+      "a": "Long-term investment that builds productive capacity, rather than short foreign-currency loans feeding a property boom.",
+      "why": "Risk depends on how the gap is owed and what it funds, not on its size.",
+      "see": "Goods arrive in a country and claim papers travel abroad. Change whether they are short loans or long investment and what the money builds. When lenders refuse to renew, only short loans rush away."
+    },
+    {
+      "id": "economics_trade_deficits_surplus",
+      "type": "qa",
+      "task": "surplus",
+      "q": "A country sells abroad what its households cannot afford to buy. What would shrink that surplus without shrinking output?",
+      "a": "Giving households a larger share of income, so they buy more of what the economy makes.",
+      "why": "A surplus can reflect weak spending at home, though this account is debated.",
+      "see": "A tall column shows output split into home purchases and exports, with a second column for what leaves. Change the household share of income or cut output. The gold export column shrinks as home buying or output changes."
+    },
     {
       "id": "economics_trade_deficits-where-money-goes",
       "type": "mcq",

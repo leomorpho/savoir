@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A fall in the average means pupils learned less, and one event explains it.",
- "animation_todo": "A line of pupils standing on a school gate's two sides, each with a test score above. One slider keeps more of the pupils who would have left inside the gate. The average line falls while existing scores do not change.",
  "exercises": [
+  {
+   "id": "numbers_pisa_decline_mix",
+   "type": "qa",
+   "task": "mix",
+   "q": "More weaker pupils stay in school and sit a test. How can you tell whether the others learned less?",
+   "a": "Compare scores of comparable pupils, the same kind as before, instead of the overall average.",
+   "why": "The average moves when the tested group changes.",
+   "see": "Pupils with scores stand by a school gate, and weaker ones come back inside. Choose what to compare. The chosen pupils light up and their figure shows what it can tell."
+  },
+  {
+   "id": "numbers_pisa_decline_timing",
+   "type": "qa",
+   "task": "timing",
+   "q": "How does the timing of a fall in scores help judge whether school closures explain it?",
+   "a": "A fall that starts before closures and continues after cannot be explained by closures alone.",
+   "why": "A temporary shock should show in the timing.",
+   "see": "Bars of test scores run across the years with closures marked in the middle. Judge whether closures explain the fall. Scores appear before, during and after the shaded period."
+  },
   {
    "id": "numbers_pisa_decline_closures",
    "type": "mcq",

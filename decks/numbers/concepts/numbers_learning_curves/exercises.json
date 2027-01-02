@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "All technologies get cheaper with time at about the same pace.",
- "animation_todo": "Two price curves against units built: stacks of identical panels and a few large reactors. One control doubles production and only the panel curve reliably steps down.",
  "exercises": [
+  {
+   "id": "numbers_learning_curves_repeat",
+   "type": "qa",
+   "task": "repeat",
+   "q": "What lets the lessons from making one unit lower the cost of the next ones?",
+   "a": "Making the same design many times, so that a fix to the process helps later batches.",
+   "why": "Large projects that are few and changed on site rarely repeat the same work.",
+   "see": "A floor fills with identical panels or a few different sites, beside columns of unit cost. Choose whether the design stays the same and how many are built. The cost columns step down only when both repeat."
+  },
+  {
+   "id": "numbers_learning_curves_paths",
+   "type": "qa",
+   "task": "plan",
+   "q": "A young technology may or may not keep getting cheaper. How should a long plan treat its price?",
+   "a": "Test more than one price path, such as one that stays level and one that falls, before choosing.",
+   "why": "A single held price or a single falling path can each turn out badly wrong.",
+   "see": "Two platforms show a price that stays level and one that falls. Choose which paths your plan looks at, then run it to see what happened and whether that outcome had been considered."
+  },
   {
    "id": "numbers_learning_curves_panel_reactor",
    "type": "qa",

@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Lives lengthen mainly because a country gets richer.",
- "animation_todo": "A scatter curve of life expectancy against income. One setting advances the year and lifts the curve at the same income levels, showing a move separate from getting richer.",
  "exercises": [
+  {
+   "id": "numbers_preston_curve_longer",
+   "type": "qa",
+   "task": "longer",
+   "q": "How can a place live much longer without earning any more?",
+   "a": "The whole curve rises over time as health knowledge spreads, so the same income buys longer lives.",
+   "why": "Moving along a curve and moving the curve are different.",
+   "see": "A disc sits on a curve of life length against income. Choose the period and the income. The later curve lies higher at every income."
+  },
+  {
+   "id": "numbers_preston_curve_compare",
+   "type": "qa",
+   "task": "compare",
+   "q": "Which comparison shows whether life expectancy rose at the same income: rich and poor in one year, or similar incomes in two periods?",
+   "a": "Similar incomes in two periods.",
+   "why": "One year shows a slope, not how the relationship moved.",
+   "see": "A curve shows one year. Choose to compare rich and poor, two periods or new income units, and see which reveals a shift. Watch whether the whole curve moves or only the point on it."
+  },
   {
    "id": "numbers_preston_curve_same_income",
    "type": "qa",

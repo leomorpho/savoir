@@ -6,6 +6,8 @@
 
 Suppose a smoker with high blood pressure dies of a heart attack. Removing either exposure might have prevented that death. It can appear in both the tobacco and high blood pressure estimates, although only one person died.
 
+![Twelve deaths seen through a risk lens. Change the lens and watch some of the same deaths light up under both.](lab:lens)
+
 ## The certificate does not name the risk
 
 **Risk factors** are changeable exposures, such as high blood pressure, tobacco and air pollution. Studies estimate how an exposure changes disease risk and apply that relationship to deaths. No certificate needs to say "air pollution" for researchers to estimate its effect.

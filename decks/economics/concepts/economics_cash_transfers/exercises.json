@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Cash mostly gets wasted or causes inflation, or conditions are always better.",
- "animation_todo": "A girl's household ledger after leaving school. One setting: payment requires attendance or not. The next payment reaches the ledger or stops.",
  "exercises": [
+  {
+   "id": "economics_cash_transfers-design",
+   "type": "qa",
+   "task": "design",
+   "q": "When should a school payment carry an attendance condition, and when should it not: to protect girls who leave, or to push attendance?",
+   "a": "No condition if the goal is to keep protecting her after she leaves. A condition if the goal is a direct reason to attend.",
+   "why": "A condition withdraws money from exactly those who miss it.",
+   "see": "A girl leaves school before a payment is due. The goal is given. Choose payment on attendance or with no condition, and see whether the money still reaches the household ledger."
+  },
+  {
+   "id": "economics_cash_transfers-town",
+   "type": "qa",
+   "task": "town",
+   "q": "Cash arrives in a town. Under what conditions can it raise neighbours' sales and income with little price rise?",
+   "a": "The money is spent locally, and local firms have room to produce more.",
+   "why": "One family's spending becomes another's income. Firms already flat out mostly raise prices.",
+   "see": "A family receives a coin beside a neighbour's shop. Choose whether the shop has spare room and whether the money is spent locally or elsewhere. Goods and the price tag respond."
+  },
   {
    "id": "economics_cash_transfers-village-prices",
    "type": "qa",

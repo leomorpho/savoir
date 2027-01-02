@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Give a poor economy the machines and schooling and it will be as productive as a rich one.",
- "animation_todo": "Two weaving rooms with identical looms and workers. One setting: whether faults and stock are tracked. Broken looms and missing thread change the cloth pile.",
  "exercises": [
+  {
+   "id": "economics_development_accounting-match",
+   "type": "qa",
+   "task": "match",
+   "q": "A weaving room has looms standing idle from unnoticed faults and missing thread. How could it produce much more without buying any loom?",
+   "a": "Track faults and stock and fix trouble early, so the looms it already has keep working.",
+   "why": "New looms cost money and stop for the same reasons.",
+   "see": "A room has four identical looms, and untracked faults stop half. Choose whether faults are tracked and whether two more looms are bought. The working looms decide how many bolts of cloth appear."
+  },
+  {
+   "id": "economics_development_accounting-move",
+   "type": "qa",
+   "task": "move",
+   "q": "Two firms share a fixed set of looms, and one gets more cloth from each. How can total output rise with no new loom or invention?",
+   "a": "Let the looms move to the firm that uses them better.",
+   "why": "When weak firms keep hold of resources that stronger ones would use well, the whole economy produces less.",
+   "see": "A stronger and a weaker firm wait for twelve looms. Give them to the weak firm, split them, or give them to the strong firm. The looms move and the total cloth bar changes."
+  },
   {
    "id": "economics_development_accounting-money-flows",
    "type": "qa",

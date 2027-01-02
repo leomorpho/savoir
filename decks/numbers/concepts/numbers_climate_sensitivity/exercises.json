@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Sensitivity of 3 degrees means the world will be 3 degrees warmer in 2100.",
- "animation_todo": "A globe with an ice cap and a thermometer after CO2 has doubled. One slider moves through the centuries: the ice edge retreats, vapour thickens and the temperature climbs well past its first step.",
  "exercises": [
+  {
+   "id": "numbers_climate_sensitivity_change",
+   "type": "qa",
+   "task": "change",
+   "q": "Sensitivity and a temperature for 2100 are different things. Which of them depends on the emissions path, and which on feedbacks?",
+   "a": "The 2100 temperature depends on the emissions path. Sensitivity, the warming per lasting doubling, depends on how feedbacks amplify the push.",
+   "why": "A path sets how big the push is. Feedbacks set how strongly the planet answers it.",
+   "see": "A globe with an ice cap sits beside a warming column. Change what differs between two studies: the emissions path or feedback strength. The column, ice and vapour respond, showing which difference moves which number."
+  },
+  {
+   "id": "numbers_climate_sensitivity_reading",
+   "type": "qa",
+   "task": "reading",
+   "q": "What history of CO2 and what moment in time does a sensitivity of about 3 °C describe?",
+   "a": "CO2 doubled and held there, read in the long run after the planet has adjusted.",
+   "why": "It is not a forecast for any particular year.",
+   "see": "A globe and warming column follow CO2. Change whether CO2 stays doubled and which moment is read. A temporary doubling or an early year leaves the column short of the long-run level."
+  },
   {
    "id": "numbers_climate_sensitivity_feedback",
    "type": "qa",

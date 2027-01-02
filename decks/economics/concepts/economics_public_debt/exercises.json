@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Debt only falls if repaid, or there is one safe debt ratio for every country.",
-  "animation_todo": "A debt bar and an income bar growing year by year. One setting is the gap between interest and growth, and the debt ratio bends down or up.",
   "exercises": [
+    {
+      "id": "economics_public_debt-ratio-race",
+      "type": "qa",
+      "task": "ratio",
+      "q": "A government repays nothing. What decides whether its debt grows or shrinks as a share of income?",
+      "a": "Whether growth or the interest rate is ahead, and how much it newly borrows. Faster growth with modest borrowing lowers the share.",
+      "why": "The burden is debt compared with income, so income growing faster than debt shrinks it.",
+      "see": "Columns of income and debt grow over four long periods. Change whether growth or interest is ahead and whether new borrowing is modest or large. A line shows debt as a share of income."
+    },
+    {
+      "id": "economics_public_debt-stop-spiral",
+      "type": "qa",
+      "task": "jolt",
+      "q": "Why can borrowing in its own currency still leave a country open to a bond market spiral, and what can stop it?",
+      "a": "Funds needing cash can force sales that push prices down and force more sales. A central bank able to create the money can buy and break the chain.",
+      "why": "Own money protects against running out, not against a sudden jump in borrowing costs.",
+      "see": "Funds hold bonds beside a column for the bond price. Change the currency and whether the central bank buys. Bonds are sold one after another, and the price either steadies or collapses."
+    },
     {
       "id": "economics_public_debt-shrinking-debt",
       "type": "mcq",

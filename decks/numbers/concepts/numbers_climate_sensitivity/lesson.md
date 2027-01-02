@@ -6,6 +6,8 @@
 
 Imagine CO2 doubles and stays there. The extra gas alone would warm a little over one degree. Warming then melts snow and ice, so less sunlight is reflected away. Warmer air also holds more water vapour, which traps more heat. The result is further warming.
 
+![A globe with an ice cap stands beside a thermometer column. Change whether feedbacks act and watch the warming.](lab:feed)
+
 The best estimate is about 3 °C, drawing on physics, measurements and past climates. How high it could be is debated. Ice ages show that the planet can respond strongly to a push.
 
 ## A date needs a path

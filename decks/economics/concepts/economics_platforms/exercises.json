@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A free service cannot harm its users.",
- "animation_todo": "Guests and organisers on two sides of a party app. Raise the guests’ entry fee and watch guests leave, then organisers follow.",
  "exercises": [
+  {
+   "id": "economics_platforms-set-payer",
+   "type": "qa",
+   "task": "price",
+   "q": "One side of an app leaves if charged, and the other will pay to reach it. Who should pay?",
+   "a": "The side that wants to reach the others. Let the side that would leave in free.",
+   "why": "Each side comes for the other. Losing the price-shy side empties the app of the reason to pay.",
+   "see": "Guests and organisers stand on either side of an app. The round says which group leaves if charged. Choose who pays and watch whether one side leaves and the other follows it."
+  },
+  {
+   "id": "economics_platforms-way-out",
+   "type": "qa",
+   "task": "leave",
+   "q": "An app raises its fee. What would let users leave without losing contact with the other side?",
+   "a": "Both sides already using a second app, with no loyalty reward tying them to the first.",
+   "why": "A second app keeps the match available. A reward for staying can weaken that way out.",
+   "see": "An app links guests and organisers and raises its fee. Choose whether people use a second app and whether the first offers a loyalty reward. Watch both groups move across or stay and pay."
+  },
   {
    "id": "economics_platforms-who-pays",
    "type": "mcq",

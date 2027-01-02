@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The gap comes mainly from employers paying women less for identical work.",
- "animation_todo": "Two partners’ earnings lines from a first child onward. Slide the premium for being always available and watch the lines split.",
  "exercises": [
+  {
+   "id": "economics_child_penalty-change",
+   "type": "qa",
+   "task": "change",
+   "q": "One parent takes an on-call job that pays a large premium and the other a flexible one. Which workplace change would keep their earnings from drifting apart?",
+   "a": "Letting colleagues cover for each other, which removes most of the premium for being always available.",
+   "why": "More leave or equal rates for equal work leave the premium in place, so the careers still split.",
+   "see": "Two earnings lines start level when a first child arrives. Choose a workplace change: more leave, equal rates, or colleagues covering. The run draws each parent's earnings year by year."
+  },
+  {
+   "id": "economics_child_penalty-split",
+   "type": "qa",
+   "task": "split",
+   "q": "A couple with a baby can share an on-call job that pays a big premium, give it to one partner, or skip it. Which earns the family most, and which keeps the two careers level?",
+   "a": "One partner holding it earns the most, and the careers split. Sharing it keeps them level while giving up some family income.",
+   "why": "Specialising pays because availability carries a premium, and that same choice pulls the two careers apart.",
+   "see": "Two earnings lines follow the parents after a first child. Change who takes the on-call work. The run shows each yearly income, the family total and the gap between the partners."
+  },
   {
    "id": "economics_child_penalty-greedy-hours",
    "type": "mcq",

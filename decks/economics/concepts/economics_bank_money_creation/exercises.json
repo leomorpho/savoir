@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Banks lend out savers' money, or more reserves automatically mean more lending.",
-  "animation_todo": "Two facing ledger pages, the bank's and the baker's. One setting is the number of loans outstanding: lending adds matching lines on both pages and repayment erases them.",
   "exercises": [
+    {
+      "id": "economics_bank_money_creation_source",
+      "type": "qa",
+      "task": "source",
+      "q": "A baker needs new money to spend, and no saver's balance may fall. What can a bank do to provide it?",
+      "a": "Make a new loan. The loan and a matching deposit are written at the same time.",
+      "why": "Lending creates a deposit, so no saver's money has to move.",
+      "see": "Two ledger pages face each other, with a saver's line on the bank's side. Change whether the bank moves savings, makes a loan or takes repayment. Lines appear, shrink or disappear, and the total amount of money changes."
+    },
+    {
+      "id": "economics_bank_money_creation_reserves",
+      "type": "qa",
+      "task": "reserves",
+      "q": "A central bank adds lots of reserves, yet a bank does not lend more. What might be missing?",
+      "a": "A worthwhile borrower or enough bank capital. Reserves supply neither of those.",
+      "why": "Lending is limited by borrowers, capital and rates, not by spare reserves.",
+      "see": "A gate stands between a bank and a borrower. Each round has one thing missing. Change what is added: reserves, borrowers or capital. Only adding the missing piece lifts the gate and sends a loan across."
+    },
     {
       "id": "economics_bank_money_creation-loan-from-where",
       "type": "mcq",

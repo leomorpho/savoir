@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "This year's fertility rate is the number of children women are actually having over their lives.",
- "animation_todo": "One group of women's births drawn along an age timeline and grouped into calendar years. One setting shifts births later, lowering nearby years while keeping the lifetime total.",
  "exercises": [
+  {
+   "id": "numbers_fertility_rate_measure_timing_dip",
+   "type": "qa",
+   "task": "dip",
+   "q": "This year's fertility rate is low, but each woman may still end up with two children. How?",
+   "a": "Women are having children later, so births that would have happened now appear in later years.",
+   "why": "The yearly rate mixes timing with family size.",
+   "see": "Stacks show one group of women's births at each age. You set whether births start later and how many each woman finishes with. This year's rate can dip while the lifetime total holds."
+  },
+  {
+   "id": "numbers_fertility_rate_measure_mothers",
+   "type": "qa",
+   "task": "replace",
+   "q": "Why does keeping each generation the same size need more than two births per woman, and more where death rates are higher?",
+   "a": "Only daughters who survive to have children replace mothers, and slightly more boys than girls are born.",
+   "why": "Replacement counts future mothers, not all births.",
+   "see": "Six mothers face a row of daughters who survive to become mothers. You change the births per woman under low or high death rates. Too few births leave the next generation smaller."
+  },
   {
    "id": "numbers_fertility_rate_measure_postpone",
    "type": "qa",

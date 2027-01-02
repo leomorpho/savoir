@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The risk of one event equals the risk a person faces overall.",
- "animation_todo": "A woman's life as a path with one marked gate per birth, each with the same small chance of harm. One control sets the number of births and the gates multiply along the path.",
  "exercises": [
+  {
+   "id": "numbers_maternal_mortality_gap",
+   "type": "qa",
+   "task": "gap",
+   "q": "One place has twice the risk per birth of another. When is the gap in lifetime risk more than twice?",
+   "a": "When women in the riskier place also give birth more often.",
+   "why": "Lifetime risk depends on the danger each time and on how often it is faced.",
+   "see": "Two paths have one gate per birth. The second place has two births. Choose the number of births in the riskier place and compare lifetime risk."
+  },
+  {
+   "id": "numbers_maternal_mortality_ready",
+   "type": "qa",
+   "task": "ready",
+   "q": "A birth emergency can start at any hour. What arrangement is able to treat it?",
+   "a": "Skilled people, equipment and transport that are available around the clock.",
+   "why": "An emergency cannot be scheduled.",
+   "see": "An emergency begins at home, far from blood and surgery. Choose one planned visit, a nearby helper, or a helper with transport. Follow the route to see whether treatment can be reached in time."
+  },
   {
    "id": "numbers_maternal_mortality_lifetime",
    "type": "mcq",

@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "More years of schooling automatically make a country richer.",
- "animation_todo": "A classroom and a workplace ladder. One setting: what another school year teaches, skill or only a credential. See whether extra output rises when everyone has it.",
  "exercises": [
+  {
+   "id": "economics_schooling_growth-country",
+   "type": "qa",
+   "task": "country",
+   "q": "Every pupil gets one more year of school. What has to be true for the country as a whole to produce more?",
+   "a": "The year must build a skill, and workplaces must be able to use it.",
+   "why": "A certificate everyone holds sets nobody apart and adds nothing to what they can do.",
+   "see": "A class gets another year. Choose whether it gives a certificate or a skill, and whether workplaces can use it. The output pile shows whether the country makes more."
+  },
+  {
+   "id": "economics_schooling_growth-compare",
+   "type": "qa",
+   "task": "compare",
+   "q": "You want to know whether schooling itself raises pay. Which groups should you compare, and why?",
+   "a": "Groups whose schooling differed for a reason unrelated to ability, such as a leaving-age rule that made some stay longer.",
+   "why": "If people choose how long to stay, talent and wishes are mixed into the pay gap.",
+   "see": "Eight pupils, some talented, are sorted into those who stayed and those who left. Choose how they were separated: own choice, top marks, a rule or their later pay. Watch the mix in each group."
+  },
   {
    "id": "economics_schooling_growth-empty-seats",
    "type": "qa",

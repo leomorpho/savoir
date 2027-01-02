@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Because much has been spent, the project must be continued to avoid wasting it.",
- "animation_todo": "A half-built warehouse with the spent 6 sealed under its floor. One setting: the value of the finished building. A two-pan scale weighs it against the cost still to pay and tips to finish or stop.",
  "exercises": [
+  {
+   "id": "economics_marginal_decisions-weigh-next-step",
+   "type": "qa",
+   "task": "go",
+   "q": "A project has already absorbed money that cannot be recovered. How should someone choose between finishing it and stopping?",
+   "a": "Compare only what lies ahead: finishing's remaining cost against what it produces, and stopping's own future costs. Ignore the spent money.",
+   "why": "The past payment is the same under both choices, so it cannot tell them apart.",
+   "see": "A half-built warehouse sits on spent money. You can switch between finishing and stopping, and change the spent amount. A balance weighs the cost still to pay against the finished value. The spent amount never moves the balance."
+  },
+  {
+   "id": "economics_marginal_decisions-stop-costs",
+   "type": "qa",
+   "task": "flip",
+   "q": "Finishing would turn a larger remaining cost into a smaller value. What could still make finishing the better next step?",
+   "a": "A future cost of stopping, such as a penalty or demolition, larger than the loss from finishing.",
+   "why": "Costs of stopping have not happened yet, so they belong in the comparison.",
+   "see": "The warehouse's remaining cost exceeds its finished value. You can set a penalty for stopping and the money already spent. A large enough penalty tips the choice to finishing, while changing the spent amount changes nothing."
+  },
   {
    "id": "economics_marginal_decisions-ticket-storm",
    "type": "qa",

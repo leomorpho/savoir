@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "If inequality rose in your country, inequality among the world's people must have risen.",
- "animation_todo": "Two countries' households on one income ruler. One control grows the poorer country's incomes: its own spread widens while the two hills move closer together.",
  "exercises": [
+  {
+   "id": "numbers_global_inequality_ruler",
+   "type": "qa",
+   "task": "grow",
+   "q": "A large poorer country grows. How can its growth first narrow inequality among all people and later widen it?",
+   "a": "While catching up its households move toward richer ones. Once well above the middle, further gains carry them away from the poorer households.",
+   "why": "The effect depends on where the growing households stand among everyone.",
+   "see": "Balls are households from a growing country, other poor places and rich places, on one income ruler. Change how far the country grows and see whether inequality among all of them shrinks or rises."
+  },
+  {
+   "id": "numbers_global_inequality_columns",
+   "type": "qa",
+   "task": "ratio",
+   "q": "Two incomes rise. How can a rise keep their ratio, and how can another keep their money gap?",
+   "a": "Doubling both keeps the ratio and widens the gap. Adding the same amount to both keeps the gap and shrinks the ratio.",
+   "why": "Ratios and money gaps measure different things.",
+   "see": "Two columns start at five and fifty. Change between doubling both and adding ten to both. The ratio and the money gap are then shown beneath."
+  },
   {
    "id": "numbers_global_inequality_both",
    "type": "mcq",

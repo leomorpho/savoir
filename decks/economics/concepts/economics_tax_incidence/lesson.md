@@ -6,6 +6,8 @@
 
 A city taxes every business inside its borders. Some firms can move away, so they stay only if something gets cheaper. The land cannot move. Its rent or price can fall, leaving landowners with part of a bill addressed to firms.
 
+![A tax of four split into a higher price for buyers and a lower one for sellers. Change how many other options buyers have.](lab:split)
+
 ## Follow the prices
 
 A taxed business may charge customers more, pay suppliers or workers less, or keep less for its owners. Those who can easily go elsewhere escape more of it.

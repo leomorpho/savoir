@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A projection is a single forecast of what will happen, and temperature levelling off ends the effects.",
- "animation_todo": "A coastline cross-section with a temperature curve above it. One year slider runs past the point where the curve flattens, while the water line keeps creeping up the shore.",
  "exercises": [
+  {
+   "id": "numbers_warming_outlook_headlines",
+   "type": "qa",
+   "task": "headlines",
+   "q": "Two sound reports give different warming figures for the same date. One counts only current policies and one assumes pledges are kept. Which is higher, and why?",
+   "a": "The current-policy figure is higher, because keeping every pledge means more action against warming.",
+   "why": "A projection follows its assumptions.",
+   "see": "Two red columns stand for two reports. Choose which assumption belongs to the higher and the lower figure. Each column grows with its value, and policy pages drop beside it to show what it counts."
+  },
+  {
+   "id": "numbers_warming_outlook_wall",
+   "type": "qa",
+   "task": "wall",
+   "q": "Temperature levels off in 2100. A town plans a sea wall for a later century. Why might the 2100 water level be too low a target?",
+   "a": "The ocean adjusts slowly, so water keeps rising after temperature stops. The wall must match the later year.",
+   "why": "A level temperature is not a finished sea.",
+   "see": "A sea meets a town behind a wall, with a temperature column nearby. Change the wall height. The years run on, the temperature flattens and the water continues up toward the wall."
+  },
   {
    "id": "numbers_warming_outlook_two_headlines",
    "type": "qa",

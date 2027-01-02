@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Adult schooling shows how schools are doing now, and a world average of equality means equality everywhere.",
- "animation_todo": "An age pyramid of adults shaded by years of school, with only new leavers better schooled. One year slider lets cohorts move up as the oldest leave, and the average-schooling marker creeps upward.",
  "exercises": [
+  {
+   "id": "numbers_years_of_schooling_measure",
+   "type": "qa",
+   "task": "measure",
+   "q": "A school reform is two years old. Which group of people would you look at to see whether it works?",
+   "a": "Recent leavers, because only they studied under it. The all-adult average mostly reflects earlier schooling.",
+   "why": "Adult averages change only as generations are replaced.",
+   "see": "Bars show generations of adults, young at the front. Choose which group to average. The chosen bars turn gold and an average appears, showing how much of the reform it reflects."
+  },
+  {
+   "id": "numbers_years_of_schooling_ratio",
+   "type": "qa",
+   "task": "ratio",
+   "q": "A gross enrolment ratio is above 100%. What is counted on top and below to allow that?",
+   "a": "Students of any age are counted on top and only one set age group below.",
+   "why": "The two numbers cover different people.",
+   "see": "One bar counts students and another is what they are divided by. Change who is counted on top and below. Older students extend the top bar, and the ratio updates."
+  },
   {
    "id": "numbers_years_of_schooling_still",
    "type": "qa",

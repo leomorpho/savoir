@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Either machines end work, or because totals recover no one is harmed.",
- "animation_todo": "Twenty named packers shown as figures moving between jobs. Step through the years after a packing machine arrives and see the job total recover while some figures never leave the bench.",
  "exercises": [
+  {
+   "id": "economics_automation_ai-follow",
+   "type": "qa",
+   "task": "follow",
+   "q": "A machine takes over packing, and years later the town has as many jobs as before. How would you find out whether the packers recovered?",
+   "a": "Follow the same people and see what work, and what pay, they have now. The town total cannot say.",
+   "why": "Other people can fill the new jobs, so a steady total is consistent with many packers never recovering.",
+   "see": "Ten packers stand at a bench, then a machine takes their jobs. Choose what to look at and your verdict. Over five years some packers move to comparable work and newcomers fill the other jobs."
+  },
+  {
+   "id": "economics_automation_ai-hiring",
+   "type": "qa",
+   "task": "hiring",
+   "q": "A tool lets each new clerk handle several times as many forms. Nobody is dismissed. When would the firm still hire as many beginners as before?",
+   "a": "Only if customers want several times as many forms handled, matching the gain in output per clerk.",
+   "why": "If demand grows less than output per person, fewer beginners are needed, even with no sacking.",
+   "see": "Six beginners wait at an office door. Change how many forms customers want. The tool arrives, forms appear on the desks, and only the beginners the firm needs walk in."
+  },
   {
    "id": "economics_automation_ai-not-the-total",
    "type": "mcq",

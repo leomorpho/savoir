@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "One visible policy or condition, such as wealth or a famous rule, explains the whole change.",
- "animation_todo": "A birth-rate line falling across a timeline with one policy marker. One setting drags the marker across years, showing how much of the fall came before it.",
  "exercises": [
+  {
+   "id": "numbers_fertility_fall_causes_marker",
+   "type": "qa",
+   "task": "marker",
+   "q": "Birth rates fell and a rule was introduced at some point. Why does its start date matter?",
+   "a": "Only change after the rule could have been caused by it. Change before it needs another explanation.",
+   "why": "A cause must be present before its effect.",
+   "see": "Columns show falling births over six periods. You move the post marking when a rule starts. The share of the fall that came before it changes accordingly."
+  },
+  {
+   "id": "numbers_fertility_fall_causes_neighbour",
+   "type": "qa",
+   "task": "village",
+   "q": "How could a village programme show what easier access to contraception does to births?",
+   "a": "Compare villages offered it with similar neighbouring villages that were not.",
+   "why": "The neighbour shows what would have happened anyway.",
+   "see": "One village can be offered contraception at the door, and you can add a neighbouring village for comparison. Only with both can the extra fall be credited to access."
+  },
   {
    "id": "numbers_fertility_fall_causes_timing",
    "type": "qa",

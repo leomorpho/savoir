@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Food production is mostly crops for people, and cities are what is using up the land.",
- "animation_todo": "A harvest as a stream splitting into people, animals and fuel, ending in plates. One control moves grain from animals to plates and the plates fill.",
  "exercises": [
+  {
+   "id": "numbers_land_use_routes",
+   "type": "qa",
+   "task": "plates",
+   "q": "A grain harvest can be eaten, fed to animals or made into fuel. How does the route change the food on plates?",
+   "a": "Eaten directly it gives the most. Fed to animals it returns only part as meat or milk. Used as fuel it gives no food.",
+   "why": "Each extra use takes energy away from plates.",
+   "see": "Twelve illustrative sacks move from a harvest toward plates. Change whether they go to people, animals or fuel. The number of filled plates changes. The same harvest feeds different numbers of people."
+  },
+  {
+   "id": "numbers_land_use_slope",
+   "type": "qa",
+   "task": "hill",
+   "q": "Why can the best food use differ between a flat field and a steep, dry hill?",
+   "a": "A flat field gives most food as crops. A steep dry hill may not grow crops, but grazing animals can turn its grass into food.",
+   "why": "Land suits some uses and not others.",
+   "see": "A piece of land is flat or a steep dry hill. Choose nothing, crops or grazing. Stalks or animals appear and the food from the land is shown."
+  },
   {
    "id": "numbers_land_use_cities",
    "type": "qa",

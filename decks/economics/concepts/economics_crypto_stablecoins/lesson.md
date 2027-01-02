@@ -10,6 +10,8 @@ A government makes a new coin legal tender and pays people to try it. Its price 
 
 A token promises one dollar back. Holders hear that part of its reserves may be stuck in a failed bank. If there is not enough for all, early redeemers get a full dollar and late ones may not. With no deposit insurance, rushing is sensible, and the price can fall below a dollar.
 
+![Holders queue for dollars from a vault of reserves. Change how much of the reserve can be reached and see who is paid.](lab:vault)
+
 ## What to ask before relying on a token
 
 Check what the reserves are, whether you can redeem directly and who oversees it. A token can be useful for some payments and still be unsafe as a place to keep savings.

@@ -10,4 +10,6 @@ A flood closes a copper mine. Copper gets dearer. A plumber who has never heard 
 
 Suppose a town freezes the price of bottled water after a storm. At that price people want more than there is. The water goes by queue, luck or connections, and distant sellers have less reason to bring more.
 
+![A water stall after a storm with three bottles and six people waiting, one in particular need. Switch between a capped and a free price.](lab:queue)
+
 Prices can miss harms to other people, and a sharp rise can shut out those who badly need a good. That is a real reason for aid or other rules. When judging a cap, ask who gets the good and what happens to supply.

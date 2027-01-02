@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "A weaker currency quickly boosts exports, and experts can predict it.",
-  "animation_todo": "A crate of coffee with two price tags, buyer's and seller's. One setting switches invoicing between dollars and local money, then the currency falls and only one tag changes.",
   "exercises": [
+    {
+      "id": "economics_exchange_rates-price-tag",
+      "type": "qa",
+      "task": "tag",
+      "q": "A seller's currency falls. How does the money the price is fixed in decide whether the overseas buyer sees a cheaper price at once?",
+      "a": "A price fixed in dollars stays the same for the buyer. A price fixed in the seller's local money becomes cheaper in dollars.",
+      "why": "Only the price that is not fixed moves. With dollar pricing, the change shows up in the seller's local takings.",
+      "see": "A crate stands between a seller and a buyer. Choose whether the price is fixed in dollars or local money. When the seller's currency falls, either the seller's local takings rise or the buyer's dollar price drops."
+    },
+    {
+      "id": "economics_exchange_rates-open-bill",
+      "type": "qa",
+      "task": "plan",
+      "q": "A firm owes foreign money later and a chart forecasts the exchange rate. How should it decide how much of the rate to fix now?",
+      "a": "By what it can bear if the rate moves either way, whatever the forecast says. With no room it fixes the whole bill; with some room it can leave part open.",
+      "why": "Short-run forecasts rarely beat assuming no change, so the plan has to survive a move in either direction.",
+      "see": "Two columns show the bill if the home currency falls or rises, with a rail at the most the firm can pay. Change how much of the bill is fixed in advance. The columns move closer together as more is fixed."
+    },
     {
       "id": "economics_exchange_rates-dollar-tags",
       "type": "mcq",

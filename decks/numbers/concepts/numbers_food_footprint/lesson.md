@@ -10,8 +10,12 @@ Co-products share a farm's impact. A dairy cow gives milk and later meat, so som
 
 Two farms growing the same food can also differ. Feed, cleared land, fertiliser and handling matter.
 
+![Blocks of emissions stack for local beef and a second food. Change the second food.](lab:meal)
+
 ## The waste you do not see
 
 A campaign looks only at supermarket bins. Much food waste happens in homes and restaurants. It can miss a large part of the loss.
 
 Check whether a waste total includes peels and bones. Those are different from food someone could have eaten. Choose an action after asking what the figure counts.
+
+![Discards fill a bin from one kind of place. Change between shops and homes with restaurants.](lab:bins)

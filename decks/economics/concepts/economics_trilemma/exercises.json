@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "A determined government can keep all three.",
-  "animation_todo": "Three joined levers: peg, free money flows and own rate. One setting raises the foreign rate, and money drains through open capital until the peg strains.",
   "exercises": [
+    {
+      "id": "economics_trilemma-give-one-up",
+      "type": "qa",
+      "task": "slump",
+      "q": "A partner raises rates while a small country is in a slump. How does the choice of what to keep decide what must be given up?",
+      "a": "Keeping its low rate and free money means letting the currency move. Keeping the low rate and the peg means limiting money. Keeping peg and free money means following the partner.",
+      "why": "Only two of the three can be kept, so naming the two to keep names the one to give up.",
+      "see": "A triangle has a fixed rate, free money and own rate at its corners, with coins in the middle. Choose which to give up. As the partner raises rates, coins leave unless money is limited, and claiming all three strains the peg."
+    },
+    {
+      "id": "economics_trilemma-defend-peg",
+      "type": "qa",
+      "task": "defend",
+      "q": "When does a sharp rate rise save a fixed exchange rate from traders, and when does it fail?",
+      "a": "It holds if traders expect the higher rate to last despite the pain. It fails if they expect the government to turn back.",
+      "why": "The bet is on what the government will bear, so the size of the rise alone does not settle it.",
+      "see": "A coin sits locked on the line of the fixed rate, with traders below. Choose whether the home rate is raised and whether traders expect a U-turn. The traders either step back or keep selling until the peg breaks."
+    },
     {
       "id": "economics_trilemma-forced-rate",
       "type": "mcq",

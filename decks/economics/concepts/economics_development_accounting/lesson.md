@@ -6,6 +6,8 @@
 
 Two factories buy the same looms. One tracks faults and stock, repairs problems early and gets far more cloth from each worker. Good practices do not always spread on their own.
 
+![A weaving room with four identical looms. Change whether faults are tracked and watch which looms stop and how much cloth piles up.](lab:rooms)
+
 Across an economy, weak firms can hold on to workers and machines that better firms would use well. Then the whole country produces less, even without any difference in available technology.
 
 ## Read the leftover carefully

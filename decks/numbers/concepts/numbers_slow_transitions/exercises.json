@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "When a source's share falls, the world is using less of it.",
- "animation_todo": "Stacked heaps of wood, coal and newer fuels for a village. One control moves forward in time: the coal heap grows while its share of the total shrinks.",
  "exercises": [
+  {
+   "id": "numbers_slow_transitions_heaps",
+   "type": "qa",
+   "task": "share",
+   "q": "How can coal's share of energy shrink while more coal is burned?",
+   "a": "Other fuels grow much faster, so total use rises more than coal does.",
+   "why": "A share compares one source with the total, and the total can grow quickly.",
+   "see": "Two heaps of baskets stand for coal and newer fuels in a village. Choose how much coal is burned and how much the other fuels grow, then compare the coal heap with its slice of the total."
+  },
+  {
+   "id": "numbers_slow_transitions_route",
+   "type": "qa",
+   "task": "peak",
+   "q": "A blocked shipping route lowers oil use. How would you judge whether demand has peaked?",
+   "a": "Look after supply can flow again, and call it a peak only if use stays low.",
+   "why": "A supply shock lowers use for a while without showing lasting change.",
+   "see": "Columns show oil use before, during and after a route closure. Choose the moment you judge from and your verdict. The round reveals whether use returns once the route opens."
+  },
   {
    "id": "numbers_slow_transitions_share",
    "type": "qa",

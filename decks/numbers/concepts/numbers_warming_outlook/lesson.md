@@ -14,6 +14,8 @@ Projections made years ago were higher partly because governments have adopted m
 
 Picture temperature levelling off. Sea level keeps responding for centuries, because the ocean adjusts slowly. Stopping the rise in temperature does not stop every effect.
 
+![A sea beside a town, with a temperature column. Change the year read and watch the water keep rising.](lab:coast)
+
 ## Before comparing
 
 Line up the policy assumption, the date and the likely range. A coastal planner should also look past the year the temperature settles, since water can keep rising.

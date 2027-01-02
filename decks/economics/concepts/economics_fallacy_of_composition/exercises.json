@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A country's budget, or its stock of jobs, behaves like a single household's.",
- "animation_todo": "Households around a circle passing coins to shops and back as pay. One setting: one household saves more, or all do. Follow the pile of coins that keeps moving.",
  "exercises": [
+  {
+   "id": "economics_fallacy_of_composition-investment-saves",
+   "type": "qa",
+   "task": "thrift",
+   "q": "Every household wants to save more at once. What would allow the town's total saving actually to rise?",
+   "a": "New spending, such as firms investing or outside buyers, that keeps incomes up while households spend less.",
+   "why": "Without replacement spending, cut spending becomes cut income.",
+   "see": "Households pass coins to a shop and back as pay. Every family saves more. You set whether firms keep, cut or raise investment, and watch pay and the town's total saving."
+  },
+  {
+   "id": "economics_fallacy_of_composition-retiree-spending",
+   "type": "qa",
+   "task": "retire",
+   "q": "An older worker retires and a younger person takes the post. When might the town still end up with no extra jobs?",
+   "a": "If the retiree spends much less, a job elsewhere can disappear as the post is filled.",
+   "why": "Earnings become spending that supports other work.",
+   "see": "A workplace, a town shop and a young person are shown. You choose whether the older worker retires and whether their spending is cut. Watch which jobs are filled and which disappear."
+  },
   {
    "id": "economics_fallacy_of_composition-all-save",
    "type": "qa",

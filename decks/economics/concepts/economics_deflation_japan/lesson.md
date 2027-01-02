@@ -6,6 +6,8 @@
 
 Shops cut prices and employers cut pay, but your loan payment does not change. It takes a larger share of income. Borrowers spend less or default. Prices fall further and banks can fail, taking knowledge of local borrowers with them.
 
+![A green pay bar stands beside a locked loan payment bar. Change whether prices and pay are falling and watch the share.](lab:slip)
+
 ## Two kinds of cheap
 
 Goods can get cheaper because making them takes less work. That is far less harmful than a property crash that leaves people owing more than they own.

@@ -8,6 +8,8 @@ The **total fertility rate** says how many children a woman would have if she li
 
 Suppose women start having children later. Some births leave this year and appear in later years. The yearly rate can fall even if lifetime family size changes much less. When delay stops, the rate can rise without anyone planning more children.
 
+![One group of women's births by age, with this year's rate beside the lifetime total. Change when births start.](lab:years)
+
 ## The next generation
 
 Without migration, holding generation size needs slightly more than two births per woman. Slightly more boys than girls are born, and some girls die before adulthood.

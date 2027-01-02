@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Famine happens when there is not enough food in the country.",
- "animation_todo": "A map with a full market town, a road and a hungry village. One control blocks or opens the road while the market stays full.",
  "exercises": [
+  {
+   "id": "numbers_famines_political_link",
+   "type": "qa",
+   "task": "reach",
+   "q": "A market is full while a village goes hungry. What could be stopping the food, and why might a bigger harvest not help?",
+   "a": "The road may be cut, or families may lack money or relief. A bigger harvest elsewhere fixes neither.",
+   "why": "Food has to be reachable and obtainable, not only grown.",
+   "see": "A stocked market and a hungry village are joined by a road. Each round breaks one link. Change the road or the family's means, or the harvest elsewhere, and see whether food arrives."
+  },
+  {
+   "id": "numbers_famines_political_remedy",
+   "type": "qa",
+   "task": "mend",
+   "q": "Hunger can come from no money, an unsafe road or officials blocking relief. How should the remedy follow the break?",
+   "a": "Cash or relief for lack of money, safe passage for an unsafe road, and official action where officials block.",
+   "why": "A remedy helps only if it mends the link that failed.",
+   "see": "A market, road and village show one broken link each round. Choose a bigger harvest, cash, safe passage or official action. A sack reaches the village only if the break is mended."
+  },
   {
    "id": "numbers_famines_political_markets",
    "type": "qa",

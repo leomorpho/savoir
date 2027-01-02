@@ -2,6 +2,8 @@
 
 **A long stretch without a huge war does not prove that war became less likely.** When a few enormous wars account for most deaths, long quiet gaps can happen by chance.
 
+![Spikes show wars over a stretch of years with one unchanged chance. Change which try is dealt and watch the gaps.](lab:deal)
+
 ## Counts hide size
 
 Picture ten small conflicts beside one vast war. The first period has more conflicts, yet the second can have many more deaths. Count conflicts and deaths separately, and use deaths per person when asking about individual risk.

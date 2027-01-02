@@ -6,6 +6,8 @@
 
 A trade rule costs each person a few coins a year and gives a handful of firms millions. No shopper gains enough from repeal to campaign. The firms have every reason to lobby, supply information and attend every hearing. What matters is each actor's own stake, not the total.
 
+![A fixed yearly total is taken from a group, beside a hearing room. Change how many people share it.](lab:share)
+
 ## A pull on regulators too
 
 An agency set up to police an industry hears often from that industry and rarely from the public. Over time it may come to see things the industry's way, without any bribe.

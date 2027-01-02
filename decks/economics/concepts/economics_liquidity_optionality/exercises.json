@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Unused cash was wasted, and high net worth means you can always pay.",
- "animation_todo": "A household ledger with a house, retirement savings and cash. Drop an urgent bill on it and change the cash reserve to see whether the home must be sold.",
  "exercises": [
+  {
+   "id": "economics_liquidity_optionality-pay-in-recession",
+   "type": "qa",
+   "task": "pay",
+   "q": "Income has stopped in a recession and a bill is due. What lets a household with a home and retirement savings pay it without a forced sale or new debt?",
+   "a": "A cash reserve large enough for the bill. A credit line may be cut just then.",
+   "why": "Wealth that is slow or costly to use does not pay a bill due now.",
+   "see": "A home, locked retirement savings and a pile of cash coins stand behind an incoming bill. Choose the reserve and whether a credit line is open. Watch the cash pay, the lender withdraw and the home come under pressure."
+  },
+  {
+   "id": "economics_liquidity_optionality-backup-that-holds",
+   "type": "qa",
+   "task": "backup",
+   "q": "A recession can cut income, asset prices and lending at once. Where should an emergency backup be kept?",
+   "a": "In a cash account, which does not depend on share prices or a lender's approval.",
+   "why": "A backup must survive the same shock that creates the need for it.",
+   "see": "Three stacks stand for shares, a credit line and a cash account. Choose which you rely on. A bad time shrinks the shares and closes the credit line while the cash stays."
+  },
   {
    "id": "economics_liquidity_optionality-wealth-cash-gap",
    "type": "qa",

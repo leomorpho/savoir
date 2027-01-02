@@ -10,8 +10,12 @@ After about 2000, income inequality across the world's people fell, mainly as ve
 
 That fall need not last forever. As once-poor countries move above the world's middle, further growth can carry their people away from the poorer half.
 
+![Households from three places stand on one income ruler. Change how far one country grows.](lab:ruler)
+
 ## Twice the money, twice the gap
 
 One person has 5 money units and another has 50. Both incomes double. The richer person still has ten times as much, so the ratio stays the same. The money gap grows.
 
 "Relative inequality" uses ratios. "Absolute inequality" follows the difference in money. Choose the one that matches the question.
+
+![Two columns are incomes of five and fifty. Change how both are raised and compare ratio and gap.](lab:pair)

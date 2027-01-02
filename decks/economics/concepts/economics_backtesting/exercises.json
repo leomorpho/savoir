@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A strong historical record shows the strategy works.",
- "animation_todo": "A cloud of random trading rules on old prices. Add more rules and watch the best record rise, then fail on a fresh stretch of prices.",
  "exercises": [
+  {
+   "id": "economics_backtesting-sealed-test",
+   "type": "qa",
+   "task": "honest",
+   "q": "You picked a winning rule from many and kept some data aside. How do you make the test worth believing?",
+   "a": "Do not change the rule using that data, and report how many rules were tried.",
+   "why": "Data that shaped the rule cannot judge it, and one winner means little without the count of failures.",
+   "see": "A rule sits beside a locked box of reserved data. Choose whether the box is used to tune or left sealed, and whether the report shows only the winner or all tries."
+  },
+  {
+   "id": "economics_backtesting-known-date",
+   "type": "qa",
+   "task": "known",
+   "q": "A simulation buys on a year's profit figure. What must change for a real buyer to have done it?",
+   "a": "It must buy only after the profit is published, and pay trading costs.",
+   "why": "A fact is usable only from the day it is known, and trading costs reduce the gain.",
+   "see": "A timeline marks the year end and the publication date. Choose when the rule buys and whether trading costs are charged. A green gain column shrinks as the simulation becomes realistic."
+  },
   {
    "id": "economics_backtesting-hidden-search",
    "type": "qa",

@@ -8,6 +8,8 @@ A projection moves each age group forward and assumes future births, deaths and 
 
 Small changes in assumed birth rates can compound across generations. Teams may barely differ for 2050 but differ by over a billion people by 2100. One expects very low fertility to recover partly. Another expects it to stay low.
 
+![Population columns from today into later decades, with other paths marked. Change the assumed future births.](lab:fan)
+
 ## One country can turn faster
 
 People can move into or out of one country. Across the whole world those moves cancel, so migration can make a national forecast less predictable.

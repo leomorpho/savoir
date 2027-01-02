@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A low rank for a disease shows that people in that country are protected from it.",
- "animation_todo": "A sorted list of causes built from coloured death tiles. One setting combines or splits cancers and reorders the list without changing any tile.",
  "exercises": [
+  {
+   "id": "numbers_causes_of_death_headline",
+   "type": "qa",
+   "task": "headline",
+   "q": "With the same death records, how can grouping decide whether heart disease or cancer comes first?",
+   "a": "All cancers added together can outweigh heart disease, while each cancer listed alone can fall below it.",
+   "why": "A rank depends on what is added into each box.",
+   "see": "Death tiles are sorted into a ranked list. Choose whether cancers are listed apart or as one group. The order changes while the tiles stay the same."
+  },
+  {
+   "id": "numbers_causes_of_death_protect",
+   "type": "qa",
+   "task": "protect",
+   "q": "A disease of old age ranks low where many die young. How would you test whether older people there are protected?",
+   "a": "Compare death rates among people of the same older ages.",
+   "why": "Rank depends on competing causes and on how many reach old age.",
+   "see": "Two populations, one losing many people young, mark deaths from a disease. Choose rank or death rate, and all ages or the same old ages."
+  },
   {
    "id": "numbers_causes_of_death_dementia",
    "type": "mcq",

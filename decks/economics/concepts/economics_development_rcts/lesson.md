@@ -6,6 +6,8 @@
 
 In Kenya, contract teachers raised test scores when a charity ran the programme. When the government ran it, scores did not move. A trial tests the whole programme as delivered, including who manages it and how people respond.
 
+![The same lesson books go to a pilot area. Change who runs the programme, charity or government, and see the Kenyan result.](lab:runner)
+
 ## What chance settles
 
 If villages choose to join, the keen or richer ones may differ from the start. With enough villages, a lottery makes the two groups alike on average, even in ways nobody measured. That helps explain the difference in results.

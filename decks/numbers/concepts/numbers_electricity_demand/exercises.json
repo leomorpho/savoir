@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Something small worldwide cannot matter much anywhere, or must be the main driver if it is in the news.",
- "animation_todo": "A map with one power line into one town and a small world bar beside it. One control moves new data centres from spread out to clustered and the town's line overloads while the world bar stays put.",
  "exercises": [
+  {
+   "id": "numbers_electricity_demand_lines",
+   "type": "qa",
+   "task": "lines",
+   "q": "Several data centres add the same load to the world either way. What decides whether a local grid is overloaded?",
+   "a": "How much of the load lands on each place, and how much its lines can carry.",
+   "why": "A small world share can be a heavy addition at one location.",
+   "see": "Towns sit below lines that carry a fixed load, and new data centres appear as blocks. Choose how they are placed and whether lines are upgraded, then watch each line turn green or red."
+  },
+  {
+   "id": "numbers_electricity_demand_boundary",
+   "type": "qa",
+   "task": "match",
+   "q": "Two careful estimates of data-centre electricity use differ. How do you make them comparable?",
+   "a": "Use the same boundary, such as computers with or without cooling, and the same year.",
+   "why": "Totals that cover different things can differ without either being wrong.",
+   "see": "Two stacked columns show your estimate and another, with pieces for computers, cooling and later growth. Choose what yours counts and for which year to match the other."
+  },
   {
    "id": "numbers_electricity_demand_local",
    "type": "mcq",

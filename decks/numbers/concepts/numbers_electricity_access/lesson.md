@@ -8,6 +8,8 @@ Picture a village counted as having electricity. Each home has one dim bulb and 
 
 New connections can grow with the population, so the number without electricity may barely change. Electric light also does not replace a smoky cooking fire. Some homes with lights still cook over wood, charcoal or kerosene indoors.
 
+![A wired village in the evening with bulbs, a shop fridge and a cooking fire. Change how long the power lasts.](lab:village)
+
 ## Signal is not an online life
 
 Many offline people already live within reach of a mobile signal. They may lack a suitable phone, money for data, skills or a reason to use it. Extending a mast's range does not remove those barriers.

@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Aid either works or does not, whatever its purpose.",
- "animation_todo": "A clinic, bed nets and a national growth line. One setting: aid aimed at nets on or off. Malaria falls while the separate growth line need not move.",
  "exercises": [
+  {
+   "id": "economics_aid-verdict",
+   "type": "qa",
+   "task": "verdict",
+   "q": "A bed net project has a health aim. How do you reach a fair verdict when national growth is unchanged?",
+   "a": "Check whether the nets arrived and malaria fell. Judge the health aim on that, and do not treat growth, which was a separate hope, as its test.",
+   "why": "One project cannot settle what aid does for growth, nor show that all aid works.",
+   "see": "Nets either reach homes or stay in a store, while a national growth line stays flat. Choose a verdict: health aim met, health aim missed, or all aid works."
+  },
+  {
+   "id": "economics_aid-payer",
+   "type": "qa",
+   "task": "payer",
+   "q": "Under which funding does a ruler depend most on citizens: mostly donors, half each, or mostly local taxes?",
+   "a": "Mostly local taxes. The ruler must keep taxpayers somewhat willing to pay.",
+   "why": "How much aid weakens accountability is disputed, but taxes give citizens a lever.",
+   "see": "Coins flow to a ruler from a donor and from taxpayers. Choose the mix. A wider link between ruler and taxpayers shows how much their demands matter."
+  },
   {
    "id": "economics_aid-two-verdicts",
    "type": "qa",

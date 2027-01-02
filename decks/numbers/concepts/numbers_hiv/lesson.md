@@ -8,6 +8,8 @@
 
 Imagine that fewer people acquire HIV each year, but treatment prevents many more deaths. The number living with HIV can still grow because people remain alive. The total alone does not tell you whether new infections are rising.
 
+![A bath of people living with HIV, with new cases and deaths. Change treatment and watch the total over three years.](lab:bath)
+
 ## Why treatment changes both flows
 
 Daily antiretroviral treatment keeps people with HIV alive. When it suppresses the virus below detection, it also stops sexual transmission. One treatment can reduce deaths while helping prevent new infections.

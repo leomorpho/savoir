@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The same cheap tools will finish the job if there are more of them.",
- "animation_todo": "A health post and a village, with a sick child at home and one with a birth going wrong. One control picks what is added (more packets, or a skilled birth attendant) and shows which child it reaches.",
  "exercises": [
+  {
+   "id": "numbers_child_mortality_fall_reach",
+   "type": "qa",
+   "task": "reach",
+   "q": "A child at home has diarrhoea, and elsewhere a birth is going wrong. Why would more packets in the town store help neither?",
+   "a": "The salts have to reach the child at home, and a dangerous birth needs skilled care at that moment.",
+   "why": "A tool saves only the child it reaches and the cause it fits.",
+   "see": "A store in town and a child at home are shown. Choose more packets, home visits or a birth attendant, and see whether the help arrives and fits."
+  },
+  {
+   "id": "numbers_child_mortality_fall_total",
+   "type": "qa",
+   "task": "total",
+   "q": "How can the world's yearly total of child deaths rise while no place becomes more dangerous?",
+   "a": "More of the births happen in the places where the risk is already high.",
+   "why": "The total depends on where children are born.",
+   "see": "Births are spread between a safer and a riskier place. Choose where more births happen and whether risks change, then read the total. Watch the share of births in each place as the totals change."
+  },
   {
    "id": "numbers_child_mortality_fall_salts",
    "type": "qa",

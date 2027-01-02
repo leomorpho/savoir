@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Contributions sit in an account waiting for each worker, or saving alone escapes ageing.",
-  "animation_todo": "A relay line of workers handing contributions to retirees. One setting reduces the number of workers, and each retiree receives less unless someone at the start pays more.",
   "exercises": [
+    {
+      "id": "economics_pensions-which-lever",
+      "type": "qa",
+      "task": "lever",
+      "q": "Workers per retiree halve in a pay-as-you-go system. If one of pension or contribution is fixed, what must happen to the other without borrowing?",
+      "a": "With the pension fixed, each worker pays twice as much. With the contribution fixed, the pension halves.",
+      "why": "This month's contributions pay this month's pensions, so fewer payers change the sum.",
+      "see": "Workers stand with coins and a retiree has grey places for the promised pension. Change the pension and what each worker pays. Coins move across and show a gap, a balance or a surplus."
+    },
+    {
+      "id": "economics_pensions-goods-not-claims",
+      "type": "qa",
+      "task": "goods",
+      "q": "Why can extra saving fail to protect retirees when there are fewer workers, and what can help?",
+      "a": "Savings are claims on goods made later. More claims do not make more goods, while more people in work or higher productivity can.",
+      "why": "Retirees consume what is produced at the time, whichever way they are funded.",
+      "see": "Workers make goods and savers hold purple claim tickets. Change the savings and either the number in work or output per worker. Count the goods against the claims."
+    },
     {
       "id": "economics_pensions-where-is-money",
       "type": "mcq",

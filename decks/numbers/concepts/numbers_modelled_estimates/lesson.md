@@ -8,6 +8,8 @@ Suppose one report estimates that 70 households in every 1,000 were poor in a pa
 
 Births, deaths and causes of death are not registered everywhere. A **survey** asks a sample and scales it up. A statistical model fills gaps using assumptions. Teams can reasonably differ, and a new edition can revise earlier years.
 
+![Estimates for five past years, each with a shaded range. Change the report edition and the whole line is redrawn.](lab:line)
+
 ## What can be compared?
 
 Compare years within one edition. If two ranges overlap widely, the data may not clearly tell their values apart.

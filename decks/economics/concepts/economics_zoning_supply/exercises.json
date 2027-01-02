@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "New expensive homes only raise rents, or immigration alone explains price rises.",
- "animation_todo": "A town plot with queuing households and a price tag. Change how many homes may be built and watch the queue become roofs or the price climb.",
  "exercises": [
+  {
+   "id": "economics_zoning_supply-plot",
+   "type": "qa",
+   "task": "plot",
+   "q": "More households want to live in a town than the rules allow homes for. What keeps the price near building cost?",
+   "a": "Allowing enough homes for the households who want them, so buyers need not outbid each other.",
+   "why": "When building can follow demand, demand turns into homes. When it cannot, it turns into price.",
+   "see": "Pale squares are the plots the rules allow, with households waiting below. Change how many homes are allowed. Roofs appear, the households left over bid, and the price tag updates."
+  },
+  {
+   "id": "economics_zoning_supply-moves",
+   "type": "qa",
+   "task": "chain",
+   "q": "Well-paid newcomers are coming anyway. How can a new pricey block help a modest-income family, and what does it not do by itself?",
+   "a": "The newcomer takes the new flat, so older and cheaper homes free up down the line. It does not by itself house the poorest.",
+   "why": "New homes move people in a chain. Those on the lowest incomes may still need support.",
+   "see": "A new block site, an older flat and a cheaper area stand in a row. Choose what the city allows. The run moves the newcomer and the families from home to home."
+  },
   {
    "id": "economics_zoning_supply-price-over-cost",
    "type": "mcq",

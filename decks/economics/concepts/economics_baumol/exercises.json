@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Rising school or hospital bills prove only waste, or nothing can be done.",
-  "animation_todo": "A factory bench and a string quartet side by side. One setting speeds up factory output, and wages rise in both, so the price tag of the performance climbs against the goods.",
   "exercises": [
+    {
+      "id": "economics_baumol-stay",
+      "type": "qa",
+      "task": "stay",
+      "q": "Factory workers now make several times as much each, and earn several times as much. A quartet piece still needs four players. What must the quartet pay to keep playing it, and what happens to its price?",
+      "a": "It must match what the players could earn elsewhere and keep all four. Its price rises compared with goods.",
+      "why": "The players have other options, while the piece takes the same work. Holding pay down loses them, and fewer players cannot play it.",
+      "see": "A factory worker stands beside a quartet. Change what the quartet pays and how many players it has. The factory makes more boxes, then the players stay or leave for better pay, and the price tag for a show appears."
+    },
+    {
+      "id": "economics_baumol-bill",
+      "type": "qa",
+      "task": "bill",
+      "q": "A ward needs the same staff per patient while pay elsewhere rises, and its bill also includes a second cause such as extra paperwork. Which part can be challenged without losing care?",
+      "a": "The second cause. Matching staff pay is the slow-productivity part of the bill.",
+      "why": "Slow productivity explains the staff share of the rise, not every item. Cutting staff or holding pay down loses care or people.",
+      "see": "Four staff stand by a hospital bill split into staff pay and another cause. Choose what to cut. The run raises pay elsewhere, then applies your cut, showing which staff leave and what remains on the bill."
+    },
     {
       "id": "economics_baumol-quartet-pay",
       "type": "mcq",

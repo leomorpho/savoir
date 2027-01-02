@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A policy that costs the public more than it gives its winners will soon be repealed.",
- "animation_todo": "A fixed total cost drawn as coins taken from a crowd. One setting: how many people share it. Each person's pile shrinks and fewer find it worth walking to the hearing.",
  "exercises": [
+  {
+   "id": "economics_concentrated_benefits-worth-attending",
+   "type": "qa",
+   "task": "turnout",
+   "q": "A rule costs the public a large total. When would the people who pay it bother to fight it?",
+   "a": "When each person's own loss is bigger than the cost of acting. Spread very thinly, even a large total moves few.",
+   "why": "Organising depends on individual stakes, not on the total.",
+   "see": "A fixed total is taken from people, who each must pay to attend a hearing. You can change how many share it and what attending costs. One person walks to the room only if it is worth it."
+  },
+  {
+   "id": "economics_concentrated_benefits-defeat-case",
+   "type": "qa",
+   "task": "defeat",
+   "q": "An industry with much at stake loses a fight to keep a rule. What does that show about the idea of concentrated stakes?",
+   "a": "Only that a large stake does not always win. It can still tilt outcomes, but a stronger force can outweigh it.",
+   "why": "One defeat refutes a law, not a tendency.",
+   "see": "A tug of war holds a rule between an industry and another force. You set the industry's stake and the other force's strength. Watch whether the rule is kept or removed."
+  },
   {
    "id": "economics_concentrated_benefits-ten-dollars",
    "type": "mcq",

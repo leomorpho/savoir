@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Either nature or institutions decides everything, and a correlation shows which.",
- "animation_todo": "A map with two neighbouring villages divided by an old boundary over matching hills and soil. One setting: past colonial rule on or off one side. Roads and land holdings leave a gap that lasts.",
  "exercises": [
+  {
+   "id": "economics_institutions_evidence-line",
+   "type": "qa",
+   "task": "line",
+   "q": "Which comparison best isolates what an old colonial boundary did: distant villages, neighbours split by a river, or neighbours split by a line following nothing natural?",
+   "a": "Neighbours split by a line that followed nothing natural. They share climate and soil, and no older divide runs along the line.",
+   "why": "The fewer other things change across a comparison, the clearer the part left for old rule.",
+   "see": "Two villages are compared. Choose whether they lie far apart or on either side of a boundary, and whether that boundary follows a river. The map shows what else differs between them."
+  },
+  {
+   "id": "economics_institutions_evidence-clumps",
+   "type": "qa",
+   "task": "clumps",
+   "q": "Districts with a certain past lie in a few tight clumps that share soil, markets and history. Should each district count as a separate test?",
+   "a": "No. Neighbours are near copies, so counting by clump is a more cautious picture of how much evidence there is.",
+   "why": "Dependent observations make evidence look larger than it is.",
+   "see": "Clumps of district discs share a setting. Choose whether one test is a district or a clump. The tally changes, showing how counting neighbours separately inflates the apparent evidence."
+  },
   {
    "id": "economics_institutions_evidence-great-flip",
    "type": "qa",

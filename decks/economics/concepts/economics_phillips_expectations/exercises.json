@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Running the economy hot keeps unemployment low forever, and any inflation is cured the same way.",
-  "animation_todo": "A curve linking jobs and price rises. One setting raises what people expect inflation to be, and the whole curve shifts upward so the old bargain disappears.",
   "exercises": [
+    {
+      "id": "economics_phillips_expectations_hot",
+      "type": "qa",
+      "task": "hot",
+      "q": "People already expect some inflation. What would it take for a government to raise jobs again by surprising them?",
+      "a": "Actual inflation would have to be above what they expect. Once they learn the new rate, it takes higher inflation still.",
+      "why": "Only the unexpected part of inflation adds jobs, and expectations catch up.",
+      "see": "A sloping curve links jobs with price rises, and a gold ball marks the economy. Change the actual inflation rate. The ball moves along the curve, then the curve shifts as expectations catch up and jobs return to normal."
+    },
+    {
+      "id": "economics_phillips_expectations_cause",
+      "type": "qa",
+      "task": "cause",
+      "q": "Prices are rising. How does knowing whether demand or a blocked supply caused it change the remedy?",
+      "a": "Rate rises curb spending, which helps when demand is the cause. A blocked port needs its blockage cleared, since rates cannot move goods.",
+      "why": "A remedy helps only if it reaches the cause.",
+      "see": "Goods travel from ships through a port to shoppers. Each round either jams the port or floods the shop with spending. Choose to wait, raise rates or clear ports, and watch whether the pressure on prices eases."
+    },
     {
       "id": "economics_phillips_expectations-trick-expires",
       "type": "mcq",

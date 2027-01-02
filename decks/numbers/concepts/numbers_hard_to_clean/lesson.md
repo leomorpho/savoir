@@ -6,6 +6,8 @@
 
 Picture a cement kiln switched from coal to wind power. It still heats limestone, and the rock gives off carbon dioxide as it changes. The fuel stream disappears while the rock stream stays. More than half of the emissions can remain.
 
+![A cement kiln sends up gas from its burner and from its limestone. Change what the burner runs on.](lab:kiln)
+
 ## Iron from ore
 
 Iron ore is iron joined with oxygen. In a blast furnace, coke pulls that oxygen away and leaves as carbon dioxide. Another source of heat does not do this chemical job. Plastics and fertiliser also use fossil gas or oil as ingredients.

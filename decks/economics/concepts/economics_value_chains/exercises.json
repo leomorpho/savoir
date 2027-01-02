@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Bilateral trade values show where goods are really made and how exposed a country is.",
-  "animation_todo": "One phone sits on a world map with each part's origin marked by value added. A single setting moves final assembly between countries, and the export bar jumps while the parts stay put.",
   "exercises": [
+    {
+      "id": "economics_value_chains_exposure",
+      "type": "qa",
+      "task": "exposure",
+      "q": "A phone needs a part that only one maker supplies. How can a firm reduce its exposure to that maker stopping: move assembly, or something else?",
+      "a": "Find a second maker of that part. Moving assembly changes where the phone ships from, not where the part is made.",
+      "why": "The bottleneck sits at the part with one maker, whatever the last step does.",
+      "see": "Parts start in three places and travel to assembly. One part has its only maker stopped. Change the assembly country and which part gets a second maker. The run shows whether a phone can still be finished and shipped."
+    },
+    {
+      "id": "economics_value_chains_credit",
+      "type": "qa",
+      "task": "credit",
+      "q": "A country assembles a phone from imported parts and ships it for the full factory price. How much of that figure did it actually make?",
+      "a": "Only the assembly work it added. The chip, screen and design came from elsewhere, though the trade record books the whole price.",
+      "why": "Gross trade figures credit the last country with value added in others.",
+      "see": "Three parts arrive at an assembly country and a phone is built on top. Choose how much value that assembly added. The finished phone ships out with the full price booked to one country, while the parts show where the rest was made."
+    },
     {
       "id": "economics_value_chains-phone-label",
       "type": "find_error",

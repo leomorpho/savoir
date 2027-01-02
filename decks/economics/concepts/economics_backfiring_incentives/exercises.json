@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A reward or fine changes only the behaviour its designer had in mind.",
- "animation_todo": "A rat catcher, a counter of tails and a field of live rats. One setting: what the city pays for, a tail or a whole rat. See which count rises and how many rats remain.",
  "exercises": [
+  {
+   "id": "economics_backfiring_incentives-pay-for-goal",
+   "type": "qa",
+   "task": "rats",
+   "q": "A city pays for evidence of a problem being removed. Why should it look at the cheapest way to earn the payment?",
+   "a": "People may produce the evidence without removing the problem, as with tails cut from rats that are let go.",
+   "why": "A reward buys what is counted, which may not be the goal.",
+   "see": "Rats run in a field next to a city counter. You choose whether the city pays for tails or whole rats. Watch the number paid for and how many rats remain."
+  },
+  {
+   "id": "economics_backfiring_incentives-plate-ban",
+   "type": "qa",
+   "task": "ban",
+   "q": "A city bans each car one weekday by plate number. What household response could undo the aim, and what would prevent it?",
+   "a": "Buying a second car with another plate keeps the household driving daily. Without that option, the ban removes a driving day.",
+   "why": "Check whether the cheapest response still serves the goal.",
+   "see": "A household's car and five weekdays are shown. You set the ban and whether the household can buy another car. Watch which weekdays are still driven."
+  },
   {
    "id": "economics_backfiring_incentives-second-car",
    "type": "mcq",

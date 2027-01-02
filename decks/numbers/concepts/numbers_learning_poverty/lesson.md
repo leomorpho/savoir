@@ -6,6 +6,8 @@
 
 Imagine every child in a town starts school. At ten, many still cannot understand a short story. Enrolment looks excellent but teaching has not reached those children. Primary enrolment is largely achieved while learning lags.
 
+![Twelve children sit in a classroom before a short story, some outside. Change whether seats are counted or reading is checked.](lab:room)
+
 **Learning poverty** is the share of ten-year-olds who cannot read a short text. It includes children out of school, although most affected children do attend.
 
 ## Time converted into learning

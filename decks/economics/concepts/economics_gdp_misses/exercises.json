@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "GDP measures everything produced, precisely, and a jump means new production.",
- "animation_todo": "Two homes and two children, with a measured output meter. One setting: parents mind their own child or pay each other. The meter moves while the care stays the same.",
  "exercises": [
+  {
+   "id": "economics_gdp_misses-same-care",
+   "type": "qa",
+   "task": "meter",
+   "q": "How can measured output rise when nobody gives any more care than before?",
+   "a": "Care that was unpaid becomes a paid service, so it now enters the count.",
+   "why": "Output counts market production, not all the work that is done.",
+   "see": "Two parents and children sit beside an output meter. You choose whether each minds their own child or they pay to swap, and whether more care is given. The meter reads only paid work."
+  },
+  {
+   "id": "economics_gdp_misses-method-or-life",
+   "type": "qa",
+   "task": "revise",
+   "q": "A country's measured output jumps or falls. What two causes could do this without life changing much that day?",
+   "a": "An updated statistical base can add industries that already existed, and a free service can replace a paid one.",
+   "why": "Check what was counted and whether the method changed.",
+   "see": "Columns show trade, satnav sales and newer firms. You switch the statistics base and what drivers use. The total moves when the base changes or sales give way to a free app."
+  },
   {
    "id": "economics_gdp_misses-free-map",
    "type": "qa",

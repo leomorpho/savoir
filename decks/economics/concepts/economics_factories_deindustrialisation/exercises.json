@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Any export industry can do for a poor economy what factories once did.",
- "animation_todo": "Export buyers, a factory gate and a software office beside local job seekers. One setting: the export industry. The gate or office admits a different crowd for the same earnings.",
  "exercises": [
+  {
+   "id": "economics_factories_deindustrialisation-broad",
+   "type": "qa",
+   "task": "broad",
+   "q": "A town has many job seekers with little schooling. Which kind of work and which buyers could hire most of them: shoes, software or haircuts, sold locally or abroad?",
+   "a": "Shoes sold abroad. The factory needs many such workers and is not limited by what neighbours can spend.",
+   "why": "Software employs few of these workers, and haircuts cannot be shipped.",
+   "see": "Eight job seekers wait outside the workplace. Choose shoes, software or haircuts, and local or foreign buyers. Watch who gets through the gate when more orders arrive."
+  },
+  {
+   "id": "economics_factories_deindustrialisation-ladder",
+   "type": "qa",
+   "task": "ladder",
+   "q": "A new export plant hires very few of its applicants. Which two changes since the early industrialisers could squeeze hiring this way?",
+   "a": "Modern machines need fewer workers for the same output, and a few large exporters already supply much of the market.",
+   "why": "How much each matters is hard to separate.",
+   "see": "A plant faces eight applicants. Choose old or modern machines and a small or large share of the market held by big exporters. The number hired changes."
+  },
   {
    "id": "economics_factories_deindustrialisation-escalator",
    "type": "qa",

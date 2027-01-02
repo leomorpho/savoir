@@ -8,9 +8,13 @@ Imagine a pond where young fish grow each season. Take a modest catch and enough
 
 At sea, the wild catch has been flat since the late 1980s while fish farming supplied growth in eating fish. A wild stock can renew itself, but not without limit.
 
+![A boat fishes a pond that regrows each season. Change how many fish it takes.](lab:season)
+
 ## Which fish were counted?
 
 One report counts stocks and finds more small stocks overfished. Another counts landed weight and finds most fish comes from better-managed large stocks. Both can be true because they count different things.
+
+![Three small stocks are overfished and two large ones are sound. Change how they are counted.](lab:reports)
 
 ## A farmed fish can use wild fish
 

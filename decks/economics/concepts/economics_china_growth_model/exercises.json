@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Very high investment and rapid input growth can continue indefinitely at the same speed.",
- "animation_todo": "A road map linking towns as more motorways appear. One setting: number of roads built. Later roads carry less traffic while the debt stack keeps rising.",
  "exercises": [
+  {
+   "id": "economics_china_growth_model-stop",
+   "type": "qa",
+   "task": "stop",
+   "q": "Each new road adds less than the one before, while each brings a loan of the same size. Where should the building stop?",
+   "a": "At the last road that adds more than its loan costs. Beyond it, debt grows faster than what the roads earn.",
+   "why": "The most useful projects get done first.",
+   "see": "Towns are linked by up to five roads, each adding less traffic than the last. Choose how many are built. Debt blocks pile up one per road while the traffic thins."
+  },
+  {
+   "id": "economics_china_growth_model-saver",
+   "type": "qa",
+   "task": "saver",
+   "q": "A state bank pays savers very little and lends cheaply to builders. What change would let households spend more, and who would pay for it?",
+   "a": "Pay savers a fair return. Borrowers who gained from cheap funds would then pay more.",
+   "why": "Raising consumption means shifting income away from groups that benefited.",
+   "see": "Coins sit in a bank between households and builders. Choose whether savings pay very little or a fair rate. Coins flow one way or the other and spending at a shop changes."
+  },
   {
    "id": "economics_china_growth_model-two-track",
    "type": "qa",

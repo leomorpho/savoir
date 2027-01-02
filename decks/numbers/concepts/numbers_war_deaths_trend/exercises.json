@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A long peace proves war has become less likely, and more conflicts mean deadlier war.",
- "animation_todo": "A century timeline of battle deaths drawn as spikes from the same unchanging chance of huge war. One button deals a new century. Long flat stretches appear by luck with the risk unchanged.",
  "exercises": [
+  {
+   "id": "numbers_war_deaths_trend_read",
+   "type": "qa",
+   "task": "read",
+   "q": "A war headline can count conflicts, deaths or deaths per person. Which would you use to judge one person's risk?",
+   "a": "Deaths per person, because it sets the toll against the number of people alive.",
+   "why": "Counts of conflicts or deaths do not give an individual's risk.",
+   "see": "Circles show conflicts in three periods. Choose which figure to draw. Columns rise to show conflict counts, total deaths or deaths per person, and different periods lead."
+  },
+  {
+   "id": "numbers_war_deaths_trend_luck",
+   "type": "qa",
+   "task": "luck",
+   "q": "Many years pass without a great-power war. Does that show that its chance has fallen?",
+   "a": "Not by itself. Rare events can stay away for decades by luck, so the data cannot yet tell.",
+   "why": "A long gap fits both a lower chance and an unchanged one.",
+   "see": "Two rows of spikes stand for a safer world and an unchanged one. Choose what you can conclude. Both show the same quiet years, then the unchanged one adds a war."
+  },
   {
    "id": "numbers_war_deaths_trend_peace",
    "type": "qa",

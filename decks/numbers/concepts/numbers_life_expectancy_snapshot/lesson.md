@@ -6,6 +6,8 @@
 
 If many children die young, their short lives pull the average down. Adults who survive childhood can still live much longer. A historical figure of 35 does not mean most people were old at 30.
 
+![Ten lives as bars with an average line. Change which extra deaths occur and compare how far the average moves.](lab:lives)
+
 ## This year's rates can change
 
 A bad year can lower life expectancy, then a normal year can restore it. That does not mean each person permanently lost that many years. Babies born today will face later death rates, so their eventual lives may differ.

@@ -8,6 +8,8 @@ A risk that doubles from 1 in a million to 2 in a million adds little to one per
 
 Suppose screening cuts deaths from 5 to 4 per 1,000 people over ten years. It gives 20% fewer deaths and 1 fewer death per 1,000 screened. A small absolute step can still matter greatly when millions are exposed.
 
+![A crowd of 100 people with those at risk marked, before and after a doubling. Change the starting risk.](lab:crowd)
+
 ## Points and percentages
 
 A rise from 10% to 15% is 5 **percentage points**, the gap between two percentages. It is also a 50% rise from the starting share.

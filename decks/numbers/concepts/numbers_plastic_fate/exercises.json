@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The problem is mostly how much plastic we use, and recycling bins take care of it.",
- "animation_todo": "A street map of one city beside a river, with the same bottles dropped at every house. One setting: how many streets the truck visits. After rain, litter from unvisited streets travels down the river.",
  "exercises": [
+  {
+   "id": "numbers_plastic_fate_truck",
+   "type": "qa",
+   "task": "river",
+   "q": "Every street throws away the same plastic. What keeps it out of the river?",
+   "a": "Collecting the rubbish from every street. Sorting bins alone do not.",
+   "why": "Uncollected waste washes downstream; collection decides where it goes first.",
+   "see": "Six streets sit beside a river, each with a bottle. Choose how many streets the truck visits and whether sorting bins are handed out, then let it rain."
+  },
+  {
+   "id": "numbers_plastic_fate_source",
+   "type": "qa",
+   "task": "patch",
+   "q": "Why does the right fix for floating plastic depend on where it came from?",
+   "a": "Gear lost at sea needs fishing rules, while street litter needs collection on land.",
+   "why": "A fix that never touches the source cannot stop the leak.",
+   "see": "Plastic floats between land and sea, as bottles from streets or lines lost from a boat. Choose more bins, trucks ashore or gear rules, and see whether the source stops."
+  },
   {
    "id": "numbers_plastic_fate_two_cities",
    "type": "mcq",

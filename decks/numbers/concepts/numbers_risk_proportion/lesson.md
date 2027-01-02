@@ -8,6 +8,8 @@ A sudden attack can dominate headlines while a slow, common cause of death rarel
 
 Terrorism causes a tiny share of deaths, concentrated in countries already in conflict. Attention can still be justified when attacks spread fear or provoke wars. It has a cost when it crowds out bigger killers.
 
+![A row of headlines above 100 dots for deaths. Change the cause to light its share of each.](lab:wall)
+
 ## Falling is not finished
 
 Child deaths can fall quickly while millions of children still die each year. Falling is the **trend**. The number still dying is the **level**. A better direction does not mean the problem is solved.

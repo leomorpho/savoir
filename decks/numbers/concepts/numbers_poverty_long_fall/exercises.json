@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A world trend describes what is happening everywhere.",
- "animation_todo": "A world map with a poverty line chart beside it. One switch removes China from the chart and the long fall changes shape while the map shows which places remain.",
  "exercises": [
+  {
+   "id": "numbers_poverty_long_fall_inside",
+   "type": "qa",
+   "task": "test",
+   "q": "A world total of extremely poor people falls. How could you check whether the fall happened everywhere?",
+   "a": "Take out the large country that drives much of it and look at how the count moved elsewhere.",
+   "why": "One large country can carry a total while other places stall or get worse.",
+   "see": "Columns count extremely poor people over five periods, with illustrative sizes. Change whether China is included. With it the count falls throughout; without it the count rises first."
+  },
+  {
+   "id": "numbers_poverty_long_fall_head",
+   "type": "qa",
+   "task": "share",
+   "q": "A population doubles. How can the share of poor people and their number tell different stories?",
+   "a": "With the same share the number doubles. With half the share the number stays the same.",
+   "why": "A share is a number divided by a population that can change.",
+   "see": "Discs stand for people, with red ones below the line. Change whether the population doubles and what share is poor. The red discs are counted again and compared with the four at the start."
+  },
   {
    "id": "numbers_poverty_long_fall_china",
    "type": "mcq",

@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Rising damage shows storms are stronger, and deaths depend only on the strength of the hazard.",
- "animation_todo": "A coast seen from above with one fixed cyclone track. One slider places more costly buildings by the shore, with shelters already in use: the damage bill climbs while people still reach safety.",
  "exercises": [
+  {
+   "id": "numbers_disaster_deaths_aim",
+   "type": "qa",
+   "task": "aim",
+   "q": "For cyclones of the same strength, what would cut deaths, and what would cut money losses?",
+   "a": "Warnings and shelters cut deaths. Building less costly property where the storm strikes cuts losses.",
+   "why": "The two outcomes have different causes.",
+   "see": "A storm strikes a coast with homes and a shelter. Choose one change. People walk to safety or fewer buildings stand by the shore, showing which outcome moves."
+  },
+  {
+   "id": "numbers_disaster_deaths_outcome",
+   "type": "qa",
+   "task": "outcome",
+   "q": "How can a storm cause record damage while killing very few people?",
+   "a": "Many costly buildings stand in its path while warnings and shelters let people get to safety.",
+   "why": "Exposed property and escape routes are separate.",
+   "see": "A coast holds homes, people and a shelter. Change whether warnings and shelters work and how many costly buildings stand there. The same storm then gives different deaths and damage."
+  },
   {
    "id": "numbers_disaster_deaths_cyclone",
    "type": "qa",

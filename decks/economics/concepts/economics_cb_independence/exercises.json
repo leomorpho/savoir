@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "A sincere promise by politicians is as good as independence.",
-  "animation_todo": "A timeline with an election. One setting decides who holds the rate lever, and the price expectations of workers and firms rise or stay level before any rate changes.",
   "exercises": [
+    {
+      "id": "economics_cb_independence_promise",
+      "type": "qa",
+      "task": "promise",
+      "q": "An election is coming. What arrangement would make firms believe rates will not be cut to win it?",
+      "a": "Give rate decisions to officials the government cannot easily override. A sincere promise alone leaves the government able to cut.",
+      "why": "Belief depends on what the government cannot do, not on what it says.",
+      "see": "An election flag stands ahead of firms with price tags. Change who holds the rate lever: a promising government, a silent one or independent officials. The tags climb before the vote unless the lever is out of reach."
+    },
+    {
+      "id": "economics_cb_independence_split",
+      "type": "qa",
+      "task": "split",
+      "q": "A country wants voters to have a say but also believable low inflation. Who should set the goal and who should pick the tools?",
+      "a": "Elected leaders set the goal, and officials choose the tools.",
+      "why": "The political choice stays with voters while rate timing is kept from elections.",
+      "see": "Two desks hold elected leaders and officials. Change who sets the goal and who chooses the tools. A goal page and a lever move to the chosen desk, showing whether voters keep a say and whether the timing is shielded."
+    },
     {
       "id": "economics_cb_independence-election-boom",
       "type": "mcq",

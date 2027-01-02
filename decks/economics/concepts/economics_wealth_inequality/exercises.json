@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Rising measured wealth means people are earning more.",
- "animation_todo": "One house with its rent coins falling each year. Slide the interest rate and watch the price tag change while the rent stays the same.",
  "exercises": [
+  {
+   "id": "economics_wealth_inequality-paper",
+   "type": "qa",
+   "task": "paper",
+   "q": "How can the measured value of a house double while nobody earns more from it?",
+   "a": "A lower interest rate values the same future rent more highly, so the price rises while the rent stays put.",
+   "why": "Wealth is a price put on future income. The price can move without the income moving.",
+   "see": "A house has a stack of rent coins and a stack of price coins. Change the interest rate and the yearly rent. The run moves the rate, shows the rent paid, then restacks the price."
+  },
+  {
+   "id": "economics_wealth_inequality-race",
+   "type": "qa",
+   "task": "race",
+   "q": "A family fortune earns more each year than the economy grows. What decides whether it keeps gaining on the economy?",
+   "a": "How much of the return the family keeps invested. Enough spending, or taxes and shocks, can stop it.",
+   "why": "The fortune grows by what is left after spending, so a high return alone does not settle the race.",
+   "see": "Pairs of bars show a family fortune and the whole economy, starting level. Change how much of its returns the family reinvests. The bars grow in five-year steps and show which pulls ahead."
+  },
   {
    "id": "economics_wealth_inequality-the-race",
    "type": "find_error",

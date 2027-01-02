@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "If trade benefits the country, it benefits everyone in it.",
- "animation_todo": "A map of one shirt factory town and many shopping homes. One setting: imported shirts allowed or barred. Small savings spread across homes while one factory closes.",
  "exercises": [
+  {
+   "id": "economics_gains_from_trade_compensate",
+   "type": "qa",
+   "task": "compensate",
+   "q": "Imported shirts save many homes a little, while factory workers lose more each. What would it take for everyone to end up ahead or no worse off?",
+   "a": "The winners would have to pass enough of their gain to the workers to cover the loss, while keeping some of it themselves.",
+   "why": "A bigger total makes compensation possible. It does not make it happen.",
+   "see": "Twelve homes stand beside a shirt factory. Each round sets the saving per home and the workers’ loss. Change what each home pays. Coins appear at homes, the factory closes, and any payment travels to the workers, showing who remains worse off."
+  },
+  {
+   "id": "economics_gains_from_trade_basket",
+   "type": "qa",
+   "task": "basket",
+   "q": "Goods become cheaper. Three households spend different shares of their budgets on goods. Which one gains most in proportion, and why?",
+   "a": "The household that spends the largest share on goods, because the price fall frees the largest part of its budget.",
+   "why": "The gain depends on how much of the budget the cheaper goods take up.",
+   "see": "Three columns show household budgets, with the part spent on goods in gold. Choose which household gains most. A tenth of each gold part lifts off as the money freed by a lower price, so the taller green piece marks the larger proportional gain."
+  },
   {
    "id": "economics_gains_from_trade-big-and-small",
    "type": "find_error",

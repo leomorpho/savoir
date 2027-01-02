@@ -8,6 +8,8 @@ Suppose deaths outnumber births. Migration can fill that gap and keep the total 
 
 Each inflow helps today but later adds to the older group. To preserve a fixed ratio, later inflows must offset those new retirees as well.
 
+![Arrivals in three periods later join the older group. Change the goal from a level total to a fixed age mix.](lab:goal)
+
 ## The required numbers can be very different
 
 A UN study of one region found that holding its total population needed less than a million immigrants a year, while holding its worker-to-retiree ratio needed many times more.

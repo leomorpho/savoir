@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "A country with a balanced budget cannot face a currency crisis.",
-  "animation_todo": "A firm's ledger with local sales on one side and a dollar debt on the other. One setting drops the currency, and the debt bar stretches while sales stay the same.",
   "exercises": [
+    {
+      "id": "economics_emerging_market_crises-match-money",
+      "type": "qa",
+      "task": "loan",
+      "q": "A firm's currency may fall sharply. How should the money it earns affect the money it borrows in?",
+      "a": "A firm selling at home is safer with a local loan. A firm earning dollars can match a dollar loan with its sales.",
+      "why": "The danger is a mismatch: a debt that grows in local terms while income does not.",
+      "see": "Columns show a firm's sales and debt in local money. Each round says where it sells. Change the currency of its loan. The currency halves, and dollar amounts double while local amounts stay put."
+    },
+    {
+      "id": "economics_emerging_market_crises-size-reserves",
+      "type": "qa",
+      "task": "reserves",
+      "q": "Lenders may suddenly refuse to renew dollar loans. How large a reserve of dollars protects against that, and what is the cost of holding more?",
+      "a": "It needs to cover what could fall due in the rush. Holding more than that ties up money at a cost for no added protection against it.",
+      "why": "Reserves are self-insurance: they meet a sudden demand, but keeping them is not free.",
+      "see": "Green blocks are a central bank's dollars and lenders stand beside the loans falling due. Change the size of the stock. The dollars move across to meet the rush, leaving a gap, nothing or idle blocks."
+    },
     {
       "id": "economics_emerging_market_crises-debt-swells",
       "type": "mcq",

@@ -12,6 +12,8 @@ Vaccines, bed nets, clean water and mothers' schooling have also cut child death
 
 As infections fall, deaths around birth make up a larger share. Early birth and difficult labour call for skilled care at the moment of birth. More vaccines cannot supply that care.
 
+![A birth goes wrong at home while supplies sit in town. Change what is added and see whether it reaches and helps.](lab:post)
+
 Imagine two villages with similar incomes. One has health workers who reach every home and help during birth. The other has full shelves in town and no transport. The same tools can give very different results.
 
 ## Why the world total can mislead

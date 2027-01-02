@@ -6,6 +6,8 @@
 
 Picture walkers, motorcycle riders and fast cars squeezed together. A collision can badly injure the unprotected person. Stronger protection for car occupants leaves that person exposed. Slower vehicles and separated paths target the meeting itself.
 
+![A walker waits to cross as a car comes along a street. Change whether the space is shared or separated.](lab:cross)
+
 About half of road victims are walkers, cyclists or riders of two- or three-wheelers. Road crashes are a leading killer of young people, mostly in poorer countries. Places with few cars can still have high death rates.
 
 ## Policy changes outcomes

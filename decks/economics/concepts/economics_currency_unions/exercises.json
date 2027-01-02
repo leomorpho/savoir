@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Sharing a currency brings only benefits, or calming markets requires spending money.",
-  "animation_todo": "A map of a currency union with one member in slump. One setting turns shared budget transfers on or off, and the slumping area's job losses shrink or deepen.",
   "exercises": [
+    {
+      "id": "economics_currency_unions-find-cushion",
+      "type": "qa",
+      "task": "cushion",
+      "q": "One member of a currency union slumps and one usual cushion is closed to it. What else can soften the job losses?",
+      "a": "If workers cannot move, a shared budget can send help. If there is no shared budget, workers moving to booming members can ease joblessness.",
+      "why": "With no own rate or exchange rate, the slump must be absorbed by some other cushion, or by pay and jobs.",
+      "see": "A map shows a slumping member between two booming ones. Each round closes one cushion. Choose none, workers moving or a shared budget. Jobless workers walk to other members, receive shared money, or stay out of work."
+    },
+    {
+      "id": "economics_currency_unions-calm-lenders",
+      "type": "qa",
+      "task": "backstop",
+      "q": "Lenders are leaving a government in a currency union. Why does the right response depend on whether its finances are sound?",
+      "a": "If finances are sound, a central bank able to lend any amount can calm fear, perhaps without spending. If unsound, the finances themselves must be repaired.",
+      "why": "A backstop removes the fear of others leaving. It does not remove a real gap in finances.",
+      "see": "Lenders queue beside a government's vault. Choose no response, a small fund, a central bank promise or repairing finances. Lenders stay or leave, depending on whether the response reaches the cause."
+    },
     {
       "id": "economics_currency_unions-no-cushion",
       "type": "mcq",

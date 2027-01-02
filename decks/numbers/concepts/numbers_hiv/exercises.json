@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A rising number of people with a disease means the fight is failing.",
- "animation_todo": "A bath of people living with HIV, a tap of new infections and a drain of deaths. One switch turns treatment on: the drain narrows, the tap slows and the water level still rises.",
  "exercises": [
+  {
+   "id": "numbers_hiv_bath",
+   "type": "qa",
+   "task": "bath",
+   "q": "How can new HIV infections fall while the number of people living with HIV rises?",
+   "a": "Lasting treatment cuts deaths even as it cuts transmission, so more people stay alive than before.",
+   "why": "The total is filled by new cases and drained by deaths.",
+   "see": "A bath holds people living with HIV, with new cases and deaths beside it. Choose treatment and whether its supply holds, and watch three years."
+  },
+  {
+   "id": "numbers_hiv_check",
+   "type": "qa",
+   "task": "check",
+   "q": "More people live with HIV than before. Which figure tells you whether transmission is rising?",
+   "a": "New cases in a period, also called incidence.",
+   "why": "The total also grows when people live longer.",
+   "see": "A bath chart shows a total, new cases and deaths. Choose which figure to read for transmission. Watch the new-case inflow separately from how many people are living with HIV."
+  },
   {
    "id": "numbers_hiv_rising",
    "type": "qa",

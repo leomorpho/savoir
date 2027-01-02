@@ -8,6 +8,8 @@ Suppose a couple planned to have a child in two years. A new payment leads them 
 
 Some policies can add births. Generous support in several countries has not kept fertility near two, though some measures raised it a little.
 
+![A couple's planned births on a five-year calendar as a payment arrives. Change how the couple responds.](lab:calendar)
+
 ## The mother may face a larger cost
 
 Where most women work and fathers do little home work, another child can cost a mother much more career time. Partnering, preferences and shared care can matter alongside money.

@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Any loss of trees is deforestation, and a neutral net figure means nothing was lost.",
- "animation_todo": "A map of old forest next to empty pasture. One slider fells old tiles and plants as many saplings on the pasture. The net-area line stays flat while the shaded area of old forest shrinks.",
  "exercises": [
+  {
+   "id": "numbers_deforestation_which_count",
+   "type": "qa",
+   "task": "measure",
+   "q": "A year brings fire, harvest, clearing for pasture and new planting. How do you choose which forest count to read?",
+   "a": "By the question: conversion for a ban on turning forest into pasture, and gross loss for what stood forest was lost.",
+   "why": "Each count includes different events, and net lets planting cancel loss.",
+   "see": "A forest map goes through fire, harvest, one conversion and one planting. Choose the count, and red marks show which tiles it records. Compare which event each definition records."
+  },
+  {
+   "id": "numbers_deforestation_new_field",
+   "type": "qa",
+   "task": "field",
+   "q": "A farm needs new land. How can it be provided without losing old forest?",
+   "a": "Use land already cleared and idle. Planting saplings elsewhere does not replace old forest.",
+   "why": "Much cleared land is not in productive use, and young trees are not old forest.",
+   "see": "Old forest stands beside idle cleared land. Choose where the field is made and whether saplings are planted, then watch what old forest remains. The new planting and old trees are shown separately."
+  },
   {
    "id": "numbers_deforestation_fire",
    "type": "mcq",

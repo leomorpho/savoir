@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "One inequality or pay chart settles the matter without checking what it measures.",
- "animation_todo": "Five workers as stacks of pay. Slide the raise toward the top earner and watch the average marker climb while the middle stack stays put.",
  "exercises": [
+  {
+   "id": "economics_inequality_measure-raise",
+   "type": "qa",
+   "task": "raise",
+   "q": "Five workers share a raise. How can average pay rise while the middle worker gains nothing, and when do the two move together?",
+   "a": "If the raise goes to the top, only the average rises. If everyone gains alike, the middle rises with the average.",
+   "why": "The average counts every coin, while the median follows the person in the middle.",
+   "see": "Five stacks of coins show five workers' pay, with a red rail at the average. Choose who gets the raise. New gold coins land, the rail moves, and the middle value is reported beside the average."
+  },
+  {
+   "id": "economics_inequality_measure-credit",
+   "type": "qa",
+   "task": "credit",
+   "q": "No household gets a bill for public spending. How does the rule for crediting it change the ratio between high and low incomes?",
+   "a": "Equal slices shrink the ratio, credit in proportion to income leaves it unchanged, and crediting the top widens it.",
+   "why": "The same spending and the same incomes give different pictures, depending on an assumption the records do not settle.",
+   "see": "Three columns show low, middle and high household incomes. Choose how public spending is credited. Gold blocks are added to each column, and the run reports how many times the low income the high one is."
+  },
   {
    "id": "economics_inequality_measure-same-records",
    "type": "mcq",

@@ -6,6 +6,8 @@
 
 Imagine a person in crisis who cannot quickly reach a highly lethal means. The barrier creates time. Other means may exist, but replacing one is not certain and may be less lethal. Many who survive a crisis do not go on to die by suicide.
 
+![Columns show a crisis rising and passing, with a crisis line in view. Change whether access is quick or delayed.](lab:wave)
+
 Restricting access can lower total suicides instead of shifting them all to other methods. Suicide is preventable.
 
 ## Read figures with care

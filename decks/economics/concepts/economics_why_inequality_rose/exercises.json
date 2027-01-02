@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A single force, such as computers, explains rising inequality.",
- "animation_todo": "A distribution of pay in which each firm is a cluster of dots. Slide the gap between firms and watch the whole spread widen while each cluster keeps its shape.",
  "exercises": [
+  {
+   "id": "economics_why_inequality_rose-widen",
+   "type": "qa",
+   "task": "widen",
+   "q": "Every firm pays its own staff exactly alike. How can pay across the country still become much more unequal?",
+   "a": "High-paying firms can pull further ahead of low-paying ones, widening the gaps between firms.",
+   "why": "National spread combines gaps inside firms and between them. Either can grow without the other.",
+   "see": "Dots show workers placed by pay, one row and colour per firm. Change the gap between firms and the gap inside them. The dots slide along, widening the whole spread or only each row."
+  },
+  {
+   "id": "economics_why_inequality_rose-test",
+   "type": "qa",
+   "task": "test",
+   "q": "Someone says one shared force, such as computers or trade, alone explains rising inequality. What pair of countries would test that?",
+   "a": "Two that meet the same force but differ in unions or taxes. If their pay spreads differently, something else also matters.",
+   "why": "A force both share cannot by itself explain a difference between them.",
+   "see": "Two rows of dots show pay in country A and country B. Choose whether both get the new force and whether their unions and taxes differ. The rows spread, and you compare how far."
+  },
   {
    "id": "economics_why_inequality_rose-same-tools",
    "type": "find_error",

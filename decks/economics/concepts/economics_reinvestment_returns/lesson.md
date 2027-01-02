@@ -6,6 +6,8 @@
 
 Suppose your first café does well. A second may have higher rent, fewer customers or draw buyers from the first. It can add profit yet earn too little for the money and risk it needs.
 
+![Shop sites ranked from best to worst, with a red line for what money earns elsewhere. Change how many shops open.](lab:sites)
+
 ## Judge the whole life
 
 A new factory may earn little while staff train. One weak year does not decide its value if later cash can justify the wait. Forecasts remain uncertain.

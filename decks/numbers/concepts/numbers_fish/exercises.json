@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Fishing harder can keep raising the catch.",
- "animation_todo": "A pond of fish that breed each season with a boat beside it. One control sets the catch, and the pond holds steady or empties over several seasons.",
  "exercises": [
+  {
+   "id": "numbers_fish_pond",
+   "type": "qa",
+   "task": "catch",
+   "q": "A pond replaces some fish each season. What happens to later catches when boats take about that many, and when they take far more?",
+   "a": "Taking about what regrows can continue. Taking far more shrinks the stock, so later catches fall.",
+   "why": "The catch depends on how many fish remain to breed and grow.",
+   "see": "An illustrative pond of twelve fish regrows by about a quarter each season while a boat takes a fixed catch. Change the catch and watch the stock over four seasons."
+  },
+  {
+   "id": "numbers_fish_report",
+   "type": "qa",
+   "task": "report",
+   "q": "How can one report call most of a fishery overfished and another call most of its fish sound, both truthfully?",
+   "a": "One counts stocks, where many small ones are overfished. The other counts weight, where large sound stocks dominate.",
+   "why": "The unit being counted changes which stocks matter most.",
+   "see": "Three small overfished stocks and two large sound ones are drawn as ponds. Change between counting stocks and counting landed weight, and read the overfished share."
+  },
   {
    "id": "numbers_fish_flat",
    "type": "mcq",

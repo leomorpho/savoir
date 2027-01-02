@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "A study showing no clear blood pressure change shows insurance does nothing.",
-  "animation_todo": "A pool of members arranged by expected care cost. One setting raises the premium, and the healthiest leave while the average cost line climbs.",
   "exercises": [
+    {
+      "id": "economics_insurance-hold-pool",
+      "type": "qa",
+      "task": "keep",
+      "q": "A pool raises its price. What decides whether it unravels or holds together?",
+      "a": "Whether healthy members can leave. With optional joining they leave and average cost rises; with required or whole-group joining they stay, and some pay for more than they would choose.",
+      "why": "Who leaves changes the cost of those who remain.",
+      "see": "Six members stand in order of expected cost. Change whether joining is optional and whether the price rises. Over three years, members step out and the average cost of those left changes."
+    },
+    {
+      "id": "economics_insurance-size-study",
+      "type": "qa",
+      "task": "study",
+      "q": "Why can a study find no clear change even though insurance has a modest effect on a measure?",
+      "a": "A small study has a wide likely range that can include no change. A larger one may detect the same effect.",
+      "why": "Not detecting an effect is different from showing there is none.",
+      "see": "Dots are people studied, a post marks no change and a bar marks the likely range, as an illustration. Change the study's size and whether there is a true effect. See whether the bar covers the post."
+    },
     {
       "id": "economics_insurance-spiral",
       "type": "mcq",

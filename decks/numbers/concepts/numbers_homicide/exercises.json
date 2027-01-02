@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A bigger total means a bigger risk or a heavier burden.",
- "animation_todo": "Two towns shown as crowds with affected figures lit. One setting grows the larger town's population, so its lit count stays high while the lit fraction thins.",
  "exercises": [
+  {
+   "id": "numbers_homicide_thinner_crowd",
+   "type": "qa",
+   "task": "risk",
+   "q": "One town records more events than another. How could each of its residents still face less risk?",
+   "a": "It has far more residents, so its events per resident are fewer.",
+   "why": "A rate compares the count with how many people are exposed.",
+   "see": "Two towns appear as crowds of dots with events marked in red. You change the large town's population. Its count stays high while the events per 1000 residents fall below the small town's."
+  },
+  {
+   "id": "numbers_homicide_slice",
+   "type": "qa",
+   "task": "burden",
+   "q": "Army spending rises to a record. How can the burden on the economy be lighter than before?",
+   "a": "The economy grew faster than the spending, so the army takes a smaller share of it.",
+   "why": "A share compares the part with the whole, while a count does not.",
+   "see": "A pale bar stands for the whole economy with a red slice for army spending. You change both. The money spent and the share of the economy can move in opposite directions."
+  },
   {
    "id": "numbers_homicide_cluster",
    "type": "qa",

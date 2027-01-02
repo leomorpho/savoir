@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A better birth ratio this year means the shortfall of women is shrinking.",
- "animation_todo": "Rows of newborn figures for successive years beside a growing shortfall column. One setting reduces the birth ratio skew, slowing each new addition without erasing the old ones.",
  "exercises": [
+  {
+   "id": "numbers_missing_women_stop",
+   "type": "qa",
+   "task": "stop",
+   "q": "Scans stay available. What birth ratio must hold for the count of missing women to stop growing?",
+   "a": "The usual level. A ratio that has improved but is still skewed keeps adding to the total.",
+   "why": "The count is a running total of every year's shortfall.",
+   "see": "Rows of newborns appear year by year beside a column of missing women. Choose a very skewed, improved or usual birth ratio. The column grows quickly, slowly or not at all."
+  },
+  {
+   "id": "numbers_missing_women_sons",
+   "type": "qa",
+   "task": "sons",
+   "q": "Selection is possible. Which pushes harder toward it: many or few children per couple, and a weak or strong wish for a son?",
+   "a": "Few children and a strong wish for a son.",
+   "why": "With one child, many couples would have no son by chance.",
+   "see": "Six couples have one child or four each. Choose the number of children and how strongly parents want a son. Couples without a son, and any pressure to select, are shown."
+  },
   {
    "id": "numbers_missing_women_small",
    "type": "mcq",

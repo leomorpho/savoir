@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A successful randomised trial proves the programme will work anywhere.",
- "animation_todo": "A village map with a teaching programme assigned by lottery. One setting: who runs it, charity or government. The same lesson books arrive but the score changes.",
  "exercises": [
+  {
+   "id": "economics_development_rcts-groups",
+   "type": "qa",
+   "task": "groups",
+   "q": "Keen villages might do better with any programme. How can you form two groups of villages that are alike apart from the programme?",
+   "a": "Assign by lottery across many willing villages.",
+   "why": "Chance breaks the link between keenness and joining, and with enough villages the groups even out on average.",
+   "see": "Villages, half of them keen, are sorted into a programme side and a side without. Choose whether they join by choice or lottery, and whether there are two villages or twelve."
+  },
+  {
+   "id": "economics_development_rcts-scale",
+   "type": "qa",
+   "task": "scale",
+   "q": "A charity's pilot worked, and a government plans to run the programme in another province. What should the next test look like?",
+   "a": "Run it with the government, in the planned province.",
+   "why": "A trial tests the programme as delivered, by a particular runner in a particular place.",
+   "see": "A pilot area and a planned province lie side by side. Choose who runs the next test and where. The picture shows whether the test matches the plan."
+  },
   {
    "id": "economics_development_rcts-new-manager",
    "type": "qa",

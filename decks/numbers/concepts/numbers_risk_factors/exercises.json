@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Deaths attributed to different risks can be added into a total.",
- "animation_todo": "One field of people highlighted by two risk lenses. One setting switches between smoking and blood pressure, showing that some of the same people light up under both.",
  "exercises": [
+  {
+   "id": "numbers_risk_factors_once",
+   "type": "qa",
+   "task": "once",
+   "q": "Some deaths are counted under both smoking and blood pressure. How do you count the different people concerned?",
+   "a": "Count each person once, not by adding the two totals.",
+   "why": "A death with two causes sits in both estimates.",
+   "see": "Twelve deaths are marked by two risks, some by both. Choose to add the totals, count each person once or count only the overlap. The shared deaths appear in both groups."
+  },
+  {
+   "id": "numbers_risk_factors_rank",
+   "type": "qa",
+   "task": "years",
+   "q": "Blood pressure is linked to more deaths than dirty air. How can dirty air still come first?",
+   "a": "When years of healthy life lost are counted and dirty air also harms children, who lose many years each.",
+   "why": "Age at death changes the years lost.",
+   "see": "Two columns compare dirty air with blood pressure. Choose to count deaths or years lost, and whether dirty air harms only older people or children too."
+  },
   {
    "id": "numbers_risk_factors_sum",
    "type": "qa",

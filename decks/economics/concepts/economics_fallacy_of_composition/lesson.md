@@ -6,6 +6,8 @@
 
 One family cuts spending and saves more. Its own pay barely changes. Now every household in the town cuts back. Shops sell less and lay off staff, who then spend less too. With no new investment or outside buyers, the town can end up saving no more than before. This is the **paradox of thrift**.
 
+![Six households pass coins to a shop and receive them back as pay. Change whether one family or every family saves more.](lab:circle)
+
 ## Jobs are not a fixed pile
 
 The same trap says that one person leaving a job frees it for someone else across the economy. But a worker's earnings become spending that supports other work.

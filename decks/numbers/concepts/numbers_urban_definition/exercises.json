@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A single published figure measures a fact of nature that does not depend on the cut-off.",
- "animation_todo": "A map of houses at different distances from water, some with unreliable taps. One setting moves the pass mark up the service ladder and changes which houses light up as served.",
  "exercises": [
+  {
+   "id": "numbers_urban_definition_move_line",
+   "type": "qa",
+   "task": "mark",
+   "q": "The same homes can be counted as mostly served or mostly unserved. How?",
+   "a": "The pass mark differs: a nearby protected source passes many homes, while safe water at home whenever needed passes few.",
+   "why": "The line between yes and no decides the count.",
+   "see": "Eight homes have different water service, from open water to a safe steady tap. You choose the pass mark. Roofs turn green or red and the served count changes although no pipe does."
+  },
+  {
+   "id": "numbers_urban_definition_two_towns",
+   "type": "qa",
+   "task": "towns",
+   "q": "Two identical towns report different shares of homes served. What should you suspect first?",
+   "a": "They count with different pass marks, so the figures do not measure the same thing.",
+   "why": "Compare places only with one definition.",
+   "see": "Two towns with identical homes sit side by side. You choose the rule each one uses. An easier rule makes one town look better served without any difference on the ground."
+  },
   {
    "id": "numbers_urban_definition_compare",
    "type": "qa",

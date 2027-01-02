@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Printing a bit less quickly is enough to end runaway inflation.",
-  "animation_todo": "A government cash box between tax assessment and tax collection. One setting is how fast prices rise, and the collected notes buy fewer goods, leaving a wider gap.",
   "exercises": [
+    {
+      "id": "economics_hyperinflation_plan",
+      "type": "qa",
+      "task": "plan",
+      "q": "A government fills a budget hole with new money and prices race. What change can end the spiral?",
+      "a": "A believable fix to the budget, with the central bank no longer lending to the government.",
+      "why": "While the gap remains, people expect more money, however slowly it is printed.",
+      "see": "A loop links the budget gap, printing and rising prices, with a coin travelling round it. Change the plan. Only a budget fix and an end to lending breaks the links, while other plans leave the coin circling."
+    },
+    {
+      "id": "economics_hyperinflation_money",
+      "type": "qa",
+      "task": "money",
+      "q": "A country wants to stop printing money to fill its budget hole. How does keeping its own money differ from adopting a foreign one?",
+      "a": "Its own money keeps the power to print in a slump if lending to the government stops. A foreign money removes that power altogether.",
+      "why": "Shutting off printing by borrowing a currency also gives up a crisis tool.",
+      "see": "A money press sits between a government and a slump. Change the currency and whether the central bank lends to the state. Green lines show where new money can go, and red ones where it is cut off."
+    },
     {
       "id": "economics_hyperinflation-tax-melts",
       "type": "mcq",

@@ -8,6 +8,8 @@ A large region records more murders than a small one. The small region records m
 
 That average can still mislead. Killings may cluster in a few places or groups, leaving most residents far below the national rate.
 
+![Two towns drawn as crowds with events lit, one larger than the other. Change the large town's population.](lab:pair)
+
 ## A larger bill, a smaller slice
 
 A government can spend more on its army while its economy grows even faster. The money **count** rises. The army's **share** of national income falls.

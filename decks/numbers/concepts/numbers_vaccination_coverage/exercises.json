@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A tool that exists and reaches most people has solved the problem.",
- "animation_todo": "A school yard of children, one arriving with measles. One control sets how many are immune, and the outbreak either burns through the gaps or stops at them.",
  "exercises": [
+  {
+   "id": "numbers_vaccination_coverage_stop",
+   "type": "qa",
+   "task": "stop",
+   "q": "What level of protection does a school need so that measles outbreaks die out?",
+   "a": "Nearly every child needs two doses.",
+   "why": "Measles spreads so easily that about 95 in 100 need immunity.",
+   "see": "Twenty children stand in a yard and one case arrives. Choose how many are reached and with how many doses. The outbreak spreads through the gaps or stops."
+  },
+  {
+   "id": "numbers_vaccination_coverage_tool",
+   "type": "qa",
+   "task": "tool",
+   "q": "Mosquitoes may resist the chemical on a widely used tool. What should a team measure?",
+   "a": "Both who has and uses it, and what it still does.",
+   "why": "Reach and effect are separate facts.",
+   "see": "Homes with the tool and mosquitoes are shown. Choose to count who has it, test what it kills, or both. Compare how widely the tool is available with whether it works where people use it."
+  },
   {
    "id": "numbers_vaccination_coverage_third",
    "type": "qa",

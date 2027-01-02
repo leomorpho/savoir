@@ -6,6 +6,8 @@
 
 A welder takes the same skill to a workplace with better machines, organisation, reliable courts and more customers. Pay can rise sharply without any new training. Comparisons of similar workers find large gaps even after allowing for local prices.
 
+![The same welder works in one of two shops. Change the workshop and count the finished pieces.](lab:shops)
+
 ## A move can affect those staying
 
 Higher pay abroad may make training more attractive. More people may study nursing at home, while only some leave. That can offset part of the loss of skilled workers, though it does not happen everywhere.

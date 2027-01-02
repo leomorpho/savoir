@@ -12,19 +12,14 @@ Keep this current: update it in the same change as the work. Finished things mov
   - databases (22): `lost-update`, `index-reach`, `log-first`, `cache-age`, `many-queries`, `saved-not-safe`, `cache-key`, `index-cost`, `sorted-files`, `cache-race`, `missing-row`, `index-order`, `maybe-filter`, `cache-only-copy`, `change-queue`, `wrong-guess`, `file-cleanup`, `cache-hits`, `serial-not-fresh`, `deep-pages`, `silent-damage`, `rows-or-columns`
   - distributed-systems (34): `fence`, `replay`, `crash-window`, `unknown-outcome`, `decide-effect`, `pull-work`, `shared-limit`, `block-loop`, `crash-tests`, `split-data`, `lost-copies`, `slowest-call`, `new-leader`, `log-order`, `correct-or-up`, `add-machine`, `shared-fate`, `events-commands`, `circuit-breaker`, `read-overlap`, `queue-or-log`, `fallback`, `other-key`, `honest-load-test`, `two-phase`, `who-runs-code`, `clock-bounds`, `cause-first`, `who-knew-what`, `lying-nodes`, `retry-together`, `idempotency-new-id`, `code-change-retire`, `waiting-lines-workers`
   - python-concurrency (6): `py-not-started`, `py-await-race`, `py-first-error`, `py-thread-timeout`, `py-caught-cancel`, `py-lost-task`
-- [ ] **Models for the cards that have none yet.** Each has its idea in `animation_todo` in its `exercises.json`. `python3 formats.py` lists them (`text/1`).
-
-| Deck | Cards without a model |
-|---|---|
-| Economics | 96 |
-| Numbers | 68 |
-
 ## Later
 
 - [ ] Fewer words on the board of `fence`. It is a one-off where things on the board are tapped.
 - [ ] Check whether sharing these drawings would keep each explanation clear before moving any to `cards/parts.js`: the stack of discs (`cache-age`, `cache-hits`, `cache-race`, `fallback`, `read-overlap`), flags (`fixed-or-agent`, `replay`, `cache-only-copy`), clocks (`all-not-alone`, `old-versions`, `bulk`, `lease`, `skew`).
 
 ## Done
+
+- 2027-01-02: all 105 Economics and 77 Numbers concepts have interactive diagrams. The 96 Economics and 68 Numbers concepts that needed a model each gained two hands-on exercises.
 
 - 2026-12-31: every Economics and Numbers lesson and its exercises were rewritten, and their 16 models redrawn around what each one teaches. `economics_opportunity_cost` and `numbers_mean_median` have new models.
 

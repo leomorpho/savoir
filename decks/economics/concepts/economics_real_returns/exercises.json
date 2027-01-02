@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A higher interest rate or bigger balance always means being richer.",
- "animation_todo": "A savings jar beside a shopping basket. One setting: the inflation rate. The money grows by the same amount while the number of goods it can buy rises or falls.",
  "exercises": [
+  {
+   "id": "economics_real_returns-buying-power",
+   "type": "qa",
+   "task": "account",
+   "q": "A savings balance is growing. How would you tell whether the saver is actually getting richer?",
+   "a": "Compare the interest rate with the rise in prices. Buying power grows only if the rate is higher.",
+   "why": "The real return is roughly the stated return minus inflation.",
+   "see": "A jar of coins grows beside a basket of goods. You choose the account's interest rate and how fast prices rise. The balance and the number of goods it buys can move in opposite directions."
+  },
+  {
+   "id": "economics_real_returns-borrow-cheaply",
+   "type": "qa",
+   "task": "loan",
+   "q": "When can borrowing at a high interest rate still be cheap for the borrower?",
+   "a": "When prices and the borrower's pay rise faster than the rate, so the money repaid buys less than what was borrowed.",
+   "why": "A large nominal rate can be a negative real rate.",
+   "see": "A borrower and a lender exchange money around a row of goods. You choose how fast prices rise. Compare how many goods the loan bought with how many the repayment buys."
+  },
   {
    "id": "economics_real_returns-raise-and-prices",
    "type": "qa",

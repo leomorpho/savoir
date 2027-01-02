@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Higher GDP per head means the typical resident is that much better off.",
- "animation_todo": "A border with output leaving a factory as coins. One setting: the share sent to foreign owners. Output per head stays put while the money reaching resident households changes.",
  "exercises": [
+  {
+   "id": "economics_gdp_per_head-middle-share",
+   "type": "qa",
+   "task": "middle",
+   "q": "Output per person is high. What two things must you check before saying the typical household is well off?",
+   "a": "How much of the income stays with residents, and how it is shared between households.",
+   "why": "Output per head is an average of production, not the middle household's income.",
+   "see": "A factory, a border and five homes are shown. You choose who owns the factory and how income is shared. Output per head stays at 10 while the middle home's coins change."
+  },
+  {
+   "id": "economics_gdp_per_head-crossing-workers",
+   "type": "qa",
+   "task": "commute",
+   "q": "How can a small country's output per head be much higher than what each worker produces?",
+   "a": "Commuters from abroad add output but are not counted as residents, so the total is divided among fewer people.",
+   "why": "The divisor is residents, while the output counts everyone working inside the border.",
+   "see": "Ten residents and a factory sit beside a border. You choose how many commuters cross to work. Total output and output per resident update as they cross."
+  },
   {
    "id": "economics_gdp_per_head-irish-jump",
    "type": "qa",

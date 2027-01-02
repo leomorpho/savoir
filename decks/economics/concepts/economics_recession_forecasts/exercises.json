@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "A long expansion is overdue for a recession, or one miss proves a forecaster useless.",
-  "animation_todo": "A grid of many possible years. One setting is the stated chance of recession, and the shaded years show that no single year can confirm or refute it.",
   "exercises": [
+    {
+      "id": "economics_recession_forecasts-fit-record",
+      "type": "qa",
+      "task": "odds",
+      "q": "A forecaster gives the same odds of recession many times. How would you check whether those odds were reasonable?",
+      "a": "Count how often recessions followed. The share of calls followed by one should be near the stated odds.",
+      "why": "One call cannot confirm or refute odds, because both outcomes are possible each time.",
+      "see": "Twelve tiles stand for separate calls, with gold marking years a recession came. Change the stated odds. Frames show how many recessions those odds expect, to compare with the gold tiles."
+    },
+    {
+      "id": "economics_recession_forecasts-both-years",
+      "type": "qa",
+      "task": "plan",
+      "q": "An owner wants a large loan and nobody can date the next recession. How can the plan be made sound?",
+      "a": "Work out what cash the shop would need if sales fell, and hold that much, so it survives both a good year and a recession.",
+      "why": "A plan that depends on the date fails when the date is wrong.",
+      "see": "A shop is shown in a good year and a recession. Change the size of the loan and the cash held. In the recession cash fills the hole left by lower sales, or runs out and the shop shrinks."
+    },
     {
       "id": "economics_recession_forecasts-forecast-undoes",
       "type": "mcq",

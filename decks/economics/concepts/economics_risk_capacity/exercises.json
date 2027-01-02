@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "If you are comfortable with risk you can afford it.",
- "animation_todo": "A savings path with a tuition bill marked on a calendar. Drag the bill closer and watch whether a price dip forces a sale.",
  "exercises": [
+  {
+   "id": "economics_risk_capacity-tuition-money",
+   "type": "qa",
+   "task": "tuition",
+   "q": "Essential tuition is due soon from invested money. What makes sure it is paid, however relaxed the owner feels?",
+   "a": "Holding that money as cash, so no price fall can force a sale before the bill.",
+   "why": "Feelings about risk do not change the deadline or restore a fall.",
+   "see": "Savings are drawn as columns over time with the bill as a rail. Choose shares or cash, and whether the owner feels relaxed or nervous. Watch a price fall meet the due date."
+  },
+  {
+   "id": "economics_risk_capacity-two-limits",
+   "type": "qa",
+   "task": "fit",
+   "q": "A household has one limit on what it can afford to lose and another on what it will sit through. How much share risk should it take?",
+   "a": "No more than the lower of the two limits.",
+   "why": "A plan must be affordable and something the household can actually keep.",
+   "see": "Three bars show how big a fall the household can afford, how big a fall it will sit through and how big a fall your plan brings. Choose the share risk and compare it with the lower limit."
+  },
   {
    "id": "economics_risk_capacity-calm-deadline",
    "type": "mcq",

@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A low unemployment rate means nearly everyone who could work is working.",
- "animation_todo": "A town's working-age people standing in work, searching and not looking. One setting: how many stop searching. The unemployment rate falls while the crowd at work stays the same.",
  "exercises": [
+  {
+   "id": "economics_unemployment_hides-rate-without-jobs",
+   "type": "qa",
+   "task": "fall",
+   "q": "The unemployment rate falls. How could that happen although nobody found work?",
+   "a": "Some people stopped searching and left the labour force, so they are no longer counted as unemployed.",
+   "why": "The rate counts only those who can start and have looked recently.",
+   "see": "Adults stand in work, searching or not looking. You choose how many searchers give up and how many are hired. Watch the rate and the number in work."
+  },
+  {
+   "id": "economics_unemployment_hides-hidden-slump",
+   "type": "qa",
+   "task": "scheme",
+   "q": "Work collapses but unemployment barely moves. Where could the lost work be?",
+   "a": "On employers' books: staff are kept with few or no hours, so they are not counted as unemployed.",
+   "why": "Hours worked would reveal the loss.",
+   "see": "Workers stand either on the books or in the unemployed area. You set whether demand collapses and whether firms lay off or keep them. Compare the idle work with the jobless count."
+  },
   {
    "id": "economics_unemployment_hides-gave-up-looking",
    "type": "mcq",

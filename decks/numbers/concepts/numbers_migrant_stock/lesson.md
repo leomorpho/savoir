@@ -8,6 +8,8 @@ Water enters a tank through a tap and leaves through a drain. Turn the tap down 
 
 The number of people living outside their birth country is a **stock** built over decades. This year's arrivals are one flow into it. Returns, removals and deaths take people out.
 
+![A water tank with a tap filling it and a drain emptying it. Change how fast water arrives.](lab:tank)
+
 ## Parts and places can move differently
 
 A total stock of nuclear warheads can fall because retired ones are dismantled, even as the number ready for use grows. A flat world share can also hide sharp rises in some countries and falls elsewhere.

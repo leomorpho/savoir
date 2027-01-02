@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Reaching a multiple of spending makes you permanently secure.",
- "animation_todo": "A household’s yearly income bar beside its savings jar. Step through bad years under one spending rule and watch which of the two shrinks.",
  "exercises": [
+  {
+   "id": "economics_sustainable_withdrawals-weak-years",
+   "type": "qa",
+   "task": "bad",
+   "q": "Weak years are coming. How can essential bills stay paid without taking a growing share of the savings?",
+   "a": "Draw a share of what is left, and cover the rest of the essentials with dependable income.",
+   "why": "A share of the balance shrinks with it. Dependable income protects what cannot be cut.",
+   "see": "Savings and yearly income are drawn side by side through weak years, with a rail for essential costs. Choose the withdrawal rule and whether a pension arrives. Watch which column shrinks."
+  },
+  {
+   "id": "economics_sustainable_withdrawals-real-cuts",
+   "type": "qa",
+   "task": "cut",
+   "q": "After weak returns, income is short. Why does the right response differ between a retiree with a large travel budget and one spending nearly all on care?",
+   "a": "The first can pause travel. The second cannot cut care, so needs more dependable income.",
+   "why": "A cut only helps when the spending it falls on can really move.",
+   "see": "A spending stack of essentials and travel stands beside income, with a red line. The round gives one retiree. Choose to keep spending, cut travel, cut care or add income, and see which closes the gap."
+  },
   {
    "id": "economics_sustainable_withdrawals-target-not-proof",
    "type": "mcq",

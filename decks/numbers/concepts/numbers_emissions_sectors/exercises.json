@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A sector chart shows one fixed ranking of where emissions come from.",
- "animation_todo": "A power station wired to homes and a factory, above a chart of sectors. One switch moves the smoke counted at the station down the wires to its users, and the tallest bar changes while the sky does not.",
  "exercises": [
+  {
+   "id": "numbers_emissions_sectors_chart",
+   "type": "qa",
+   "task": "chart",
+   "q": "Two charts use the same data but rank different sectors first. How can counting electricity emissions produce that?",
+   "a": "Counted at the power station, electricity ranks first. Passed to the users, industry can rank first.",
+   "why": "The choice of where to file power emissions changes the ranking, not the air.",
+   "see": "A power station is wired to its users above four sector bars. Change where its emissions are counted. The smoke moves down the wires or stays, and the bars change while the total does not."
+  },
+  {
+   "id": "numbers_emissions_sectors_remain",
+   "type": "qa",
+   "task": "remain",
+   "q": "Why would clean electricity alone leave some cement and aviation warming untouched?",
+   "a": "Cement releases CO2 from its raw material, and jets cause warming effects at altitude, neither of which comes from making power.",
+   "why": "Those effects need changes aimed at them.",
+   "see": "A clean power station is linked to a kiln or a jet. Choose a kind of change. Only a change aimed at that source shrinks its puffs, while cleaner power leaves them in place."
+  },
   {
    "id": "numbers_emissions_sectors_charts",
    "type": "mcq",

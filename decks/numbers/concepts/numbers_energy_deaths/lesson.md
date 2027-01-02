@@ -8,6 +8,8 @@ Imagine a town keeping a coal plant because a nuclear accident sounds frightenin
 
 Coal and oil cause far more deaths per unit of electricity than wind, solar or nuclear, mostly through air pollution. Estimates vary greatly, but even the lower estimates keep coal far ahead of solar in harm.
 
+![A coal town and a solar town make the same electricity while marks of harm build up. Change how many years run.](lab:towns)
+
 ## A response can also harm
 
 After the Fukushima accident, deaths linked to evacuation and disruption far exceeded deaths recognised from radiation. That does not mean danger should be ignored. It means a response must weigh both the hazard and the harm caused by leaving or delaying care.

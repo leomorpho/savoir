@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Hunger is counted person by person, and all measures show the same thing.",
- "animation_todo": "One kitchen with three checks: a national food-supply scale, a mother's questionnaire and a child's height mark. One control changes the household's food in a bad season and shows which check notices.",
  "exercises": [
+  {
+   "id": "numbers_hunger_counted_checks",
+   "type": "qa",
+   "task": "notice",
+   "q": "Different food troubles need different checks. Which fits worry and skipped meals, a few weeks of little food, and years of poor food?",
+   "a": "A survey of worry and skipped meals, the child's weight, and the child's height for age.",
+   "why": "Each measure watches a different thing over a different span.",
+   "see": "A household stands before a national supply model, a questionnaire, a scale and a height mark. Each round gives one trouble. Choose the check and see whether it picks the trouble up."
+  },
+  {
+   "id": "numbers_hunger_counted_bodies",
+   "type": "qa",
+   "task": "pot",
+   "q": "What kind of household food can leave a child stunted while a parent has obesity?",
+   "a": "Food with plenty of energy but too little protein, vitamins or minerals.",
+   "why": "Enough calories is not the same as what growth needs.",
+   "see": "One pot feeds a child and a parent. Change whether there are plenty of calories and enough nutrients. The child grows or stays short, and the parent stays fed, goes hungry or gains weight."
+  },
   {
    "id": "numbers_hunger_counted_model",
    "type": "qa",

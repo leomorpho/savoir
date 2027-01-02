@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "There is one death toll, and differing figures mean someone is mistaken.",
- "animation_todo": "A column of all deaths against a horizontal expected-death line. One setting moves the line and changes the slice above it while the column stays fixed.",
  "exercises": [
+  {
+   "id": "numbers_excess_mortality_net_change",
+   "type": "qa",
+   "task": "net",
+   "q": "Every death from a disease is recorded. How can excess deaths still be lower or higher than that number?",
+   "a": "Excess deaths are the net change from all causes: indirect deaths add to it and avoided deaths subtract from it.",
+   "why": "It compares all deaths with what was expected.",
+   "see": "A column of expected deaths is topped by the excess. You set how many indirect deaths are added and how many other deaths are avoided. The excess moves above or below the disease count."
+  },
+  {
+   "id": "numbers_excess_mortality_which_method",
+   "type": "qa",
+   "task": "method",
+   "q": "In a war, how do a checked list of deaths and a household survey answer different questions?",
+   "a": "The list gives a verified minimum. The survey estimates a wider total, including unrecorded deaths, with more uncertainty.",
+   "why": "Methods find different deaths, so totals differ without either being dishonest.",
+   "see": "Discs stand for deaths, many without official records. You choose a checked list, a household survey or certificates. Each method finds a different set of them."
+  },
   {
    "id": "numbers_excess_mortality_untested",
    "type": "mcq",

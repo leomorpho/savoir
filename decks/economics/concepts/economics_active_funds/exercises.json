@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A winning record proves a manager's skill.",
- "animation_todo": "A thousand fund dots flipping win or lose each year. Step through five years and watch a few streaks survive by luck alone.",
  "exercises": [
+  {
+   "id": "economics_active_funds-fair-ruler",
+   "type": "qa",
+   "task": "test",
+   "q": "A fund tilted to cheap, profitable firms beats the broad market. How would you test its manager fairly?",
+   "a": "Compare with a benchmark that has the same tilts, and use returns after fees.",
+   "why": "The gap may come from exposures anyone could buy, or vanish once fees are paid.",
+   "see": "A fund column stands beside a benchmark column, with a red line for the benchmark. Choose the broad market or one with the same tilts, and returns before or after fees, then compare the two."
+  },
+  {
+   "id": "economics_active_funds-group-average",
+   "type": "qa",
+   "task": "group",
+   "q": "What would let active managers as a group keep as much as index holders?",
+   "a": "Not paying higher costs. Better research only moves gains between managers.",
+   "why": "Together with index funds they make up the market, so before costs the group matches it.",
+   "see": "Two stock pickers and an index fund are shown as columns. Choose how good research is and whether fees are charged. Better research lifts one picker and lowers the other while their average stays put."
+  },
   {
    "id": "economics_active_funds-arithmetic",
    "type": "find_error",

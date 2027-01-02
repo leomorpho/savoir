@@ -6,6 +6,8 @@
 
 Imagine trying 1,000 random buying rules on old prices. One may look superb by chance. Showing only that winner hides the failures that made its record less surprising.
 
+![A cloud of random rules scored on old prices. Change how many rules are tried, and watch the best one on fresh prices.](lab:search)
+
 ## Keep a test untouched
 
 A researcher saves recent data, tries the rule, then changes it after failure. Once those data guide the changes, they are no longer an independent test.

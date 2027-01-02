@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Public ownership, or a price cap, solves the monopoly problem by itself.",
- "animation_todo": "A buried water pipe under a household ledger. Step through the years under a price cap and watch savings grow as unseen cracks spread.",
  "exercises": [
+  {
+   "id": "economics_natural_monopoly-keep-sound",
+   "type": "qa",
+   "task": "upkeep",
+   "q": "One firm owns the only water pipe. What rule keeps it sound without paying for needless work?",
+   "a": "A price cap with quality and upkeep duties that someone checks and enforces.",
+   "why": "A bare cap rewards skipped repairs. A return on all spending rewards needless work.",
+   "see": "One buried pipe serves a row of homes over three years. Choose the rule its owner works under. Cracks appear when repairs slip, an inspector repairs weak sections, or sound pipe is replaced at a cost to households."
+  },
+  {
+   "id": "economics_natural_monopoly-one-network",
+   "type": "qa",
+   "task": "split",
+   "q": "How can homes get a choice of electricity company without building the network twice?",
+   "a": "Keep one regulated set of wires and let several firms sell power through it.",
+   "why": "Only the part that is costly to copy stays a monopoly. Selling power can be competitive.",
+   "see": "Homes sit below power sellers. Choose one or two sets of wires, and one or several sellers. The wires are drawn as lines, and each home takes the colour of the seller it picks."
+  },
   {
    "id": "economics_natural_monopoly-cap-skimp",
    "type": "mcq",

@@ -6,6 +6,8 @@
 
 A government prints to pay wages. Prices race. Taxes are set today but collected later, when the money buys much less. The government's real income falls, so it prints even more.
 
+![Tax notes are counted today and collected later, beside boxes of goods. Change how fast prices rise and watch what the notes buy.](lab:till)
+
 ## Slower printing is not enough
 
 People who expect the printing to continue spend money quickly and ask for higher prices. A new currency helps only if the budget also changes and the central bank stops lending to the government. One influential reading finds that some classic cases ended quickly once people believed this, but each case needs its own evidence.

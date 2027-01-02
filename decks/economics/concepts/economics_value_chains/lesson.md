@@ -6,6 +6,8 @@
 
 A phone gets its chip in one country, its screen in a second and its design in a third. A fourth country screws the parts together and ships it abroad. The trade record books the whole factory price as that last country's export, although assembly added only a slice. Counting the value each country added spreads the credit out.
 
+![Chip, screen and design blocks travel to one of two assembly countries. Change where assembly happens and watch the export figure move.](lab:move)
+
 ## Moving the last step
 
 A firm moves assembly to a new country to depend less on the old one. The new plant still buys its chips from the old supplier. A stoppage there still halts the phone, even though the import record now names someone else.

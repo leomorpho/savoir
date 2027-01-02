@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A single hot or cool year tells you where warming stands.",
- "animation_todo": "A jagged yearly temperature curve crossing a limit line. One slider widens the averaging window from one year to twenty, and the spikes settle into a curve that crosses later.",
  "exercises": [
+  {
+   "id": "numbers_warmth_levels_window",
+   "type": "qa",
+   "task": "limit",
+   "q": "The latest year is above 1.5 °C. How do you judge whether the Paris limit has been crossed?",
+   "a": "Average about twenty years and compare that long average with the line.",
+   "why": "One year carries natural swings on top of the underlying trend.",
+   "see": "Yearly dots jump about a climbing trend with a red limit line. Choose how many years are averaged and your verdict, then compare the blue average with the line."
+  },
+  {
+   "id": "numbers_warmth_levels_where",
+   "type": "qa",
+   "task": "place",
+   "q": "Why might the world average not describe the warming where someone lives?",
+   "a": "The average is mostly ocean, and land warms faster than sea.",
+   "why": "Over water much heat goes into evaporation, and drying land has less to evaporate.",
+   "see": "Columns show warming over land, ocean and the world, with a person inland or at sea. Choose the figure that fits where that person is."
+  },
   {
    "id": "numbers_warmth_levels_limit",
    "type": "mcq",

@@ -10,6 +10,8 @@ A broad poverty index can check what a household lacks in health, schooling and 
 
 The two views can disagree. A place may supply clinics, water and schools despite low cash incomes. Another may have higher incomes but leave people without those basics.
 
+![A home with an empty plate stands on a street with no sewer. Change what help is given.](lab:street)
+
 ## What an extra income can miss
 
 The right response depends on the missing thing. Cash may help buy food or a tool. A school, a water system or a clinic may require public supply and staff.
@@ -17,3 +19,5 @@ The right response depends on the missing thing. Cash may help buy food or a too
 ## Read a change carefully
 
 Suppose a total goes up after population estimates change, but old household surveys supply the poverty rates. The number can move without new evidence that conditions worsened. Ask which countries had fresh surveys and what was recalculated.
+
+![Old survey rates are applied to a population. Change the population estimate and watch the total.](lab:total)

@@ -6,6 +6,8 @@
 
 Imagine 90 pupils stay in school one year. Next year, 10 weaker pupils who once would have left also stay. They learn and take the test, but lower the average. The first 90 may have learned just as much.
 
+![Pupils with test scores stand by a school gate. Change whether weaker pupils stay and watch the average.](lab:gate)
+
 ## Check the timing
 
 An international test of 15-year-olds showed sharp rich-country falls around the pandemic. Some scores were already slipping before it, and some fell again after schools reopened. Closures alone fit poorly as the full explanation. Causes remain unsettled.

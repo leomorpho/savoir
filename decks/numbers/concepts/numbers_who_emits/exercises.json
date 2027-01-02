@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "There is one correct ranking of the biggest emitter.",
- "animation_todo": "A household-style ledger for one country: gases from goods made at home, goods imported and goods exported. One slider moves a factory abroad. Territorial emissions drop while the consumption line barely moves.",
  "exercises": [
+  {
+   "id": "numbers_who_emits_question",
+   "type": "qa",
+   "task": "question",
+   "q": "Yearly totals, per person figures and built-up totals can rank countries differently. How do you choose among them?",
+   "a": "By the question: scale now uses yearly totals, individual share uses per person and responsibility for warming uses the built-up total.",
+   "why": "Each figure answers a different question.",
+   "see": "Two columns stand for a large country and an early industrialiser. Choose which figure to rank them by. The column heights change, and the leader can switch."
+  },
+  {
+   "id": "numbers_who_emits_books",
+   "type": "qa",
+   "task": "books",
+   "q": "A country closes factories and imports the goods. Which way of counting shows whether its figure really fell?",
+   "a": "Counting emissions where goods are used, which keeps the imports in the figure.",
+   "why": "A territorial fall can be emissions moved abroad.",
+   "see": "A factory stands at home beside a yearly figure. Change whether it moves abroad and how emissions are counted. The figure falls only when the imported goods are left out."
+  },
   {
    "id": "numbers_who_emits_history",
    "type": "mcq",

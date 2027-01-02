@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The company, or the foreign country, named by the law is the one that pays.",
- "animation_todo": "A tax wedge between a price buyers pay and a price sellers keep on a market graph. One setting: how easily buyers can go elsewhere. The wedge shifts its split between the two sides.",
  "exercises": [
+  {
+   "id": "economics_tax_incidence-shift-burden",
+   "type": "qa",
+   "task": "shift",
+   "q": "A tax is collected from sellers. Under what conditions would buyers end up carrying most of it?",
+   "a": "When buyers have few alternatives and sellers can easily go elsewhere, the price buyers pay rises by most of the tax.",
+   "why": "The side with fewer options carries more, whoever sends the tax in.",
+   "see": "A buyer and a seller stand around a tax of four. You can give each few or many other options. Blocks show how much more buyers pay and how much less sellers keep."
+  },
+  {
+   "id": "economics_tax_incidence-foreign-test",
+   "type": "qa",
+   "task": "tariff",
+   "q": "What evidence would show that foreign makers, rather than local buyers, bear a tariff?",
+   "a": "Their price before the tariff falls, while similar untaxed goods do not fall in the same way.",
+   "why": "Comparing with untaxed goods separates the tariff from general price changes.",
+   "see": "A foreign bike and a similar untaxed good sit beside a border. You set whether each price before the tariff stays or falls. Only one pattern points to foreign makers receiving less."
+  },
   {
    "id": "economics_tax_incidence-cut-then-restore",
    "type": "qa",

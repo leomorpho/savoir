@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Heat deaths are what certificates say, and a warmer world saves lives because cold kills more today.",
- "animation_todo": "A curve of deaths against daily temperature over a count of days at each temperature, for a hot place. One slider warms the climate: the days shift, the cold-side deaths shrink and the hot-side deaths grow.",
  "exercises": [
+  {
+   "id": "numbers_temperature_deaths_count",
+   "type": "qa",
+   "task": "count",
+   "q": "Few certificates after a heatwave mention heat. How would you estimate the likely toll?",
+   "a": "Compare all deaths with the number normally expected, and treat the extra ones as the likely toll.",
+   "why": "Heat mostly kills by worsening other illness, which certificates name instead.",
+   "see": "Blocks stand for deaths in a heatwave week. Choose how to count: certificates naming heat, all deaths or deaths above normal. The counted blocks light up and a total appears."
+  },
+  {
+   "id": "numbers_temperature_deaths_place",
+   "type": "qa",
+   "task": "place",
+   "q": "Warming reduces some cold deaths and adds heat deaths. Where is the exchange most likely to be a loss?",
+   "a": "In hot, poorly protected places, which have little cold to lose and much heat to gain.",
+   "why": "A world net figure can hide places that lose.",
+   "see": "Two places, cool and protected or hot and exposed, sit side by side. Choose one. Cold death blocks shrink and heat death blocks drop in, showing the balance in each place."
+  },
   {
    "id": "numbers_temperature_deaths_heatwave",
    "type": "mcq",

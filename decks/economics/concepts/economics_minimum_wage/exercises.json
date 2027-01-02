@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Any wage floor destroys jobs, or any floor is harmless everywhere.",
- "animation_todo": "One employer’s pay ladder. Slide the wage floor upward and watch pay rise to it, then jobs drop out once the floor passes what each worker brings in.",
  "exercises": [
+  {
+   "id": "economics_minimum_wage-floor",
+   "type": "qa",
+   "task": "floor",
+   "q": "Employers can set pay below what workers bring in. How high can a wage floor go without removing any local job, and why does the answer differ between places?",
+   "a": "No higher than what the least productive of those workers brings in. That depends on local work and pay, so the same number cuts deeper in a low-pay place.",
+   "why": "Up to that point employing each worker still pays. Above it the job is a loss to the employer.",
+   "see": "Each of three local workers has a column for what they bring in and one for their pay. Change the wage floor. Pay rises to it, and a worker steps out where the floor is higher than what they bring in."
+  },
+  {
+   "id": "economics_minimum_wage-count",
+   "type": "qa",
+   "task": "count",
+   "q": "After a floor rises, many jobs paying below it vanish. What do you count to tell whether they were destroyed?",
+   "a": "Jobs at and just above the new floor. If they grew by a similar number the jobs moved up; if not, jobs were lost.",
+   "why": "Jobs below the floor vanish in both cases, and average pay covers only people still employed.",
+   "see": "Bars count jobs below the floor, at or just above it, and well above it. Choose what to count and what to conclude. The floor then arrives and the bars move from their old grey marks."
+  },
   {
    "id": "economics_minimum_wage-floor-no-cuts",
    "type": "find_error",

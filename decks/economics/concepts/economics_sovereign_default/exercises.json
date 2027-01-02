@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "A sovereign can simply walk away, or debt ratios alone say who is in danger.",
-  "animation_todo": "A government's bill due to foreign lenders, with home banks holding some bonds. One setting is the share held at home, and choosing to default dents those banks and their lending more.",
   "exercises": [
+    {
+      "id": "economics_sovereign_default-weigh-default",
+      "type": "qa",
+      "task": "choose",
+      "q": "A government weighs paying a painful bill against default. How do its own banks' holdings of the bonds change the choice?",
+      "a": "The more bonds home banks hold, the more default damages them and the economy, so paying is more likely to be the smaller loss.",
+      "why": "Default is chosen only when paying would hurt more than the fallout.",
+      "see": "Two piles of blocks show the pain of paying and of default, with home banks behind them. Each round sets the bill and the banks' holdings. Choose whether the government pays or defaults and compare the piles."
+    },
+    {
+      "id": "economics_sovereign_default-same-ratio",
+      "type": "qa",
+      "task": "safe",
+      "q": "Two governments owe the same share of their income. What besides that ratio decides which may run short of money?",
+      "a": "How much tax it can collect and whether it owes money it can create. Little tax and foreign-currency debt is the most exposed.",
+      "why": "Own money lowers the risk of running short, though creating it can bring inflation.",
+      "see": "A treasury sits between a tax pile and a money press. Change the money its debt is in and how much tax it collects. Tax and new money move to meet the bill, or the press is crossed out."
+    },
     {
       "id": "economics_sovereign_default-no-bailiff",
       "type": "mcq",

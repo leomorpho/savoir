@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "If experts agree, the policy question is settled. If they disagree with you, they or you are ignoring facts.",
- "animation_todo": "A town street with higher shop prices beside an open factory, and a balance holding the two. One setting: how much the voter values local jobs. The choice tips while the price effect stays put.",
  "exercises": [
+  {
+   "id": "economics_experts_vs_public-support-with-cost",
+   "type": "qa",
+   "task": "tip",
+   "q": "Someone accepts that a trade rule raises prices but supports it anyway. How can that be reasonable?",
+   "a": "They may value the town's jobs more than the cheaper goods. That is a choice about who gains and who pays, not a denial of the effect.",
+   "why": "Evidence informs effects; values weigh them.",
+   "see": "A balance holds higher prices against a factory's jobs. You set how much the voter cares about jobs and whether they accept the price rise. The evidence on prices does not change."
+  },
+  {
+   "id": "economics_experts_vs_public-shared-values",
+   "type": "qa",
+   "task": "gap",
+   "q": "A voter and an expert care about the same outcomes but disagree on a policy. What could explain it?",
+   "a": "A different assumption about effects, such as whether winners' tax money really reaches households.",
+   "why": "Disagreement can come from assumptions as well as values or facts.",
+   "see": "An expert and a voter stand between winners and households. You set whether the voter expects the money to flow and whether their values match. Watch when they agree or part."
+  },
   {
    "id": "economics_experts_vs_public-told-and-unmoved",
    "type": "qa",

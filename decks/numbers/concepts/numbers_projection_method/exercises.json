@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A forecast for the far future is as reliable as one for the next decades.",
- "animation_todo": "A population path rising from today's age columns. One setting changes future births and reveals a fan that stays narrow near today and widens later.",
  "exercises": [
+  {
+   "id": "numbers_projection_method_fan",
+   "type": "qa",
+   "task": "horizon",
+   "q": "Two teams start with the same population. Why do their forecasts agree more for the near future than for the distant one?",
+   "a": "Most near-future people are already born, while distant totals depend on birth assumptions that compound over generations.",
+   "why": "Small assumption differences grow with each generation.",
+   "see": "Columns show a population under low and high future births. You choose how far ahead to look. The two stay close soon after today and separate widely later."
+  },
+  {
+   "id": "numbers_projection_method_movers",
+   "type": "qa",
+   "task": "surprise",
+   "q": "Why can a sudden wave of migration upset a national forecast but not a world one?",
+   "a": "People who move leave one country and arrive in another, changing each national total while cancelling in the world total.",
+   "why": "The world has no migration in or out.",
+   "see": "Two countries make up a small world. You choose the total being forecast and whether people move. A wave changes one country's total but leaves the world's unchanged."
+  },
   {
    "id": "numbers_projection_method_quarter",
    "type": "mcq",

@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "More energy always lengthens lives by the same amount, or the world as a whole must simply use less.",
- "animation_todo": "A curve of lifespan against energy use with a clinic low on it and a large house high on it. One control adds the same energy to both and shows how far each climbs.",
  "exercises": [
+  {
+   "id": "numbers_energy_per_person_steep",
+   "type": "qa",
+   "task": "where",
+   "q": "Extra energy can go to a clinic without basics or to a well-equipped home. Where does it likely add the most life?",
+   "a": "To the clinic, where it supplies needs that are missing.",
+   "why": "Gains are steep at low energy use and flatten later, though the shape is debated.",
+   "see": "A curve of columns rises fast and then flattens, with a clinic low on it and a large home high up. Choose where the extra energy goes and watch how far each climbs."
+  },
+  {
+   "id": "numbers_energy_per_person_isolate",
+   "type": "qa",
+   "task": "cause",
+   "q": "Countries with more energy tend to live longer. What comparison could show what energy itself adds?",
+   "a": "Places with the same income that differ only in energy use.",
+   "why": "Income also buys food, water and care, which can lengthen lives on their own.",
+   "see": "Two stacks compare countries, gold for energy and green for food and care. Choose whether incomes match and what differs, then see whether one cause can be picked out."
+  },
   {
    "id": "numbers_energy_per_person_village",
    "type": "mcq",

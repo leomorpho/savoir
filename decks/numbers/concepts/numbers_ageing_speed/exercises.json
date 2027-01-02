@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Ageing is only a problem for rich countries with long lives.",
- "animation_todo": "An age pyramid moving forward through time. One setting changes how suddenly births fell, making the large old-age band arrive gradually or all at once.",
  "exercises": [
+  {
+   "id": "numbers_ageing_speed_build_in_time",
+   "type": "qa",
+   "task": "ready",
+   "q": "Births fell suddenly. Why can waiting until care queues appear be too late?",
+   "a": "The old share can double in a couple of decades, while pensions and care take longer than that to build.",
+   "why": "Institutions need more time than a fast age shift gives.",
+   "see": "Age groups move into old age. Births have fallen suddenly, and you choose when building starts. Only work already begun is finished before the old share doubles."
+  },
+  {
+   "id": "numbers_ageing_speed_shape",
+   "type": "qa",
+   "task": "shape",
+   "q": "Two places have similar lifespans, but one ages far faster. What in their past could explain it?",
+   "a": "Its births fell suddenly, so a large group now ages ahead of much smaller groups.",
+   "why": "The shape left by earlier births sets much of the speed.",
+   "see": "Bands stand for age groups, with one large group marked. You set how births fell and whether lives lengthen. A sudden fall makes the old share climb quickly."
+  },
   {
    "id": "numbers_ageing_speed_two_speeds",
    "type": "qa",

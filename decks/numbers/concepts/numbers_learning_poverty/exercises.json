@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "More years in school automatically mean more learning.",
- "animation_todo": "A classroom of ten-year-olds, all seated, facing one short story. One switch changes from counting seats to asking each child to read it, and only those who understand stay lit.",
  "exercises": [
+  {
+   "id": "numbers_learning_poverty_claim",
+   "type": "qa",
+   "task": "claim",
+   "q": "Enrolment rose and a ministry says children learn more. What evidence would actually show it?",
+   "a": "The share of all ten-year-olds, including those out of school, who can read and understand a short text.",
+   "why": "Attendance and learning are different outcomes.",
+   "see": "Children sit in a class, with some outside, before a short story. Choose the evidence to collect. Readers light up green only when children are actually asked."
+  },
+  {
+   "id": "numbers_learning_poverty_change",
+   "type": "qa",
+   "task": "change",
+   "q": "How does the right remedy differ when children attend but cannot read, and when they are not in school at all?",
+   "a": "Children who attend need teaching that reaches them. Absent children first need to be enrolled.",
+   "why": "The gap decides the change.",
+   "see": "A classroom shows readers in green and others in grey, with absent children outside. Choose a change. Only the change matching the gap turns grey children green."
+  },
   {
    "id": "numbers_learning_poverty_story",
    "type": "qa",

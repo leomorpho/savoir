@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Requiring the same cut from everyone is the cheapest way to reduce emissions.",
-  "animation_todo": "Two factories drawn as cost-of-cutting curves under one price line. One setting raises the price, and each factory cuts until its next tonne costs that much.",
   "exercises": [
+    {
+      "id": "economics_carbon_pricing-split",
+      "type": "qa",
+      "task": "split",
+      "q": "Two factories must cut a set number of tonnes between them, and one can cut far more cheaply. How should the cut be divided to cost least?",
+      "a": "Give more of it to the cheap cutter, until the next tonne would cost about the same in either factory.",
+      "why": "Moving a tonne to whoever can cut it more cheaply saves money with the same total. Equal shares ignore that difference.",
+      "see": "Two staircases show what each extra tonne costs factory A and factory B to cut. Choose how many tonnes A cuts; B cuts the rest. Green steps are cut, and the run reports the total cost."
+    },
+    {
+      "id": "economics_carbon_pricing-design",
+      "type": "qa",
+      "task": "design",
+      "q": "Cutting pollution is about to become cheaper. A government wants either a fixed total cut or a fixed charge per tonne. Which tool gives each?",
+      "a": "A cap with permits fixes the total cut and lets the price move. A tax fixes the price and lets the amount cut move.",
+      "why": "Each tool pins one number. The other one absorbs the surprise when cutting costs change.",
+      "see": "Two staircases show the cost of cutting each tonne. Choose a tax or a cap and how strong it is. The run applies it, then halves the cost of cutting, showing whether the gold price rail or the green tonnes move."
+    },
     {
       "id": "economics_carbon_pricing-cheapest-cut",
       "type": "mcq",

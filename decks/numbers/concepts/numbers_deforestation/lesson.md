@@ -10,6 +10,8 @@
 
 Suppose a country fells an old forest and plants an equal area. The net figure shows no loss. Young trees are still not the old forest, so something has gone that the total hides.
 
+![Old forest stands beside pasture. Change how many old tiles are felled and replanted as saplings, and watch net area and old forest.](lab:fell)
+
 ## Why clearing happens
 
 Farming drives almost all tropical clearing. Yet much cleared land is burned, abandoned or held for a while instead of becoming productive quickly. Less food demand or better yields may therefore leave part of the clearing. Policy can also change the rate.

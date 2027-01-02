@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Growing more food requires proportionally more land, and a low yield shows poor soil.",
- "animation_todo": "One farm with a forest at its edge. One control raises the yield, with demand set to grow with profit, and the field advances into the trees.",
  "exercises": [
+  {
+   "id": "numbers_yields_edge",
+   "type": "qa",
+   "task": "forest",
+   "q": "Yields rise on farms beside a forest. Why can that either spare the forest or shrink it?",
+   "a": "With fixed demand fewer fields are needed. If each field now pays more and demand and rules allow, farming can spread.",
+   "why": "Higher yield changes both the land needed and the reward for clearing.",
+   "see": "Gold field plots meet a forest, as an illustration. Change the yield and whether demand is fixed or grows. The plots then retreat from the trees or push into them."
+  },
+  {
+   "id": "numbers_yields_loaf",
+   "type": "qa",
+   "task": "gas",
+   "q": "How does a gas price shock reach the price of bread, and when would it not travel that way?",
+   "a": "Gas supplies much of the hydrogen for nitrogen fertiliser, which raises farm costs. Fertiliser made without gas would not carry that shock.",
+   "why": "A cost passes along the chain of inputs.",
+   "see": "A coin travels from a gas tank to a fertiliser plant, a field and a loaf. Change the gas price and what the fertiliser is made from. It stays red if the shock travels."
+  },
   {
    "id": "numbers_yields_tripled",
    "type": "qa",

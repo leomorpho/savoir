@@ -6,6 +6,8 @@
 
 A family flees from one end of a country to the other. It is internally displaced, not a refugee, even if its government is part of the conflict. A second family crosses a border and may seek protection as refugees.
 
+![A family flees to a safe town near a border. Change which side of the border the town is on.](lab:border)
+
 The **Refugee Convention** protects qualifying people outside their own country. Fleeing alone does not settle whether someone qualifies.
 
 ## Safety can stay far away

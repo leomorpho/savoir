@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A species that is threatened is already lost, so a high rate today means a mass extinction has happened.",
- "animation_todo": "A large field of species silhouettes with only a small patch lit as assessed, some of the lit ones marked at risk. One button spreads that share across the dark field, hatched to show an estimate and not a checked list.",
  "exercises": [
+  {
+   "id": "numbers_extinction_risk_count_or_estimate",
+   "type": "qa",
+   "task": "state",
+   "q": "Only a small patch of species has been assessed. How should a figure be stated, for the checked ones or for all species?",
+   "a": "The checked ones as a count, and the figure for all species as an estimate made by applying the share.",
+   "why": "Nobody checked the unassessed species one by one.",
+   "see": "A field of discs has a small lit patch of checked species. Choose what your figure covers and what you call it, then watch whether the share spreads across the rest."
+  },
+  {
+   "id": "numbers_extinction_risk_threshold",
+   "type": "qa",
+   "task": "mass",
+   "q": "Losses run far faster than usual. Why is that not yet a mass extinction?",
+   "a": "A mass extinction means more than three quarters of species lost, and the total is far below that.",
+   "why": "A rate says how fast losses happen, not how many are gone.",
+   "see": "Dark discs are species lost and blue shows the share a mass extinction would have to exceed. Choose to judge by speed or total, and give a verdict."
+  },
   {
    "id": "numbers_extinction_risk_million",
    "type": "mcq",

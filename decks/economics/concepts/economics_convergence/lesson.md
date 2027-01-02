@@ -10,4 +10,6 @@ Suppose a country grows by making goods with low-paid labour. Wages rise before 
 
 A poorer country that grows only a little faster than a rich one is closing the gap, though decades may pass before the change looks large. A few productive factories cannot lift the whole average if most workers remain elsewhere.
 
+![A follower cart starts far behind a leader. Change how fast the follower grows and watch the gap over several decades.](lab:paths)
+
 Before blaming a trap or funding frontier laboratories, ask which existing methods firms still cannot use.

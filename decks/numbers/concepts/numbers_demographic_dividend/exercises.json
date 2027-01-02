@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A large young population is automatically an economic advantage.",
- "animation_todo": "A household-like support diagram with workers and dependants. One setting changes births, then time advances to show support ease before the large worker group retires.",
  "exercises": [
+  {
+   "id": "numbers_demographic_dividend_use_window",
+   "type": "qa",
+   "task": "window",
+   "q": "What two things must come together for an age shift to bring an economic gain?",
+   "a": "Births must fall, leaving more workers per dependant, and those workers need the schooling and jobs to be productive.",
+   "why": "Age structure offers an opportunity without guaranteeing it.",
+   "see": "Workers and dependants stand side by side over three periods. You set whether births fall and whether schooling and jobs are good. A gain appears only with both."
+  },
+  {
+   "id": "numbers_demographic_dividend_window_time",
+   "type": "qa",
+   "task": "time",
+   "q": "After births fall, when is the load on each worker lightest, and why does that not last?",
+   "a": "In the middle period, with few children and few retirees. Later the large working group retires and smaller groups follow it.",
+   "why": "The window is temporary.",
+   "see": "Workers and dependants are shown for one period at a time after births fall. You choose the period. The middle one has the most workers for each dependant."
+  },
   {
    "id": "numbers_demographic_dividend_open",
    "type": "qa",

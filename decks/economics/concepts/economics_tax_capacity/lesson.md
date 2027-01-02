@@ -10,4 +10,6 @@ An employer reports a worker's pay, giving the tax office a record. A self-emplo
 
 With a value added tax, a business wants an invoice from its supplier to claim back tax paid on inputs. That invoice records the supplier's sale. The chain is weaker at the final sale because an ordinary shopper has no refund to claim.
 
+![A supplier, a shop and a shopper below a tax office. Change whether business sales need invoices and see which sales appear.](lab:chain)
+
 Taxes that reach only visible sectors burden a narrow base. Before raising a rate, ask which income and sales records already exist, who is missed and how new records could be built.

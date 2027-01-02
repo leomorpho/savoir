@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Poor countries naturally grow faster and catch up, or else a fixed trap must hold them.",
- "animation_todo": "Two income paths across decades, one starting far lower. One setting: the poorer economy's ability to use known methods. Its path closes the gap, stalls or falls further behind.",
  "exercises": [
+  {
+   "id": "economics_convergence-look",
+   "type": "qa",
+   "task": "look",
+   "q": "How can an economy be steadily catching up and still look stuck?",
+   "a": "If it grows only a little faster than the leader, the gap shrinks, but after a short time most of it is still there.",
+   "why": "Slowness alone does not show a force pushing the economy back.",
+   "see": "A follower starts far behind a leader on a road. Choose a slower, equal or slightly faster pace, and whether to look after one decade or six. The remaining gap is shown."
+  },
+  {
+   "id": "economics_convergence-spread",
+   "type": "qa",
+   "task": "spread",
+   "q": "Most workers farm and few work in factories. Why might factories adopting the best methods do little for average income, and what would change that?",
+   "a": "Too few people share the gain. The average rises much more when the factories use better methods and most workers move into them.",
+   "why": "Fast progress in a small sector barely moves the average.",
+   "see": "Eight people work, six on farms and two in a factory. Choose whether factories use the best methods and whether most workers move there. A bar shows the average income of all eight."
+  },
   {
    "id": "economics_convergence-copying",
    "type": "qa",

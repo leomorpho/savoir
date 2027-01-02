@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "An industry that grows while subsidised shows the policy worked.",
- "animation_todo": "A new workshop with support shown as scaffolding. One setting: how much learning happens before the scaffold is removed. The workshop stands or folds.",
  "exercises": [
+  {
+   "id": "economics_industrial_policy-exit",
+   "type": "qa",
+   "task": "exit",
+   "q": "A new firm gets protection so that it can learn. Which two terms help stop the shelter from lasting for ever without learning?",
+   "a": "A firm end date and a performance test.",
+   "why": "Protected firms gain a reason to lobby, so the exit has to be set in advance and kept.",
+   "see": "A workshop stands on support posts. Choose whether the protection has an end date and whether a performance test applies. The posts come away, or lobbyists gather and the shelter drags on."
+  },
+  {
+   "id": "economics_industrial_policy-chance",
+   "type": "qa",
+   "task": "chance",
+   "q": "To study whether shelter helped an industry, why is a wartime blockade a better source of it than officials' picks or successful lobbying?",
+   "a": "A blockade shields regions for reasons nobody chose by their promise or their troubles, so shelter is not mixed with the choice.",
+   "why": "Chosen firms differ from others before any support arrives.",
+   "see": "Six regions, some already strong, receive shelter. Choose whether officials, a blockade or lobbying decides. The sheltered mix shows whether later differences can be credited to shelter."
+  },
   {
    "id": "economics_industrial_policy-lasting-lead",
    "type": "qa",

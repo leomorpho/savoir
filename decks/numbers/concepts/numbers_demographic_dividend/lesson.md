@@ -8,6 +8,8 @@ Suppose a household has several working adults and fewer young children than bef
 
 A country full of young children does not have this advantage yet. It carries a large care and schooling burden now. The later window opens only if births fall and children grow up with useful skills and work.
 
+![Working adults and dependants stand side by side across three periods. Change whether births fall, then watch how long the balance favours working adults.](lab:balance)
+
 ## Age does not create jobs
 
 Two countries can have the same age shape. One creates productive jobs and benefits. The other has many young adults without good schooling or work and gains little.

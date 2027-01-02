@@ -12,4 +12,6 @@ Heart disease and stroke are now among the leading killers even in low-income co
 
 Combine all cancers into one group and they can outweigh heart disease caused by blocked arteries. List each cancer separately and none may rank above that heart disease. Two honest reports can differ because their boxes differ.
 
+![Death tiles sorted into a ranked list. Change whether cancers are one group or listed apart and watch the order.](lab:list)
+
 For planning, do not read the order alone. Check death rates by age and see exactly what each category includes. A group containing many diseases may need several different responses.

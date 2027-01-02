@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Growth must stop once resources are limited, or private firms will research exactly as much as society wants.",
- "animation_todo": "One seed design spreading across fields next to farmers crowding one field. One setting: the number of users. The design serves every field, while each crowded farmer adds less.",
  "exercises": [
+  {
+   "id": "economics_ideas_nonrival-grow",
+   "type": "qa",
+   "task": "grow",
+   "q": "Several farmers each work one field. Which raises every farmer's share of food: an extra farmer on one field, or a better seed design? Why?",
+   "a": "The better design. Every field can use it at once, while an extra farmer has to share the land.",
+   "why": "Land must be divided among users. An idea does not wear out.",
+   "see": "Several fields each have a farmer. Choose no change, an extra farmer or a better seed design. The crops show whether every share rises, or whether one field is crowded."
+  },
+  {
+   "id": "economics_ideas_nonrival-fund",
+   "type": "qa",
+   "task": "fund",
+   "q": "An inventor cannot cover a discovery's cost from their own gain, though many others would benefit. Which support gets it made and leaves it free to build on?",
+   "a": "Public support such as a grant. A patent pays the inventor but can raise prices and block follow-on work.",
+   "why": "Without support the inventor counts only their own gain, so too little research may be done.",
+   "see": "An inventor faces several firms that would benefit and pay nothing. Choose no support, a patent or a public grant. The picture shows whether the discovery is made and whether others can build on it."
+  },
   {
    "id": "economics_ideas_nonrival-field-design",
    "type": "qa",

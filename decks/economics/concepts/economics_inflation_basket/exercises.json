@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "There is one true inflation rate that applies to everyone.",
- "animation_todo": "A household shopping cart with beef and chicken. One setting: fixed or switching basket. The same new shelf prices give two different totals.",
  "exercises": [
+  {
+   "id": "economics_inflation_basket-fixed-list",
+   "type": "qa",
+   "task": "basket",
+   "q": "Beef doubles in price and families change what they buy. When does an index using the old list overstate what they pay?",
+   "a": "When families switch to cheaper food. If they keep buying the same beef, the old list matches their bill.",
+   "why": "The old list assumes behaviour stays the same.",
+   "see": "A basket holds beef and chicken. You choose which list the index prices and whether families switch. The index total appears beside what families actually pay."
+  },
+  {
+   "id": "economics_inflation_basket-housing-weight",
+   "type": "qa",
+   "task": "housing",
+   "q": "Rents rise while everything else is flat. Why might two inflation indexes react differently?",
+   "a": "An index that also imputes a rent for homeowners gives housing more weight, so the same rent rise moves it more.",
+   "why": "What is priced, and how heavily, shapes the headline.",
+   "see": "Ten blocks make up an index, some of them housing. You choose whether owners' estimated rent counts and whether rents jump. The headline rises in proportion to the housing share."
+  },
   {
    "id": "economics_inflation_basket-beef-chicken",
    "type": "qa",

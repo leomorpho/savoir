@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Common resources must be overused unless the state or one owner takes over.",
-  "animation_todo": "A meadow seen from above with herds. One setting turns a neighbour-enforced grazing limit on or off, and the grass either recovers each season or thins to bare soil.",
   "exercises": [
+    {
+      "id": "economics_commons_coase_ostrom-meadow",
+      "type": "qa",
+      "task": "meadow",
+      "q": "Outsiders want to graze a village meadow. What arrangement can keep the grass without the state or a single owner taking over?",
+      "a": "Keep clear who may graze, and have members set a limit that is watched and enforced.",
+      "why": "A limit fails if breaches go unseen, and a local limit fails if anyone may enter.",
+      "see": "A meadow from above has grass patches and grazing animals. Change the grazing rule and who may graze. Over four seasons the patches stay full or disappear as the herds eat more than grows back."
+    },
+    {
+      "id": "economics_commons_coase_ostrom-catch",
+      "type": "qa",
+      "task": "catch",
+      "q": "Several boats fish one bank, and the total allowed catch is safe. What rules make that total hold?",
+      "a": "Give each boat a share of the limited catch and check what every boat lands.",
+      "why": "A share removes the race, but only checking stops a boat from taking more than its share.",
+      "see": "Boats sit below a school of fish. Change whether each boat holds a share and whether landings are checked. Each season the boats land their catch and fish disappear if they take more than breed."
+    },
     {
       "id": "economics_commons_coase_ostrom-village-rules",
       "type": "mcq",

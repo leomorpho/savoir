@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Renting throws money away, and buying is better whenever the payment equals rent.",
- "animation_todo": "Two household ledgers side by side. Drag the number of years before moving and watch the owner’s fees spread and both net totals change.",
  "exercises": [
+  {
+   "id": "economics_rent_or_buy-fair-footing",
+   "type": "qa",
+   "task": "fair",
+   "q": "A mortgage payment equals the rent. What must the owner's side count to compare them fairly?",
+   "a": "Interest, upkeep, taxes and the return given up on tied savings, but not repaid principal.",
+   "why": "Repayment builds equity, while the other items are gone for good.",
+   "see": "A renter's column stands beside an owner's column of costs. Choose the whole payment or only lost costs, and whether the return on tied savings is counted. Red is lost money and green becomes equity."
+  },
+  {
+   "id": "economics_rent_or_buy-long-enough",
+   "type": "qa",
+   "task": "stay",
+   "q": "Prices hold steady. Why can buying lose more than renting for a short stay and less for a long one?",
+   "a": "Buying and selling fees are paid once, and a long stay spreads them over many years.",
+   "why": "One-off fees dominate short stays. A long stay still cannot rule out a price fall.",
+   "see": "Two columns add up money lost by a renter and an owner over a stay. Choose the years before moving. Gold marks one-off fees and red the yearly losses."
+  },
   {
    "id": "economics_rent_or_buy-payment-parity",
    "type": "mcq",

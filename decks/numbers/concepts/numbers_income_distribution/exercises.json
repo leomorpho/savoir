@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The world is split into a rich group and a poor group with almost nobody between.",
- "animation_todo": "The world's households as a hill along an income ruler. One switch changes the ruler from equal amounts to equal doublings, and the squashed spike becomes a broad hump.",
  "exercises": [
+  {
+   "id": "numbers_income_distribution_ruler",
+   "type": "qa",
+   "task": "ruler",
+   "q": "An income chart shows one tall spike near zero. How can changing its ruler show what is going on among most households?",
+   "a": "Use equal steps that each double income. Low and middle incomes spread out and can form a broad hump.",
+   "why": "Equal amounts give a few very high incomes most of the width.",
+   "see": "Columns count illustrative households along an income ruler. Change between steps of equal amounts and steps that double. One shows a squashed spike, the other a broad hump with many households in the middle."
+  },
+  {
+   "id": "numbers_income_distribution_double",
+   "type": "qa",
+   "task": "gain",
+   "q": "Two households have very different incomes. How large must a cash gain be to double either one?",
+   "a": "As large as that household's own income, so the poorer one needs far less.",
+   "why": "Doubling is a proportion, and a fixed amount is a different share of each income.",
+   "see": "A poorer and a richer household stand as columns, with illustrative incomes. Change which one receives the gain and how large it is. The chosen column grows and shows whether its income doubled."
+  },
   {
    "id": "numbers_income_distribution_two_camps",
    "type": "mcq",

@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A determined person will always find another way, so restriction is useless.",
- "animation_todo": "A calm abstract wave of crisis intensity rising and falling over time, with no person or method shown. One slider changes the delay before access to danger: a longer delay lets the wave subside, and a crisis-line marker stays visible.",
  "exercises": [
+  {
+   "id": "numbers_suicide_delay",
+   "type": "qa",
+   "task": "delay",
+   "q": "How can limiting access to highly lethal means save lives if a person is in crisis?",
+   "a": "It creates a delay. Many crises ease with time, so the person has a chance to survive and receive help.",
+   "why": "Crises often pass, and delay makes room for that.",
+   "see": "Abstract columns show a crisis rising and easing, with a crisis-line marker in view. Choose whether highly lethal means are within or out of reach. A barrier appears only when they are out of reach."
+  },
+  {
+   "id": "numbers_suicide_reading",
+   "type": "qa",
+   "task": "records",
+   "q": "Why should a lower reported suicide rate not be read as proof that a country is safer?",
+   "a": "Stigma and weak records can lead deaths to be recorded otherwise, so the figures are estimates.",
+   "why": "Part of a gap can come from recording.",
+   "see": "Two columns show reported figures for two countries. Choose how to read the lower one. A pale part then appears above it, standing for deaths that may have gone unrecorded."
+  },
   {
    "id": "numbers_suicide_lethal",
    "type": "mcq",

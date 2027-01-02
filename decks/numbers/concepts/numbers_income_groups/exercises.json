@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "When a country is promoted to middle-income, its poor people have stopped being poor.",
- "animation_todo": "A row of houses in one country with their average marked against a middle-income line. One control raises the richest incomes until the average crosses, while the poor houses stay the same.",
  "exercises": [
+  {
+   "id": "numbers_income_groups_average",
+   "type": "qa",
+   "task": "label",
+   "q": "How can a country's income label change while its poorest households gain nothing, and the reverse?",
+   "a": "Large gains at the top can lift the average over the line. Small gains at the bottom can help poor households without moving the average enough.",
+   "why": "The label follows the average, which the highest incomes can pull.",
+   "see": "Eight columns are household incomes, with a dark line and a purple average. Change who gains. The average moves and the label changes only if it crosses the line."
+  },
+  {
+   "id": "numbers_income_groups_quarter",
+   "type": "qa",
+   "task": "bar",
+   "q": "Everyone's income doubles. How do a fixed income bar and a poorest quarter respond differently?",
+   "a": "The group below the fixed bar can empty. The poorest quarter has as many members as before.",
+   "why": "One compares with a standard and the other with other households.",
+   "see": "Eight columns are household incomes. Change the group between a fixed bar and the poorest quarter, and whether incomes double. Columns in the group turn red and are counted."
+  },
   {
    "id": "numbers_income_groups_promoted",
    "type": "qa",

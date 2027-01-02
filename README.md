@@ -23,8 +23,8 @@ All 230 software cards work as text and have interactive models.
 
 | World deck | What you learn | State |
 |---|---|---|
-| [Economics](decks/economics) | how prices, money, growth, work, housing and investing work, and what people get wrong about them | 9 hands-on cards, 96 text cards |
-| [Numbers](decks/numbers) | how to read figures about people, health, income, energy, nature and climate | 9 hands-on cards, 68 text cards |
+| [Economics](decks/economics) | how prices, money, growth, work, housing and investing work, and what people get wrong about them | 105 hands-on cards |
+| [Numbers](decks/numbers) | how to read figures about people, health, income, energy, nature and climate | 77 hands-on cards |
 
 [Music](decks/music) has 320 cards in seven subjects. Compare voicings on playable keyboards, practise 2,000 listening prompts and read staff notation. The [music build](decks/music#build) needs a local media library.
 

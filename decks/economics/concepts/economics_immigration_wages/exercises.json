@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "There is a fixed number of jobs, so each arrival displaces one.",
- "animation_todo": "A city street of shops and job queues. Add newcomers with one slider and watch queues lengthen at once, then customers and new vacancies appear.",
  "exercises": [
+  {
+   "id": "economics_immigration_wages-street",
+   "type": "qa",
+   "task": "street",
+   "q": "Newcomers join a town's job queue. What else must happen for jobs to grow along with the number of people?",
+   "a": "The newcomers spend and rent there, and firms can expand to serve that extra demand.",
+   "why": "Workers are also customers. Demand for labour rises with supply when firms can respond to it.",
+   "see": "A street has residents at work, old shops, empty plots and newcomers in a queue. Change whether newcomers spend locally and whether firms can expand. New shops open and newcomers leave the queue when both happen."
+  },
+  {
+   "id": "economics_immigration_wages-rival",
+   "type": "qa",
+   "task": "rival",
+   "q": "A city's average wage barely moves after many people with one trade and set of skills arrive. Whose pay should you check?",
+   "a": "Those who compete most closely with them: people with similar skills and language, such as earlier immigrant cooks when the newcomers are cooks.",
+   "why": "Close substitutes chase the same jobs. An average mixes their losses with other people's gains or steadiness.",
+   "see": "Four bars show pay for the city average, local managers, earlier immigrant cooks and local accountants. Choose the group to check. When the newcomers arrive, each bar moves with its group's pay."
+  },
   {
    "id": "economics_immigration_wages-more-hands",
    "type": "find_error",

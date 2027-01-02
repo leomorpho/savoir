@@ -6,6 +6,8 @@
 
 Think of a chemical made by a small number of factories with a ready replacement. A rule reaches few makers, and users switch. Ozone loss, acid rain and leaded petrol show that pollution can fall while economies grow. Progress differed between countries.
 
+![A single ban meets the sources of a pollutant. Change whether there are a few factories or nearly everything.](lab:ban)
+
 ## Why CO2 is harder
 
 Carbon dioxide comes from nearly every activity that burns fossil fuel. No simple filter takes it out, and its harm is spread and delayed. A policy that worked for one chemical meets far more sources here.

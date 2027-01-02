@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "House prices reflect only the building and its rent, and rate rises must cut them equally.",
- "animation_todo": "A price curve against the interest rate for one unchanged house. Drag the rate down and watch the price climb along the curve.",
  "exercises": [
+  {
+   "id": "economics_rates_house_prices-towns",
+   "type": "qa",
+   "task": "towns",
+   "q": "Credit gets cheap and new buyers arrive. What decides whether the extra demand becomes new homes or higher prices?",
+   "a": "How easily homes can be built. Quick building turns demand into homes; blocked building turns it into price.",
+   "why": "Buyers with more to spend either find new houses or bid up the ones that exist.",
+   "see": "Old homes, empty plots and six new buyers share a town. Change how easily homes can be built. New roofs appear or not, and the price tag shows what the remaining buyers bid."
+  },
+  {
+   "id": "economics_rates_house_prices-sell",
+   "type": "qa",
+   "task": "sell",
+   "q": "Interest rates jump. What makes house prices hold up, and what makes them fall further?",
+   "a": "Owners with jobs and cheap fixed loans can wait. Job losses and rising payments force sales, which push prices down more.",
+   "why": "A fall depends on how many owners have to sell, not only on the rate.",
+   "see": "Six owners stand before their homes when rates jump. Change whether they keep their jobs and what kind of loan they hold. Those forced to sell step forward, and the price falls accordingly."
+  },
   {
    "id": "economics_rates_house_prices-same-house",
    "type": "qa",

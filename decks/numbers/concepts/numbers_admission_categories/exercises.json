@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Dividing two yearly totals gives the share of applicants who succeed.",
- "animation_todo": "A queue of application tokens enters year columns and receives decisions later. One setting changes processing delay, showing same-year grants belonging to older applicants.",
  "exercises": [
+  {
+   "id": "numbers_admission_categories_follow",
+   "type": "qa",
+   "task": "follow",
+   "q": "How would you find the share of this year's applicants who succeed in the end?",
+   "a": "Follow those same applicants to their decisions, count successful appeals, and keep waiting cases separate.",
+   "why": "This year's grants may answer earlier applications.",
+   "see": "Applications from two years wait in columns. Choose which grants to count and whether appeals are included. The tokens show whether the same people are followed."
+  },
+  {
+   "id": "numbers_admission_categories_work",
+   "type": "qa",
+   "task": "work",
+   "q": "Workers arrive on work visas, their families on family visas, and others to study. Which count shows arrivals tied to work?",
+   "a": "Workers together with the families who came with them.",
+   "why": "A visa label records the legal route, not the motive.",
+   "see": "Arrivals sit in work, family and study lines. Choose to count the work line, workers with their families, or everyone. The counted people move into a row."
+  },
   {
    "id": "numbers_admission_categories_ratio",
    "type": "mcq",

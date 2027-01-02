@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Good companies are good investments at any price.",
- "animation_todo": "A price curve against implied growth for a £200 share. Drag the required return and watch the growth needed move along the curve.",
  "exercises": [
+  {
+   "id": "economics_expectations_investing-gap-moves-price",
+   "type": "qa",
+   "task": "surprise",
+   "q": "How can record profit arrive with a falling share price, or a loss with a rising one?",
+   "a": "The price had assumed something different. It moves on the gap between what is delivered and what was assumed.",
+   "why": "Good or bad news matters only against what the price already counted on.",
+   "see": "Two columns show the result the price assumed and the result delivered, beside a share price block. The round states the news. Choose what had been assumed and watch the price rise, fall or stay."
+  },
+  {
+   "id": "economics_expectations_investing-read-backwards",
+   "type": "qa",
+   "task": "other",
+   "q": "Two analysts read the same share price and next payment, but one requires a different return. How do their implied growth rates differ?",
+   "a": "The one requiring a higher return reads more growth, and the one requiring less reads less.",
+   "why": "With price and next payment fixed, the gap between required return and growth is fixed.",
+   "see": "A growth ruler carries a flag for analyst A. The round says whether analyst B requires a higher or lower return. Choose where B's reading lands, then see the flag the price requires."
+  },
   {
    "id": "economics_expectations_investing-record-disappointment",
    "type": "find_error",

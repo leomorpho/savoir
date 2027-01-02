@@ -6,6 +6,8 @@
 
 A government keeps spending high so firms hire. Prices rise unexpectedly and jobs grow. Workers soon expect the rise and ask for matching pay. Firms raise prices in advance. To surprise them again, inflation must rise faster.
 
+![A sloping curve links jobs with price rises. Change what people expect and watch a gold ball and the curve move.](lab:shift)
+
 ## Trust lowers the cost
 
 Two economies face the same price surge. Where people trust the central bank to end it, they treat it as temporary and set long pay deals accordingly. The bank needs to squeeze spending less, so fewer jobs may be lost.

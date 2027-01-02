@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "A legal mandate or a promise of one dollar makes something dependable money.",
-  "animation_todo": "A stack of tokens beside the reserves backing them, with holders queuing to redeem. One setting changes how much of the reserve is reachable, and latecomers come away short.",
   "exercises": [
+    {
+      "id": "economics_crypto_stablecoins_rush",
+      "type": "qa",
+      "task": "rush",
+      "q": "Holders of a dollar token hear a rumour about its reserves. Under what condition does the last in line still get a full dollar?",
+      "a": "Only when all the reserves needed to redeem every token can actually be reached.",
+      "why": "If any part is stuck, early redeemers do better, so waiting is risky.",
+      "see": "A vault holds coins, some of which may be locked, and holders wait in a line. Change how much of the reserve is reachable. Coins fly to holders in order, and crosses mark those who come away short."
+    },
+    {
+      "id": "economics_crypto_stablecoins_check",
+      "type": "qa",
+      "task": "check",
+      "q": "Before keeping savings in a token promising one dollar, what should someone check if they fear the backing is short, or that they cannot cash it in?",
+      "a": "Check the reserves if the fear is missing backing, and whether they can redeem directly if the fear is being unable to cash it.",
+      "why": "A steady price or a bonus does not answer either worry.",
+      "see": "Four covered boxes stand for the price, reserves, redemption access and a bonus. Choose what to check. The token moves to that box, which opens to show whether the worry is hidden there."
+    },
     {
       "id": "economics_crypto_stablecoins-bonus-gone",
       "type": "mcq",

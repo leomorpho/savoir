@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Raising the tax rate is enough to raise revenue in a mostly informal economy.",
- "animation_todo": "Sales travelling toward a tax office. One setting: invoices required or not at business sales. Recorded links appear to the office, but the cash sale to a shopper remains faint.",
  "exercises": [
+  {
+   "id": "economics_tax_capacity-base",
+   "type": "qa",
+   "task": "base",
+   "q": "A supplier's cash sales go unrecorded. How can a value added tax reach them without loading more tax on sellers already seen?",
+   "a": "Buyers who need an invoice to reclaim tax create a record of the sale, and the rate can stay unchanged.",
+   "why": "A higher rate applies only to what the office can find.",
+   "see": "A supplier, a shop and a shopper stand below a tax office. Choose whether invoices are needed and whether the rate is doubled. Records reach the office only where something creates them."
+  },
+  {
+   "id": "economics_tax_capacity-where",
+   "type": "qa",
+   "task": "where",
+   "q": "A small tax office works in a mostly cash economy. Why should it start where goods or pay are already gathered and recorded?",
+   "a": "A few large, visible flows, such as imports at a port or large employers' pay, can be checked. Scattered cash earnings cannot.",
+   "why": "It is a practical start that leaves a narrow base.",
+   "see": "One inspector can visit cash stalls, odd jobs, a port or large employers. The case says which keeps records. Choose where to collect and see what can be checked there."
+  },
   {
    "id": "economics_tax_capacity-two-taxpayers",
    "type": "mcq",

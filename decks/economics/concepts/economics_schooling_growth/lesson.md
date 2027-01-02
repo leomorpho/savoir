@@ -10,4 +10,6 @@ Suppose a country doubles the years children spend in school, but they still str
 
 Schooling can build abilities. It can also act as a **signal** that helps employers pick among applicants. If everyone gets the same credential, that second benefit may disappear. Both effects can happen, and their shares are debated.
 
+![A class gets one more year, then goes to work. Change whether the year gives a certificate or a skill and watch total output.](lab:year)
+
 Before expanding school, check what students will learn, not only how long they will attend. To test whether school raises pay, compare groups whose schooling differed for reasons unrelated to their ability.

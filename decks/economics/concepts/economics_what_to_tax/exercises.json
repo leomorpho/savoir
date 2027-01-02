@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Any tax falls where the law points, and a raise into a higher bracket can lower take-home pay.",
-  "animation_todo": "A map with land fixed in place and a brand office that can move. One setting raises the tax rate, and the profit marker slides to another country while the plot of land stays.",
   "exercises": [
+    {
+      "id": "economics_what_to_tax-pick-base",
+      "type": "qa",
+      "task": "base",
+      "q": "Why does a high tax on shop profit risk losing its base in a way a high tax on bare land does not?",
+      "a": "Profit can be moved, for example through brand fees paid to a low-tax office. Land cannot move or shrink.",
+      "why": "The law may point at profit earned here, but the firm can change where it appears.",
+      "see": "A map shows land and a shop in one country and a brand office in a low-tax one. Change what is taxed and the rate. Gold coins stay put or move abroad."
+    },
+    {
+      "id": "economics_what_to_tax-taper-speed",
+      "type": "qa",
+      "task": "taper",
+      "q": "What is traded off when a means-tested benefit is withdrawn slowly rather than fast as pay rises?",
+      "a": "Slow withdrawal lets workers keep more of extra pay, but support reaches more households and costs more. Fast withdrawal is cheaper but traps more.",
+      "why": "Help can be targeted tightly or taken away gently, but not both for free.",
+      "see": "An extra 100 of pay is split into tax, benefit cut and money kept, beside five homes. Change how fast the benefit ends. The kept column and the number of homes helped change."
+    },
     {
       "id": "economics_what_to_tax-land-stays",
       "type": "mcq",

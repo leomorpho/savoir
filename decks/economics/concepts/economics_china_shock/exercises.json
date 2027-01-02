@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Displaced workers quickly move to new industries and places.",
-  "animation_todo": "A map of one furniture town and a distant growing region, watched over ten years. One setting changes the cost of moving, and dots either leave, find work or stay idle.",
   "exercises": [
+    {
+      "id": "economics_china_shock_forecast",
+      "type": "qa",
+      "task": "forecast",
+      "q": "Imports close a town's main employer while jobs grow elsewhere. What about the workers decides how long the town stays depressed?",
+      "a": "How costly it is for them to move or switch. Homes, family ties and narrow skills keep many in place for years.",
+      "why": "People do not move or retrain as fast as a simple model assumes.",
+      "see": "A furniture town sits beside a distant growing region. Each round describes the town’s workers. Choose a forecast, then watch ten years as the plant closes, some figures hop to new jobs and others stay grey or turn green."
+    },
+    {
+      "id": "economics_china_shock_sells",
+      "type": "qa",
+      "task": "sells",
+      "q": "A rising exporter takes a country's furniture jobs. Why might another country's job total come out roughly even?",
+      "a": "If it also sells the exporter things such as machines, jobs gained there can match jobs lost elsewhere.",
+      "why": "The same shock has different effects depending on what a country makes.",
+      "see": "Two stacks show furniture jobs and machine jobs. Change what the country sells to the exporter. Furniture blocks shrink away and machine blocks drop in only when machines are sold, changing the total."
+    },
     {
       "id": "economics_china_shock-why-not-move",
       "type": "mcq",

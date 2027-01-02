@@ -10,9 +10,13 @@ Imagine a chart of the world bending downward because one very large country imp
 
 As several fast-growing Asian countries ran out of extremely poor people, those remaining increasingly lived where war, weak states or slow growth held poverty high. The world fall then nearly stalled.
 
+![Columns count extremely poor people over five periods. Change whether the large country is included.](lab:world)
+
 ## Share or number?
 
 Suppose a region has the same poverty share over time, but its population grows. More people are poor even though the percentage stayed still. Ask which measure the claim uses.
+
+![A crowd has one poor person in five. Change whether the population doubles and count again.](lab:crowd)
 
 ## A long line has different evidence
 

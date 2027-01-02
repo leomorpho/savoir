@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Switching a factory's energy to renewables makes its product clean.",
- "animation_todo": "A cement kiln with two visible gas streams, one from the burner and one from the heated limestone. One switch changes the burner from coal to wind power: the first stream stops and the rock stream keeps flowing.",
  "exercises": [
+  {
+   "id": "numbers_hard_to_clean_two_streams",
+   "type": "qa",
+   "task": "cement",
+   "q": "A cement kiln moves to clean power. What else is needed to keep its carbon dioxide out of the air?",
+   "a": "Something that deals with the gas released by the limestone itself, such as capturing it.",
+   "why": "Heating limestone gives off gas whatever heats it.",
+   "see": "A kiln has a burner and a pile of limestone, each sending up its own puffs. Choose what the burner runs on and whether the rock's gas is captured, then watch which streams remain."
+  },
+  {
+   "id": "numbers_hard_to_clean_oxygen",
+   "type": "qa",
+   "task": "iron",
+   "q": "Why is clean heat not enough to make iron from ore without carbon dioxide?",
+   "a": "Coke also takes oxygen from the ore. Another material, such as hydrogen, has to do that job.",
+   "why": "The chemistry releases gas, separately from the fuel burned for heat.",
+   "see": "Brown balls of iron carry red oxygen above a furnace. Choose what takes the oxygen and what makes the heat, and watch whether carbon gas leaves."
+  },
   {
    "id": "numbers_hard_to_clean_wind_cement",
    "type": "mcq",

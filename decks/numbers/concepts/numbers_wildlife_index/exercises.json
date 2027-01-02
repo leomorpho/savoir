@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A wildlife index down 70% means 70% of animals are gone.",
- "animation_todo": "A frog pond and a large lake drawn to scale, above two bars: total frogs and average percentage change. One slider empties the small pond from 10 frogs to 1 while the lake holds a gain.",
  "exercises": [
+  {
+   "id": "numbers_wildlife_index_two_waters",
+   "type": "qa",
+   "task": "apart",
+   "q": "How can the total number of animals rise while the average percentage change falls steeply?",
+   "a": "A small population collapses while a large one grows. Each percentage counts equally in the average.",
+   "why": "The average gives every population its own say, however many animals it holds.",
+   "see": "A small pond and a large lake hold frogs, above columns for total change and average change. Choose what happens in each and compare the two results."
+  },
+  {
+   "id": "numbers_wildlife_index_which_unit",
+   "type": "qa",
+   "task": "unit",
+   "q": "Animal counts, average changes, species counts and body weight are four figures. Why must you match one to your question?",
+   "a": "Each counts a different thing, so one figure cannot answer for another.",
+   "why": "A fall in an average, a headcount, a number of kinds and a weight are separate measures.",
+   "see": "Four platforms stand for changes, animals, kinds and weight. The round asks a question. Pick a figure and see whether it answers it. The chosen platform shows the unit behind the headline."
+  },
   {
    "id": "numbers_wildlife_index_rise",
    "type": "mcq",

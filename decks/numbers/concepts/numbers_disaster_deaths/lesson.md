@@ -10,7 +10,10 @@ Over a century, deaths per person from natural disasters fell enormously, helped
 
 ## More in harm's way
 
-Now add expensive homes and businesses along the coast. A storm can destroy more property than an older storm of similar strength. Damage records have risen mainly with the amount and value of exposed property. They do not alone prove storms became stronger.
+Now add expensive homes and businesses along the coast. A storm can destroy more property than an older storm of similar strength.
+
+![A cyclone strikes a coast with homes and a shelter. Change how many costly buildings stand by the shore.](lab:coast)
+ Damage records have risen mainly with the amount and value of exposed property. They do not alone prove storms became stronger.
 
 ## Choose the response
 

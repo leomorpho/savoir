@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Most cheap power should mean most bills are cheap.",
- "animation_todo": "Power plants lined up cheapest first as blocks under a demand line. Drag demand or wind supply until the last block, and the price line, changes.",
  "exercises": [
+  {
+   "id": "economics_merit_order-cut-gas",
+   "type": "qa",
+   "task": "low",
+   "q": "An hour's demand is met mostly by wind and partly by gas. What change makes the market price low?",
+   "a": "Enough wind to cover all demand, so no gas is needed at all.",
+   "why": "The last plant needed sets the price. A large wind share still leaves gas setting it while gas is needed.",
+   "see": "Plant blocks line up cheapest first, their width being supply and their height cost. A post marks demand. Choose how much wind is offered and watch gas fill the rest, then a red line set the price."
+  },
+  {
+   "id": "economics_merit_order-limit-windfall",
+   "type": "qa",
+   "task": "windfall",
+   "q": "Gas gets much dearer while wind's own costs stay the same. What stops the wind farm earning a windfall?",
+   "a": "A long fixed-price contract for the wind farm's power.",
+   "why": "Under one price, wind is paid the gas price. Under own bids it raises its bid to match, so a new pay rule does not fix it.",
+   "see": "Wind and gas blocks fill demand while gas is dear. Choose the pay rule and whether wind has a market or fixed price. Gold coins show a windfall paid to wind, green coins an ordinary payment."
+  },
   {
    "id": "economics_merit_order-fifth-sets-all",
    "type": "mcq",

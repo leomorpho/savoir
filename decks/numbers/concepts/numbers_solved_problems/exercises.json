@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "If one pollution problem was solved, others will be solved the same way, or pollution can only fall if the economy shrinks.",
- "animation_todo": "A map with the sources of one pollutant and a single ban stamp. One setting changes the pollutant from a factory chemical to CO2: a few dots become countless chimneys and exhausts, and most escape the same stamp.",
  "exercises": [
+  {
+   "id": "numbers_solved_problems_recipe",
+   "type": "qa",
+   "task": "recipe",
+   "q": "What features make a single ban likely to clean up a pollutant?",
+   "a": "Few sources that a rule can reach and a ready substitute for users to switch to.",
+   "why": "Countless sources or no substitute leave releases flowing.",
+   "see": "Factories release a purple pollutant and a ban reaches some of them. Choose how many sources there are and whether a substitute is ready, then count what still releases."
+  },
+  {
+   "id": "numbers_solved_problems_lag",
+   "type": "qa",
+   "task": "heal",
+   "q": "Why can a pollutant still be in the air long after a ban works?",
+   "a": "Gas already released lasts for decades, so the air clears slowly even once new releases stop.",
+   "why": "A stock fades over time; a ban only stops it growing.",
+   "see": "Purple balls are a long-lived chemical already in the air. Choose whether releases continue and when you look, then watch how much remains. The earlier releases stay visible as they slowly clear."
+  },
   {
    "id": "numbers_solved_problems_slow_heal",
    "type": "qa",

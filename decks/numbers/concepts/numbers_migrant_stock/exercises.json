@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A change in this year's inflow is a change of similar size in the total.",
- "animation_todo": "A water tank with a tap and an open drain. One setting turns the tap down, showing the level still rise until inflow drops below the drain.",
  "exercises": [
+  {
+   "id": "numbers_migrant_stock_slower_tap",
+   "type": "qa",
+   "task": "tap",
+   "q": "Arrivals fall, yet the total number present keeps rising. How is that possible?",
+   "a": "Arrivals still exceed the number leaving, so the stock keeps growing, only more slowly.",
+   "why": "A stock changes by inflow minus outflow.",
+   "see": "A tank fills from a tap and empties through a drain. You turn the tap down. The water level keeps rising while more arrives than leaves, and falls only when the drain is faster."
+  },
+  {
+   "id": "numbers_migrant_stock_split_total",
+   "type": "qa",
+   "task": "parts",
+   "q": "A total stockpile shrinks while the part ready for use grows. What must be happening?",
+   "a": "Stored items are removed faster than the total is replaced, while others move into the ready part.",
+   "why": "A total can hide parts that move in opposite directions.",
+   "see": "Stored and ready warheads stand in two areas. You set how many are dismantled and how many are made ready. The total and the ready count can move in opposite directions."
+  },
   {
    "id": "numbers_migrant_stock_closed",
    "type": "qa",

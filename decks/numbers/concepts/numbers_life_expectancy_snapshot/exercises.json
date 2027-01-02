@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Life expectancy says how long a typical person lives, so a figure of 35 means adults were old at 30.",
- "animation_todo": "A crowd shown as survival bars from birth to old age. One setting adds childhood deaths or later-life deaths, making the average marker move much farther for childhood deaths.",
  "exercises": [
+  {
+   "id": "numbers_life_expectancy_snapshot_pull",
+   "type": "qa",
+   "task": "pull",
+   "q": "A place has a low life expectancy at birth, yet many adults live past 70. Which kind of extra deaths explains both facts?",
+   "a": "Deaths in childhood. They pull the average far down while survivors still grow old.",
+   "why": "An average at birth includes very short lives.",
+   "see": "Ten lives are drawn as bars with an average line. Choose no extra deaths, deaths in childhood or deaths late in life, and watch how far the line moves."
+  },
+  {
+   "id": "numbers_life_expectancy_snapshot_gap",
+   "type": "qa",
+   "task": "gap",
+   "q": "A country trails peers in life expectancy at birth. How does the figure at age 80 help locate the gap?",
+   "a": "If it matches at 80, look at younger ages. If it trails at 80 while younger death rates match, the gap is in old age.",
+   "why": "Each figure covers a different stretch of life.",
+   "see": "Bars compare a country with its peers at birth and at 80. Decide whether the gap is at younger ages or in old age. The two ages help locate where the gap opens."
+  },
   {
    "id": "numbers_life_expectancy_snapshot_museum",
    "type": "mcq",

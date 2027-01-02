@@ -14,6 +14,10 @@ Plants cannot use nitrogen directly from the air. Factories turn it into fertili
 
 Fertiliser is uneven: some places apply too much and others too little.
 
+![A cost travels from a gas tank through fertiliser and a field to bread. Change the gas price.](lab:loaf)
+
 ## Land saved or cleared?
 
 A forest-side farmer gets bigger harvests. If demand stays fixed, less land may be needed. If each cleared field now earns more and rules allow expansion, clearing may increase. Efficiency alone does not protect the forest.
+
+![Higher yields change how much farmland is needed. Switch between fixed and growing demand, then watch the fields meet the forest edge.](lab:field)

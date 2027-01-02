@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A struggling region just needs people to leave, or any subsidy that adds local jobs helps.",
- "animation_todo": "A map of neighbouring districts with job dots. Switch on a tax break in one district and watch dots hop across its boundary.",
  "exercises": [
+  {
+   "id": "economics_left_behind_places-scheme",
+   "type": "qa",
+   "task": "area",
+   "q": "A district tax break draws firms. How could a scheme be designed so that the wider area gains jobs and residents get them?",
+   "a": "Reward only work that is new to the wider area, and tie that work to residents.",
+   "why": "A break open to any firm can just move jobs across a boundary. New work helps residents only if they are the ones hired.",
+   "see": "A district and its neighbours stand on either side of a boundary, with cubes for jobs. Choose whether the tax break rewards any firm or only new work, and whom firms must hire. Moved cubes hop the line; new ones appear in green."
+  },
+  {
+   "id": "economics_left_behind_places-net-count",
+   "type": "qa",
+   "task": "count",
+   "q": "A district records more jobs after a tax break, and some came from firms that moved from next door. How do you work out what the wider area gained?",
+   "a": "Count only the work that is new. Jobs that moved over the boundary are a gain inside and an equal loss outside.",
+   "why": "A count inside the line mixes moved jobs with new ones. Only the new ones add to the area as a whole.",
+   "see": "A district sits beside its neighbours, and cubes stand for jobs. Run the tax break and watch some cubes hop over the boundary while others appear new. Choose how many jobs the area as a whole gained."
+  },
   {
    "id": "economics_left_behind_places-why-not-move",
    "type": "find_error",

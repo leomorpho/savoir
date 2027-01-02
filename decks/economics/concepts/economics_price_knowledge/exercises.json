@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Capping a price protects the people who need a good.",
- "animation_todo": "A line of buyers at a water stall after a storm. One setting: price capped or free to move. Watch the queue, the empty handed and the trucks arriving from away.",
  "exercises": [
+  {
+   "id": "economics_price_knowledge-water-for-need",
+   "type": "qa",
+   "task": "needy",
+   "q": "After a storm, a town wants more water to arrive and wants people who cannot pay still to get some. What could do both?",
+   "a": "Let the price rise so distant sellers bring more, and give direct help such as vouchers to those who cannot pay.",
+   "why": "A price carries scarcity to suppliers, while aid handles who gets shut out.",
+   "see": "A water stall has few bottles and a queue, including someone who cannot pay much. You can cap or free the price and offer a voucher. Watch extra water arrive, who is served and who goes without."
+  },
+  {
+   "id": "economics_price_knowledge-mine-news",
+   "type": "qa",
+   "task": "mine",
+   "q": "A mine floods. How can distant users and producers respond sensibly without ever learning about it?",
+   "a": "Copper's price rises, which gives users a reason to save it and other producers a reason to supply more.",
+   "why": "The price carries the news of scarcity, so nobody has to explain the cause.",
+   "see": "A flooded mine, a second mine and a plumber are shown. You can freeze or free the copper price and choose whether the plumber is told. Only a moving price changes what they do."
+  },
   {
    "id": "economics_price_knowledge-unseen-mine",
    "type": "qa",

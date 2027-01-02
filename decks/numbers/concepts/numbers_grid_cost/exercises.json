@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "If solar is cheapest per unit, a grid made of solar must be the cheapest grid.",
- "animation_todo": "A day-long curve of town demand with a solar curve across it. One control adds panels: the noon surplus grows while the night gap stays.",
  "exercises": [
+  {
+   "id": "numbers_grid_cost_day",
+   "type": "qa",
+   "task": "day",
+   "q": "Why can adding solar panels leave a grid with spare power at noon and too little at night?",
+   "a": "Panels produce when the sun shines. Without storage or other supply, extra noon power does not reach the dark hours.",
+   "why": "Supply has to match demand at each time, not just over the day.",
+   "see": "Illustrative columns show need across a day, green where met, red where short and gold where spare. Change the number of panels and whether there is storage."
+  },
+  {
+   "id": "numbers_grid_cost_gap",
+   "type": "qa",
+   "task": "week",
+   "q": "During a dull, windless winter week, why might more solar panels not help, and what could?",
+   "a": "Panels give little without light. A backup plant or lines from places with other weather could supply the gap.",
+   "why": "Rare gaps need a different source, even if it is idle much of the time.",
+   "see": "Homes are dark under cloud. Choose more panels, a backup plant or lines from elsewhere, with one ruled out in each round. The homes light if the gap is filled."
+  },
   {
    "id": "numbers_grid_cost_solar_only",
    "type": "qa",

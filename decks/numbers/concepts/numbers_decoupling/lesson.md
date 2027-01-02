@@ -6,6 +6,8 @@
 
 Imagine more people with higher incomes. If each unit of income needs less energy, or each unit of energy releases less carbon, the total can still fall. The improvements must outrun the added activity.
 
+![Blue output and gold emission columns grow over four years. Change how fast energy gets cleaner.](lab:curves)
+
 Many countries have cut emissions while growing. World emissions have still risen, because increases elsewhere can outweigh those cuts.
 
 ## Direction and speed

@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Using less material per dollar, or producing less at home, means the world uses less.",
- "animation_todo": "A town drawn from above, filling with homes and rail over decades, with a yearly pile of new steel beside it. One setting: the year. The pile swells while empty plots fill, then shrinks to replacing worn pieces.",
  "exercises": [
+  {
+   "id": "numbers_material_use_ratio",
+   "type": "qa",
+   "task": "rise",
+   "q": "How can total material use rise even though each dollar of output needs less?",
+   "a": "Output can grow faster than the need per dollar shrinks.",
+   "why": "The total is the amount of output times what each unit of output needs.",
+   "see": "Three columns show need per dollar, dollars of output and total use against a grey level from before. Choose how fast output grows and how far need falls."
+  },
+  {
+   "id": "numbers_material_use_ledger",
+   "type": "qa",
+   "task": "imports",
+   "q": "A country moved its smelting abroad. What must be counted, and what would make the planet use less?",
+   "a": "Imports must be counted, and the country would have to use less material in what it buys.",
+   "why": "Moving a smelter changes where material is used, not how much is used.",
+   "see": "Cubes stand for material used at home and abroad for goods a country buys. Choose how much it buys and whether the count includes imports, then read what is recorded."
+  },
   {
    "id": "numbers_material_use_steel",
    "type": "mcq",

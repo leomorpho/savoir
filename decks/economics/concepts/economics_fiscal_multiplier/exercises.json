@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "A cut of the same size always reduces output by the same amount.",
-  "animation_todo": "Coins passing from a road project through shops in a town. One setting chooses boom or deep slump, and the central bank either refills the flow or lets the gaps spread.",
   "exercises": [
+    {
+      "id": "economics_fiscal_multiplier-how-far",
+      "type": "qa",
+      "task": "ripple",
+      "q": "A government spends the same extra sum in different conditions. What makes it ripple furthest, and what cuts it shortest?",
+      "a": "It ripples furthest in a deep slump when spent on local work. It is cut shortest in a boom where the central bank pushes back and the money buys imports.",
+      "why": "Income passes on only if it stays at home and nothing else is held back to offset it.",
+      "see": "A coin travels from a road job to a shop and a supplier. Change the state of the economy and whether money goes on local work or imports. The central bank may raise rates, and the coin travels further or leaves."
+    },
+    {
+      "id": "economics_fiscal_multiplier-who-offsets",
+      "type": "qa",
+      "task": "scope",
+      "q": "Why can extra spending meet a rate rise when a whole country does it but not when one state does?",
+      "a": "The central bank responds to the national economy. A nationwide boost in a boom may lead it to raise rates, while one state's spending does not move them.",
+      "why": "In a deep slump with rates near zero there is little reason to raise them, even for a nationwide boost.",
+      "see": "Change whether one state or the nation spends, and whether the economy is in a boom or a deep slump. The central bank either raises its rate or holds it, which changes how far the money passes."
+    },
     {
       "id": "economics_fiscal_multiplier-same-cut",
       "type": "mcq",

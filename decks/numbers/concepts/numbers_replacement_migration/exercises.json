@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Admitting young workers once is enough to keep a society young.",
- "animation_todo": "An age pyramid receiving a stream of young arrivals. One setting switches the goal from keeping total size to keeping the age ratio, showing how the needed stream grows.",
  "exercises": [
+  {
+   "id": "numbers_replacement_migration_ratio",
+   "type": "qa",
+   "task": "ratio",
+   "q": "Which pattern of arrivals could keep the ratio of workers to older people fixed for many decades: one intake, a steady intake or a rising one?",
+   "a": "A rising one, because earlier arrivals age and have to be offset too.",
+   "why": "Migrants grow old like everyone else.",
+   "see": "Young arrivals are shown in three periods, and earlier arrivals move into the older group. Choose one intake, steady intakes or rising intakes and see whether later arrivals can offset them."
+  },
+  {
+   "id": "numbers_replacement_migration_total",
+   "type": "qa",
+   "task": "total",
+   "q": "Deaths slightly outnumber births, and the only goal is a level population. About how many arrivals are needed?",
+   "a": "About enough to fill the gap between deaths and births, far fewer than holding an age mix would need.",
+   "why": "Total size and age mix are different goals.",
+   "see": "A population loses one more person to death than it gains by birth. Choose no arrivals, enough to fill the gap or many more. The total responds."
+  },
   {
    "id": "numbers_replacement_migration_grows",
    "type": "qa",

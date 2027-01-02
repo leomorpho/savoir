@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A country or person that is better at everything has nothing to gain from trading.",
- "animation_todo": "A lawyer and an assistant at two desks with a day's piles of cases and typing. One setting: who types. The finished piles grow or shrink.",
  "exercises": [
+  {
+   "id": "economics_comparative_advantage-who-types",
+   "type": "qa",
+   "task": "type",
+   "q": "A lawyer types faster than their assistant. Why might the lawyer still be wise to leave all the typing to the assistant?",
+   "a": "Each hour of typing costs the lawyer valuable case work, while it costs the assistant much less. The lawyer's speed does not change that sacrifice.",
+   "why": "Decide by what each gives up, not by who is quicker.",
+   "see": "A lawyer and an assistant sit at two desks. You can change who types and how fast the lawyer types. Finished case hours and typed pages pile up, and the office gets the most case hours when the assistant types."
+  },
+  {
+   "id": "economics_comparative_advantage-split-two-jobs",
+   "type": "qa",
+   "task": "split",
+   "q": "One person is faster than another at two jobs, but their advantage is bigger at one of them. How should they divide the work?",
+   "a": "The faster one leans toward the job where their lead is biggest, and the other takes the job where they give up less.",
+   "why": "The lower sacrifice, not the faster hand, sets who should specialise.",
+   "see": "Ana can translate six pages or design six layouts a day, Ben two pages or four layouts. You give each one job. Two piles grow, and some choices leave one pile short."
+  },
   {
    "id": "economics_comparative_advantage-better-at-both",
    "type": "mcq",

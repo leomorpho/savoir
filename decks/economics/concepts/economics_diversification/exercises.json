@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "More accounts or funds mean less risk, and knowing your employer makes its shares safe.",
- "animation_todo": "Holdings drawn as boxes with company icons inside. Fire a technology shock and watch every box that shares those companies shake together.",
  "exercises": [
+  {
+   "id": "economics_diversification-dilute-shock",
+   "type": "qa",
+   "task": "spread",
+   "q": "A broad fund already holds many firms that one shock would hit. What change lowers how much of the money that shock reaches?",
+   "a": "Move some money into things that rest on different risks.",
+   "why": "New accounts and matching funds add labels, not different exposure.",
+   "see": "Trays hold balls standing for slices of money, coloured by what each rests on. Choose a second account, a similar fund or different assets. A shock turns every ball of one kind red, whichever tray holds it."
+  },
+  {
+   "id": "economics_diversification-pay-and-savings",
+   "type": "qa",
+   "task": "salary",
+   "q": "Someone's pay comes from one firm. How should their savings be held so that its failure does not hit both?",
+   "a": "In a broad fund, not in the employer's shares, however many accounts hold them.",
+   "why": "Pay and employer shares fail together. Familiarity with the firm does not change that.",
+   "see": "An employer stands behind a worker and trays of savings. Choose employer shares, the same shares in two accounts, or a broad fund. The employer's trouble stops the pay and turns the linked savings red."
+  },
   {
    "id": "economics_diversification-nested-funds",
    "type": "mcq",

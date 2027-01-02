@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Finding a valuable resource simply makes a country richer.",
- "animation_todo": "A gas field, currency gauge and factory export crate. One setting: foreign demand for gas. A stronger currency raises the crate's foreign price and buyers leave.",
  "exercises": [
+  {
+   "id": "economics_resource_curse-fund",
+   "type": "qa",
+   "task": "fund",
+   "q": "Gas income pays for public services and the price may fall. What must happen in a boom year so that services stay funded later?",
+   "a": "Part of the income has to be saved, and officials have to follow the rule that keeps and pays it out.",
+   "why": "Spending every boom receipt leaves nothing for a bad year, and an ignored rule empties the fund.",
+   "see": "A boom year brings four coins and services need two. Choose whether to spend all or save part, and whether the fund rule is followed. Then the price falls and the services show if they stay paid."
+  },
+  {
+   "id": "economics_resource_curse-channel",
+   "type": "qa",
+   "task": "channel",
+   "q": "Resource wealth can hurt through the currency, through swinging budgets or through less need for taxpayers. How do these three differ?",
+   "a": "A stronger currency hurts other exporters, a price fall forces spending cuts, and rulers who need few taxes may listen to citizens less.",
+   "why": "Each channel calls for looking in a different place.",
+   "see": "A case describes one harm. Choose the channel that produces it: a strong currency, a price swing or less need for tax. A route runs from the gas field to that effect, and a marker shows where the harm sits."
+  },
   {
    "id": "economics_resource_curse-no-taxes",
    "type": "qa",

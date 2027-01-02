@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A large percentage change means a large effect.",
- "animation_todo": "A crowd of 100 figures with some marked as at risk. One setting changes how many are at risk before a doubling, showing how many figures the same headline adds.",
  "exercises": [
+  {
+   "id": "numbers_relative_absolute_same_headline",
+   "type": "qa",
+   "task": "added",
+   "q": "Two risks both double. How can one doubling matter far more than the other?",
+   "a": "The one that starts higher adds many more affected people, since doubling adds as many as there were at the start.",
+   "why": "The relative change is identical while the absolute change depends on the starting level.",
+   "see": "A crowd of 100 people shows some as affected. You change the starting number and the risk then doubles. The same headline adds one person in one case and twenty in another."
+  },
+  {
+   "id": "numbers_relative_absolute_way_back",
+   "type": "qa",
+   "task": "back",
+   "q": "A price is cut by some percentage. Why does a rise of the same percentage fail to restore it?",
+   "a": "The rise is measured from the lower price, a smaller base, so it brings back less money than the cut removed.",
+   "why": "Each percentage uses its own starting point.",
+   "see": "Bars show a starting price, the price after a cut and the price after a rise. You change the rise. Only a larger percentage than the cut brings the bar back to its start."
+  },
   {
    "id": "numbers_relative_absolute_doubled",
    "type": "qa",

@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "The biggest economy or exporter automatically controls the world's currency.",
-  "animation_todo": "A network of currencies where line width shows trading volume. One setting adds traders to a rival, and the cheapest route between two small currencies changes only once its links are busy enough.",
   "exercises": [
+    {
+      "id": "economics_dollar_role-cheapest-route",
+      "type": "qa",
+      "task": "route",
+      "q": "When is it cheaper to swap two small currencies directly, and when through the dollar?",
+      "a": "Through the dollar while the direct market is thin, even though it takes two swaps. Directly only once that market has enough traders to give a better price.",
+      "why": "Deep markets give better prices, and users go where other users already are.",
+      "see": "Roads join two small currencies to each other and to the dollar, wider where more people trade. Change the number of direct traders and the route. A coin shrinks by what the chosen trip loses."
+    },
+    {
+      "id": "economics_dollar_role-missing-piers",
+      "type": "qa",
+      "task": "rival",
+      "q": "A huge exporter wants foreigners to hold its money. What must be in place besides large exports?",
+      "a": "Money that can move freely, plenty of safe assets that can be bought and sold, and law that foreigners trust. Other users also have to arrive.",
+      "why": "Holding a currency means keeping savings in it, which export size does not make safe or easy.",
+      "see": "A foreign holder faces a road to the exporter's money, resting on piers for free flows, safe assets and trusted law. One is already in place. Supply the other two and watch whether the holder can cross."
+    },
     {
       "id": "economics_dollar_role-middleman",
       "type": "mcq",

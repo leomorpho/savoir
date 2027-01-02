@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Raising incomes above the poverty line fixes what poor households lack.",
- "animation_todo": "One household's ledger beside its street, with cash on one side and pipe, power line and school on the other. One control raises income: the cash grows and the street stays bare.",
  "exercises": [
+  {
+   "id": "numbers_multidimensional_poverty_street",
+   "type": "qa",
+   "task": "need",
+   "q": "One family lacks food that shops sell, another lacks a sewer on its street. Why might they need different help?",
+   "a": "Cash can buy food that is on sale. A sewer has to be built for the street, usually by public supply.",
+   "why": "Some basics are bought one family at a time and others are shared.",
+   "see": "A home with an empty plate stands on a street with no sewer. Choose no help, cash or public works. Food appears on the plate, or a pipe is laid along the street."
+  },
+  {
+   "id": "numbers_multidimensional_poverty_total",
+   "type": "qa",
+   "task": "count",
+   "q": "How can a total of households lacking basics rise without any new evidence that their lives got worse?",
+   "a": "Old survey rates can be applied to a larger population estimate.",
+   "why": "The total is a rate multiplied by an estimate, and either can change.",
+   "see": "Small houses stand for households lacking basics. Change whether surveys are old or fresh and whether the population estimate is revised up. The number of houses changes with the total."
+  },
   {
    "id": "numbers_multidimensional_poverty_no_services",
    "type": "mcq",

@@ -6,6 +6,8 @@
 
 One historian says Europe's lead over China opened around 1800. Another says it was clear before 1700. A late date points toward things like handy coal and overseas land. An early one points toward older differences in markets, wages or institutions. The evidence does not all agree, and comparing one rich region with a whole country can mislead.
 
+![A time sketch in which Europe pulls away from China. Change when the gap is clear and see which causes come too late.](lab:dates)
+
 ## Test what each story predicts
 
 Several advantages can all be present without mattering equally. High wages might encourage machines, but not if workers also produced enough more to make each unit of output no costlier in labour.

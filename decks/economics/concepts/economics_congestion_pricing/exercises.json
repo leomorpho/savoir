@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Adding lanes permanently solves congestion.",
- "animation_todo": "A road with cars entering from side streets. Raise the rush-hour charge and watch trips move to the bus or to another hour until the queue clears.",
  "exercises": [
+  {
+   "id": "economics_congestion_pricing-clear",
+   "type": "qa",
+   "task": "clear",
+   "q": "A road jams at rush hour and no new lane may be built. How can the queue be cleared for the long run?",
+   "a": "Charge enough at rush hour that only as many trips are made as the road can carry.",
+   "why": "A charge stays on each trip after traffic thins, so held-back trips do not refill the road.",
+   "see": "Cars queue on a road, with grey figures for trips people put off. Change the lanes and the rush-hour charge. The road fills or clears as drivers respond, and the queue is counted."
+  },
+  {
+   "id": "economics_congestion_pricing-fair",
+   "type": "qa",
+   "task": "fair",
+   "q": "A rush-hour charge would fall on workers with no bus. How can the road be cleared without leaving them with no way out?",
+   "a": "Charge, then use the money for a new bus where a route can serve them, or a discount where none can.",
+   "why": "The charge clears traffic, and what happens to the money decides who is left carrying it.",
+   "see": "A road has cars, and three workers with no bus wait beside it. Choose whether there is a charge and where its money goes. A bus or a discount appears, and traffic thins or stays."
+  },
   {
    "id": "economics_congestion_pricing-jam-returns",
    "type": "find_error",

@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Tough sanctions quickly force a government to change course.",
-  "animation_todo": "A map with a target, its suppliers and the countries applying pressure. One setting changes how many join, and trade lines reroute around those left outside.",
   "exercises": [
+    {
+      "id": "economics_sanctions_door",
+      "type": "qa",
+      "task": "door",
+      "q": "Sanctions are leaking because some traders stay outside. Which outsider matters most to bring in, and why?",
+      "a": "The one that still carries the target's important trade, such as its export income. Others carry little of that, so adding them does less.",
+      "why": "A leak is only as big as the trade that passes through it.",
+      "see": "A target sits above three traders who deal with it differently. Change which trader joins the sanctions. Lines turn red where trade stops, and boxes keep flowing to any outside buyer."
+    },
+    {
+      "id": "economics_sanctions_aim",
+      "type": "qa",
+      "task": "aim",
+      "q": "Sanctions produced one effect but not another. What has to be true for calling them a success to be honest?",
+      "a": "The aim must have been stated before the outcome, and the result must meet that aim.",
+      "why": "Aims chosen after the fact can excuse almost any result.",
+      "see": "One page shows the aim and another the result. Change when the aim is written and what it says. A page appears before or after the result, and the verdict stamp shows whether success can honestly be claimed."
+    },
     {
       "id": "economics_sanctions-small-friend",
       "type": "mcq",

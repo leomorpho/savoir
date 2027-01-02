@@ -13,3 +13,9 @@ An expansion does not wear out just by lasting. Look for risks such as heavy bor
 ## Judge odds over many calls
 
 A forecast of two in three leaves one in three for no recession. One miss proves little, while repeated misses matter. Professionals have missed most recessions, and market signals shift the odds without giving a date.
+
+![Twelve tiles are twelve separate calls, and recessions followed eight. Change the stated odds and compare.](lab:calls)
+
+A plan need not know the date.
+
+![A shop with a big loan faces a good year and a recession. Change how much cash it holds.](lab:years)

@@ -6,6 +6,8 @@
 
 Imagine a town that opens many schools. Only the newest leavers gain at first. Older adults keep the schooling they had. The average rises as better-schooled young people replace older ones, even if schools stop improving today.
 
+![Bars for generations of adults run from young to old. Change how many generations have passed and watch the average.](lab:cohorts)
+
 ## A ratio can pass 100%
 
 A **gross enrolment ratio** counts students of any age, then divides by the number in one set age group. Older students are included on top, so the result can exceed 100%.

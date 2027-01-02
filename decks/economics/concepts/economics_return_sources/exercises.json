@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Company profit growth passes straight to shareholders.",
- "animation_todo": "One company as a pie cut into shares. Slide the number of new shares and watch each slice of the same profit shrink.",
  "exercises": [
+  {
+   "id": "economics_return_sources-raise-slice",
+   "type": "qa",
+   "task": "share",
+   "q": "A firm issues new shares. What must happen with the money for each share to earn more than before?",
+   "a": "It must add profit faster than the new shares add to the share count.",
+   "why": "Total profit can rise while each share's claim stays flat or falls.",
+   "see": "Tiles stand for groups of ten shares, with yours in gold. Choose whether the money from new shares sits idle, earns a little or earns a lot. The profit column and profit per share change."
+  },
+  {
+   "id": "economics_return_sources-loss-despite-growth",
+   "type": "qa",
+   "task": "loss",
+   "q": "Earnings per share grow and dividends arrive. How can a shareholder still end with a loss?",
+   "a": "Buyers end up paying far fewer times earnings than the shareholder paid.",
+   "why": "The price is earnings times what buyers will pay for each pound, and that multiple can fall.",
+   "see": "A column shows what you paid, and another the price now plus dividends. Choose how many times earnings buyers pay at the end. A red line marks the purchase price."
+  },
   {
    "id": "economics_return_sources-profit-dilution",
    "type": "find_error",

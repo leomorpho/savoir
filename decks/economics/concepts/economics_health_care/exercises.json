@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Expensive health systems are expensive mainly because people use too much care.",
-  "animation_todo": "Two bills made of visits times price plus paperwork. One setting raises the price per visit, and the bill grows while the row of visits stays the same length.",
   "exercises": [
+    {
+      "id": "economics_health_care-build-gap",
+      "type": "qa",
+      "task": "gap",
+      "q": "Two countries have the same number of doctor visits. What can make one bill far larger, and what would bring it down?",
+      "a": "Higher prices per visit and heavier paperwork. Bringing both down narrows the gap without fewer visits.",
+      "why": "A bill is visits times price plus administration, so visits are only one part.",
+      "see": "Each block is a visit, its height the price, with a sheet for paperwork, as an illustration. Change the second country's price, visits or paperwork and compare the two totals."
+    },
+    {
+      "id": "economics_health_care-who-waits",
+      "type": "qa",
+      "task": "ration",
+      "q": "How does the limit on care show up under a fixed hospital budget compared with a charge at the desk?",
+      "a": "A budget can mean no bill but waiting. A charge puts people off by price and tends to weigh most on poorer patients.",
+      "why": "Every system holds back spending somehow. The difference is who bears the limit.",
+      "see": "Four patients, two with less money, stand before a hospital. Choose no limit, a fixed budget or a charge at the desk. Watch who goes in, who queues and who stays away."
+    },
     {
       "id": "economics_health_care-same-visits",
       "type": "mcq",

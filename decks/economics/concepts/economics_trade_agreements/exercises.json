@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Zero tariffs mean trade is as easy as inside a shared market, and agreements only remove tariffs.",
-  "animation_todo": "A lorry of cheese approaches a border with the tariff showing zero. One setting switches membership of the shared market, and forms, inspections and a lengthening queue appear.",
   "exercises": [
+    {
+      "id": "economics_trade_agreements_border",
+      "type": "qa",
+      "task": "border",
+      "q": "A food firm pays no tariff to a neighbouring market, yet each lorry now waits with paperwork. What would remove the wait?",
+      "a": "Being in the shared market, which removes the forms, origin proof and separate product checks. A zero tariff removes only the tax.",
+      "why": "Barriers beyond tariffs can matter as much as tariffs.",
+      "see": "Lorries of cheese head toward a border with a barrier. Change whether the route is inside the shared market, outside with zero tariff, or outside and taxed. Forms, tags and a queue appear, showing which change lets the lorries through."
+    },
+    {
+      "id": "economics_trade_agreements_promise",
+      "type": "qa",
+      "task": "promise",
+      "q": "A government wants its promise of low tariffs to survive lobbying. What makes breaking the promise costly?",
+      "a": "A treaty with partners who would retaliate. Exporters then stand to lose, and so they push back against the lobby.",
+      "why": "The promise is credible only if someone at home loses when it is broken and partners would really respond.",
+      "see": "A seesaw holds a steel lobby on one side and exporters on the other. Change whether a treaty is signed and whether partners answer back. Exporters join only when retaliation threatens them, and the tariff flag rises if the lobby wins."
+    },
     {
       "id": "economics_trade_agreements-why-bargain",
       "type": "mcq",

@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Renewable electricity means renewable energy overall.",
- "animation_todo": "A town with a power plant, cars and boilers, smoke coming from whatever burns. One control electrifies the cars and boilers after the plant has already gone clean.",
  "exercises": [
+  {
+   "id": "numbers_electricity_not_energy_smoke",
+   "type": "qa",
+   "task": "burn",
+   "q": "What two things must both be true for a car or heater to cause no fuel burning?",
+   "a": "It must run on electricity, and that electricity must be made without burning fuel.",
+   "why": "Clean power reaches only the machines that use it, and dirty power burns fuel elsewhere.",
+   "see": "A town has a power plant, a car and a heated home. Change the plant, car or heating as each round allows. Smoke appears wherever fuel burns."
+  },
+  {
+   "id": "numbers_electricity_not_energy_tiles",
+   "type": "qa",
+   "task": "tiles",
+   "q": "A city's electricity is all renewable. How can most of its energy use still burn fuel?",
+   "a": "Vehicles and heating that have not switched burn fuel directly, and they can be a large part of energy use.",
+   "why": "Electricity is only one part of final energy use.",
+   "see": "Ten illustrative tiles stand for electricity, vehicles and heat. Change which uses have switched to electricity. Tiles turn green only where the clean power is used."
+  },
   {
    "id": "numbers_electricity_not_energy_mayor",
    "type": "qa",

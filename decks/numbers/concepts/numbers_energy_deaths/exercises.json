@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The source with the most frightening accidents is the most dangerous.",
- "animation_todo": "Two towns making the same electricity, one from coal and one from solar, over many years. One control runs time, and daily smoke adds harm steadily in a way no single headline shows.",
  "exercises": [
+  {
+   "id": "numbers_energy_deaths_ruler",
+   "type": "qa",
+   "task": "fair",
+   "q": "What makes a comparison of harm between two power sources fair?",
+   "a": "Counting harm for the same electricity delivered, and including daily air pollution as well as accidents.",
+   "why": "Totals mix harm with size, and accidents alone miss routine harm.",
+   "see": "Two columns show harm from coal, which made much more electricity, and another source. Choose totals or per unit, and accidents only or daily air too, and see which looks more harmful."
+  },
+  {
+   "id": "numbers_energy_deaths_response",
+   "type": "qa",
+   "task": "respond",
+   "q": "After an accident, why can moving everyone away be the wrong response?",
+   "a": "Moving and disrupting care cause harm too, so the response must weigh it against the hazard.",
+   "why": "Deaths linked to evacuation can exceed those from the hazard itself.",
+   "see": "Two columns show harm from the hazard and from the response. The round states how large the hazard is. Choose to move all, change nothing or weigh both, and compare the columns."
+  },
   {
    "id": "numbers_energy_deaths_town",
    "type": "qa",

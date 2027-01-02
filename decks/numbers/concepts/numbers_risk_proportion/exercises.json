@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "How often something is in the news shows how often it happens, and a falling trend means the problem is solved.",
- "animation_todo": "A wall of headlines beside a field of dots for actual deaths. One setting chooses a cause and lights both its stories and its deaths, exposing the mismatch.",
  "exercises": [
+  {
+   "id": "numbers_risk_proportion_headline_share",
+   "type": "qa",
+   "task": "mismatch",
+   "q": "A cause of death dominates the headlines. What does that tell you about how many people it kills?",
+   "a": "Very little. News favours sudden and new events, so a heavily reported cause may kill few while a quiet one kills many.",
+   "why": "Attention is chosen by editors, not set by frequency.",
+   "see": "Headlines sit above 100 dots standing for deaths. You choose a cause. Its stories and its deaths light up, and the most reported cause has the fewest deaths."
+  },
+  {
+   "id": "numbers_risk_proportion_still_many",
+   "type": "qa",
+   "task": "trend",
+   "q": "A cause of death is falling fast. What else must you know before calling the problem solved?",
+   "a": "The current level, meaning how many are still dying. A falling trend can leave a very large number.",
+   "why": "Direction and level are separate facts.",
+   "see": "Four columns show deaths in successive decades. You set whether they fall or stay flat and how many are left. A falling series can still end high."
+  },
   {
    "id": "numbers_risk_proportion_truthful",
    "type": "qa",

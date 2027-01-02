@@ -6,6 +6,8 @@
 
 Picture two cities that throw away the same bottles and wrappers. In one, trucks collect them and most are buried or burned. In the other, waste piles up by streets and drains. Rain carries it to the river, so the second city sends far more downstream. Fast-growing cities are where this matters most.
 
+![Six streets beside a river each drop the same bottle. Change how many streets the rubbish truck visits.](lab:streets)
+
 ## A bin is a first step
 
 Sorting a tub into a recycling bin only starts a chain. Mixed or dirty plastic is often rejected or turned into a lower grade. Little plastic waste is recycled.

@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Food miles and supermarket waste are the main drivers of food's impact.",
- "animation_todo": "One meal's path from field to table drawn as a strip of smoke at each stage. One control swaps local beef for distant peas and the farm stage changes far more than the journey.",
  "exercises": [
+  {
+   "id": "numbers_food_footprint_stages",
+   "type": "qa",
+   "task": "meal",
+   "q": "Why can peas from overseas have lower emissions than beef from nearby?",
+   "a": "Beef production usually emits far more than peas, so the extra journey does not close the gap.",
+   "why": "What is produced often matters more than how far it travels.",
+   "see": "Blocks of emissions, as an illustration, stack for local beef and a second food, grey for the farm and gold for the trip. Change the second food and its origin."
+  },
+  {
+   "id": "numbers_food_footprint_bins",
+   "type": "qa",
+   "task": "bin",
+   "q": "What should you ask about a food waste figure before using it to choose an action?",
+   "a": "Where the waste was measured, and whether it counts peels and bones or only food that could have been eaten.",
+   "why": "A total depends on which places and which discards it includes.",
+   "see": "Discards, green for edible food and brown for peels and bones, fill a bin. Change the place between shops and homes with restaurants, and what is counted."
+  },
   {
    "id": "numbers_food_footprint_local",
    "type": "mcq",

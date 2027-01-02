@@ -6,6 +6,8 @@
 
 Imagine two women facing different conditions. One faces a higher risk during each birth and also gives birth more times. Her lifetime disadvantage comes from both things: each event is riskier, and there are more events.
 
+![A life drawn as a path with one gate per birth. Change the number of births and watch the chances add up.](lab:path)
+
 In poor countries, higher risk per birth often comes with more births per woman. This is why the gap in lifetime risk can be wider than the gap per birth.
 
 ## Ready when danger starts

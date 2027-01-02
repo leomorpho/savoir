@@ -8,6 +8,8 @@ Suppose parents strongly want a son and have only one or two children. Some coup
 
 An improving ratio does not erase the earlier gap. If boys are still born above the usual level, each new year adds to the **cumulative** shortfall, even if it adds less than before.
 
+![Years of newborns beside a column of missing women. Change the birth ratio and watch how fast the column grows.](lab:years)
+
 ## A ratio can recover
 
 One country's birth ratio was badly skewed around 1990 and returned to normal within about two decades although scans remained available. A weaker wish for sons is a leading explanation. Policy and enforcement may also have helped.

@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Creating reserves to buy bonds must cause runaway inflation.",
-  "animation_todo": "Balance sheets for a central bank and a pension fund. One setting is the size of the bond purchase: the fund swaps bonds for deposits without growing richer, while the long-rate curve bends down.",
   "exercises": [
+    {
+      "id": "economics_qe_swap",
+      "type": "qa",
+      "task": "swap",
+      "q": "A central bank wants cheaper long-term borrowing without handing anyone new wealth. What can it do?",
+      "a": "Buy bonds with newly created reserves. The seller swaps a bond for money of similar value.",
+      "why": "The swap changes which assets are held and lowers long-term rates without a gift.",
+      "see": "A central bank and a pension fund have facing sheets. Change whether the bank raises rates, gives out cash or buys bonds. Blocks move between the sheets and a long-rate bar rises, holds or falls."
+    },
+    {
+      "id": "economics_qe_bill",
+      "type": "qa",
+      "task": "bill",
+      "q": "A central bank holds old bonds with a fixed low return. When can it start losing money on them?",
+      "a": "When the interest it pays banks on reserves rises above what the bonds earn.",
+      "why": "Bond income is fixed, but the cost of reserves follows the short rate.",
+      "see": "One bar shows fixed bond income and another the cost of reserves. Change the short rate. The cost bar rises until it passes the income bar, turning a profit or break-even into a loss."
+    },
     {
       "id": "economics_qe-no-boom",
       "type": "mcq",

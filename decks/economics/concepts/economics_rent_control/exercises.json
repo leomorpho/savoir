@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A rent cap helps renters as a whole.",
- "animation_todo": "A block of flats with a queue outside. Step through the years under a cap and watch some flats leave the rental stock while the queue grows.",
  "exercises": [
+  {
+   "id": "economics_rent_control-build",
+   "type": "qa",
+   "task": "build",
+   "q": "A town wants to protect sitting tenants from sharp rises and still have new rental blocks built. What design can do both?",
+   "a": "Cap existing rents and exempt new buildings, in a way builders believe will last.",
+   "why": "A cap on future rents can make a project not worth doing, and a doubted exemption deters much the same.",
+   "see": "A let block stands beside an empty plot, with a tenant and a builder. Change which buildings the cap covers and whether builders trust it. A new block rises or the plot stays empty."
+  },
+  {
+   "id": "economics_rent_control-free",
+   "type": "qa",
+   "task": "free",
+   "q": "A capped block is full and people are queuing. What has to happen for a newcomer to get a flat?",
+   "a": "A sitting tenant has to move out, and the owner has to keep that flat for rent.",
+   "why": "Sales and conversions remove rentals, and tenants who stay put free up none.",
+   "see": "A block of six flats has a queue outside. Change whether the owner keeps renting or sells, and whether one tenant moves out. The first person waiting moves in only if a let flat comes free."
+  },
   {
    "id": "economics_rent_control-inside-outside",
    "type": "find_error",

@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Cheap small loans lift poor people out of poverty, and poor countries as a whole are stuck in traps.",
- "animation_todo": "A staircase with a ledge above a family's starting assets. One setting: one gift or monthly pieces. The family crosses the ledge or slips back.",
  "exercises": [
+  {
+   "id": "economics_poverty_traps-push",
+   "type": "qa",
+   "task": "push",
+   "q": "A family slides back unless it gets past a threshold, and small sums are used up as they arrive. What kind of gift can change its path?",
+   "a": "One gift large enough, given at once, to carry the family past the threshold.",
+   "why": "A push that stops short is lost as the family slides back.",
+   "see": "A family stands low on stairs with a gold threshold higher up. Choose monthly bits or one gift, and a smaller or larger total. The family climbs past the threshold or slides down."
+  },
+  {
+   "id": "economics_poverty_traps-offer",
+   "type": "qa",
+   "task": "offer",
+   "q": "Which comparison best tests what offering small loans does: winning shops, borrowers against non-borrowers, or people offered a loan against similar people not offered?",
+   "a": "People offered a loan against similar people with no offer, counting everyone in both groups.",
+   "why": "Winners are hand-picked, and people who choose to borrow may already differ.",
+   "see": "People who thrived, changed little or fell into debt are sorted into two groups. Choose how to split them. The mix shows who is counted and who is left out."
+  },
   {
    "id": "economics_poverty_traps-big-or-small",
    "type": "qa",

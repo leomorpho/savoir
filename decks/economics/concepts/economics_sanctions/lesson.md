@@ -6,6 +6,8 @@
 
 A country restricts trade with a large rival. The rival sells through other countries, stops money from leaving and keeps earning from exports that others still buy. Its economy may hold up in the short run. Each sender that stays out gives it another door.
 
+![A target trades with outside traders. Change which trader joins the sanctions and watch whether oil income still flows.](lab:leak)
+
 ## Damage that shows later
 
 The same rival may lose access to machines and technology. Investment slows and old equipment is harder to replace, so it can do less in later years even without backing down.

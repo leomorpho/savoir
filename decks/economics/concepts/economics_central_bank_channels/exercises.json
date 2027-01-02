@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "The headline rate alone shows how tight policy is, and it works at once.",
-  "animation_todo": "One policy rate drawn as a line over two economies' neutral rates. One setting moves the neutral rate, and the same policy line turns from brake to accelerator on a spending curve.",
   "exercises": [
+    {
+      "id": "economics_central_bank_channels_brake",
+      "type": "qa",
+      "task": "brake",
+      "q": "A central bank wants policy to restrain spending without going further than needed. Which rate does the neutral rate tell it to beat?",
+      "a": "It needs a rate just above the neutral rate. At or below neutral it does not restrain.",
+      "why": "Tightness is the gap from neutral, not the headline number.",
+      "see": "Two bars compare the policy rate with an estimated neutral rate, beside a spending cart. Change the policy rate. The cart speeds up, holds steady or slows according to whether the rate is below, at or above neutral."
+    },
+    {
+      "id": "economics_central_bank_channels_real",
+      "type": "qa",
+      "task": "real",
+      "q": "A loan has a positive interest rate. How can the borrower still repay less buying power than was borrowed?",
+      "a": "If expected inflation is higher than the interest rate, the real rate is negative.",
+      "why": "The real cost depends on prices as well as the headline rate.",
+      "see": "Green blocks show goods bought with a loan, and gold blocks show goods the repayment can buy. Change expected inflation. When inflation outruns the loan rate, the gold row ends up shorter than the green one."
+    },
     {
       "id": "economics_central_bank_channels-speech-moves",
       "type": "mcq",

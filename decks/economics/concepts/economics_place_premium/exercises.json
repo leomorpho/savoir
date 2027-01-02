@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Pay differences across countries mainly reflect differences in the workers.",
- "animation_todo": "The same welder carries the same torch between two workshops. One setting: workplace. Better equipment and organisation change the number of finished parts and pay.",
  "exercises": [
+  {
+   "id": "economics_place_premium-welder",
+   "type": "qa",
+   "task": "welder",
+   "q": "How can a worker produce far more after a move with no new training at all?",
+   "a": "The new workplace has better tools, organisation and rules, so the same skill yields more.",
+   "why": "The place multiplies what a person's skill can produce.",
+   "see": "One worker can go to an old shop or a well-run one, with or without extra training. Compare how many pieces the same worker makes at each shop."
+  },
+  {
+   "id": "economics_place_premium-nurses",
+   "type": "qa",
+   "task": "nurses",
+   "q": "A route abroad opens for nurses. How could more nurses than before still stay at home?",
+   "a": "Many more people train because of the prospect, and only some of them leave.",
+   "why": "This can offset some losses, though it does not happen everywhere.",
+   "see": "Newly trained nurses wait at home. Choose whether as many or twice as many train, and whether a few or most leave. Those who leave move abroad and the ones staying are counted."
+  },
   {
    "id": "economics_place_premium-same-welder",
    "type": "find_error",

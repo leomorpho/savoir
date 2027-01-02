@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A jump in births after a new payment proves families are becoming larger.",
- "animation_todo": "A household calendar with planned births as tokens. One setting adds a payment and pulls tokens earlier, leaving a later gap while the household total stays unchanged.",
  "exercises": [
+  {
+   "id": "numbers_low_fertility_policy_calendar",
+   "type": "qa",
+   "task": "jump",
+   "q": "Births jump after a new payment. What two very different things could be happening?",
+   "a": "Families may be adding children, or only having planned children sooner, which leaves fewer births later.",
+   "why": "One year cannot separate timing from family size.",
+   "see": "A couple's planned births sit on a five-year calendar. You choose whether a payment moves a birth earlier, adds one or changes nothing. Both kinds of change can raise the next year."
+  },
+  {
+   "id": "numbers_low_fertility_policy_her_hours",
+   "type": "qa",
+   "task": "share",
+   "q": "What besides money can change how much another child costs a mother's career?",
+   "a": "How home care is shared with a partner, and whether childcare covers some of the hours.",
+   "why": "Unshared care places more of the cost on the mother.",
+   "see": "Ten blocks stand for the care hours another child adds. You set whether they are shared and whether childcare is offered. The mother's remaining hours change."
+  },
   {
    "id": "numbers_low_fertility_policy_bonus",
    "type": "qa",

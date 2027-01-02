@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Growth always raises emissions, or once emissions fall anywhere the problem is solved.",
- "animation_todo": "Two curves over the years, economic output and emissions. One setting: how fast energy gets cleaner. The emissions curve bends from rising to falling, with a faint target path showing that some falls are still too slow.",
  "exercises": [
+  {
+   "id": "numbers_decoupling_pace",
+   "type": "qa",
+   "task": "pace",
+   "q": "An economy grows. What must cleaner or more efficient energy do for emissions to fall, and why may a fall still be too slow?",
+   "a": "It must outrun the added activity. A fall can still be slower than a tight temperature limit needs.",
+   "why": "Direction and speed are separate questions.",
+   "see": "Blue output columns grow over four years beside gold emission columns. Change how fast energy gets cleaner. The gold columns rise, hold flat or fall while output keeps rising."
+  },
+  {
+   "id": "numbers_decoupling_world_total",
+   "type": "qa",
+   "task": "world",
+   "q": "A country cuts emissions while its economy grows. How can the world total still rise?",
+   "a": "Increases elsewhere can be larger than this country's cut.",
+   "why": "The atmosphere receives the sum of all countries.",
+   "see": "Columns show one country, everyone else and the world. Change what happens elsewhere. The country falls each time, yet the world column can still rise when the rest grows enough."
+  },
   {
    "id": "numbers_decoupling_less",
    "type": "mcq",

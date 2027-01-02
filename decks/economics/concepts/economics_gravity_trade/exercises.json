@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Countries only trade because they are different, and cheap shipping makes distance irrelevant.",
- "animation_todo": "A map with two economies as circles. One setting: distance between them. The trade band thins as they move apart even when freight is cheap.",
  "exercises": [
+  {
+   "id": "economics_gravity_trade_pair",
+   "type": "qa",
+   "task": "pair",
+   "q": "One possible partner is small and next door, another is larger and far away. What do you need to weigh to predict which you will trade more with?",
+   "a": "Both economic size and the whole cost of distance. Bigger raises trade and farther lowers it, so neither fact alone decides.",
+   "why": "Trade tends to rise with size and fall with distance, and these pull against each other.",
+   "see": "Home sits in the middle with two partners drawn as circles of different size and distance. Choose which partner will have more trade. Bands and boxes then run to each, and the thicker band shows where size and distance favour more trade."
+  },
+  {
+   "id": "economics_gravity_trade_cost",
+   "type": "qa",
+   "task": "cost",
+   "q": "Three equally large markets cost the same to ship to but differ in language, time zone and contracts. Which is cheapest to deal with?",
+   "a": "The one that differs least in time zone, language, contracts and trust, since freight is not the only cost of distance.",
+   "why": "Costs that freight prices miss can decide which market is easiest.",
+   "see": "Three markets each carry the same grey freight block. Choose which is cheapest to serve. Extra blocks for time zone, language and contracts then stack on top, and the shortest stack marks the market with the lowest total cost."
+  },
   {
    "id": "economics_gravity_trade-cars-both-ways",
    "type": "mcq",

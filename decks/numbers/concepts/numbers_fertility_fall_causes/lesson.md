@@ -8,6 +8,8 @@ Suppose birth rates fall for years, then a government introduces a family limit.
 
 Europe's murder rate also fell for centuries before modern police. Police may still reduce crime, but they cannot explain changes before they existed.
 
+![A falling birth rate over six periods with a post marking when a rule begins. Move the start of the rule.](lab:timing)
+
 ## Several roads to smaller families
 
 Birth rates fell where child deaths fell, girls went to school, contraception spread, children became costlier and small families became normal. Falls in many places that were not rich show that wealth is not required.

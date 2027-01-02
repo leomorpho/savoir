@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Cutting any high rate raises revenue.",
-  "animation_todo": "A revenue curve with a marker for today's rate. One setting opens an escape route for relabelling income, and the curve's peak moves to a lower rate.",
   "exercises": [
+    {
+      "id": "economics_laffer-which-side",
+      "type": "qa",
+      "task": "side",
+      "q": "How does today's rate compared with the revenue peak decide whether a cut or a rise raises more money?",
+      "a": "Above the peak a cut raises revenue. Below it a cut loses revenue and a rise gains it.",
+      "why": "Revenue is zero at one end and almost nothing at the other, so direction depends on which side you stand.",
+      "see": "Columns show the money raised at six rates, with a ball on today's rate. Choose to cut, keep or raise it. The ball moves and the money raised is compared with today's."
+    },
+    {
+      "id": "economics_laffer-move-peak",
+      "type": "qa",
+      "task": "escape",
+      "q": "How can a way of relabelling income change the tax rate that collects the most?",
+      "a": "It lets income leave the taxed group as the rate rises, so revenue peaks at a lower rate. Closing it can raise the peak.",
+      "why": "The shape of the curve depends on law design, not only on how hard people work.",
+      "see": "Columns show revenue at six rates. Each round allows or blocks relabelling salary as lower-taxed income. Choose a rate. The far columns shrink when relabelling is possible, and the peak moves."
+    },
     {
       "id": "economics_laffer-both-ends",
       "type": "mcq",

@@ -6,6 +6,8 @@
 
 Imagine investing before anyone knows which national market will thrive. Looking back at only the winner leaves out markets that stagnated or vanished. It flatters what an investor could have expected.
 
+![Eight columns show the gains of eight markets, some of which vanished. Change which markets are counted in the average.](lab:winner)
+
 ## A few winners carry many losers
 
 A broad market can rise while most individual shares do worse than a very safe government loan. A few firms grow enormously, while many lag or fail. Picking a handful can miss the big winners.

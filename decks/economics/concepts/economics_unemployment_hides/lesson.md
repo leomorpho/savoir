@@ -6,6 +6,8 @@
 
 A year later a town's unemployment rate is back to normal. Many former staff have stopped searching. They now count neither as unemployed nor as part of the labour force, so the rate improves although few were rehired. The share of working-age adults with jobs would show the loss.
 
+![Twenty adults standing in work, searching or not looking, with the unemployment rate. Change how many stop searching.](lab:crowd)
+
 ## Attached but idle
 
 Some schemes keep workers on an employer's payroll with few or no hours, with the state paying part of their wages. This preserves links and skills, yet lost work barely shows in unemployment.

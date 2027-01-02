@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A big market share proves abuse, or a free market share shows none.",
- "animation_todo": "A street of repair shops, with one large chain and a small rival holding a new tool. Step through a buyout and watch the tool leave the street.",
  "exercises": [
+  {
+   "id": "economics_market_power-keep-challenge",
+   "type": "qa",
+   "task": "keep",
+   "q": "A popular repair chain is large. What would keep a new repair tool reaching customers and rivals able to challenge?",
+   "a": "Do not let the chain buy the small firm to shelve its tool, and keep newcomers able to open.",
+   "why": "Size alone does not block rivals. Removing a coming rival or barring entry can.",
+   "see": "A street holds a big chain, a small firm with a new tool and an empty site. Choose what deal the chain makes and whether newcomers can open. Watch the tool leave the street or stay, and the site fill."
+  },
+  {
+   "id": "economics_market_power-outside-bid",
+   "type": "qa",
+   "task": "bid",
+   "q": "A shop worker will not try to leave. What would still give the employer a reason to raise their pay?",
+   "a": "A nearby rival that is allowed to hire the worker, so it can make a competing offer.",
+   "why": "The employer raises pay to head off a bid. A stop clause or a missing rival removes that pressure.",
+   "see": "A worker stands between an employer and a rival shop, beside a pay bar. Choose whether a stop clause binds the worker and whether the rival is open. Watch a bid travel to the worker and pay rise, or not."
+  },
   {
    "id": "economics_market_power-superstar",
    "type": "find_error",

@@ -8,6 +8,8 @@ Imagine several data centres built beside the same town. They add a large, stead
 
 Data centres are a low single-digit share of world electricity and are forecast to supply only a modest part of demand growth. Appliances, air conditioning, electric vehicles and industry account for wider growth. Those are forecasts, not certainties.
 
+![Data centres land on towns, each with a power line. Change whether they are spread out or packed into one town.](lab:town)
+
 ## Two figures can both be careful
 
 One estimate may cover only computer equipment and cooling. Another may draw a different boundary or cover another year. Their totals can differ without either making an error.

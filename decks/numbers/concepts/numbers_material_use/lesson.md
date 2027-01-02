@@ -6,6 +6,8 @@
 
 Picture a town with few homes and no rail line. While it builds them, cement and steel pour in. Those things then stand for years. Once most people have them, new material goes mainly into replacement, so demand can stop rising. Plastics and ammonia are basic to modern life too.
 
+![A town's plots fill with homes beside a yearly pile of new steel. Change how far along the town is.](lab:town)
+
 ## A smaller amount per dollar
 
 Suppose each dollar of output needs less material than before. If output grows faster than that need shrinks, the total dug up each year still rises.

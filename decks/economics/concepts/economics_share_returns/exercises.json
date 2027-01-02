@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A strong market past or a fast economy guarantees good returns.",
- "animation_todo": "A spread of market paths over a century, with only the winner lit at first. Reveal the rest and watch the average line drop.",
  "exercises": [
+  {
+   "id": "economics_share_returns-start-line",
+   "type": "qa",
+   "task": "fair",
+   "q": "You want to know what an investor could have expected before any market's fate was known. Which markets should the average include?",
+   "a": "Every market that existed at the start, including the ones that later vanished.",
+   "why": "Using only winners or survivors relies on knowledge nobody had at the start.",
+   "see": "Eight columns stand for long-run gains of eight markets, and some vanished. Choose whether to average only the winner, the survivors or all of them. A red line drops as more markets are counted."
+  },
+  {
+   "id": "economics_share_returns-own-the-giant",
+   "type": "qa",
+   "task": "hold",
+   "q": "Most single shares lag a safe loan, yet the market beats it. How can an investor be sure not to miss the few giants?",
+   "a": "By holding the whole market, not a few picked shares.",
+   "why": "A small number of companies carry most of the gain, and picking them beforehand is hard.",
+   "see": "Ten columns are company gains, with one far above the rest, and a green line marks a safe loan. Choose one pick, three picks or all companies and see whether your average clears the line."
+  },
   {
    "id": "economics_share_returns-survivor",
    "type": "find_error",

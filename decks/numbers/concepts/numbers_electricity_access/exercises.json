@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Extending coverage or connections solves the problem for everyone it reaches.",
- "animation_todo": "A village evening with a wire to every house. One control sets supply hours, and bulbs, a shop fridge and a cooking fire show what the wire does and does not deliver.",
  "exercises": [
+  {
+   "id": "numbers_electricity_access_fridge",
+   "type": "qa",
+   "task": "serve",
+   "q": "Every house has a wire. What more is needed for a fridge to stay cold all evening and for cooking smoke to leave the homes?",
+   "a": "Power that lasts all evening and a clean way to cook.",
+   "why": "A connection says nothing about reliability, and electric light does not replace a cooking fire.",
+   "see": "A wired village has bulbs, a shop fridge and a kitchen fire. Choose how long power lasts and what people cook on, then watch which services work through the evening."
+  },
+  {
+   "id": "numbers_electricity_access_barrier",
+   "type": "qa",
+   "task": "signal",
+   "q": "A person is within signal range but offline. What kind of change gets them online?",
+   "a": "One that removes their actual barrier, such as the cost of a phone and data or a lack of skill.",
+   "why": "More coverage does nothing for someone who already has it.",
+   "see": "A mast sends a dotted signal to a person who stays offline for a stated reason. Choose a bigger mast, a phone and data, or lessons, and see which gets them online."
+  },
   {
    "id": "numbers_electricity_access_same_number",
    "type": "qa",

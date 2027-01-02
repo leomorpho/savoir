@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Every market crash harms the economy equally, and a bubble is easy to profit from.",
-  "animation_todo": "Two household balance sheets facing the same fall in house prices. One setting is the size of the mortgage, and the cushion vanishes while spending shrinks.",
   "exercises": [
+    {
+      "id": "economics_bubbles_credit-debt-under-house",
+      "type": "qa",
+      "task": "cushion",
+      "q": "House prices fall by the same amount for several families. How does the size of each mortgage change what they do to the wider economy?",
+      "a": "With no debt the cushion stays large and spending holds up. With a large debt the cushion nearly vanishes, the family cuts sharply, and other people lose income.",
+      "why": "The debt does not fall with the price, so the whole loss comes out of the family's own share.",
+      "see": "A house is drawn as debt with the family's own cushion on top, beside goods it buys. Change the mortgage. Prices fall, the cushion shrinks, and goods disappear according to how hard spending is cut."
+    },
+    {
+      "id": "economics_bubbles_credit-survive-short",
+      "type": "qa",
+      "task": "short",
+      "q": "A trader correctly bets that an overpriced share will crash. What decides whether the bet is still open when it does?",
+      "a": "How far the price climbs first, how large the bet is and how much cash the trader can put up while losing.",
+      "why": "Being right about the price does not help if the lender closes the bet before the crash.",
+      "see": "Columns show a share price climbing before a crash, beside the trader's cash. Change the size of the bet and the cash held. The cash drains on the way up, and the bet closes if it runs out."
+    },
     {
       "id": "economics_bubbles_credit-two-crashes",
       "type": "mcq",

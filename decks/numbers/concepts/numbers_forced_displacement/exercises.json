@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Most uprooted people are refugees in rich countries, and exile is short.",
- "animation_todo": "A map with people leaving a conflict area. One setting draws an international border at different places, changing who remains internally displaced and who has crossed outside their country.",
  "exercises": [
+  {
+   "id": "numbers_forced_displacement_status",
+   "type": "qa",
+   "task": "status",
+   "q": "A family flees fighting. How does its legal position differ if the safe town is inside its country or across a border?",
+   "a": "Inside, it is internally displaced and its government stays responsible. Across the border, it may seek protection as a refugee if it qualifies.",
+   "why": "Fleeing alone does not settle refugee status.",
+   "see": "A family flees to a safe town, with a border drawn on one side of it or the other. Choose the description that fits. The map shows whether the family has left its country."
+  },
+  {
+   "id": "numbers_forced_displacement_aid",
+   "type": "qa",
+   "task": "aid",
+   "q": "A long conflict uproots many families. Where should support reach, and for how long?",
+   "a": "People displaced at home and neighbouring hosts, not only distant arrivals, and for years.",
+   "why": "Return waits for danger to end, and few are resettled.",
+   "see": "Uprooted people sit at home, next door and far away. Choose who support reaches and whether it lasts a season or years. Time then moves on."
+  },
   {
    "id": "numbers_forced_displacement_internal",
    "type": "qa",

@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "A tariff saves jobs without hurting other domestic firms.",
-  "animation_todo": "A steel mill feeds a row of machine makers. One setting raises the steel tariff: the mill gains orders while the machine makers' price tags climb and their export crates thin out.",
   "exercises": [
+    {
+      "id": "economics_tariff_side_effects_net",
+      "type": "qa",
+      "task": "net",
+      "q": "A steel tariff adds jobs at mills but costs jobs at firms that use steel and at exporters hit in return. How do you judge the effect on total factory jobs?",
+      "a": "Add the mill's gain to the losses at steel users and exporters. The total can fall even though the mill grows.",
+      "why": "The protected firm is only one of the places a tariff reaches.",
+      "see": "A mill sits beside machine makers and their export crates. Each round sets the jobs gained and lost. Choose whether total factory jobs rise or fall. The tariff then lifts the mill’s orders, raises the makers’ price tags and thins their exports."
+    },
+    {
+      "id": "economics_tariff_side_effects_gap",
+      "type": "qa",
+      "task": "gap",
+      "q": "A country spends more than it produces and wants a smaller total trade deficit. Will taxing one rival's goods achieve that?",
+      "a": "Mostly not. Buyers switch to other foreign sellers. The gap falls when spending falls compared with what the country produces.",
+      "why": "Blocking one seller moves imports around without changing the gap between spending and output.",
+      "see": "A bar shows imports split between a rival and other sellers, with spending and output bars below. Choose which change to make. Taxing a seller moves orders to others, while spending less shrinks the gap itself."
+    },
     {
       "id": "economics_tariff_side_effects-steel-users",
       "type": "find_error",

@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Any profit-raising expansion, or a great past record, justifies reinvesting.",
- "animation_todo": "A row of possible shops ordered from best site to worst. Open them one by one against a required return line and watch later ones fall below it.",
  "exercises": [
+  {
+   "id": "economics_reinvestment_returns-where-to-stop",
+   "type": "qa",
+   "task": "stop",
+   "q": "Sites are ranked from best to worst, and every one would make some profit. Where should an owner stop opening shops?",
+   "a": "Where the next site's expected return falls below what the money could earn elsewhere at similar risk.",
+   "why": "Profit alone is not enough. Each next shop must beat the alternative use of its money.",
+   "see": "Columns show expected returns of five sites, best first, and a red line marks what money earns elsewhere. Choose how many shops to open. Columns above the line turn green and those below gold."
+  },
+  {
+   "id": "economics_reinvestment_returns-whole-life",
+   "type": "qa",
+   "task": "life",
+   "q": "A new factory earns little in its first year. How should you decide whether to build it?",
+   "a": "Judge the expected cash over its whole life against the cost, and build only if it repays enough.",
+   "why": "A weak first year looks the same for a good factory and a poor one.",
+   "see": "A red column is the cost and a second column adds up the cash returned. Choose to judge by year one or the whole life, and whether to build. Run the years to compare."
+  },
   {
    "id": "economics_reinvestment_returns-profitable-destruction",
    "type": "mcq",

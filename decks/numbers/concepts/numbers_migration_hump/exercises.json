@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Poverty alone drives emigration, so the poorest send the most people, mostly to the richest countries.",
- "animation_todo": "A household and three destinations on a map with travel costs. One setting raises savings, lighting up destinations the household can afford to reach.",
  "exercises": [
+  {
+   "id": "numbers_migration_hump_reach",
+   "type": "qa",
+   "task": "reach",
+   "q": "A household wants work in a far country. Besides a reason to leave, what does it need?",
+   "a": "Money for the journey and the search, helped by contacts such as a relative abroad.",
+   "why": "The poorest may want to move most and be least able to.",
+   "see": "A household faces three destinations with rising costs. Choose its savings and whether it has a relative abroad. Roads open to the places it can afford."
+  },
+  {
+   "id": "numbers_migration_hump_compare",
+   "type": "qa",
+   "task": "compare",
+   "q": "To learn what growth does to emigration within a country, should you compare many countries once or follow one over time?",
+   "a": "Follow one over time.",
+   "why": "Different countries differ in much besides income.",
+   "see": "Choose between measuring five different countries once and following one country through five periods. The picture shows what each comparison can say. Compare how much each view reveals about change over time."
+  },
   {
    "id": "numbers_migration_hump_middle",
    "type": "qa",

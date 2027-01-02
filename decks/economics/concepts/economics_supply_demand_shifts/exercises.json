@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "A higher price always means demand has risen, or that sellers will now sell more.",
- "animation_todo": "A fruit market graph with price and quantity axes. One setting: the event, frost or health craze. One curve slides and the meeting point moves, leaving the old point visible.",
  "exercises": [
+  {
+   "id": "economics_supply_demand_shifts-name-the-event",
+   "type": "qa",
+   "task": "event",
+   "q": "A market's price and number sold have both changed. How can the pair of changes point to what happened?",
+   "a": "Price up with sales down suggests less supply, price up with sales up more demand. Price down with sales up suggests more supply, and both down less demand.",
+   "why": "Each single shift moves price and quantity in its own combination.",
+   "see": "A fruit market graph shows demand and supply lines. You choose an event such as a frost, a craze, a bumper crop or a fading fad. One line slides and the meeting point moves, leaving the old point marked."
+  },
+  {
+   "id": "economics_supply_demand_shifts-move-curves",
+   "type": "qa",
+   "task": "curves",
+   "q": "What combination of shifts could raise the price while the number sold stays about the same?",
+   "a": "Demand rises while supply falls by a similar amount. Both push the price up, and their effects on quantity offset.",
+   "why": "Two shifts can combine, so a price change alone may hide a second cause.",
+   "see": "A market graph has demand and supply lines. You can move each one down, leave it or move it up. The meeting point shows the new price and quantity beside the old spot."
+  },
   {
    "id": "economics_supply_demand_shifts-price-up-sales-down",
    "type": "qa",

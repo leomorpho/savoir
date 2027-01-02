@@ -1,8 +1,25 @@
 {
-  "format": "text/1",
+  "format": "interactive/1",
   "mistake": "Big welfare states are paid mostly by the rich, or can be shrunk mainly by cutting officials.",
-  "animation_todo": "Two household ledgers buying the same health care and pension. One setting moves the payment from taxes to an employer plan, and government spending changes while the basket stays.",
   "exercises": [
+    {
+      "id": "economics_welfare_states-reach-of-cuts",
+      "type": "qa",
+      "task": "cut",
+      "q": "How far can a rich country's government shrink by cutting officials and defence, and what must a large cut reach?",
+      "a": "Only a little, since both are fairly small parts. A large cut must reach pensions, health, education and benefits.",
+      "why": "Most spending goes on programmes many households use.",
+      "see": "Ten floor tiles stand for spending on officials, defence, pensions, health, and schools and benefits, as an illustration. Choose how far the cut reaches and see which tiles drop."
+    },
+    {
+      "id": "economics_welfare_states-same-basket",
+      "type": "qa",
+      "task": "pipe",
+      "q": "Two countries give families similar care and pensions, one through taxes and one through employers. How can they differ?",
+      "a": "Government spending looks much smaller in the employer country, yet the basket can be similar. Cover may end with a job and risk is shared differently.",
+      "why": "The spending figure counts the route, not only what families receive.",
+      "see": "Care and pension move along a pipe from a payer to a family. Change whether taxes or an employer pay. Government spending changes, and in a job loss the employer route may drop the cover."
+    },
     {
       "id": "economics_welfare_states-where-it-goes",
       "type": "qa",

@@ -8,6 +8,8 @@ Suppose a town expects 100 deaths in a normal year but records 140. **Excess mor
 
 This method needs no disease test, but nobody can observe what would have happened in the normal year. When total deaths are poorly recorded, both totals need modelling.
 
+![A column of all recorded deaths crossing a line for the expected number. Change the expected number.](lab:column)
+
 ## A checked floor or a wider estimate
 
 In a war, monitors may publish only deaths they can verify. Their list gives a defensible minimum. A household survey can find deaths missing from records, including those from hunger and disease, but memories fail and displaced families can be missed.

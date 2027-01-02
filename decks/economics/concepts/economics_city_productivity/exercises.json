@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "The whole urban pay gap is what a move would give anyone.",
- "animation_todo": "A map with workers and employers as dots. Grow the town with one slider and watch more close matches join by lines.",
  "exercises": [
+  {
+   "id": "economics_city_productivity-match",
+   "type": "qa",
+   "task": "match",
+   "q": "Two sound engineers have different specialities. Why can a bigger town give each a better job?",
+   "a": "More studios mean more kinds of work, so each specialist is more likely to find an employer that fits.",
+   "why": "A deeper local job market improves matching, which raises what people produce.",
+   "see": "A town map has two engineers and studios whose roof colours show the work they want. Change how many studios the town has. Lines join each engineer to a fitting studio when one exists."
+  },
+  {
+   "id": "economics_city_productivity-gap",
+   "type": "qa",
+   "task": "gap",
+   "q": "City residents earn more than rural ones. How do you read what the city itself adds, on arrival and after some years?",
+   "a": "Follow the same workers who move: read their gain on arrival, and again after years, as some of it builds with time.",
+   "why": "Comparing all residents mixes the place with who chooses to live there.",
+   "see": "A rural and a city group stand side by side. Choose whether to compare all residents or the same movers, and when to read pay. A bar shows the pay difference your choice measures."
+  },
   {
    "id": "economics_city_productivity-crowded-why",
    "type": "mcq",

@@ -1,8 +1,25 @@
 {
- "format": "text/1",
+ "format": "interactive/1",
  "mistake": "Poor families stay in poor areas because they choose to, and any correlation shows causation.",
- "animation_todo": "A child’s years drawn as a timeline from birth to 18. Drag the age of the move and watch the years spent in the new area, and the adult earnings bar, shrink.",
  "exercises": [
+  {
+   "id": "economics_neighbourhood_effects-lottery",
+   "type": "qa",
+   "task": "lottery",
+   "q": "A city wants to know what moving to a better area itself does to children. Who should get to move, and who should they be compared with?",
+   "a": "Draw lots among families who applied, and compare the winners with those who lost the draw.",
+   "why": "A draw makes the two groups alike on average. Choice and outsiders bring in other differences.",
+   "see": "Eight families, coloured by what they start with, either stay or move. Choose how movers are picked and who they are compared with. Bars then show the later earnings gap between the groups."
+  },
+  {
+   "id": "economics_neighbourhood_effects-timing",
+   "type": "qa",
+   "task": "timing",
+   "q": "A family with a young child finds searching and renting elsewhere hard. What gives the child the most childhood years in a better area?",
+   "a": "Help with search, money and landlords so that the family can move, and moving now rather than later.",
+   "why": "A voucher alone may not get the family moved, and every year of waiting is a childhood year lost there.",
+   "see": "Eighteen blocks stand for the years from birth to adulthood. Change the moving support and when the move happens. Blocks turn green for each childhood year spent in the better area."
+  },
   {
    "id": "economics_neighbourhood_effects-why-lottery",
    "type": "qa",
